@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/brightness_port.dart';
 import '../../core/screen_awake.dart';
 import '../../l10n/app_localizations.dart';
 import 'beads_view.dart';
+import 'church_mode.dart';
 import 'rosary_content.dart';
 import 'rosary_session.dart';
 import 'step_label.dart';
@@ -19,16 +21,28 @@ class PrayerScreen extends ConsumerStatefulWidget {
 
 class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   late final ScreenAwake _awake;
+  late final BrightnessPort _brightness;
+  bool _dimmed = false;
 
   @override
   void initState() {
     super.initState();
     _awake = ref.read(screenAwakeProvider)..keepOn(true);
+    _brightness = ref.read(brightnessProvider);
+    _setDim(ref.read(churchModeProvider));
+  }
+
+  /// Modo igreja baixa o brilho; desligar (ou sair da tela) restaura.
+  void _setDim(bool on) {
+    if (on == _dimmed) return;
+    _dimmed = on;
+    on ? _brightness.dim() : _brightness.restore();
   }
 
   @override
   void dispose() {
     _awake.keepOn(false);
+    _setDim(false);
     super.dispose();
   }
 
@@ -40,6 +54,8 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
         context.go('/terco/concluido');
       }
     });
+    ref.listen(churchModeProvider, (_, on) => _setDim(on));
+    final church = ref.watch(churchModeProvider);
     final session = ref.watch(rosarySessionProvider);
     final content = ref.watch(rosaryContentProvider).value;
     final step = session?.current;
@@ -47,7 +63,13 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
       return const Scaffold(body: SizedBox.shrink());
     }
     final n = ref.read(rosarySessionProvider.notifier);
-    final text = Theme.of(context).textTheme;
+    final base = Theme.of(context).textTheme;
+    final text = church
+        ? base.apply(
+            bodyColor: ChurchColors.text,
+            displayColor: ChurchColors.text,
+          )
+        : base;
     final label = stepLabel(step, l);
     final Widget body;
     if (step.announce) {
@@ -67,12 +89,21 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
         children: [
           Text(p.title, style: text.headlineSmall),
           const SizedBox(height: 16),
-          Text(p.text, style: text.titleLarge?.copyWith(height: 1.5)),
+          Text(
+            p.text,
+            style: text.titleLarge?.copyWith(
+              height: 1.5,
+              color: church ? ChurchColors.text : null,
+            ),
+          ),
         ],
       );
     }
     return Scaffold(
+      backgroundColor: church ? ChurchColors.background : null,
       appBar: AppBar(
+        backgroundColor: church ? ChurchColors.background : null,
+        foregroundColor: church ? ChurchColors.text : null,
         leading: IconButton(
           tooltip: l.close,
           icon: const Icon(Icons.close),
@@ -102,11 +133,16 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
             ),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: BeadsView(step: step),
+              child: BeadsView(step: step, muted: church),
             ),
-            Padding(
+            Container(
+              width: double.infinity,
               padding: const EdgeInsets.all(16),
-              child: Row(
+              // Letra grande: os botões descem para uma segunda linha.
+              child: Wrap(
+                alignment: WrapAlignment.spaceBetween,
+                spacing: 12,
+                runSpacing: 8,
                 children: [
                   Tooltip(
                     message: l.backOnePrayer,
@@ -115,6 +151,18 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
                       icon: const Icon(Icons.arrow_back),
                       label: Text(l.back),
                     ),
+                  ),
+                  TextButton.icon(
+                    style: church
+                        ? TextButton.styleFrom(
+                            foregroundColor: ChurchColors.text,
+                          )
+                        : null,
+                    onPressed: ref.read(churchModeProvider.notifier).toggle,
+                    icon: Icon(
+                      church ? Icons.dark_mode : Icons.dark_mode_outlined,
+                    ),
+                    label: Text(l.churchMode),
                   ),
                 ],
               ),

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
+import 'church_mode.dart';
 import 'rosary_session.dart';
 
 class RosaryDoneScreen extends ConsumerWidget {
@@ -11,9 +12,17 @@ class RosaryDoneScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
-    final text = Theme.of(context).textTheme;
+    final church = ref.watch(churchModeProvider);
+    final base = Theme.of(context).textTheme;
+    final text = church
+        ? base.apply(
+            bodyColor: ChurchColors.text,
+            displayColor: ChurchColors.text,
+          )
+        : base;
     final n = ref.read(rosarySessionProvider.notifier);
     return Scaffold(
+      backgroundColor: church ? ChurchColors.background : null,
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.all(24),

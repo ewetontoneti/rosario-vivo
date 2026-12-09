@@ -43,5 +43,6 @@
   "mercyDecade": "{n}ª dezena",
   "@mercyDecade": {"placeholders": {"n": {"type": "int"}}},
   "beadOrdinal": "{n}ª conta",
-  "@beadOrdinal": {"placeholders": {"n": {"type": "int"}}}
+  "@beadOrdinal": {"placeholders": {"n": {"type": "int"}}},
+  "churchMode": "Modo igreja"
 }

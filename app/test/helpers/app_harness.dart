@@ -6,11 +6,13 @@ import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/assets.dart';
+import 'package:rosario_vivo/core/brightness_port.dart';
 import 'package:rosario_vivo/core/clock.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:rosario_vivo/core/screen_awake.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'fake_brightness.dart';
 import 'fake_screen_awake.dart';
 import 'fixed_clock.dart';
 
@@ -22,6 +24,7 @@ Future<List<Override>> testOverrides({
   Map<String, Object> prefs = const {},
   Clock? clock,
   FakeScreenAwake? awake,
+  FakeBrightness? brightness,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   final sp = await SharedPreferences.getInstance();
@@ -29,6 +32,7 @@ Future<List<Override>> testOverrides({
     sharedPreferencesProvider.overrideWithValue(sp),
     clockProvider.overrideWithValue(clock ?? FixedClock(kTestNow)),
     screenAwakeProvider.overrideWithValue(awake ?? FakeScreenAwake()),
+    brightnessProvider.overrideWithValue(brightness ?? FakeBrightness()),
     // Lê os arquivos reais do projeto de forma síncrona.
     assetTextLoaderProvider.overrideWithValue(
       (key) => Future.sync(() => File(key).readAsStringSync()),
@@ -42,12 +46,14 @@ Future<void> pumpApp(
   Map<String, Object> prefs = const {},
   Clock? clock,
   FakeScreenAwake? awake,
+  FakeBrightness? brightness,
   List<Override> extra = const [],
 }) async {
   final overrides = await testOverrides(
     prefs: prefs,
     clock: clock,
     awake: awake,
+    brightness: brightness,
   );
   addTearDown(() => t.pumpWidget(const SizedBox()));
   await t.pumpWidget(

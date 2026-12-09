@@ -333,6 +333,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{n}ª conta'**
   String beadOrdinal(int n);
+
+  /// No description provided for @churchMode.
+  ///
+  /// In pt, this message translates to:
+  /// **'Modo igreja'**
+  String get churchMode;
 }
 
 class _AppLocalizationsDelegate

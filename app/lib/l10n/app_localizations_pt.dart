@@ -141,4 +141,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String beadOrdinal(int n) {
     return '$nª conta';
   }
+
+  @override
+  String get churchMode => 'Modo igreja';
 }
