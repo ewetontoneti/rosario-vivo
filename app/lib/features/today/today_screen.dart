@@ -3,20 +3,25 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/current_day.dart';
+import 'package:go_router/go_router.dart';
+
 import '../../l10n/app_localizations.dart';
+import '../liturgy/liturgy_card.dart';
+import '../liturgy/liturgy_providers.dart';
 import '../rosary/rosary_content.dart';
 import '../rosary/rosary_home_screen.dart';
 import '../rosary/rosary_script.dart';
 import '../rosary/rosary_session.dart';
 
-/// Aba Hoje (provisória até o calendário litúrgico do Plano 3).
+/// Aba Hoje: a liturgia do dia, o terço do dia e os próximos dias.
 class TodayScreen extends ConsumerWidget {
   const TodayScreen({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
-    final day = DateTime.parse(ref.watch(currentDayProvider));
+    final todayKey = ref.watch(currentDayProvider);
+    final day = DateTime.parse(todayKey);
     final set = ref.watch(mysteryOfDayProvider);
     final content = ref.watch(rosaryContentProvider).value;
     final session = ref.watch(rosarySessionProvider);
@@ -57,8 +62,49 @@ class TodayScreen extends ConsumerWidget {
                 ),
               ),
             ),
+          const SizedBox(height: 8),
+          LiturgyCard(dayKey: todayKey),
+          const SizedBox(height: 24),
+          Text(l.nextDays, style: text.titleMedium),
+          const SizedBox(height: 8),
+          for (var i = 1; i <= 7; i++) _NextDay(from: day, offset: i),
         ],
       ),
+    );
+  }
+}
+
+class _NextDay extends ConsumerWidget {
+  const _NextDay({required this.from, required this.offset});
+
+  final DateTime from;
+  final int offset;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final date = DateTime(from.year, from.month, from.day + offset);
+    final key = DateFormat('yyyy-MM-dd').format(date);
+    final lit = ref.watch(liturgicalDayProvider(key));
+    final label = DateFormat("EEEE, d/M", 'pt_BR').format(date);
+    return ListTile(
+      key: Key('next-day-$key'),
+      contentPadding: EdgeInsets.zero,
+      leading: lit == null
+          ? null
+          : Semantics(
+              container: true,
+              label: AppLocalizations.of(
+                context,
+              ).colorLabel(lit.main.color.name),
+              child: CircleAvatar(
+                radius: 8,
+                backgroundColor: litColor(lit.main.color),
+              ),
+            ),
+      title: Text(label[0].toUpperCase() + label.substring(1)),
+      subtitle: lit == null ? null : Text(lit.main.name),
+      trailing: const Icon(Icons.chevron_right),
+      onTap: () => context.go('/hoje/dia/$key'),
     );
   }
 }

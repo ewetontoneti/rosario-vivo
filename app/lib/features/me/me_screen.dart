@@ -76,6 +76,10 @@ class MeScreen extends ConsumerWidget {
           ),
           const Divider(height: 32),
           Text(l.creditsVoices, style: text.bodySmall),
+          const SizedBox(height: 8),
+          Text(l.creditsCalendar, style: text.bodySmall),
+          const SizedBox(height: 8),
+          Text(l.creditsReadings, style: text.bodySmall),
         ],
       ),
     );

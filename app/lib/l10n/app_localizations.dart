@@ -465,6 +465,162 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Modo dormir'**
   String get modeSleep;
+
+  /// No description provided for @rankSolemnity.
+  ///
+  /// In pt, this message translates to:
+  /// **'Solenidade'**
+  String get rankSolemnity;
+
+  /// No description provided for @rankFeast.
+  ///
+  /// In pt, this message translates to:
+  /// **'Festa'**
+  String get rankFeast;
+
+  /// No description provided for @rankMemorial.
+  ///
+  /// In pt, this message translates to:
+  /// **'Memória'**
+  String get rankMemorial;
+
+  /// No description provided for @rankOptional.
+  ///
+  /// In pt, this message translates to:
+  /// **'Memória facultativa'**
+  String get rankOptional;
+
+  /// No description provided for @seasonAdvent.
+  ///
+  /// In pt, this message translates to:
+  /// **'Advento'**
+  String get seasonAdvent;
+
+  /// No description provided for @seasonChristmas.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tempo do Natal'**
+  String get seasonChristmas;
+
+  /// No description provided for @seasonOrdinary.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tempo Comum'**
+  String get seasonOrdinary;
+
+  /// No description provided for @seasonLent.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quaresma'**
+  String get seasonLent;
+
+  /// No description provided for @seasonTriduum.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tríduo Pascal'**
+  String get seasonTriduum;
+
+  /// No description provided for @seasonEaster.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tempo Pascal'**
+  String get seasonEaster;
+
+  /// No description provided for @seasonWeek.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n}ª semana'**
+  String seasonWeek(int n);
+
+  /// No description provided for @sundayCycle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ano {c}'**
+  String sundayCycle(String c);
+
+  /// No description provided for @weekdayCycle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ano {n, select, 1{I} other{II}}'**
+  String weekdayCycle(String n);
+
+  /// No description provided for @readingFirst.
+  ///
+  /// In pt, this message translates to:
+  /// **'1ª leitura'**
+  String get readingFirst;
+
+  /// No description provided for @readingPsalm.
+  ///
+  /// In pt, this message translates to:
+  /// **'Salmo'**
+  String get readingPsalm;
+
+  /// No description provided for @readingSecond.
+  ///
+  /// In pt, this message translates to:
+  /// **'2ª leitura'**
+  String get readingSecond;
+
+  /// No description provided for @readingGospel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Evangelho'**
+  String get readingGospel;
+
+  /// No description provided for @readingShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'forma breve: {ref}'**
+  String readingShort(String ref);
+
+  /// No description provided for @optionalMemorials.
+  ///
+  /// In pt, this message translates to:
+  /// **'Memória facultativa: {names}'**
+  String optionalMemorials(String names);
+
+  /// No description provided for @colorLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cor litúrgica: {color, select, green{verde} red{vermelho} purple{roxo} rose{rosa} other{branco}}'**
+  String colorLabel(String color);
+
+  /// No description provided for @readOnCnbb.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler no site da CNBB'**
+  String get readOnCnbb;
+
+  /// No description provided for @linkFailed.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não foi possível abrir o site.'**
+  String get linkFailed;
+
+  /// No description provided for @nextDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'Próximos dias'**
+  String get nextDays;
+
+  /// No description provided for @liturgyToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Liturgia de hoje'**
+  String get liturgyToday;
+
+  /// No description provided for @creditsCalendar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Calendário calculado com base no romcal (licença MIT).'**
+  String get creditsCalendar;
+
+  /// No description provided for @creditsReadings.
+  ///
+  /// In pt, this message translates to:
+  /// **'Referências das leituras conferidas com malbq/lectionary e LiturgicalCalendarAPI.'**
+  String get creditsReadings;
 }
 
 class _AppLocalizationsDelegate

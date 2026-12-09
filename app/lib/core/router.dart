@@ -9,6 +9,7 @@ import '../features/rosary/rosary_done_screen.dart';
 import '../features/rosary/rosary_home_screen.dart';
 import '../features/rosary/rosary_options_screen.dart';
 import '../features/shell/home_shell.dart';
+import '../features/liturgy/day_screen.dart';
 import '../features/today/today_screen.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
@@ -23,7 +24,17 @@ final routerProvider = Provider<GoRouter>((ref) {
         branches: [
           StatefulShellBranch(
             routes: [
-              GoRoute(path: '/hoje', builder: (_, _) => const TodayScreen()),
+              GoRoute(
+                path: '/hoje',
+                builder: (_, _) => const TodayScreen(),
+                routes: [
+                  GoRoute(
+                    path: 'dia/:data',
+                    builder: (_, s) =>
+                        DayScreen(dayKey: s.pathParameters['data']!),
+                  ),
+                ],
+              ),
             ],
           ),
           StatefulShellBranch(

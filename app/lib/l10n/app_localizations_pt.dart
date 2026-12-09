@@ -209,4 +209,104 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get modeSleep => 'Modo dormir';
+
+  @override
+  String get rankSolemnity => 'Solenidade';
+
+  @override
+  String get rankFeast => 'Festa';
+
+  @override
+  String get rankMemorial => 'Memória';
+
+  @override
+  String get rankOptional => 'Memória facultativa';
+
+  @override
+  String get seasonAdvent => 'Advento';
+
+  @override
+  String get seasonChristmas => 'Tempo do Natal';
+
+  @override
+  String get seasonOrdinary => 'Tempo Comum';
+
+  @override
+  String get seasonLent => 'Quaresma';
+
+  @override
+  String get seasonTriduum => 'Tríduo Pascal';
+
+  @override
+  String get seasonEaster => 'Tempo Pascal';
+
+  @override
+  String seasonWeek(int n) {
+    return '$nª semana';
+  }
+
+  @override
+  String sundayCycle(String c) {
+    return 'Ano $c';
+  }
+
+  @override
+  String weekdayCycle(String n) {
+    String _temp0 = intl.Intl.selectLogic(n, {'1': 'I', 'other': 'II'});
+    return 'Ano $_temp0';
+  }
+
+  @override
+  String get readingFirst => '1ª leitura';
+
+  @override
+  String get readingPsalm => 'Salmo';
+
+  @override
+  String get readingSecond => '2ª leitura';
+
+  @override
+  String get readingGospel => 'Evangelho';
+
+  @override
+  String readingShort(String ref) {
+    return 'forma breve: $ref';
+  }
+
+  @override
+  String optionalMemorials(String names) {
+    return 'Memória facultativa: $names';
+  }
+
+  @override
+  String colorLabel(String color) {
+    String _temp0 = intl.Intl.selectLogic(color, {
+      'green': 'verde',
+      'red': 'vermelho',
+      'purple': 'roxo',
+      'rose': 'rosa',
+      'other': 'branco',
+    });
+    return 'Cor litúrgica: $_temp0';
+  }
+
+  @override
+  String get readOnCnbb => 'Ler no site da CNBB';
+
+  @override
+  String get linkFailed => 'Não foi possível abrir o site.';
+
+  @override
+  String get nextDays => 'Próximos dias';
+
+  @override
+  String get liturgyToday => 'Liturgia de hoje';
+
+  @override
+  String get creditsCalendar =>
+      'Calendário calculado com base no romcal (licença MIT).';
+
+  @override
+  String get creditsReadings =>
+      'Referências das leituras conferidas com malbq/lectionary e LiturgicalCalendarAPI.';
 }
