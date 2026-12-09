@@ -5,3 +5,6 @@ apk-teste/
 .superpowers/
 *.jks
 key.properties
+pesquisa/voz-amostras/
+chave/
+tool/audio/bruto/
