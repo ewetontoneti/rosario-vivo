@@ -1,0 +1,44 @@
+{
+ "0514": {"titulo": "São Matias, Apóstolo", "leituras": [
+  {"tipo": "1a", "ref": "At 1,15-17.20-26"},
+  {"tipo": "salmo", "ref": "Sl 112(113),1-2.3-4.5-6.7-8 (R. 7-8)"},
+  {"tipo": "evangelho", "ref": "Jo 15,9-17"}]},
+ "0624": {"titulo": "Natividade de São João Batista", "leituras": [
+  {"tipo": "1a", "ref": "Is 49,1-6"},
+  {"tipo": "salmo", "ref": "Sl 138(139),1-3.13-14ab.14c-15 (R. 14a)"},
+  {"tipo": "2a", "ref": "At 13,22-26"},
+  {"tipo": "evangelho", "ref": "Lc 1,57-66.80"}]},
+ "0629": {"titulo": "São Pedro e São Paulo, Apóstolos", "leituras": [
+  {"tipo": "1a", "ref": "At 12,1-11"},
+  {"tipo": "salmo", "ref": "Sl 33(34),2-3.4-5.6-7.8-9 (R. 5b)"},
+  {"tipo": "2a", "ref": "2Tm 4,6-8.17-18"},
+  {"tipo": "evangelho", "ref": "Mt 16,13-19"}]},
+ "0703": {"titulo": "São Tomé, Apóstolo", "leituras": [
+  {"tipo": "1a", "ref": "Ef 2,19-22"},
+  {"tipo": "salmo", "ref": "Sl 116(117),1.2 (R. Mc 16,15)"},
+  {"tipo": "evangelho", "ref": "Jo 20,24-29"}]},
+ "0722": {"titulo": "Santa Maria Madalena", "leituras": [
+  {"tipo": "1a", "ref": "Ct 3,1-4a"},
+  {"tipo": "salmo", "ref": "Sl 62(63),2.3-4.5-6.8-9 (R. 2b)"},
+  {"tipo": "evangelho", "ref": "Jo 20,1-2.11-18"}]},
+ "0725": {"titulo": "São Tiago, Apóstolo", "leituras": [
+  {"tipo": "1a", "ref": "2Cor 4,7-15"},
+  {"tipo": "salmo", "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"},
+  {"tipo": "evangelho", "ref": "Mt 20,20-28"}]},
+ "0810": {"titulo": "São Lourenço, diácono e mártir", "leituras": [
+  {"tipo": "1a", "ref": "2Cor 9,6-10"},
+  {"tipo": "salmo", "ref": "Sl 111(112),1-2.5-6.7-8.9 (R. 5a)"},
+  {"tipo": "evangelho", "ref": "Jo 12,24-26"}]},
+ "0824": {"titulo": "São Bartolomeu, Apóstolo", "leituras": [
+  {"tipo": "1a", "ref": "Ap 21,9b-14"},
+  {"tipo": "salmo", "ref": "Sl 144(145),10-11.12-13ab.17-18 (R. cf. 12)"},
+  {"tipo": "evangelho", "ref": "Jo 1,45-51"}]},
+ "0921": {"titulo": "São Mateus, Apóstolo e Evangelista", "leituras": [
+  {"tipo": "1a", "ref": "Ef 4,1-7.11-13"},
+  {"tipo": "salmo", "ref": "Sl 18(19),2-3.4-5 (R. 5a)"},
+  {"tipo": "evangelho", "ref": "Mt 9,9-13"}]},
+ "1130": {"titulo": "Santo André, Apóstolo", "leituras": [
+  {"tipo": "1a", "ref": "Rm 10,9-18"},
+  {"tipo": "salmo", "ref": "Sl 18(19),2-3.4-5 (R. 5a)"},
+  {"tipo": "evangelho", "ref": "Mt 4,18-22"}]}
+}
