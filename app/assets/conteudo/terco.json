@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Sinal da Cruz",
+   "texto": "Pelo sinal da Santa Cruz, livrai-nos, Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Oferecimento",
+   "texto": "Divino Jesus, nós vos oferecemos este terço que vamos rezar, meditando nos mistérios da nossa redenção. Concedei-nos, por intercessão da Virgem Maria, Mãe de Deus e nossa Mãe, as virtudes que nos são necessárias para bem rezá-lo e a graça de ganharmos as indulgências desta santa devoção."
+  },
+  {
+   "id": "creio",
+   "titulo": "Creio",
+   "texto": "Creio em Deus Pai todo-poderoso, Criador do céu e da terra; e em Jesus Cristo, seu único Filho, nosso Senhor, que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Pai-Nosso",
+   "texto": "Pai nosso que estais nos céus, santificado seja o vosso nome; venha a nós o vosso Reino; seja feita a vossa vontade, assim na terra como no céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Ave-Maria",
+   "texto": "Ave Maria, cheia de graça, o Senhor é convosco; bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora de nossa morte. Amém."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Glória",
+   "texto": "Glória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre. Amém."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ó meu Jesus",
+   "texto": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu e socorrei principalmente as que mais precisarem."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Agradecimento",
+   "texto": "Infinitas graças vos damos, soberana Rainha, pelos benefícios que todos os dias recebemos de vossas mãos liberais. Dignai-vos, agora e para sempre, tomar-nos debaixo de vosso poderoso amparo e, para mais vos obrigar, vos saudamos com uma Salve-Rainha."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve-Rainha",
+   "texto": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva; a vós suspiramos, gemendo e chorando neste vale de lágrimas. Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei; e, depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre, ó clemente, ó piedosa, ó doce sempre Virgem Maria.\nV. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo. Amém."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Eterno Pai",
+   "texto": "Eterno Pai, eu vos ofereço o Corpo e o Sangue, a Alma e a Divindade de vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Pela sua dolorosa Paixão",
+   "texto": "Pela sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Deus Santo",
+   "texto": "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "A anunciação do Anjo Gabriel a Nossa Senhora",
+    "referencia": "Lc 1,26-38"
+   },
+   {
+    "titulo": "A visitação de Nossa Senhora a sua prima Isabel",
+    "referencia": "Lc 1,39-56"
+   },
+   {
+    "titulo": "O nascimento de Jesus em Belém",
+    "referencia": "Lc 2,1-20"
+   },
+   {
+    "titulo": "A apresentação do Menino Jesus no Templo",
+    "referencia": "Lc 2,22-38"
+   },
+   {
+    "titulo": "A perda e o encontro do Menino Jesus no Templo",
+    "referencia": "Lc 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "O batismo de Jesus no rio Jordão",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "A autorrevelação de Jesus nas bodas de Caná",
+    "referencia": "Jo 2,1-12"
+   },
+   {
+    "titulo": "O anúncio do Reino de Deus com o convite à conversão",
+    "referencia": "Mc 1,14-15"
+   },
+   {
+    "titulo": "A transfiguração de Jesus",
+    "referencia": "Lc 9,28-36"
+   },
+   {
+    "titulo": "A instituição da Eucaristia",
+    "referencia": "Lc 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "A agonia de Jesus no Horto das Oliveiras",
+    "referencia": "Lc 22,39-46"
+   },
+   {
+    "titulo": "A flagelação de Jesus",
+    "referencia": "Jo 19,1"
+   },
+   {
+    "titulo": "A coroação de espinhos",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Jesus carregando a cruz a caminho do Calvário",
+    "referencia": "Jo 19,16-17"
+   },
+   {
+    "titulo": "A crucificação e morte de Jesus",
+    "referencia": "Lc 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "A ressurreição de Jesus",
+    "referencia": "Mc 16,1-8"
+   },
+   {
+    "titulo": "A ascensão de Jesus ao céu",
+    "referencia": "At 1,6-11"
+   },
+   {
+    "titulo": "A vinda do Espírito Santo sobre Nossa Senhora e os Apóstolos",
+    "referencia": "At 2,1-4"
+   },
+   {
+    "titulo": "A assunção de Nossa Senhora ao céu",
+    "referencia": "Ap 12,1"
+   },
+   {
+    "titulo": "A coroação de Nossa Senhora como Rainha do céu e da terra",
+    "referencia": "Ap 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Mistérios Gozosos",
+  "luminosos": "Mistérios Luminosos",
+  "dolorosos": "Mistérios Dolorosos",
+  "gloriosos": "Mistérios Gloriosos"
+ }
+}

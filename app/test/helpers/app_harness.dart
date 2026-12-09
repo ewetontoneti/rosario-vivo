@@ -1,8 +1,11 @@
+import 'dart:io';
+
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/app.dart';
+import 'package:rosario_vivo/core/assets.dart';
 import 'package:rosario_vivo/core/clock.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -22,6 +25,10 @@ Future<List<Override>> testOverrides({
   return [
     sharedPreferencesProvider.overrideWithValue(sp),
     clockProvider.overrideWithValue(clock ?? FixedClock(kTestNow)),
+    // Lê os arquivos reais do projeto de forma síncrona.
+    assetTextLoaderProvider.overrideWithValue(
+      (key) => Future.sync(() => File(key).readAsStringSync()),
+    ),
   ];
 }
 
