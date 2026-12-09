@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/audio_port.dart';
 import '../../l10n/app_localizations.dart';
+import '../audio/audio_prefs.dart';
+import '../audio/rosary_audio.dart';
 import 'rosary_script.dart';
 import 'rosary_session.dart';
 
@@ -60,8 +63,100 @@ class RosaryOptionsScreen extends ConsumerWidget {
             padding: const EdgeInsets.all(16),
             child: Text(l.optAppliesNext),
           ),
+          if (ref.watch(audioPortProvider).available) ...[
+            const Divider(),
+            const _VoiceSection(),
+          ],
         ],
       ),
+    );
+  }
+}
+
+/// Voz do terço: ligar, escolher a voz (com amostra) e a velocidade.
+class _VoiceSection extends ConsumerWidget {
+  const _VoiceSection();
+
+  static String _speedLabel(double v) =>
+      '${v == 1.0 ? '1' : v.toString().replaceAll('.', ',')}×';
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    final p = ref.watch(audioPrefsProvider);
+    final n = ref.read(audioPrefsProvider.notifier);
+    final text = Theme.of(context).textTheme;
+    void preview(RosaryVoice v) {
+      ref.read(rosaryAudioProvider.notifier).pause();
+      ref
+          .read(audioPortProvider)
+          .playClip('assets/audio/${v.name}/gloria.mp3', speed: p.speed);
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+          child: Text(l.voiceSection, style: text.titleMedium),
+        ),
+        SwitchListTile(
+          title: Text(l.audioEnabled),
+          value: p.enabled,
+          onChanged: n.setEnabled,
+        ),
+        RadioGroup<RosaryVoice>(
+          groupValue: p.voice,
+          onChanged: (v) {
+            if (v != null) n.setVoice(v);
+          },
+          child: Column(
+            children: [
+              for (final (v, label) in [
+                (RosaryVoice.leo, l.voiceMale),
+                (RosaryVoice.elena, l.voiceFemale),
+              ])
+                RadioListTile<RosaryVoice>(
+                  value: v,
+                  title: Text(label),
+                  secondary: IconButton(
+                    key: Key('preview-${v.name}'),
+                    tooltip: l.voicePreview,
+                    icon: const Icon(Icons.play_circle_outline),
+                    onPressed: () => preview(v),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+          child: Text(l.speedTitle, style: text.titleSmall),
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final v in kSpeeds)
+                ChoiceChip(
+                  label: Text(_speedLabel(v)),
+                  selected: p.speed == v,
+                  onSelected: (_) => n.setSpeed(v),
+                ),
+            ],
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+          child: Text(l.speedHint, style: text.bodySmall),
+        ),
+        Padding(
+          padding: const EdgeInsets.all(16),
+          child: Text(l.voicesGenerated, style: text.bodySmall),
+        ),
+      ],
     );
   }
 }

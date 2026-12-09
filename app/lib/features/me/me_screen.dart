@@ -74,6 +74,8 @@ class MeScreen extends ConsumerWidget {
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.go('/terco/ajustes'),
           ),
+          const Divider(height: 32),
+          Text(l.creditsVoices, style: text.bodySmall),
         ],
       ),
     );

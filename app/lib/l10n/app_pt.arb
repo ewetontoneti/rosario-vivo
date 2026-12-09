@@ -50,5 +50,16 @@
   "@mercyDecade": {"placeholders": {"n": {"type": "int"}}},
   "beadOrdinal": "{n}ª conta",
   "@beadOrdinal": {"placeholders": {"n": {"type": "int"}}},
-  "churchMode": "Modo igreja"
+  "churchMode": "Modo igreja",
+  "audioPlay": "Rezar com voz",
+  "audioPause": "Pausar",
+  "voiceSection": "Voz",
+  "audioEnabled": "Rezar com voz",
+  "voiceMale": "Voz masculina (Leo)",
+  "voiceFemale": "Voz feminina (Elena)",
+  "voicePreview": "Ouvir",
+  "speedTitle": "Velocidade da reza",
+  "speedHint": "À esquerda, mais devagar; à direita, mais rápido.",
+  "voicesGenerated": "As vozes são geradas por computador.",
+  "creditsVoices": "Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs."
 }

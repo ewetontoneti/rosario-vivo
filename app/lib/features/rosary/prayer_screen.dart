@@ -2,9 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/audio_port.dart';
 import '../../core/brightness_port.dart';
 import '../../core/screen_awake.dart';
 import '../../l10n/app_localizations.dart';
+import '../audio/audio_prefs.dart';
+import '../audio/rosary_audio.dart';
 import 'beads_view.dart';
 import 'church_mode.dart';
 import 'rosary_content.dart';
@@ -54,7 +57,16 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
         context.go('/terco/concluido');
       }
     });
-    ref.listen(churchModeProvider, (_, on) => _setDim(on));
+    ref.listen(churchModeProvider, (_, on) {
+      _setDim(on);
+      // Modo igreja é sem som.
+      if (on) ref.read(rosaryAudioProvider.notifier).stop();
+    });
+    final playback = ref.watch(rosaryAudioProvider);
+    final showAudio =
+        ref.watch(audioPortProvider).available &&
+        ref.watch(audioPrefsProvider).enabled &&
+        !ref.watch(churchModeProvider);
     final church = ref.watch(churchModeProvider);
     final session = ref.watch(rosarySessionProvider);
     final content = ref.watch(rosaryContentProvider).value;
@@ -152,6 +164,21 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
                       label: Text(l.back),
                     ),
                   ),
+                  if (showAudio)
+                    FilledButton.icon(
+                      key: const Key('audio-toggle'),
+                      onPressed: ref.read(rosaryAudioProvider.notifier).toggle,
+                      icon: Icon(
+                        playback == AudioPlayback.playing
+                            ? Icons.pause
+                            : Icons.play_arrow,
+                      ),
+                      label: Text(
+                        playback == AudioPlayback.playing
+                            ? l.audioPause
+                            : l.audioPlay,
+                      ),
+                    ),
                   TextButton.icon(
                     style: church
                         ? TextButton.styleFrom(

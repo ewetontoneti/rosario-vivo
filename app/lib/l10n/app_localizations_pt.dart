@@ -163,4 +163,38 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get churchMode => 'Modo igreja';
+
+  @override
+  String get audioPlay => 'Rezar com voz';
+
+  @override
+  String get audioPause => 'Pausar';
+
+  @override
+  String get voiceSection => 'Voz';
+
+  @override
+  String get audioEnabled => 'Rezar com voz';
+
+  @override
+  String get voiceMale => 'Voz masculina (Leo)';
+
+  @override
+  String get voiceFemale => 'Voz feminina (Elena)';
+
+  @override
+  String get voicePreview => 'Ouvir';
+
+  @override
+  String get speedTitle => 'Velocidade da reza';
+
+  @override
+  String get speedHint => 'À esquerda, mais devagar; à direita, mais rápido.';
+
+  @override
+  String get voicesGenerated => 'As vozes são geradas por computador.';
+
+  @override
+  String get creditsVoices =>
+      'Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.';
 }

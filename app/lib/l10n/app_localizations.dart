@@ -375,6 +375,72 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Modo igreja'**
   String get churchMode;
+
+  /// No description provided for @audioPlay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezar com voz'**
+  String get audioPlay;
+
+  /// No description provided for @audioPause.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pausar'**
+  String get audioPause;
+
+  /// No description provided for @voiceSection.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voz'**
+  String get voiceSection;
+
+  /// No description provided for @audioEnabled.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezar com voz'**
+  String get audioEnabled;
+
+  /// No description provided for @voiceMale.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voz masculina (Leo)'**
+  String get voiceMale;
+
+  /// No description provided for @voiceFemale.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voz feminina (Elena)'**
+  String get voiceFemale;
+
+  /// No description provided for @voicePreview.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ouvir'**
+  String get voicePreview;
+
+  /// No description provided for @speedTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Velocidade da reza'**
+  String get speedTitle;
+
+  /// No description provided for @speedHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'À esquerda, mais devagar; à direita, mais rápido.'**
+  String get speedHint;
+
+  /// No description provided for @voicesGenerated.
+  ///
+  /// In pt, this message translates to:
+  /// **'As vozes são geradas por computador.'**
+  String get voicesGenerated;
+
+  /// No description provided for @creditsVoices.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.'**
+  String get creditsVoices;
 }
 
 class _AppLocalizationsDelegate
