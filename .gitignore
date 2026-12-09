@@ -1,0 +1,7 @@
+# Pesquisa: dados brutos e pacotes ficam fora do git
+pesquisa/node_modules/
+pesquisa/data/
+apk-teste/
+.superpowers/
+*.jks
+key.properties
