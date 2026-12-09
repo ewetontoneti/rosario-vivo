@@ -1,7 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/core/current_day.dart';
-import 'package:rosario_vivo/features/rosary/rosary_content.dart';
 import 'package:rosario_vivo/features/rosary/rosary_script.dart';
 
 import '../../helpers/app_harness.dart';
