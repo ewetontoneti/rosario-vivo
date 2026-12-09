@@ -1,13 +1,73 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../l10n/app_localizations.dart';
+import 'display_settings.dart';
 
-class MeScreen extends StatelessWidget {
+/// Aba Eu: letra, tema e (nos próximos planos) ajustes e Apoiador.
+class MeScreen extends ConsumerWidget {
   const MeScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
-    return Scaffold(appBar: AppBar(title: Text(l.tabMe)));
+    final s = ref.watch(displaySettingsProvider);
+    final n = ref.read(displaySettingsProvider.notifier);
+    final text = Theme.of(context).textTheme;
+    return Scaffold(
+      appBar: AppBar(title: Text(l.tabMe)),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          Text(l.displayTitle, style: text.titleMedium),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              SizedBox.square(
+                dimension: 64,
+                child: IconButton.filledTonal(
+                  tooltip: l.decreaseFont,
+                  onPressed: s.textScale > DisplaySettings.minScale
+                      ? () => n.setTextScale(s.textScale - 0.1)
+                      : null,
+                  icon: const Text('A−'),
+                ),
+              ),
+              const SizedBox(width: 16),
+              SizedBox.square(
+                dimension: 64,
+                child: IconButton.filledTonal(
+                  tooltip: l.increaseFont,
+                  onPressed: s.textScale < DisplaySettings.maxScale
+                      ? () => n.setTextScale(s.textScale + 0.1)
+                      : null,
+                  icon: const Text('A+'),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Text(l.displaySample, style: text.bodyLarge),
+          const SizedBox(height: 24),
+          Text(l.themeTitle, style: text.titleMedium),
+          RadioGroup<AppThemeChoice>(
+            groupValue: s.theme,
+            onChanged: (v) {
+              if (v != null) n.setTheme(v);
+            },
+            child: Column(
+              children: [
+                for (final (c, label) in [
+                  (AppThemeChoice.claro, l.themeLight),
+                  (AppThemeChoice.escuro, l.themeDark),
+                  (AppThemeChoice.sepia, l.themeSepia),
+                ])
+                  RadioListTile<AppThemeChoice>(value: c, title: Text(label)),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }

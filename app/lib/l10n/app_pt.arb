@@ -4,5 +4,13 @@
   "tabToday": "Hoje",
   "tabRosary": "Terço",
   "tabPrayers": "Orações",
-  "tabMe": "Eu"
+  "tabMe": "Eu",
+  "displayTitle": "Tamanho da letra",
+  "displaySample": "Ave Maria, cheia de graça, o Senhor é convosco.",
+  "decreaseFont": "Diminuir a letra",
+  "increaseFont": "Aumentar a letra",
+  "themeTitle": "Tema",
+  "themeLight": "Claro",
+  "themeDark": "Escuro",
+  "themeSepia": "Sépia"
 }

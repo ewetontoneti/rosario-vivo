@@ -123,6 +123,54 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Eu'**
   String get tabMe;
+
+  /// No description provided for @displayTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tamanho da letra'**
+  String get displayTitle;
+
+  /// No description provided for @displaySample.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ave Maria, cheia de graça, o Senhor é convosco.'**
+  String get displaySample;
+
+  /// No description provided for @decreaseFont.
+  ///
+  /// In pt, this message translates to:
+  /// **'Diminuir a letra'**
+  String get decreaseFont;
+
+  /// No description provided for @increaseFont.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aumentar a letra'**
+  String get increaseFont;
+
+  /// No description provided for @themeTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tema'**
+  String get themeTitle;
+
+  /// No description provided for @themeLight.
+  ///
+  /// In pt, this message translates to:
+  /// **'Claro'**
+  String get themeLight;
+
+  /// No description provided for @themeDark.
+  ///
+  /// In pt, this message translates to:
+  /// **'Escuro'**
+  String get themeDark;
+
+  /// No description provided for @themeSepia.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sépia'**
+  String get themeSepia;
 }
 
 class _AppLocalizationsDelegate

@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/current_day.dart';
 import 'core/router.dart';
+import 'core/theme/rv_theme.dart';
+import 'features/me/display_settings.dart';
 import 'l10n/app_localizations.dart';
 
 class RosarioVivoApp extends ConsumerStatefulWidget {
@@ -32,12 +34,21 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
 
   @override
   Widget build(BuildContext context) {
+    final display = ref.watch(displaySettingsProvider);
     return MaterialApp.router(
       onGenerateTitle: (c) => AppLocalizations.of(c).appTitle,
       debugShowCheckedModeBanner: false,
       locale: const Locale('pt'),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
+      theme: rvTheme(display.theme),
+      // A letra escolhida vale no app inteiro.
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(
+          context,
+        ).copyWith(textScaler: TextScaler.linear(display.textScale)),
+        child: child!,
+      ),
       routerConfig: ref.watch(routerProvider),
     );
   }

@@ -22,4 +22,28 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get tabMe => 'Eu';
+
+  @override
+  String get displayTitle => 'Tamanho da letra';
+
+  @override
+  String get displaySample => 'Ave Maria, cheia de graça, o Senhor é convosco.';
+
+  @override
+  String get decreaseFont => 'Diminuir a letra';
+
+  @override
+  String get increaseFont => 'Aumentar a letra';
+
+  @override
+  String get themeTitle => 'Tema';
+
+  @override
+  String get themeLight => 'Claro';
+
+  @override
+  String get themeDark => 'Escuro';
+
+  @override
+  String get themeSepia => 'Sépia';
 }
