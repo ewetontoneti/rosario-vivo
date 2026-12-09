@@ -35,6 +35,7 @@ class LiturgicalDay {
     required this.main,
     required this.optional,
     required this.readingsKey,
+    this.fallbackKey,
   });
 
   final DateTime date;
@@ -44,6 +45,9 @@ class LiturgicalDay {
   /// Memórias facultativas do dia (ou lembranças, na Quaresma e de 17 a 24/12).
   final List<Celebration> optional;
   final String readingsKey;
+
+  /// Leituras do dia de semana, se a memória não tiver leituras próprias.
+  final String? fallbackKey;
 }
 
 class SantoralEntry {
@@ -466,14 +470,15 @@ Rank _rankOf(String grade) => switch (grade) {
   _ => Rank.optionalMemorial,
 };
 
-/// Leituras próprias de solenidades e festas; memórias usam o dia de semana.
+/// Leituras próprias pela data (MMDD). Memórias só as têm quando a tabela
+/// traz aquela data; senão ficam com o dia de semana (fallbackKey).
 String? _ownKey(SantoralEntry e) => switch (e.grade) {
-  'solenidade' || 'festa_senhor' || 'festa' => switch (e.id) {
+  'facultativa' => null,
+  _ => switch (e.id) {
     'assumption_of_the_blessed_virgin_mary' => 'assumption.day',
     'annunciation_of_the_lord' => 'annunciation',
     _ => '${_two(e.month)}${_two(e.day)}',
   },
-  _ => null,
 };
 
 /// Distribui o santoral no ano [y], com as transferências.
@@ -547,7 +552,7 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
         color: LitColor.white,
       ),
       10,
-      null,
+      'maryMotherOfTheChurch',
     ),
   );
   add(
@@ -577,18 +582,23 @@ LiturgicalDay dayOf(DateTime date, Santoral santoral) {
       cands.first.prec < 12) {
     main = cands.first;
   }
+  // Facultativas só num dia de semana comum; na Quaresma e de 17 a 24/12
+  // (dias de precedência 9) as memórias viram lembrança.
   final optional = <Celebration>[
-    for (final c in cands)
-      if (!identical(c, main) &&
-          main.prec >= 9 &&
-          (c.prec >= 10 || main.prec <= c.prec))
-        c.c,
+    if (identical(main, temp) && temp.prec >= 9)
+      for (final c in cands)
+        if (c.prec >= 10) c.c,
   ];
+  var key = main.key ?? temp.key!;
+  if (main.c.id == 'transfiguration_of_the_lord') {
+    key = '$key.${timeOf(day).sundayCycle}';
+  }
   return LiturgicalDay(
     date: day,
     time: timeOf(day),
     main: main.c,
     optional: optional,
-    readingsKey: main.key ?? temp.key!,
+    readingsKey: key,
+    fallbackKey: main.c.rank == Rank.memorial ? temp.key : null,
   );
 }

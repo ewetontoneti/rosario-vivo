@@ -104,7 +104,7 @@ void main() {
 
   test('readings_keys', () {
     expect(day(2027, 7, 13).readingsKey, 'ordinary.week15.3.odd');
-    expect(day(2028, 7, 11).readingsKey, 'ordinary.week14.3.even');
+    expect(day(2028, 7, 11).fallbackKey, 'ordinary.week14.3.even');
     expect(day(2027, 7, 18).readingsKey, 'ordinary.week16.1.b');
     expect(day(2027, 3, 21).readingsKey, 'lent.week6.1.b');
     expect(day(2027, 3, 25).readingsKey, 'easter.week0.5.day');
@@ -125,8 +125,8 @@ void main() {
     expect(day(2026, 12, 27).readingsKey, 'holyFamily.b');
     expect(day(2027, 1, 1).readingsKey, '0101');
     expect(day(2027, 2, 10).readingsKey, 'lent.week0.4');
-    // Memória obrigatória usa as leituras do dia de semana.
-    expect(day(2027, 7, 15).readingsKey, 'ordinary.week15.5.odd');
+    // Memória sem leituras próprias na tabela cai no dia de semana.
+    expect(day(2027, 7, 15).fallbackKey, 'ordinary.week15.5.odd');
   });
 
   test('romcal_brazil_cases', () {

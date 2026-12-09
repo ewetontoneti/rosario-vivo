@@ -1,52 +1,214 @@
 {
  "_nota": "Correções da fonte malbq. Cada uma conferida contra a LiturgicalCalendarAPI (quando ela tem o dia) e o Lecionário. null = chave errada na fonte.",
  "0512": null,
- "advent.week1.2": {"1a": "Is 4,2-6"},
- "easter.week3.1.c": {"evangelho": "Jo 21,1-19"},
- "easter.week6.3": {"salmo": "Sl 137(138),1-2a.2bc-3.7c-8 (R. 7c)"},
- "ordinary.week10.3.even": {"leituras": [
-  {"tipo": "1a", "ref": "1Rs 17,7-16"},
-  {"tipo": "salmo", "ref": "Sl 4,2-3.4-5.7b-8 (R. 7a)"},
-  {"tipo": "evangelho", "ref": "Mt 5,13-16"}]},
- "ordinary.week8.5.even": {"leituras": [
-  {"tipo": "1a", "ref": "1Pd 2,2-5.9-12"},
-  {"tipo": "salmo", "ref": "Sl 99(100),2.3.4.5 (R. 2c)"},
-  {"tipo": "evangelho", "ref": "Mc 10,46-52"}]},
- "ordinary.week9.1.a": {"leituras": [
-  {"tipo": "1a", "ref": "Dt 11,18.26-28.32"},
-  {"tipo": "salmo", "ref": "Sl 30(31),2-3a.3bc-4.17.25 (R. 3b)"},
-  {"tipo": "2a", "ref": "Rm 3,21-25a.28"},
-  {"tipo": "evangelho", "ref": "Mt 7,21-27"}]},
- "ordinary.week13.1.a": {"leituras": [
-  {"tipo": "1a", "ref": "2Rs 4,8-11.14-16a"},
-  {"tipo": "salmo", "ref": "Sl 88(89),2-3.16-17.18-19 (R. 2a)"},
-  {"tipo": "2a", "ref": "Rm 6,3-4.8-11"},
-  {"tipo": "evangelho", "ref": "Mt 10,37-42"}]},
- "ordinary.week20.1.a": {"leituras": [
-  {"tipo": "1a", "ref": "Is 56,1.6-7"},
-  {"tipo": "salmo", "ref": "Sl 66(67),2-3.5.6.8 (R. 4)"},
-  {"tipo": "2a", "ref": "Rm 11,13-15.29-32"},
-  {"tipo": "evangelho", "ref": "Mt 15,21-28"}]},
- "ordinary.week31.1.a": {"leituras": [
-  {"tipo": "1a", "ref": "Ml 1,14b-2,2b.8-10"},
-  {"tipo": "salmo", "ref": "Sl 130(131),1.2.3"},
-  {"tipo": "2a", "ref": "1Ts 2,7b-9.13"},
-  {"tipo": "evangelho", "ref": "Mt 23,1-12"}]},
- "ordinary.week7.1.b": {"leituras": [
-  {"tipo": "1a", "ref": "Is 43,18-19.21-22.24b-25"},
-  {"tipo": "salmo", "ref": "Sl 40(41),2-3.4-5.13-14 (R. 5b)"},
-  {"tipo": "2a", "ref": "2Cor 1,18-22"},
-  {"tipo": "evangelho", "ref": "Mc 2,1-12"}]},
- "ordinary.week8.1.b": {"leituras": [
-  {"tipo": "1a", "ref": "Os 2,16b.17b.21-22"},
-  {"tipo": "salmo", "ref": "Sl 102(103),1-2.3-4.8.10.12-13 (R. 8a)"},
-  {"tipo": "2a", "ref": "2Cor 3,1b-6"},
-  {"tipo": "evangelho", "ref": "Mc 2,18-22"}]},
- "ordinary.week20.1.b": {"leituras": [
-  {"tipo": "1a", "ref": "Pr 9,1-6"},
-  {"tipo": "salmo", "ref": "Sl 33(34),2-3.10-11.12-13.14-15 (R. 9a)"},
-  {"tipo": "2a", "ref": "Ef 5,15-20"},
-  {"tipo": "evangelho", "ref": "Jo 6,51-58"}]},
- "easter.week0.7.b": {"2a": "Rm 6,3-11"},
- "easter.week0.7.c": {"2a": "Rm 6,3-11"}
+ "advent.week1.2": {
+  "1a": "Is 4,2-6"
+ },
+ "easter.week3.1.c": {
+  "evangelho": "Jo 21,1-19"
+ },
+ "easter.week6.3": {
+  "salmo": "Sl 137(138),1-2a.2bc-3.7c-8 (R. 7c)"
+ },
+ "ordinary.week10.3.even": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Rs 17,7-16"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 4,2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 5,13-16"
+   }
+  ]
+ },
+ "ordinary.week8.5.even": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Pd 2,2-5.9-12"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 99(100),2.3.4.5 (R. 2c)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 10,46-52"
+   }
+  ]
+ },
+ "ordinary.week9.1.a": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Dt 11,18.26-28.32"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 30(31),2-3a.3bc-4.17.25 (R. 3b)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 3,21-25a.28"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 7,21-27"
+   }
+  ]
+ },
+ "ordinary.week13.1.a": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2Rs 4,8-11.14-16a"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 88(89),2-3.16-17.18-19 (R. 2a)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 6,3-4.8-11"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 10,37-42"
+   }
+  ]
+ },
+ "ordinary.week20.1.a": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 56,1.6-7"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 66(67),2-3.5.6.8 (R. 4)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 11,13-15.29-32"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 15,21-28"
+   }
+  ]
+ },
+ "ordinary.week31.1.a": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ml 1,14b-2,2b.8-10"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 130(131),1.2.3"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Ts 2,7b-9.13"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 23,1-12"
+   }
+  ]
+ },
+ "ordinary.week7.1.b": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 43,18-19.21-22.24b-25"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 40(41),2-3.4-5.13-14 (R. 5b)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "2Cor 1,18-22"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 2,1-12"
+   }
+  ]
+ },
+ "ordinary.week8.1.b": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Os 2,16b.17b.21-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8.10.12-13 (R. 8a)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "2Cor 3,1b-6"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 2,18-22"
+   }
+  ]
+ },
+ "ordinary.week20.1.b": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 9,1-6"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.10-11.12-13.14-15 (R. 9a)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Ef 5,15-20"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 6,51-58"
+   }
+  ]
+ },
+ "easter.week0.7.b": {
+  "2a": "Rm 6,3-11"
+ },
+ "easter.week0.7.c": {
+  "2a": "Rm 6,3-11"
+ },
+ "0806": null,
+ "0806.1": null,
+ "0202": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ml 3,1-4"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 23(24),7.8.9.10 (R. 10b)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Hb 2,14-18"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 2,22-40",
+    "refBreve": "Lc 2,22-32"
+   }
+  ]
+ }
 }

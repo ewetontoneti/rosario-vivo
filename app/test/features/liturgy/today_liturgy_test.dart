@@ -16,6 +16,7 @@ Future<FakeLinkPort> pumpToday(
   required DateTime now,
   FixedClock? clock,
   bool emptyReadings = false,
+  bool brokenCalendar = false,
 }) async {
   final link = FakeLinkPort();
   await pumpApp(
@@ -23,6 +24,8 @@ Future<FakeLinkPort> pumpToday(
     clock: clock ?? FixedClock(now),
     extra: [
       linkPortProvider.overrideWithValue(link),
+      if (brokenCalendar)
+        santoralProvider.overrideWith((ref) async => throw 'arquivo ruim'),
       if (emptyReadings)
         readingsTableProvider.overrideWith((ref) async => const {}),
     ],
@@ -110,5 +113,20 @@ void main() {
     await t.scrollUntilVisible(c, 200);
     expect(c, findsOneWidget);
     expect(find.textContaining('LiturgicalCalendarAPI'), findsOneWidget);
+  });
+
+  testWidgets('M3: Finados não aparece como Solenidade', (t) async {
+    await pumpToday(t, now: DateTime(2027, 11, 2, 9));
+    expect(find.text('Comemoração de Todos os Fiéis Defuntos'), findsOneWidget);
+    expect(find.text('Solenidade'), findsNothing);
+  });
+
+  testWidgets('M4: calendário com defeito ainda mostra o botão da CNBB', (
+    t,
+  ) async {
+    await pumpToday(t, now: DateTime(2027, 10, 12, 9), brokenCalendar: true);
+    final b = find.text('Ler no site da CNBB');
+    await t.scrollUntilVisible(b, 100);
+    expect(b, findsOneWidget);
   });
 }

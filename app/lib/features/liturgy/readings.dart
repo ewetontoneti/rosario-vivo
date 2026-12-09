@@ -44,16 +44,25 @@ Map<String, List<Reading>> parseReadings(String source) {
   };
 }
 
-/// Leituras do dia: a chave exata, depois sem o ciclo (".a/.b/.c");
-/// null se não houver (a tela mostra só o botão da CNBB).
+/// Leituras do dia, nesta ordem:
+/// - no domingo, a forma de domingo da festa ("0914.1", com a 2ª leitura);
+/// - a chave exata; a chave sem o ciclo (".a/.b/.c");
+/// - as leituras do dia de semana (memória sem leituras próprias).
+/// null se nada houver (a tela mostra só o botão da CNBB).
 List<Reading>? readingsFor(
   LiturgicalDay day,
   Map<String, List<Reading>> table,
 ) {
   final key = day.readingsKey;
-  final exact = table[key];
-  if (exact != null && exact.isNotEmpty) return exact;
-  final noCycle = key.replaceFirst(RegExp(r'\.[abc]$'), '');
-  final r = table[noCycle];
-  return (r == null || r.isEmpty) ? null : r;
+  final tries = [
+    if (day.time.weekday == 1) '$key.1',
+    key,
+    key.replaceFirst(RegExp(r'\.[abc]$'), ''),
+    ?day.fallbackKey,
+  ];
+  for (final k in tries) {
+    final r = table[k];
+    if (r != null && r.isNotEmpty) return r;
+  }
+  return null;
 }

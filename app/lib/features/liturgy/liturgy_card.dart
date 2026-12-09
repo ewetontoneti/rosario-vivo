@@ -14,6 +14,12 @@ Color litColor(LitColor c) => switch (c) {
   LitColor.white => const Color(0xFFE6D8A8),
 };
 
+/// Grau escrito no cartão. Finados é "Comemoração": sem rótulo de grau.
+String? rankLabelFor(AppLocalizations l, Celebration c) =>
+    c.id == 'commemoration_of_all_the_faithful_departed'
+    ? null
+    : rankLabel(l, c.rank);
+
 String? rankLabel(AppLocalizations l, Rank r) => switch (r) {
   Rank.solemnity => l.rankSolemnity,
   Rank.feast => l.rankFeast,
@@ -58,10 +64,38 @@ class LiturgyCard extends ConsumerWidget {
     final l = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final day = ref.watch(liturgicalDayProvider(dayKey));
-    if (day == null) return const SizedBox.shrink();
+    final cnbb = OutlinedButton.icon(
+      icon: const Icon(Icons.open_in_new),
+      label: Text(l.readOnCnbb),
+      onPressed: () async {
+        final ok = await ref.read(linkPortProvider).open(Uri.parse(cnbbUrl));
+        if (!ok && context.mounted) {
+          ScaffoldMessenger.of(
+            context,
+          ).showSnackBar(SnackBar(content: Text(l.linkFailed)));
+        }
+      },
+    );
+    if (day == null) {
+      // Calendário ainda carregando: nada. Com defeito: só o botão da CNBB.
+      if (!ref.watch(santoralProvider).hasError) return const SizedBox.shrink();
+      return Card(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(l.liturgyToday, style: text.titleLarge),
+              const SizedBox(height: 8),
+              cnbb,
+            ],
+          ),
+        ),
+      );
+    }
     final table = ref.watch(readingsTableProvider).value;
     final readings = table == null ? null : readingsFor(day, table);
-    final rank = rankLabel(l, day.main.rank);
+    final rank = rankLabelFor(l, day.main);
     return Card(
       clipBehavior: Clip.antiAlias,
       child: IntrinsicHeight(
@@ -100,20 +134,7 @@ class LiturgyCard extends ConsumerWidget {
                       for (final r in readings) _ReadingLine(reading: r),
                     ],
                     const SizedBox(height: 8),
-                    OutlinedButton.icon(
-                      icon: const Icon(Icons.open_in_new),
-                      label: Text(l.readOnCnbb),
-                      onPressed: () async {
-                        final ok = await ref
-                            .read(linkPortProvider)
-                            .open(Uri.parse(cnbbUrl));
-                        if (!ok && context.mounted) {
-                          ScaffoldMessenger.of(
-                            context,
-                          ).showSnackBar(SnackBar(content: Text(l.linkFailed)));
-                        }
-                      },
-                    ),
+                    cnbb,
                   ],
                 ),
               ),
