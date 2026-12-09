@@ -11,6 +11,7 @@ import '../audio/rosary_audio.dart';
 import 'beads_view.dart';
 import 'church_mode.dart';
 import 'rosary_content.dart';
+import 'rosary_mode.dart';
 import 'rosary_session.dart';
 import 'step_label.dart';
 
@@ -30,12 +31,27 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   @override
   void initState() {
     super.initState();
-    _awake = ref.read(screenAwakeProvider)..keepOn(true);
+    _awake = ref.read(screenAwakeProvider);
     _dimmer = ref.read(dimmerProvider);
-    _setDim(ref.read(churchModeProvider));
+    _applyMode();
+    // Carro e dormir já começam rezando em voz.
+    if (ref.read(rosaryModeProvider) != RosaryMode.normal) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && !ref.read(churchModeProvider)) {
+          ref.read(rosaryAudioProvider.notifier).play();
+        }
+      });
+    }
   }
 
-  /// Modo igreja baixa o brilho; desligar (ou sair da tela) restaura.
+  /// Igreja e dormir baixam o brilho; dormir deixa a tela apagar.
+  void _applyMode() {
+    final mode = ref.read(rosaryModeProvider);
+    _awake.keepOn(mode != RosaryMode.dormir);
+    _setDim(ref.read(churchModeProvider) || mode == RosaryMode.dormir);
+  }
+
+  /// Baixa o brilho; desligar (ou sair da tela) restaura.
   void _setDim(bool on) {
     if (on == _dimmed) return;
     _dimmed = on;
@@ -58,16 +74,23 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
       }
     });
     ref.listen(churchModeProvider, (_, on) {
-      _setDim(on);
+      _applyMode();
       // Modo igreja é sem som.
       if (on) ref.read(rosaryAudioProvider.notifier).stop();
     });
+    ref.listen(rosaryModeProvider, (_, m) {
+      _applyMode();
+      if (m != RosaryMode.normal) ref.read(rosaryAudioProvider.notifier).play();
+    });
+    final mode = ref.watch(rosaryModeProvider);
     final playback = ref.watch(rosaryAudioProvider);
     final showAudio =
         ref.watch(audioPortProvider).available &&
         ref.watch(audioPrefsProvider).enabled &&
         !ref.watch(churchModeProvider);
-    final church = ref.watch(churchModeProvider);
+    // Cores escuras no modo igreja e no modo dormir.
+    final churchOn = ref.watch(churchModeProvider);
+    final church = churchOn || mode == RosaryMode.dormir;
     final session = ref.watch(rosarySessionProvider);
     final content = ref.watch(rosaryContentProvider).value;
     final step = session?.current;
@@ -122,6 +145,24 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
           onPressed: () => context.go('/terco'),
         ),
         title: Text(label, maxLines: 2, overflow: TextOverflow.ellipsis),
+        actions: [
+          if (showAudio)
+            PopupMenuButton<RosaryMode>(
+              key: const Key('mode-menu'),
+              tooltip: l.modeMenu,
+              icon: const Icon(Icons.more_vert),
+              initialValue: mode,
+              onSelected: ref.read(rosaryModeProvider.notifier).set,
+              itemBuilder: (_) => [
+                for (final (m, label) in [
+                  (RosaryMode.normal, l.modeNormal),
+                  (RosaryMode.carro, l.modeCar),
+                  (RosaryMode.dormir, l.modeSleep),
+                ])
+                  PopupMenuItem(value: m, child: Text(label)),
+              ],
+            ),
+        ],
       ),
       body: SafeArea(
         child: Column(
@@ -138,7 +179,20 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
                   child: SingleChildScrollView(
                     key: const Key('prayer-scroll'),
                     padding: const EdgeInsets.all(24),
-                    child: SizedBox(width: double.infinity, child: body),
+                    child: SizedBox(
+                      width: double.infinity,
+                      child: mode == RosaryMode.carro
+                          ? MediaQuery(
+                              data: MediaQuery.of(context).copyWith(
+                                textScaler: TextScaler.linear(
+                                  MediaQuery.textScalerOf(context).scale(1) *
+                                      1.4,
+                                ),
+                              ),
+                              child: body,
+                            )
+                          : body,
+                    ),
                   ),
                 ),
               ),
@@ -187,7 +241,7 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
                         : null,
                     onPressed: ref.read(churchModeProvider.notifier).toggle,
                     icon: Icon(
-                      church ? Icons.dark_mode : Icons.dark_mode_outlined,
+                      churchOn ? Icons.dark_mode : Icons.dark_mode_outlined,
                     ),
                     label: Text(l.churchMode),
                   ),

@@ -441,6 +441,30 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.'**
   String get creditsVoices;
+
+  /// No description provided for @modeMenu.
+  ///
+  /// In pt, this message translates to:
+  /// **'Modos do terço'**
+  String get modeMenu;
+
+  /// No description provided for @modeNormal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Modo normal'**
+  String get modeNormal;
+
+  /// No description provided for @modeCar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Modo carro'**
+  String get modeCar;
+
+  /// No description provided for @modeSleep.
+  ///
+  /// In pt, this message translates to:
+  /// **'Modo dormir'**
+  String get modeSleep;
 }
 
 class _AppLocalizationsDelegate

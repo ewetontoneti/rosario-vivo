@@ -197,4 +197,16 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get creditsVoices =>
       'Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.';
+
+  @override
+  String get modeMenu => 'Modos do terço';
+
+  @override
+  String get modeNormal => 'Modo normal';
+
+  @override
+  String get modeCar => 'Modo carro';
+
+  @override
+  String get modeSleep => 'Modo dormir';
 }

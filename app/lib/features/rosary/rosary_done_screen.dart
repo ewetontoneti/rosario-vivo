@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../core/brightness_port.dart';
 import '../../l10n/app_localizations.dart';
 import 'church_mode.dart';
+import 'rosary_mode.dart';
 import 'rosary_session.dart';
 
 class RosaryDoneScreen extends ConsumerStatefulWidget {
@@ -22,12 +23,16 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
   void initState() {
     super.initState();
     _dimmer = ref.read(dimmerProvider);
-    // No modo igreja o brilho continua baixo até sair desta tela.
-    if (ref.read(churchModeProvider)) {
+    // No modo igreja e no dormir o brilho continua baixo até sair daqui.
+    if (_dark) {
       _dimmer.hold();
       _held = true;
     }
   }
+
+  bool get _dark =>
+      ref.read(churchModeProvider) ||
+      ref.read(rosaryModeProvider) == RosaryMode.dormir;
 
   @override
   void dispose() {
@@ -38,7 +43,9 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
-    final church = ref.watch(churchModeProvider);
+    final church =
+        ref.watch(churchModeProvider) ||
+        ref.watch(rosaryModeProvider) == RosaryMode.dormir;
     final base = Theme.of(context).textTheme;
     final text = church
         ? base.apply(
