@@ -171,6 +171,48 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sépia'**
   String get themeSepia;
+
+  /// No description provided for @rosaryOptionsTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ajustes do terço'**
+  String get rosaryOptionsTitle;
+
+  /// No description provided for @optOferecimento.
+  ///
+  /// In pt, this message translates to:
+  /// **'Oferecimento'**
+  String get optOferecimento;
+
+  /// No description provided for @optAbertura.
+  ///
+  /// In pt, this message translates to:
+  /// **'Creio e orações iniciais'**
+  String get optAbertura;
+
+  /// No description provided for @optOMeuJesus.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ó meu Jesus (depois do Glória)'**
+  String get optOMeuJesus;
+
+  /// No description provided for @optAgradecimento.
+  ///
+  /// In pt, this message translates to:
+  /// **'Agradecimento'**
+  String get optAgradecimento;
+
+  /// No description provided for @optSalveRainha.
+  ///
+  /// In pt, this message translates to:
+  /// **'Salve-Rainha'**
+  String get optSalveRainha;
+
+  /// No description provided for @optAppliesNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vale a partir do próximo terço'**
+  String get optAppliesNext;
 }
 
 class _AppLocalizationsDelegate

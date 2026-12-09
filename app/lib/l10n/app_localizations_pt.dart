@@ -46,4 +46,25 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get themeSepia => 'Sépia';
+
+  @override
+  String get rosaryOptionsTitle => 'Ajustes do terço';
+
+  @override
+  String get optOferecimento => 'Oferecimento';
+
+  @override
+  String get optAbertura => 'Creio e orações iniciais';
+
+  @override
+  String get optOMeuJesus => 'Ó meu Jesus (depois do Glória)';
+
+  @override
+  String get optAgradecimento => 'Agradecimento';
+
+  @override
+  String get optSalveRainha => 'Salve-Rainha';
+
+  @override
+  String get optAppliesNext => 'Vale a partir do próximo terço';
 }

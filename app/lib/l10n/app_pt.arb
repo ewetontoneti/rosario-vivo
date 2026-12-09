@@ -12,5 +12,12 @@
   "themeTitle": "Tema",
   "themeLight": "Claro",
   "themeDark": "Escuro",
-  "themeSepia": "Sépia"
+  "themeSepia": "Sépia",
+  "rosaryOptionsTitle": "Ajustes do terço",
+  "optOferecimento": "Oferecimento",
+  "optAbertura": "Creio e orações iniciais",
+  "optOMeuJesus": "Ó meu Jesus (depois do Glória)",
+  "optAgradecimento": "Agradecimento",
+  "optSalveRainha": "Salve-Rainha",
+  "optAppliesNext": "Vale a partir do próximo terço"
 }

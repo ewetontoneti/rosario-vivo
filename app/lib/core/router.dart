@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import '../features/me/me_screen.dart';
 import '../features/prayers/prayers_screen.dart';
 import '../features/rosary/rosary_home_screen.dart';
+import '../features/rosary/rosary_options_screen.dart';
 import '../features/shell/home_shell.dart';
 import '../features/today/today_screen.dart';
 
@@ -24,6 +25,12 @@ final routerProvider = Provider<GoRouter>((ref) {
               GoRoute(
                 path: '/terco',
                 builder: (_, _) => const RosaryHomeScreen(),
+                routes: [
+                  GoRoute(
+                    path: 'ajustes',
+                    builder: (_, _) => const RosaryOptionsScreen(),
+                  ),
+                ],
               ),
             ],
           ),

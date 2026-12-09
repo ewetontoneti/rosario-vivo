@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
 import 'display_settings.dart';
@@ -65,6 +66,13 @@ class MeScreen extends ConsumerWidget {
                   RadioListTile<AppThemeChoice>(value: c, title: Text(label)),
               ],
             ),
+          ),
+          const Divider(height: 32),
+          ListTile(
+            leading: const Icon(Icons.tune),
+            title: Text(l.rosaryOptionsTitle),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.go('/terco/ajustes'),
           ),
         ],
       ),
