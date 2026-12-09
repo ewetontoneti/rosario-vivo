@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/audio_port.dart';
 import '../../l10n/app_localizations.dart';
+import '../rosary/church_mode.dart';
 import '../rosary/rosary_content.dart';
 import '../rosary/rosary_script.dart';
 import '../rosary/rosary_session.dart';
@@ -14,16 +15,16 @@ import 'clips.dart';
 
 enum AudioPlayback { idle, playing, paused }
 
-/// Pausas entre uma oração e a próxima (divididas pela velocidade).
+/// Pausa extra entre orações, além da que já vem no fim de cada arquivo
+/// (0,6 s; 2 s depois do anúncio). Padrão zero: a pausa fica no áudio, para
+/// o iPhone não suspender o app no silêncio entre um trecho e outro.
 class AudioGaps {
   const AudioGaps({
-    this.afterPrayer = const Duration(milliseconds: 600),
-    this.afterAnnounce = const Duration(seconds: 2),
+    this.afterPrayer = Duration.zero,
+    this.afterAnnounce = Duration.zero,
   });
 
   final Duration afterPrayer;
-
-  /// Depois do anúncio do mistério: tempo de meditar.
   final Duration afterAnnounce;
 }
 
@@ -48,6 +49,10 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
         _restart();
       }
     });
+    // Desligar "Rezar com voz" nos ajustes para o que estiver tocando.
+    ref.listen(audioPrefsProvider.select((p) => p.enabled), (_, on) {
+      if (!on) stop();
+    });
     return AudioPlayback.idle;
   }
 
@@ -57,6 +62,8 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
     if (state == AudioPlayback.playing) return;
     final s = ref.read(rosarySessionProvider);
     if (!_port.available || !ref.read(audioPrefsProvider).enabled) return;
+    // Modo igreja é sem som, venha o pedido da tela, do fone ou do carro.
+    if (ref.read(churchModeProvider)) return;
     if (s == null || s.finished) return;
     state = AudioPlayback.playing;
     unawaited(_run());

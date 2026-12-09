@@ -5,6 +5,7 @@ import 'core/current_day.dart';
 import 'core/router.dart';
 import 'core/theme/rv_theme.dart';
 import 'features/me/display_settings.dart';
+import 'features/rosary/rosary_session.dart';
 import 'l10n/app_localizations.dart';
 
 class RosarioVivoApp extends ConsumerStatefulWidget {
@@ -35,6 +36,13 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
   @override
   Widget build(BuildContext context) {
     final display = ref.watch(displaySettingsProvider);
+    // Fim do terço (por toque ou pela voz, com a tela de oração aberta ou
+    // não): mostra a tela de concluído.
+    ref.listen(rosarySessionProvider, (prev, next) {
+      if (next != null && next.finished && prev?.finished != true) {
+        ref.read(routerProvider).go('/terco/concluido');
+      }
+    });
     return MaterialApp.router(
       onGenerateTitle: (c) => AppLocalizations.of(c).appTitle,
       debugShowCheckedModeBanner: false,

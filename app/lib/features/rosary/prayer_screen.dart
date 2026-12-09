@@ -35,7 +35,7 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
     _dimmer = ref.read(dimmerProvider);
     _applyMode();
     // Carro e dormir já começam rezando em voz.
-    if (ref.read(rosaryModeProvider) != RosaryMode.normal) {
+    if (_mode() != RosaryMode.normal) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted && !ref.read(churchModeProvider)) {
           ref.read(rosaryAudioProvider.notifier).play();
@@ -45,8 +45,15 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   }
 
   /// Igreja e dormir baixam o brilho; dormir deixa a tela apagar.
+  /// Carro e dormir só valem quando há voz; sem voz, a tela é a normal.
+  RosaryMode _mode() =>
+      ref.read(audioPortProvider).available &&
+          ref.read(audioPrefsProvider).enabled
+      ? ref.read(rosaryModeProvider)
+      : RosaryMode.normal;
+
   void _applyMode() {
-    final mode = ref.read(rosaryModeProvider);
+    final mode = _mode();
     _awake.keepOn(mode != RosaryMode.dormir);
     _setDim(ref.read(churchModeProvider) || mode == RosaryMode.dormir);
   }
@@ -68,11 +75,6 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
-    ref.listen(rosarySessionProvider, (prev, next) {
-      if (next != null && next.finished && prev?.finished != true) {
-        context.go('/terco/concluido');
-      }
-    });
     ref.listen(churchModeProvider, (_, on) {
       _applyMode();
       // Modo igreja é sem som.
@@ -82,7 +84,13 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
       _applyMode();
       if (m != RosaryMode.normal) ref.read(rosaryAudioProvider.notifier).play();
     });
-    final mode = ref.watch(rosaryModeProvider);
+    ref.listen(audioPrefsProvider.select((p) => p.enabled), (_, _) {
+      _applyMode();
+    });
+    final voiceOk =
+        ref.watch(audioPortProvider).available &&
+        ref.watch(audioPrefsProvider).enabled;
+    final mode = voiceOk ? ref.watch(rosaryModeProvider) : RosaryMode.normal;
     final playback = ref.watch(rosaryAudioProvider);
     final showAudio =
         ref.watch(audioPortProvider).available &&

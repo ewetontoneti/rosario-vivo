@@ -9,7 +9,8 @@ Uso (fora do app; precisa de Python 3 e de um ffmpeg):
 - Bruto (como veio da ElevenLabs) em tool/audio/bruto/<voz>/ (fora do git),
   para não gastar crédito de novo; --refazer gera outra vez.
 - Final em app/assets/audio/<voz>/<id>.mp3: mono, 64 kbps, volume igualado
-  (-16 LUFS), sem silêncio no começo e no fim.
+  (-16 LUFS), sem silêncio no começo; no fim, a pausa até a próxima oração
+  (0,6 s; 2 s depois do anúncio do mistério, para meditar).
 """
 import json
 import subprocess
@@ -68,10 +69,14 @@ def gerar(chave: str, voz_id: str, texto: str) -> bytes:
     return urllib.request.urlopen(req, timeout=120).read()
 
 
-def finalizar(ffmpeg: str, bruto: Path, final: Path) -> None:
+def finalizar(ffmpeg: str, bruto: Path, final: Path, pausa: float) -> None:
+    """[pausa] segundos de silêncio no fim: a pausa entre orações faz parte
+    do áudio, então o sistema não suspende o app entre um trecho e outro
+    (iPhone com a tela apagada) e a pausa acompanha a velocidade."""
     corta = ("silenceremove=start_periods=1:start_threshold=-45dB:"
              "start_silence=0.05")
-    filtro = f"{corta},areverse,{corta},areverse,loudnorm=I=-16:TP=-1.5:LRA=11"
+    filtro = (f"{corta},areverse,{corta},areverse,"
+              f"loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur={pausa}")
     subprocess.run(
         [ffmpeg, "-v", "error", "-y", "-i", str(bruto), "-af", filtro,
          "-ac", "1", "-ar", "44100", "-b:a", "64k", str(final)],
@@ -103,7 +108,8 @@ def main() -> None:
                 except urllib.error.HTTPError as e:
                     sys.exit(f"{voz}/{fid}: erro {e.code} {e.read()[:300]!r}")
                 print(f"gerado  {voz}/{fid} ({len(texto)} letras)")
-            finalizar(ffmpeg, bruto, SAIDA / voz / f"{fid}.mp3")
+            pausa = 2.0 if fid.startswith("misterio_") else 0.6
+            finalizar(ffmpeg, bruto, SAIDA / voz / f"{fid}.mp3", pausa)
     print("pronto:", SAIDA)
 
 

@@ -15,13 +15,28 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
   /// Pode lançar erro: quem chama cai para [NoAudioPort].
   static Future<RosaryAudioPort> create() async {
     final session = await AudioSession.instance;
-    await session.configure(const AudioSessionConfiguration.speech());
+    // Como .speech(), mas o Android abaixa o volume (em vez de pausar) para
+    // avisos curtos, como o GPS ou uma notificação.
+    await session.configure(
+      const AudioSessionConfiguration(
+        avAudioSessionCategory: AVAudioSessionCategory.playback,
+        avAudioSessionMode: AVAudioSessionMode.spokenAudio,
+        androidAudioAttributes: AndroidAudioAttributes(
+          contentType: AndroidAudioContentType.speech,
+          usage: AndroidAudioUsage.media,
+        ),
+        androidAudioFocusGainType: AndroidAudioFocusGainType.gain,
+        androidWillPauseWhenDucked: false,
+      ),
+    );
     final port = await AudioService.init(
       builder: RealAudioPort._,
       config: const AudioServiceConfig(
         androidNotificationChannelId: 'app.rosariovivo.audio',
         androidNotificationChannelName: 'Terço em áudio',
-        androidStopForegroundOnPause: true,
+        // Continua em primeiro plano na pausa (ligação): voltar a tocar com
+        // a tela apagada não é bloqueado pelo Android 12+.
+        androidStopForegroundOnPause: false,
       ),
     );
     port._listen(session);
@@ -38,9 +53,17 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
   bool _active = false;
 
   void _listen(AudioSession session) {
-    _player.processingStateStream.listen((s) {
-      if (s == ProcessingState.completed) _finish(true);
-    });
+    _player.processingStateStream.listen(
+      (s) {
+        if (s == ProcessingState.completed) _finish(true);
+      },
+      // Erro do player: o trecho termina como "não tocou" e o terço pausa.
+      onError: (Object _) => _finish(false),
+    );
+    _player.playbackEventStream.listen(
+      (_) {},
+      onError: (Object _) => _finish(false),
+    );
     session.interruptionEventStream.listen((e) {
       if (e.type == AudioInterruptionType.duck) {
         _player.setVolume(e.begin ? 0.3 : 1.0);
@@ -77,7 +100,17 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
     try {
       await _player.setAsset(asset);
       await _player.setSpeed(speed);
-      unawaited(_player.play());
+      // play() volta logo sem tocar quando o sistema nega o áudio (ex.: no
+      // meio de uma ligação); aí o trecho termina como "não tocou".
+      unawaited(
+        _player.play().then((_) {
+          if (identical(_current, c) &&
+              !_player.playing &&
+              _player.processingState != ProcessingState.completed) {
+            _finish(false);
+          }
+        }),
+      );
     } catch (_) {
       if (identical(_current, c)) _finish(false);
     }
