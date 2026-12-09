@@ -69,6 +69,8 @@ flutter:
 
   assets:
     - assets/conteudo/
+    - assets/audio/leo/
+    - assets/audio/elena/
     - assets/fonts/OFL-Atkinson.txt
     - assets/fonts/OFL-Bricolage.txt
 
