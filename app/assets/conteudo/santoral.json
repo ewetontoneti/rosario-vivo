@@ -1,0 +1,1834 @@
+[
+ {
+  "id": "basil_the_great_and_gregory_nazianzen_bishops",
+  "nome": "São Basílio Magno e São Gregório Nazianzeno, bispos e doutores da Igreja",
+  "mes": 1,
+  "dia": 2,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "most_holy_name_of_jesus",
+  "nome": "Santíssimo Nome de Jesus",
+  "mes": 1,
+  "dia": 3,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "raymond_of_penyafort_priest",
+  "nome": "São Raimundo de Penyafort, presbítero",
+  "mes": 1,
+  "dia": 7,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "hilary_of_poitiers_bishop",
+  "nome": "Santo Hilário, bispo e doutor da Igreja",
+  "mes": 1,
+  "dia": 13,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "anthony_of_egypt_abbot",
+  "nome": "Santo Antão, abade",
+  "mes": 1,
+  "dia": 17,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "fabian_i_pope",
+  "nome": "São Fabiano, pap e mártir",
+  "mes": 1,
+  "dia": 20,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "sebastian_of_milan_martyr",
+  "nome": "São Sebastião, mártir",
+  "mes": 1,
+  "dia": 20,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "agnes_of_rome_virgin",
+  "nome": "Santa Inês de Roma, virgem e mártir",
+  "mes": 1,
+  "dia": 21,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "vincent_of_saragossa_deacon",
+  "nome": "São Vicente de Saragoça, diácono",
+  "mes": 1,
+  "dia": 22,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "francis_de_sales_bishop",
+  "nome": "São Francisco de Sales, bispo e doutor da Igreja",
+  "mes": 1,
+  "dia": 24,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "conversion_of_saint_paul_the_apostle",
+  "nome": "Conversão de São Paulo, Apóstolo",
+  "mes": 1,
+  "dia": 25,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "timothy_of_ephesus_and_titus_of_crete_bishops",
+  "nome": "Santos Timóteo e Tito, bispos",
+  "mes": 1,
+  "dia": 26,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "angela_merici_virgin",
+  "nome": "Santa Angela Merici, virgem",
+  "mes": 1,
+  "dia": 27,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "thomas_aquinas_priest",
+  "nome": "São Tomás de Aquino, presbítero e doutor da Igreja",
+  "mes": 1,
+  "dia": 28,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "john_bosco_priest",
+  "nome": "São João Bosco, presbítero",
+  "mes": 1,
+  "dia": 31,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "presentation_of_the_lord",
+  "nome": "Apresentação do Senhor",
+  "mes": 2,
+  "dia": 2,
+  "grau": "festa_senhor",
+  "cor": "white"
+ },
+ {
+  "id": "ansgar_of_hamburg_bishop",
+  "nome": "Santo Oscar de Hamburgo, bispo",
+  "mes": 2,
+  "dia": 3,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "blaise_of_sebaste_bishop",
+  "nome": "São Brás, bispo e mártir",
+  "mes": 2,
+  "dia": 3,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "agatha_of_sicily_virgin",
+  "nome": "Santa Águeda da Sicília, virgem e mártir",
+  "mes": 2,
+  "dia": 5,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "paul_miki_and_companions_martyrs",
+  "nome": "Santos Paulo Miki e Companheiros, mártires",
+  "mes": 2,
+  "dia": 6,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "jerome_emiliani",
+  "nome": "São Jerônimo Emiliani",
+  "mes": 2,
+  "dia": 8,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "josephine_bakhita_virgin",
+  "nome": "Santa Josefina Bakhita, virgem",
+  "mes": 2,
+  "dia": 8,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "scholastica_of_nursia_virgin",
+  "nome": "Santa Escolástica, virgem",
+  "mes": 2,
+  "dia": 10,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "our_lady_of_lourdes",
+  "nome": "Nossa Senhora de Lourdes",
+  "mes": 2,
+  "dia": 11,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+  "nome": "São Cirilo o Filósofo, monge, e São Metódio, bispo",
+  "mes": 2,
+  "dia": 14,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "seven_holy_founders_of_the_servite_order",
+  "nome": "Santos Sete Fundadores da Ordem dos Servitas",
+  "mes": 2,
+  "dia": 17,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "peter_damian_bishop",
+  "nome": "São Pedro Damião, bispo e doutor da Igreja",
+  "mes": 2,
+  "dia": 21,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "chair_of_saint_peter_the_apostle",
+  "nome": "Cátedra de São Pedro, Apóstolo",
+  "mes": 2,
+  "dia": 22,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "polycarp_of_smyrna_bishop",
+  "nome": "São Policarpo, bispo e mártir",
+  "mes": 2,
+  "dia": 23,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "gregory_of_narek_abbot",
+  "nome": "São Gregório de Narek, abade e doutor da Igreja",
+  "mes": 2,
+  "dia": 27,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "casimir_of_poland",
+  "nome": "São Casimiro",
+  "mes": 3,
+  "dia": 4,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "perpetua_of_carthage_and_felicity_of_carthage_martyrs",
+  "nome": "Santas Perpétua e Felicidade, mártires",
+  "mes": 3,
+  "dia": 7,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "john_of_god_duarte_cidade_religious",
+  "nome": "São João de Deus, religioso",
+  "mes": 3,
+  "dia": 8,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "frances_of_rome_religious",
+  "nome": "Santa Francisca Romana, religiosa",
+  "mes": 3,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "patrick_of_ireland_bishop",
+  "nome": "São Patrício, bispo",
+  "mes": 3,
+  "dia": 17,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "cyril_of_jerusalem_bishop",
+  "nome": "São Cirilo de Jerusalém, bispo e doutor da Igreja",
+  "mes": 3,
+  "dia": 18,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "joseph_spouse_of_mary",
+  "nome": "São José, esposo de Maria",
+  "mes": 3,
+  "dia": 19,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "turibius_of_mogrovejo_bishop",
+  "nome": "São Turíbio de Mongrovejo, bispo",
+  "mes": 3,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "annunciation_of_the_lord",
+  "nome": "Anunciação do Senhor",
+  "mes": 3,
+  "dia": 25,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "francis_of_paola_hermit",
+  "nome": "São Francisco de Paula, eremita",
+  "mes": 4,
+  "dia": 2,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "isidore_of_seville_bishop",
+  "nome": "Santo Isidoro de Sevilha, bispo e doutor da Igreja",
+  "mes": 4,
+  "dia": 4,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "vincent_ferrer_priest",
+  "nome": "São Vicente Ferrer, presbítero",
+  "mes": 4,
+  "dia": 5,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_baptist_de_la_salle_priest",
+  "nome": "São João Batista de La Salle, presbítero",
+  "mes": 4,
+  "dia": 7,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "stanislaus_of_szczepanow_bishop",
+  "nome": "Santo Estanislau, bispo e mártir",
+  "mes": 4,
+  "dia": 11,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "martin_i_pope",
+  "nome": "São Martinho I, papa e mártir",
+  "mes": 4,
+  "dia": 13,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "anselm_of_canterbury_bishop",
+  "nome": "Santo Anselmo de Cantuária, bispo e doutor da Igreja",
+  "mes": 4,
+  "dia": 21,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "adalbert_of_prague_bishop",
+  "nome": "Santo Adalberto de Praga, bispo e mártir",
+  "mes": 4,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "george_of_lydda_martyr",
+  "nome": "São Jorge, mártir",
+  "mes": 4,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "fidelis_of_sigmaringen_priest",
+  "nome": "São Fiel de Sigmaringa, presbítero e mártir",
+  "mes": 4,
+  "dia": 24,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "mark_evangelist",
+  "nome": "São Marcos, evangelista",
+  "mes": 4,
+  "dia": 25,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "louis_grignion_de_montfort_priest",
+  "nome": "São Luís Maria Grignion de Montfort, presbítero",
+  "mes": 4,
+  "dia": 28,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "peter_chanel_priest",
+  "nome": "São Pedro Chanel, presbítero e mártir",
+  "mes": 4,
+  "dia": 28,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "catherine_of_siena_virgin",
+  "nome": "Santa Catarina de Siena, virgem e doutor da Igreja",
+  "mes": 4,
+  "dia": 29,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "pius_v_pope",
+  "nome": "São Pio V, papa",
+  "mes": 4,
+  "dia": 30,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "joseph_the_worker",
+  "nome": "São José Operário",
+  "mes": 5,
+  "dia": 1,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "athanasius_of_alexandria_bishop",
+  "nome": "Santo Atanásio, bispo e doutor da Igreja",
+  "mes": 5,
+  "dia": 2,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "philip_and_james_apostles",
+  "nome": "São Filipe e Tiago, apóstolos",
+  "mes": 5,
+  "dia": 3,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "john_of_avila_priest",
+  "nome": "São João De Ávila, presbítero e doutor da Igreja",
+  "mes": 5,
+  "dia": 10,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "nereus_of_terracina_and_achilleus_of_terracina_martyrs",
+  "nome": "Santos Nereu e Aquileu, mártires",
+  "mes": 5,
+  "dia": 12,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "pancras_of_rome_martyr",
+  "nome": "São Pancrácio, mártir",
+  "mes": 5,
+  "dia": 12,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "our_lady_of_fatima",
+  "nome": "Nossa Senhora de Fatima",
+  "mes": 5,
+  "dia": 13,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "matthias_apostle",
+  "nome": "São Matias, apóstolo",
+  "mes": 5,
+  "dia": 14,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "john_i_pope",
+  "nome": "São João I, papa e mártir",
+  "mes": 5,
+  "dia": 18,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "bernardine_of_siena_priest",
+  "nome": "São Bernardino de Sena, presbítero",
+  "mes": 5,
+  "dia": 20,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "christopher_magallanes_priest_and_companions_martyrs",
+  "nome": "Santos Cristóvão de Magalhães, presbítero, e Companheiros, mártires",
+  "mes": 5,
+  "dia": 21,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "rita_of_cascia_religious",
+  "nome": "Santa Rita de Cássia, religiosa",
+  "mes": 5,
+  "dia": 22,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "bede_the_venerable_priest",
+  "nome": "São Beda Venerável, presbítero e doutor da Igreja",
+  "mes": 5,
+  "dia": 25,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "gregory_vii_pope",
+  "nome": "São Gregório VII, papa",
+  "mes": 5,
+  "dia": 25,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "mary_magdalene_de_pazzi_virgin",
+  "nome": "Santa Maria Madalena de Pazzi, virgem",
+  "mes": 5,
+  "dia": 25,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "philip_neri_priest",
+  "nome": "São Filipe Néri, presbítero",
+  "mes": 5,
+  "dia": 26,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "augustine_of_canterbury_bishop",
+  "nome": "Santo Agostinho de Cantuária, bispo",
+  "mes": 5,
+  "dia": 27,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "paul_vi_pope",
+  "nome": "São Paulo VI, papa",
+  "mes": 5,
+  "dia": 29,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "visitation_of_mary",
+  "nome": "Visitação de Nossa Senhora",
+  "mes": 5,
+  "dia": 31,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "justin_martyr",
+  "nome": "São Justino, mártir",
+  "mes": 6,
+  "dia": 1,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "marcellinus_of_rome_and_peter_the_exorcist_martyrs",
+  "nome": "Santos Marcelino e Pedro, mártires",
+  "mes": 6,
+  "dia": 2,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "charles_lwanga_and_companions_martyrs",
+  "nome": "Santos Carlos Lwanga e companheiros, mártires",
+  "mes": 6,
+  "dia": 3,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "boniface_of_mainz_bishop",
+  "nome": "São Bonifácio, bispo e mártir",
+  "mes": 6,
+  "dia": 5,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "norbert_of_xanten_bishop",
+  "nome": "São Norberto, obispo",
+  "mes": 6,
+  "dia": 6,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "ephrem_the_syrian_deacon",
+  "nome": "Santo Efrém, diácono e doutor da Igreja",
+  "mes": 6,
+  "dia": 8,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "joseph_de_anchieta_priest",
+  "nome": "São José de Anchieta, presbítero",
+  "mes": 6,
+  "dia": 9,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "barnabas_apostle",
+  "nome": "São Barnabé, apóstolo",
+  "mes": 6,
+  "dia": 11,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "anthony_of_padua_priest",
+  "nome": "Santo Antônio, presbítero e doutor da Igreja",
+  "mes": 6,
+  "dia": 13,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "romuald_of_ravenna_abbot",
+  "nome": "São Romualdo, abade",
+  "mes": 6,
+  "dia": 19,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "aloysius_gonzaga_religious",
+  "nome": "São Luís Gonzaga, religioso",
+  "mes": 6,
+  "dia": 21,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "john_fisher_bishop_and_thomas_more_martyrs",
+  "nome": "Santos João Fisher, bispo e Tomás More, mártires",
+  "mes": 6,
+  "dia": 22,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "paulinus_of_nola_bishop",
+  "nome": "São Paulino de Nola, bispo",
+  "mes": 6,
+  "dia": 22,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "nativity_of_john_the_baptist",
+  "nome": "Nascimento de João Batista",
+  "mes": 6,
+  "dia": 24,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "cyril_of_alexandria_bishop",
+  "nome": "São Cirilo de Alexandria, bispo e doutor da Igreja",
+  "mes": 6,
+  "dia": 27,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "irenaeus_of_lyon_bishop",
+  "nome": "Santo Irineu de Lyon, bispo, doutor da Igreja e mártir",
+  "mes": 6,
+  "dia": 28,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "peter_and_paul_apostles",
+  "nome": "São Pedro e São Paulo, Apóstolos",
+  "mes": 6,
+  "dia": 29,
+  "grau": "solenidade",
+  "cor": "red"
+ },
+ {
+  "id": "first_martyrs_of_the_holy_roman_church",
+  "nome": "Primeiros mártires da Igreja de Roma",
+  "mes": 6,
+  "dia": 30,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "thomas_apostle",
+  "nome": "São Tomé, apóstolo",
+  "mes": 7,
+  "dia": 3,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "elizabeth_of_portugal",
+  "nome": "Santa Isabel de Portugal",
+  "mes": 7,
+  "dia": 4,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "anthony_zaccaria_priest",
+  "nome": "Santo Antônio Maria Zacarias, presbítero",
+  "mes": 7,
+  "dia": 5,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "maria_goretti_virgin",
+  "nome": "Santa Maria Goretti, virgem e mártir",
+  "mes": 7,
+  "dia": 6,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "augustine_zhao_rong_priest_and_companions_martyrs",
+  "nome": "Santos Agostinho Zhao Rong, presbítero, e Companheiros, mártires",
+  "mes": 7,
+  "dia": 8,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "paulina_of_the_agonizing_heart_of_jesus_visintainer_virgin",
+  "nome": "Santa Paulina do Coração Agonizante de Jesus, virgem",
+  "mes": 7,
+  "dia": 9,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "benedict_of_nursia_abbot",
+  "nome": "São Bento, abade",
+  "mes": 7,
+  "dia": 11,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "henry_ii_emperor",
+  "nome": "Santo Henrique",
+  "mes": 7,
+  "dia": 13,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "camillus_de_lellis_priest",
+  "nome": "São Camilo de Lellis, presbítero",
+  "mes": 7,
+  "dia": 14,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "bonaventure_of_bagnoregio_bishop",
+  "nome": "São Boaventura, bispo e doutor da Igreja",
+  "mes": 7,
+  "dia": 15,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "our_lady_of_mount_carmel",
+  "nome": "Nossa Senhora do Monte Carmelo",
+  "mes": 7,
+  "dia": 16,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "ignatius_de_azevedo_priest_and_companions_martyrs",
+  "nome": "Bem-aventurado Inácio de Azevedo, presbítero, e companheiros, mártires",
+  "mes": 7,
+  "dia": 17,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "apollinaris_of_ravenna_bishop",
+  "nome": "Santo Apolinário, bispo e mártir",
+  "mes": 7,
+  "dia": 20,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "lawrence_of_brindisi_priest",
+  "nome": "São Lourenço de Brindes, presbítero e doutor da Igreja",
+  "mes": 7,
+  "dia": 21,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "mary_magdalene",
+  "nome": "Santa Maria Madalena",
+  "mes": 7,
+  "dia": 22,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "bridget_of_sweden_religious",
+  "nome": "Santa Brígida, religiosa",
+  "mes": 7,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "sharbel_makhluf_priest",
+  "nome": "São Charbel Makhluf, presbítero",
+  "mes": 7,
+  "dia": 24,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "james_apostle",
+  "nome": "São Tiago, Apóstolo",
+  "mes": 7,
+  "dia": 25,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "joachim_and_anne_parents_of_mary",
+  "nome": "Santos Joaquim e Ana, pais da Virgem Santa Maria",
+  "mes": 7,
+  "dia": 26,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "martha_of_bethany_mary_of_bethany_and_lazarus_of_bethany",
+  "nome": "Santa Marta, Maria e Lázaro",
+  "mes": 7,
+  "dia": 29,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "peter_chrysologus_bishop",
+  "nome": "São Pedro Crisólogo, bispo",
+  "mes": 7,
+  "dia": 30,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "ignatius_of_loyola_priest",
+  "nome": "Santo Inácio de Loiola, presbítero",
+  "mes": 7,
+  "dia": 31,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "alphonsus_mary_liguori_bishop",
+  "nome": "Santo Afonso Maria Liguori, bispo e doutor da Igreja",
+  "mes": 8,
+  "dia": 1,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "eusebius_of_vercelli_bishop",
+  "nome": "Santo Eusébio de Vercelli, bispo",
+  "mes": 8,
+  "dia": 2,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "peter_julian_eymard_priest",
+  "nome": "São Pedro Juliano Eymard, presbítero",
+  "mes": 8,
+  "dia": 2,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_mary_vianney_priest",
+  "nome": "São João Maria Vianney, presbítero",
+  "mes": 8,
+  "dia": 4,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "dedication_of_the_basilica_of_saint_mary_major",
+  "nome": "Dedicação da basílica de Santa Maria Maior",
+  "mes": 8,
+  "dia": 5,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "transfiguration_of_the_lord",
+  "nome": "Transfiguração do Senhor",
+  "mes": 8,
+  "dia": 6,
+  "grau": "festa_senhor",
+  "cor": "white"
+ },
+ {
+  "id": "cajetan_of_thiene_priest",
+  "nome": "São Caetano, presbítero",
+  "mes": 8,
+  "dia": 7,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "sixtus_ii_pope_and_companions_martyrs",
+  "nome": "São Sisto II, papa, e seus companheiros, mártires",
+  "mes": 8,
+  "dia": 7,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "dominic_de_guzman_priest",
+  "nome": "São Domingos, presbítero",
+  "mes": 8,
+  "dia": 8,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "teresa_benedicta_of_the_cross_stein_virgin",
+  "nome": "Santa Teresa Benedita da Cruz, virgem e mártir",
+  "mes": 8,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "lawrence_of_rome_deacon",
+  "nome": "São Lourenço de Roma, diácono e mártir",
+  "mes": 8,
+  "dia": 10,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "clare_of_assisi_virgin",
+  "nome": "Santa Clara de Assis, virgem",
+  "mes": 8,
+  "dia": 11,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "jane_frances_de_chantal_religious",
+  "nome": "Santa Joana Francisca de Chantal, religiosa",
+  "mes": 8,
+  "dia": 12,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "pontian_i_pope_and_hippolytus_of_rome_priest",
+  "nome": "Santos Ponciano, papa, e Hipólito, presbítero, mártires",
+  "mes": 8,
+  "dia": 12,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "dulce_lopes_pontes_virgin",
+  "nome": "Santa Dulce Lopes Pontes, virgem",
+  "mes": 8,
+  "dia": 13,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "maximilian_mary_raymund_kolbe_priest",
+  "nome": "São Maximiliano Maria Kolbe, presbítero e mártir",
+  "mes": 8,
+  "dia": 14,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "assumption_of_the_blessed_virgin_mary",
+  "nome": "Assunção da Bem-aventurada Virgem Maria",
+  "mes": 8,
+  "dia": 15,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "stephen_i_of_hungary",
+  "nome": "Santo Estêvão da Hungria",
+  "mes": 8,
+  "dia": 16,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_eudes_priest",
+  "nome": "São João Eudes, presbítero",
+  "mes": 8,
+  "dia": 19,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "bernard_of_clairvaux_abbot",
+  "nome": "São Bernardo, abade e doutor da Igreja",
+  "mes": 8,
+  "dia": 20,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "pius_x_pope",
+  "nome": "São Pio X, papa",
+  "mes": 8,
+  "dia": 21,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "queenship_of_the_blessed_virgin_mary",
+  "nome": "Bem-aventurada virgem Maria, Rainha do Céu",
+  "mes": 8,
+  "dia": 22,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "rose_of_lima_virgin",
+  "nome": "Santa Rosa de Lima, virgem",
+  "mes": 8,
+  "dia": 23,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "bartholomew_apostle",
+  "nome": "São Bartolomeu, apóstolo",
+  "mes": 8,
+  "dia": 24,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "joseph_of_calasanz_priest",
+  "nome": "São José de Calasanz, presbítero",
+  "mes": 8,
+  "dia": 25,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "louis_ix_of_france",
+  "nome": "São Luis de França",
+  "mes": 8,
+  "dia": 25,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "monica_of_hippo",
+  "nome": "Santa Mônica de Hipona",
+  "mes": 8,
+  "dia": 27,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "augustine_of_hippo_bishop",
+  "nome": "Santo Agostinho, bispo e doutor da Igreja",
+  "mes": 8,
+  "dia": 28,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "passion_of_saint_john_the_baptist",
+  "nome": "Martírio de São João Batista",
+  "mes": 8,
+  "dia": 29,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "gregory_i_the_great_pope",
+  "nome": "São Gregório Magno, papa e doutor da Igreja",
+  "mes": 9,
+  "dia": 3,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "teresa_of_calcutta_virgin",
+  "nome": "Santa Teresa de Calcutá, virgem",
+  "mes": 9,
+  "dia": 5,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "nativity_of_the_blessed_virgin_mary",
+  "nome": "Natividade da Virgem Santa Maria",
+  "mes": 9,
+  "dia": 8,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "peter_claver_priest",
+  "nome": "São Pedro Claver, presbítero",
+  "mes": 9,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "most_holy_name_of_mary",
+  "nome": "Santíssimo Nome de Maria",
+  "mes": 9,
+  "dia": 12,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_chrysostom_bishop",
+  "nome": "São João Crisóstomo, bispo e doutor da Igreja",
+  "mes": 9,
+  "dia": 13,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "exaltation_of_the_holy_cross",
+  "nome": "Exaltação da Santa Cruz",
+  "mes": 9,
+  "dia": 14,
+  "grau": "festa_senhor",
+  "cor": "red"
+ },
+ {
+  "id": "our_lady_of_sorrows",
+  "nome": "Nossa Senhora das Dores",
+  "mes": 9,
+  "dia": 15,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "cornelius_i_pope_and_cyprian_of_carthage_bishop_martyrs",
+  "nome": "Santos Cornélio, papa, e Cipriano, bispo, mártires",
+  "mes": 9,
+  "dia": 16,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "hildegard_of_bingen_abbess",
+  "nome": "Santa Hildegarda de Bingen, virgem e doutora da Igreja",
+  "mes": 9,
+  "dia": 17,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "robert_bellarmine_bishop",
+  "nome": "São Roberto Belarmino, bispo e doutor da Igreja",
+  "mes": 9,
+  "dia": 17,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "januarius_i_of_benevento_bishop",
+  "nome": "São Januário, bispo e mártir",
+  "mes": 9,
+  "dia": 19,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "andrew_kim_tae_gon_priest_paul_chong_ha_sang_and_companions_martyrs",
+  "nome": "Santos André Kim Taegon, presbítero, Paulo Chang Hasang e Companheiros, mártires",
+  "mes": 9,
+  "dia": 20,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "matthew_apostle",
+  "nome": "São Mateus, apóstolo e evangelista",
+  "mes": 9,
+  "dia": 21,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "pius_francesco_forgione_priest",
+  "nome": "São Pio de Pietrelcina, presbítero",
+  "mes": 9,
+  "dia": 23,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "cosmas_of_cilicia_and_damian_of_cilicia_martyrs",
+  "nome": "Santos Cosme e Damião, mártires",
+  "mes": 9,
+  "dia": 26,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "vincent_de_paul_priest",
+  "nome": "São Vicente de Paulo, presbítero",
+  "mes": 9,
+  "dia": 27,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "lawrence_ruiz_and_companions_martyrs",
+  "nome": "Santos Lourenço Ruiz e Companheiros, mártires",
+  "mes": 9,
+  "dia": 28,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "wenceslaus_i_of_bohemia_martyr",
+  "nome": "São Venceslau, mártir",
+  "mes": 9,
+  "dia": 28,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "michael_gabriel_and_raphael_archangels",
+  "nome": "Santos Miguel, Gabriel e Rafael, arcanjos",
+  "mes": 9,
+  "dia": 29,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "jerome_of_stridon_priest",
+  "nome": "São Jerônimo, presbítero e doutor da Igreja",
+  "mes": 9,
+  "dia": 30,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin",
+  "nome": "Santa Teresinha do Menino Jesus, virgem e doutora da Igreja",
+  "mes": 10,
+  "dia": 1,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "holy_guardian_angels",
+  "nome": "Santos Anjos da Guarda",
+  "mes": 10,
+  "dia": 2,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "andrew_de_soveral_and_ambrose_francis_ferro_priests",
+  "nome": "Santos André de Soveral e Ambrósio Francisco Ferro, presbíteros e mártires",
+  "mes": 10,
+  "dia": 3,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "francis_of_assisi",
+  "nome": "São Francisco de Assis, religioso",
+  "mes": 10,
+  "dia": 4,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "benedict_the_moor_religious",
+  "nome": "São Benedito, o Negro, religioso",
+  "mes": 10,
+  "dia": 5,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "bruno_of_cologne_priest",
+  "nome": "São Bruno, presbítero",
+  "mes": 10,
+  "dia": 6,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "faustina_kowalska_virgin",
+  "nome": "Santa Faustina Kowalska, virgem",
+  "mes": 10,
+  "dia": 6,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "our_lady_of_the_rosary",
+  "nome": "Nossa Senhora do Rosário",
+  "mes": 10,
+  "dia": 7,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "denis_of_paris_bishop_and_companions_martyrs",
+  "nome": "São Dionísio, bispo, e companheiros, mártires",
+  "mes": 10,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "john_henry_newman_priest",
+  "nome": "São John Henry Newman, presbítero e doutor da Igreja",
+  "mes": 10,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_leonardi_priest",
+  "nome": "São João Leonardi, presbítero",
+  "mes": 10,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_xxiii_pope",
+  "nome": "Papa São João XXIII",
+  "mes": 10,
+  "dia": 11,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "our_lady_of_aparecida",
+  "nome": "Nossa Senhora da Conceição Aparecida, Padroeira do Brasil",
+  "mes": 10,
+  "dia": 12,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "callistus_i_pope",
+  "nome": "São Calisto I, papa e mártir",
+  "mes": 10,
+  "dia": 14,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "teresa_of_jesus_of_avila_virgin",
+  "nome": "Santa Teresa de Jesus, virgem e doutora da Igreja",
+  "mes": 10,
+  "dia": 15,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "hedwig_of_silesia_religious",
+  "nome": "Santa Edviges, religiosa",
+  "mes": 10,
+  "dia": 16,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "margaret_mary_alacoque_virgin",
+  "nome": "Santa Margarida Maria Alacoque, virgem",
+  "mes": 10,
+  "dia": 16,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "ignatius_of_antioch_bishop",
+  "nome": "Santo Inácio de Antioquia, bispo e mártir",
+  "mes": 10,
+  "dia": 17,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "luke_evangelist",
+  "nome": "São Lucas, evangelista",
+  "mes": 10,
+  "dia": 18,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs",
+  "nome": "Santos João de Brébeuf e Isaac Jogues, presbíteros e companheiros, mártires",
+  "mes": 10,
+  "dia": 19,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "paul_of_the_cross_priest",
+  "nome": "São Paulo da Cruz, presbítero",
+  "mes": 10,
+  "dia": 19,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "peter_of_alcantara_priest",
+  "nome": "São Pedro de Alcântara, presbítero",
+  "mes": 10,
+  "dia": 19,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_paul_ii_pope",
+  "nome": "Papa São João Paulo II",
+  "mes": 10,
+  "dia": 22,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_of_capistrano_priest",
+  "nome": "São João de Capistrano, presbítero",
+  "mes": 10,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "anthony_mary_claret_bishop",
+  "nome": "Santo Antônio Maria Claret, bispo",
+  "mes": 10,
+  "dia": 24,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "anthony_of_saint_anne_galvao_priest",
+  "nome": "Santo Antônio de Sant’Ana Galvão, presbítero",
+  "mes": 10,
+  "dia": 25,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "simon_and_jude_apostles",
+  "nome": "Santos Simão e São Judas Tadeu, apóstolos",
+  "mes": 10,
+  "dia": 28,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "all_saints",
+  "nome": "Todos os Santos",
+  "mes": 11,
+  "dia": 1,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "commemoration_of_all_the_faithful_departed",
+  "nome": "Comemoração de Todos os Fiéis Defuntos",
+  "mes": 11,
+  "dia": 2,
+  "grau": "solenidade",
+  "cor": "purple"
+ },
+ {
+  "id": "martin_de_porres_religious",
+  "nome": "São Martinho de Porres, religioso",
+  "mes": 11,
+  "dia": 3,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "charles_borromeo_bishop",
+  "nome": "São Carlos Borromeu, bispo",
+  "mes": 11,
+  "dia": 4,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "dedication_of_the_lateran_basilica",
+  "nome": "Dedicação da basílica de Latrão",
+  "mes": 11,
+  "dia": 9,
+  "grau": "festa_senhor",
+  "cor": "white"
+ },
+ {
+  "id": "leo_i_the_great_pope",
+  "nome": "São Leão Magno, papa e doutor da Igreja",
+  "mes": 11,
+  "dia": 10,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "martin_of_tours_bishop",
+  "nome": "São Martinho de Tours, bispo",
+  "mes": 11,
+  "dia": 11,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "josaphat_kuntsevych_bishop",
+  "nome": "São Josafa Kuncewicz, bispo",
+  "mes": 11,
+  "dia": 12,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "albert_the_great_bishop",
+  "nome": "Santo Alberto Magno, bispo e doutor da Igreja",
+  "mes": 11,
+  "dia": 15,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "gertrude_the_great_virgin",
+  "nome": "Santa Gertrudes, virgem",
+  "mes": 11,
+  "dia": 16,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "margaret_of_scotland",
+  "nome": "Santa Margarida da Escócia",
+  "mes": 11,
+  "dia": 16,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "elizabeth_of_hungary_religious",
+  "nome": "Santa Isabel da Hungria, religiosa",
+  "mes": 11,
+  "dia": 17,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "dedication_of_the_basilicas_of_saints_peter_and_paul_apostles",
+  "nome": "Dedicação das Basílicas dos Santos Pedro e Paulo, Apóstolos",
+  "mes": 11,
+  "dia": 18,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "roch_gonzalez_alphonsus_rodriguez_and_john_del_castillo_priests",
+  "nome": "Santos Roque González, Afonso Rodríguez e João de Castillo, presbíteros e mártires",
+  "mes": 11,
+  "dia": 19,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "presentation_of_the_blessed_virgin_mary",
+  "nome": "Apresentação da Virgem Maria",
+  "mes": 11,
+  "dia": 21,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "cecilia_of_rome_virgin",
+  "nome": "Santa Cecília, virgem e mártir",
+  "mes": 11,
+  "dia": 22,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "clement_i_pope",
+  "nome": "São Clemente I, papa e mártir",
+  "mes": 11,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "columban_of_luxeuil_abbot",
+  "nome": "São Columbano, abade",
+  "mes": 11,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "andrew_dung_lac_priest_and_companions_martyrs",
+  "nome": "Santo André Dũng-Lạc e Companheiros, mártires",
+  "mes": 11,
+  "dia": 24,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "catherine_of_alexandria_virgin",
+  "nome": "Santa Catarina de Alexandria, virgem e mártir",
+  "mes": 11,
+  "dia": 25,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "andrew_apostle",
+  "nome": "Santo André, apóstolo",
+  "mes": 11,
+  "dia": 30,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "francis_xavier_priest",
+  "nome": "São Francisco Xavier, presbítero",
+  "mes": 12,
+  "dia": 3,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "john_damascene_priest",
+  "nome": "São João Damasceno, presbítero e doutor da Igreja",
+  "mes": 12,
+  "dia": 4,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "nicholas_of_myra_bishop",
+  "nome": "São Nicolau, bispo",
+  "mes": 12,
+  "dia": 6,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "ambrose_of_milan_bishop",
+  "nome": "Santo Ambrósio de Milão, bispo e doutor da Igreja",
+  "mes": 12,
+  "dia": 7,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "immaculate_conception_of_the_blessed_virgin_mary",
+  "nome": "Imaculada Conceição",
+  "mes": 12,
+  "dia": 8,
+  "grau": "solenidade",
+  "cor": "white"
+ },
+ {
+  "id": "juan_diego_cuauhtlatoatzin",
+  "nome": "São João Diogo Cuauhtlatoatzin",
+  "mes": 12,
+  "dia": 9,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "our_lady_of_loreto",
+  "nome": "Nossa Senhora de Loreto",
+  "mes": 12,
+  "dia": 10,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "damasus_i_pope",
+  "nome": "São Dâmaso I, papa",
+  "mes": 12,
+  "dia": 11,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "our_lady_of_guadalupe",
+  "nome": "Nossa Senhora de Guadalupe",
+  "mes": 12,
+  "dia": 12,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "lucy_of_syracuse_virgin",
+  "nome": "Santa Luzia, virgem e mártir",
+  "mes": 12,
+  "dia": 13,
+  "grau": "memoria",
+  "cor": "red"
+ },
+ {
+  "id": "john_of_the_cross_priest",
+  "nome": "São João da Cruz, presbítero e doutor da Igreja",
+  "mes": 12,
+  "dia": 14,
+  "grau": "memoria",
+  "cor": "white"
+ },
+ {
+  "id": "peter_canisius_priest",
+  "nome": "São Pedro Canísio, presbítero e doutor da Igreja",
+  "mes": 12,
+  "dia": 21,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "john_of_kanty_priest",
+  "nome": "São João de Kenty, presbítero",
+  "mes": 12,
+  "dia": 23,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "stephen_the_first_martyr",
+  "nome": "Santo Estêvão, primeiro mártir",
+  "mes": 12,
+  "dia": 26,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "john_apostle",
+  "nome": "São João, apóstolo e evangelista",
+  "mes": 12,
+  "dia": 27,
+  "grau": "festa",
+  "cor": "white"
+ },
+ {
+  "id": "holy_innocents_martyrs",
+  "nome": "Santos Inocentes, mártires",
+  "mes": 12,
+  "dia": 28,
+  "grau": "festa",
+  "cor": "red"
+ },
+ {
+  "id": "thomas_becket_bishop",
+  "nome": "São Tomás de Cantuária, bispo",
+  "mes": 12,
+  "dia": 29,
+  "grau": "facultativa",
+  "cor": "red"
+ },
+ {
+  "id": "sylvester_i_pope",
+  "nome": "São Silvestre I, papa",
+  "mes": 12,
+  "dia": 31,
+  "grau": "facultativa",
+  "cor": "white"
+ }
+]
