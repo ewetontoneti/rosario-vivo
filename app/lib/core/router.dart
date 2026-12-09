@@ -1,15 +1,21 @@
+import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../features/me/me_screen.dart';
 import '../features/prayers/prayers_screen.dart';
+import '../features/rosary/prayer_screen.dart';
+import '../features/rosary/rosary_done_screen.dart';
 import '../features/rosary/rosary_home_screen.dart';
 import '../features/rosary/rosary_options_screen.dart';
 import '../features/shell/home_shell.dart';
 import '../features/today/today_screen.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
+  // Telas do terço cobrem a barra de baixo (ficam no navegador de cima).
+  final rootKey = GlobalKey<NavigatorState>();
   final router = GoRouter(
+    navigatorKey: rootKey,
     initialLocation: '/hoje',
     routes: [
       StatefulShellRoute.indexedStack(
@@ -26,6 +32,16 @@ final routerProvider = Provider<GoRouter>((ref) {
                 path: '/terco',
                 builder: (_, _) => const RosaryHomeScreen(),
                 routes: [
+                  GoRoute(
+                    path: 'rezar',
+                    parentNavigatorKey: rootKey,
+                    builder: (_, _) => const PrayerScreen(),
+                  ),
+                  GoRoute(
+                    path: 'concluido',
+                    parentNavigatorKey: rootKey,
+                    builder: (_, _) => const RosaryDoneScreen(),
+                  ),
                   GoRoute(
                     path: 'ajustes',
                     builder: (_, _) => const RosaryOptionsScreen(),

@@ -67,4 +67,78 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get optAppliesNext => 'Vale a partir do próximo terço';
+
+  @override
+  String get rosaryToday => 'Terço de hoje';
+
+  @override
+  String get rosaryPray => 'Rezar o terço';
+
+  @override
+  String get rosaryContinue => 'Continuar o terço';
+
+  @override
+  String get rosaryRestart => 'Recomeçar';
+
+  @override
+  String get rosaryOthers => 'Outros terços';
+
+  @override
+  String get rosaryFull => 'Rosário completo';
+
+  @override
+  String get rosaryMercy => 'Terço da Misericórdia';
+
+  @override
+  String get tapForNext => 'Toque para a próxima oração';
+
+  @override
+  String get back => 'Voltar';
+
+  @override
+  String get backOnePrayer => 'Voltar uma oração';
+
+  @override
+  String get close => 'Fechar';
+
+  @override
+  String get rosaryDone => 'Terço concluído';
+
+  @override
+  String get rosaryDoneText => 'Que Nossa Senhora interceda por você.';
+
+  @override
+  String get backHome => 'Voltar ao início';
+
+  @override
+  String get prayAgain => 'Rezar de novo';
+
+  @override
+  String get introLabel => 'Orações iniciais';
+
+  @override
+  String mysteryOrdinal(int n, String set) {
+    String _temp0 = intl.Intl.selectLogic(set, {
+      'gozosos': 'Gozoso',
+      'luminosos': 'Luminoso',
+      'dolorosos': 'Doloroso',
+      'other': 'Glorioso',
+    });
+    return '$nº Mistério $_temp0';
+  }
+
+  @override
+  String aveOrdinal(int n) {
+    return '$nª Ave-Maria';
+  }
+
+  @override
+  String mercyDecade(int n) {
+    return '$nª dezena';
+  }
+
+  @override
+  String beadOrdinal(int n) {
+    return '$nª conta';
+  }
 }

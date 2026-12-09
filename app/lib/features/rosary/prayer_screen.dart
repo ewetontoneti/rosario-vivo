@@ -1,0 +1,127 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../core/screen_awake.dart';
+import '../../l10n/app_localizations.dart';
+import 'beads_view.dart';
+import 'rosary_content.dart';
+import 'rosary_session.dart';
+import 'step_label.dart';
+
+/// Reza o terço: um toque em qualquer lugar passa para a próxima oração.
+class PrayerScreen extends ConsumerStatefulWidget {
+  const PrayerScreen({super.key});
+
+  @override
+  ConsumerState<PrayerScreen> createState() => _PrayerScreenState();
+}
+
+class _PrayerScreenState extends ConsumerState<PrayerScreen> {
+  late final ScreenAwake _awake;
+
+  @override
+  void initState() {
+    super.initState();
+    _awake = ref.read(screenAwakeProvider)..keepOn(true);
+  }
+
+  @override
+  void dispose() {
+    _awake.keepOn(false);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    ref.listen(rosarySessionProvider, (prev, next) {
+      if (next != null && next.finished && prev?.finished != true) {
+        context.go('/terco/concluido');
+      }
+    });
+    final session = ref.watch(rosarySessionProvider);
+    final content = ref.watch(rosaryContentProvider).value;
+    final step = session?.current;
+    if (session == null || step == null || content == null) {
+      return const Scaffold(body: SizedBox.shrink());
+    }
+    final n = ref.read(rosarySessionProvider.notifier);
+    final text = Theme.of(context).textTheme;
+    final label = stepLabel(step, l);
+    final Widget body;
+    if (step.announce) {
+      final m = content.mysteries(step.set!)[step.mystery! - 1];
+      body = Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(m.title, style: text.headlineMedium),
+          const SizedBox(height: 12),
+          Text(m.reference, style: text.titleMedium),
+        ],
+      );
+    } else {
+      final p = content.prayer(step.prayerId);
+      body = Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(p.title, style: text.headlineSmall),
+          const SizedBox(height: 16),
+          Text(p.text, style: text.titleLarge?.copyWith(height: 1.5)),
+        ],
+      );
+    }
+    return Scaffold(
+      appBar: AppBar(
+        leading: IconButton(
+          tooltip: l.close,
+          icon: const Icon(Icons.close),
+          onPressed: () => context.go('/terco'),
+        ),
+        title: Text(label, maxLines: 2, overflow: TextOverflow.ellipsis),
+      ),
+      body: SafeArea(
+        child: Column(
+          children: [
+            Expanded(
+              child: Semantics(
+                label: l.tapForNext,
+                button: true,
+                onTap: n.next,
+                child: GestureDetector(
+                  key: const Key('tap-next'),
+                  behavior: HitTestBehavior.opaque,
+                  onTap: n.next,
+                  child: SingleChildScrollView(
+                    key: const Key('prayer-scroll'),
+                    padding: const EdgeInsets.all(24),
+                    child: SizedBox(width: double.infinity, child: body),
+                  ),
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: BeadsView(step: step),
+            ),
+            Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  Tooltip(
+                    message: l.backOnePrayer,
+                    child: OutlinedButton.icon(
+                      onPressed: session.index == 0 ? null : n.previous,
+                      icon: const Icon(Icons.arrow_back),
+                      label: Text(l.back),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

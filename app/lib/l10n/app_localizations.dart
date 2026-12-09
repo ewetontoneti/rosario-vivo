@@ -213,6 +213,126 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Vale a partir do próximo terço'**
   String get optAppliesNext;
+
+  /// No description provided for @rosaryToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Terço de hoje'**
+  String get rosaryToday;
+
+  /// No description provided for @rosaryPray.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezar o terço'**
+  String get rosaryPray;
+
+  /// No description provided for @rosaryContinue.
+  ///
+  /// In pt, this message translates to:
+  /// **'Continuar o terço'**
+  String get rosaryContinue;
+
+  /// No description provided for @rosaryRestart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Recomeçar'**
+  String get rosaryRestart;
+
+  /// No description provided for @rosaryOthers.
+  ///
+  /// In pt, this message translates to:
+  /// **'Outros terços'**
+  String get rosaryOthers;
+
+  /// No description provided for @rosaryFull.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rosário completo'**
+  String get rosaryFull;
+
+  /// No description provided for @rosaryMercy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Terço da Misericórdia'**
+  String get rosaryMercy;
+
+  /// No description provided for @tapForNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'Toque para a próxima oração'**
+  String get tapForNext;
+
+  /// No description provided for @back.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar'**
+  String get back;
+
+  /// No description provided for @backOnePrayer.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar uma oração'**
+  String get backOnePrayer;
+
+  /// No description provided for @close.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fechar'**
+  String get close;
+
+  /// No description provided for @rosaryDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Terço concluído'**
+  String get rosaryDone;
+
+  /// No description provided for @rosaryDoneText.
+  ///
+  /// In pt, this message translates to:
+  /// **'Que Nossa Senhora interceda por você.'**
+  String get rosaryDoneText;
+
+  /// No description provided for @backHome.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar ao início'**
+  String get backHome;
+
+  /// No description provided for @prayAgain.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezar de novo'**
+  String get prayAgain;
+
+  /// No description provided for @introLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Orações iniciais'**
+  String get introLabel;
+
+  /// No description provided for @mysteryOrdinal.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n}º Mistério {set, select, gozosos{Gozoso} luminosos{Luminoso} dolorosos{Doloroso} other{Glorioso}}'**
+  String mysteryOrdinal(int n, String set);
+
+  /// No description provided for @aveOrdinal.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n}ª Ave-Maria'**
+  String aveOrdinal(int n);
+
+  /// No description provided for @mercyDecade.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n}ª dezena'**
+  String mercyDecade(int n);
+
+  /// No description provided for @beadOrdinal.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n}ª conta'**
+  String beadOrdinal(int n);
 }
 
 class _AppLocalizationsDelegate

@@ -8,8 +8,10 @@ import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/assets.dart';
 import 'package:rosario_vivo/core/clock.dart';
 import 'package:rosario_vivo/core/prefs.dart';
+import 'package:rosario_vivo/core/screen_awake.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'fake_screen_awake.dart';
 import 'fixed_clock.dart';
 
 /// Hoje nos testes: quarta, 9/12/2026, 10h.
@@ -19,12 +21,14 @@ final kTestNow = DateTime(2026, 12, 9, 10);
 Future<List<Override>> testOverrides({
   Map<String, Object> prefs = const {},
   Clock? clock,
+  FakeScreenAwake? awake,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   final sp = await SharedPreferences.getInstance();
   return [
     sharedPreferencesProvider.overrideWithValue(sp),
     clockProvider.overrideWithValue(clock ?? FixedClock(kTestNow)),
+    screenAwakeProvider.overrideWithValue(awake ?? FakeScreenAwake()),
     // Lê os arquivos reais do projeto de forma síncrona.
     assetTextLoaderProvider.overrideWithValue(
       (key) => Future.sync(() => File(key).readAsStringSync()),
@@ -37,9 +41,14 @@ Future<void> pumpApp(
   WidgetTester t, {
   Map<String, Object> prefs = const {},
   Clock? clock,
+  FakeScreenAwake? awake,
   List<Override> extra = const [],
 }) async {
-  final overrides = await testOverrides(prefs: prefs, clock: clock);
+  final overrides = await testOverrides(
+    prefs: prefs,
+    clock: clock,
+    awake: awake,
+  );
   addTearDown(() => t.pumpWidget(const SizedBox()));
   await t.pumpWidget(
     ProviderScope(
