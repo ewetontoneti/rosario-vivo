@@ -21,14 +21,14 @@ class PrayerScreen extends ConsumerStatefulWidget {
 
 class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   late final ScreenAwake _awake;
-  late final BrightnessPort _brightness;
+  late final Dimmer _dimmer;
   bool _dimmed = false;
 
   @override
   void initState() {
     super.initState();
     _awake = ref.read(screenAwakeProvider)..keepOn(true);
-    _brightness = ref.read(brightnessProvider);
+    _dimmer = ref.read(dimmerProvider);
     _setDim(ref.read(churchModeProvider));
   }
 
@@ -36,7 +36,7 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   void _setDim(bool on) {
     if (on == _dimmed) return;
     _dimmed = on;
-    on ? _brightness.dim() : _brightness.restore();
+    on ? _dimmer.hold() : _dimmer.release();
   }
 
   @override

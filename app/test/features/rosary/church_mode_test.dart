@@ -57,4 +57,27 @@ void main() {
       isTrue,
     );
   });
+
+  testWidgets('modo igreja: brilho continua baixo na tela de concluído '
+      'e volta ao sair dela', (t) async {
+    final b = FakeBrightness();
+    await pumpApp(
+      t,
+      brightness: b,
+      prefs: {
+        'terco.sessao':
+            '{"kind":"terco","set":"gozosos","options":{},"index":79}',
+        'terco.modoIgreja': true,
+      },
+    );
+    await openPrayer(t);
+    expect(b.dimmed, isTrue);
+    await t.tap(find.byKey(const Key('tap-next')));
+    await t.pumpAndSettle();
+    expect(find.text('Terço concluído'), findsOneWidget);
+    expect(b.dimmed, isTrue);
+    await t.tap(find.text('Voltar ao início'));
+    await t.pumpAndSettle();
+    expect(b.dimmed, isFalse);
+  });
 }

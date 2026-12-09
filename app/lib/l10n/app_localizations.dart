@@ -238,6 +238,42 @@ abstract class AppLocalizations {
   /// **'Recomeçar'**
   String get rosaryRestart;
 
+  /// No description provided for @rosaryOtherTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começar outro terço?'**
+  String get rosaryOtherTitle;
+
+  /// No description provided for @rosaryOtherBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está no meio de um terço. Se começar outro, o lugar onde parou será perdido.'**
+  String get rosaryOtherBody;
+
+  /// No description provided for @rosaryOtherConfirm.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começar outro'**
+  String get rosaryOtherConfirm;
+
+  /// No description provided for @rosaryRestartTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Recomeçar do início?'**
+  String get rosaryRestartTitle;
+
+  /// No description provided for @rosaryRestartBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'O terço volta para o Sinal da Cruz.'**
+  String get rosaryRestartBody;
+
+  /// No description provided for @cancel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cancelar'**
+  String get cancel;
+
   /// No description provided for @rosaryOthers.
   ///
   /// In pt, this message translates to:

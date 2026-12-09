@@ -18,12 +18,9 @@ class RosaryHomeScreen extends ConsumerWidget {
     final content = ref.watch(rosaryContentProvider).value;
     final today = ref.watch(mysteryOfDayProvider);
     final session = ref.watch(rosarySessionProvider);
-    final n = ref.read(rosarySessionProvider.notifier);
     final text = Theme.of(context).textTheme;
-    void start(RosaryKind kind, MysterySet set) {
-      n.start(kind, set);
-      context.go('/terco/rezar');
-    }
+    void start(RosaryKind kind, MysterySet set) =>
+        startRosary(context, ref, kind, set);
 
     return Scaffold(
       appBar: AppBar(title: Text(l.tabRosary)),
@@ -82,6 +79,62 @@ class RosaryHomeScreen extends ConsumerWidget {
   }
 }
 
+/// Abre a oração de [kind]/[set]. Se já há um terço em andamento: o mesmo
+/// terço só continua; outro terço pergunta antes de apagar o lugar.
+Future<void> startRosary(
+  BuildContext context,
+  WidgetRef ref,
+  RosaryKind kind,
+  MysterySet set,
+) async {
+  final s = ref.read(rosarySessionProvider);
+  final inProgress = s != null && !s.finished && s.index > 0;
+  if (inProgress) {
+    final same = s.kind == kind && (kind != RosaryKind.terco || s.set == set);
+    if (!same) {
+      final l = AppLocalizations.of(context);
+      final ok = await _confirm(
+        context,
+        title: l.rosaryOtherTitle,
+        body: l.rosaryOtherBody,
+        confirm: l.rosaryOtherConfirm,
+      );
+      if (!ok || !context.mounted) return;
+      ref.read(rosarySessionProvider.notifier).start(kind, set);
+    }
+  } else {
+    ref.read(rosarySessionProvider.notifier).start(kind, set);
+  }
+  if (context.mounted) context.go('/terco/rezar');
+}
+
+Future<bool> _confirm(
+  BuildContext context, {
+  required String title,
+  required String body,
+  required String confirm,
+}) async {
+  final l = AppLocalizations.of(context);
+  final r = await showDialog<bool>(
+    context: context,
+    builder: (c) => AlertDialog(
+      title: Text(title),
+      content: Text(body),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(c, false),
+          child: Text(l.cancel),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.pop(c, true),
+          child: Text(confirm),
+        ),
+      ],
+    ),
+  );
+  return r ?? false;
+}
+
 /// Cartão "Continuar o terço" (também usado na aba Hoje).
 class ContinueRosaryCard extends ConsumerWidget {
   const ContinueRosaryCard({super.key, required this.session});
@@ -103,7 +156,14 @@ class ContinueRosaryCard extends ConsumerWidget {
           Align(
             alignment: Alignment.centerRight,
             child: TextButton(
-              onPressed: () {
+              onPressed: () async {
+                final ok = await _confirm(
+                  context,
+                  title: l.rosaryRestartTitle,
+                  body: l.rosaryRestartBody,
+                  confirm: l.rosaryRestart,
+                );
+                if (!ok || !context.mounted) return;
                 ref.read(rosarySessionProvider.notifier).restart();
                 context.go('/terco/rezar');
               },

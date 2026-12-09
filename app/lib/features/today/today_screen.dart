@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/current_day.dart';
@@ -49,12 +48,8 @@ class TodayScreen extends ConsumerWidget {
                     SizedBox(
                       width: double.infinity,
                       child: FilledButton(
-                        onPressed: () {
-                          ref
-                              .read(rosarySessionProvider.notifier)
-                              .start(RosaryKind.terco, set);
-                          context.go('/terco/rezar');
-                        },
+                        onPressed: () =>
+                            startRosary(context, ref, RosaryKind.terco, set),
                         child: Text(l.rosaryPray),
                       ),
                     ),

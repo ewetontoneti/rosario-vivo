@@ -33,3 +33,25 @@ class ScreenBrightnessPort implements BrightnessPort {
 final brightnessProvider = Provider<BrightnessPort>(
   (ref) => const ScreenBrightnessPort(),
 );
+
+/// Brilho baixo compartilhado entre telas (oração e concluído): baixa no
+/// primeiro pedido e só restaura quando a última tela soltar, seja qual for
+/// a ordem em que as telas abrem e fecham.
+class Dimmer {
+  Dimmer(this._port);
+  final BrightnessPort _port;
+  int _holds = 0;
+
+  void hold() {
+    if (_holds++ == 0) _port.dim();
+  }
+
+  void release() {
+    if (_holds == 0) return;
+    if (--_holds == 0) _port.restore();
+  }
+}
+
+final dimmerProvider = Provider<Dimmer>(
+  (ref) => Dimmer(ref.watch(brightnessProvider)),
+);

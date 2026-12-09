@@ -2,15 +2,41 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/brightness_port.dart';
 import '../../l10n/app_localizations.dart';
 import 'church_mode.dart';
 import 'rosary_session.dart';
 
-class RosaryDoneScreen extends ConsumerWidget {
+class RosaryDoneScreen extends ConsumerStatefulWidget {
   const RosaryDoneScreen({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<RosaryDoneScreen> createState() => _RosaryDoneScreenState();
+}
+
+class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
+  late final Dimmer _dimmer;
+  bool _held = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _dimmer = ref.read(dimmerProvider);
+    // No modo igreja o brilho continua baixo até sair desta tela.
+    if (ref.read(churchModeProvider)) {
+      _dimmer.hold();
+      _held = true;
+    }
+  }
+
+  @override
+  void dispose() {
+    if (_held) _dimmer.release();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final church = ref.watch(churchModeProvider);
     final base = Theme.of(context).textTheme;

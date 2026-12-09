@@ -81,6 +81,25 @@ class AppLocalizationsPt extends AppLocalizations {
   String get rosaryRestart => 'Recomeçar';
 
   @override
+  String get rosaryOtherTitle => 'Começar outro terço?';
+
+  @override
+  String get rosaryOtherBody =>
+      'Você está no meio de um terço. Se começar outro, o lugar onde parou será perdido.';
+
+  @override
+  String get rosaryOtherConfirm => 'Começar outro';
+
+  @override
+  String get rosaryRestartTitle => 'Recomeçar do início?';
+
+  @override
+  String get rosaryRestartBody => 'O terço volta para o Sinal da Cruz.';
+
+  @override
+  String get cancel => 'Cancelar';
+
+  @override
   String get rosaryOthers => 'Outros terços';
 
   @override
