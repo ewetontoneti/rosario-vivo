@@ -5,6 +5,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
+import 'core/audio_port.dart';
+import 'core/audio_port_real.dart';
 import 'core/prefs.dart';
 
 Future<void> main() async {
@@ -19,9 +21,19 @@ Future<void> main() async {
     }
   });
   final prefs = await SharedPreferences.getInstance();
+  // Se o áudio não iniciar, o terço segue só com o texto.
+  RosaryAudioPort audio = const NoAudioPort();
+  try {
+    audio = await RealAudioPort.create().timeout(const Duration(seconds: 5));
+  } catch (e) {
+    debugPrint('Áudio indisponível: $e');
+  }
   runApp(
     ProviderScope(
-      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+        audioPortProvider.overrideWithValue(audio),
+      ],
       child: const RosarioVivoApp(),
     ),
   );

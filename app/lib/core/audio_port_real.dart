@@ -1,0 +1,141 @@
+import 'dart:async';
+
+import 'package:audio_service/audio_service.dart';
+import 'package:audio_session/audio_session.dart';
+import 'package:just_audio/just_audio.dart';
+
+import 'audio_port.dart';
+
+/// Áudio de verdade: just_audio toca; audio_service mantém tocando com a
+/// tela apagada e liga a tela de bloqueio e o fone; audio_session cuida
+/// das ligações e do fone desconectado.
+class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
+  RealAudioPort._();
+
+  /// Pode lançar erro: quem chama cai para [NoAudioPort].
+  static Future<RosaryAudioPort> create() async {
+    final session = await AudioSession.instance;
+    await session.configure(const AudioSessionConfiguration.speech());
+    final port = await AudioService.init(
+      builder: RealAudioPort._,
+      config: const AudioServiceConfig(
+        androidNotificationChannelId: 'app.rosariovivo.audio',
+        androidNotificationChannelName: 'Terço em áudio',
+        androidStopForegroundOnPause: true,
+      ),
+    );
+    port._listen(session);
+    return port;
+  }
+
+  // As interrupções são tratadas aqui (viram comandos), não pelo player.
+  final _player = AudioPlayer(handleInterruptions: false);
+  final _commands = StreamController<AudioCommand>.broadcast();
+  Completer<bool>? _current;
+  bool _pausedByInterruption = false;
+
+  /// O terço está rezando em voz (inclui a pausa curta entre orações).
+  bool _active = false;
+
+  void _listen(AudioSession session) {
+    _player.processingStateStream.listen((s) {
+      if (s == ProcessingState.completed) _finish(true);
+    });
+    session.interruptionEventStream.listen((e) {
+      if (e.type == AudioInterruptionType.duck) {
+        _player.setVolume(e.begin ? 0.3 : 1.0);
+      } else if (e.begin) {
+        if (_active) {
+          _pausedByInterruption = true;
+          _commands.add(AudioCommand.pause);
+        }
+      } else {
+        if (_pausedByInterruption && e.type == AudioInterruptionType.pause) {
+          _commands.add(AudioCommand.play);
+        }
+        _pausedByInterruption = false;
+      }
+    });
+    session.becomingNoisyEventStream.listen(
+      (_) => _commands.add(AudioCommand.pause),
+    );
+  }
+
+  void _finish(bool ended) {
+    final c = _current;
+    _current = null;
+    if (c != null && !c.isCompleted) c.complete(ended);
+  }
+
+  @override
+  bool get available => true;
+
+  @override
+  Future<bool> playClip(String asset, {required double speed}) async {
+    _finish(false);
+    final c = _current = Completer<bool>();
+    try {
+      await _player.setAsset(asset);
+      await _player.setSpeed(speed);
+      unawaited(_player.play());
+    } catch (_) {
+      if (identical(_current, c)) _finish(false);
+    }
+    return c.future;
+  }
+
+  @override
+  Future<void> stopClip() async {
+    _finish(false);
+    await _player.stop();
+  }
+
+  @override
+  void nowPlaying({
+    required String title,
+    required String subtitle,
+    required bool playing,
+  }) {
+    _active = playing;
+    mediaItem.add(MediaItem(id: 'terco', title: title, album: subtitle));
+    playbackState.add(
+      PlaybackState(
+        controls: [
+          MediaControl.skipToPrevious,
+          playing ? MediaControl.pause : MediaControl.play,
+          MediaControl.skipToNext,
+        ],
+        androidCompactActionIndices: const [0, 1, 2],
+        processingState: AudioProcessingState.ready,
+        playing: playing,
+      ),
+    );
+  }
+
+  @override
+  void clearNowPlaying() {
+    _active = false;
+    playbackState.add(
+      PlaybackState(processingState: AudioProcessingState.idle),
+    );
+  }
+
+  @override
+  Stream<AudioCommand> get commands => _commands.stream;
+
+  // Tela de bloqueio, notificação e fone.
+  @override
+  Future<void> play() async => _commands.add(AudioCommand.play);
+
+  @override
+  Future<void> pause() async => _commands.add(AudioCommand.pause);
+
+  @override
+  Future<void> skipToNext() async => _commands.add(AudioCommand.next);
+
+  @override
+  Future<void> skipToPrevious() async => _commands.add(AudioCommand.previous);
+
+  @override
+  Future<void> stop() async => _commands.add(AudioCommand.stop);
+}
