@@ -1,0 +1,47 @@
+name: APK de teste
+
+# Só roda quando pedido (fim de cada plano).
+# Dispara com uma etiqueta "apk-..." (ex.: apk-plano-1).
+on:
+  workflow_dispatch:
+  push:
+    tags: ['apk-*']
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Liberar espaço
+        working-directory: /
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/boost \
+            /usr/local/share/powershell /usr/share/swift
+          df -h /
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: 3.44.6
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      # APK de teste com a chave de teste padrão (a chave da loja entra no
+      # plano do lançamento).
+      - name: Montar o APK
+        run: flutter build apk --debug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Rosario-Vivo-teste
+          path: app/build/app/outputs/flutter-apk/app-debug.apk
+          retention-days: 14
