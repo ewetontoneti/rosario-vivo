@@ -309,4 +309,26 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get creditsReadings =>
       'Referências das leituras conferidas com malbq/lectionary e LiturgicalCalendarAPI.';
+
+  @override
+  String get searchPrayers => 'Buscar oração';
+
+  @override
+  String get noPrayerFound => 'Nenhuma oração encontrada.';
+
+  @override
+  String get favorites => 'Favoritas';
+
+  @override
+  String get prayerNotFound => 'Oração não encontrada.';
+
+  @override
+  String addFavorite(String title) {
+    return 'Marcar $title como favorita';
+  }
+
+  @override
+  String removeFavorite(String title) {
+    return 'Tirar $title das favoritas';
+  }
 }

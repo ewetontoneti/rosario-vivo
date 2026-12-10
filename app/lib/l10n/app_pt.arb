@@ -43,13 +43,40 @@
   "prayAgain": "Rezar de novo",
   "introLabel": "Orações iniciais",
   "mysteryOrdinal": "{n}º Mistério {set, select, gozosos{Gozoso} luminosos{Luminoso} dolorosos{Doloroso} other{Glorioso}}",
-  "@mysteryOrdinal": {"placeholders": {"n": {"type": "int"}, "set": {"type": "String"}}},
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
   "aveOrdinal": "{n}ª Ave-Maria",
-  "@aveOrdinal": {"placeholders": {"n": {"type": "int"}}},
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "mercyDecade": "{n}ª dezena",
-  "@mercyDecade": {"placeholders": {"n": {"type": "int"}}},
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "beadOrdinal": "{n}ª conta",
-  "@beadOrdinal": {"placeholders": {"n": {"type": "int"}}},
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "churchMode": "Modo igreja",
   "audioPlay": "Rezar com voz",
   "audioPause": "Pausar",
@@ -77,25 +104,81 @@
   "seasonTriduum": "Tríduo Pascal",
   "seasonEaster": "Tempo Pascal",
   "seasonWeek": "{n}ª semana",
-  "@seasonWeek": {"placeholders": {"n": {"type": "int"}}},
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "sundayCycle": "Ano {c}",
-  "@sundayCycle": {"placeholders": {"c": {"type": "String"}}},
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
   "weekdayCycle": "Ano {n, select, 1{I} other{II}}",
-  "@weekdayCycle": {"placeholders": {"n": {"type": "String"}}},
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "readingFirst": "1ª leitura",
   "readingPsalm": "Salmo",
   "readingSecond": "2ª leitura",
   "readingGospel": "Evangelho",
   "readingShort": "forma breve: {ref}",
-  "@readingShort": {"placeholders": {"ref": {"type": "String"}}},
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
   "optionalMemorials": "Memória facultativa: {names}",
-  "@optionalMemorials": {"placeholders": {"names": {"type": "String"}}},
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
   "colorLabel": "Cor litúrgica: {color, select, green{verde} red{vermelho} purple{roxo} rose{rosa} other{branco}}",
-  "@colorLabel": {"placeholders": {"color": {"type": "String"}}},
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
   "readOnCnbb": "Ler no site da CNBB",
   "linkFailed": "Não foi possível abrir o site.",
   "nextDays": "Próximos dias",
   "liturgyToday": "Liturgia de hoje",
   "creditsCalendar": "Calendário calculado com base no romcal (licença MIT).",
-  "creditsReadings": "Referências das leituras conferidas com malbq/lectionary e LiturgicalCalendarAPI."
+  "creditsReadings": "Referências das leituras conferidas com malbq/lectionary e LiturgicalCalendarAPI.",
+  "searchPrayers": "Buscar oração",
+  "noPrayerFound": "Nenhuma oração encontrada.",
+  "favorites": "Favoritas",
+  "prayerNotFound": "Oração não encontrada.",
+  "addFavorite": "Marcar {title} como favorita",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Tirar {title} das favoritas",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  }
 }

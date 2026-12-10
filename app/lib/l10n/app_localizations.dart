@@ -621,6 +621,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Referências das leituras conferidas com malbq/lectionary e LiturgicalCalendarAPI.'**
   String get creditsReadings;
+
+  /// No description provided for @searchPrayers.
+  ///
+  /// In pt, this message translates to:
+  /// **'Buscar oração'**
+  String get searchPrayers;
+
+  /// No description provided for @noPrayerFound.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nenhuma oração encontrada.'**
+  String get noPrayerFound;
+
+  /// No description provided for @favorites.
+  ///
+  /// In pt, this message translates to:
+  /// **'Favoritas'**
+  String get favorites;
+
+  /// No description provided for @prayerNotFound.
+  ///
+  /// In pt, this message translates to:
+  /// **'Oração não encontrada.'**
+  String get prayerNotFound;
+
+  /// No description provided for @addFavorite.
+  ///
+  /// In pt, this message translates to:
+  /// **'Marcar {title} como favorita'**
+  String addFavorite(String title);
+
+  /// No description provided for @removeFavorite.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tirar {title} das favoritas'**
+  String removeFavorite(String title);
 }
 
 class _AppLocalizationsDelegate
