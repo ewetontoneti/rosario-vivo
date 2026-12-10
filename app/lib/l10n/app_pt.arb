@@ -242,5 +242,8 @@
   "novenaOpening": "Para começar",
   "novenaClosingPrayer": "Oração final",
   "novenaStop": "Parar esta novena",
-  "novenaNotFound": "Novena não encontrada."
+  "novenaNotFound": "Novena não encontrada.",
+  "saintOfDay": "Santo do dia",
+  "readMore": "Ler mais",
+  "readLess": "Ler menos"
 }

@@ -80,9 +80,10 @@ void main() {
     await t.pumpAndSettle();
     await t.tap(row);
     await t.pumpAndSettle();
+    // O nome aparece no cartão da liturgia e no do santo do dia.
     expect(
       find.text('Santa Teresa de Jesus, virgem e doutora da Igreja'),
-      findsOneWidget,
+      findsWidgets,
     );
     expect(find.text('Memória'), findsOneWidget);
   });

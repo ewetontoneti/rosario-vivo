@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../liturgy/liturgy_card.dart';
+import '../liturgy/saint_card.dart';
 import '../novenas/novena_card.dart';
 import '../liturgy/liturgy_providers.dart';
 import '../rosary/rosary_content.dart';
@@ -67,6 +68,8 @@ class TodayScreen extends ConsumerWidget {
           const NovenaCard(),
           const SizedBox(height: 8),
           LiturgyCard(dayKey: todayKey),
+          const SizedBox(height: 8),
+          SaintCard(dayKey: todayKey),
           const SizedBox(height: 24),
           Text(l.nextDays, style: text.titleMedium),
           const SizedBox(height: 8),

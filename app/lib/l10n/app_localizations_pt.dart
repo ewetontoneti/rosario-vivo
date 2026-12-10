@@ -394,4 +394,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get novenaNotFound => 'Novena não encontrada.';
+
+  @override
+  String get saintOfDay => 'Santo do dia';
+
+  @override
+  String get readMore => 'Ler mais';
+
+  @override
+  String get readLess => 'Ler menos';
 }

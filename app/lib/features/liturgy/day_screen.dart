@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import 'liturgy_card.dart';
+import 'saint_card.dart';
 
 /// Liturgia de outro dia (aberta pelos "Próximos dias").
 class DayScreen extends StatelessWidget {
@@ -19,7 +20,11 @@ class DayScreen extends StatelessWidget {
       appBar: AppBar(title: Text(date[0].toUpperCase() + date.substring(1))),
       body: ListView(
         padding: const EdgeInsets.all(16),
-        children: [LiturgyCard(dayKey: dayKey)],
+        children: [
+          LiturgyCard(dayKey: dayKey),
+          const SizedBox(height: 8),
+          SaintCard(dayKey: dayKey),
+        ],
       ),
     );
   }

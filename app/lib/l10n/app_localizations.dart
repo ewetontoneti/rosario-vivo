@@ -759,6 +759,24 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Novena não encontrada.'**
   String get novenaNotFound;
+
+  /// No description provided for @saintOfDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Santo do dia'**
+  String get saintOfDay;
+
+  /// No description provided for @readMore.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler mais'**
+  String get readMore;
+
+  /// No description provided for @readLess.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler menos'**
+  String get readLess;
 }
 
 class _AppLocalizationsDelegate
