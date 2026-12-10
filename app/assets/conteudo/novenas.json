@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Novena de Natal",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Senhor Deus, Pai de bondade, nestes dias preparamos o coração para celebrar o nascimento do vosso Filho, Jesus. Como Maria e José, queremos esperar com fé e acolher com alegria. Afastai de nós a pressa, o barulho e o egoísmo que roubam o sentido do Natal. Que a nossa casa se torne uma pequena Belém, onde Jesus encontre lugar e onde ninguém se sinta de fora. Amém.",
+   "dias": [
+    {
+     "tema": "A longa espera",
+     "texto": "Durante séculos o povo de Israel esperou o Salvador prometido. Os profetas mantiveram acesa essa esperança, mesmo nos tempos de exílio e de tristeza. Isaías anunciou: “A virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel” (Is 7,14). Deus não esquece as suas promessas, ainda que o tempo pareça longo. Também nós conhecemos a espera: esperamos a cura de uma doença, a volta de um filho, a paz numa família ferida. O Advento nos ensina a esperar sem desanimar, como quem mantém a lâmpada acesa. Quem espera em Deus não espera em vão. Peçamos hoje: Senhor, dai-nos paciência e esperança nas nossas esperas. Que a demora não apague a nossa fé e que saibamos reconhecer a vossa chegada nos pequenos sinais de cada dia."
+    },
+    {
+     "tema": "Maria diz sim",
+     "texto": "Em Nazaré, uma jovem simples recebeu a visita do anjo Gabriel. Deus lhe pedia algo que ela não podia compreender por inteiro: ser a mãe do Salvador. Maria perguntou, pensou, e respondeu com toda a confiança: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra” (Lc 1,38). Esse sim abriu a porta do mundo para Jesus. Muitas vezes Deus também nos pede coisas que não entendemos: aceitar uma mudança, cuidar de alguém, recomeçar depois de uma perda. Maria nos mostra que confiar não é saber tudo, mas entregar-se a quem nos ama. Peçamos hoje: Virgem Maria, ensinai-nos a dizer sim a Deus nas situações de cada dia, mesmo quando o caminho não está claro, e a guardar no coração a sua palavra."
+    },
+    {
+     "tema": "José, o homem justo",
+     "texto": "José era um carpinteiro de Nazaré, noivo de Maria. Quando soube que ela esperava um filho, ficou perturbado e pensou em afastar-se em segredo, para não expô-la à vergonha. Mas em sonho o anjo lhe disse: “José, filho de Davi, não tenhas medo de receber Maria, tua esposa” (Mt 1,20). José acordou e fez o que Deus pedia. Não deixou palavras escritas, mas deixou um exemplo: proteger, cuidar, assumir. Ele é modelo dos pais, dos avós, de todos os que sustentam uma família com trabalho silencioso. Peçamos hoje: São José, ensinai-nos a ouvir a voz de Deus e a cumprir com coragem o nosso dever. Protegei as nossas famílias e dai força a todos os que cuidam dos outros sem esperar reconhecimento."
+    },
+    {
+     "tema": "A visita a Isabel",
+     "texto": "Logo depois do anúncio do anjo, Maria partiu apressadamente para as montanhas da Judeia, para visitar sua parenta Isabel, que, já idosa, esperava um filho. Ao ouvir a saudação de Maria, a criança pulou de alegria no ventre de Isabel, e ela exclamou: “Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre” (Lc 1,42). Maria levou Jesus a uma casa e encheu-a de alegria. O Natal também nos convida a visitar: telefonar a quem está sozinho, ir ver um doente, fazer as pazes com um parente. Às vezes uma visita vale mais que muitos presentes. Peçamos hoje: Senhor, fazei de nós portadores da vossa alegria. Que nestes dias saibamos sair de nós mesmos e levar carinho a quem precisa de companhia."
+    },
+    {
+     "tema": "A viagem a Belém",
+     "texto": "Por ordem do imperador, todos deviam registrar-se em sua cidade de origem. José, que era da família de Davi, subiu de Nazaré a Belém com Maria, que estava grávida (Lc 2,4-5). Foi uma viagem longa e cansativa, por estradas difíceis. O Filho de Deus quis chegar ao mundo no meio das decisões dos poderosos e dos incômodos da gente comum. Ele conhece as nossas viagens: mudanças de cidade, filas, hospitais, idas e vindas que nos cansam. Nada disso fica fora do seu olhar. Deus caminha conosco mesmo quando a estrada é dura. Peçamos hoje: Senhor, acompanhai todos os que estão a caminho, os migrantes, os que viajam para reencontrar a família e os que caminham para o fim da vida. Dai-lhes força e uma chegada em paz."
+    },
+    {
+     "tema": "Não havia lugar",
+     "texto": "Em Belém, chegou para Maria o tempo de dar à luz. Ela deu à luz o seu filho primogênito, envolveu-o em faixas e o deitou numa manjedoura, “porque não havia lugar para eles na hospedaria” (Lc 2,7). O Senhor do universo nasceu entre animais, longe do conforto. Desde o começo, Jesus se colocou ao lado dos pobres e dos que não encontram lugar. É uma pergunta para nós: há lugar para Jesus em nossa vida? Há lugar para o irmão necessitado em nossa mesa e em nosso tempo? Às vezes a casa está cheia de coisas, e o coração, cheio de preocupações. Peçamos hoje: Menino Jesus, abrimos para vós a porta da nossa casa. Ensinai-nos a acolher os pobres, os esquecidos e os que se sentem rejeitados, porque em cada um deles vós estais."
+    },
+    {
+     "tema": "Os pastores",
+     "texto": "Naquela noite, pastores vigiavam o rebanho nos campos de Belém. Eram homens simples, pouco considerados na sociedade. Foi a eles que o anjo anunciou primeiro: “Eu vos anuncio uma grande alegria, que será para todo o povo: hoje nasceu para vós um Salvador” (Lc 2,10-11). Os pastores não ficaram parados; foram depressa e encontraram Maria, José e o menino deitado na manjedoura. Depois voltaram glorificando a Deus. Deus gosta de se revelar aos humildes, aos que trabalham de noite, aos que não têm títulos. Basta um coração disponível. Peçamos hoje: Senhor, dai-nos a simplicidade dos pastores. Que não deixemos para depois o encontro convosco e que, como eles, saibamos contar aos outros a alegria de ter encontrado o Salvador."
+    },
+    {
+     "tema": "O canto dos anjos",
+     "texto": "Junto do anjo apareceu uma multidão do exército celeste, louvando a Deus: “Glória a Deus no mais alto dos céus, e paz na terra aos homens por ele amados” (Lc 2,14). O nascimento de Jesus une o céu e a terra. A glória de Deus e a paz entre as pessoas andam juntas. Este canto é repetido em cada Missa, para lembrar que a paz verdadeira nasce de Deus. Quantas famílias vivem o Natal com mágoas antigas, quantos países sofrem com a guerra! A paz começa pequena: uma palavra mansa, um perdão oferecido, um silêncio que evita a briga. Peçamos hoje: Príncipe da Paz, derramai a vossa paz sobre o mundo, sobre as nações em guerra e sobre os nossos lares. Fazei-nos instrumentos de reconciliação neste Natal."
+    },
+    {
+     "tema": "Deus conosco",
+     "texto": "São João resume o mistério do Natal numa frase: “E o Verbo se fez carne e habitou entre nós” (Jo 1,14). Deus não ficou distante, olhando de longe. Fez-se pequeno, frágil, dependente dos cuidados de uma mãe. Ele é o Emanuel, o Deus conosco, que conhece por dentro a fome, o frio, o cansaço, a alegria e a dor humana. Por isso nenhuma situação nossa é estranha para ele. No presépio, aprendemos que a grandeza de Deus é o amor que se aproxima. Às vésperas do Natal, deixemos de lado o que é só enfeite e fiquemos com o essencial: Jesus está conosco. Peçamos hoje: Senhor Jesus, que vos fizestes um de nós, renovai a nossa fé. Que este Natal seja para nossa família um verdadeiro encontro convosco, que permaneça muito depois da festa."
+    }
+   ],
+   "oracaoFinal": "Menino Jesus, Filho eterno do Pai, que quisestes nascer pobre em Belém para estar perto de nós, vinde morar em nosso coração e em nosso lar. Abençoai nossas famílias, especialmente os doentes, os idosos, os que estão sozinhos e os que passarão este Natal com saudade. Dai pão a quem tem fome e paz a quem vive em meio à guerra. Que Maria, vossa Mãe, e São José, vosso guarda, nos ensinem a vos acolher com simplicidade. Recebei o pedido que hoje vos apresentamos, se for para o nosso bem. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Novena de Nossa Senhora Aparecida",
+   "festa": {
+    "mes": 10,
+    "dia": 12
+   },
+   "abertura": "Senhora Aparecida, Mãe de Deus e nossa Mãe, aqui estamos como filhos e filhas que confiam em vós. Assim como fostes encontrada nas águas do rio por pescadores simples, vinde ao encontro da nossa vida, com suas lutas e esperanças. Ensinai-nos a ouvir Jesus, vosso Filho, e a fazer tudo o que ele nos disser. Acolhei esta novena e apresentai a Deus os nossos pedidos. Amém.",
+   "dias": [
+    {
+     "tema": "As redes vazias",
+     "texto": "No ano de 1717, três pescadores, Domingos Garcia, João Alves e Filipe Pedroso, foram encarregados de conseguir peixe para a visita de uma autoridade à região de Guaratinguetá. Lançaram as redes no rio Paraíba do Sul, mas por muito tempo nada apanharam. Eles conheciam bem o cansaço de trabalhar e não ver resultado. Quantas vezes também nós lançamos as redes e voltamos de mãos vazias: no trabalho, na família, na saúde, nas preocupações com os filhos. Os pescadores não desistiram, e foi justamente no meio dessa dificuldade que Nossa Senhora apareceu. Peçamos hoje: Mãe Aparecida, olhai para os que estão cansados e desanimados, para os desempregados e para os que trabalham muito e ganham pouco. Não nos deixeis desistir, e mostrai-nos que Deus está presente também nas horas de redes vazias."
+    },
+    {
+     "tema": "Encontrada nas águas",
+     "texto": "Ao lançar a rede mais uma vez, os pescadores retiraram do rio o corpo de uma pequena imagem de barro, sem a cabeça. Lançaram de novo e veio a cabeça. Juntaram as duas partes e reconheceram Nossa Senhora. Era uma imagem simples, quebrada, que tinha passado muito tempo no fundo do rio. Deus gosta de recolher o que está partido e devolver-lhe dignidade. Também a nossa vida tem partes quebradas: mágoas, perdas, erros, relações rompidas. Nada disso é motivo para nos afastarmos de Deus; ao contrário, é ali que ele quer agir. Maria, com seu amor de mãe, ajuda a juntar os pedaços. Peçamos hoje: Senhora Aparecida, vós que viestes inteira das águas, ajudai-nos a reconstruir o que está quebrado em nós e em nossas famílias, com paciência e perdão."
+    },
+    {
+     "tema": "A pesca abundante",
+     "texto": "Depois que a imagem foi recolhida, os pescadores lançaram novamente as redes e a pesca foi tão grande que mal conseguiam levar os peixes. O povo viu nisso um sinal da bondade de Deus por intercessão de Maria. Lembramos o Evangelho, quando Jesus disse a Pedro: “Avança para águas mais profundas, e lançai as vossas redes para a pesca” (Lc 5,4). Com Jesus, o trabalho que parecia inútil ganha fruto. Deus não esquece as necessidades materiais dos seus filhos: o pão, a casa, o trabalho. Mas a maior abundância que ele nos dá é a sua presença. Peçamos hoje: Mãe Aparecida, apresentai a Jesus as necessidades das nossas casas. Que não falte o pão em nenhuma mesa, e que saibamos repartir com generosidade aquilo que recebemos."
+    },
+    {
+     "tema": "Mãe do povo simples",
+     "texto": "A imagem de Nossa Senhora Aparecida é pequena e de cor escura. Não veio de um palácio, mas das mãos de pescadores pobres. Desde o começo, foi a gente humilde que a acolheu: lavradores, escravizados, tropeiros, mães de família. Nela, todos se sentiram filhos, sem distinção de cor, de condição ou de lugar. Maria não escolhe os seus filhos pela aparência; ama a todos com o mesmo coração. Ela mesma cantou: “Derrubou do trono os poderosos e elevou os humildes” (Lc 1,52). Peçamos hoje: Mãe Aparecida, que acolheis a todos, livrai o nosso coração de todo preconceito e de toda indiferença. Protegei os pobres, os esquecidos, os que sofrem por causa da cor da pele ou da sua origem, e fazei do Brasil uma casa de irmãos."
+    },
+    {
+     "tema": "Uma oração em família",
+     "texto": "A imagem ficou com a família de um dos pescadores. Os vizinhos começaram a reunir-se ali para rezar o terço diante dela. Assim, antes de qualquer igreja grande, a devoção nasceu numa casa simples, em família e entre vizinhos. Isso nos lembra que o lar é o primeiro lugar da fé. É em casa que se aprende a rezar, a perdoar, a partilhar. Muitos de nós aprendemos o terço com a mãe ou com a avó. Hoje, quando a correria separa as famílias, a oração em comum pode voltar a uni-las. Peçamos hoje: Nossa Senhora Aparecida, visitai as nossas casas. Ajudai-nos a rezar juntos, a conversar com carinho e a transmitir a fé aos filhos e netos. Protegei os casais em crise e as famílias divididas."
+    },
+    {
+     "tema": "A Imaculada Conceição",
+     "texto": "A pequena imagem encontrada no rio representa a Imaculada Conceição, isto é, Maria preservada do pecado original desde o primeiro instante de sua existência, por graça de Deus e em vista dos méritos de Jesus. O anjo a saudou: “Alegra-te, cheia de graça, o Senhor está contigo” (Lc 1,28). Maria é toda de Deus. Contemplar a sua pureza não nos afasta dela; ao contrário, mostra o que Deus deseja fazer em nós: limpar o nosso coração e enchê-lo de graça. Pelo Batismo e pela Confissão, ele continua essa obra em cada um de nós. Peçamos hoje: Virgem Imaculada, ajudai-nos a lutar contra o pecado e a buscar a confissão com confiança. Dai-nos um coração limpo, capaz de ver Deus nas pessoas e nas coisas simples."
+    },
+    {
+     "tema": "Rainha e Padroeira do Brasil",
+     "texto": "Com o passar dos anos, a devoção a Nossa Senhora Aparecida espalhou-se por todo o país. Em 1904 a imagem foi coroada, e em 1930 o Papa Pio XI a proclamou Padroeira do Brasil. Maria não é rainha à maneira dos poderosos deste mundo; ela reina servindo, como o seu Filho. Ser padroeira quer dizer proteger, interceder, cuidar. O Brasil tem muitas riquezas, mas também muitas feridas: a violência, a fome, a corrupção, a desigualdade. Maria nos convida a ser cidadãos honestos e irmãos solidários. Peçamos hoje: Senhora Aparecida, Padroeira do Brasil, intercedei pela nossa nação. Iluminai os que governam, protegei as crianças e os idosos, consolai as vítimas da violência e ajudai-nos a construir um país mais justo e fraterno."
+    },
+    {
+     "tema": "Os romeiros",
+     "texto": "Todos os anos, milhões de pessoas vão ao Santuário de Aparecida. Muitos viajam de longe, alguns a pé, outros de ônibus ou de carro, trazendo agradecimentos, pedidos e lágrimas. A romaria é uma imagem da nossa vida: somos peregrinos a caminho da casa do Pai. No caminho há cansaço, mas também partilha, cantos e solidariedade entre desconhecidos. Mesmo quem não pode viajar pode ser romeiro no coração, unindo-se em oração aos que estão lá. O importante é caminhar com Maria rumo a Jesus. Peçamos hoje: Mãe Aparecida, acompanhai todos os romeiros e protegei-os nas estradas. Lembrai-vos também dos que, pela idade ou pela doença, não podem mais viajar. Que todos nós cheguemos um dia, com alegria, à casa do Pai."
+    },
+    {
+     "tema": "Fazei o que ele disser",
+     "texto": "Nas bodas de Caná, quando faltou vinho, Maria percebeu antes de todos e falou com Jesus. Depois disse aos que serviam: “Fazei tudo o que ele vos disser” (Jo 2,5). São as últimas palavras de Maria registradas nos Evangelhos, e resumem toda a sua missão: levar-nos a Jesus. A verdadeira devoção a Nossa Senhora não termina nela; passa por ela e chega ao seu Filho. Ao encerrar esta novena, Maria nos pede que escutemos o Evangelho, que participemos da Missa, que vivamos a caridade. Peçamos hoje: Mãe Aparecida, vós que notastes a falta de vinho em Caná, notai também o que falta em nossa vida e apresentai-o a Jesus. Agradecemos todas as graças recebidas e confiamos a vós o nosso pedido, abertos à vontade de Deus."
+    }
+   ],
+   "oracaoFinal": "Ó Maria Santíssima, Senhora da Conceição Aparecida, Mãe de Deus e Padroeira do Brasil, nós vos agradecemos a vossa presença carinhosa na história do nosso povo. Olhai para as nossas famílias, nossos doentes, nossos jovens e nossos idosos. Consolai os que choram, fortalecei os que estão desanimados e trazei de volta os que se afastaram da fé. Apresentai a Jesus o pedido que hoje vos confiamos e ajudai-nos a aceitar, com serenidade, a resposta de Deus. Guardai o Brasil na paz e na justiça. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Novena da Imaculada Conceição",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Deus Pai de misericórdia, que preparastes para o vosso Filho uma morada digna, preservando a Virgem Maria de toda mancha de pecado, nós vos louvamos por esta obra do vosso amor. Durante esta novena, queremos contemplar a beleza de Maria Imaculada e aprender com ela a viver na vossa graça. Purificai o nosso coração e acolhei a nossa oração. Amém.",
+   "dias": [
+    {
+     "tema": "Escolhida desde sempre",
+     "texto": "Antes que o mundo existisse, Deus já pensava em cada um de nós com amor. São Paulo escreve que o Pai “nos escolheu em Cristo antes da criação do mundo, para sermos santos e irrepreensíveis diante dele” (Ef 1,4). De modo único, Deus escolheu Maria para ser a mãe do seu Filho e a preparou para essa missão desde o primeiro instante de sua vida. A Imaculada Conceição nos lembra que ninguém está no mundo por acaso. Cada pessoa tem um lugar no coração de Deus e uma missão a cumprir, mesmo na velhice ou na doença. Peçamos hoje: Senhor, que escolhestes Maria com tanto amor, ajudai-nos a reconhecer que também somos amados e chamados por vós. Que descubramos, em cada fase da vida, aquilo que esperais de nós."
+    },
+    {
+     "tema": "Cheia de graça",
+     "texto": "Quando o anjo Gabriel entrou na casa de Maria, não a chamou pelo nome, mas disse: “Alegra-te, cheia de graça, o Senhor está contigo” (Lc 1,28). Cheia de graça quer dizer cheia do amor de Deus, sem nenhum espaço vazio ocupado pelo pecado. Maria recebeu tudo como dom; não foi mérito seu, mas presente do Senhor, e ela soube guardá-lo com fidelidade. Também nós recebemos a graça no Batismo. Ela cresce quando rezamos, quando comungamos, quando praticamos a caridade, e se perde quando nos afastamos de Deus. Peçamos hoje: Maria, cheia de graça, ensinai-nos a valorizar a vida de Deus em nós. Ajudai-nos a cuidar dela com a oração e os sacramentos, e a voltar depressa para Deus sempre que cairmos."
+    },
+    {
+     "tema": "A primeira promessa",
+     "texto": "Logo depois do primeiro pecado, quando o ser humano se escondeu de Deus, o Senhor não o abandonou. Anunciou que haveria inimizade entre a serpente e a mulher, entre a descendência dela e a descendência da serpente (Gn 3,15). A Igreja vê nessa passagem o primeiro anúncio da vitória de Cristo sobre o mal, vitória na qual Maria tem parte especial. Desde o começo, Deus tinha um plano de salvação. Mesmo quando erramos, ele não desiste de nós. A Imaculada é sinal de que o mal não tem a última palavra. Peçamos hoje: Senhor, que não abandonastes a humanidade depois do pecado, dai-nos confiança na vossa misericórdia. Por intercessão de Maria, livrai-nos das tentações e fortalecei os que lutam contra vícios e maus hábitos."
+    },
+    {
+     "tema": "A fé da Igreja",
+     "texto": "Durante séculos, os cristãos acreditaram que Maria tinha sido preservada do pecado original. Em 8 de dezembro de 1854, o Papa Pio IX declarou solenemente que essa é uma verdade de fé: Maria, desde o primeiro instante de sua conceição, por singular graça de Deus e em vista dos méritos de Jesus Cristo, foi preservada de toda mancha do pecado original. Quatro anos depois, em Lourdes, Santa Bernadete ouviu a Senhora apresentar-se como a Imaculada Conceição. É importante lembrar: Maria também foi salva por Jesus, de modo antecipado e perfeito. Toda a sua grandeza vem do Filho. Peçamos hoje: Senhor, aumentai a nossa fé e o nosso amor à Igreja. Que saibamos acolher com humildade o que ela nos ensina, e que Maria nos leve sempre mais perto de Jesus."
+    },
+    {
+     "tema": "Um coração puro",
+     "texto": "Jesus disse: “Felizes os puros de coração, porque verão a Deus” (Mt 5,8). Pureza de coração não é só evitar coisas impuras; é ter intenções limpas, sem falsidade, sem segundas intenções, sem rancor guardado. Maria viveu assim: tudo o que fazia era para Deus e para os outros. O mundo de hoje enche nossos olhos e ouvidos de muitas coisas, nem sempre boas. Às vezes o coração fica pesado de julgamentos, invejas e mágoas. A Imaculada nos convida a uma limpeza interior, feita com a oração, a confissão e o perdão. Peçamos hoje: Virgem puríssima, purificai o nosso olhar, as nossas palavras e os nossos pensamentos. Protegei as crianças e os jovens de tudo o que pode ferir a sua inocência, e dai-nos um coração sincero."
+    },
+    {
+     "tema": "A humilde serva",
+     "texto": "Maria, a criatura mais santa, nunca se colocou acima dos outros. Diante do anjo, chamou-se a si mesma de serva: “Eis aqui a serva do Senhor” (Lc 1,38). No seu canto de louvor, reconheceu: “O Senhor olhou para a humildade de sua serva” (Lc 1,48). Quanto mais cheia de graça, mais humilde. A santidade verdadeira não faz a pessoa orgulhosa, mas a torna simples e disponível. Maria passou a maior parte da vida escondida em Nazaré, nas tarefas da casa, sem aplauso. Também a nossa vida comum, feita de pequenas tarefas, pode ser santa. Peçamos hoje: Maria, humilde serva do Senhor, livrai-nos do orgulho e da vaidade. Ensinai-nos a servir sem esperar elogios, e a ver o valor das coisas pequenas feitas com amor."
+    },
+    {
+     "tema": "A nova Eva",
+     "texto": "Os antigos Padres da Igreja comparavam Maria a Eva. Eva, ouvindo a serpente, desobedeceu a Deus; Maria, ouvindo o anjo, obedeceu com fé. Por isso Maria é chamada a nova Eva, mãe dos que vivem segundo Deus. Onde houve desconfiança, ela colocou confiança; onde houve um não, ela disse sim. A obediência de Maria não foi submissão triste, mas liberdade de quem confia no amor de Deus. Também nós, todos os dias, escolhemos entre ouvir a voz de Deus ou a voz do egoísmo. Cada sim a Deus repara um pouco o mundo. Peçamos hoje: Virgem Maria, nova Eva, ajudai-nos a escolher sempre o bem. Quando a tentação parecer forte, lembrai-nos de que a vontade de Deus é caminho de vida e de alegria verdadeira."
+    },
+    {
+     "tema": "Mãe de todos nós",
+     "texto": "Do alto da cruz, Jesus olhou para sua Mãe e para o discípulo amado e disse: “Mulher, eis aí o teu filho”; e ao discípulo: “Eis aí a tua mãe” (Jo 19,26-27). Naquele momento, Maria recebeu como filhos todos os discípulos de Jesus, também nós. A Imaculada não é uma figura distante, colocada num altar alto; é mãe que conhece as dores dos filhos, porque esteve de pé junto à cruz. Ela sabe o que é perder, esperar, sofrer em silêncio. Podemos confiar-lhe as nossas aflições como uma criança confia na mãe. Peçamos hoje: Mãe Imaculada, acolhei-nos como filhos. Cuidai dos doentes, dos que estão de luto, dos que se sentem sozinhos, e não deixeis que nenhum de nós se perca do caminho de Jesus."
+    },
+    {
+     "tema": "Sinal de esperança",
+     "texto": "No livro do Apocalipse aparece “um grande sinal no céu: uma mulher vestida de sol, tendo a lua debaixo dos pés e sobre a cabeça uma coroa de doze estrelas” (Ap 12,1). A Igreja vê nessa mulher também a figura de Maria. Ela é sinal de esperança: o que Deus fez nela, quer completar em nós. Maria Imaculada é o começo da nova criação, a prova de que o amor de Deus é mais forte que o pecado. Ao terminar esta novena, olhemos para ela como quem olha para o porto ao fim da viagem. Peçamos hoje: Virgem Imaculada, sinal de esperança, acompanhai-nos até o fim da nossa vida. Ajudai-nos a viver na graça de Deus, e acolhei o pedido que trazemos no coração, segundo a vontade do Pai."
+    }
+   ],
+   "oracaoFinal": "Virgem Maria, concebida sem pecado, toda bela e cheia de graça, nós vos louvamos pela obra maravilhosa que Deus realizou em vós. Olhai com bondade para nós, que tantas vezes caímos e nos levantamos. Ajudai-nos a amar a pureza, a fugir do pecado e a confiar na misericórdia do vosso Filho. Protegei as nossas famílias, a Igreja e o Brasil. Recebei o pedido que vos confiamos nesta novena e apresentai-o a Deus, que tudo faz para o nosso bem. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Novena de Santo Antônio",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Deus de bondade, que destes a Santo Antônio um grande amor pela vossa Palavra e pelos pobres, nós vos agradecemos por este amigo que o povo tanto ama. Nesta novena, queremos aprender com ele a confiar em vós, a servir os necessitados e a buscar, acima de tudo, o vosso Reino. Por sua intercessão, acolhei a nossa oração. Amém.",
+   "dias": [
+    {
+     "tema": "Fernando de Lisboa",
+     "texto": "Santo Antônio nasceu em Lisboa, em Portugal, por volta do ano 1195, e recebeu no Batismo o nome de Fernando. Vinha de uma família de boas condições e estudou na escola da catedral. Ainda jovem, sentiu que Deus o chamava para uma vida inteiramente dedicada a ele e entrou para os Cônegos Regrantes de Santo Agostinho, primeiro em Lisboa e depois em Coimbra. Ali dedicou anos ao estudo da Sagrada Escritura e à oração. Esse tempo escondido preparou o grande pregador que ele seria mais tarde. Deus nunca desperdiça os anos de preparação. Peçamos hoje: Santo Antônio, ajudai-nos a ouvir o chamado de Deus em cada fase da vida. Abençoai os jovens que procuram o seu caminho e dai-lhes generosidade para responder ao Senhor."
+    },
+    {
+     "tema": "A coragem dos mártires",
+     "texto": "Em Coimbra, Fernando conheceu alguns frades franciscanos, homens pobres e alegres. Em 1220 chegaram a Coimbra os corpos de cinco desses frades, mortos no Marrocos por anunciarem o Evangelho. Esse acontecimento tocou profundamente o jovem cônego. Ele desejou também dar a vida por Cristo. Pediu para entrar na Ordem de São Francisco e recebeu o nome de Antônio. Deixou a segurança que tinha para abraçar uma vida simples e missionária. Às vezes um exemplo de fé nos desperta e nos faz rever as nossas prioridades. Peçamos hoje: Santo Antônio, dai-nos coragem para viver a fé sem medo. Fortalecei os cristãos perseguidos no mundo inteiro e ajudai-nos a deixar de lado o que nos impede de seguir Jesus de todo o coração."
+    },
+    {
+     "tema": "Quando os planos mudam",
+     "texto": "Frei Antônio partiu para o Marrocos como missionário, mas lá caiu gravemente doente e precisou voltar. No caminho de regresso, uma tempestade desviou o navio, que foi parar na Sicília, no sul da Itália. Nada saiu como ele tinha planejado. Mas foi justamente por esse caminho inesperado que Deus o levou para perto de São Francisco e para a missão que lhe reservava. Quantas vezes os nossos planos se desfazem: uma doença, uma mudança, uma perda. Parece que tudo deu errado. Santo Antônio nos ensina a confiar que Deus sabe escrever certo também por caminhos que não escolhemos. Peçamos hoje: Santo Antônio, ajudai-nos a aceitar com paz as mudanças que não esperávamos. Dai-nos confiança de que Deus guia a nossa vida, mesmo quando o vento sopra contra."
+    },
+    {
+     "tema": "Escondido e humilde",
+     "texto": "Em 1221, Antônio participou de uma grande reunião dos frades em Assis, onde estava também São Francisco. Ninguém sabia quem ele era nem conhecia a sua formação. Foi enviado para um pequeno eremitério em Montepaolo, onde vivia em oração e fazia serviços simples, sem dizer a ninguém o quanto tinha estudado. Ali passou cerca de um ano em silêncio. Antônio não procurou se destacar; preferiu servir onde o colocaram. A humildade é a base de todas as virtudes, porque deixa espaço para Deus agir. Peçamos hoje: Santo Antônio, livrai-nos da necessidade de aparecer e de ser elogiados. Ensinai-nos a fazer bem as tarefas pequenas, com alegria, e a deixar que Deus mostre, no tempo certo, os dons que nos deu."
+    },
+    {
+     "tema": "A palavra que toca",
+     "texto": "Certo dia, durante uma ordenação em Forlì, faltou quem fizesse a pregação, e os superiores pediram a Antônio que falasse. Todos ficaram admirados com a sabedoria e o fogo das suas palavras. A partir daí, foi enviado a pregar pela Itália e pelo sul da França. Multidões vinham ouvi-lo; muitos se convertiam, devolviam o que tinham roubado e se reconciliavam com os inimigos. Antônio pregava com a vida antes de pregar com a boca. Ele dizia, em seus sermões, que a palavra tem força quando as obras falam. Peçamos hoje: Santo Antônio, que as nossas palavras sejam verdadeiras e nossas atitudes coerentes com a fé. Abençoai os padres, os catequistas e todos os que anunciam o Evangelho, para que toquem os corações."
+    },
+    {
+     "tema": "Amigo da Palavra de Deus",
+     "texto": "Santo Antônio conhecia tão bem a Bíblia que parecia tê-la toda no coração. O próprio São Francisco escreveu-lhe uma carta autorizando-o a ensinar teologia aos frades, desde que não apagasse neles o espírito de oração. Em 1946 o Papa Pio XII o declarou Doutor da Igreja, com o título de Doutor Evangélico. Seu grande amor era a Palavra de Deus, lida, meditada e vivida. O salmista reza: “Vossa palavra é lâmpada para os meus pés e luz para o meu caminho” (Sl 118(119),105). Peçamos hoje: Santo Antônio, despertai em nós o amor pela Sagrada Escritura. Ajudai-nos a ler um pouco do Evangelho cada dia, a deixar que ele ilumine as nossas decisões e a guardá-lo no coração como um tesouro."
+    },
+    {
+     "tema": "Pai dos pobres",
+     "texto": "Santo Antônio tinha grande compaixão pelos pobres. Em suas pregações, defendia os que eram explorados por agiotas e cobradores injustos, e pedia aos ricos que partilhassem. Por isso, ao longo dos séculos, nasceu o costume do pão de Santo Antônio: oferecer alimento aos necessitados em agradecimento por uma graça recebida. É uma devoção bonita, porque transforma a gratidão em caridade. Jesus disse: “Todas as vezes que fizestes isso a um destes meus irmãos mais pequenos, foi a mim que o fizestes” (Mt 25,40). Peçamos hoje: Santo Antônio, amigo dos pobres, abri o nosso coração para quem passa fome. Não permitais que falte o pão em nossas casas, e ensinai-nos a partilhar o que temos com quem tem menos."
+    },
+    {
+     "tema": "O que se perdeu",
+     "texto": "O povo invoca Santo Antônio para encontrar objetos perdidos. Conta a tradição que um noviço levou sem permissão um livro de salmos do santo e, depois de sua oração, sentiu-se movido a devolvê-lo. Mas há perdas maiores que as de objetos: a fé que esfriou, a paz que sumiu, um filho que se afastou, a esperança que foi embora. Santo Antônio, que tanto trabalhou pela conversão das pessoas, é também intercessor para reencontrarmos o que é mais importante. O povo também o lembra como protetor dos noivos e das famílias. Peçamos hoje: Santo Antônio, ajudai-nos a reencontrar o que perdemos, sobretudo a fé, a paz e o amor. Protegei os casais, os noivos e as famílias, e trazei de volta a Deus os que se afastaram."
+    },
+    {
+     "tema": "Uma morte serena",
+     "texto": "Desgastado pelo trabalho e pela doença, Santo Antônio morreu perto de Pádua, na Itália, em 13 de junho de 1231, com cerca de 36 anos. Conta a tradição que, perto do fim, disse aos irmãos que via o seu Senhor. Sua santidade era tão conhecida que foi canonizado menos de um ano depois, em 1232. Viveu pouco, mas viveu intensamente para Deus. A vida não se mede apenas pelos anos, mas pelo amor que colocamos neles. Ao terminar esta novena, pedimos a graça de viver bem cada dia que Deus nos dá e de nos prepararmos com serenidade para o encontro com ele. Peçamos hoje: Santo Antônio, alcançai-nos a graça de uma vida fiel e de uma morte em paz. Apresentai a Deus o pedido que vos confiamos."
+    }
+   ],
+   "oracaoFinal": "Glorioso Santo Antônio, sacerdote e pregador do Evangelho, amigo dos pobres e dos aflitos, nós recorremos à vossa intercessão com confiança. Vós que amastes tanto a Palavra de Deus, ajudai-nos a vivê-la no dia a dia. Olhai pelas nossas famílias, pelos que buscam trabalho, pelos doentes e pelos que perderam a esperança. Apresentai a Jesus o pedido que trazemos no coração e alcançai-nos a graça de aceitar a vontade de Deus. Que, a vosso exemplo, sejamos generosos com os necessitados. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Novena de São José",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Glorioso São José, esposo da Virgem Maria e guarda de Jesus, nós vos escolhemos como protetor da nossa família. Vós que cuidastes com amor do Filho de Deus e de sua Mãe, cuidai também de nós. Nesta novena, queremos aprender com o vosso silêncio, o vosso trabalho e a vossa fé. Acolhei os nossos pedidos e apresentai-os a Deus. Amém.",
+   "dias": [
+    {
+     "tema": "O homem justo",
+     "texto": "O Evangelho apresenta São José com uma única palavra: “José, seu esposo, era justo” (Mt 1,19). Na Bíblia, justo é aquele que vive segundo a vontade de Deus, com retidão e bondade. Quando José soube que Maria esperava um filho e ainda não compreendia o mistério, não quis expô-la à vergonha. A sua justiça estava cheia de misericórdia. Ele não agiu pela raiva nem pelo que os outros diriam, mas buscou o bem de Maria. Que bela lição para nós, que tantas vezes julgamos depressa. Ser justo não é ser duro, é ser fiel a Deus e bondoso com o próximo. Peçamos hoje: São José, homem justo, ensinai-nos a agir com honestidade e misericórdia. Livrai-nos dos julgamentos apressados e dai-nos um coração reto."
+    },
+    {
+     "tema": "Obediente ao sonho de Deus",
+     "texto": "Em sonho, o anjo do Senhor revelou a José que o menino que Maria esperava vinha do Espírito Santo. E o Evangelho diz: “Quando acordou, José fez como o anjo do Senhor lhe havia mandado” (Mt 1,24). José não discutiu, não adiou, não pediu mais provas. Acreditou e agiu. Muitas vezes sabemos o que Deus nos pede, mas deixamos para depois: o perdão que precisamos dar, a confissão que adiamos, a visita que não fizemos. José nos ensina a obediência pronta, que nasce da confiança. Quem obedece a Deus não perde a liberdade; encontra o caminho certo. Peçamos hoje: São José, ajudai-nos a ouvir a voz de Deus em nossa consciência e a pôr em prática, sem demora, aquilo que ele nos pede."
+    },
+    {
+     "tema": "Esposo de Maria",
+     "texto": "José recebeu Maria em sua casa e viveu com ela um amor puro, respeitoso e fiel. Foi o companheiro de todas as horas: na alegria do nascimento de Jesus, nas viagens, nas dificuldades e no trabalho de cada dia. Entre os dois havia confiança, diálogo e um mesmo amor a Deus. A Sagrada Família é modelo para os casais de hoje. O casamento não é feito só de grandes momentos, mas de pequenas atenções, de paciência e de perdão renovado. Muitos casais estão juntos há décadas e sabem o valor dessa fidelidade. Peçamos hoje: São José, esposo fiel, abençoai os casais. Dai-lhes paciência nos momentos difíceis, renovai o amor dos que estão cansados, e consolai os viúvos e as viúvas que sentem saudade de quem partiu."
+    },
+    {
+     "tema": "Pai que acolhe em Belém",
+     "texto": "Foi José quem conduziu Maria a Belém e procurou um lugar para o nascimento de Jesus. Não encontrou hospedaria, e teve de se contentar com um abrigo pobre. Ainda assim, fez o que podia para proteger a mãe e o menino. José deu a Jesus o nome, conforme o anjo tinha pedido, e assumiu a missão de pai. Não era o pai biológico, mas foi verdadeiramente pai no amor, no cuidado e na responsabilidade. Ele lembra todos os que criam filhos que não geraram: padrastos, avós, tios, pais adotivos. Peçamos hoje: São José, protetor da infância de Jesus, abençoai os pais e todos os que cuidam de crianças. Ajudai-os a fazer o melhor com o que têm, sem desanimar diante da pobreza ou das portas fechadas."
+    },
+    {
+     "tema": "Protetor na fuga",
+     "texto": "Quando o rei Herodes quis matar o menino, o anjo avisou José em sonho, e ele “levantou-se de noite, tomou o menino e sua mãe, e partiu para o Egito” (Mt 2,14). Foi uma fuga às pressas, para uma terra estranha, com língua e costumes diferentes. José tornou-se migrante para salvar a vida do Filho de Deus. Ele conhece a angústia de quem precisa deixar tudo para trás. Hoje há tantas famílias que fogem da guerra, da violência e da fome. José é o protetor de todas elas. Peçamos hoje: São José, protegei as famílias que precisam fugir, os refugiados e os migrantes. Protegei também a nossa família dos perigos do corpo e da alma, e dai-nos coragem para tomar as decisões necessárias."
+    },
+    {
+     "tema": "O trabalhador de Nazaré",
+     "texto": "De volta a Nazaré, José sustentou a família com o seu trabalho. As pessoas chamavam Jesus de “filho do carpinteiro” (Mt 13,55). Com as mãos calejadas, José ganhava o pão de cada dia e ensinou o ofício a Jesus. O trabalho honesto tem grande dignidade, porque colabora com a obra de Deus e sustenta a vida. São José é padroeiro dos trabalhadores, e a Igreja o celebra também no dia 1º de maio. Ele lembra os que trabalharam a vida inteira, os aposentados que deram o melhor de si, e os que hoje procuram emprego. Peçamos hoje: São José operário, abençoai o trabalho das nossas mãos. Dai emprego a quem precisa, salário justo a quem trabalha e descanso merecido a quem já trabalhou muito."
+    },
+    {
+     "tema": "A procura no Templo",
+     "texto": "Quando Jesus tinha doze anos, a família foi a Jerusalém para a festa da Páscoa. Na volta, perceberam que o menino não estava com eles. Durante três dias, José e Maria o procuraram cheios de aflição. Ao encontrá-lo no Templo, Maria disse: “Teu pai e eu estávamos angustiados à tua procura” (Lc 2,48). José conheceu a angústia de não saber onde está um filho. Quantos pais e avós vivem hoje essa dor, com filhos afastados, perdidos nos vícios ou longe da fé. Peçamos hoje: São José, que buscastes Jesus com tanta aflição, consolai os pais e avós que sofrem por seus filhos e netos. Ajudai-nos a não desistir de procurá-los com amor e oração, e reconduzi-os ao caminho de Deus."
+    },
+    {
+     "tema": "O silêncio de José",
+     "texto": "Os Evangelhos não registram nenhuma palavra de São José. Ele falou com a vida: com a obediência, o trabalho, a proteção, a fidelidade. O seu silêncio não era vazio; era cheio de escuta e de oração. Vivemos num tempo de muito barulho, de muitas opiniões, de televisão e celular ligados o dia todo. Falta-nos silêncio para ouvir a Deus e para ouvir as pessoas. Às vezes uma palavra a menos evita uma briga, e um momento de silêncio diante de Deus traz mais paz do que longas conversas. Peçamos hoje: São José, homem do silêncio, ensinai-nos a escutar. Dai-nos momentos de recolhimento para rezar, e ajudai-nos a falar menos dos outros e mais com Deus."
+    },
+    {
+     "tema": "Padroeiro da Igreja e da boa morte",
+     "texto": "Em 1870, o Papa Pio IX declarou São José padroeiro da Igreja universal. Assim como protegeu Jesus e Maria em Nazaré, ele protege hoje o Corpo de Cristo, que é a Igreja. O povo cristão também o invoca como padroeiro da boa morte, pois, conforme conta a tradição, ele terá morrido assistido por Jesus e Maria. Não há companhia melhor para a última hora. Ao concluir esta novena, pedimos a São José que cuide da Igreja, do Papa, dos bispos e de todos nós, até o fim da nossa caminhada. Peçamos hoje: São José, protetor da Igreja, guardai-nos na fé. Quando chegar a nossa hora, alcançai-nos a graça de partir em paz, com Jesus e Maria ao nosso lado. Apresentai a Deus o nosso pedido."
+    }
+   ],
+   "oracaoFinal": "São José, pai adotivo de Jesus e esposo castíssimo de Maria, a vós confiamos a nossa vida e a nossa família. Vós que conhecestes o cansaço do trabalho, a aflição da fuga e a alegria de ver Jesus crescer, compreendeis as nossas lutas. Protegei os nossos lares, dai trabalho a quem precisa, sustentai os doentes e acompanhai os que estão perto da morte. Apresentai a Jesus o pedido que vos fazemos com confiança, e ajudai-nos a aceitar a vontade do Pai, como vós sempre aceitastes. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Novena de São Judas Tadeu",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Senhor Jesus, que escolhestes São Judas Tadeu para ser um dos doze Apóstolos, nós vos agradecemos pelo testemunho de fé que ele nos deixou. Nesta novena, queremos aprender com ele a perseverar na esperança, mesmo nas situações difíceis. Por sua intercessão, olhai para as nossas necessidades e fortalecei a nossa confiança em vós. Amém.",
+   "dias": [
+    {
+     "tema": "Chamado entre os Doze",
+     "texto": "Jesus passou uma noite inteira em oração e, ao amanhecer, escolheu doze discípulos para serem seus apóstolos. Entre eles estava Judas, filho de Tiago (Lc 6,16), que o Evangelho de Mateus chama de Tadeu (Mt 10,3). Ele não foi escolhido por ser importante ou instruído, mas porque Jesus o quis. Conviveu com o Mestre, ouviu suas palavras, viu seus milagres e aprendeu a amar como ele. Também nós fomos chamados pelo Batismo a sermos discípulos. Não importa a idade ou a condição: Jesus continua a chamar cada um pelo nome. Peçamos hoje: São Judas Tadeu, ajudai-nos a reconhecer que Jesus nos escolheu e nos ama. Que sejamos discípulos fiéis, que escutam o Mestre e o seguem todos os dias."
+    },
+    {
+     "tema": "Um nome que não brilhava",
+     "texto": "Durante muito tempo, São Judas Tadeu foi pouco lembrado, talvez porque o seu nome era igual ao de Judas Iscariotes, aquele que traiu Jesus. Os evangelistas tiveram o cuidado de distingui-los. Mesmo assim, Tadeu viveu à sombra, sem grande fama. Mas a fidelidade dele não dependia de ser reconhecido. Há muitas pessoas boas que são confundidas, mal compreendidas ou esquecidas. Há também quem carregue a fama de outros, sem culpa. Deus, porém, vê o coração de cada um e não se engana. O que conta é ser fiel diante dele. Peçamos hoje: São Judas Tadeu, consolai os que são injustiçados, caluniados ou esquecidos. Ajudai-nos a não viver em busca de aplausos, mas a ser fiéis a Deus no lugar onde estamos."
+    },
+    {
+     "tema": "A pergunta na Ceia",
+     "texto": "Na última Ceia, Jesus falou que se manifestaria aos seus discípulos. Judas, não o Iscariotes, perguntou: “Senhor, por que te manifestarás a nós e não ao mundo?” (Jo 14,22). Jesus respondeu: “Se alguém me ama, guardará a minha palavra; meu Pai o amará, e nós viremos a ele e faremos nele a nossa morada” (Jo 14,23). A pergunta de São Judas nos deixou uma resposta preciosa: Deus quer morar em nós. Não é preciso ter medo de fazer perguntas a Deus; a oração sincera também é feita de dúvidas. Peçamos hoje: São Judas Tadeu, ensinai-nos a conversar com Jesus com sinceridade. Ajudai-nos a guardar a sua palavra, para que o Pai e o Filho façam morada em nosso coração e em nossa casa."
+    },
+    {
+     "tema": "Testemunha da Ressurreição",
+     "texto": "Depois da morte de Jesus, os apóstolos ficaram com medo e se trancaram. Mas o Senhor ressuscitado apareceu a eles e lhes deu a paz. São Judas Tadeu esteve entre os que viram Jesus vivo. Depois, junto com Maria e os outros discípulos, perseverou em oração no cenáculo (At 1,13-14) e recebeu o Espírito Santo em Pentecostes. O medo deu lugar à coragem. Também nós passamos por momentos em que nos trancamos por medo: da doença, do futuro, da solidão. Jesus ressuscitado entra pelas portas fechadas e nos traz a paz. Peçamos hoje: São Judas Tadeu, testemunha da Ressurreição, ajudai-nos a vencer o medo. Que o Espírito Santo nos dê coragem e alegria para viver e anunciar que Jesus está vivo."
+    },
+    {
+     "tema": "Missionário do Evangelho",
+     "texto": "Depois de Pentecostes, os apóstolos partiram para anunciar Jesus em muitas terras. Conta a tradição que São Judas Tadeu pregou o Evangelho em regiões do Oriente, muitas vezes junto com São Simão, com quem a Igreja o celebra no mesmo dia. Não temos muitos detalhes, mas sabemos que ele deixou a sua terra para levar a outros a boa notícia que tinha recebido. A fé não é para ser guardada só para nós; cresce quando é partilhada. Cada um pode ser missionário em casa, no bairro, no trabalho, com uma palavra de esperança ou um gesto de caridade. Peçamos hoje: São Judas Tadeu, despertai em nós o desejo de anunciar Jesus. Abençoai os missionários e dai-nos coragem para falar de Deus com simplicidade."
+    },
+    {
+     "tema": "Conservai-vos no amor de Deus",
+     "texto": "A tradição da Igreja atribui a São Judas a breve carta que leva o seu nome no Novo Testamento. Nela, o autor exorta os cristãos a permanecerem firmes na fé recebida e diz: “Conservai-vos no amor de Deus, esperando a misericórdia de nosso Senhor Jesus Cristo, para a vida eterna” (Jd 21). Também pede que tenham compaixão dos que vacilam (Jd 22). São conselhos muito atuais. Em tempos de confusão e de tantas opiniões, é preciso firmeza na fé, mas sem dureza com quem tem dúvidas. Peçamos hoje: São Judas Tadeu, ajudai-nos a permanecer no amor de Deus. Fortalecei a nossa fé quando ela vacila, e dai-nos paciência e bondade com os que estão confusos ou afastados."
+    },
+    {
+     "tema": "Fiel até o fim",
+     "texto": "Conta a tradição que São Judas Tadeu deu a vida por Cristo, morrendo como mártir. Os detalhes não são conhecidos com certeza, mas a Igreja sempre o venerou como apóstolo fiel até o fim. Ele seguiu Jesus não só nos dias bonitos, mas também na cruz. A fidelidade é uma virtude que se constrói dia após dia, nas coisas pequenas, até chegar às grandes provas. Muitos de nós conhecemos essa fidelidade: anos de casamento, de trabalho, de oração, de cuidado com um doente. Peçamos hoje: São Judas Tadeu, alcançai-nos a graça da perseverança. Que não desanimemos no caminho do bem, mesmo quando custa, e que permaneçamos fiéis a Jesus até o último dia da nossa vida."
+    },
+    {
+     "tema": "Esperança nas causas difíceis",
+     "texto": "Ao longo do tempo, o povo começou a invocar São Judas Tadeu nas causas difíceis e nas situações que parecem sem saída. Doenças graves, dívidas, problemas na família, angústias que não deixam dormir. Essa devoção nasce da fé de que para Deus nada é impossível (Lc 1,37). Isso não quer dizer que tudo acontecerá como queremos, mas que Deus nunca nos abandona e sempre pode abrir um caminho, às vezes diferente do que imaginávamos. A esperança cristã não é otimismo ingênuo; é confiança em quem nos ama. Peçamos hoje: São Judas Tadeu, intercessor nas horas difíceis, olhai para as situações que nos afligem. Apresentai a Deus as nossas angústias e alcançai-nos força, paz e a graça de que mais precisamos."
+    },
+    {
+     "tema": "Gratidão e confiança",
+     "texto": "Ao final desta novena, voltamos o coração para a gratidão. Quantas vezes Deus já nos socorreu! Muitas graças passaram despercebidas: um perigo evitado, uma ajuda que chegou na hora certa, uma pessoa que nos estendeu a mão. A gratidão aumenta a nossa confiança, porque nos faz lembrar que o Senhor foi fiel no passado e continuará sendo. São Paulo recomenda: “Em todas as circunstâncias, dai graças” (1Ts 5,18). Mesmo quando ainda esperamos uma resposta, podemos agradecer pelo que já recebemos. Peçamos hoje: São Judas Tadeu, ensinai-nos a ser agradecidos. Recebei o pedido que confiamos a vós durante estes dias e apresentai-o a Jesus. Que saibamos acolher a vontade de Deus com paz no coração."
+    }
+   ],
+   "oracaoFinal": "São Judas Tadeu, apóstolo de Jesus e servidor fiel, nós vos invocamos com confiança. Vós que convivestes com o Senhor e destes testemunho dele até o fim, olhai para as nossas aflições e dificuldades. Intercedei por nós junto a Deus, para que, nas horas de angústia, não percamos a fé nem a esperança. Ajudai-nos nas causas difíceis, mas sobretudo ajudai-nos a amar a Jesus e a viver a sua palavra. Apresentai-lhe o nosso pedido, e alcançai-nos a graça de aceitar a sua santa vontade. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Novena de Santa Rita de Cássia",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Senhor Deus, que destes a Santa Rita a graça de vos amar como filha, esposa, mãe, viúva e religiosa, nós vos agradecemos pelo seu exemplo de paciência e de perdão. Nesta novena, queremos aprender com ela a carregar a cruz com amor e a confiar em vós nas horas mais difíceis. Por sua intercessão, acolhei a nossa oração. Amém.",
+   "dias": [
+    {
+     "tema": "Uma infância de oração",
+     "texto": "Santa Rita nasceu por volta de 1381, em Roccaporena, um pequeno povoado nas montanhas perto de Cássia, na Itália. Conta a tradição que seus pais já tinham idade avançada quando ela nasceu e que a receberam como um presente de Deus. Eram pessoas de fé, conhecidas por ajudar a pacificar desavenças entre vizinhos. Rita cresceu num lar simples, onde aprendeu a rezar e a amar a Jesus crucificado. A fé que recebemos na infância é uma semente que pode dar frutos a vida inteira. Peçamos hoje: Santa Rita, abençoai as crianças e as famílias. Ajudai os pais e os avós a transmitir a fé com o exemplo, e fazei crescer em nós a semente de oração que recebemos quando éramos pequenos."
+    },
+    {
+     "tema": "Esposa paciente",
+     "texto": "Ainda jovem, Rita casou-se com Paulo Mancini, segundo o costume da época, por vontade dos pais. Conta a tradição que o marido tinha gênio difícil e às vezes era violento. Rita respondeu com paciência, oração e bondade, e com o tempo ele mudou de vida. Isso não quer dizer que se deva aceitar a violência em silêncio; hoje sabemos que é preciso proteger quem sofre maus-tratos. Mas o exemplo de Rita mostra a força da oração e da mansidão para transformar corações. Peçamos hoje: Santa Rita, intercedei pelos casais em dificuldade. Protegei as mulheres e todos os que sofrem violência dentro de casa, dai-lhes coragem para buscar ajuda, e convertei os corações endurecidos pela raiva."
+    },
+    {
+     "tema": "Mãe dedicada",
+     "texto": "Rita e Paulo tiveram dois filhos. Ela os educou com carinho e procurou ensinar-lhes o temor de Deus. Como toda mãe, sofreu com as preocupações e os perigos que cercavam os filhos, especialmente numa época de muitas brigas entre famílias. Rita sabia que não podia controlar tudo, e por isso rezava muito por eles. A oração de uma mãe e de uma avó tem grande valor diante de Deus. Santa Mônica, também ligada à família agostiniana, rezou anos pelo filho Agostinho. Peçamos hoje: Santa Rita, olhai pelas mães e avós que choram por seus filhos e netos. Dai-lhes perseverança na oração e esperança no coração, e protegei os jovens dos vícios, da violência e de todo mal."
+    },
+    {
+     "tema": "O perdão que liberta",
+     "texto": "Certo dia, Paulo foi assassinado, vítima das rivalidades entre famílias. Rita ficou viúva e sofreu uma dor imensa. Naquele tempo, o costume era a vingança. Mas Rita perdoou os assassinos do marido e temia que os filhos quisessem vingar o pai. Pouco depois, os dois filhos também morreram, ainda jovens. Rita conheceu o luto mais profundo. Ainda assim, não se deixou dominar pelo ódio. O perdão não apaga a dor, mas impede que ela se transforme em veneno. Jesus nos ensinou a rezar: “Perdoai as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido”. Peçamos hoje: Santa Rita, consolai os que perderam pessoas queridas de forma violenta. Ajudai-nos a perdoar, mesmo quando custa muito, e libertai-nos do rancor."
+    },
+    {
+     "tema": "Construtora da paz",
+     "texto": "Viúva e sem os filhos, Rita desejou entrar no mosteiro das irmãs agostinianas de Santa Maria Madalena, em Cássia. Conta a tradição que no início não foi aceita, e que um dos motivos era a inimizade entre a sua família e a família dos que mataram Paulo. Rita trabalhou pela reconciliação entre as famílias, e só depois foi recebida no mosteiro. Antes de buscar a paz para si, buscou a paz entre os outros. Jesus disse: “Felizes os que promovem a paz, porque serão chamados filhos de Deus” (Mt 5,9). Peçamos hoje: Santa Rita, fazei de nós construtores de paz. Ajudai-nos a reconciliar irmãos que não se falam, famílias divididas por heranças e brigas antigas, e vizinhos que vivem em discórdia."
+    },
+    {
+     "tema": "A vida no mosteiro",
+     "texto": "No mosteiro, Rita viveu cerca de quarenta anos em oração, trabalho e obediência, seguindo a regra de Santo Agostinho. Conta a tradição que a superiora, para provar a sua obediência, mandou que regasse todos os dias um tronco seco, e que ela o fez com simplicidade. Mais importante do que esse relato é o que ele ensina: a fidelidade nas tarefas de cada dia, mesmo quando não vemos o resultado. Rita era humilde, servia as irmãs e cuidava dos doentes. A vida consagrada nos lembra que Deus merece o nosso tempo e o nosso coração inteiro. Peçamos hoje: Santa Rita, abençoai as religiosas e os religiosos. Ensinai-nos a perseverar na oração e no serviço, mesmo nos dias em que parece que nada floresce."
+    },
+    {
+     "tema": "O espinho da cruz",
+     "texto": "Santa Rita tinha profunda devoção à Paixão de Jesus. Conta a tradição que, depois de ouvir uma pregação sobre os sofrimentos do Senhor, enquanto rezava diante do crucifixo, recebeu na testa uma ferida, como se fosse um espinho da coroa de Cristo. Carregou essa ferida por cerca de quinze anos, com paciência. Rita uniu as suas dores às dores de Jesus. Também nós carregamos espinhos: doenças, dores crônicas, tristezas que não passam. Quando oferecidas a Deus com amor, elas não são inúteis; unem-nos a Cristo, que sofreu por nós. São Paulo escreve: “Completo na minha carne o que falta às tribulações de Cristo, pelo seu corpo, que é a Igreja” (Cl 1,24). Peçamos hoje: Santa Rita, ajudai os doentes e os que sofrem a unir suas dores às de Jesus, com paciência e esperança."
+    },
+    {
+     "tema": "A rosa no inverno",
+     "texto": "Conta a tradição que, já doente nos últimos tempos de vida, Santa Rita pediu a uma parenta que lhe trouxesse uma rosa do jardim de sua antiga casa em Roccaporena. Era inverno, e mesmo assim a parenta teria encontrado uma rosa florida. Por isso a rosa se tornou símbolo de Santa Rita, e em muitas igrejas se abençoam rosas no seu dia. A rosa no inverno fala de esperança: Deus pode fazer florescer a vida mesmo nas estações mais frias da nossa história. A velhice, a doença ou o luto não são o fim da beleza. Peçamos hoje: Santa Rita, fazei florescer a esperança em nossos invernos. Consolai os idosos que se sentem esquecidos e mostrai-nos que Deus ainda tem flores guardadas para nós."
+    },
+    {
+     "tema": "Santa das causas impossíveis",
+     "texto": "Santa Rita morreu em 22 de maio de 1457, no mosteiro de Cássia. Desde então, multidões visitam o seu túmulo. Foi canonizada em 1900 pelo Papa Leão XIII. O povo a chama de santa das causas impossíveis, porque ela mesma viveu situações que pareciam sem saída: um casamento difícil, a violência, o luto, a porta fechada do mosteiro. Em todas elas, confiou em Deus. Lembramos as palavras do anjo a Maria: “Para Deus nada é impossível” (Lc 1,37). Isso não é promessa de que tudo sairá do nosso jeito, mas certeza de que Deus nunca nos abandona. Peçamos hoje: Santa Rita, apresentai a Deus o pedido que vos confiamos nesta novena. Alcançai-nos a fé, a paciência e a paz para aceitar a sua vontade."
+    }
+   ],
+   "oracaoFinal": "Santa Rita de Cássia, esposa, mãe, viúva e religiosa, que conhecestes as alegrias e as dores da vida, nós recorremos a vós com confiança. Vós que perdoastes de coração e trabalhastes pela paz, ajudai-nos a vencer o rancor e a construir a reconciliação em nossas famílias. Olhai pelos que sofrem doenças, violência e luto. Apresentai a Jesus crucificado o pedido que trazemos, mesmo que pareça difícil, e alcançai-nos a graça de confiar na sua vontade. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Novena de Nossa Senhora das Graças",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "Ó Maria concebida sem pecado, rogai por nós que recorremos a vós. Mãe de Deus e nossa Mãe, que quisestes lembrar ao mundo o vosso amor e a vossa intercessão, nós nos colocamos sob o vosso olhar. Nesta novena, ajudai-nos a abrir o coração às graças de Deus e a viver como verdadeiros filhos. Apresentai a Jesus as nossas necessidades. Amém.",
+   "dias": [
+    {
+     "tema": "Uma menina sem mãe",
+     "texto": "Catarina Labouré nasceu em 1806, numa família de lavradores na França. Quando tinha nove anos, sua mãe morreu. Conta-se que, nesse tempo de dor, a pequena Catarina pegou uma imagem de Nossa Senhora e pediu a ela que fosse a sua mãe. Cresceu cuidando da casa e dos irmãos, trabalhando muito e rezando em silêncio. Mais tarde, entrou para as Filhas da Caridade, a congregação fundada por São Vicente de Paulo. Maria nunca deixa sem resposta a confiança de um coração simples. Peçamos hoje: Nossa Senhora das Graças, sede mãe dos órfãos, das crianças abandonadas e de todos os que sentem falta da mãe que partiu. Acolhei-nos como filhos e cuidai de nós com o vosso carinho."
+    },
+    {
+     "tema": "A Mãe que vem ao encontro",
+     "texto": "Em 1830, em Paris, na capela das Filhas da Caridade da rua do Bac, a jovem Irmã Catarina viu Nossa Senhora. Segundo o seu relato, Maria lhe falou com bondade e lhe confiou uma missão. A Igreja reconheceu essas aparições, e Catarina foi declarada santa em 1947. Maria não veio para trazer um novo Evangelho, mas para lembrar o que Jesus já nos deu e para mostrar o seu cuidado de mãe. Assim como em Caná, ela se aproxima das nossas necessidades. Em tempos de confusão e de crise, ela nos convida a voltar ao altar, à oração e aos sacramentos. Peçamos hoje: Virgem Maria, que viestes ao encontro de uma jovem humilde, vinde também ao nosso encontro. Ajudai-nos a voltar para Jesus com o coração aberto."
+    },
+    {
+     "tema": "Mãos cheias de graças",
+     "texto": "Em 27 de novembro de 1830, Santa Catarina viu Nossa Senhora com as mãos estendidas, das quais saíam raios de luz. Segundo o seu relato, Maria explicou que aqueles raios eram as graças que ela alcança para as pessoas que as pedem. Catarina notou que algumas pedras dos anéis de Maria não brilhavam; eram, segundo o relato, as graças que ninguém pedia. Isso nos ensina a rezar com confiança e humildade. Deus deseja nos dar muito mais do que imaginamos, mas respeita a nossa liberdade e espera que peçamos. Jesus disse: “Pedi e vos será dado” (Mt 7,7). Peçamos hoje: Nossa Senhora das Graças, ensinai-nos a pedir as graças de que realmente precisamos: a fé, a paciência, o perdão, a conversão. Não deixeis que fiquem apagadas por falta de oração."
+    },
+    {
+     "tema": "Concebida sem pecado",
+     "texto": "Em torno da imagem que Catarina viu, estavam escritas as palavras: “Ó Maria concebida sem pecado, rogai por nós que recorremos a vós”. Vinte e quatro anos depois, em 1854, a Igreja proclamou o dogma da Imaculada Conceição. Essa pequena oração espalhou-se pelo mundo e ajudou muitos cristãos a crescer no amor a Maria Imaculada. Ela foi preservada do pecado original pela graça de Deus, em vista dos méritos de Jesus. Por isso é toda pura e toda de Deus. E por isso também é intercessora poderosa: nada nela se opõe ao amor de Deus. Peçamos hoje: Virgem concebida sem pecado, rogai por nós. Ajudai-nos a vencer o pecado, a buscar a confissão e a viver na graça de Deus, com um coração limpo e sincero."
+    },
+    {
+     "tema": "O mal vencido",
+     "texto": "Na imagem da medalha, Nossa Senhora aparece de pé sobre o globo, esmagando a cabeça de uma serpente. É uma lembrança da promessa de Deus no início da história, quando anunciou a inimizade entre a serpente e a mulher (Gn 3,15). A vitória sobre o mal pertence a Cristo, e Maria participa dela como a primeira redimida. O globo lembra que Maria intercede pelo mundo inteiro e por cada pessoa em particular. Não precisamos viver com medo do mal; precisamos lutar contra ele com as armas da fé: a oração, os sacramentos, a caridade. Peçamos hoje: Nossa Senhora das Graças, protegei o mundo dos males que o ameaçam: a guerra, a violência, a mentira, os vícios. Fortalecei-nos nas tentações e guardai as nossas famílias."
+    },
+    {
+     "tema": "Ao pé da cruz",
+     "texto": "No verso da medalha aparece a letra M, inicial de Maria, unida a uma cruz. Este sinal recorda que Maria esteve sempre unida a Jesus, de modo especial no Calvário. O Evangelho diz: “Junto à cruz de Jesus estava de pé sua mãe” (Jo 19,25). Ela não fugiu da dor do Filho; permaneceu ao seu lado. Também nós temos as nossas cruzes, e Maria permanece ao nosso lado nelas. A cruz e a letra M lembram que não há salvação sem a cruz, e que na cruz não estamos sozinhos. Peçamos hoje: Mãe dolorosa, que estivestes de pé junto à cruz, ficai junto de nós nas horas de sofrimento. Amparai os doentes, os que estão em hospitais e os que velam por seus queridos à noite."
+    },
+    {
+     "tema": "Os dois corações",
+     "texto": "Abaixo da letra M, na medalha, estão dois corações: o Coração de Jesus, cercado de espinhos, e o Coração de Maria, atravessado por uma espada. A espada lembra a profecia do velho Simeão: “Uma espada traspassará a tua alma” (Lc 2,35). Os dois corações batem no mesmo ritmo de amor por nós. O Coração de Jesus nos ama até o extremo, e o Coração de Maria nos leva a ele. Contemplar esses corações nos ensina a amar com ternura e com coragem, a ponto de sofrer pelos outros. Peçamos hoje: Sagrado Coração de Jesus e Imaculado Coração de Maria, tornai o nosso coração semelhante ao vosso. Livrai-nos da dureza e da indiferença, e ensinai-nos a amar os que sofrem."
+    },
+    {
+     "tema": "Doze estrelas",
+     "texto": "Em volta da letra M e dos dois corações, há doze estrelas. Elas lembram os doze apóstolos, fundamento da Igreja, e a mulher descrita no Apocalipse, com uma coroa de doze estrelas (Ap 12,1). Maria é Mãe da Igreja. Ela esteve com os apóstolos em oração no cenáculo, à espera do Espírito Santo. Hoje continua a acompanhar a Igreja peregrina, com suas alegrias e suas feridas. Amar Maria é também amar a Igreja, rezar pelo Papa, pelos bispos, pelos padres e pelas comunidades. Peçamos hoje: Nossa Senhora das Graças, Mãe da Igreja, protegei o Papa, os bispos e os sacerdotes. Dai vocações para o serviço de Deus e unidade às nossas paróquias. Que sejamos uma Igreja de irmãos."
+    },
+    {
+     "tema": "Um sinal, não um amuleto",
+     "texto": "A medalha foi cunhada em 1832, e logo se espalhou durante uma grave epidemia em Paris. Tantas graças foram atribuídas à intercessão de Maria que o povo começou a chamá-la de Medalha Milagrosa. Santa Catarina, por sua vez, guardou o segredo e viveu dezenas de anos servindo os idosos num asilo, de forma escondida. A medalha não é amuleto nem objeto mágico. É um sinal que lembra o amor de Maria e nos convida a rezar e a confiar. O que conta é a fé e a vida cristã de quem a usa. Peçamos hoje: Nossa Senhora das Graças, ao terminar esta novena, apresentai a Deus o pedido que vos confiamos. Ajudai-nos a viver com fé, humildade e caridade, como Santa Catarina."
+    }
+   ],
+   "oracaoFinal": "Virgem Maria, Nossa Senhora das Graças, Mãe de Jesus e nossa Mãe, cheios de confiança nos colocamos diante de vós. Estendei sobre nós as vossas mãos, que intercedem junto a Deus por todos os vossos filhos. Alcançai-nos as graças de que mais precisamos para o corpo e para a alma, sobretudo a fé firme, a esperança viva e o amor sincero. Olhai pelos doentes, pelos pecadores e pelos que estão longe de Deus. Apresentai o nosso pedido ao vosso Filho, segundo a sua vontade. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Novena de Nossa Senhora do Carmo",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Virgem Maria, Senhora do Monte Carmelo, Mãe e irmã de todos os que desejam viver na presença de Deus, nós nos colocamos sob a vossa proteção. Revesti-nos com a vossa bondade e ensinai-nos o caminho da oração e do silêncio. Nesta novena, apresentai a Jesus os nossos pedidos e ajudai-nos a seguir o vosso Filho com fidelidade. Amém.",
+   "dias": [
+    {
+     "tema": "O monte Carmelo",
+     "texto": "O Carmelo é um monte na Terra Santa, perto do mar, conhecido na Bíblia por sua beleza e por ter sido lugar de oração. Ali o profeta Elias defendeu a fé no único Deus verdadeiro, quando o povo vacilava entre o Senhor e os falsos deuses. Elias perguntou: “Até quando andareis mancando entre dois lados?” (1Rs 18,21). Também nós podemos viver divididos, com um pé na fé e outro nas coisas que nos afastam de Deus. O Carmelo nos chama a uma decisão clara: o Senhor é o nosso Deus. Peçamos hoje: Nossa Senhora do Carmo, ajudai-nos a escolher Deus de todo o coração. Libertai-nos dos ídolos de hoje, como o dinheiro, o poder e a vaidade, e firmai a nossa fé no único Senhor."
+    },
+    {
+     "tema": "A pequena nuvem",
+     "texto": "Depois de uma longa seca, Elias subiu ao alto do Carmelo e rezou, com o rosto entre os joelhos. Mandou o seu servo olhar para o mar sete vezes. Na sétima vez, o servo viu “uma pequena nuvem, do tamanho da palma da mão, subindo do mar” (1Rs 18,44). Logo veio a chuva que devolveu a vida à terra. Antigos autores cristãos viram nessa pequena nuvem uma figura de Maria, humilde e escondida, por meio de quem veio ao mundo Jesus, a chuva da graça. A oração de Elias também nos ensina a perseverar. Peçamos hoje: Senhora do Carmo, quando a nossa vida estiver seca e sem esperança, ensinai-nos a rezar com perseverança. Que saibamos ver os pequenos sinais de Deus, que anunciam a chuva da sua graça."
+    },
+    {
+     "tema": "Os eremitas do Carmelo",
+     "texto": "No final do século doze, alguns cristãos foram viver no monte Carmelo, como eremitas, inspirados no exemplo de Elias. Viviam em oração, meditando dia e noite a lei do Senhor. Construíram ali uma pequena capela dedicada a Nossa Senhora. Desse grupo nasceu a Ordem do Carmo, os carmelitas, que se espalhou pela Europa e depois pelo mundo, chegando também ao Brasil. Eles se chamavam irmãos da Bem-aventurada Virgem Maria do Monte Carmelo. A sua vida era simples: oração, trabalho, vida fraterna. Peçamos hoje: Nossa Senhora do Carmo, abençoai os carmelitas e todas as pessoas consagradas. Ensinai-nos a reservar, mesmo em meio às tarefas do dia, um tempo para estar a sós com Deus."
+    },
+    {
+     "tema": "Maria, mestra de oração",
+     "texto": "Os carmelitas sempre viram em Maria o modelo da vida de oração. O Evangelho diz que ela “guardava todas estas coisas, meditando-as no seu coração” (Lc 2,19). Maria não entendia tudo de imediato, mas guardava, pensava, rezava. A oração é isso: estar com Deus, deixar que a sua palavra se aprofunde em nós. Não é preciso usar palavras difíceis. Basta um coração sincero e um pouco de silêncio. Muitos de nós já não temos a mesma pressa de antes; esse tempo pode ser um presente para rezar mais. Peçamos hoje: Virgem do Carmo, ensinai-nos a rezar. Ajudai-nos a guardar no coração a Palavra de Deus e a conversar com ele com simplicidade, como filhos que falam com o Pai."
+    },
+    {
+     "tema": "A veste de Maria",
+     "texto": "O escapulário é uma parte do hábito dos carmelitas, uma espécie de avental sobre os ombros. Com o tempo, a Igreja permitiu que também os fiéis leigos o usassem em tamanho pequeno, como sinal de pertença à família do Carmo. Conta a tradição que, no século treze, Nossa Senhora apareceu a São Simão Stock, superior dos carmelitas, e lhe deu o escapulário como sinal de sua proteção. O escapulário é como uma roupa que Maria nos dá, lembrando que somos seus filhos e que ela cuida de nós. Peçamos hoje: Nossa Senhora do Carmo, revesti-nos com a vossa proteção. Que o escapulário nos lembre a cada dia que vos pertencemos e que somos chamados a viver como verdadeiros filhos de Deus."
+    },
+    {
+     "tema": "Um compromisso de vida",
+     "texto": "O escapulário é um sacramental, isto é, um sinal sagrado aprovado pela Igreja que nos dispõe a receber a graça de Deus. Não é um amuleto nem garantia automática de salvação. Quem o usa assume o compromisso de viver como cristão: rezar, participar da Missa, praticar a caridade, seguir os mandamentos, imitar as virtudes de Maria. A força do escapulário está na fé e na vida de quem o veste, e na intercessão maternal de Maria. Jesus disse: “Nem todo aquele que me diz Senhor, Senhor, entrará no Reino dos Céus, mas aquele que faz a vontade de meu Pai” (Mt 7,21). Peçamos hoje: Virgem do Carmo, ajudai-nos a viver de acordo com o que professamos. Que a nossa devoção seja sincera e se transforme em obras de amor."
+    },
+    {
+     "tema": "Os santos do Carmelo",
+     "texto": "A família do Carmo deu à Igreja grandes santos. Santa Teresa de Ávila, no século dezesseis, renovou a vida carmelita e ensinou que a oração é uma conversa de amizade com quem sabemos que nos ama. São João da Cruz falou da noite escura, quando parece que Deus está longe, mas na verdade está nos purificando e conduzindo. Os dois são Doutores da Igreja. Eles nos lembram que a santidade passa por dificuldades, secura na oração e provas, mas termina na união com Deus. Peçamos hoje: Nossa Senhora do Carmo, Mãe dos santos carmelitas, dai-nos a perseverança de Santa Teresa e a fé de São João da Cruz. Nas noites escuras da nossa vida, sustentai-nos na confiança de que Deus está presente."
+    },
+    {
+     "tema": "Flor do Carmelo",
+     "texto": "Os carmelitas chamam Maria de Flor do Carmelo e de Estrela do Mar. Flor, porque é a mais bela de todas as criaturas, toda pura e cheia de graça. Estrela do Mar, porque guia os navegantes na noite e ajuda a chegar ao porto. O Monte Carmelo fica à beira do mar, e quem estava no barco via o monte como referência. Assim é Maria para nós: um ponto de luz nas tempestades da vida. Quando o mar da vida está agitado, com doenças, preocupações e perdas, olhamos para a estrela e chamamos por Maria. Peçamos hoje: Estrela do Mar, guiai-nos nas tempestades. Não deixeis que o desânimo nos afunde, e conduzi-nos com segurança ao porto do vosso Filho Jesus."
+    },
+    {
+     "tema": "Rumo ao encontro com Deus",
+     "texto": "A tradição do Carmo sempre confiou a Maria a hora da morte e a purificação das almas. Os fiéis que usam o escapulário pedem que ela os acompanhe até o fim e os apresente ao seu Filho. A Igreja nos ensina a rezar pelos falecidos e a nos preparar para a morte com serenidade e esperança, confiando na misericórdia de Deus. Para quem viveu com fé, a morte não é o fim, mas a passagem para a casa do Pai. Peçamos hoje: Nossa Senhora do Carmo, ao terminar esta novena, lembramos os nossos falecidos e os confiamos a vós. Rogai por nós agora e na hora da nossa morte. Apresentai a Deus o nosso pedido e acolhei-nos um dia no céu."
+    }
+   ],
+   "oracaoFinal": "Ó Virgem do Monte Carmelo, Flor da beleza e Estrela do Mar, Mãe e protetora de quem se consagra a vós, nós vos pedimos: revesti-nos com o manto da vossa proteção. Ensinai-nos a rezar com o coração, a buscar Deus em silêncio e a viver os seus mandamentos. Socorrei-nos nos perigos do corpo e da alma, consolai os aflitos e acompanhai os que estão perto da morte. Apresentai a Jesus o pedido que vos confiamos e ajudai-nos a aceitar a vontade de Deus. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Novena de Nossa Senhora de Fátima",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Virgem Maria, Nossa Senhora de Fátima, Senhora do Rosário, que visitastes três crianças simples para chamar o mundo à oração e à conversão, nós nos colocamos diante de vós com confiança. Nesta novena, ensinai-nos a rezar o terço com amor, a fazer penitência pelos nossos pecados e a pedir a paz para o mundo. Apresentai a Jesus os nossos pedidos. Amém.",
+   "dias": [
+    {
+     "tema": "Três pastorinhos",
+     "texto": "Em 1917, numa aldeia pobre de Portugal chamada Fátima, três crianças cuidavam de ovelhas: Lúcia, de dez anos, e seus primos Francisco, de nove, e Jacinta, de sete. Não sabiam ler, não tinham estudo, vinham de famílias simples de lavradores. Foi a essas crianças que Nossa Senhora quis aparecer. Jesus disse: “Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos” (Mt 11,25). Deus não procura gente importante; procura corações disponíveis. Peçamos hoje: Nossa Senhora de Fátima, dai-nos um coração simples como o dos pastorinhos. Abençoai as crianças, os avós que cuidam delas e as famílias do campo. Ensinai-nos a acolher Deus com a confiança dos pequenos."
+    },
+    {
+     "tema": "Não tenhais medo",
+     "texto": "No dia 13 de maio de 1917, na Cova da Iria, as crianças viram uma Senhora vestida de branco, mais brilhante que o sol. Segundo o relato de Lúcia, as primeiras palavras foram de tranquilidade: que não tivessem medo, pois ela não lhes faria mal. Assim começam muitos encontros com Deus na Bíblia. O anjo disse a Maria: “Não tenhas medo” (Lc 1,30). Era tempo de guerra, de fome e de incerteza na Europa. Nossa Senhora vinha trazer esperança. Também hoje temos muitos medos: da doença, da violência, do futuro, da solidão. Maria nos convida a confiar. Peçamos hoje: Nossa Senhora de Fátima, afastai do nosso coração o medo que paralisa. Dai-nos a paz que vem de Deus e a coragem de enfrentar cada dia com fé."
+    },
+    {
+     "tema": "O terço de cada dia",
+     "texto": "Em todas as aparições, Nossa Senhora pediu que se rezasse o terço todos os dias, pela paz no mundo e pelo fim da guerra. No mês de outubro, apresentou-se como a Senhora do Rosário. O terço é uma oração simples, que todos podem rezar: em casa, no ônibus, no hospital, na cama antes de dormir. Ao repetir a Ave-Maria, contemplamos os mistérios da vida de Jesus com os olhos de sua Mãe. Muitos idosos rezam o terço há décadas e sabem quanta paz ele traz. É uma oração que une as famílias e sustenta a fé. Peçamos hoje: Senhora do Rosário, ajudai-nos a rezar o terço com fidelidade e atenção. Que ele seja para nós um encontro com Jesus e uma oração pela paz no mundo inteiro."
+    },
+    {
+     "tema": "Conversão e penitência",
+     "texto": "A mensagem de Fátima repete o chamado do Evangelho: “Convertei-vos e crede no Evangelho” (Mc 1,15). Nossa Senhora pediu oração e sacrifícios pela conversão dos pecadores, e que não se ofendesse mais a Deus. Penitência não é tristeza nem castigo; é mudar de vida, voltar-se para Deus, aceitar com amor as dificuldades e oferecer pequenas renúncias pelo bem dos outros. Os pastorinhos ofereciam coisas simples: um lanche dado a um pobre, uma sede suportada sem reclamar. A confissão é um grande sinal de conversão. Peçamos hoje: Nossa Senhora de Fátima, ajudai-nos a reconhecer os nossos pecados e a buscar a misericórdia de Deus. Ensinai-nos a oferecer as pequenas cruzes do dia pela conversão de quem está longe de Deus."
+    },
+    {
+     "tema": "O Imaculado Coração",
+     "texto": "Em Fátima, Nossa Senhora falou do seu Imaculado Coração e pediu que os fiéis se consagrassem a ele. O Coração de Maria é o seu amor de mãe, totalmente entregue a Deus e cheio de ternura pelos filhos. Consagrar-se ao Imaculado Coração é entregar-se a Maria para que ela nos leve a Jesus. Vários Papas consagraram o mundo ao Coração de Maria, pedindo a paz. Lúcia contou que Nossa Senhora anunciou: “Por fim, o meu Imaculado Coração triunfará”. Isso nos enche de esperança: o amor é mais forte que o mal. Peçamos hoje: Imaculado Coração de Maria, a vós entregamos a nossa vida e a nossa família. Sede o nosso refúgio nas aflições e o caminho que nos conduz a Deus."
+    },
+    {
+     "tema": "São Francisco Marto",
+     "texto": "Francisco era um menino calmo, que gostava de rezar sozinho. Depois das aparições, desejava sobretudo consolar Nosso Senhor, que via triste por causa dos pecados do mundo. Passava horas diante do Santíssimo Sacramento, na igreja da aldeia, fazendo companhia a Jesus escondido, como ele dizia. Adoeceu durante uma epidemia de gripe e morreu em 1919, com apenas dez anos, sereno e confiante. Foi canonizado em 2017 pelo Papa Francisco. Francisco nos ensina a amar a Jesus por ele mesmo, não só pelo que ele nos dá. Peçamos hoje: São Francisco Marto, ensinai-nos a fazer companhia a Jesus na Eucaristia. Que saibamos visitá-lo, adorá-lo e consolá-lo com o nosso amor, e que as nossas visitas à igreja sejam encontros de amizade."
+    },
+    {
+     "tema": "Santa Jacinta Marto",
+     "texto": "Jacinta era a mais nova dos três, alegre e cheia de vida. Depois das aparições, tornou-se muito generosa. Tinha grande compaixão pelos pecadores e rezava e oferecia sacrifícios para que se salvassem. Rezava também muito pelo Santo Padre, o Papa. Adoeceu gravemente, sofreu muito e morreu em 1920, num hospital em Lisboa, longe da família, com nove anos de idade. Foi canonizada junto com o irmão. Jacinta nos ensina que nenhum sofrimento é inútil quando oferecido com amor, e que podemos ajudar os outros com a nossa oração, mesmo de uma cama de hospital. Peçamos hoje: Santa Jacinta, intercedei pelas crianças doentes e pelos que sofrem sozinhos em hospitais. Ajudai-nos a rezar pelos pecadores e pelo Papa com generosidade."
+    },
+    {
+     "tema": "Lúcia, a longa fidelidade",
+     "texto": "Lúcia viveu muitos anos depois dos primos. Tornou-se religiosa e, mais tarde, monja carmelita em Coimbra, onde viveu em oração até morrer em 2005, com quase noventa e oito anos. Por obediência, escreveu as suas memórias, onde conta o que viu e ouviu em Fátima. Sua vida foi longa e escondida, marcada pela fidelidade de cada dia. Lúcia lembra a todos os que envelhecem que a missão não acaba com a idade: a oração dos idosos sustenta a Igreja e o mundo. Uma vida longa, vivida com fé, é um grande testemunho. Peçamos hoje: Nossa Senhora de Fátima, abençoai os idosos. Dai-lhes saúde, paciência e alegria, e ajudai-os a descobrir o valor da sua oração. Que vivamos cada ano que Deus nos dá com fidelidade."
+    },
+    {
+     "tema": "O sinal e a paz",
+     "texto": "No dia 13 de outubro de 1917, uma grande multidão se reuniu na Cova da Iria, debaixo de chuva. Muitas testemunhas relataram que o sol pareceu girar e mover-se no céu, num fenômeno que impressionou crentes e descrentes. Em 1930, o bispo de Leiria reconheceu as aparições como dignas de fé. Mais importante que os sinais, porém, é a mensagem: oração, conversão, paz. Desde então, milhões de peregrinos vão a Fátima rezar. São João Paulo II, depois do atentado que sofreu num dia 13 de maio, foi lá agradecer a proteção de Maria. Peçamos hoje: Nossa Senhora de Fátima, Rainha da Paz, alcançai a paz para o mundo e para as nossas famílias. Apresentai a Deus o pedido desta novena, segundo a sua vontade."
+    }
+   ],
+   "oracaoFinal": "Nossa Senhora de Fátima, Senhora do Rosário, que pedistes aos pastorinhos oração e penitência, nós vos entregamos a nossa vida. Ensinai-nos a rezar o terço com amor e a mudar de vida a cada dia. Convertei os pecadores, consolai os que sofrem, protegei as crianças e os idosos, e dai ao mundo a paz que só Deus pode dar. Imaculado Coração de Maria, sede o nosso refúgio e o caminho que nos leva a Jesus. Apresentai-lhe o nosso pedido, se for para a glória de Deus e o nosso bem. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Novena ao Sagrado Coração de Jesus",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Senhor Jesus, que nos amastes até o fim e nos mostrastes o vosso Coração aberto, aqui estamos diante de vós. Nesta novena, queremos conhecer melhor o vosso amor, agradecer a vossa misericórdia e reparar as nossas faltas de amor. Fazei o nosso coração semelhante ao vosso, manso e humilde. Acolhei os nossos pedidos e as nossas famílias. Amém.",
+   "dias": [
+    {
+     "tema": "O lado aberto",
+     "texto": "Quando Jesus já tinha morrido na cruz, “um dos soldados abriu-lhe o lado com uma lança, e imediatamente saiu sangue e água” (Jo 19,34). Os santos da Igreja viram nesse lado aberto a fonte dos sacramentos: a água do Batismo e o sangue da Eucaristia. O Coração de Jesus, aberto pela lança, é a prova de que ele nos amou até o fim, sem guardar nada para si. A devoção ao Sagrado Coração não é sentimentalismo; é contemplar o amor de Deus feito carne, que sofreu por nós. Peçamos hoje: Coração de Jesus, aberto na cruz, lavai-nos com a água do vosso amor e alimentai-nos com o vosso sangue. Ajudai-nos a compreender quanto somos amados por vós."
+    },
+    {
+     "tema": "Manso e humilde",
+     "texto": "Jesus disse: “Vinde a mim, todos vós que estais cansados e sobrecarregados, e eu vos darei descanso. Aprendei de mim, que sou manso e humilde de coração” (Mt 11,28-29). É o único lugar nos Evangelhos em que Jesus fala do seu próprio coração. E o que ele quer que aprendamos é a mansidão e a humildade. Mansidão é não responder com violência, ter paciência, falar com calma. Humildade é reconhecer que tudo vem de Deus e não se colocar acima dos outros. Num mundo de tanta irritação, essas virtudes são remédio. Peçamos hoje: Jesus, manso e humilde de coração, fazei o nosso coração semelhante ao vosso. Dai descanso aos cansados e ajudai-nos a tratar os outros com paciência e bondade."
+    },
+    {
+     "tema": "Compaixão pelas multidões",
+     "texto": "O Evangelho conta que Jesus, vendo as multidões, “sentiu compaixão delas, porque estavam cansadas e abatidas, como ovelhas sem pastor” (Mt 9,36). O Coração de Jesus se comove diante do sofrimento humano. Ele curou doentes, deu de comer aos famintos, chorou diante do túmulo do amigo Lázaro, acolheu crianças e pecadores. Nada do que nos acontece lhe é indiferente. Ele vê as nossas lágrimas, conhece as nossas dores e se compadece. E nos pede que também tenhamos compaixão uns dos outros. Peçamos hoje: Coração compassivo de Jesus, olhai para os que sofrem: os doentes, os famintos, os sem casa, os desanimados. Dai-nos um coração sensível às dores do próximo e mãos prontas para ajudar."
+    },
+    {
+     "tema": "O Bom Pastor",
+     "texto": "Jesus se apresentou como o Bom Pastor: “Eu sou o bom pastor. O bom pastor dá a vida por suas ovelhas” (Jo 10,11). Ele conhece cada ovelha pelo nome, procura a que se perdeu e a carrega nos ombros. O Coração de Jesus não se cansa de buscar quem se afastou. Pensamos nos nossos filhos, netos, amigos que deixaram a fé ou que estão perdidos em vícios e tristezas. Jesus os ama mais do que nós e os procura sem descanso. A nossa oração pode acompanhar essa busca. Peçamos hoje: Bom Pastor, Sagrado Coração de Jesus, procurai os que se perderam do vosso rebanho. Trazei de volta à fé os nossos queridos e guardai-nos sempre perto de vós."
+    },
+    {
+     "tema": "O Pai que corre ao encontro",
+     "texto": "Para mostrar como é o coração de Deus, Jesus contou a parábola do filho que saiu de casa e gastou tudo. Quando ele voltou, “ainda estava longe, quando o pai o avistou, encheu-se de compaixão, correu, lançou-se-lhe ao pescoço e o cobriu de beijos” (Lc 15,20). O pai não exigiu explicações; fez festa. Esse é o Coração de Deus revelado por Jesus. Não há pecado maior que a sua misericórdia. Muitas vezes temos vergonha de voltar, achamos que não merecemos perdão. Mas Deus está à nossa espera. Peçamos hoje: Coração misericordioso de Jesus, dai-nos coragem de voltar para vós pela confissão. Ajudai-nos também a perdoar e a acolher os que nos ofenderam, como o Pai acolheu o filho."
+    },
+    {
+     "tema": "O Coração na Eucaristia",
+     "texto": "Na noite em que foi entregue, Jesus tomou o pão e disse: “Isto é o meu corpo, que é dado por vós” (Lc 22,19). Na Eucaristia, o Coração de Jesus continua a se entregar todos os dias. Ele está realmente presente no Santíssimo Sacramento, no altar e no sacrário. Cada Missa é um encontro com o seu amor. Quem não pode ir à igreja por causa da idade ou da doença pode receber a comunhão em casa, por meio dos ministros, e também fazer a comunhão espiritual, desejando receber Jesus no coração. Peçamos hoje: Jesus, presente na Eucaristia, aumentai a nossa fé no vosso amor escondido no pão. Abençoai os doentes que não podem ir à Missa e os ministros que lhes levam a comunhão."
+    },
+    {
+     "tema": "Santa Margarida Maria",
+     "texto": "No século dezessete, na França, Santa Margarida Maria Alacoque, uma religiosa da Ordem da Visitação, recebeu revelações em que Jesus lhe mostrava o seu Coração ardendo de amor pelos homens e tão pouco amado em troca. A Igreja reconheceu a autenticidade dessa experiência e a canonizou em 1920. Dessas revelações nasceu o costume das primeiras sextas-feiras do mês, com comunhão e oração de reparação, e se difundiu a festa do Sagrado Coração, estendida a toda a Igreja em 1856. Margarida Maria sofreu incompreensões, mas permaneceu humilde e fiel. Peçamos hoje: Santa Margarida Maria, ensinai-nos a corresponder ao amor de Jesus. Que a nossa devoção não seja só de palavras, mas de vida, e que saibamos amar a quem tanto nos amou."
+    },
+    {
+     "tema": "Consolar e reparar",
+     "texto": "Reparar quer dizer oferecer amor onde houve indiferença, consertar com o bem o que o mal estragou. Quando vemos o mundo ferido por tanta violência, desprezo pela vida e esquecimento de Deus, podemos responder com orações, gestos de bondade e fidelidade. Uma comunhão bem feita, um terço rezado pelos pecadores, uma visita a um doente, um perdão concedido, tudo isso consola o Coração de Jesus. Também os sofrimentos aceitos com paciência podem ser oferecidos em reparação. Ninguém é pequeno demais para colaborar. Peçamos hoje: Sagrado Coração de Jesus, aceitai a nossa pobre oferta de amor. Perdoai as nossas faltas e as do mundo inteiro, e fazei de nós sinais da vossa bondade num tempo que precisa tanto de ternura."
+    },
+    {
+     "tema": "Confiança e consagração",
+     "texto": "Muitas famílias brasileiras têm em casa um quadro do Sagrado Coração de Jesus e se consagraram a ele. Consagrar-se é dizer: Senhor, esta casa é vossa, nós somos vossos. Não é um gesto mágico, mas uma decisão de viver com Jesus no centro do lar, rezando juntos, perdoando-se e partilhando. Em 1899, o Papa Leão XIII consagrou toda a humanidade ao Sagrado Coração. Ao terminar esta novena, podemos renovar essa entrega com uma oração simples e confiante: Sagrado Coração de Jesus, eu confio em vós. Peçamos hoje: Coração de Jesus, reinai em nossa família. Abençoai cada pessoa que mora em nossa casa e os que estão longe. Recebei o pedido que vos confiamos e ajudai-nos a aceitar a vossa vontade com paz."
+    }
+   ],
+   "oracaoFinal": "Sagrado Coração de Jesus, fonte de vida e de santidade, nós vos adoramos e agradecemos o amor sem medida com que nos amastes. Perdoai as nossas ingratidões e as nossas faltas de amor. Acolhei em vosso Coração as nossas famílias, os doentes, os que sofrem, os que se afastaram de vós e os que vão morrer hoje. Dai-nos um coração manso e humilde como o vosso, capaz de perdoar e de servir. Recebei o pedido que vos apresentamos, pois confiamos em vós. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Novena ao Espírito Santo",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Vinde, Espírito Santo, enchei o coração dos vossos fiéis e acendei neles o fogo do vosso amor. Como os Apóstolos reunidos com Maria no cenáculo, queremos nestes nove dias esperar a vossa vinda em oração. Renovai a nossa fé, iluminai a nossa mente e fortalecei a nossa vontade. Derramai sobre nós e sobre a Igreja os vossos dons. Amém.",
+   "dias": [
+    {
+     "tema": "Com Maria no cenáculo",
+     "texto": "Depois que Jesus subiu ao céu, os Apóstolos voltaram a Jerusalém e se reuniram na sala de cima. “Todos eles perseveravam unanimemente na oração, juntamente com algumas mulheres, entre as quais Maria, mãe de Jesus” (At 1,14). Esperaram juntos, em oração, a promessa do Pai. Foi a primeira novena da Igreja: os dias entre a Ascensão e Pentecostes. Maria estava ali, como mãe, ajudando-os a esperar com fé. Também nós nos preparamos para Pentecostes rezando juntos, unidos à Igreja. Peçamos hoje: Espírito Santo, que descestes sobre os Apóstolos reunidos com Maria, vinde também sobre nós. Uni a nossa família e a nossa comunidade na oração, e preparai o nosso coração para receber os vossos dons."
+    },
+    {
+     "tema": "O dom da sabedoria",
+     "texto": "O profeta Isaías anunciou que sobre o Messias repousaria o Espírito do Senhor, espírito de sabedoria e de entendimento, de conselho e de fortaleza, de ciência e de temor do Senhor (Is 11,2). A tradição da Igreja vê nessa passagem os sete dons do Espírito Santo. O primeiro é a sabedoria. Não é ter muito estudo, mas saborear as coisas de Deus, ver a vida com os olhos dele, dar valor ao que realmente importa. Muitas avós sem estudo são sábias, porque vivem perto de Deus. Peçamos hoje: Espírito Santo, dai-nos o dom da sabedoria. Ensinai-nos a colocar Deus em primeiro lugar e a julgar as coisas da vida segundo o seu amor, e não segundo as aparências."
+    },
+    {
+     "tema": "O dom do entendimento",
+     "texto": "O dom do entendimento nos ajuda a compreender por dentro as verdades da fé. Não se trata de explicar tudo, mas de perceber o sentido profundo da Palavra de Deus, dos sacramentos e dos acontecimentos. Os discípulos de Emaús caminharam com Jesus sem reconhecê-lo, até que ele lhes explicou as Escrituras e partiu o pão. Então disseram: “Não ardia o nosso coração quando ele nos falava pelo caminho?” (Lc 24,32). O Espírito abre a nossa mente e aquece o nosso coração. Peçamos hoje: Espírito Santo, dai-nos o dom do entendimento. Quando lermos a Bíblia ou ouvirmos a homilia, iluminai a nossa mente, para que a Palavra de Deus faça arder o nosso coração e transforme a nossa vida."
+    },
+    {
+     "tema": "O dom do conselho",
+     "texto": "Todos os dias tomamos decisões, pequenas e grandes: o que dizer, como agir, que caminho seguir. O dom do conselho nos ajuda a escolher bem, de acordo com a vontade de Deus. É como uma voz interior que nos orienta. Também nos torna capazes de aconselhar os outros com prudência e bondade. Muitos de nós, com a experiência da vida, somos procurados por filhos, netos e amigos que pedem uma orientação. É uma bela missão, que precisa da luz do Espírito Santo. Peçamos hoje: Espírito Santo, dai-nos o dom do conselho. Nas decisões difíceis, mostrai-nos o caminho certo. E quando alguém nos pedir orientação, colocai em nossos lábios palavras de verdade, de paz e de esperança."
+    },
+    {
+     "tema": "O dom da fortaleza",
+     "texto": "Antes de Pentecostes, os Apóstolos estavam com medo. Depois de receberem o Espírito Santo, Pedro anunciou Jesus diante da multidão sem nenhum temor (At 2,14). O dom da fortaleza nos dá coragem para fazer o bem e para suportar as dificuldades sem desanimar. Não é força física, mas força interior. É ela que sustenta o doente na longa enfermidade, a mãe que cuida de um filho deficiente, o viúvo que aprende a viver sozinho, o idoso que enfrenta as limitações com serenidade. Peçamos hoje: Espírito Santo, dai-nos o dom da fortaleza. Sustentai os que estão cansados de lutar, os doentes e os que cuidam deles. Dai-nos coragem para testemunhar a fé e perseverar no bem até o fim."
+    },
+    {
+     "tema": "O dom da ciência",
+     "texto": "O dom da ciência nos ajuda a ver as criaturas e os acontecimentos à luz de Deus. Ensina-nos a usar bem as coisas do mundo, sem nos apegar a elas como se fossem tudo. A natureza, o dinheiro, o trabalho, a saúde, tudo é dom de Deus, mas nada disso pode tomar o lugar dele. Quem tem esse dom admira a beleza da criação e louva o Criador, mas sabe também que tudo passa. Jesus disse: “Onde está o teu tesouro, aí estará também o teu coração” (Mt 6,21). Peçamos hoje: Espírito Santo, dai-nos o dom da ciência. Ajudai-nos a usar os bens da terra com sabedoria e generosidade, a cuidar da criação e a nunca esquecer que o nosso verdadeiro tesouro é Deus."
+    },
+    {
+     "tema": "O dom da piedade",
+     "texto": "O dom da piedade desperta em nós o carinho de filhos para com Deus. Pelo Espírito, podemos chamar Deus de Pai com confiança. São Paulo escreve: “Recebestes um espírito de filhos adotivos, pelo qual clamamos: Abbá, Pai!” (Rm 8,15). A piedade não é só rezar muito, mas rezar com amor, como filho que conversa com o pai. Ela também nos faz tratar os outros como irmãos, com respeito e ternura, especialmente os mais frágeis. Peçamos hoje: Espírito Santo, dai-nos o dom da piedade. Que a nossa oração não seja fria ou apressada, mas cheia de confiança filial. Ajudai-nos a ver em cada pessoa um irmão, filho do mesmo Pai, e a tratá-la com bondade."
+    },
+    {
+     "tema": "O dom do temor de Deus",
+     "texto": "Temor de Deus não é medo de Deus. É o respeito amoroso de quem reconhece a grandeza do Senhor e não quer ofendê-lo, como um filho que não quer magoar o pai que ama. A Bíblia diz que “o temor do Senhor é o princípio da sabedoria” (Sl 110(111),10). Esse dom nos ajuda a ter cuidado com o pecado, a levar Deus a sério e a viver na humildade. Ele nos livra da arrogância de achar que não precisamos de ninguém. Quem teme a Deus não teme mais nada. Peçamos hoje: Espírito Santo, dai-nos o dom do temor de Deus. Que vivamos na vossa presença com respeito e amor, evitando tudo o que vos ofende, e confiando sempre na vossa misericórdia."
+    },
+    {
+     "tema": "Os frutos do Espírito",
+     "texto": "Quando o Espírito Santo habita em nós, a nossa vida dá frutos. São Paulo os enumera: “amor, alegria, paz, paciência, bondade, benignidade, fidelidade, mansidão, domínio de si” (Gl 5,22-23). É pelos frutos que se reconhece a árvore. Não basta dizer que temos fé; ela aparece no modo como tratamos as pessoas, na paz que levamos, na paciência com os limites dos outros e com os nossos. Ao concluir esta novena, pedimos que o Espírito faça amadurecer esses frutos em nós e em nossa família. Peçamos hoje: Espírito Santo, renovai a face da terra e renovai o nosso coração. Fazei crescer em nós os vossos frutos e acolhei o pedido que vos apresentamos, segundo a vontade do Pai."
+    }
+   ],
+   "oracaoFinal": "Espírito Santo, Amor do Pai e do Filho, luz dos corações e consolador dos aflitos, nós vos adoramos e vos pedimos: vinde habitar em nós. Iluminai a nossa mente, aquecei o nosso coração e fortalecei a nossa vontade. Derramai os vossos sete dons sobre a Igreja, sobre o Papa e os bispos, sobre as nossas famílias e sobre cada um de nós. Consolai os que choram e dai paz aos que vivem em guerra. Acolhei o nosso pedido, segundo a vontade do Pai. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Novena de São Miguel Arcanjo",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Deus todo-poderoso, que criastes os anjos para vos louvar e para servir à salvação dos homens, nós vos agradecemos pela proteção de São Miguel e dos santos arcanjos. Nesta novena, queremos aprender com eles a fidelidade, a humildade e a coragem. Defendei-nos de todo mal e conduzi-nos pelo caminho do bem. Acolhei a nossa oração. Amém.",
+   "dias": [
+    {
+     "tema": "Quem como Deus?",
+     "texto": "O nome Miguel, na língua hebraica, quer dizer “Quem como Deus?”. É uma pergunta e, ao mesmo tempo, uma profissão de fé: ninguém é igual a Deus. O orgulho é querer ocupar o lugar de Deus, decidir sozinho o que é bom e o que é mau. São Miguel nos lembra que a verdadeira grandeza está em reconhecer que Deus é Deus e que nós somos suas criaturas, amadas por ele. Essa humildade não nos diminui; ao contrário, nos dá paz, porque não precisamos carregar o mundo nas costas. Peçamos hoje: São Miguel Arcanjo, livrai-nos do orgulho e da autossuficiência. Ensinai-nos a dar a Deus o primeiro lugar em nossa vida e a confiar nele mais do que em nossas próprias forças."
+    },
+    {
+     "tema": "O combate contra o mal",
+     "texto": "O livro do Apocalipse descreve uma batalha no céu: “Miguel e os seus anjos guerrearam contra o dragão” (Ap 12,7). O dragão representa o demônio, o inimigo de Deus e da humanidade. A Igreja ensina que o mal existe e que há um combate espiritual em nossa vida. Mas não devemos viver com medo: Cristo já venceu o mal pela sua cruz e ressurreição. As armas do cristão são a oração, a Palavra de Deus, os sacramentos e a caridade. São Miguel é o símbolo dessa vitória de Deus. Peçamos hoje: São Miguel Arcanjo, defendei-nos no combate contra o mal. Protegei-nos das tentações, das mentiras e das divisões, e fortalecei-nos na fé, para que permaneçamos sempre do lado de Deus."
+    },
+    {
+     "tema": "Protetor do povo de Deus",
+     "texto": "No livro de Daniel, São Miguel é chamado de “o grande príncipe, que protege os filhos do teu povo” (Dn 12,1). Desde o Antigo Testamento, ele é visto como defensor do povo de Deus nas horas de angústia. Por isso a Igreja sempre o invocou como seu protetor. Em tempos de perseguição, de crise e de confusão, os cristãos recorreram a São Miguel. Também hoje a Igreja enfrenta dificuldades por fora e feridas por dentro. Precisamos de proteção e de conversão. Peçamos hoje: São Miguel Arcanjo, protetor do povo de Deus, defendei a Igreja. Guardai o Papa, os bispos, os padres e todos os fiéis. Protegei os cristãos perseguidos no mundo e ajudai-nos a ser uma Igreja santa e unida."
+    },
+    {
+     "tema": "Firmeza sem ódio",
+     "texto": "A Carta de São Judas conta que o arcanjo Miguel, ao enfrentar o diabo, não usou palavras de insulto, mas disse apenas: “Que o Senhor te repreenda” (Jd 9). Que lição para nós! Mesmo no combate contra o mal, São Miguel não se deixou levar pela raiva. Deixou o julgamento para Deus. Muitas vezes, diante de injustiças ou de pessoas que nos ferem, temos vontade de responder com xingamentos e ódio. Mas o mal não se vence com mais mal. Podemos ser firmes na verdade sem perder a mansidão. Peçamos hoje: São Miguel Arcanjo, ensinai-nos a enfrentar as dificuldades com firmeza e sem ódio. Guardai a nossa língua das ofensas e entregai a Deus o julgamento daquilo que não podemos resolver."
+    },
+    {
+     "tema": "Servidores de Deus",
+     "texto": "Os anjos são criaturas espirituais, criadas por Deus. A Carta aos Hebreus diz que são “espíritos a serviço de Deus, enviados para servir aos que devem herdar a salvação” (Hb 1,14). Eles adoram a Deus sem cessar e cuidam de nós. São Miguel, o primeiro entre eles na devoção da Igreja, é exemplo de serviço fiel. Os anjos nos lembram que o mundo é maior do que aquilo que vemos e que Deus age de muitas maneiras para nos ajudar. Também nós somos chamados a servir, cada um com os dons que recebeu. Peçamos hoje: São Miguel e todos os santos anjos, ensinai-nos a adorar a Deus com alegria e a servir os irmãos com generosidade. Que não nos falte disposição para fazer o bem."
+    },
+    {
+     "tema": "São Gabriel, o mensageiro",
+     "texto": "No dia 29 de setembro, a Igreja celebra também os arcanjos Gabriel e Rafael. Gabriel é o mensageiro das grandes notícias de Deus. Ele anunciou a Zacarias o nascimento de João Batista, dizendo: “Eu sou Gabriel, que assisto diante de Deus” (Lc 1,19). E foi enviado a Nazaré para anunciar a Maria que ela seria a mãe do Salvador (Lc 1,26-27). Gabriel nos lembra que Deus fala, que ele tem uma palavra para nós, e que essa palavra é boa notícia. Precisamos estar atentos para ouvi-la, na Bíblia, na oração, na voz da Igreja. Peçamos hoje: São Gabriel Arcanjo, ajudai-nos a escutar a Palavra de Deus e a acolhê-la como Maria. Que sejamos também mensageiros de boas notícias e de esperança para os outros."
+    },
+    {
+     "tema": "São Rafael, o companheiro",
+     "texto": "O livro de Tobias conta como o arcanjo Rafael acompanhou o jovem Tobias numa longa viagem, protegendo-o, aconselhando-o e ajudando a curar a cegueira de seu pai, Tobit. No fim, revelou: “Eu sou Rafael, um dos sete anjos que estão diante do Senhor” (Tb 12,15). O nome Rafael quer dizer “Deus cura”. Por isso ele é invocado pelos doentes, pelos viajantes e pelos que procuram um bom casamento. Rafael caminha conosco discretamente, como um amigo. Peçamos hoje: São Rafael Arcanjo, acompanhai os que viajam e protegei-os nas estradas. Intercedei pelos doentes, pelos médicos e pelos enfermeiros. Abençoai os noivos e os casais, e curai as feridas do nosso corpo e do nosso coração, se for da vontade de Deus."
+    },
+    {
+     "tema": "Os anjos da guarda",
+     "texto": "Jesus disse, falando das crianças: “Os seus anjos nos céus veem continuamente a face de meu Pai” (Mt 18,10). A Igreja ensina que cada pessoa tem um anjo que a protege e a conduz durante a vida. Muitos de nós aprendemos na infância a rezar ao Santo Anjo da Guarda. É bonito retomar essa oração na idade madura e confiar-lhe os nossos dias. O anjo da guarda não tira a nossa liberdade, mas nos inspira o bem, nos protege dos perigos e nos acompanha até o fim. Peçamos hoje: Santo Anjo da Guarda, obrigado por cuidar de nós desde o nosso nascimento. Protegei-nos de dia e de noite, guardai as nossas crianças e os nossos idosos, e conduzi-nos sempre pelo caminho de Deus."
+    },
+    {
+     "tema": "Na hora da nossa morte",
+     "texto": "A tradição da Igreja sempre pediu a São Miguel que acompanhe as almas na hora da morte e as apresente a Deus. Na antiga liturgia pelos falecidos, pedia-se que o porta-estandarte São Miguel conduzisse as almas à luz santa. A morte é o momento mais importante da vida, a passagem para o encontro definitivo com o Senhor. Não precisamos temê-la, se vivemos na graça de Deus e confiamos na sua misericórdia. Os anjos nos acompanham também nessa hora. Peçamos hoje: São Miguel Arcanjo, assisti-nos na hora da nossa morte. Acompanhai os agonizantes deste dia e os que morrem sozinhos. Rezamos também pelos nossos falecidos. Ao terminar esta novena, apresentai a Deus o nosso pedido, segundo a sua vontade."
+    }
+   ],
+   "oracaoFinal": "São Miguel Arcanjo, príncipe dos exércitos celestes, defensor do povo de Deus, nós recorremos à vossa proteção. Defendei-nos no combate contra o mal, guardai as nossas famílias e a Igreja, e afastai de nós tudo o que nos separa de Deus. São Gabriel, ajudai-nos a acolher a Palavra; São Rafael, curai e acompanhai os nossos passos; Santo Anjo da Guarda, protegei-nos dia e noite. Apresentai a Deus o pedido que trazemos e assisti-nos na hora da nossa morte. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Novena de Santa Teresinha do Menino Jesus",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Deus, nosso Pai, que revelais os segredos do vosso Reino aos pequenos, nós vos agradecemos por Santa Teresinha do Menino Jesus, que nos ensinou o caminho da confiança e do amor. Nesta novena, queremos aprender com ela a fazer as pequenas coisas com grande amor e a nos entregar a vós como crianças. Por sua intercessão, acolhei a nossa oração. Amém.",
+   "dias": [
+    {
+     "tema": "Uma família santa",
+     "texto": "Teresa Martin nasceu em 2 de janeiro de 1873, em Alençon, na França. Era a caçula de nove filhos, dos quais cinco meninas chegaram à idade adulta. Seus pais, Luís e Zélia Martin, eram cristãos fervorosos, trabalhadores e caridosos; foram canonizados em 2015. Em casa, rezava-se junto, ia-se à Missa e ajudava-se os pobres. Teresa cresceu cercada de carinho e de fé. A santidade dela começou no lar, no exemplo dos pais. Muitos de nós devemos a fé a uma família assim, simples e devota. Peçamos hoje: Santa Teresinha, abençoai as nossas famílias. Ajudai os pais e os avós a viver a fé com alegria, e fazei dos nossos lares lugares de oração, de trabalho honesto e de caridade."
+    },
+    {
+     "tema": "A dor e o sorriso",
+     "texto": "Quando Teresa tinha quatro anos, sua mãe morreu de câncer. A família mudou-se para Lisieux, e a menina, antes alegre, tornou-se muito sensível e chorosa. Aos dez anos ficou gravemente doente. Ela mesma contou, mais tarde, que foi curada quando a imagem de Nossa Senhora que estava em seu quarto lhe pareceu sorrir. Teresa conheceu desde cedo a dor da perda. Também nós carregamos lutos, às vezes desde a infância. Maria, com seu sorriso de mãe, nos consola e nos devolve a esperança. Peçamos hoje: Santa Teresinha, que conhecestes a dor de perder a mãe, consolai os órfãos e os que estão de luto. Ajudai-nos a sentir o carinho de Maria nas horas de tristeza e a reencontrar a alegria de viver."
+    },
+    {
+     "tema": "A graça do Natal",
+     "texto": "Teresa contou que, na noite de Natal de 1886, ao voltar da Missa, ouviu o pai fazer um comentário cansado sobre os seus presentes. Antes, ela teria chorado. Mas naquela noite, segurou as lágrimas e recebeu os presentes com alegria, pensando no pai. Ela entendeu que Jesus lhe tinha dado força para vencer a si mesma e começar a viver para os outros. Chamou esse momento de sua conversão. A santidade começa assim, com pequenas vitórias sobre o nosso egoísmo e a nossa sensibilidade ferida. Peçamos hoje: Santa Teresinha, alcançai-nos a graça de vencer o nosso amor-próprio. Que não nos deixemos dominar pelas mágoas pequenas, e que saibamos pensar primeiro na felicidade dos outros."
+    },
+    {
+     "tema": "O Carmelo aos quinze anos",
+     "texto": "Teresa desejava entrar no Carmelo de Lisieux, onde já estavam duas irmãs suas, mas era muito jovem. Foi até Roma com o pai e, numa audiência, pediu ao Papa Leão XIII a permissão. O Papa respondeu que entraria se fosse a vontade de Deus. Pouco tempo depois, aos quinze anos, ela foi aceita, em abril de 1888, e recebeu o nome de Teresa do Menino Jesus e da Sagrada Face. Teresa mostrou perseverança, mas também aceitou esperar. Às vezes Deus nos pede insistência; outras vezes, paciência. Peçamos hoje: Santa Teresinha, ajudai os jovens que sentem o chamado de Deus. Dai-nos perseverança em nossos bons desejos e paciência para esperar o tempo de Deus, que é sempre o melhor."
+    },
+    {
+     "tema": "O pequeno caminho",
+     "texto": "Teresa se sentia pequena demais para ser santa como os grandes santos. Então descobriu o que chamou de pequeno caminho: a confiança de uma criança nos braços do pai. Ela não precisava subir sozinha a escada da santidade; Jesus a levaria no colo. Encontrou na Bíblia a frase: “Se alguém é pequenino, venha a mim” (Pr 9,4). E entendeu que Deus ama a fraqueza que se entrega a ele. Esse caminho é para todos, especialmente para os que se sentem fracos, doentes ou incapazes. Peçamos hoje: Santa Teresinha, ensinai-nos o vosso pequeno caminho. Que não desanimemos com as nossas limitações, mas nos entreguemos a Deus com a confiança de uma criança que sabe que é amada."
+    },
+    {
+     "tema": "Pequenas coisas com amor",
+     "texto": "No convento, a vida de Teresa era simples e escondida: oração, trabalho, convivência com as irmãs. Ela procurou transformar cada pequeno gesto num ato de amor: sorrir para uma irmã que a irritava, aceitar sem queixas um trabalho cansativo, não se desculpar quando acusada injustamente. Dizia que o que importa não é a grandeza das obras, mas o amor com que são feitas. Também a nossa vida é feita de pequenas coisas: lavar a louça, cuidar do neto, tomar o remédio na hora, ouvir alguém com paciência. Tudo pode ser oferecido a Deus. Peçamos hoje: Santa Teresinha, ensinai-nos a fazer as coisas pequenas com grande amor. Ajudai-nos a ter paciência com as pessoas difíceis e a sorrir mesmo quando custa."
+    },
+    {
+     "tema": "Padroeira das missões",
+     "texto": "Teresa nunca saiu do convento depois de entrar, mas tinha um coração missionário. Rezava e oferecia sacrifícios pelos missionários, e trocou cartas com dois padres que trabalhavam em terras distantes, apoiando-os como irmã espiritual. Ela descobriu que a sua vocação era o amor, que é o coração da Igreja. Por isso, em 1927, o Papa Pio XI a proclamou padroeira das missões, junto com São Francisco Xavier. Isso nos mostra que, mesmo sem sair de casa, podemos ser missionários pela oração e pelo oferecimento. Peçamos hoje: Santa Teresinha, padroeira das missões, abençoai os missionários e missionárias. Ajudai-nos a rezar por eles e a oferecer as nossas dores e limitações pela evangelização do mundo."
+    },
+    {
+     "tema": "A noite da fé",
+     "texto": "No último ano e meio de vida, Teresa sofreu de tuberculose, com muitas dores. Além disso, passou por uma grande prova interior: sentia escuridão na fé, como se o céu estivesse fechado. Ainda assim, continuou a fazer atos de fé e de amor, mesmo sem sentir consolo. Ela mostra que a fé não depende de sentimentos. Muitos doentes e idosos passam por noites escuras, quando a oração parece vazia. Teresa nos ensina a continuar dizendo a Jesus que o amamos, mesmo assim. Morreu em 30 de setembro de 1897, com vinte e quatro anos. Suas últimas palavras foram: “Meu Deus, eu vos amo”. Peçamos hoje: Santa Teresinha, sustentai os que sofrem na fé. Dai-lhes perseverança e confiança, mesmo na escuridão."
+    },
+    {
+     "tema": "Fazer o bem na terra",
+     "texto": "Pouco antes de morrer, Teresa disse que desejava passar o seu céu fazendo o bem na terra. Por isso o povo a imagina derramando sobre o mundo uma chuva de rosas, isto é, de graças. Seus escritos, reunidos no livro História de uma Alma, espalharam-se pelo mundo e tocaram milhões de pessoas. Foi canonizada em 1925 e, em 1997, o Papa João Paulo II a declarou Doutora da Igreja. A rosa é sinal do seu amor e da sua intercessão, não uma condição para que Deus nos ouça. Ao concluir esta novena, confiamos a ela o nosso pedido. Peçamos hoje: Santa Teresinha, apresentai a Deus o que trazemos no coração. Alcançai-nos a graça de amar a Jesus com confiança e de aceitar a sua vontade com paz."
+    }
+   ],
+   "oracaoFinal": "Santa Teresinha do Menino Jesus e da Sagrada Face, que vivestes com tanta confiança no amor de Deus, ensinai-nos o vosso pequeno caminho. Ajudai-nos a fazer as coisas simples de cada dia com grande amor, a aceitar as nossas fraquezas e a nos entregar a Deus como crianças. Sustentai os doentes, os que sofrem na fé e os missionários. Vós que prometestes fazer o bem na terra, apresentai a Jesus o pedido que vos confiamos, segundo a sua vontade. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Novena de São Francisco de Assis",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Senhor Jesus, que chamastes São Francisco de Assis a seguir o vosso Evangelho com simplicidade e alegria, nós vos agradecemos pelo seu exemplo de pobreza, de paz e de amor a todas as criaturas. Nesta novena, queremos aprender com ele a despojar-nos do que nos pesa e a viver como irmãos. Por sua intercessão, acolhei a nossa oração. Amém.",
+   "dias": [
+    {
+     "tema": "O jovem que sonhava com glória",
+     "texto": "Francisco nasceu em Assis, na Itália, por volta de 1181, filho de um rico comerciante de tecidos. Na juventude, gostava de festas, de roupas bonitas e de amigos. Sonhava em ser cavaleiro e conquistar fama. Participou de uma guerra entre Assis e Perúgia, foi feito prisioneiro e ficou cerca de um ano na prisão. Depois adoeceu. Nesse tempo de fraqueza, começou a perceber que a glória do mundo não enchia o seu coração. Muitas vezes é nas derrotas e doenças que Deus nos fala mais claramente. Peçamos hoje: São Francisco, ajudai-nos a descobrir o que realmente dá sentido à vida. Que as nossas fraquezas e decepções sejam ocasião de encontrar Deus, e que não busquemos a nossa glória, mas a dele."
+    },
+    {
+     "tema": "Reconstrói a minha casa",
+     "texto": "Contam os primeiros biógrafos de São Francisco que, rezando na pequena igreja de São Damião, que estava em ruínas, ele ouviu o crucifixo lhe dizer: “Francisco, vai e repara a minha casa”. No começo, ele entendeu isso ao pé da letra e pôs-se a reconstruir com as próprias mãos aquela igreja e outras capelas. Só mais tarde compreendeu que Deus o chamava a renovar a Igreja inteira com o testemunho do Evangelho. Cada um de nós pode reparar a casa de Deus: na família, na paróquia, no bairro, com oração, perdão e serviço. Peçamos hoje: São Francisco, ajudai-nos a amar a Igreja e a trabalhar por ela. Que sejamos pedras vivas, dispostos a reconstruir o que está ferido em nossas comunidades."
+    },
+    {
+     "tema": "Despojado diante do bispo",
+     "texto": "O pai de Francisco ficou furioso ao vê-lo gastar dinheiro com os pobres e com as igrejas, e o levou ao bispo de Assis. Diante de todos, Francisco devolveu ao pai o dinheiro e até as roupas que vestia, dizendo que dali em diante chamaria de Pai somente a Deus, que está nos céus. O bispo o cobriu com o seu manto. Foi um gesto radical de confiança em Deus. Nem todos são chamados a deixar tudo como Francisco, mas todos somos chamados a não ser escravos dos bens. Jesus disse: “Não podeis servir a Deus e ao dinheiro” (Mt 6,24). Peçamos hoje: São Francisco, livrai-nos do apego ao dinheiro e às coisas. Ensinai-nos a confiar na providência do Pai e a partilhar com quem precisa."
+    },
+    {
+     "tema": "O abraço ao leproso",
+     "texto": "No seu Testamento, escrito no fim da vida, Francisco conta que antes lhe parecia muito amargo ver os leprosos, mas que o Senhor o conduziu até eles, e ele usou de misericórdia; e aquilo que antes era amargo transformou-se em doçura para a alma e para o corpo. Os leprosos eram excluídos da sociedade. Francisco venceu a repugnância, abraçou-os e cuidou deles. Ali encontrou Cristo. Todos temos os nossos leprosos: pessoas que evitamos, que nos causam desconforto, que preferimos não ver. Peçamos hoje: São Francisco, ajudai-nos a vencer a repugnância e o preconceito. Dai-nos coragem para nos aproximar dos doentes, dos moradores de rua e dos excluídos, e reconhecer neles o rosto de Jesus."
+    },
+    {
+     "tema": "Irmãos no Evangelho",
+     "texto": "Outros jovens começaram a seguir Francisco. Ele não queria fundar uma grande instituição, mas viver o Evangelho ao pé da letra, com simplicidade. Por volta de 1209, foi a Roma com os primeiros companheiros e o Papa Inocêncio III aprovou de viva voz o seu modo de vida. Assim nasceram os Frades Menores. Pouco depois, Santa Clara também deixou tudo para seguir esse caminho, dando origem às Irmãs Clarissas. Francisco chamava todos de irmãos e queria que vivessem com alegria, sem querer mandar uns nos outros. Peçamos hoje: São Francisco, abençoai os frades, as irmãs e todos os que seguem o vosso caminho. Ajudai-nos a viver como irmãos em nossas famílias e comunidades, sem orgulho e com alegria."
+    },
+    {
+     "tema": "Mensageiro da paz",
+     "texto": "Francisco saudava as pessoas desejando-lhes a paz do Senhor. Numa época de guerras e cruzadas, em 1219, ele foi ao Egito e, desarmado, encontrou-se com o sultão al-Kamil, chefe muçulmano, para falar de Cristo. Foi recebido com respeito e voltou em paz. Esse encontro mostra a sua coragem e o seu desejo de anunciar o Evangelho pelo diálogo e pelo testemunho, não pela violência. Jesus disse: “Felizes os que promovem a paz” (Mt 5,9). Em nossos dias, tão cheios de agressividade, até nas redes e nas conversas de família, precisamos de pessoas de paz. Peçamos hoje: São Francisco, fazei de nós mensageiros da paz. Ajudai-nos a dialogar com respeito, a evitar brigas e a desejar o bem até a quem pensa diferente."
+    },
+    {
+     "tema": "O presépio de Greccio",
+     "texto": "No Natal de 1223, na aldeia de Greccio, Francisco quis ver com os olhos a pobreza em que Jesus nasceu. Preparou uma manjedoura com feno, um boi e um jumento, e ali, numa gruta, foi celebrada a Missa da noite de Natal, com o povo reunido. Francisco pregou com grande ternura sobre o Menino de Belém. Daí se espalhou o costume de montar o presépio. Francisco amava a humildade de Deus, que se fez pequeno por nós, e a humildade de Jesus na Eucaristia. Peçamos hoje: São Francisco, ensinai-nos a contemplar o amor de Deus que se fez criança. Que o presépio em nossas casas nos lembre a simplicidade, e que a Missa seja para nós sempre um encontro com Jesus humilde."
+    },
+    {
+     "tema": "As chagas de Cristo",
+     "texto": "Em 1224, Francisco retirou-se para rezar no monte Alverne. Ali recebeu no corpo as chagas de Cristo, nas mãos, nos pés e no lado, como testemunharam seus companheiros. Foi a marca do seu amor a Jesus crucificado, a quem quis se parecer em tudo. Nos últimos anos de vida, Francisco sofreu muito, com doenças nos olhos e no corpo. Mesmo assim, conservou a alegria. São Paulo escreve: “Trago no meu corpo as marcas de Jesus” (Gl 6,17). Peçamos hoje: São Francisco, ajudai-nos a amar Jesus crucificado. Que as nossas dores e doenças, unidas à cruz de Cristo, não nos tirem a alegria nem a fé. Consolai os doentes e os que sofrem dores constantes."
+    },
+    {
+     "tema": "Cântico das criaturas e irmã morte",
+     "texto": "Já doente e quase cego, Francisco compôs o Cântico do Irmão Sol, um louvor a Deus por todas as criaturas: o sol, a lua, as estrelas, o vento, a água, o fogo, a terra. Chamava todas de irmãos e irmãs. No final, acrescentou um louvor pela irmã morte corporal. Ele via a criação como dom de Deus, a ser cuidado com respeito. Morreu em 3 de outubro de 1226, junto à capela da Porciúncula, deitado no chão, em pobreza. Foi canonizado dois anos depois. Peçamos hoje: São Francisco, ensinai-nos a louvar a Deus pela beleza da criação e a cuidar dela. Ajudai-nos a acolher a irmã morte com serenidade, quando chegar a hora. Apresentai a Deus o pedido desta novena."
+    }
+   ],
+   "oracaoFinal": "Glorioso São Francisco de Assis, pobre e humilde seguidor de Jesus, que amastes a Deus de todo o coração e vistes em cada criatura um irmão, intercedei por nós. Ajudai-nos a viver com simplicidade, a partilhar com os pobres, a cuidar da criação e a levar a paz por onde passarmos. Livrai-nos do apego às coisas e do orgulho. Consolai os doentes e os que sofrem. Apresentai a Jesus o pedido que trazemos no coração, e alcançai-nos a graça de aceitar a vontade do Pai. Amém.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}
