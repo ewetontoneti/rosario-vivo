@@ -6,6 +6,7 @@ import '../features/me/me_screen.dart';
 import '../features/novenas/novena_screen.dart';
 import '../features/novenas/novenas_screen.dart';
 import '../features/prayers/prayer_view_screen.dart';
+import '../features/reminders/reminders_screen.dart';
 import '../features/prayers/prayers_screen.dart';
 import '../features/rosary/prayer_screen.dart';
 import '../features/rosary/rosary_done_screen.dart';
@@ -91,7 +92,18 @@ final routerProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            routes: [GoRoute(path: '/eu', builder: (_, _) => const MeScreen())],
+            routes: [
+              GoRoute(
+                path: '/eu',
+                builder: (_, _) => const MeScreen(),
+                routes: [
+                  GoRoute(
+                    path: 'lembretes',
+                    builder: (_, _) => const RemindersScreen(),
+                  ),
+                ],
+              ),
+            ],
           ),
         ],
       ),

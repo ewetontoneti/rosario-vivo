@@ -46,6 +46,9 @@ dependencies:
   audio_service: ^0.18.19
   audio_session: ^0.2.4
   url_launcher: ^6.3.3
+  flutter_local_notifications: 23.0.4
+  timezone: 0.11.2
+  flutter_timezone: 5.1.1
 
 dev_dependencies:
   flutter_test:

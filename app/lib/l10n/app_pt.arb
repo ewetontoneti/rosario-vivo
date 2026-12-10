@@ -245,5 +245,29 @@
   "novenaNotFound": "Novena não encontrada.",
   "saintOfDay": "Santo do dia",
   "readMore": "Ler mais",
-  "readLess": "Ler menos"
+  "readLess": "Ler menos",
+  "reminders": "Lembretes",
+  "reminderRosary": "Lembrar do terço todo dia",
+  "reminderTime": "Horário: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Ângelus ao meio-dia",
+  "reminderAngelusHint": "No Tempo Pascal, a Rainha do Céu.",
+  "reminderNovena": "Lembrar da novena em andamento",
+  "reminderNovenaHint": "Todo dia, até terminar a novena.",
+  "reminderNovenaStart": "Avisar quando uma novena começar",
+  "reminderNovenaStartHint": "Às 9h do primeiro dia de cada novena.",
+  "remindersDenied": "Para receber lembretes, permita as notificações do Rosário Vivo nos ajustes do celular.",
+  "reminderRosaryTitle": "Hora do terço",
+  "reminderRosaryBody": "Vamos rezar o terço de hoje?",
+  "reminderAngelusTitle": "Ângelus",
+  "reminderReginaTitle": "Rainha do Céu",
+  "reminderAngelusBody": "Meio-dia: um momento com Nossa Senhora.",
+  "reminderNovenaBody": "Hora de rezar o dia da sua novena.",
+  "reminderNovenaStartTitle": "Começa hoje uma novena"
 }

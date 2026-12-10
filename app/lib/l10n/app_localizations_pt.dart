@@ -403,4 +403,58 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get readLess => 'Ler menos';
+
+  @override
+  String get reminders => 'Lembretes';
+
+  @override
+  String get reminderRosary => 'Lembrar do terço todo dia';
+
+  @override
+  String reminderTime(String time) {
+    return 'Horário: $time';
+  }
+
+  @override
+  String get reminderAngelus => 'Ângelus ao meio-dia';
+
+  @override
+  String get reminderAngelusHint => 'No Tempo Pascal, a Rainha do Céu.';
+
+  @override
+  String get reminderNovena => 'Lembrar da novena em andamento';
+
+  @override
+  String get reminderNovenaHint => 'Todo dia, até terminar a novena.';
+
+  @override
+  String get reminderNovenaStart => 'Avisar quando uma novena começar';
+
+  @override
+  String get reminderNovenaStartHint => 'Às 9h do primeiro dia de cada novena.';
+
+  @override
+  String get remindersDenied =>
+      'Para receber lembretes, permita as notificações do Rosário Vivo nos ajustes do celular.';
+
+  @override
+  String get reminderRosaryTitle => 'Hora do terço';
+
+  @override
+  String get reminderRosaryBody => 'Vamos rezar o terço de hoje?';
+
+  @override
+  String get reminderAngelusTitle => 'Ângelus';
+
+  @override
+  String get reminderReginaTitle => 'Rainha do Céu';
+
+  @override
+  String get reminderAngelusBody => 'Meio-dia: um momento com Nossa Senhora.';
+
+  @override
+  String get reminderNovenaBody => 'Hora de rezar o dia da sua novena.';
+
+  @override
+  String get reminderNovenaStartTitle => 'Começa hoje uma novena';
 }

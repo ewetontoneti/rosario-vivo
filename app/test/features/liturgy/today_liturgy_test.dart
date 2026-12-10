@@ -113,7 +113,9 @@ void main() {
     final c = find.textContaining('romcal');
     await t.scrollUntilVisible(c, 200);
     expect(c, findsOneWidget);
-    expect(find.textContaining('LiturgicalCalendarAPI'), findsOneWidget);
+    final api = find.textContaining('LiturgicalCalendarAPI');
+    await t.scrollUntilVisible(api, 200);
+    expect(api, findsOneWidget);
   });
 
   testWidgets('M3: Finados não aparece como Solenidade', (t) async {

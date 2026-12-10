@@ -74,6 +74,12 @@ class MeScreen extends ConsumerWidget {
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.go('/terco/ajustes'),
           ),
+          ListTile(
+            leading: const Icon(Icons.notifications_none),
+            title: Text(l.reminders),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.go('/eu/lembretes'),
+          ),
           const Divider(height: 32),
           Text(l.creditsVoices, style: text.bodySmall),
           const SizedBox(height: 8),

@@ -777,6 +777,108 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ler menos'**
   String get readLess;
+
+  /// No description provided for @reminders.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lembretes'**
+  String get reminders;
+
+  /// No description provided for @reminderRosary.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lembrar do terço todo dia'**
+  String get reminderRosary;
+
+  /// No description provided for @reminderTime.
+  ///
+  /// In pt, this message translates to:
+  /// **'Horário: {time}'**
+  String reminderTime(String time);
+
+  /// No description provided for @reminderAngelus.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ângelus ao meio-dia'**
+  String get reminderAngelus;
+
+  /// No description provided for @reminderAngelusHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'No Tempo Pascal, a Rainha do Céu.'**
+  String get reminderAngelusHint;
+
+  /// No description provided for @reminderNovena.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lembrar da novena em andamento'**
+  String get reminderNovena;
+
+  /// No description provided for @reminderNovenaHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Todo dia, até terminar a novena.'**
+  String get reminderNovenaHint;
+
+  /// No description provided for @reminderNovenaStart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Avisar quando uma novena começar'**
+  String get reminderNovenaStart;
+
+  /// No description provided for @reminderNovenaStartHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Às 9h do primeiro dia de cada novena.'**
+  String get reminderNovenaStartHint;
+
+  /// No description provided for @remindersDenied.
+  ///
+  /// In pt, this message translates to:
+  /// **'Para receber lembretes, permita as notificações do Rosário Vivo nos ajustes do celular.'**
+  String get remindersDenied;
+
+  /// No description provided for @reminderRosaryTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hora do terço'**
+  String get reminderRosaryTitle;
+
+  /// No description provided for @reminderRosaryBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vamos rezar o terço de hoje?'**
+  String get reminderRosaryBody;
+
+  /// No description provided for @reminderAngelusTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ângelus'**
+  String get reminderAngelusTitle;
+
+  /// No description provided for @reminderReginaTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rainha do Céu'**
+  String get reminderReginaTitle;
+
+  /// No description provided for @reminderAngelusBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Meio-dia: um momento com Nossa Senhora.'**
+  String get reminderAngelusBody;
+
+  /// No description provided for @reminderNovenaBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hora de rezar o dia da sua novena.'**
+  String get reminderNovenaBody;
+
+  /// No description provided for @reminderNovenaStartTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começa hoje uma novena'**
+  String get reminderNovenaStartTitle;
 }
 
 class _AppLocalizationsDelegate

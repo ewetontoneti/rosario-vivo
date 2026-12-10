@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -5,6 +7,10 @@ import 'core/current_day.dart';
 import 'core/router.dart';
 import 'core/theme/rv_theme.dart';
 import 'features/me/display_settings.dart';
+import 'features/novenas/novena_progress.dart';
+import 'features/reminders/notifier_port.dart';
+import 'features/reminders/reminder_settings.dart';
+import 'features/reminders/reminder_sync.dart';
 import 'features/rosary/rosary_session.dart';
 import 'l10n/app_localizations.dart';
 
@@ -16,19 +22,43 @@ class RosarioVivoApp extends ConsumerStatefulWidget {
 }
 
 class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
-  // Ao voltar do segundo plano, confere se o dia virou.
+  // Ao voltar do segundo plano, confere se o dia (ou o fuso) mudou.
   late final _lifecycle = AppLifecycleListener(
-    onResume: () => ref.read(currentDayProvider.notifier).refresh(),
+    onResume: () {
+      ref.read(currentDayProvider.notifier).refresh();
+      unawaited(ref.read(reminderSyncProvider).checkTimezone());
+    },
   );
+  StreamSubscription<String>? _taps;
 
   @override
   void initState() {
     super.initState();
     _lifecycle;
+    // Reagenda os lembretes quando muda o dia, um ajuste ou a novena.
+    void sync() => unawaited(ref.read(reminderSyncProvider).run());
+    ref
+      ..listenManual(currentDayProvider, (_, _) => sync())
+      ..listenManual(reminderSettingsProvider, (_, _) => sync())
+      ..listenManual(novenaProgressProvider, (_, _) => sync());
+    sync();
+    // Toque num lembrete abre a tela dele.
+    final port = ref.read(notifierProvider);
+    _taps = port.taps.listen(_open);
+    unawaited(
+      port.launchRoute().then((r) {
+        if (r != null) _open(r);
+      }),
+    );
+  }
+
+  void _open(String route) {
+    if (mounted) ref.read(routerProvider).go(route);
   }
 
   @override
   void dispose() {
+    _taps?.cancel();
     _lifecycle.dispose();
     super.dispose();
   }
