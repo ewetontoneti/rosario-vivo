@@ -657,6 +657,108 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Tirar {title} das favoritas'**
   String removeFavorite(String title);
+
+  /// No description provided for @novenas.
+  ///
+  /// In pt, this message translates to:
+  /// **'Novenas'**
+  String get novenas;
+
+  /// No description provided for @novenaStart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começar a novena'**
+  String get novenaStart;
+
+  /// No description provided for @novenaDayOf.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dia {n} de 9'**
+  String novenaDayOf(int n);
+
+  /// No description provided for @novenaPrayedDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezei o dia {n}'**
+  String novenaPrayedDay(int n);
+
+  /// No description provided for @novenaPrayedToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezado hoje'**
+  String get novenaPrayedToday;
+
+  /// No description provided for @novenaDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Novena concluída. Deus seja louvado!'**
+  String get novenaDone;
+
+  /// No description provided for @novenaStartsOn.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começa em {date}'**
+  String novenaStartsOn(String date);
+
+  /// No description provided for @novenaInProgress.
+  ///
+  /// In pt, this message translates to:
+  /// **'Em andamento · dia {n} de 9'**
+  String novenaInProgress(int n);
+
+  /// No description provided for @novenaCard.
+  ///
+  /// In pt, this message translates to:
+  /// **'{title} · dia {n} de 9'**
+  String novenaCard(String title, int n);
+
+  /// No description provided for @novenaPray.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rezar'**
+  String get novenaPray;
+
+  /// No description provided for @novenaSwitchTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Trocar de novena?'**
+  String get novenaSwitchTitle;
+
+  /// No description provided for @novenaSwitchBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está rezando a {title}. Se trocar, ela para no dia em que está.'**
+  String novenaSwitchBody(String title);
+
+  /// No description provided for @novenaSwitch.
+  ///
+  /// In pt, this message translates to:
+  /// **'Trocar'**
+  String get novenaSwitch;
+
+  /// No description provided for @novenaOpening.
+  ///
+  /// In pt, this message translates to:
+  /// **'Para começar'**
+  String get novenaOpening;
+
+  /// No description provided for @novenaClosingPrayer.
+  ///
+  /// In pt, this message translates to:
+  /// **'Oração final'**
+  String get novenaClosingPrayer;
+
+  /// No description provided for @novenaStop.
+  ///
+  /// In pt, this message translates to:
+  /// **'Parar esta novena'**
+  String get novenaStop;
+
+  /// No description provided for @novenaNotFound.
+  ///
+  /// In pt, this message translates to:
+  /// **'Novena não encontrada.'**
+  String get novenaNotFound;
 }
 
 class _AppLocalizationsDelegate

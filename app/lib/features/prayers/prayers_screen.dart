@@ -42,6 +42,13 @@ class _PrayersScreenState extends ConsumerState<PrayersScreen> {
           onChanged: (v) => setState(() => _query = v),
         ),
       ),
+      if (q.isEmpty)
+        ListTile(
+          leading: const Icon(Icons.event_repeat),
+          title: Text(l.novenas, style: text.titleLarge),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => context.go('/oracoes/novenas'),
+        ),
     ];
     if (book != null) {
       if (q.isNotEmpty) {

@@ -1,0 +1,111 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../helpers/app_harness.dart';
+import '../../helpers/fixed_clock.dart';
+
+const antonio = 'Novena de Santo Antônio';
+
+Finder listScroll() => find
+    .descendant(of: find.byType(ListView), matching: find.byType(Scrollable))
+    .first;
+
+Future<void> go(WidgetTester t, String route) async {
+  GoRouter.of(t.element(find.byType(Scaffold).last)).go(route);
+  await t.pumpAndSettle();
+}
+
+Future<void> tapText(WidgetTester t, String s) async {
+  final f = find.text(s);
+  await t.scrollUntilVisible(f, 300, scrollable: listScroll());
+  await t.tap(f);
+  await t.pumpAndSettle();
+}
+
+void main() {
+  testWidgets('start_and_progress', (t) async {
+    await pumpApp(t, clock: FixedClock(DateTime(2027, 6, 1, 9)));
+    await go(t, '/oracoes/novenas/santo_antonio');
+    await t.tap(find.text('Começar a novena'));
+    await t.pumpAndSettle();
+    expect(find.text('Dia 1 de 9'), findsOneWidget);
+    await tapText(t, 'Rezei o dia 1');
+    expect(find.text('Rezado hoje'), findsOneWidget);
+    expect(find.text('Rezei o dia 2'), findsNothing);
+    await go(t, '/oracoes/novenas');
+    await go(t, '/oracoes/novenas/santo_antonio');
+    expect(find.text('Dia 1 de 9'), findsOneWidget);
+  });
+
+  testWidgets('resume_after_gap', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 10, 9)),
+      prefs: {'novena.andamento': 'santo_antonio|3|2027-06-01'},
+    );
+    await go(t, '/oracoes/novenas/santo_antonio');
+    expect(find.text('Dia 4 de 9'), findsOneWidget);
+    await t.scrollUntilVisible(
+      find.text('Rezei o dia 4'),
+      300,
+      scrollable: listScroll(),
+    );
+    expect(find.text('Rezei o dia 4'), findsOneWidget);
+  });
+
+  testWidgets('finish', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 12, 9)),
+      prefs: {'novena.andamento': 'santo_antonio|8|2027-06-11'},
+    );
+    await go(t, '/oracoes/novenas/santo_antonio');
+    await tapText(t, 'Rezei o dia 9');
+    expect(find.text('Novena concluída. Deus seja louvado!'), findsOneWidget);
+    await go(t, '/hoje');
+    expect(find.textContaining(antonio), findsNothing);
+  });
+
+  testWidgets('today_card', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 5, 9)),
+      prefs: {'novena.andamento': 'santo_antonio|3|2027-06-04'},
+    );
+    final card = find.text('$antonio · dia 4 de 9');
+    await t.scrollUntilVisible(card, 300, scrollable: listScroll());
+    expect(card, findsOneWidget);
+    await t.tap(find.byKey(const ValueKey('novena-card-pray')));
+    await t.pumpAndSettle();
+    expect(find.text('Dia 4 de 9'), findsOneWidget);
+  });
+
+  testWidgets('upcoming_hint', (t) async {
+    await pumpApp(t, clock: FixedClock(DateTime(2027, 9, 30, 9)));
+    await t.tap(find.text('Orações').last);
+    await t.pumpAndSettle();
+    await t.tap(find.text('Novenas'));
+    await t.pumpAndSettle();
+    final aparecida = find.text('Começa em 03/10');
+    await t.scrollUntilVisible(aparecida, 300, scrollable: listScroll());
+    expect(aparecida, findsOneWidget);
+  });
+
+  testWidgets('switch_novena', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 5, 9)),
+      prefs: {'novena.andamento': 'santo_antonio|3|2027-06-04'},
+    );
+    await go(t, '/oracoes/novenas/sao_jose');
+    await t.tap(find.text('Começar a novena'));
+    await t.pumpAndSettle();
+    expect(find.textContaining('Trocar'), findsWidgets);
+    await t.tap(find.text('Trocar'));
+    await t.pumpAndSettle();
+    expect(find.text('Dia 1 de 9'), findsOneWidget);
+    await go(t, '/oracoes/novenas/santo_antonio');
+    expect(find.text('Começar a novena'), findsOneWidget);
+  });
+}

@@ -180,5 +180,67 @@
         "type": "String"
       }
     }
-  }
+  },
+  "novenas": "Novenas",
+  "novenaStart": "Começar a novena",
+  "novenaDayOf": "Dia {n} de 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Rezei o dia {n}",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Rezado hoje",
+  "novenaDone": "Novena concluída. Deus seja louvado!",
+  "novenaStartsOn": "Começa em {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "Em andamento · dia {n} de 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · dia {n} de 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Rezar",
+  "novenaSwitchTitle": "Trocar de novena?",
+  "novenaSwitchBody": "Você está rezando a {title}. Se trocar, ela para no dia em que está.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Trocar",
+  "novenaOpening": "Para começar",
+  "novenaClosingPrayer": "Oração final",
+  "novenaStop": "Parar esta novena",
+  "novenaNotFound": "Novena não encontrada."
 }

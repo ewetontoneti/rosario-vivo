@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../features/me/me_screen.dart';
+import '../features/novenas/novena_screen.dart';
+import '../features/novenas/novenas_screen.dart';
 import '../features/prayers/prayer_view_screen.dart';
 import '../features/prayers/prayers_screen.dart';
 import '../features/rosary/prayer_screen.dart';
@@ -68,6 +70,17 @@ final routerProvider = Provider<GoRouter>((ref) {
                 path: '/oracoes',
                 builder: (_, _) => const PrayersScreen(),
                 routes: [
+                  GoRoute(
+                    path: 'novenas',
+                    builder: (_, _) => const NovenasScreen(),
+                    routes: [
+                      GoRoute(
+                        path: ':id',
+                        builder: (_, s) =>
+                            NovenaScreen(id: s.pathParameters['id']!),
+                      ),
+                    ],
+                  ),
                   GoRoute(
                     path: 'oracao/:id',
                     builder: (_, s) =>

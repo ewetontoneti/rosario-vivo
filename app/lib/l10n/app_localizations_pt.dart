@@ -331,4 +331,67 @@ class AppLocalizationsPt extends AppLocalizations {
   String removeFavorite(String title) {
     return 'Tirar $title das favoritas';
   }
+
+  @override
+  String get novenas => 'Novenas';
+
+  @override
+  String get novenaStart => 'Começar a novena';
+
+  @override
+  String novenaDayOf(int n) {
+    return 'Dia $n de 9';
+  }
+
+  @override
+  String novenaPrayedDay(int n) {
+    return 'Rezei o dia $n';
+  }
+
+  @override
+  String get novenaPrayedToday => 'Rezado hoje';
+
+  @override
+  String get novenaDone => 'Novena concluída. Deus seja louvado!';
+
+  @override
+  String novenaStartsOn(String date) {
+    return 'Começa em $date';
+  }
+
+  @override
+  String novenaInProgress(int n) {
+    return 'Em andamento · dia $n de 9';
+  }
+
+  @override
+  String novenaCard(String title, int n) {
+    return '$title · dia $n de 9';
+  }
+
+  @override
+  String get novenaPray => 'Rezar';
+
+  @override
+  String get novenaSwitchTitle => 'Trocar de novena?';
+
+  @override
+  String novenaSwitchBody(String title) {
+    return 'Você está rezando a $title. Se trocar, ela para no dia em que está.';
+  }
+
+  @override
+  String get novenaSwitch => 'Trocar';
+
+  @override
+  String get novenaOpening => 'Para começar';
+
+  @override
+  String get novenaClosingPrayer => 'Oração final';
+
+  @override
+  String get novenaStop => 'Parar esta novena';
+
+  @override
+  String get novenaNotFound => 'Novena não encontrada.';
 }
