@@ -34,9 +34,17 @@ void main() {
         );
       }
       expect(
-        (c['fonte'] as String).startsWith('https://commons.wikimedia.org/'),
+        (c['fonte'] as String).startsWith(
+          'https://commons.wikimedia.org/wiki/File:',
+        ),
         isTrue,
-        reason: '$chave: fonte fora do Commons',
+        reason: '$chave: fonte deve ser a página do arquivo no Commons',
+      );
+      expect(c['licenca'], 'Domínio público', reason: '$chave: licença');
+      expect(
+        (c['acervo'] as String).startsWith('Obra de'),
+        isFalse,
+        reason: '$chave: acervo genérico, informe o museu',
       );
       final jpg = File('assets/arte/$chave.jpg');
       expect(jpg.existsSync(), isTrue, reason: '$chave.jpg ausente');

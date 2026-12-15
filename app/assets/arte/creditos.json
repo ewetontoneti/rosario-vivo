@@ -3,7 +3,7 @@
     "titulo": "Cristo no Getsêmani",
     "autor": "Carl Heinrich Bloch",
     "ano": "1873",
-    "acervo": "Obra de Carl Heinrich Bloch (1834-1890)",
+    "acervo": "Museu de História Nacional, Castelo de Frederiksborg, Hillerød",
     "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_Gethsemane.jpg",
     "licenca": "Domínio público"
   },
@@ -24,10 +24,10 @@
     "licenca": "Domínio público"
   },
   "dolorosos_4": {
-    "titulo": "Cristo carregando a cruz",
+    "titulo": "Cristo carregando a cruz (detalhe)",
     "autor": "El Greco",
     "ano": "c. 1580",
-    "acervo": "Obra de El Greco (1541-1614)",
+    "acervo": "Metropolitan Museum of Art, Nova York",
     "fonte": "https://commons.wikimedia.org/wiki/File:Christ_Carrying_the_Cross_1580.jpg",
     "licenca": "Domínio público"
   },
@@ -42,8 +42,8 @@
   "gloriosos_1": {
     "titulo": "A Ressurreição de Cristo",
     "autor": "Carl Heinrich Bloch",
-    "ano": "1881",
-    "acervo": "Obra de Carl Heinrich Bloch (1834-1890)",
+    "ano": "1865-1879",
+    "acervo": "Museu de História Nacional, Castelo de Frederiksborg, Hillerød",
     "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_The_Resurrection.jpg",
     "licenca": "Domínio público"
   },
@@ -65,10 +65,10 @@
   },
   "gloriosos_4": {
     "titulo": "A Assunção da Virgem",
-    "autor": "Bartolomé Esteban Murillo",
-    "ano": "c. 1680",
-    "acervo": "Obra de Murillo (1617-1682)",
-    "fonte": "https://commons.wikimedia.org/wiki/File:Bartolome_Murillo_-_Assumption_of_the_Virgin.jpg",
+    "autor": "Peter Paul Rubens",
+    "ano": "1626",
+    "acervo": "Catedral de Nossa Senhora, Antuérpia",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Baroque_Rubens_Assumption-of-Virgin-3.jpg",
     "licenca": "Domínio público"
   },
   "gloriosos_5": {
@@ -114,8 +114,8 @@
   "gozosos_5": {
     "titulo": "Jesus é encontrado no Templo",
     "autor": "Carl Heinrich Bloch",
-    "ano": "século XIX",
-    "acervo": "Obra de Carl Heinrich Bloch (1834-1890)",
+    "ano": "1865-1879",
+    "acervo": "Museu de História Nacional, Castelo de Frederiksborg, Hillerød",
     "fonte": "https://commons.wikimedia.org/wiki/File:Jesus_Is_Found_in_the_Temple,_Carl_Blonch.jpeg",
     "licenca": "Domínio público"
   },
