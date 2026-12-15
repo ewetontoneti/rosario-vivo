@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -119,11 +120,14 @@ class MeScreen extends ConsumerWidget {
             onTap: () =>
                 ref.read(sharePortProvider).shareText(l.shareText(kSiteUrl)),
           ),
-          ListTile(
-            leading: const Icon(Icons.star_outline),
-            title: Text(l.rateApp),
-            onTap: () => ref.read(reviewPortProvider).openStoreListing(),
-          ),
+          // TODO(plano-6): no iPhone só volta com o id da App Store
+          // (openStoreListing exige appStoreId); até lá o item some.
+          if (defaultTargetPlatform != TargetPlatform.iOS)
+            ListTile(
+              leading: const Icon(Icons.star_outline),
+              title: Text(l.rateApp),
+              onTap: () => ref.read(reviewPortProvider).openStoreListing(),
+            ),
           ListTile(
             leading: const Icon(Icons.bug_report_outlined),
             title: Text(l.reportError),

@@ -51,9 +51,13 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     syncWidget();
     final widget = ref.read(homeWidgetPortProvider);
     _widgetClicks = widget.clicks.listen(_openFromWidget);
-    unawaited(widget.initialLaunch().then(_openFromWidget));
+    unawaited(
+      widget.initialLaunch().then(_openFromWidget).catchError((Object _) {}),
+    );
     // Toque num lembrete abre a tela dele.
     final port = ref.read(notifierProvider);
+    // Aviso do teste antigo (Plano 5): some do aparelho de quem já o tinha.
+    unawaited(port.cancel(3900).catchError((Object _) {}));
     _taps = port.taps.listen(_open);
     unawaited(
       port.launchRoute().then((r) {

@@ -91,6 +91,8 @@ void main() {
       _l.offeringInviteAnniversary,
     );
     expect(msg(DateTime(2027, 12, 10), first: first), isNull);
+    // No 2º aniversário "faz um ano" seria falso.
+    expect(msg(DateTime(2028, 12, 9), first: first), isNull);
     expect(msg(DateTime(2027, 12, 9)), isNull);
     // Prioridade: dia específico > fim de novena > período.
     expect(

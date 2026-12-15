@@ -19,6 +19,7 @@ class FakeNotifier implements NotifierPort {
   bool grantOnRequest;
   int requests = 0;
   final scheduled = <int, Scheduled>{};
+  final cancelled = <int>[];
   final _taps = StreamController<String>.broadcast();
 
   @override
@@ -32,7 +33,10 @@ class FakeNotifier implements NotifierPort {
   Future<bool> permissionGranted() async => granted;
 
   @override
-  Future<void> cancel(int id) async => scheduled.remove(id);
+  Future<void> cancel(int id) async {
+    cancelled.add(id);
+    scheduled.remove(id);
+  }
 
   @override
   Future<void> schedule({

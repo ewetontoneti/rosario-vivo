@@ -660,9 +660,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get tryAgain => 'Tentar de novo';
 
   @override
-  String get continueLabel => 'Continuar';
-
-  @override
   String get termsOfUse => 'Termos de uso';
 
   @override

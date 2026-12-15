@@ -1210,12 +1210,6 @@ abstract class AppLocalizations {
   /// **'Tentar de novo'**
   String get tryAgain;
 
-  /// No description provided for @continueLabel.
-  ///
-  /// In pt, this message translates to:
-  /// **'Continuar'**
-  String get continueLabel;
-
   /// No description provided for @termsOfUse.
   ///
   /// In pt, this message translates to:

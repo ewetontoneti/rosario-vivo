@@ -14,7 +14,11 @@ class RevenueCatBilling implements BillingPort {
   Future<void>? _ready;
 
   Future<void> _init() =>
-      _ready ??= Purchases.configure(PurchasesConfiguration(_apiKey));
+      _ready ??= Purchases.configure(PurchasesConfiguration(_apiKey))
+          .catchError((Object e) {
+            _ready = null; // deixa "Tentar de novo" configurar outra vez
+            throw e;
+          });
 
   /// Traduz o erro da loja no resultado da compra.
   static PurchaseOutcome _outcomeFor(PlatformException e) {

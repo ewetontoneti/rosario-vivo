@@ -75,11 +75,11 @@ final List<_Rule> _specificRules = [
     message: (l) => l.offeringInvitePentecost,
   ),
   (
-    // Um ano (ou mais) desde o 1º uso.
+    // Só o 1º aniversário do 1º uso ("faz um ano").
     matches: (c) {
       final f = c.firstSeen;
       return f != null &&
-          c.day.year > f.year &&
+          c.day.year == f.year + 1 &&
           c.day.month == f.month &&
           c.day.day == f.day;
     },
