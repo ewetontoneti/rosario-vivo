@@ -32,6 +32,19 @@ class OfferThrottle {
     return last == null || now.difference(last) >= interval;
   }
 
+  /// Dia do 1º uso do app (null se ainda não houve).
+  DateTime? get firstSeenAt => _read(_firstSeen);
+
+  /// Um convite já apareceu hoje?
+  bool shownToday() {
+    final last = _read(_lastShown);
+    if (last == null) return false;
+    final now = _clock.now();
+    return last.year == now.year &&
+        last.month == now.month &&
+        last.day == now.day;
+  }
+
   Future<void> markShown() =>
       _prefs.setInt(_lastShown, _clock.now().millisecondsSinceEpoch);
 }

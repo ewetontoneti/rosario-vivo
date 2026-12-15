@@ -9,6 +9,8 @@ import 'package:rosario_vivo/core/assets.dart';
 import 'package:rosario_vivo/core/brightness_port.dart';
 import 'package:rosario_vivo/core/clock.dart';
 import 'package:rosario_vivo/core/prefs.dart';
+import 'package:rosario_vivo/core/review_port.dart';
+import 'package:rosario_vivo/core/share_port.dart';
 import 'package:rosario_vivo/core/screen_awake.dart';
 import 'package:rosario_vivo/features/home_widget/widget_sync.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
@@ -21,6 +23,7 @@ import 'fake_brightness.dart';
 import 'fake_home_widget.dart';
 import 'fake_notifier.dart';
 import 'fake_screen_awake.dart';
+import 'fake_share_review.dart';
 import 'fixed_clock.dart';
 
 /// Hoje nos testes: quarta, 9/12/2026, 10h.
@@ -35,6 +38,8 @@ Future<List<Override>> testOverrides({
   FakeNotifier? notifier,
   FakeBilling? billing,
   FakeHomeWidget? homeWidget,
+  FakeSharePort? share,
+  FakeReviewPort? review,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   final sp = await SharedPreferences.getInstance();
@@ -46,6 +51,8 @@ Future<List<Override>> testOverrides({
     notifierProvider.overrideWithValue(notifier ?? FakeNotifier()),
     billingProvider.overrideWithValue(billing ?? FakeBilling()),
     homeWidgetPortProvider.overrideWithValue(homeWidget ?? FakeHomeWidget()),
+    sharePortProvider.overrideWithValue(share ?? FakeSharePort()),
+    reviewPortProvider.overrideWithValue(review ?? FakeReviewPort()),
     // Lê os arquivos reais do projeto de forma síncrona.
     assetTextLoaderProvider.overrideWithValue(
       (key) => Future.sync(() => File(key).readAsStringSync()),
@@ -63,6 +70,8 @@ Future<void> pumpApp(
   FakeNotifier? notifier,
   FakeBilling? billing,
   FakeHomeWidget? homeWidget,
+  FakeSharePort? share,
+  FakeReviewPort? review,
   List<Override> extra = const [],
 }) async {
   final overrides = await testOverrides(
@@ -73,6 +82,8 @@ Future<void> pumpApp(
     notifier: notifier,
     billing: billing,
     homeWidget: homeWidget,
+    share: share,
+    review: review,
   );
   addTearDown(() => t.pumpWidget(const SizedBox()));
   await t.pumpWidget(

@@ -552,6 +552,62 @@ class AppLocalizationsPt extends AppLocalizations {
       'Novena concluída! O Rosário Vivo te ajudou nesses nove dias?';
 
   @override
+  String get offeringInviteRosaryDay =>
+      'Hoje é dia de Nossa Senhora do Rosário! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteRosaryMonth =>
+      'Outubro, mês do Rosário! O Rosário Vivo te ajuda a rezar?';
+
+  @override
+  String get offeringInviteFatima =>
+      'Nossa Senhora de Fátima pediu o terço todos os dias. Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteMothersDay =>
+      'Feliz Dia das Mães, com a Mãe de Deus! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteMaryMonth =>
+      'Maio, mês de Maria! O Rosário Vivo te ajuda a rezar?';
+
+  @override
+  String get offeringInviteImmaculate =>
+      'Imaculada Conceição, rogai por nós! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInvitePentecost =>
+      'Vinde, Espírito Santo! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteAnniversary =>
+      'Faz um ano que rezamos juntos! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteFullRosary =>
+      'Rosário completo! Que bênção. O Rosário Vivo te ajudou hoje?';
+
+  @override
+  String get milestoneDays7 => 'Que bênção: 7 dias rezando o terço! 🙏';
+
+  @override
+  String get milestoneDays30 => 'Que bênção: 30 dias rezando o terço! 🙏';
+
+  @override
+  String get milestoneRosaries100 => 'Que bênção: 100 terços rezados! 🙏';
+
+  @override
+  String get shareApp => 'Compartilhar o Rosário Vivo';
+
+  @override
+  String shareText(String url) {
+    return 'Estou rezando o terço com o Rosário Vivo: voz humana, liturgia do dia e novenas, grátis e sem anúncio. Baixe: $url';
+  }
+
+  @override
+  String get rateApp => 'Avaliar o app';
+
+  @override
   String get tipThanks => 'Deus lhe pague pela oferta!';
 
   @override

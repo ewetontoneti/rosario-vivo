@@ -1048,6 +1048,96 @@ abstract class AppLocalizations {
   /// **'Novena concluída! O Rosário Vivo te ajudou nesses nove dias?'**
   String get offeringInviteNovena;
 
+  /// No description provided for @offeringInviteRosaryDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje é dia de Nossa Senhora do Rosário! Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteRosaryDay;
+
+  /// No description provided for @offeringInviteRosaryMonth.
+  ///
+  /// In pt, this message translates to:
+  /// **'Outubro, mês do Rosário! O Rosário Vivo te ajuda a rezar?'**
+  String get offeringInviteRosaryMonth;
+
+  /// No description provided for @offeringInviteFatima.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nossa Senhora de Fátima pediu o terço todos os dias. Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteFatima;
+
+  /// No description provided for @offeringInviteMothersDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Feliz Dia das Mães, com a Mãe de Deus! Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteMothersDay;
+
+  /// No description provided for @offeringInviteMaryMonth.
+  ///
+  /// In pt, this message translates to:
+  /// **'Maio, mês de Maria! O Rosário Vivo te ajuda a rezar?'**
+  String get offeringInviteMaryMonth;
+
+  /// No description provided for @offeringInviteImmaculate.
+  ///
+  /// In pt, this message translates to:
+  /// **'Imaculada Conceição, rogai por nós! Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteImmaculate;
+
+  /// No description provided for @offeringInvitePentecost.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vinde, Espírito Santo! Quer ajudar o Rosário Vivo?'**
+  String get offeringInvitePentecost;
+
+  /// No description provided for @offeringInviteAnniversary.
+  ///
+  /// In pt, this message translates to:
+  /// **'Faz um ano que rezamos juntos! Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteAnniversary;
+
+  /// No description provided for @offeringInviteFullRosary.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rosário completo! Que bênção. O Rosário Vivo te ajudou hoje?'**
+  String get offeringInviteFullRosary;
+
+  /// No description provided for @milestoneDays7.
+  ///
+  /// In pt, this message translates to:
+  /// **'Que bênção: 7 dias rezando o terço! 🙏'**
+  String get milestoneDays7;
+
+  /// No description provided for @milestoneDays30.
+  ///
+  /// In pt, this message translates to:
+  /// **'Que bênção: 30 dias rezando o terço! 🙏'**
+  String get milestoneDays30;
+
+  /// No description provided for @milestoneRosaries100.
+  ///
+  /// In pt, this message translates to:
+  /// **'Que bênção: 100 terços rezados! 🙏'**
+  String get milestoneRosaries100;
+
+  /// No description provided for @shareApp.
+  ///
+  /// In pt, this message translates to:
+  /// **'Compartilhar o Rosário Vivo'**
+  String get shareApp;
+
+  /// No description provided for @shareText.
+  ///
+  /// In pt, this message translates to:
+  /// **'Estou rezando o terço com o Rosário Vivo: voz humana, liturgia do dia e novenas, grátis e sem anúncio. Baixe: {url}'**
+  String shareText(String url);
+
+  /// No description provided for @rateApp.
+  ///
+  /// In pt, this message translates to:
+  /// **'Avaliar o app'**
+  String get rateApp;
+
   /// No description provided for @tipThanks.
   ///
   /// In pt, this message translates to:

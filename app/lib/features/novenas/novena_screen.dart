@@ -1,9 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/clock.dart';
 import '../../core/current_day.dart';
 import '../../l10n/app_localizations.dart';
+import '../offering/offer_throttle.dart';
 import '../offering/offering_invite_card.dart';
+import '../offering/special_days.dart';
+import '../rosary/church_mode.dart';
 import '../prayers/prayers_content.dart';
 import 'novena_progress.dart';
 
@@ -98,11 +102,21 @@ class _NovenaScreenState extends ConsumerState<NovenaScreen> {
       child: Text(s, style: style ?? text.bodyLarge),
     );
 
+    final now = ref.read(clockProvider).now();
+    final silent = isSilentDay(now);
     final children = <Widget>[];
     if (_finished) {
       children.addAll([
         para(l.novenaDone, style: text.headlineSmall),
-        OfferingInviteCard(title: l.offeringInviteNovena),
+        if (!ref.watch(churchModeProvider) && !silent)
+          OfferingInviteCard(
+            title: specialOfferMessage(
+              now,
+              l,
+              firstSeen: ref.read(offerThrottleProvider).firstSeenAt,
+              novenaEnd: l.offeringInviteNovena,
+            ),
+          ),
       ]);
     } else if (mine == null) {
       children.addAll([

@@ -5,6 +5,9 @@ import 'package:go_router/go_router.dart';
 import '../../core/theme/rv_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../../core/link_port.dart';
+import '../../core/review_port.dart';
+import '../../core/share_port.dart';
+import '../../core/site.dart';
 import 'display_settings.dart';
 
 /// Aba Eu: letra, tema e ajustes.
@@ -109,6 +112,17 @@ class MeScreen extends ConsumerWidget {
             title: Text(l.lifePlanTitle),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.push('/eu/plano-de-vida'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.share_outlined),
+            title: Text(l.shareApp),
+            onTap: () =>
+                ref.read(sharePortProvider).shareText(l.shareText(kSiteUrl)),
+          ),
+          ListTile(
+            leading: const Icon(Icons.star_outline),
+            title: Text(l.rateApp),
+            onTap: () => ref.read(reviewPortProvider).openStoreListing(),
           ),
           ListTile(
             leading: const Icon(Icons.bug_report_outlined),

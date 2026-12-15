@@ -298,6 +298,28 @@
   "offeringInviteAparecida": "Nossa Senhora Aparecida, rogai por nós! Quer ajudar o Rosário Vivo?",
   "offeringInviteNewYear": "Feliz Ano Novo com Maria! Quer ajudar o Rosário Vivo?",
   "offeringInviteNovena": "Novena concluída! O Rosário Vivo te ajudou nesses nove dias?",
+  "offeringInviteRosaryDay": "Hoje é dia de Nossa Senhora do Rosário! Quer ajudar o Rosário Vivo?",
+  "offeringInviteRosaryMonth": "Outubro, mês do Rosário! O Rosário Vivo te ajuda a rezar?",
+  "offeringInviteFatima": "Nossa Senhora de Fátima pediu o terço todos os dias. Quer ajudar o Rosário Vivo?",
+  "offeringInviteMothersDay": "Feliz Dia das Mães, com a Mãe de Deus! Quer ajudar o Rosário Vivo?",
+  "offeringInviteMaryMonth": "Maio, mês de Maria! O Rosário Vivo te ajuda a rezar?",
+  "offeringInviteImmaculate": "Imaculada Conceição, rogai por nós! Quer ajudar o Rosário Vivo?",
+  "offeringInvitePentecost": "Vinde, Espírito Santo! Quer ajudar o Rosário Vivo?",
+  "offeringInviteAnniversary": "Faz um ano que rezamos juntos! Quer ajudar o Rosário Vivo?",
+  "offeringInviteFullRosary": "Rosário completo! Que bênção. O Rosário Vivo te ajudou hoje?",
+  "milestoneDays7": "Que bênção: 7 dias rezando o terço! 🙏",
+  "milestoneDays30": "Que bênção: 30 dias rezando o terço! 🙏",
+  "milestoneRosaries100": "Que bênção: 100 terços rezados! 🙏",
+  "shareApp": "Compartilhar o Rosário Vivo",
+  "shareText": "Estou rezando o terço com o Rosário Vivo: voz humana, liturgia do dia e novenas, grátis e sem anúncio. Baixe: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Avaliar o app",
   "tipThanks": "Deus lhe pague pela oferta!",
   "reportError": "Reportar um erro",
   "monthCalendarOpen": "Ver o mês inteiro",
