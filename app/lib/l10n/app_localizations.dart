@@ -1054,6 +1054,24 @@ abstract class AppLocalizations {
   /// **'Reportar um erro'**
   String get reportError;
 
+  /// No description provided for @monthCalendarOpen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver o mês inteiro'**
+  String get monthCalendarOpen;
+
+  /// No description provided for @monthPrevious.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mês anterior'**
+  String get monthPrevious;
+
+  /// No description provided for @monthNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'Próximo mês'**
+  String get monthNext;
+
   /// No description provided for @extraMonthCalendar.
   ///
   /// In pt, this message translates to:

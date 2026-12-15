@@ -11,6 +11,7 @@ import '../liturgy/saint_card.dart';
 import '../novenas/novena_card.dart';
 import '../liturgy/liturgy_providers.dart';
 import '../rosary/rosary_content.dart';
+import '../supporter/supporter_gate.dart';
 import '../rosary/rosary_home_screen.dart';
 import '../rosary/rosary_script.dart';
 import '../rosary/rosary_session.dart';
@@ -74,6 +75,23 @@ class TodayScreen extends ConsumerWidget {
           Text(l.nextDays, style: text.titleMedium),
           const SizedBox(height: 8),
           for (var i = 1; i <= 7; i++) _NextDay(from: day, offset: i),
+          ListTile(
+            key: const Key('open-month'),
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.calendar_month),
+            title: Text(l.monthCalendarOpen),
+            trailing: const SupporterLock(),
+            onTap: () async {
+              if (await ensureSupporter(
+                    context,
+                    ref,
+                    SupporterExtra.monthCalendar,
+                  ) &&
+                  context.mounted) {
+                context.go('/hoje/mes/${todayKey.substring(0, 7)}');
+              }
+            },
+          ),
         ],
       ),
     );

@@ -17,6 +17,7 @@ import '../features/supporter/supporter_gate.dart';
 import '../features/supporter/supporter_screen.dart';
 import '../features/supporter/tip_screen.dart';
 import '../features/liturgy/day_screen.dart';
+import '../features/liturgy/month_screen.dart';
 import '../features/today/today_screen.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
@@ -39,6 +40,11 @@ final routerProvider = Provider<GoRouter>((ref) {
                     path: 'dia/:data',
                     builder: (_, s) =>
                         DayScreen(dayKey: s.pathParameters['data']!),
+                  ),
+                  GoRoute(
+                    path: 'mes/:mes',
+                    builder: (_, s) =>
+                        MonthScreen(month: s.pathParameters['mes']!),
                   ),
                 ],
               ),

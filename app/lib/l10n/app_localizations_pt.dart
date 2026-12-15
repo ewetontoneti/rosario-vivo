@@ -553,6 +553,15 @@ class AppLocalizationsPt extends AppLocalizations {
   String get reportError => 'Reportar um erro';
 
   @override
+  String get monthCalendarOpen => 'Ver o mês inteiro';
+
+  @override
+  String get monthPrevious => 'Mês anterior';
+
+  @override
+  String get monthNext => 'Próximo mês';
+
+  @override
   String get extraMonthCalendar => 'Calendário do mês inteiro';
 
   @override
