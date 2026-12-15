@@ -164,3 +164,61 @@
 - [ ] **Step 4: Implementar o Android.** `TercoWidgetProvider : HomeWidgetProvider`: lê `dias`, acha hoje (`LocalDate.now()` em `yyyy-MM-dd`); se não achar, usa o dia da semana (seg/sáb Gozosos, ter/sex Dolorosos, qua/dom Gloriosos, qui Luminosos) com cor `#1F3A5F`. Mostra "Hoje" + título do mistério + faixa na cor do dia; toque `HomeWidgetLaunchIntent.getActivity(context, MainActivity::class.java, Uri.parse("rosariovivo://terco"))`. `terco_widget_info.xml`: `minWidth 180dp`, `minHeight 70dp`, `updatePeriodMillis 3600000`, `resizeMode horizontal|vertical`, `widgetCategory home_screen`, `initialLayout @layout/terco_widget`, `description @string/terco_widget_desc` ("Mistério do dia"). Texto em `sp`, contraste AA.
 - [ ] **Step 5: Rodar os testes Dart** → PASS; `flutter analyze`; uma compilação de conferência `flutter build apk --debug` (não é para o dono; só confere o Kotlin) → sucesso.
 - [ ] **Step 6: Commit** `feat(atalho): mistério do dia na tela inicial do Android`.
+
+### Task 7: Oferta mais fácil de achar (pedido do dono em 15/12)
+
+**Files:**
+- Modify: `app/lib/features/rosary/rosary_done_screen.dart` (link fixo)
+- Modify: `app/lib/features/offering/offering_invite_card.dart` e `offer_throttle.dart` (datas especiais)
+- Create: `app/lib/features/offering/special_days.dart`
+- Modify: `app/lib/features/novenas/` (tela de conclusão da novena: mostrar o mesmo cartão de convite)
+- Modify: `app/lib/features/shell/` e `app/lib/core/router.dart` (5ª aba "Ofertar"); `app/lib/features/me/me_screen.dart` (tirar o item da oferta, que passa a ter aba própria)
+- Modify: `app/lib/l10n/app_pt.arb`
+- Test: `app/test/features/offering/offering_reach_test.dart`
+
+**Interfaces:**
+- Consumes: `OfferThrottle` (`canShowPassive()`, `markShown()`), `OfferingInviteCard`, `easter(int year)` ou equivalente já existente em `lib/features/liturgy/dates.dart`, `clockProvider`.
+- Produces: `bool isSpecialOfferDay(DateTime day)` — true em: 24 e 25/12; de Domingo de Ramos até Domingo de Páscoa; 12/10 (Nossa Senhora Aparecida); 1º/01 (Santa Maria, Mãe de Deus). `String? specialOfferMessage(DateTime day, AppLocalizations l)` → título do convite do dia especial ou null.
+
+- [ ] **Step 1: Testes** (`offering_reach_test.dart`):
+  - `link_fixo_no_fim_do_terco`: ao terminar o terço (mesmo na 1ª semana e sem o cartão), aparece um `TextButton` com `offeringLink` ("💛 Fazer uma oferta") que leva a `/ofertar`; no modo igreja/dormir ele também não aparece.
+  - `datas_especiais`: `isSpecialOfferDay` true em 2026-12-25, 2027-03-21 (Domingo de Ramos 2027) a 2027-03-28 (Páscoa 2027), 2027-10-12, 2027-01-01; false em 2026-12-15.
+  - `convite_de_natal`: em 25/12, depois da 1ª semana de uso, o cartão usa o título `offeringInviteChristmas`; continua valendo no máximo 1 vez a cada 7 dias.
+  - `convite_no_fim_da_novena`: ao concluir o último dia de uma novena, aparece o cartão de convite (mesma regra do `OfferThrottle`).
+  - `aba_ofertar`: a barra de baixo tem 5 abas na ordem Hoje, Terço, Orações, Ofertar, Eu; a aba "Ofertar" (ícone `Icons.volunteer_activism_outlined`/`Icons.volunteer_activism`, rótulo `tabOffering` "Ofertar") mostra a tela da oferta (rota `/ofertar`, mesmo conteúdo de `TipScreen`, sem botão de voltar); `/eu/oferta` redireciona para `/ofertar`; a aba Eu não tem mais o item "Fazer uma oferta". Com letra grande (escala 2.0) a barra não estoura.
+- [ ] **Step 2: Rodar e ver falhar.**
+- [ ] **Step 3: Implementar.** Textos: `offeringLink` "💛 Fazer uma oferta"; `offeringInviteChristmas` "Feliz e santo Natal! O Rosário Vivo te acompanhou este ano?"; `offeringInviteEaster` "Feliz Páscoa! O Rosário Vivo te ajudou nesta Semana Santa?"; `offeringInviteAparecida` "Nossa Senhora Aparecida, rogai por nós! Quer ajudar o Rosário Vivo?"; `offeringInviteNewYear` "Feliz Ano Novo com Maria! Quer ajudar o Rosário Vivo?"; `offeringInviteNovena` "Novena concluída! O Rosário Vivo te ajudou nesses nove dias?". O corpo e o botão do cartão continuam os mesmos.
+- [ ] **Step 4: Rodar os testes novos + `test/features/offering/` + `test/features/rosary/` + `test/features/novenas/` + `test/features/me/`** → PASS. **Step 5: Commit** `feat(oferta): aba Ofertar, link fixo e datas especiais`.
+
+### Task 8: Mais lugares e datas para a oferta, sem incomodar (pedido do dono em 15/12)
+
+**Files:**
+- Modify: `app/lib/features/offering/special_days.dart` (novas datas e dias de silêncio)
+- Create: `app/lib/features/offering/milestones.dart`
+- Modify: `app/lib/features/rosary/rosary_done_screen.dart` (cartão de conquista; convite no fim do rosário completo)
+- Modify: `app/lib/features/liturgy/day_screen.dart` (link pequeno no pé das leituras)
+- Modify: `app/lib/features/me/me_screen.dart` ("Compartilhar o Rosário Vivo", "Avaliar o app")
+- Create: `app/lib/features/offering/review_prompt.dart`
+- Modify: `app/pubspec.yaml` (`share_plus`, `in_app_review`), `app/lib/l10n/app_pt.arb`
+- Test: `app/test/features/offering/offering_more_test.dart`
+
+**Interfaces:**
+- Consumes: Task 7 (`isSpecialOfferDay`, `specialOfferMessage`, `OfferingInviteCard`, `offeringLink`, rota `/ofertar`); `OfferThrottle` (inclui a data do 1º uso `offer.firstSeenAt`); registro do Plano de Vida (`vida.dias`, lib/features/life_plan/prayer_log.dart); `RosaryKind.rosarioCompleto`; `easter(year)` em liturgy/dates.dart; `kSiteUrl`.
+- Produces:
+  - `bool isSilentDay(DateTime day)` — Quarta-feira de Cinzas, Sexta-feira Santa, Sábado Santo e 2/11. Em dia de silêncio: nenhum cartão de convite, nenhum link de oferta (fim do terço, fim das leituras), nenhum cartão de conquista com link e nenhum pedido de avaliação.
+  - Novas datas em `specialOfferMessage` (prioridade: dia específico > fim de novena > período): 7/10 Nossa Senhora do Rosário (`offeringInviteRosaryDay`); todo outubro, mês do Rosário (`offeringInviteRosaryMonth`); 13/05 Fátima (`offeringInviteFatima`); 2º domingo de maio, Dia das Mães (`offeringInviteMothersDay`); todo maio, mês de Maria (`offeringInviteMaryMonth`); 8/12 Imaculada Conceição (`offeringInviteImmaculate`); Pentecostes = Páscoa + 49 dias (`offeringInvitePentecost`); 1 ano desde o 1º uso (`offeringInviteAnniversary`). A Semana Santa da Task 7 passa a excluir Sexta e Sábado Santos.
+  - `enum Milestone { days7, days30, rosaries100 }`; `Milestone? newMilestone(PrayerLog log, Set<Milestone> shown)` — `days7`/`days30` = dias distintos com terço rezado; `rosaries100` = 100 terços contados (cada registro "terco" de cada dia conta 1; se o registro não guarda quantidade, contar dias com terço). Cada conquista aparece uma única vez (chave `oferta.marcos`, lista de nomes).
+  - `ReviewPrompt`: pede avaliação pela loja (`InAppReview.requestReview()`) uma única vez, depois do 5º terço concluído, nunca no mesmo dia em que apareceu um cartão de convite (chave `avaliacao.pedida`). Atrás de uma porta (`reviewPortProvider`) para os testes.
+  - Compartilhar: `Share.share(l.shareText)` com `shareText` "Estou rezando o terço com o Rosário Vivo: voz humana, liturgia do dia e novenas, grátis e sem anúncio. Baixe: $kSiteUrl" — atrás de `sharePortProvider` para os testes.
+
+- [ ] **Step 1: Testes** (`offering_more_test.dart`):
+  - `dias_de_silencio`: `isSilentDay` true em 2027-02-10 (Cinzas), 2027-03-26 (Sexta Santa), 2027-03-27, 2026-11-02; false em 2027-03-28; no fim do terço em 2027-03-26 não aparece nem cartão nem `offeringLink`.
+  - `novas_datas`: mensagem certa em 2027-10-07, 2027-10-20 (mês do Rosário), 2027-05-13, 2027-05-09 (Dia das Mães 2027), 2027-05-20 (mês de Maria), 2026-12-08, 2027-05-16 (Pentecostes 2027), e no aniversário de 1 ano do 1º uso.
+  - `conquista_7_dias`: com 7 dias distintos de terço no registro, o fim do terço mostra o cartão `milestoneDays7` ("Que bênção: 7 dias rezando o terço! 🙏") com o `offeringLink`; no próximo terço não aparece de novo.
+  - `convite_no_rosario_completo`: concluir um rosário completo (fora da 1ª semana, com o limite semanal livre) mostra o cartão de convite com `offeringInviteFullRosary`.
+  - `link_no_fim_das_leituras`: a tela do dia litúrgico termina com `offeringLink` levando a `/ofertar`.
+  - `compartilhar_e_avaliar_na_aba_eu`: itens `shareApp` ("Compartilhar o Rosário Vivo") e `rateApp` ("Avaliar o app") existem; tocar em compartilhar chama a porta com `shareText`; tocar em avaliar abre a página da loja (`openStoreListing`).
+  - `pedido_de_avaliacao_uma_vez`: depois do 5º terço concluído pede avaliação uma vez; no 6º não pede; não pede no dia em que o cartão de convite apareceu.
+- [ ] **Step 2: Rodar e ver falhar.**
+- [ ] **Step 3: Implementar.** Textos: `offeringInviteRosaryDay` "Hoje é dia de Nossa Senhora do Rosário! Quer ajudar o Rosário Vivo?"; `offeringInviteRosaryMonth` "Outubro, mês do Rosário! O Rosário Vivo te ajuda a rezar?"; `offeringInviteFatima` "Nossa Senhora de Fátima pediu o terço todos os dias. Quer ajudar o Rosário Vivo?"; `offeringInviteMothersDay` "Feliz Dia das Mães, com a Mãe de Deus! Quer ajudar o Rosário Vivo?"; `offeringInviteMaryMonth` "Maio, mês de Maria! O Rosário Vivo te ajuda a rezar?"; `offeringInviteImmaculate` "Imaculada Conceição, rogai por nós! Quer ajudar o Rosário Vivo?"; `offeringInvitePentecost` "Vinde, Espírito Santo! Quer ajudar o Rosário Vivo?"; `offeringInviteAnniversary` "Faz um ano que rezamos juntos! Quer ajudar o Rosário Vivo?"; `offeringInviteFullRosary` "Rosário completo! Que bênção. O Rosário Vivo te ajudou hoje?"; `milestoneDays7` "Que bênção: 7 dias rezando o terço! 🙏"; `milestoneDays30` "Que bênção: 30 dias rezando o terço! 🙏"; `milestoneRosaries100` "Que bênção: 100 terços rezados! 🙏"; `shareApp`; `shareText`; `rateApp`.
+- [ ] **Step 4: Rodar os testes novos + `test/features/offering/` + `test/features/rosary/` + `test/features/liturgy/` + `test/features/me/`** → PASS. **Step 5: Commit** `feat(oferta): conquistas, mais datas, dias de silêncio, compartilhar e avaliar`.
