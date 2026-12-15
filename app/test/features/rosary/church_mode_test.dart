@@ -72,7 +72,7 @@ void main() {
     );
     await openPrayer(t);
     expect(b.dimmed, isTrue);
-    await t.tap(find.byKey(const Key('tap-next')));
+    await tapNextArea(t);
     await t.pumpAndSettle();
     expect(find.text('Terço concluído'), findsOneWidget);
     expect(b.dimmed, isTrue);

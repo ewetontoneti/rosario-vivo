@@ -573,4 +573,7 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get reportErrorFallback =>
       'Escreva para contato@tonetisistemas.com.br';
+
+  @override
+  String get publicDomain => 'Domínio público';
 }

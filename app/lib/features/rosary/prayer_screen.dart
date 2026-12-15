@@ -10,6 +10,7 @@ import '../audio/audio_prefs.dart';
 import '../audio/rosary_audio.dart';
 import 'beads_view.dart';
 import 'church_mode.dart';
+import 'mystery_picture.dart';
 import 'rosary_content.dart';
 import 'rosary_mode.dart';
 import 'rosary_session.dart';
@@ -120,6 +121,8 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
       body = Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          if (mode == RosaryMode.normal && !churchOn)
+            MysteryPicture(set: step.set!, number: step.mystery!),
           Text(m.title, style: text.headlineMedium),
           const SizedBox(height: 12),
           Text(m.reference, style: text.titleMedium),

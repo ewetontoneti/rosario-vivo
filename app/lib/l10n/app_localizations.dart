@@ -1071,6 +1071,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Escreva para contato@tonetisistemas.com.br'**
   String get reportErrorFallback;
+
+  /// No description provided for @publicDomain.
+  ///
+  /// In pt, this message translates to:
+  /// **'Domínio público'**
+  String get publicDomain;
 }
 
 class _AppLocalizationsDelegate

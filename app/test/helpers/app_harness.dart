@@ -77,3 +77,9 @@ Future<void> pumpApp(
   );
   await t.pumpAndSettle();
 }
+
+/// Toca na área "próxima oração" num canto vazio (o meio pode ter a pintura
+/// do mistério, que abre em tela cheia).
+Future<void> tapNextArea(WidgetTester t) => t.tapAt(
+  t.getTopLeft(find.byKey(const Key('tap-next'))) + const Offset(8, 8),
+);
