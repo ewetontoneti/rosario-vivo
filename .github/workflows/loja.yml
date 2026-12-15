@@ -1,7 +1,9 @@
 name: Pacote da loja
 
 # Gera o pacote da Play Store (.aab), assinado com a chave de envio do Rosario.
-# Dispara com uma etiqueta "loja-..." (ex.: loja-1.0.0) ou a mao.
+# Dispara com uma etiqueta "loja-..." (ex.: loja-1.0.0) ou a mao. Etiqueta que
+# termina em "-ensaio" (ex.: loja-ensaio) faz o ensaio sem a chave da RevenueCat.
+# (A execucao a mao so aparece depois que este arquivo estiver no ramo main.)
 on:
   workflow_dispatch:
     inputs:
@@ -45,7 +47,7 @@ jobs:
         env:
           KEYSTORE_B64: ${{ secrets.ROSARIO_KEYSTORE_B64 }}
           REVENUECAT_ANDROID_KEY: ${{ secrets.REVENUECAT_ANDROID_KEY }}
-          SEM_LOJA: ${{ inputs.sem_loja }}
+          SEM_LOJA: ${{ (inputs.sem_loja || endsWith(github.ref_name, '-ensaio')) && 'true' || 'false' }}
         run: |
           if [ -z "$KEYSTORE_B64" ]; then
             echo "::error::Falta a chave de envio do Rosário (ROSARIO_KEYSTORE_B64). A loja nunca é assinada com a chave de teste."; exit 1
@@ -79,7 +81,7 @@ jobs:
           --dart-define=REVENUECAT_ANDROID_KEY="$REVENUECAT_ANDROID_KEY"
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.sem_loja && 'Rosario-loja-ENSAIO-nao-enviar' || 'Rosario-loja' }}
+          name: ${{ (inputs.sem_loja || endsWith(github.ref_name, '-ensaio')) && 'Rosario-loja-ENSAIO-nao-enviar' || 'Rosario-loja' }}
           path: |
             app/build/app/outputs/bundle/release/app-release.aab
             app/build/app/outputs/mapping/release/mapping.txt
