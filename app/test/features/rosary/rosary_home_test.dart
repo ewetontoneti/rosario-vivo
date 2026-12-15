@@ -36,7 +36,7 @@ void main() {
     await t.pumpAndSettle();
     expect(find.text('Sinal da Cruz'), findsOneWidget);
     for (var i = 0; i < 4; i++) {
-      await tapNextArea(t);
+      await t.tap(find.byKey(const Key('tap-next')));
       await t.pump();
     }
     expect(find.text('Eterno Pai'), findsOneWidget);

@@ -24,7 +24,7 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(const Key('audio-toggle')), findsNothing);
     expect(find.text('Orações iniciais · 1ª Ave-Maria'), findsOneWidget);
-    await tapNextArea(t);
+    await t.tap(find.byKey(const Key('tap-next')));
     await t.pumpAndSettle();
     expect(find.text('Orações iniciais · 2ª Ave-Maria'), findsOneWidget);
   });

@@ -576,4 +576,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get publicDomain => 'Domínio público';
+
+  @override
+  String get sacredArtZoom => 'Ampliar a pintura';
 }

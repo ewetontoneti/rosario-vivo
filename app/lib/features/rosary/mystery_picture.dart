@@ -26,11 +26,33 @@ class MysteryPicture extends ConsumerWidget {
         children: [
           ConstrainedBox(
             constraints: BoxConstraints(maxHeight: maxHeight, minHeight: 48),
-            child: InkWell(
-              key: const Key('mystery-picture'),
-              borderRadius: BorderRadius.circular(8),
-              onTap: () => _openFull(context, credit),
-              child: Center(child: _image(credit?.titulo)),
+            child: LayoutBuilder(
+              builder: (context, box) {
+                final dpr = MediaQuery.devicePixelRatioOf(context);
+                final w = box.maxWidth.isFinite
+                    ? (box.maxWidth * dpr).round()
+                    : 1000;
+                return Stack(
+                  alignment: Alignment.center,
+                  children: [
+                    Center(child: _image(credit?.titulo, cacheWidth: w)),
+                    Positioned(
+                      top: 0,
+                      right: 0,
+                      child: IconButton.filledTonal(
+                        key: const Key('mystery-zoom'),
+                        constraints: const BoxConstraints(
+                          minWidth: 48,
+                          minHeight: 48,
+                        ),
+                        tooltip: AppLocalizations.of(context).sacredArtZoom,
+                        icon: const Icon(Icons.zoom_out_map),
+                        onPressed: () => _openFull(context, credit),
+                      ),
+                    ),
+                  ],
+                );
+              },
             ),
           ),
           if (credit != null) ...[
@@ -42,9 +64,10 @@ class MysteryPicture extends ConsumerWidget {
     );
   }
 
-  Widget _image(String? title) => Image.asset(
+  Widget _image(String? title, {int? cacheWidth}) => Image.asset(
     artAsset(set, number),
     fit: BoxFit.contain,
+    cacheWidth: cacheWidth,
     semanticLabel: title,
     errorBuilder: (_, _, _) => MysteryVignette(set: set),
   );

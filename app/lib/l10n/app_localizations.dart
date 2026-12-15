@@ -1077,6 +1077,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Domínio público'**
   String get publicDomain;
+
+  /// No description provided for @sacredArtZoom.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ampliar a pintura'**
+  String get sacredArtZoom;
 }
 
 class _AppLocalizationsDelegate

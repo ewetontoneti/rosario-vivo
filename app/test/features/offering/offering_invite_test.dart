@@ -11,7 +11,7 @@ Future<void> finishRosary(WidgetTester t) async {
   await t.tap(find.text('Rezar o terço'));
   await t.pumpAndSettle();
   for (var i = 0; i < 80; i++) {
-    await tapNextArea(t);
+    await t.tap(find.byKey(const Key('tap-next')));
     await t.pump();
   }
   await t.pumpAndSettle();

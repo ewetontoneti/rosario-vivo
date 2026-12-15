@@ -17,7 +17,7 @@ Future<void> openPrayer(WidgetTester t) async {
 
 Future<void> tapNext(WidgetTester t, [int n = 1]) async {
   for (var i = 0; i < n; i++) {
-    await tapNextArea(t);
+    await t.tap(find.byKey(const Key('tap-next')));
     await t.pump();
   }
   await t.pumpAndSettle();
@@ -80,7 +80,7 @@ void main() {
     await pumpApp(t, prefs: {'terco.sessao': session('gozosos', 79)});
     await openPrayer(t);
     for (var i = 0; i < 5; i++) {
-      await tapNextArea(t);
+      await t.tap(find.byKey(const Key('tap-next')), warnIfMissed: false);
     }
     await t.pumpAndSettle();
     expect(t.takeException(), isNull);
