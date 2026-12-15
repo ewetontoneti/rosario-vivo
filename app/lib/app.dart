@@ -3,6 +3,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'package:timezone/timezone.dart' as tz;
+
+import 'core/clock.dart';
 import 'core/current_day.dart';
 import 'core/router.dart';
 import 'core/theme/rv_theme.dart';
@@ -12,6 +15,9 @@ import 'features/reminders/notifier_port.dart';
 import 'features/reminders/reminder_settings.dart';
 import 'features/reminders/reminder_sync.dart';
 import 'features/rosary/rosary_session.dart';
+import 'features/supporter/supporter.dart';
+import 'features/supporter/supporter_providers.dart';
+import 'features/supporter/trial_reminder.dart';
 import 'l10n/app_localizations.dart';
 
 class RosarioVivoApp extends ConsumerStatefulWidget {
@@ -42,6 +48,22 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
       ..listenManual(reminderSettingsProvider, (_, _) => sync())
       ..listenManual(novenaProgressProvider, (_, _) => sync());
     sync();
+    // Aviso do fim do teste grátis acompanha a situação do Apoiador.
+    Future<void> trial(Supporter s) async {
+      try {
+        await syncTrialReminder(
+          ref.read(notifierProvider),
+          s,
+          tz.TZDateTime.from(ref.read(clockProvider).now(), tz.local),
+        );
+      } catch (e) {
+        // Melhor-esforço, como os lembretes: tenta de novo na próxima mudança.
+        debugPrint('Aviso do teste: $e');
+      }
+    }
+
+    ref.listenManual(supporterProvider, (_, s) => unawaited(trial(s)));
+    unawaited(trial(ref.read(supporterProvider)));
     // Toque num lembrete abre a tela dele.
     final port = ref.read(notifierProvider);
     _taps = port.taps.listen(_open);

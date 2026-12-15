@@ -466,4 +466,109 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get reminderNovenaStartTitle => 'Começa hoje uma novena';
+
+  @override
+  String get supporterTitle => 'Seja Apoiador';
+
+  @override
+  String get supporterIntro =>
+      'O Rosário Vivo é sem anúncio e nenhuma oração fica trancada. Quem apoia mantém o app vivo e ganha alguns extras.';
+
+  @override
+  String get supporterMonthly => 'Mensal';
+
+  @override
+  String get supporterAnnual => 'Anual';
+
+  @override
+  String get supporterLifetime => 'Para sempre';
+
+  @override
+  String get supporterTrial => '7 dias grátis';
+
+  @override
+  String get supporterRestore => 'Restaurar compra';
+
+  @override
+  String get supporterRestored => 'Compra restaurada. Obrigado por apoiar!';
+
+  @override
+  String get supporterRestoreNone =>
+      'Nenhuma compra encontrada nesta conta da loja.';
+
+  @override
+  String get supporterStoreDown =>
+      'Não foi possível falar com a loja agora. Confira a internet e tente de novo.';
+
+  @override
+  String get supporterPending =>
+      'Pagamento em análise. Os extras abrem assim que a loja confirmar.';
+
+  @override
+  String get supporterThanks => 'Você é Apoiador. Obrigado!';
+
+  @override
+  String get supporterManage => 'Gerenciar ou cancelar';
+
+  @override
+  String get supporterOnly => 'Do Apoiador';
+
+  @override
+  String get supporterSubscribe => 'Apoiar';
+
+  @override
+  String get supporterYouAre => 'Você é Apoiador';
+
+  @override
+  String get supporterInviteTitle => 'Conheça o Apoiador';
+
+  @override
+  String get supporterInviteBody =>
+      'O app é sem anúncio. Quem apoia ajuda a mantê-lo e ganha alguns extras.';
+
+  @override
+  String get supporterInviteOpen => 'Ver o Apoiador';
+
+  @override
+  String get notNow => 'Agora não';
+
+  @override
+  String get tipTitle => 'Fazer uma oferta';
+
+  @override
+  String get tipIntro =>
+      'Uma ajuda única, de qualquer valor abaixo. Não libera extras, é só um presente para manter o app.';
+
+  @override
+  String get tipThanks => 'Deus lhe pague pela oferta!';
+
+  @override
+  String get trialEndingTitle => 'Seu teste do Apoiador acaba em 2 dias';
+
+  @override
+  String get trialEndingBody =>
+      'Se não quiser continuar, cancele na loja. Nenhuma oração vai ficar trancada.';
+
+  @override
+  String get reportError => 'Reportar um erro';
+
+  @override
+  String get extraMonthCalendar => 'Calendário do mês inteiro';
+
+  @override
+  String get extraMonthCalendarHint =>
+      'Veja a liturgia de todos os dias do mês.';
+
+  @override
+  String get extraColorThemes => 'Temas de cores';
+
+  @override
+  String get extraColorThemesHint => 'Escolha a cor de destaque do app.';
+
+  @override
+  String get extraLifePlan => 'Plano de Vida';
+
+  @override
+  String get extraLifePlanHint =>
+      'Um registro discreto dos dias em que você rezou.';
 }

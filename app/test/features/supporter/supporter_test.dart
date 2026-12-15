@@ -84,9 +84,7 @@ void main() {
 
   test('offer_throttle', () async {
     final clock = FixedClock(kTestNow);
-    final c = ProviderContainer(
-      overrides: await testOverrides(clock: clock),
-    );
+    final c = ProviderContainer(overrides: await testOverrides(clock: clock));
     addTearDown(c.dispose);
     final t = c.read(offerThrottleProvider);
     expect(t.canShowPassive(), isFalse);

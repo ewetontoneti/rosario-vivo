@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
+import '../../core/link_port.dart';
+import '../supporter/supporter_providers.dart';
 import 'display_settings.dart';
 
 /// Aba Eu: letra, tema e (nos próximos planos) ajustes e Apoiador.
@@ -79,6 +81,37 @@ class MeScreen extends ConsumerWidget {
             title: Text(l.reminders),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.go('/eu/lembretes'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.favorite_border),
+            title: Text(
+              ref.watch(isSupporterProvider)
+                  ? l.supporterYouAre
+                  : l.supporterTitle,
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.push('/eu/apoiador'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.volunteer_activism_outlined),
+            title: Text(l.tipTitle),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.push('/eu/oferta'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.bug_report_outlined),
+            title: Text(l.reportError),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => ref
+                .read(linkPortProvider)
+                .open(
+                  Uri(
+                    scheme: 'mailto',
+                    path: 'contato@tonetisistemas.com.br',
+                    query:
+                        'subject=${Uri.encodeComponent('Rosário Vivo – erro')}',
+                  ),
+                ),
           ),
           const Divider(height: 32),
           Text(l.creditsVoices, style: text.bodySmall),

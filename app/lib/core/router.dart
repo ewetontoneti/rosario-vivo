@@ -13,6 +13,9 @@ import '../features/rosary/rosary_done_screen.dart';
 import '../features/rosary/rosary_home_screen.dart';
 import '../features/rosary/rosary_options_screen.dart';
 import '../features/shell/home_shell.dart';
+import '../features/supporter/supporter_gate.dart';
+import '../features/supporter/supporter_screen.dart';
+import '../features/supporter/tip_screen.dart';
 import '../features/liturgy/day_screen.dart';
 import '../features/today/today_screen.dart';
 
@@ -101,6 +104,15 @@ final routerProvider = Provider<GoRouter>((ref) {
                     path: 'lembretes',
                     builder: (_, _) => const RemindersScreen(),
                   ),
+                  GoRoute(
+                    path: 'apoiador',
+                    builder: (_, s) => SupporterScreen(
+                      extra: supporterExtraFromName(
+                        s.uri.queryParameters['extra'],
+                      ),
+                    ),
+                  ),
+                  GoRoute(path: 'oferta', builder: (_, _) => const TipScreen()),
                 ],
               ),
             ],

@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../core/brightness_port.dart';
 import '../../l10n/app_localizations.dart';
+import '../supporter/supporter_invite_card.dart';
 import 'church_mode.dart';
 import 'rosary_mode.dart';
 import 'rosary_session.dart';
@@ -80,6 +81,7 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
               },
               child: Text(l.prayAgain),
             ),
+            const SupporterInviteCard(),
           ],
         ),
       ),

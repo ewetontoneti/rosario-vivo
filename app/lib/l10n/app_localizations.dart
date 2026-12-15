@@ -897,6 +897,198 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Começa hoje uma novena'**
   String get reminderNovenaStartTitle;
+
+  /// No description provided for @supporterTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seja Apoiador'**
+  String get supporterTitle;
+
+  /// No description provided for @supporterIntro.
+  ///
+  /// In pt, this message translates to:
+  /// **'O Rosário Vivo é sem anúncio e nenhuma oração fica trancada. Quem apoia mantém o app vivo e ganha alguns extras.'**
+  String get supporterIntro;
+
+  /// No description provided for @supporterMonthly.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mensal'**
+  String get supporterMonthly;
+
+  /// No description provided for @supporterAnnual.
+  ///
+  /// In pt, this message translates to:
+  /// **'Anual'**
+  String get supporterAnnual;
+
+  /// No description provided for @supporterLifetime.
+  ///
+  /// In pt, this message translates to:
+  /// **'Para sempre'**
+  String get supporterLifetime;
+
+  /// No description provided for @supporterTrial.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 dias grátis'**
+  String get supporterTrial;
+
+  /// No description provided for @supporterRestore.
+  ///
+  /// In pt, this message translates to:
+  /// **'Restaurar compra'**
+  String get supporterRestore;
+
+  /// No description provided for @supporterRestored.
+  ///
+  /// In pt, this message translates to:
+  /// **'Compra restaurada. Obrigado por apoiar!'**
+  String get supporterRestored;
+
+  /// No description provided for @supporterRestoreNone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nenhuma compra encontrada nesta conta da loja.'**
+  String get supporterRestoreNone;
+
+  /// No description provided for @supporterStoreDown.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não foi possível falar com a loja agora. Confira a internet e tente de novo.'**
+  String get supporterStoreDown;
+
+  /// No description provided for @supporterPending.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pagamento em análise. Os extras abrem assim que a loja confirmar.'**
+  String get supporterPending;
+
+  /// No description provided for @supporterThanks.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você é Apoiador. Obrigado!'**
+  String get supporterThanks;
+
+  /// No description provided for @supporterManage.
+  ///
+  /// In pt, this message translates to:
+  /// **'Gerenciar ou cancelar'**
+  String get supporterManage;
+
+  /// No description provided for @supporterOnly.
+  ///
+  /// In pt, this message translates to:
+  /// **'Do Apoiador'**
+  String get supporterOnly;
+
+  /// No description provided for @supporterSubscribe.
+  ///
+  /// In pt, this message translates to:
+  /// **'Apoiar'**
+  String get supporterSubscribe;
+
+  /// No description provided for @supporterYouAre.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você é Apoiador'**
+  String get supporterYouAre;
+
+  /// No description provided for @supporterInviteTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Conheça o Apoiador'**
+  String get supporterInviteTitle;
+
+  /// No description provided for @supporterInviteBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'O app é sem anúncio. Quem apoia ajuda a mantê-lo e ganha alguns extras.'**
+  String get supporterInviteBody;
+
+  /// No description provided for @supporterInviteOpen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver o Apoiador'**
+  String get supporterInviteOpen;
+
+  /// No description provided for @notNow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Agora não'**
+  String get notNow;
+
+  /// No description provided for @tipTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fazer uma oferta'**
+  String get tipTitle;
+
+  /// No description provided for @tipIntro.
+  ///
+  /// In pt, this message translates to:
+  /// **'Uma ajuda única, de qualquer valor abaixo. Não libera extras, é só um presente para manter o app.'**
+  String get tipIntro;
+
+  /// No description provided for @tipThanks.
+  ///
+  /// In pt, this message translates to:
+  /// **'Deus lhe pague pela oferta!'**
+  String get tipThanks;
+
+  /// No description provided for @trialEndingTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu teste do Apoiador acaba em 2 dias'**
+  String get trialEndingTitle;
+
+  /// No description provided for @trialEndingBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Se não quiser continuar, cancele na loja. Nenhuma oração vai ficar trancada.'**
+  String get trialEndingBody;
+
+  /// No description provided for @reportError.
+  ///
+  /// In pt, this message translates to:
+  /// **'Reportar um erro'**
+  String get reportError;
+
+  /// No description provided for @extraMonthCalendar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Calendário do mês inteiro'**
+  String get extraMonthCalendar;
+
+  /// No description provided for @extraMonthCalendarHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Veja a liturgia de todos os dias do mês.'**
+  String get extraMonthCalendarHint;
+
+  /// No description provided for @extraColorThemes.
+  ///
+  /// In pt, this message translates to:
+  /// **'Temas de cores'**
+  String get extraColorThemes;
+
+  /// No description provided for @extraColorThemesHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Escolha a cor de destaque do app.'**
+  String get extraColorThemesHint;
+
+  /// No description provided for @extraLifePlan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Plano de Vida'**
+  String get extraLifePlan;
+
+  /// No description provided for @extraLifePlanHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um registro discreto dos dias em que você rezou.'**
+  String get extraLifePlanHint;
 }
 
 class _AppLocalizationsDelegate

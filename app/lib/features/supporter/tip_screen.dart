@@ -1,0 +1,87 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../l10n/app_localizations.dart';
+import 'supporter.dart';
+import 'supporter_providers.dart';
+
+/// Valores da oferta avulsa com o preço da loja.
+final tipOffersProvider = FutureProvider.autoDispose<List<TipOffer>>(
+  (ref) => ref.watch(billingProvider).tips(),
+);
+
+/// Oferta única: não libera extras, só agradece.
+class TipScreen extends ConsumerStatefulWidget {
+  const TipScreen({super.key});
+
+  @override
+  ConsumerState<TipScreen> createState() => _TipScreenState();
+}
+
+class _TipScreenState extends ConsumerState<TipScreen> {
+  bool _busy = false;
+
+  void _snack(String text) {
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(text)));
+  }
+
+  Future<void> _give(TipAmount amount) async {
+    final l = AppLocalizations.of(context);
+    setState(() => _busy = true);
+    final out = await ref.read(billingProvider).buyTip(amount);
+    if (!mounted) return;
+    setState(() => _busy = false);
+    switch (out) {
+      case PurchaseOutcome.success:
+        _snack(l.tipThanks);
+      case PurchaseOutcome.cancelled:
+        break;
+      case PurchaseOutcome.pending:
+        _snack(l.supporterPending);
+      case PurchaseOutcome.unavailable ||
+          PurchaseOutcome.failed ||
+          PurchaseOutcome.alreadyOwned:
+        _snack(l.supporterStoreDown);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final offers = ref.watch(tipOffersProvider);
+    final list = offers.value ?? const <TipOffer>[];
+    return Scaffold(
+      appBar: AppBar(title: Text(l.tipTitle)),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+        children: [
+          Text(l.tipIntro, style: Theme.of(context).textTheme.bodyLarge),
+          const SizedBox(height: 16),
+          if (offers.isLoading)
+            const Center(child: CircularProgressIndicator())
+          else if (list.isEmpty)
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Text(l.supporterStoreDown),
+              ),
+            )
+          else
+            for (final o in list)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: FilledButton.tonal(
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(56),
+                  ),
+                  onPressed: _busy ? null : () => _give(o.amount),
+                  child: Text(o.price),
+                ),
+              ),
+        ],
+      ),
+    );
+  }
+}
