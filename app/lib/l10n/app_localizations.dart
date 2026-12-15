@@ -172,6 +172,36 @@ abstract class AppLocalizations {
   /// **'Sépia'**
   String get themeSepia;
 
+  /// No description provided for @accentTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cor de destaque'**
+  String get accentTitle;
+
+  /// No description provided for @accentManto.
+  ///
+  /// In pt, this message translates to:
+  /// **'Azul-manto'**
+  String get accentManto;
+
+  /// No description provided for @accentRosa.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rosa'**
+  String get accentRosa;
+
+  /// No description provided for @accentVerde.
+  ///
+  /// In pt, this message translates to:
+  /// **'Verde'**
+  String get accentVerde;
+
+  /// No description provided for @accentDourado.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dourado'**
+  String get accentDourado;
+
   /// No description provided for @rosaryOptionsTitle.
   ///
   /// In pt, this message translates to:

@@ -88,6 +88,11 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
   @override
   Widget build(BuildContext context) {
     final display = ref.watch(displaySettingsProvider);
+    // A cor escolhida só vale para quem apoia; vencido volta ao azul-manto
+    // (a escolha fica guardada).
+    final accent = ref.watch(isSupporterProvider)
+        ? display.accent
+        : AccentChoice.manto;
     // Fim do terço (por toque ou pela voz, com a tela de oração aberta ou
     // não): mostra a tela de concluído.
     ref.listen(rosarySessionProvider, (prev, next) {
@@ -101,7 +106,7 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
       locale: const Locale('pt'),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      theme: rvTheme(display.theme),
+      theme: rvTheme(display.theme, accent: accent),
       // A letra escolhida vale no app inteiro.
       builder: (context, child) => MediaQuery(
         data: MediaQuery.of(

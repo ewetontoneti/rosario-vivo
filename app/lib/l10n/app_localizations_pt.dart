@@ -48,6 +48,21 @@ class AppLocalizationsPt extends AppLocalizations {
   String get themeSepia => 'Sépia';
 
   @override
+  String get accentTitle => 'Cor de destaque';
+
+  @override
+  String get accentManto => 'Azul-manto';
+
+  @override
+  String get accentRosa => 'Rosa';
+
+  @override
+  String get accentVerde => 'Verde';
+
+  @override
+  String get accentDourado => 'Dourado';
+
+  @override
   String get rosaryOptionsTitle => 'Ajustes do terço';
 
   @override

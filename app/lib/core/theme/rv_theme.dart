@@ -97,7 +97,27 @@ ThemeData _theme(ColorScheme scheme) {
   );
 }
 
-ThemeData rvTheme(AppThemeChoice c) => switch (c) {
+/// Tema com a cor de destaque. `manto` deixa o tema como ele é; as outras
+/// trocam só o `primary` e o `onPrimary` (contraste 4,5:1 garantido).
+ThemeData rvTheme(
+  AppThemeChoice c, {
+  AccentChoice accent = AccentChoice.manto,
+}) {
+  final base = _baseTheme(c);
+  if (accent == AccentChoice.manto) return base;
+  final dark = c == AppThemeChoice.escuro;
+  return _theme(
+    base.colorScheme.copyWith(
+      primary: accentPrimary(
+        accent,
+        dark ? Brightness.dark : Brightness.light,
+      ),
+      onPrimary: dark ? const Color(0xFF10151C) : Colors.white,
+    ),
+  );
+}
+
+ThemeData _baseTheme(AppThemeChoice c) => switch (c) {
   AppThemeChoice.claro => _theme(
     ColorScheme.fromSeed(
       seedColor: RvColors.azulManto,

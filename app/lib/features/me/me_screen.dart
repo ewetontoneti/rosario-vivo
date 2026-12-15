@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../../core/link_port.dart';
+import '../supporter/supporter_gate.dart';
 import '../supporter/supporter_providers.dart';
 import 'display_settings.dart';
 
@@ -69,6 +70,41 @@ class MeScreen extends ConsumerWidget {
               ],
             ),
           ),
+          const SizedBox(height: 16),
+          Row(
+            children: [
+              Text(l.accentTitle, style: text.titleMedium),
+              const SizedBox(width: 8),
+              const SupporterLock(),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final (a, label) in [
+                (AccentChoice.manto, l.accentManto),
+                (AccentChoice.rosa, l.accentRosa),
+                (AccentChoice.verde, l.accentVerde),
+                (AccentChoice.dourado, l.accentDourado),
+              ])
+                _AccentDot(
+                  choice: a,
+                  label: label,
+                  selected: s.accent == a,
+                  onTap: () async {
+                    if (await ensureSupporter(
+                      context,
+                      ref,
+                      SupporterExtra.colorThemes,
+                    )) {
+                      n.setAccent(a);
+                    }
+                  },
+                ),
+            ],
+          ),
           const Divider(height: 32),
           ListTile(
             leading: const Icon(Icons.tune),
@@ -120,6 +156,70 @@ class MeScreen extends ConsumerWidget {
           const SizedBox(height: 8),
           Text(l.creditsReadings, style: text.bodySmall),
         ],
+      ),
+    );
+  }
+}
+
+/// Bolinha de cor com o nome embaixo; a escolhida leva um visto.
+class _AccentDot extends StatelessWidget {
+  const _AccentDot({
+    required this.choice,
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final AccentChoice choice;
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final color = accentPrimary(choice, t.brightness);
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: label,
+      excludeSemantics: true,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(12),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minWidth: 72, minHeight: 72),
+          child: Padding(
+            padding: const EdgeInsets.all(4),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  width: 44,
+                  height: 44,
+                  decoration: BoxDecoration(
+                    color: color,
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      color: t.colorScheme.onSurface,
+                      width: selected ? 3 : 1,
+                    ),
+                  ),
+                  child: selected
+                      ? Icon(
+                          Icons.check,
+                          color: t.brightness == Brightness.light
+                              ? Colors.white
+                              : const Color(0xFF10151C),
+                        )
+                      : null,
+                ),
+                const SizedBox(height: 4),
+                Text(label, style: t.textTheme.bodyMedium),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }
