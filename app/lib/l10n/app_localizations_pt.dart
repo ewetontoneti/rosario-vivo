@@ -207,6 +207,22 @@ class AppLocalizationsPt extends AppLocalizations {
   String get speedHint => 'À esquerda, mais devagar; à direita, mais rápido.';
 
   @override
+  String get sleepMusicTitle => 'Música para dormir';
+
+  @override
+  String get sleepMusicHint =>
+      'Toca baixinho por baixo da voz, só no modo dormir.';
+
+  @override
+  String get sleepTrack1 => 'Gymnopédie nº 1 — Satie';
+
+  @override
+  String get sleepTrack2 => 'Prelúdio em Dó maior — Bach';
+
+  @override
+  String get sleepTrack3 => 'Noturno em Mi menor (póstumo) — Chopin';
+
+  @override
   String get voicesGenerated => 'As vozes são geradas por computador.';
 
   @override

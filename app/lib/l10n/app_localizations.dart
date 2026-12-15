@@ -460,6 +460,36 @@ abstract class AppLocalizations {
   /// **'À esquerda, mais devagar; à direita, mais rápido.'**
   String get speedHint;
 
+  /// No description provided for @sleepMusicTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Música para dormir'**
+  String get sleepMusicTitle;
+
+  /// No description provided for @sleepMusicHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Toca baixinho por baixo da voz, só no modo dormir.'**
+  String get sleepMusicHint;
+
+  /// No description provided for @sleepTrack1.
+  ///
+  /// In pt, this message translates to:
+  /// **'Gymnopédie nº 1 — Satie'**
+  String get sleepTrack1;
+
+  /// No description provided for @sleepTrack2.
+  ///
+  /// In pt, this message translates to:
+  /// **'Prelúdio em Dó maior — Bach'**
+  String get sleepTrack2;
+
+  /// No description provided for @sleepTrack3.
+  ///
+  /// In pt, this message translates to:
+  /// **'Noturno em Mi menor (póstumo) — Chopin'**
+  String get sleepTrack3;
+
   /// No description provided for @voicesGenerated.
   ///
   /// In pt, this message translates to:

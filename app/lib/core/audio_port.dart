@@ -13,6 +13,12 @@ abstract class RosaryAudioPort {
 
   Future<void> stopClip();
 
+  /// Música de fundo, bem baixinho e em repetição. Erros ficam aqui dentro:
+  /// a voz nunca para por causa da música.
+  Future<void> startMusic(String asset);
+
+  Future<void> stopMusic();
+
   /// Mostra na tela de bloqueio e na notificação o que está tocando.
   void nowPlaying({
     required String title,
@@ -39,6 +45,12 @@ class NoAudioPort implements RosaryAudioPort {
 
   @override
   Future<void> stopClip() async {}
+
+  @override
+  Future<void> startMusic(String asset) async {}
+
+  @override
+  Future<void> stopMusic() async {}
 
   @override
   void nowPlaying({

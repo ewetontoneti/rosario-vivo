@@ -10,8 +10,10 @@ import '../rosary/rosary_content.dart';
 import '../rosary/rosary_script.dart';
 import '../rosary/rosary_session.dart';
 import '../rosary/step_label.dart';
+import '../rosary/rosary_mode.dart';
 import 'audio_prefs.dart';
 import 'clips.dart';
+import 'sleep_music.dart';
 
 enum AudioPlayback { idle, playing, paused }
 
@@ -53,7 +55,30 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
     ref.listen(audioPrefsProvider.select((p) => p.enabled), (_, on) {
       if (!on) stop();
     });
+    // Música: só as entradas da regra mudam o que toca.
+    ref.listen(rosaryModeProvider, (_, _) => _syncMusic());
+    ref.listen(churchModeProvider, (_, _) => _syncMusic());
+    ref.listen(sleepMusicPrefsProvider, (_, _) => _syncMusic());
     return AudioPlayback.idle;
+  }
+
+  /// Música que está tocando agora (null = parada).
+  String? _music;
+
+  /// Regra única: música toca quando está rezando em voz, no modo dormir,
+  /// ligada nos ajustes e fora do modo igreja. Só chama a porta se mudar.
+  void _syncMusic() {
+    final prefs = ref.read(sleepMusicPrefsProvider);
+    final want =
+        state == AudioPlayback.playing &&
+            ref.read(rosaryModeProvider) == RosaryMode.dormir &&
+            prefs.enabled &&
+            !ref.read(churchModeProvider)
+        ? sleepTrackAsset(prefs.track)
+        : null;
+    if (want == _music) return;
+    _music = want;
+    unawaited(want == null ? _port.stopMusic() : _port.startMusic(want));
   }
 
   RosaryAudioPort get _port => ref.read(audioPortProvider);
@@ -66,12 +91,14 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
     if (ref.read(churchModeProvider)) return;
     if (s == null || s.finished) return;
     state = AudioPlayback.playing;
+    _syncMusic();
     unawaited(_run());
   }
 
   void pause() {
     if (state != AudioPlayback.playing) return;
     state = AudioPlayback.paused;
+    _syncMusic();
     _round++;
     unawaited(_port.stopClip());
     final step = ref.read(rosarySessionProvider)?.current;
@@ -83,6 +110,7 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
   void stop() {
     if (state == AudioPlayback.idle) return;
     state = AudioPlayback.idle;
+    _syncMusic();
     _round++;
     unawaited(_port.stopClip());
     _port.clearNowPlaying();

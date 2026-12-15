@@ -5,6 +5,7 @@ import '../../core/audio_port.dart';
 import '../../l10n/app_localizations.dart';
 import '../audio/audio_prefs.dart';
 import '../audio/rosary_audio.dart';
+import '../audio/sleep_music.dart';
 import 'rosary_script.dart';
 import 'rosary_session.dart';
 
@@ -152,9 +153,55 @@ class _VoiceSection extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
           child: Text(l.speedHint, style: text.bodySmall),
         ),
+        const Divider(),
+        const _SleepMusicSection(),
         Padding(
           padding: const EdgeInsets.all(16),
           child: Text(l.voicesGenerated, style: text.bodySmall),
+        ),
+      ],
+    );
+  }
+}
+
+/// Música suave do modo dormir: ligar e escolher a faixa.
+class _SleepMusicSection extends ConsumerWidget {
+  const _SleepMusicSection();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    final p = ref.watch(sleepMusicPrefsProvider);
+    final n = ref.read(sleepMusicPrefsProvider.notifier);
+    final names = {
+      SleepTrack.suave1: l.sleepTrack1,
+      SleepTrack.suave2: l.sleepTrack2,
+      SleepTrack.suave3: l.sleepTrack3,
+    };
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        SwitchListTile(
+          title: Text(l.sleepMusicTitle),
+          subtitle: Text(l.sleepMusicHint),
+          value: p.enabled,
+          onChanged: n.setEnabled,
+        ),
+        RadioGroup<SleepTrack>(
+          groupValue: p.track,
+          onChanged: (v) {
+            if (v != null) n.setTrack(v);
+          },
+          child: Column(
+            children: [
+              for (final t in SleepTrack.values)
+                RadioListTile<SleepTrack>(
+                  value: t,
+                  enabled: p.enabled,
+                  title: Text(names[t]!),
+                ),
+            ],
+          ),
         ),
       ],
     );

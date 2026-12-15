@@ -21,6 +21,9 @@ Future<void> main() async {
       final text = await rootBundle.loadString('assets/fonts/$file');
       yield LicenseEntryWithLineBreaks([name], text);
     }
+    yield LicenseEntryWithLineBreaks([
+      'Músicas para dormir',
+    ], await rootBundle.loadString('assets/musica/CREDITOS.md'));
   });
   final prefs = await SharedPreferences.getInstance();
   // Se o áudio não iniciar, o terço segue só com o texto.

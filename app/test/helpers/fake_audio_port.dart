@@ -17,6 +17,10 @@ class FakeAudioPort implements RosaryAudioPort {
   String? title;
   String? subtitle;
   bool? showingPlaying;
+
+  /// Música de fundo tocando agora (null = parada) e todas as que já começaram.
+  String? music;
+  final musicStarts = <String>[];
   Completer<bool>? _current;
   final _commands = StreamController<AudioCommand>.broadcast();
 
@@ -38,6 +42,15 @@ class FakeAudioPort implements RosaryAudioPort {
     stops++;
     if (isPlaying) _current!.complete(false);
   }
+
+  @override
+  Future<void> startMusic(String asset) async {
+    music = asset;
+    musicStarts.add(asset);
+  }
+
+  @override
+  Future<void> stopMusic() async => music = null;
 
   @override
   void nowPlaying({
