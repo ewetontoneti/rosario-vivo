@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/prefs.dart';
+import '../life_plan/prayer_log.dart';
 
 const _key = 'novena.andamento';
 
@@ -44,6 +45,7 @@ class NovenaProgressNotifier extends Notifier<NovenaProgress?> {
   bool markDone(String today) {
     final p = state;
     if (p == null || p.prayedOn(today)) return false;
+    ref.read(prayerLogProvider.notifier).log(today, PrayerKind.novena);
     if (p.done + 1 >= 9) {
       stop();
       return true;

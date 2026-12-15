@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 
 import '../../core/brightness_port.dart';
 import '../../l10n/app_localizations.dart';
+import '../../core/current_day.dart';
+import '../life_plan/prayer_log.dart';
 import '../supporter/supporter_invite_card.dart';
 import 'church_mode.dart';
 import 'rosary_mode.dart';
@@ -29,6 +31,13 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
       _dimmer.hold();
       _held = true;
     }
+    // Registra o terço de hoje (o registro é de todos; só ver é do Apoiador).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      ref
+          .read(prayerLogProvider.notifier)
+          .log(ref.read(currentDayProvider), PrayerKind.terco);
+    });
   }
 
   bool get _dark =>

@@ -103,10 +103,10 @@ class MeScreen extends ConsumerWidget {
                     // Voltar ao padrão é livre para todos.
                     if (a == AccentChoice.manto ||
                         await ensureSupporter(
-                      context,
-                      ref,
-                      SupporterExtra.colorThemes,
-                    )) {
+                          context,
+                          ref,
+                          SupporterExtra.colorThemes,
+                        )) {
                       n.setAccent(a);
                     }
                   },
@@ -141,6 +141,20 @@ class MeScreen extends ConsumerWidget {
             title: Text(l.tipTitle),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.push('/eu/oferta'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.event_available),
+            title: Text(l.lifePlanTitle),
+            trailing: const SupporterLock(),
+            onTap: () async {
+              if (await ensureSupporter(
+                context,
+                ref,
+                SupporterExtra.lifePlan,
+              )) {
+                if (context.mounted) context.push('/eu/plano-de-vida');
+              }
+            },
           ),
           ListTile(
             leading: const Icon(Icons.bug_report_outlined),
@@ -219,10 +233,7 @@ class _AccentDot extends StatelessWidget {
                     ),
                   ),
                   child: selected
-                      ? Icon(
-                          Icons.check,
-                          color: applied.onPrimary,
-                        )
+                      ? Icon(Icons.check, color: applied.onPrimary)
                       : null,
                 ),
                 const SizedBox(height: 4),

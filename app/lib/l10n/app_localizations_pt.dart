@@ -595,4 +595,38 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get extraLifePlanHint =>
       'Um registro discreto dos dias em que você rezou.';
+
+  @override
+  String get lifePlanTitle => 'Plano de Vida';
+
+  @override
+  String lifePlanRosaryDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Neste mês: $n dias com terço',
+      one: 'Neste mês: 1 dia com terço',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String lifePlanNovenaDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n dias de novena',
+      one: '1 dia de novena',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get lifePlanEmpty => 'Quando você rezar, os dias aparecem aqui.';
+
+  @override
+  String get lifePlanMarkRosary => 'terço';
+
+  @override
+  String get lifePlanMarkNovena => 'novena';
 }

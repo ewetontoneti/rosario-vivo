@@ -1137,6 +1137,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Um registro discreto dos dias em que você rezou.'**
   String get extraLifePlanHint;
+
+  /// No description provided for @lifePlanTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Plano de Vida'**
+  String get lifePlanTitle;
+
+  /// No description provided for @lifePlanRosaryDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n, plural, =1{Neste mês: 1 dia com terço} other{Neste mês: {n} dias com terço}}'**
+  String lifePlanRosaryDays(int n);
+
+  /// No description provided for @lifePlanNovenaDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{n, plural, =1{1 dia de novena} other{{n} dias de novena}}'**
+  String lifePlanNovenaDays(int n);
+
+  /// No description provided for @lifePlanEmpty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quando você rezar, os dias aparecem aqui.'**
+  String get lifePlanEmpty;
+
+  /// No description provided for @lifePlanMarkRosary.
+  ///
+  /// In pt, this message translates to:
+  /// **'terço'**
+  String get lifePlanMarkRosary;
+
+  /// No description provided for @lifePlanMarkNovena.
+  ///
+  /// In pt, this message translates to:
+  /// **'novena'**
+  String get lifePlanMarkNovena;
 }
 
 class _AppLocalizationsDelegate

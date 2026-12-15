@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../features/life_plan/life_plan_screen.dart';
 import '../features/me/me_screen.dart';
 import '../features/novenas/novena_screen.dart';
 import '../features/novenas/novenas_screen.dart';
@@ -119,6 +120,10 @@ final routerProvider = Provider<GoRouter>((ref) {
                     ),
                   ),
                   GoRoute(path: 'oferta', builder: (_, _) => const TipScreen()),
+                  GoRoute(
+                    path: 'plano-de-vida',
+                    builder: (_, _) => const LifePlanScreen(),
+                  ),
                 ],
               ),
             ],
