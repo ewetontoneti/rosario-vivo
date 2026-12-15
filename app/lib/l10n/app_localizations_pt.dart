@@ -51,7 +51,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get accentTitle => 'Cor de destaque';
 
   @override
-  String get accentManto => 'Azul-manto';
+  String get accentManto => 'Padrão';
 
   @override
   String get accentRosa => 'Rosa';

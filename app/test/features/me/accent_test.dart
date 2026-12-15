@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
 import 'package:rosario_vivo/core/theme/rv_theme.dart';
 import 'package:rosario_vivo/features/me/display_settings.dart';
 import 'package:rosario_vivo/features/supporter/supporter.dart';
@@ -32,6 +33,13 @@ void main() {
             : const Color(0xFF10151C);
         expect(_contrast(on, p), greaterThanOrEqualTo(4.5), reason: '$a $b');
       }
+    }
+  });
+
+  test('manto: cor real e contraste dos temas existentes', () {
+    for (final c in AppThemeChoice.values) {
+      final s = rvTheme(c).colorScheme;
+      expect(_contrast(s.onPrimary, s.primary), greaterThanOrEqualTo(4.5));
     }
   });
 
@@ -94,6 +102,68 @@ void main() {
       ),
     );
     expect(_primary(t), const Color(0xFF1F3A5F));
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('tela.cor'), 'rosa');
+  });
+
+  Color? dotColor(WidgetTester t, String n) =>
+      ((t.widget(find.byKey(Key('accent-$n'))) as Container).decoration
+              as BoxDecoration)
+          .color;
+
+  testWidgets('manto_swatch_is_real_theme_primary_in_dark', (t) async {
+    await pumpApp(t, prefs: {'display.theme': 'escuro'});
+    await _openMe(t);
+    await t.ensureVisible(find.text('Padrão'));
+    await t.pumpAndSettle();
+    expect(
+      dotColor(t, 'manto'),
+      rvTheme(AppThemeChoice.escuro).colorScheme.primary,
+    );
+    expect(find.text('Azul-manto'), findsNothing);
+  });
+
+  testWidgets('free_tap_default_does_not_open_supporter', (t) async {
+    await pumpApp(t);
+    await _openMe(t);
+    await t.ensureVisible(find.text('Padrão'));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Padrão'));
+    await t.pumpAndSettle();
+    final loc = GoRouter.of(t.element(find.byType(Scaffold).first))
+        .state
+        .uri
+        .path;
+    expect(loc, '/eu');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('tela.cor'), 'manto');
+  });
+
+  testWidgets('lapsed_sees_default_selected', (t) async {
+    await pumpApp(
+      t,
+      prefs: {'tela.cor': 'rosa'},
+      billing: FakeBilling(
+        current: Supporter(active: true, expiresAt: DateTime.utc(2020)),
+      ),
+    );
+    await _openMe(t);
+    await t.ensureVisible(find.text('Padrão'));
+    await t.pumpAndSettle();
+    expect(
+      find.descendant(
+        of: find.byKey(const Key('accent-manto')),
+        matching: find.byIcon(Icons.check),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(
+        of: find.byKey(const Key('accent-rosa')),
+        matching: find.byIcon(Icons.check),
+      ),
+      findsNothing,
+    );
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('tela.cor'), 'rosa');
   });

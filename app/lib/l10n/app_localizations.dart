@@ -181,7 +181,7 @@ abstract class AppLocalizations {
   /// No description provided for @accentManto.
   ///
   /// In pt, this message translates to:
-  /// **'Azul-manto'**
+  /// **'Padrão'**
   String get accentManto;
 
   /// No description provided for @accentRosa.

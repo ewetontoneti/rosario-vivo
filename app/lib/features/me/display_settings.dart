@@ -8,7 +8,9 @@ enum AppThemeChoice { claro, escuro, sepia }
 /// Cor de destaque (extra do Apoiador). `manto` é a cor de sempre do tema.
 enum AccentChoice { manto, rosa, verde, dourado }
 
-/// Cor do `primary` de cada destaque, na coluna do brilho do tema.
+/// Cor do `primary` de cada destaque, na coluna do brilho do tema. Para
+/// `manto` (o padrão) é só a referência de projeto: a cor aplicada e mostrada
+/// é a do próprio tema (veja `rvTheme`).
 Color accentPrimary(AccentChoice a, Brightness b) {
   final light = b == Brightness.light;
   return Color(switch (a) {

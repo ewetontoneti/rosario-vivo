@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/theme/rv_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../../core/link_port.dart';
 import '../supporter/supporter_gate.dart';
@@ -18,6 +19,9 @@ class MeScreen extends ConsumerWidget {
     final s = ref.watch(displaySettingsProvider);
     final n = ref.read(displaySettingsProvider.notifier);
     final text = Theme.of(context).textTheme;
+    final effectiveAccent = ref.watch(isSupporterProvider)
+        ? s.accent
+        : AccentChoice.manto;
     return Scaffold(
       appBar: AppBar(title: Text(l.tabMe)),
       body: ListView(
@@ -92,9 +96,13 @@ class MeScreen extends ConsumerWidget {
                 _AccentDot(
                   choice: a,
                   label: label,
-                  selected: s.accent == a,
+                  theme: s.theme,
+                  // Vale o que está aplicado: vencido mostra "Padrão".
+                  selected: effectiveAccent == a,
                   onTap: () async {
-                    if (await ensureSupporter(
+                    // Voltar ao padrão é livre para todos.
+                    if (a == AccentChoice.manto ||
+                        await ensureSupporter(
                       context,
                       ref,
                       SupporterExtra.colorThemes,
@@ -166,11 +174,13 @@ class _AccentDot extends StatelessWidget {
   const _AccentDot({
     required this.choice,
     required this.label,
+    required this.theme,
     required this.selected,
     required this.onTap,
   });
 
   final AccentChoice choice;
+  final AppThemeChoice theme;
   final String label;
   final bool selected;
   final VoidCallback onTap;
@@ -178,7 +188,9 @@ class _AccentDot extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
-    final color = accentPrimary(choice, t.brightness);
+    // "Padrão" mostra a cor real do tema; as outras, a cor do destaque.
+    final applied = rvTheme(theme, accent: choice).colorScheme;
+    final color = applied.primary;
     return Semantics(
       button: true,
       selected: selected,
@@ -195,6 +207,7 @@ class _AccentDot extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Container(
+                  key: Key('accent-${choice.name}'),
                   width: 44,
                   height: 44,
                   decoration: BoxDecoration(
@@ -208,9 +221,7 @@ class _AccentDot extends StatelessWidget {
                   child: selected
                       ? Icon(
                           Icons.check,
-                          color: t.brightness == Brightness.light
-                              ? Colors.white
-                              : const Color(0xFF10151C),
+                          color: applied.onPrimary,
                         )
                       : null,
                 ),
