@@ -77,6 +77,7 @@ flutter:
 
   assets:
     - assets/conteudo/
+    - assets/arte/
     - assets/audio/leo/
     - assets/audio/elena/
     - assets/fonts/OFL-Atkinson.txt

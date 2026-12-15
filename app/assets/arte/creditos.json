@@ -1,0 +1,162 @@
+{
+  "dolorosos_1": {
+    "titulo": "Cristo no Getsêmani",
+    "autor": "Carl Heinrich Bloch",
+    "ano": "1873",
+    "acervo": "Obra de Carl Heinrich Bloch (1834-1890)",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_Gethsemane.jpg",
+    "licenca": "Domínio público"
+  },
+  "dolorosos_2": {
+    "titulo": "A Flagelação de Cristo",
+    "autor": "Piero della Francesca",
+    "ano": "c. 1468-1470",
+    "acervo": "Galleria Nazionale delle Marche, Urbino",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Flagelaci%C3%B3n_de_Cristo,_1468-1470_(Galleria_Nazionale_delle_Marche,_Urbino).png",
+    "licenca": "Domínio público"
+  },
+  "dolorosos_3": {
+    "titulo": "Cristo coroado de espinhos",
+    "autor": "Carl Heinrich Bloch",
+    "ano": "1882",
+    "acervo": "Statens Museum for Kunst, Copenhague",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Bloch,_Den_tornekronede_Kristus,_1882,_KKS656,_Statens_Museum_for_Kunst.jpg",
+    "licenca": "Domínio público"
+  },
+  "dolorosos_4": {
+    "titulo": "Cristo carregando a cruz",
+    "autor": "El Greco",
+    "ano": "c. 1580",
+    "acervo": "Obra de El Greco (1541-1614)",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Christ_Carrying_the_Cross_1580.jpg",
+    "licenca": "Domínio público"
+  },
+  "dolorosos_5": {
+    "titulo": "Cristo crucificado",
+    "autor": "Diego Velázquez",
+    "ano": "c. 1632",
+    "acervo": "Museu do Prado, Madri",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+    "licenca": "Domínio público"
+  },
+  "gloriosos_1": {
+    "titulo": "A Ressurreição de Cristo",
+    "autor": "Carl Heinrich Bloch",
+    "ano": "1881",
+    "acervo": "Obra de Carl Heinrich Bloch (1834-1890)",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_The_Resurrection.jpg",
+    "licenca": "Domínio público"
+  },
+  "gloriosos_2": {
+    "titulo": "A Ascensão de Cristo",
+    "autor": "Giotto di Bondone",
+    "ano": "c. 1304-1306",
+    "acervo": "Capela dos Scrovegni, Pádua",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._38_Scenes_from_the_Life_of_Christ_-_22._Ascension_-_WGA09226.jpg",
+    "licenca": "Domínio público"
+  },
+  "gloriosos_3": {
+    "titulo": "Pentecostes",
+    "autor": "El Greco",
+    "ano": "c. 1600",
+    "acervo": "Museu do Prado, Madri",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pentecost%C3%A9s_(El_Greco,_c._1600)_Prado.jpg",
+    "licenca": "Domínio público"
+  },
+  "gloriosos_4": {
+    "titulo": "A Assunção da Virgem",
+    "autor": "Bartolomé Esteban Murillo",
+    "ano": "c. 1680",
+    "acervo": "Obra de Murillo (1617-1682)",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bartolome_Murillo_-_Assumption_of_the_Virgin.jpg",
+    "licenca": "Domínio público"
+  },
+  "gloriosos_5": {
+    "titulo": "A Coroação da Virgem",
+    "autor": "Diego Velázquez",
+    "ano": "c. 1635-1636",
+    "acervo": "Museu do Prado, Madri",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Coronation_of_the_Virgin_-_Prado.jpg",
+    "licenca": "Domínio público"
+  },
+  "gozosos_1": {
+    "titulo": "A Anunciação",
+    "autor": "Fra Angelico",
+    "ano": "c. 1425-1426",
+    "acervo": "Museu do Prado, Madri",
+    "fonte": "https://commons.wikimedia.org/wiki/File:La_Anunciaci%C3%B3n_(Fra_Angelico-Prado).jpg",
+    "licenca": "Domínio público"
+  },
+  "gozosos_2": {
+    "titulo": "A Visitação",
+    "autor": "Domenico Ghirlandaio",
+    "ano": "c. 1486-1490",
+    "acervo": "Capela Tornabuoni, Santa Maria Novella, Florença",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_Chapelle_Tornabuoni,_Visitation.jpg",
+    "licenca": "Domínio público"
+  },
+  "gozosos_3": {
+    "titulo": "Adoração dos pastores",
+    "autor": "Gerard van Honthorst",
+    "ano": "1622",
+    "acervo": "Galeria dos Uffizi, Florença",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg",
+    "licenca": "Domínio público"
+  },
+  "gozosos_4": {
+    "titulo": "A Apresentação de Cristo no Templo",
+    "autor": "Fra Bartolomeo",
+    "ano": "1516",
+    "acervo": "Kunsthistorisches Museum, Viena",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Fra_Bartolommeo_-_The_Scene_of_Christ_in_the_Temple_-_Google_Art_Project.jpg",
+    "licenca": "Domínio público"
+  },
+  "gozosos_5": {
+    "titulo": "Jesus é encontrado no Templo",
+    "autor": "Carl Heinrich Bloch",
+    "ano": "século XIX",
+    "acervo": "Obra de Carl Heinrich Bloch (1834-1890)",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Jesus_Is_Found_in_the_Temple,_Carl_Blonch.jpeg",
+    "licenca": "Domínio público"
+  },
+  "luminosos_1": {
+    "titulo": "O Batismo de Cristo",
+    "autor": "Piero della Francesca",
+    "ano": "c. 1448-1450",
+    "acervo": "National Gallery, Londres",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Baptism_of_Christ_-_WGA17595.jpg",
+    "licenca": "Domínio público"
+  },
+  "luminosos_2": {
+    "titulo": "As Bodas de Caná",
+    "autor": "Giotto di Bondone",
+    "ano": "c. 1304-1306",
+    "acervo": "Capela dos Scrovegni, Pádua",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._24_Scenes_from_the_Life_of_Christ_-_8._Marriage_at_Cana_-_WGA09202.jpg",
+    "licenca": "Domínio público"
+  },
+  "luminosos_3": {
+    "titulo": "O Sermão da Montanha",
+    "autor": "Carl Heinrich Bloch",
+    "ano": "1877",
+    "acervo": "Castelo de Frederiksborg, Hillerød",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Carl_Bloch_-_The_Sermon_on_the_Mount.jpg",
+    "licenca": "Domínio público"
+  },
+  "luminosos_4": {
+    "titulo": "A Transfiguração",
+    "autor": "Rafael",
+    "ano": "1516-1520",
+    "acervo": "Pinacoteca Vaticana, Vaticano",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Transfiguration_-_Google_Art_Project.jpg",
+    "licenca": "Domínio público"
+  },
+  "luminosos_5": {
+    "titulo": "A Última Ceia",
+    "autor": "Juan de Juanes",
+    "ano": "c. 1562",
+    "acervo": "Museu do Prado, Madri",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Joan_de_Joanes_-_The_Last_Supper_-_WGA12058.jpg",
+    "licenca": "Domínio público"
+  }
+}
