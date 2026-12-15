@@ -791,7 +791,7 @@
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 115(116),12-13.15.16bc.17-18 (R. 13"
+    "ref": "Sl 115(116B),12-13.15.16bc.17-18 (R. 13)"
    },
    {
     "tipo": "2a",
@@ -1239,7 +1239,7 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Is 4,2-6"
+    "ref": "Is 2,1-5"
    },
    {
     "tipo": "salmo",
@@ -4079,19 +4079,19 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Gn 11,1-9"
+    "ref": "At 2,1-11"
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 103(104),1-2a.24.35c.27-28.29bc-30 (R. 30)"
+    "ref": "Sl 103(104),1ab.24ac.29bc-30.31.34 (R. cf. 30)"
    },
    {
     "tipo": "2a",
-    "ref": "Rm 8,22-27"
+    "ref": "1Cor 12,3b-7.12-13"
    },
    {
     "tipo": "evangelho",
-    "ref": "Jo 7,37-39"
+    "ref": "Jo 20,19-23"
    }
   ]
  },
@@ -4125,7 +4125,7 @@
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 115(116),12-13.14.17.18-19 (R. 17a)"
+    "ref": "Sl 115(116B),12-13.14.17.18-19 (R. 17a)"
    },
    {
     "tipo": "evangelho",
@@ -7449,7 +7449,7 @@
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 114(115),1-2.3-4.5-6.8-9 (R. 9)"
+    "ref": "Sl 114(116A),1-2.3-4.5-6.8-9 (R. 9)"
    },
    {
     "tipo": "evangelho",
@@ -8260,15 +8260,15 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Ct 3,1-4a"
+    "ref": "Jr 3,14-17"
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 62(63),2.3-4.5-6.8-9 (R. 2b)"
+    "ref": "Jr 31,10.11-12abcd.13 (R. cf. 10d)"
    },
    {
     "tipo": "evangelho",
-    "ref": "Jo 20,1-2.11-18"
+    "ref": "Mt 13,18-23"
    }
   ]
  },
@@ -8700,7 +8700,7 @@
    },
    {
     "tipo": "evangelho",
-    "ref": "Mt 15,1-2.10-14"
+    "ref": "Mt 14,22-36"
    }
   ]
  },
@@ -10169,7 +10169,7 @@
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 115(116),12-13.17-18 (R. 17a)"
+    "ref": "Sl 115(116B),12-13.17-18 (R. 17a)"
    },
    {
     "tipo": "evangelho",
@@ -10224,7 +10224,7 @@
    },
    {
     "tipo": "salmo",
-    "ref": "Sl 114(115),1-2.3-4.5-6.8-9 (R. 9)"
+    "ref": "Sl 114(116A),1-2.3-4.5-6.8-9 (R. 9)"
    },
    {
     "tipo": "2a",
@@ -13730,6 +13730,160 @@
    {
     "tipo": "evangelho",
     "ref": "Jo 19,25-34"
+   }
+  ]
+ },
+ "advent.week1.2.a": {
+  "titulo": "Segunda-feira da 1ª Semana (ano A)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 4,2-6"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 121(122),1-2.3-4a.4b-5.6-7.8-9 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 8,5-11"
+   }
+  ]
+ },
+ "lent.week5.2.c": {
+  "titulo": "Segunda-feira da 5ª Semana (ano C)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Dn 13,1-9.15-17.19-30.33-62",
+    "refBreve": "Dn 13,41c-62"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 22(23),1-3a.3b-4.5.6 (R. 4a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 8,12-20"
+   }
+  ]
+ },
+ "0716": {
+  "titulo": "Nossa Senhora do Carmo",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Zc 2,14-17"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-55"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 12,46-50"
+   }
+  ]
+ },
+ "easter.week4.2.a": {
+  "titulo": "Segunda-feira da 4ª Semana (ano A)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 11,1-18"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 41(42),2.3 e 42(43),3.4 (R. cf. Sl 41(42), 3a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-18"
+   }
+  ]
+ },
+ "ordinary.week18.2.even.a": {
+  "titulo": "Segunda-feira da 18ª Semana (ano A)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Jr 28,1-17"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 118(119),29.43.79.80.95.102 (R. 68b)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 14,22-36"
+   }
+  ]
+ },
+ "ordinary.week18.3.even.a": {
+  "titulo": "Terça-feira da 18ª Semana (ano A)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Jr 30,1-2.12-15.18-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 101(102),16-18.19-21.29.22-23 (R. 20b)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 15,1-2.10-14"
+   }
+  ]
+ },
+ "ordinary.week18.2.odd.a": {
+  "titulo": "Segunda-feira da 18ª Semana (ano A)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Nm 11,4b-15"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 80(81),12-13.14-15.16-17 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 14,22-36"
+   }
+  ]
+ },
+ "ordinary.week18.3.odd.a": {
+  "titulo": "Terça-feira da 18ª Semana (ano A)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Nm 12,1-13"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 50(51),3-4.5-6a.6bc-7.12-13 (R. cf. 3a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 15,1-2.10-14"
+   }
+  ]
+ },
+ "0726": {
+  "titulo": "São Joaquim e Sant'Ana, pais de Nossa Senhora",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Eclo 44,1.10-15"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 131(132),11.13-14.17-18 (R. Lc 1,32a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 13,16-17"
    }
   ]
  }

@@ -32,13 +32,18 @@ void main() {
   });
 
   test('brazil_sunday_transfers_other_years', () {
-    // 2026: 29/6 é segunda → domingo 5/7; 15/8 é sábado → 16/8;
-    // 1/11 é domingo → fica.
-    expect(day(2026, 7, 5).main.id, 'peter_and_paul_apostles');
+    // 2026: 29/6 é segunda → domingo 28/6 (CNBB e gcatholic.org);
+    // 15/8 é sábado → 16/8; 1/11 é domingo → fica.
+    expect(day(2026, 6, 28).main.id, 'peter_and_paul_apostles');
+    expect(day(2026, 7, 5).main.id, isNot('peter_and_paul_apostles'));
     expect(day(2026, 8, 16).main.id, 'assumption_of_the_blessed_virgin_mary');
     expect(day(2026, 11, 1).main.id, 'all_saints');
     // 2025: 29/6 é domingo → fica.
     expect(day(2025, 6, 29).main.id, 'peter_and_paul_apostles');
+    // 29/6 no sábado → domingo 30/6 (liturgia diária da CNBB, 2024).
+    expect(day(2024, 6, 30).main.id, 'peter_and_paul_apostles');
+    expect(day(2024, 7, 7).main.id, isNot('peter_and_paul_apostles'));
+    expect(day(2030, 6, 30).main.id, 'peter_and_paul_apostles');
   });
 
   test('transfers_when_impeded', () {
@@ -46,13 +51,39 @@ void main() {
     expect(day(2027, 4, 5).main.id, 'annunciation_of_the_lord');
     expect(day(2028, 3, 19).main.id, isNot('joseph_spouse_of_mary'));
     expect(day(2028, 3, 20).main.id, 'joseph_spouse_of_mary');
-    expect(day(2030, 12, 8).main.rank, Rank.sunday);
-    expect(
-      day(2030, 12, 9).main.id,
-      'immaculate_conception_of_the_blessed_virgin_mary',
-    );
+    // Brasil: a Imaculada Conceição fica no domingo do Advento (liturgia
+    // diária da CNBB 2024; gcatholic.org, Brasil 2024 e 2030).
+    for (final y in [2024, 2030]) {
+      expect(
+        day(y, 12, 8).main.id,
+        'immaculate_conception_of_the_blessed_virgin_mary',
+      );
+      expect(day(y, 12, 9).main.id, isNot(startsWith('immaculate')));
+    }
+    expect(day(2030, 12, 8).readingsKey, '1208');
     // São José na Semana Santa (2035: Ramos 18/3) → sábado anterior, 17/3.
     expect(day(2035, 3, 17).main.id, 'joseph_spouse_of_mary');
+  });
+
+  test('weekdays_that_depend_on_the_sunday_cycle', () {
+    // Segunda da 1ª semana do Advento (Is 4,2-6 no ano A) e da 5ª semana da
+    // Quaresma (Jo 8,12-20 no ano C): a chave leva o ciclo.
+    expect(day(2025, 12, 1).readingsKey, 'advent.week1.2.a');
+    expect(day(2024, 12, 2).readingsKey, 'advent.week1.2.c');
+    expect(day(2025, 4, 7).readingsKey, 'lent.week5.2.c');
+    expect(day(2024, 3, 18).readingsKey, 'lent.week5.2.b');
+    expect(day(2025, 12, 2).readingsKey, 'advent.week1.3');
+  });
+
+  test('movable_marian_memorials_prevail', () {
+    // Memória móvel vence a memória fixa do mesmo dia (gcatholic.org,
+    // Brasil 2025 e 2030; liturgia diária da CNBB 2025).
+    expect(day(2025, 6, 9).main.id, 'mary_mother_of_the_church');
+    expect(day(2025, 6, 9).readingsKey, 'maryMotherOfTheChurch');
+    expect(day(2025, 6, 28).main.id, 'immaculate_heart_of_mary');
+    expect(day(2025, 6, 28).readingsKey, 'immaculateHeartOfMary');
+    expect(day(2030, 6, 10).main.id, 'mary_mother_of_the_church');
+    expect(day(2030, 6, 29).main.id, 'immaculate_heart_of_mary');
   });
 
   test('lent_memorial_is_commemoration', () {

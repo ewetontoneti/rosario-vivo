@@ -7,9 +7,8 @@ import 'package:rosario_vivo/features/liturgy/readings.dart';
 
 DateTime d(int y, int m, int dd) => DateTime.utc(y, m, dd);
 
-/// Festa brasileira sem leituras na tabela: a tela mostra só o botão da
-/// CNBB (Nossa Senhora do Carmo usa o Comum de Nossa Senhora).
-const _semLeituras = {'0716'};
+/// Dias sem leituras na tabela (a tela mostraria só o botão da CNBB).
+const _semLeituras = <String>{};
 
 void main() {
   final santoral = Santoral.fromJson(
@@ -61,6 +60,36 @@ void main() {
       ReadingKind.second,
       ReadingKind.gospel,
     ]);
+  });
+
+  test('weekdays_that_depend_on_the_sunday_cycle', () {
+    String gospel(List<Reading>? r) =>
+        r!.firstWhere((l) => l.kind == ReadingKind.gospel).ref;
+    String first(List<Reading>? r) => r!.first.ref;
+    // Conferidos na liturgia diária da CNBB e no Vatican News.
+    expect(first(on(2025, 12, 1)), 'Is 4,2-6'); // ano A
+    expect(first(on(2024, 12, 2)), 'Is 2,1-5'); // ano C
+    expect(gospel(on(2025, 4, 7)), 'Jo 8,12-20'); // ano C
+    expect(gospel(on(2026, 3, 23)), 'Jo 8,1-11'); // ano A
+    expect(gospel(on(2026, 4, 27)), 'Jo 10,11-18'); // ano A
+    expect(gospel(on(2025, 5, 12)), 'Jo 10,1-10'); // ano C
+    expect(gospel(on(2026, 8, 3)), 'Mt 14,22-36'); // ano A
+    expect(gospel(on(2026, 8, 4)), 'Mt 15,1-2.10-14'); // ano A
+    expect(gospel(on(2025, 8, 5)), 'Mt 14,22-36'); // ano C
+    // Memória sem leituras próprias num desses dias: volta ao dia de semana.
+    expect(gospel(on(2025, 8, 4)), 'Mt 14,13-21');
+  });
+
+  test('fixes_from_the_brazilian_check', () {
+    String gospel(List<Reading>? r) =>
+        r!.firstWhere((l) => l.kind == ReadingKind.gospel).ref;
+    expect(on(2025, 6, 8)!.first.ref, 'At 2,1-11'); // Pentecostes C
+    expect(gospel(on(2025, 6, 9)), 'Jo 19,25-34'); // Mãe da Igreja
+    expect(on(2024, 12, 8)!.first.ref, 'Gn 3,9-15.20'); // Imaculada
+    expect(on(2026, 6, 28)!.first.ref, 'At 12,1-11'); // Pedro e Paulo
+    expect(on(2026, 7, 24)!.first.ref, 'Jr 3,14-17');
+    expect(on(2027, 7, 16)!.first.ref, 'Zc 2,14-17'); // N. Sra. do Carmo
+    expect(on(2027, 7, 26)!.first.ref, 'Eclo 44,1.10-15');
   });
 
   test('cleanup', () {

@@ -52,17 +52,24 @@ Map<String, List<Reading>> parseReadings(String source) {
 List<Reading>? readingsFor(
   LiturgicalDay day,
   Map<String, List<Reading>> table,
-) {
+) => switch (readingsKeyFor(day, table)) {
+  final k? => table[k],
+  null => null,
+};
+
+/// A chave da tabela que [readingsFor] usa no dia (null se nenhuma).
+String? readingsKeyFor(LiturgicalDay day, Map<String, List<Reading>> table) {
   final key = day.readingsKey;
+  String noCycle(String k) => k.replaceFirst(RegExp(r'\.[abc]$'), '');
   final tries = [
     if (day.time.weekday == 1) '$key.1',
     key,
-    key.replaceFirst(RegExp(r'\.[abc]$'), ''),
-    ?day.fallbackKey,
+    noCycle(key),
+    if (day.fallbackKey case final f?) ...[f, noCycle(f)],
   ];
   for (final k in tries) {
     final r = table[k];
-    if (r != null && r.isNotEmpty) return r;
+    if (r != null && r.isNotEmpty) return k;
   }
   return null;
 }

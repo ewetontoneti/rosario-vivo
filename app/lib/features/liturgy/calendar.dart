@@ -136,6 +136,20 @@ DateTime holyFamily(int year) {
   return s.day <= 31 && s.month == 12 ? s : _d(year, 12, 30);
 }
 
+/// Dias de semana cuja leitura muda com o ano do domingo: o Lecionário
+/// troca a leitura que acabou de ser lida no domingo. A chave leva o ciclo
+/// (".a"); [readingsFor] volta para a chave sem ciclo nos outros anos.
+/// Seg. 1ª Advento (ano A: Is 4,2-6), seg. 5ª Quaresma (ano C: Jo 8,12-20),
+/// seg. 4ª Páscoa (ano A: Jo 10,11-18), seg. e ter. 18ª Comum (ano A:
+/// Mt 14,22-36 e Mt 15,1-2.10-14). Conferido na liturgia diária da CNBB.
+const _cycleWeekdays = [
+  'advent.week1.2',
+  'lent.week5.2',
+  'easter.week4.2',
+  'ordinary.week18.2.',
+  'ordinary.week18.3.',
+];
+
 _Cand _temporal(DateTime day) {
   final t = timeOf(day);
   final y = day.year;
@@ -144,7 +158,11 @@ _Cand _temporal(DateTime day) {
   final e = easter(y);
   final name = _weekdays[wd - 1];
   _Cand cand(String id, String n, Rank r, LitColor col, int prec, String key) =>
-      _Cand(Celebration(id: id, name: n, rank: r, color: col), prec, key);
+      _Cand(
+        Celebration(id: id, name: n, rank: r, color: col),
+        prec,
+        _cycleWeekdays.any(key.startsWith) ? '$key.$c' : key,
+      );
 
   // Solenidades e dias próprios do Tempo.
   if (day == _d(y, 12, 25)) {
@@ -499,8 +517,10 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
     final isSunday = _wd(date) == 1;
     switch (x.id) {
       // Brasil: Pedro e Paulo, Assunção e Todos os Santos vão para o domingo.
+      // Pedro e Paulo: o domingo de 28/6 a 4/7 (2024 → 30/6, 2026 → 28/6,
+      // 2027 → 4/7; liturgia diária da CNBB e gcatholic.org, Brasil).
       case 'peter_and_paul_apostles' when !isSunday:
-        date = _sundayFrom(_d(y, 7, 1));
+        date = _sundayFrom(_d(y, 6, 28));
       case 'assumption_of_the_blessed_virgin_mary' when !isSunday:
         date = _sundayFrom(_d(y, 8, 15));
       // Se 2/11 (Finados) é domingo, Todos os Santos fica no sábado, 1/11
@@ -514,7 +534,13 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
     if (x.grade == 'solenidade' && _temporal(date).prec == 3) {
       date = _plus(date, -1);
     }
-    if (x.grade == 'solenidade' && _temporal(date).prec <= 2) {
+    // Brasil: a Imaculada Conceição no domingo do Advento fica no domingo
+    // (liturgia diária da CNBB 2024; gcatholic.org, Brasil 2024 e 2030).
+    final immaculateOnSunday =
+        x.id == 'immaculate_conception_of_the_blessed_virgin_mary' && isSunday;
+    if (x.grade == 'solenidade' &&
+        !immaculateOnSunday &&
+        _temporal(date).prec <= 2) {
       if (x.id == 'joseph_spouse_of_mary' && inHolyWeekOrOctave(date)) {
         date = _plus(palm, -1);
       } else if (x.id == 'annunciation_of_the_lord' &&
@@ -535,7 +561,7 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
           rank: _rankOf(x.grade),
           color: x.color,
         ),
-        _precOf(x.grade),
+        immaculateOnSunday ? 1 : _precOf(x.grade),
         _ownKey(x),
       ),
     );
@@ -571,11 +597,22 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
   return out;
 }
 
+const _movableMemorials = {
+  'mary_mother_of_the_church',
+  'immaculate_heart_of_mary',
+};
+
 LiturgicalDay dayOf(DateTime date, Santoral santoral) {
   final day = _d(date.year, date.month, date.day);
   final temp = _temporal(day);
+  // Empate de memórias: a memória móvel de Nossa Senhora (Mãe da Igreja,
+  // Imaculado Coração) vence a memória fixa (gcatholic.org, Brasil 2025).
+  int movable(_Cand c) => _movableMemorials.contains(c.c.id) ? 0 : 1;
   final cands = [...santoral._on(day)]
-    ..sort((a, b) => a.prec.compareTo(b.prec));
+    ..sort((a, b) {
+      final p = a.prec.compareTo(b.prec);
+      return p != 0 ? p : movable(a).compareTo(movable(b));
+    });
   var main = temp;
   if (cands.isNotEmpty &&
       cands.first.prec < temp.prec &&

@@ -1,8 +1,9 @@
 {
- "_nota": "Correções da fonte malbq. Cada uma conferida contra a LiturgicalCalendarAPI (quando ela tem o dia) e o Lecionário. null = chave errada na fonte.",
+ "_nota": "Correções da fonte malbq. Cada uma conferida contra a liturgia diária brasileira (CNBB, por data), a LiturgicalCalendarAPI e, na dúvida, uma terceira consulta (Palavra do Dia do Vatican News em português; gcatholic.org para o calendário). null = chave errada na fonte. \"_motivo\" diz por quê.",
  "0512": null,
  "advent.week1.2": {
-  "1a": "Is 4,2-6"
+  "1a": "Is 2,1-5",
+  "_motivo": "Lecionário: segunda da 1ª semana do Advento lê Is 2,1-5; só no ano A (quando Is 2,1-5 foi a 1ª leitura do domingo) lê Is 4,2-6, que ficou em advent.week1.2.a. CNBB: 02/12/2024 (ano C) Is 2,1-5; 01/12/2025 (ano A) Is 4,2-6."
  },
  "easter.week3.1.c": {
   "evangelho": "Jo 21,1-19"
@@ -210,5 +211,104 @@
     "refBreve": "Lc 2,22-32"
    }
   ]
+ },
+ "ordinary.week18.3.even": {
+  "evangelho": "Mt 14,22-36",
+  "_motivo": "A fonte trazia Mt 15,1-2.10-14, que é a troca do ano A (ficou em ordinary.week18.3.even.a). Nos anos B e C a terça da 18ª semana lê Mt 14,22-36, como na semana ímpar (CNBB 05/08/2025)."
+ },
+ "easter.week8.1.c": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 2,1-11"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 103(104),1ab.24ac.29bc-30.31.34 (R. cf. 30)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Cor 12,3b-7.12-13"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 20,19-23"
+   }
+  ],
+  "_motivo": "A fonte pôs no domingo C as leituras da Vigília de Pentecostes (Gn 11; Rm 8,22-27; Jo 7,37-39), que já estão em easter.week7.7.vigil. Missa do dia, como a CNBB em 08/06/2025 (Vatican News usou as opções do ano C, Rm 8,8-17 e Jo 14,15-16.23b-26; as do ano A valem em todos os anos)."
+ },
+ "ordinary.week16.6.even": {
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Jr 3,14-17"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Jr 31,10.11-12abcd.13 (R. cf. 10d)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 13,18-23"
+   }
+  ],
+  "_motivo": "A fonte trazia as leituras de Santa Maria Madalena (Ct 3; Sl 62; Jo 20). Sexta da 16ª semana, ano par: Jr 3,14-17; Jr 31; Mt 13,18-23 (CNBB 24/07/2026 e LiturgicalCalendarAPI)."
+ },
+ "ordinary.week13.5.odd": {
+  "salmo": "Sl 114(116A),1-2.3-4.5-6.8-9 (R. 9)",
+  "_motivo": "Numeração: o Sl 114 grego é o Sl 116,1-9 hebraico, escrito \"Sl 114(116A)\" no Lecionário; a fonte dizia 114(115)."
+ },
+ "ordinary.week24.1.b": {
+  "salmo": "Sl 114(116A),1-2.3-4.5-6.8-9 (R. 9)",
+  "_motivo": "Numeração: o Sl 114 grego é o Sl 116,1-9 hebraico, escrito \"Sl 114(116A)\" no Lecionário; a fonte dizia 114(115)."
+ },
+ "corpusChristi.b": {
+  "salmo": "Sl 115(116B),12-13.15.16bc.17-18 (R. 13)",
+  "_motivo": "Numeração: o Sl 115 grego é o Sl 116,10-19 hebraico, \"Sl 115(116B)\" como no restante do Lecionário."
+ },
+ "ordinary.week1.2.even": {
+  "salmo": "Sl 115(116B),12-13.14.17.18-19 (R. 17a)",
+  "_motivo": "Numeração: o Sl 115 grego é o Sl 116,10-19 hebraico, \"Sl 115(116B)\" como no restante do Lecionário."
+ },
+ "ordinary.week23.7.even": {
+  "salmo": "Sl 115(116B),12-13.17-18 (R. 17a)",
+  "_motivo": "Numeração: o Sl 115 grego é o Sl 116,10-19 hebraico, \"Sl 115(116B)\" como no restante do Lecionário."
+ },
+ "_decisoes": {
+  "1102": "Fica. Finados tem três formulários de missa e o Lecionário deixa escolher; a CNBB de 2025 lista as leituras da tabela entre as opções (a de 2024 mostrou outro formulário).",
+  "1224.day": "Fica. Na manhã de 24/12 é a missa do Advento (Lc 1,67-79), como no Vatican News de 24/12/2024 e no gcatholic (\"Féria do Advento, 24 de dezembro\"); a página da CNBB do dia 24 mostra a Missa da Noite do Natal.",
+  "advent.week3.4": "Fica. Mesma perícope: o Lecionário brasileiro começa em Lc 7,19; a edição inglesa conta a introdução (18b). Dia não caiu nos anos consultados (17/12 em diante passa à série própria).",
+  "baptism.b": "Fica. As leituras do ano A (Is 42; At 10) valem em todos os anos; Vatican News de 08/01/2024 traz Is 42,1-4.6-7, At 10,34-38 e Mc 1,7-11, como a tabela. A página da CNBB desse dia trouxe as leituras do dia de semana (erro da fonte).",
+  "easter.week0.7.b": "Fica. Ano B: Evangelho Mc 16,1-7; a página da CNBB de 2024 trouxe Lc 24,1-12, que é do ano C (erro da fonte). A 2ª leitura da tabela é a Epístola (Rm 6,3-11); Gn 22 é a 2ª das leituras do Antigo Testamento.",
+  "easter.week7.3": "Fica. Terça da 7ª semana da Páscoa: Sl 67(68). A CNBB de 2025 trouxe \"Sl 83\" (erro da fonte); 1ª leitura e Evangelho conferem com o Vatican News de 03/06/2025.",
+  "holyFamily.a": "Fica. Ano A: Mt 2,13-15.19-23, como no Vatican News de 28/12/2025; a página da CNBB trouxe Lc 2,41-52 (do ano C). Eclo 3 com numeração da Vulgata (gr. 2-6.12-14), igual à inglesa.",
+  "holyFamily.b": "Fica. As leituras do ano A (Eclo 3; Cl 3) valem em todos os anos; Vatican News de 31/12/2023: Cl 3,12-21 e Lc 2,22-40, como a tabela.",
+  "lent.week5.2": "Fica. Jo 8,1-11 nos anos A e B; só no ano C Jo 8,12-20 (lent.week5.2.c). Vatican News: 18/03/2024 e 23/03/2026 Jo 8,1-11, 07/04/2025 Jo 8,12-20. A CNBB de 2026 trouxe Jo 8,12-20 (erro da fonte).",
+  "lent.week5.6": "Fica. A página da CNBB de 22/03/2024 trouxe a Conversão de São Paulo (erro da fonte); Vatican News do mesmo dia: Jr 20,10-13 e Jo 10,31-42, como a tabela.",
+  "lent.week6.1.c": "Fica. A fonte só listou a procissão (Lc 19,28-40) e uma Paixão de Marcos; a Paixão do ano C é de Lucas (Lc 22,14-23,56, breve Lc 23,1-49). Vatican News de 13/04/2025 confere a 1ª e a 2ª leitura.",
+  "ordinary.week19.4.even": "Fica. Ano par: Ez 9,1-7;10,18-22 (Vatican News 14/08/2024); a CNBB trouxe Dt 34, do ano ímpar (erro da fonte).",
+  "ordinary.week2.2.odd": "Fica. 20/01/2025 São Sebastião é memória facultativa; Vatican News do dia: Hb 5,1-10 e Mc 2,18-22, como a tabela. A página da CNBB misturou leituras de outro dia.",
+  "ordinary.week20.6.even": "Confere: a fonte escreveu \"Sl 106(10)7\" (erro de digitação de Sl 106(107)).",
+  "ordinary.week5.3.odd": "Fica. Terça da 5ª semana, ano ímpar: Sl 8; a CNBB trouxe \"Sl 36\" (erro da fonte). Vatican News de 11/02/2025 confere a 1ª leitura e o Evangelho.",
+  "ordinary.week6.1.c": "Confere: a fonte escreveu \"Lv 17,5-8\" no lugar de Jr 17,5-8 (Vatican News 16/02/2025: Jr 17,5-8).",
+  "ordinary.week7.1.c": "Fica. 7º domingo C: Sl 102(103); a CNBB trouxe \"Sl 11(12)\" (erro da fonte). Vatican News de 23/02/2025 confere 1ª, 2ª e Evangelho.",
+  "ordinary.week8.3.even": "Fica. Ano par: 1Pd 1,10-16 (Vatican News 28/05/2024); a CNBB trouxe Eclo 35, do ano ímpar (erro da fonte).",
+  "ordinary.week8.7.odd": "Fica. Mesma perícope: Eclo 51 com a numeração da Vulgata usada no Brasil (gr. 12-20), igual à inglesa. Dia não caiu nos anos consultados (Quaresma em 2025).",
+  "ordinary.week9.4.odd": "Fica. Mesmo salmo (Sl 24(25)); só muda a contagem do 1º versículo entre as edições. Dia não caiu nos anos consultados.",
+  "ordinary.week9.6.odd": "Fica. Mesmo salmo (Sl 145(146)); só muda a contagem do 1º versículo entre as edições. Dia não caiu nos anos consultados."
+ },
+ "_sem_2a_fonte": {
+  "1224.1.day": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "1224.night": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "1224.vigil": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "1225.dawn": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "assumption.vigil": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "easter.week0.5.dawn": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "easter.week7.7.vigil": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva.",
+  "easter.week8.1.c.day": "Missa que o calendário do app não escolhe para nenhum dia (o app mostra uma missa por dia: a do dia); fica na tabela só como reserva. Igual à de easter.week8.1.c corrigida.",
+  "ordinary.week18.2.odd": "Não caiu nos anos consultados: em 2025 (ano C) a segunda da 18ª semana foi São João Maria Vianney e a fonte mostrou estas mesmas leituras (Nm 11; Mt 14,13-21) sob a memória; o app usa este dia de semana na memória.",
+  "ordinary.week18.3.even": "Não caiu nos anos B/C consultados (06/08/2024 foi a Transfiguração). Evangelho corrigido pela regra do Lecionário conferida em 2025 (Mt 14,22-36) e 2026 (ano A, Mt 15,1-2.10-14).",
+  "ordinary.week18.2.odd.a": "Ano ímpar com ciclo A só em 2029, fora dos anos consultados. Mesma troca de Evangelho conferida na CNBB em 03/08/2026 (Mt 14,22-36).",
+  "ordinary.week18.3.odd.a": "Ano ímpar com ciclo A só em 2029, fora dos anos consultados. Mesma troca de Evangelho conferida na CNBB em 04/08/2026 (Mt 15,1-2.10-14)."
  }
 }
