@@ -101,6 +101,11 @@ final routerProvider = Provider<GoRouter>((ref) {
           ),
           StatefulShellBranch(
             routes: [
+              GoRoute(path: '/ofertar', builder: (_, _) => const TipScreen()),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
               GoRoute(
                 path: '/eu',
                 builder: (_, _) => const MeScreen(),
@@ -109,7 +114,7 @@ final routerProvider = Provider<GoRouter>((ref) {
                     path: 'lembretes',
                     builder: (_, _) => const RemindersScreen(),
                   ),
-                  GoRoute(path: 'oferta', builder: (_, _) => const TipScreen()),
+                  GoRoute(path: 'oferta', redirect: (_, _) => '/ofertar'),
                   GoRoute(
                     path: 'plano-de-vida',
                     builder: (_, _) => const LifePlanScreen(),

@@ -92,18 +92,12 @@ void main() {
     expect(t.takeException(), isNull);
   });
 
-  testWidgets('aba_eu_sem_cadeado_e_com_oferta', (t) async {
+  testWidgets('aba_eu_sem_cadeado_e_sem_oferta', (t) async {
     await pumpApp(t);
     await t.tap(find.text('Eu').last);
     await t.pumpAndSettle();
     expect(find.text('Seja Apoiador'), findsNothing);
-    await t.scrollUntilVisible(
-      find.text('Fazer uma oferta'),
-      300,
-      scrollable: find.byType(Scrollable).first,
-    );
-    expect(find.text('Fazer uma oferta'), findsOneWidget);
-    expect(find.byIcon(Icons.volunteer_activism), findsOneWidget);
+    expect(find.text('Fazer uma oferta'), findsNothing);
     expect(find.byIcon(Icons.lock_outline), findsNothing);
   });
 }

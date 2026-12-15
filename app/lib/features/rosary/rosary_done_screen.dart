@@ -6,7 +6,9 @@ import '../../core/brightness_port.dart';
 import '../../l10n/app_localizations.dart';
 import '../../core/current_day.dart';
 import '../life_plan/prayer_log.dart';
+import '../../core/clock.dart';
 import '../offering/offering_invite_card.dart';
+import '../offering/special_days.dart';
 import 'church_mode.dart';
 import 'rosary_mode.dart';
 import 'rosary_session.dart';
@@ -90,7 +92,17 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
               },
               child: Text(l.prayAgain),
             ),
-            if (!church) const OfferingInviteCard(),
+            if (!church) ...[
+              OfferingInviteCard(
+                title: specialOfferMessage(ref.read(clockProvider).now(), l),
+              ),
+              const SizedBox(height: 8),
+              TextButton(
+                style: TextButton.styleFrom(minimumSize: const Size(96, 56)),
+                onPressed: () => context.go('/ofertar'),
+                child: Text(l.offeringLink),
+              ),
+            ],
           ],
         ),
       ),

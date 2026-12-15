@@ -24,6 +24,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get tabMe => 'Eu';
 
   @override
+  String get tabOffering => 'Ofertar';
+
+  @override
   String get displayTitle => 'Tamanho da letra';
 
   @override
@@ -524,6 +527,29 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get offeringInviteOpen => 'Fazer uma oferta';
+
+  @override
+  String get offeringLink => '💛 Fazer uma oferta';
+
+  @override
+  String get offeringInviteChristmas =>
+      'Feliz e santo Natal! O Rosário Vivo te acompanhou este ano?';
+
+  @override
+  String get offeringInviteEaster =>
+      'Feliz Páscoa! O Rosário Vivo te ajudou nesta Semana Santa?';
+
+  @override
+  String get offeringInviteAparecida =>
+      'Nossa Senhora Aparecida, rogai por nós! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteNewYear =>
+      'Feliz Ano Novo com Maria! Quer ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteNovena =>
+      'Novena concluída! O Rosário Vivo te ajudou nesses nove dias?';
 
   @override
   String get tipThanks => 'Deus lhe pague pela oferta!';

@@ -43,7 +43,7 @@ void main() {
     await t.pumpAndSettle();
     expect(
       GoRouter.of(t.element(find.byType(Scaffold).last)).state.uri.path,
-      '/eu/oferta',
+      '/ofertar',
     );
   });
 

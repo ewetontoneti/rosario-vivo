@@ -9,7 +9,10 @@ import 'offer_throttle.dart';
 /// na 1ª semana; no máximo 1 vez a cada 7 dias). Conta como exibido assim
 /// que aparece.
 class OfferingInviteCard extends ConsumerStatefulWidget {
-  const OfferingInviteCard({super.key});
+  const OfferingInviteCard({super.key, this.title});
+
+  /// Título do convite; sem ele vale o de todo dia.
+  final String? title;
 
   @override
   ConsumerState<OfferingInviteCard> createState() => _OfferingInviteCardState();
@@ -45,7 +48,7 @@ class _OfferingInviteCardState extends ConsumerState<OfferingInviteCard> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                l.offeringInviteTitle,
+                widget.title ?? l.offeringInviteTitle,
                 style: Theme.of(context).textTheme.titleMedium,
               ),
               const SizedBox(height: 4),
@@ -58,7 +61,7 @@ class _OfferingInviteCardState extends ConsumerState<OfferingInviteCard> {
                     style: FilledButton.styleFrom(
                       minimumSize: const Size(96, 56),
                     ),
-                    onPressed: () => context.go('/eu/oferta'),
+                    onPressed: () => context.go('/ofertar'),
                     child: Text(l.offeringInviteOpen),
                   ),
                   TextButton(

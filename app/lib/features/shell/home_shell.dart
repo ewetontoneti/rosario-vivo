@@ -3,7 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
 
-/// Casca com a barra inferior: Hoje · Terço · Orações · Eu.
+/// Casca com a barra inferior: Hoje · Terço · Orações · Ofertar · Eu.
 class HomeShell extends StatelessWidget {
   const HomeShell({super.key, required this.shell});
   final StatefulNavigationShell shell;
@@ -32,6 +32,11 @@ class HomeShell extends StatelessWidget {
             icon: const Icon(Icons.menu_book_outlined),
             selectedIcon: const Icon(Icons.menu_book),
             label: l.tabPrayers,
+          ),
+          NavigationDestination(
+            icon: const Icon(Icons.volunteer_activism_outlined),
+            selectedIcon: const Icon(Icons.volunteer_activism),
+            label: l.tabOffering,
           ),
           NavigationDestination(
             icon: const Icon(Icons.person_outline),

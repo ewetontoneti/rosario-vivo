@@ -7,7 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../core/link_port.dart';
 import 'display_settings.dart';
 
-/// Aba Eu: letra, tema ajustes e oferta.
+/// Aba Eu: letra, tema e ajustes.
 class MeScreen extends ConsumerWidget {
   const MeScreen({super.key});
 
@@ -103,12 +103,6 @@ class MeScreen extends ConsumerWidget {
             title: Text(l.reminders),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.go('/eu/lembretes'),
-          ),
-          ListTile(
-            leading: const Icon(Icons.volunteer_activism),
-            title: Text(l.tipTitle),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => context.push('/eu/oferta'),
           ),
           ListTile(
             leading: const Icon(Icons.event_available),

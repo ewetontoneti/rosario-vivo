@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/current_day.dart';
 import '../../l10n/app_localizations.dart';
+import '../offering/offering_invite_card.dart';
 import '../prayers/prayers_content.dart';
 import 'novena_progress.dart';
 
@@ -99,7 +100,10 @@ class _NovenaScreenState extends ConsumerState<NovenaScreen> {
 
     final children = <Widget>[];
     if (_finished) {
-      children.add(para(l.novenaDone, style: text.headlineSmall));
+      children.addAll([
+        para(l.novenaDone, style: text.headlineSmall),
+        OfferingInviteCard(title: l.offeringInviteNovena),
+      ]);
     } else if (mine == null) {
       children.addAll([
         para(n.opening),

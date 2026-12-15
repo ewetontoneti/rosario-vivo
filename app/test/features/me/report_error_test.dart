@@ -15,6 +15,8 @@ Future<void> tapReport(WidgetTester t, FakeLinkPort link) async {
     300,
     scrollable: find.byType(Scrollable).first,
   );
+  await t.ensureVisible(item);
+  await t.pumpAndSettle();
   await t.tap(item);
   await t.pumpAndSettle();
 }

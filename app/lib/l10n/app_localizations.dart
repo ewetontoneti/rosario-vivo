@@ -124,6 +124,12 @@ abstract class AppLocalizations {
   /// **'Eu'**
   String get tabMe;
 
+  /// No description provided for @tabOffering.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ofertar'**
+  String get tabOffering;
+
   /// No description provided for @displayTitle.
   ///
   /// In pt, this message translates to:
@@ -1005,6 +1011,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Fazer uma oferta'**
   String get offeringInviteOpen;
+
+  /// No description provided for @offeringLink.
+  ///
+  /// In pt, this message translates to:
+  /// **'💛 Fazer uma oferta'**
+  String get offeringLink;
+
+  /// No description provided for @offeringInviteChristmas.
+  ///
+  /// In pt, this message translates to:
+  /// **'Feliz e santo Natal! O Rosário Vivo te acompanhou este ano?'**
+  String get offeringInviteChristmas;
+
+  /// No description provided for @offeringInviteEaster.
+  ///
+  /// In pt, this message translates to:
+  /// **'Feliz Páscoa! O Rosário Vivo te ajudou nesta Semana Santa?'**
+  String get offeringInviteEaster;
+
+  /// No description provided for @offeringInviteAparecida.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nossa Senhora Aparecida, rogai por nós! Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteAparecida;
+
+  /// No description provided for @offeringInviteNewYear.
+  ///
+  /// In pt, this message translates to:
+  /// **'Feliz Ano Novo com Maria! Quer ajudar o Rosário Vivo?'**
+  String get offeringInviteNewYear;
+
+  /// No description provided for @offeringInviteNovena.
+  ///
+  /// In pt, this message translates to:
+  /// **'Novena concluída! O Rosário Vivo te ajudou nesses nove dias?'**
+  String get offeringInviteNovena;
 
   /// No description provided for @tipThanks.
   ///
