@@ -13,6 +13,9 @@ import 'package:rosario_vivo/core/screen_awake.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:rosario_vivo/features/supporter/supporter_providers.dart';
+
+import 'fake_billing.dart';
 import 'fake_brightness.dart';
 import 'fake_notifier.dart';
 import 'fake_screen_awake.dart';
@@ -28,6 +31,7 @@ Future<List<Override>> testOverrides({
   FakeScreenAwake? awake,
   FakeBrightness? brightness,
   FakeNotifier? notifier,
+  FakeBilling? billing,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   final sp = await SharedPreferences.getInstance();
@@ -37,6 +41,7 @@ Future<List<Override>> testOverrides({
     screenAwakeProvider.overrideWithValue(awake ?? FakeScreenAwake()),
     brightnessProvider.overrideWithValue(brightness ?? FakeBrightness()),
     notifierProvider.overrideWithValue(notifier ?? FakeNotifier()),
+    billingProvider.overrideWithValue(billing ?? FakeBilling()),
     // Lê os arquivos reais do projeto de forma síncrona.
     assetTextLoaderProvider.overrideWithValue(
       (key) => Future.sync(() => File(key).readAsStringSync()),
@@ -52,6 +57,7 @@ Future<void> pumpApp(
   FakeScreenAwake? awake,
   FakeBrightness? brightness,
   FakeNotifier? notifier,
+  FakeBilling? billing,
   List<Override> extra = const [],
 }) async {
   final overrides = await testOverrides(
@@ -60,6 +66,7 @@ Future<void> pumpApp(
     awake: awake,
     brightness: brightness,
     notifier: notifier,
+    billing: billing,
   );
   addTearDown(() => t.pumpWidget(const SizedBox()));
   await t.pumpWidget(
