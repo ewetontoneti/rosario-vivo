@@ -49,6 +49,8 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
   final _commands = StreamController<AudioCommand>.broadcast();
   Completer<bool>? _current;
   static const _musicVolume = 0.18;
+  int _musicGen = 0;
+  bool _ducked = false;
   bool _pausedByInterruption = false;
 
   /// O terço está rezando em voz (inclui a pausa curta entre orações).
@@ -70,6 +72,7 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
     session.interruptionEventStream.listen((e) {
       if (e.type == AudioInterruptionType.duck) {
         _player.setVolume(e.begin ? 0.3 : 1.0);
+        _ducked = e.begin;
         _music.setVolume(e.begin ? _musicVolume / 3 : _musicVolume);
       } else if (e.begin) {
         if (_active) {
@@ -129,10 +132,15 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
 
   @override
   Future<void> startMusic(String asset) async {
+    // Um stopMusic (ou outro startMusic) durante os awaits cancela este.
+    final gen = ++_musicGen;
     try {
       await _music.setAsset(asset);
+      if (gen != _musicGen) return;
       await _music.setLoopMode(LoopMode.one);
-      await _music.setVolume(_musicVolume);
+      if (gen != _musicGen) return;
+      await _music.setVolume(_ducked ? _musicVolume / 3 : _musicVolume);
+      if (gen != _musicGen) return;
       unawaited(_music.play().catchError((Object _) {}));
     } catch (_) {
       // A voz nunca para por causa da música.
@@ -141,6 +149,7 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
 
   @override
   Future<void> stopMusic() async {
+    _musicGen++;
     try {
       await _music.stop();
     } catch (_) {}
