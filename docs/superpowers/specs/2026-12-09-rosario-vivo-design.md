@@ -66,6 +66,8 @@ O dinheiro vem de um "Apoiador" opcional e barato, que **nunca tranca oração**
 3. **Colocar o conteúdo católico dentro do Sarça.** Mistura públicos (evangélico e católico). Os dois apps perdem e os comentários viram briga.
 
 ## 7. Decisões do dono (registradas como ele decidiu)
+> **Decisão do dono em 15/12/2026: sem assinatura; tudo grátis; só oferta avulsa de R$ 5, 10, 20 e 50, repetível.** Isto vale acima do que está escrito abaixo sobre Apoiador, extras e teste grátis.
+
 - **Nome: Rosário Vivo.** Está livre nas duas lojas em 09/12/2026. Falta conferir a base do INPI antes de lançar.
 - **Caminho dos textos:** lançar sem depender de licença. Pedido de licença à Editora Ave Maria e à CNBB em paralelo.
 - **Sem conta e sem login.** Tudo fica no celular. Não usa Supabase.
@@ -229,6 +231,8 @@ O "Plano de Vida", do Apoiador, é um registro discreto de dias rezados, sem cob
   - Vitrine no estilo que o dono aprovou no Sarça.
 
 ### 8.10 Monetização: regras de comportamento
+> **Decisão do dono em 15/12/2026: sem assinatura; tudo grátis; só oferta avulsa de R$ 5, 10, 20 e 50, repetível.** Isto vale acima do que está escrito abaixo sobre Apoiador, extras e teste grátis.
+
 - Iguais às do Sarça:
   - sem cobrança na abertura;
   - a oferta aparece só ao tocar num extra, e no máximo 1 vez por semana em outros lugares;

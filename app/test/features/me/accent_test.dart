@@ -3,11 +3,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:rosario_vivo/core/theme/rv_theme.dart';
 import 'package:rosario_vivo/features/me/display_settings.dart';
-import 'package:rosario_vivo/features/supporter/supporter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/app_harness.dart';
-import '../../helpers/fake_billing.dart';
 
 double _contrast(Color a, Color b) {
   final la = a.computeLuminance(), lb = b.computeLuminance();
@@ -85,24 +83,8 @@ void main() {
     );
   });
 
-  testWidgets('free_tap_opens_supporter', (t) async {
+  testWidgets('cor_escolhida_vale_para_todos', (t) async {
     await pumpApp(t);
-    await _openMe(t);
-    final rosa = find.text('Rosa');
-    await t.ensureVisible(rosa);
-    await t.pumpAndSettle();
-    await t.tap(rosa);
-    await t.pumpAndSettle();
-    expect(find.text('Seja Apoiador'), findsOneWidget);
-    final prefs = await SharedPreferences.getInstance();
-    expect(prefs.getString('tela.cor'), isNull);
-  });
-
-  testWidgets('supporter_changes_accent', (t) async {
-    await pumpApp(
-      t,
-      billing: FakeBilling(current: const Supporter(active: true)),
-    );
     await _openMe(t);
     final verde = find.text('Verde');
     await t.ensureVisible(verde);
@@ -114,17 +96,19 @@ void main() {
     expect(prefs.getString('tela.cor'), 'verde');
   });
 
-  testWidgets('lapsed_falls_back', (t) async {
-    await pumpApp(
-      t,
-      prefs: {'tela.cor': 'rosa'},
-      billing: FakeBilling(
-        current: Supporter(active: true, expiresAt: DateTime.utc(2020)),
+  testWidgets('cor_guardada_vale_na_abertura', (t) async {
+    await pumpApp(t, prefs: {'tela.cor': 'rosa'});
+    expect(_primary(t), isNot(const Color(0xFF1F3A5F)));
+    await _openMe(t);
+    await t.ensureVisible(find.text('Rosa'));
+    await t.pumpAndSettle();
+    expect(
+      find.descendant(
+        of: find.byKey(const Key('accent-rosa')),
+        matching: find.byIcon(Icons.check),
       ),
+      findsOneWidget,
     );
-    expect(_primary(t), const Color(0xFF1F3A5F));
-    final prefs = await SharedPreferences.getInstance();
-    expect(prefs.getString('tela.cor'), 'rosa');
   });
 
   Color? dotColor(WidgetTester t, String n) =>
@@ -144,7 +128,7 @@ void main() {
     expect(find.text('Azul-manto'), findsNothing);
   });
 
-  testWidgets('free_tap_default_does_not_open_supporter', (t) async {
+  testWidgets('padrao_volta_ao_azul_manto', (t) async {
     await pumpApp(t);
     await _openMe(t);
     await t.ensureVisible(find.text('Padrão'));
@@ -157,34 +141,5 @@ void main() {
     expect(loc, '/eu');
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('tela.cor'), 'manto');
-  });
-
-  testWidgets('lapsed_sees_default_selected', (t) async {
-    await pumpApp(
-      t,
-      prefs: {'tela.cor': 'rosa'},
-      billing: FakeBilling(
-        current: Supporter(active: true, expiresAt: DateTime.utc(2020)),
-      ),
-    );
-    await _openMe(t);
-    await t.ensureVisible(find.text('Padrão'));
-    await t.pumpAndSettle();
-    expect(
-      find.descendant(
-        of: find.byKey(const Key('accent-manto')),
-        matching: find.byIcon(Icons.check),
-      ),
-      findsOneWidget,
-    );
-    expect(
-      find.descendant(
-        of: find.byKey(const Key('accent-rosa')),
-        matching: find.byIcon(Icons.check),
-      ),
-      findsNothing,
-    );
-    final prefs = await SharedPreferences.getInstance();
-    expect(prefs.getString('tela.cor'), 'rosa');
   });
 }

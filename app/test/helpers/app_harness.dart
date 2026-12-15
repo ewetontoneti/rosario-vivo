@@ -13,7 +13,7 @@ import 'package:rosario_vivo/core/screen_awake.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'package:rosario_vivo/features/supporter/supporter_providers.dart';
+import 'package:rosario_vivo/features/offering/offering_providers.dart';
 
 import 'fake_billing.dart';
 import 'fake_brightness.dart';

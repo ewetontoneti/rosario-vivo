@@ -4,8 +4,6 @@ import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 import '../../l10n/app_localizations.dart';
-import '../supporter/supporter_gate.dart';
-import '../supporter/supporter_providers.dart';
 import 'liturgy_card.dart';
 import 'liturgy_providers.dart';
 
@@ -19,7 +17,7 @@ List<String> monthDayKeys(int year, int month) {
   ];
 }
 
-/// Extra do Apoiador: a liturgia de todos os dias do mês. [month] é `yyyy-MM`.
+/// A liturgia de todos os dias do mês. [month] é `yyyy-MM`.
 class MonthScreen extends ConsumerWidget {
   const MonthScreen({super.key, required this.month});
 
@@ -33,27 +31,6 @@ class MonthScreen extends ConsumerWidget {
     final mon = (parts.length > 1 ? int.tryParse(parts[1]) : null) ?? 1;
     final first = DateTime(year, mon);
     final title = DateFormat("MMMM 'de' y", 'pt_BR').format(first);
-    final isSupporter = ref.watch(isSupporterProvider);
-
-    if (!isSupporter) {
-      return Scaffold(
-        appBar: AppBar(title: Text(l.extraMonthCalendar)),
-        body: ListView(
-          padding: const EdgeInsets.all(16),
-          children: [
-            Text(l.extraMonthCalendarHint),
-            const SizedBox(height: 16),
-            FilledButton(
-              onPressed: () => context.push(
-                '/eu/apoiador?extra=${SupporterExtra.monthCalendar.name}',
-              ),
-              child: Text(l.supporterInviteOpen),
-            ),
-          ],
-        ),
-      );
-    }
-
     String route(DateTime d) => '/hoje/mes/${DateFormat('yyyy-MM').format(d)}';
     final keys = monthDayKeys(first.year, first.month);
     return Scaffold(

@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/link_port.dart';
+import '../../core/site.dart';
 import '../../l10n/app_localizations.dart';
-import 'supporter.dart';
-import 'supporter_providers.dart';
+import 'offering.dart';
+import 'offering_providers.dart';
 
 /// Valores da oferta avulsa com o preço da loja.
 final tipOffersProvider = FutureProvider.autoDispose<List<TipOffer>>(
   (ref) => ref.watch(billingProvider).tips(),
 );
 
-/// Oferta única: não libera extras, só agradece.
+/// Oferta avulsa: tudo no app é grátis; a oferta só ajuda a mantê-lo.
 class TipScreen extends ConsumerStatefulWidget {
   const TipScreen({super.key});
 
@@ -39,11 +41,11 @@ class _TipScreenState extends ConsumerState<TipScreen> {
       case PurchaseOutcome.cancelled:
         break;
       case PurchaseOutcome.pending:
-        _snack(l.supporterPending);
+        _snack(l.offeringPending);
       case PurchaseOutcome.unavailable ||
           PurchaseOutcome.failed ||
           PurchaseOutcome.alreadyOwned:
-        _snack(l.supporterStoreDown);
+        _snack(l.storeUnavailable);
     }
   }
 
@@ -68,7 +70,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(l.supporterStoreDown),
+                    Text(l.storeUnavailable),
                     const SizedBox(height: 8),
                     TextButton(
                       style: TextButton.styleFrom(
@@ -93,6 +95,23 @@ class _TipScreenState extends ConsumerState<TipScreen> {
                   child: Text(o.price),
                 ),
               ),
+          const SizedBox(height: 8),
+          Wrap(
+            alignment: WrapAlignment.center,
+            children: [
+              for (final (label, page) in [
+                (l.termsOfUse, 'termos.html'),
+                (l.privacyPolicy, 'privacidade.html'),
+              ])
+                TextButton(
+                  style: TextButton.styleFrom(minimumSize: const Size(96, 56)),
+                  onPressed: () => ref
+                      .read(linkPortProvider)
+                      .open(Uri.parse('$kSiteUrl/$page')),
+                  child: Text(label),
+                ),
+            ],
+          ),
         ],
       ),
     );

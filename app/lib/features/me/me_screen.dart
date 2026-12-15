@@ -5,11 +5,9 @@ import 'package:go_router/go_router.dart';
 import '../../core/theme/rv_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../../core/link_port.dart';
-import '../supporter/supporter_gate.dart';
-import '../supporter/supporter_providers.dart';
 import 'display_settings.dart';
 
-/// Aba Eu: letra, tema e (nos próximos planos) ajustes e Apoiador.
+/// Aba Eu: letra, tema ajustes e oferta.
 class MeScreen extends ConsumerWidget {
   const MeScreen({super.key});
 
@@ -19,9 +17,6 @@ class MeScreen extends ConsumerWidget {
     final s = ref.watch(displaySettingsProvider);
     final n = ref.read(displaySettingsProvider.notifier);
     final text = Theme.of(context).textTheme;
-    final effectiveAccent = ref.watch(isSupporterProvider)
-        ? s.accent
-        : AccentChoice.manto;
     return Scaffold(
       appBar: AppBar(title: Text(l.tabMe)),
       body: ListView(
@@ -75,13 +70,7 @@ class MeScreen extends ConsumerWidget {
             ),
           ),
           const SizedBox(height: 16),
-          Row(
-            children: [
-              Text(l.accentTitle, style: text.titleMedium),
-              const SizedBox(width: 8),
-              const SupporterLock(),
-            ],
-          ),
+          Text(l.accentTitle, style: text.titleMedium),
           const SizedBox(height: 8),
           Wrap(
             spacing: 8,
@@ -97,19 +86,8 @@ class MeScreen extends ConsumerWidget {
                   choice: a,
                   label: label,
                   theme: s.theme,
-                  // Vale o que está aplicado: vencido mostra "Padrão".
-                  selected: effectiveAccent == a,
-                  onTap: () async {
-                    // Voltar ao padrão é livre para todos.
-                    if (a == AccentChoice.manto ||
-                        await ensureSupporter(
-                          context,
-                          ref,
-                          SupporterExtra.colorThemes,
-                        )) {
-                      n.setAccent(a);
-                    }
-                  },
+                  selected: s.accent == a,
+                  onTap: () => n.setAccent(a),
                 ),
             ],
           ),
@@ -127,17 +105,7 @@ class MeScreen extends ConsumerWidget {
             onTap: () => context.go('/eu/lembretes'),
           ),
           ListTile(
-            leading: const Icon(Icons.favorite_border),
-            title: Text(
-              ref.watch(isSupporterProvider)
-                  ? l.supporterYouAre
-                  : l.supporterTitle,
-            ),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => context.push('/eu/apoiador'),
-          ),
-          ListTile(
-            leading: const Icon(Icons.volunteer_activism_outlined),
+            leading: const Icon(Icons.volunteer_activism),
             title: Text(l.tipTitle),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.push('/eu/oferta'),
@@ -145,16 +113,8 @@ class MeScreen extends ConsumerWidget {
           ListTile(
             leading: const Icon(Icons.event_available),
             title: Text(l.lifePlanTitle),
-            trailing: const SupporterLock(),
-            onTap: () async {
-              if (await ensureSupporter(
-                context,
-                ref,
-                SupporterExtra.lifePlan,
-              )) {
-                if (context.mounted) context.push('/eu/plano-de-vida');
-              }
-            },
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.push('/eu/plano-de-vida'),
           ),
           ListTile(
             leading: const Icon(Icons.bug_report_outlined),

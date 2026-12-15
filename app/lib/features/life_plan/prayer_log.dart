@@ -9,7 +9,7 @@ const _key = 'vida.dias';
 enum PrayerKind { terco, novena }
 
 /// Os dias em que a pessoa rezou, só no aparelho. Chave do dia
-/// 'AAAA-MM-DD'. Registra para todos; só o Apoiador vê.
+/// 'AAAA-MM-DD'. Registra e mostra para todos.
 class PrayerLogNotifier extends Notifier<Map<String, Set<PrayerKind>>> {
   @override
   Map<String, Set<PrayerKind>> build() =>

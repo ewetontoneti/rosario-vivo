@@ -5,7 +5,7 @@ import '../../core/prefs.dart';
 
 enum AppThemeChoice { claro, escuro, sepia }
 
-/// Cor de destaque (extra do Apoiador). `manto` é a cor de sempre do tema.
+/// Cor de destaque. `manto` é a cor de sempre do tema.
 enum AccentChoice { manto, rosa, verde, dourado }
 
 /// Cor do `primary` de cada destaque, na coluna do brilho do tema. Para
@@ -31,7 +31,7 @@ class DisplaySettings {
   final double textScale;
   final AppThemeChoice theme;
 
-  /// Escolhida (guardada mesmo se o Apoiador vencer).
+  /// Escolhida.
   final AccentChoice accent;
 
   static const minScale = 0.9;

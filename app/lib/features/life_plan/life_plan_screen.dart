@@ -1,16 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/current_day.dart';
 import '../../l10n/app_localizations.dart';
 import '../liturgy/month_screen.dart' show monthDayKeys;
-import '../supporter/supporter_gate.dart';
-import '../supporter/supporter_providers.dart';
 import 'prayer_log.dart';
 
-/// Extra do Apoiador: o mês em grade (seg–dom) com os dias rezados.
+/// O mês em grade (seg–dom) com os dias rezados.
 /// Sem sequência, recorde ou cobrança: só um registro discreto.
 class LifePlanScreen extends ConsumerStatefulWidget {
   const LifePlanScreen({super.key});
@@ -35,24 +32,6 @@ class _LifePlanScreenState extends ConsumerState<LifePlanScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
-    if (!ref.watch(isSupporterProvider)) {
-      return Scaffold(
-        appBar: AppBar(title: Text(l.lifePlanTitle)),
-        body: ListView(
-          padding: const EdgeInsets.all(16),
-          children: [
-            Text(l.extraLifePlanHint),
-            const SizedBox(height: 16),
-            FilledButton(
-              onPressed: () => context.push(
-                '/eu/apoiador?extra=${SupporterExtra.lifePlan.name}',
-              ),
-              child: Text(l.supporterInviteOpen),
-            ),
-          ],
-        ),
-      );
-    }
     final log = ref.watch(prayerLogProvider);
     final notifier = ref.read(prayerLogProvider.notifier);
     final title = DateFormat("MMMM 'de' y", 'pt_BR').format(_month);

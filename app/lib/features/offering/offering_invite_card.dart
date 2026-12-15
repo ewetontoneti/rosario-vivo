@@ -4,28 +4,24 @@ import 'package:go_router/go_router.dart';
 
 import '../../l10n/app_localizations.dart';
 import 'offer_throttle.dart';
-import 'supporter_providers.dart';
 
 /// Convite discreto no fim do terço, pela regra do [OfferThrottle] (nunca
 /// na 1ª semana; no máximo 1 vez a cada 7 dias). Conta como exibido assim
 /// que aparece.
-class SupporterInviteCard extends ConsumerStatefulWidget {
-  const SupporterInviteCard({super.key});
+class OfferingInviteCard extends ConsumerStatefulWidget {
+  const OfferingInviteCard({super.key});
 
   @override
-  ConsumerState<SupporterInviteCard> createState() =>
-      _SupporterInviteCardState();
+  ConsumerState<OfferingInviteCard> createState() => _OfferingInviteCardState();
 }
 
-class _SupporterInviteCardState extends ConsumerState<SupporterInviteCard> {
+class _OfferingInviteCardState extends ConsumerState<OfferingInviteCard> {
   late bool _visible;
 
   @override
   void initState() {
     super.initState();
-    _visible =
-        !ref.read(isSupporterProvider) &&
-        ref.read(offerThrottleProvider).canShowPassive();
+    _visible = ref.read(offerThrottleProvider).canShowPassive();
     if (_visible) {
       WidgetsBinding.instance.addPostFrameCallback(
         (_) => ref.read(offerThrottleProvider).markShown(),
@@ -35,12 +31,12 @@ class _SupporterInviteCardState extends ConsumerState<SupporterInviteCard> {
 
   @override
   Widget build(BuildContext context) {
-    if (!_visible || ref.watch(isSupporterProvider)) {
+    if (!_visible) {
       return const SizedBox.shrink();
     }
     final l = AppLocalizations.of(context);
     return Padding(
-      key: const ValueKey('supporter-invite'),
+      key: const ValueKey('offering-invite'),
       padding: const EdgeInsets.only(top: 24),
       child: Card(
         child: Padding(
@@ -49,11 +45,11 @@ class _SupporterInviteCardState extends ConsumerState<SupporterInviteCard> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                l.supporterInviteTitle,
+                l.offeringInviteTitle,
                 style: Theme.of(context).textTheme.titleMedium,
               ),
               const SizedBox(height: 4),
-              Text(l.supporterInviteBody),
+              Text(l.offeringInviteBody),
               const SizedBox(height: 8),
               Wrap(
                 spacing: 8,
@@ -62,8 +58,8 @@ class _SupporterInviteCardState extends ConsumerState<SupporterInviteCard> {
                     style: FilledButton.styleFrom(
                       minimumSize: const Size(96, 56),
                     ),
-                    onPressed: () => context.go('/eu/apoiador'),
-                    child: Text(l.supporterInviteOpen),
+                    onPressed: () => context.go('/eu/oferta'),
+                    child: Text(l.offeringInviteOpen),
                   ),
                   TextButton(
                     style: TextButton.styleFrom(

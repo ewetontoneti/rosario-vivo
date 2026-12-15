@@ -6,7 +6,7 @@ import '../../core/brightness_port.dart';
 import '../../l10n/app_localizations.dart';
 import '../../core/current_day.dart';
 import '../life_plan/prayer_log.dart';
-import '../supporter/supporter_invite_card.dart';
+import '../offering/offering_invite_card.dart';
 import 'church_mode.dart';
 import 'rosary_mode.dart';
 import 'rosary_session.dart';
@@ -31,7 +31,7 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
       _dimmer.hold();
       _held = true;
     }
-    // Registra o terço de hoje (o registro é de todos; só ver é do Apoiador).
+    // Registra o terço de hoje (o registro é de todos; ver é com o Plano de Vida).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       ref
@@ -90,7 +90,7 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
               },
               child: Text(l.prayAgain),
             ),
-            if (!church) const SupporterInviteCard(),
+            if (!church) const OfferingInviteCard(),
           ],
         ),
       ),

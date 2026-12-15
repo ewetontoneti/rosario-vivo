@@ -108,10 +108,7 @@ ThemeData rvTheme(
   final dark = c == AppThemeChoice.escuro;
   return _theme(
     base.colorScheme.copyWith(
-      primary: accentPrimary(
-        accent,
-        dark ? Brightness.dark : Brightness.light,
-      ),
+      primary: accentPrimary(accent, dark ? Brightness.dark : Brightness.light),
       onPrimary: dark ? const Color(0xFF10151C) : Colors.white,
     ),
   );

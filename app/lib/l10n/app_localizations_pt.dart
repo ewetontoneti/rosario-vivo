@@ -483,65 +483,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get reminderNovenaStartTitle => 'Começa hoje uma novena';
 
   @override
-  String get supporterTitle => 'Seja Apoiador';
-
-  @override
-  String get supporterIntro =>
-      'O Rosário Vivo é sem anúncio e nenhuma oração fica trancada. Quem apoia mantém o app vivo e ganha alguns extras.';
-
-  @override
-  String get supporterMonthly => 'Mensal';
-
-  @override
-  String get supporterAnnual => 'Anual';
-
-  @override
-  String get supporterLifetime => 'Para sempre';
-
-  @override
-  String get supporterRestore => 'Restaurar compra';
-
-  @override
-  String get supporterRestored => 'Compra restaurada. Obrigado por apoiar!';
-
-  @override
-  String get supporterRestoreNone =>
-      'Nenhuma compra encontrada nesta conta da loja.';
-
-  @override
-  String get supporterStoreDown =>
-      'Não foi possível falar com a loja agora. Confira a internet e tente de novo.';
-
-  @override
-  String get supporterPending =>
-      'Pagamento em análise. Os extras abrem assim que a loja confirmar.';
-
-  @override
-  String get supporterThanks => 'Você é Apoiador. Obrigado!';
-
-  @override
-  String get supporterManage => 'Gerenciar ou cancelar';
-
-  @override
-  String get supporterOnly => 'Do Apoiador';
-
-  @override
-  String get supporterSubscribe => 'Apoiar';
-
-  @override
-  String get supporterYouAre => 'Você é Apoiador';
-
-  @override
-  String get supporterInviteTitle => 'Conheça o Apoiador';
-
-  @override
-  String get supporterInviteBody =>
-      'O app é sem anúncio. Quem apoia ajuda a mantê-lo e ganha alguns extras.';
-
-  @override
-  String get supporterInviteOpen => 'Ver o Apoiador';
-
-  @override
   String get notNow => 'Agora não';
 
   @override
@@ -549,17 +490,27 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get tipIntro =>
-      'Uma ajuda única, de qualquer valor abaixo. Não libera extras, é só um presente para manter o app.';
+      'O Rosário Vivo é grátis, sem anúncio e sem cadastro, para todos. Se ele te ajuda a rezar, você pode ajudar com uma oferta, do valor que quiser, quantas vezes quiser.';
+
+  @override
+  String get storeUnavailable =>
+      'Não foi possível falar com a loja agora. Confira a internet e tente de novo.';
+
+  @override
+  String get offeringPending => 'Pagamento em análise. Obrigado!';
+
+  @override
+  String get offeringInviteTitle => 'O Rosário Vivo te ajudou hoje?';
+
+  @override
+  String get offeringInviteBody =>
+      'Ele é grátis e sem anúncio. Uma oferta ajuda a mantê-lo assim.';
+
+  @override
+  String get offeringInviteOpen => 'Fazer uma oferta';
 
   @override
   String get tipThanks => 'Deus lhe pague pela oferta!';
-
-  @override
-  String get trialEndingTitle => 'Seu teste do Apoiador acaba em 2 dias';
-
-  @override
-  String get trialEndingBody =>
-      'Se não quiser continuar, cancele na loja. Nenhuma oração vai ficar trancada.';
 
   @override
   String get reportError => 'Reportar um erro';
@@ -572,26 +523,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get monthNext => 'Próximo mês';
-
-  @override
-  String get extraMonthCalendar => 'Calendário do mês inteiro';
-
-  @override
-  String get extraMonthCalendarHint =>
-      'Veja a liturgia de todos os dias do mês.';
-
-  @override
-  String get extraColorThemes => 'Temas de cores';
-
-  @override
-  String get extraColorThemesHint => 'Escolha a cor de destaque do app.';
-
-  @override
-  String get extraLifePlan => 'Plano de Vida';
-
-  @override
-  String get extraLifePlanHint =>
-      'Um registro discreto dos dias em que você rezou.';
 
   @override
   String get lifePlanTitle => 'Plano de Vida';
@@ -634,66 +565,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get continueLabel => 'Continuar';
 
   @override
-  String supporterPerMonth(String price) {
-    return '$price por mês';
-  }
-
-  @override
-  String supporterPerYear(String price) {
-    return '$price por ano';
-  }
-
-  @override
-  String supporterOnce(String price) {
-    return '$price uma vez só';
-  }
-
-  @override
-  String supporterTrialThenMonth(String price) {
-    return '7 dias grátis; depois, $price por mês';
-  }
-
-  @override
-  String supporterTrialThenYear(String price) {
-    return '7 dias grátis; depois, $price por ano';
-  }
-
-  @override
-  String get supporterAutoRenew =>
-      'A assinatura renova sozinha no fim de cada período, a menos que seja cancelada até 24 horas antes. O \"Para sempre\" é pago uma vez só.';
-
-  @override
-  String get supporterCancelPlay =>
-      'Cancele quando quiser na Play Store, em Assinaturas.';
-
-  @override
-  String get supporterCancelIos =>
-      'Cancele quando quiser nos Ajustes do iPhone, em Assinaturas.';
-
-  @override
   String get termsOfUse => 'Termos de uso';
 
   @override
   String get privacyPolicy => 'Política de privacidade';
-
-  @override
-  String get trialPermissionNote =>
-      'Para avisar 2 dias antes do fim do teste, o app precisa poder mandar avisos.';
-
-  @override
-  String supporterRenews(String date) {
-    return 'Renova em $date';
-  }
-
-  @override
-  String supporterEnds(String date) {
-    return 'Termina em $date';
-  }
-
-  @override
-  String supporterTrialUntil(String date) {
-    return 'Teste grátis até $date';
-  }
 
   @override
   String get reportErrorFallback =>
