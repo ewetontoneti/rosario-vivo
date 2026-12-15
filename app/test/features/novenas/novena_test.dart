@@ -108,4 +108,48 @@ void main() {
     await go(t, '/oracoes/novenas/santo_antonio');
     expect(find.text('Começar a novena'), findsOneWidget);
   });
+
+  testWidgets('lista_mostra_o_dia_rezado_hoje', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 5, 9)),
+      prefs: {'novena.andamento': 'santo_antonio|1|2027-06-05'},
+    );
+    await go(t, '/oracoes/novenas');
+    final f = find.text('Em andamento · dia 1 de 9');
+    await t.scrollUntilVisible(f, 300, scrollable: listScroll());
+    expect(f, findsOneWidget);
+  });
+
+  Future<void> tapStop(WidgetTester t) async {
+    final f = find.text('Parar esta novena');
+    await t.scrollUntilVisible(f, 300, scrollable: listScroll());
+    await t.drag(listScroll(), const Offset(0, -300));
+    await t.pumpAndSettle();
+    await t.tap(f);
+    await t.pumpAndSettle();
+  }
+
+  testWidgets('parar_pede_confirmacao', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 10, 9)),
+      prefs: {'novena.andamento': 'santo_antonio|3|2027-06-01'},
+    );
+    await go(t, '/oracoes/novenas/santo_antonio');
+    await tapStop(t);
+    expect(find.text('Parar a novena?'), findsOneWidget);
+    await t.tap(find.text('Cancelar'));
+    await t.pumpAndSettle();
+    expect(find.text('Rezei o dia 4'), findsOneWidget);
+    await tapStop(t);
+    await t.tap(find.text('Parar'));
+    await t.pumpAndSettle();
+    await t.scrollUntilVisible(
+      find.text('Começar a novena'),
+      -300,
+      scrollable: listScroll(),
+    );
+    expect(find.text('Começar a novena'), findsOneWidget);
+  });
 }

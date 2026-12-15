@@ -21,8 +21,13 @@ class RemindersScreen extends ConsumerWidget {
     Future<void> turn(bool on, void Function(bool) set) async {
       if (!on) return set(false);
       final port = ref.read(notifierProvider);
-      final ok =
-          await port.permissionGranted() || await port.requestPermission();
+      bool ok;
+      try {
+        ok = await port.permissionGranted() || await port.requestPermission();
+      } catch (e) {
+        debugPrint('Lembretes: falha ao pedir permissão: $e');
+        ok = false;
+      }
       if (ok) {
         set(true);
       } else if (context.mounted) {

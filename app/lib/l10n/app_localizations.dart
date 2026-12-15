@@ -754,6 +754,24 @@ abstract class AppLocalizations {
   /// **'Parar esta novena'**
   String get novenaStop;
 
+  /// No description provided for @novenaStopTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Parar a novena?'**
+  String get novenaStopTitle;
+
+  /// No description provided for @novenaStopBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'O progresso dos dias já rezados será apagado.'**
+  String get novenaStopBody;
+
+  /// No description provided for @novenaStopConfirm.
+  ///
+  /// In pt, this message translates to:
+  /// **'Parar'**
+  String get novenaStopConfirm;
+
   /// No description provided for @novenaNotFound.
   ///
   /// In pt, this message translates to:

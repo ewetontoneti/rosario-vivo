@@ -47,6 +47,28 @@ class _NovenaScreenState extends ConsumerState<NovenaScreen> {
     ref.read(novenaProgressProvider.notifier).start(n.id);
   }
 
+  Future<void> _confirmStop() async {
+    final l = AppLocalizations.of(context);
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: Text(l.novenaStopTitle),
+        content: Text(l.novenaStopBody),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(c, false),
+            child: Text(l.cancel),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(c, true),
+            child: Text(l.novenaStopConfirm),
+          ),
+        ],
+      ),
+    );
+    if (ok == true) ref.read(novenaProgressProvider.notifier).stop();
+  }
+
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
@@ -121,10 +143,7 @@ class _NovenaScreenState extends ConsumerState<NovenaScreen> {
             },
             child: Text(l.novenaPrayedDay(mine.nextDay)),
           ),
-        TextButton(
-          onPressed: () => ref.read(novenaProgressProvider.notifier).stop(),
-          child: Text(l.novenaStop),
-        ),
+        TextButton(onPressed: _confirmStop, child: Text(l.novenaStop)),
       ]);
     }
     return Scaffold(

@@ -393,6 +393,15 @@ class AppLocalizationsPt extends AppLocalizations {
   String get novenaStop => 'Parar esta novena';
 
   @override
+  String get novenaStopTitle => 'Parar a novena?';
+
+  @override
+  String get novenaStopBody => 'O progresso dos dias já rezados será apagado.';
+
+  @override
+  String get novenaStopConfirm => 'Parar';
+
+  @override
   String get novenaNotFound => 'Novena não encontrada.';
 
   @override

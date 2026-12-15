@@ -60,7 +60,15 @@ Future<bool> applyDeviceTimezone(Future<String> Function() lookup) async {
     tz.setLocalLocation(tz.getLocation(name));
     return true;
   } catch (_) {
-    return false;
+    // Sem o fuso do aparelho, usa o de Brasília em vez de ficar em UTC
+    // (senão o terço das 20:00 chegaria às 17:00).
+    if (tz.local.name != 'UTC') return false;
+    try {
+      tz.setLocalLocation(tz.getLocation('America/Sao_Paulo'));
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 }
 

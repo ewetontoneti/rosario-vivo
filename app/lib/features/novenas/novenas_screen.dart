@@ -17,7 +17,8 @@ class NovenasScreen extends ConsumerWidget {
     final l = AppLocalizations.of(context);
     final novenas = ref.watch(novenasProvider).value ?? const <Novena>[];
     final progress = ref.watch(novenaProgressProvider);
-    final today = DateTime.parse(ref.watch(currentDayProvider));
+    final currentDay = ref.watch(currentDayProvider);
+    final today = DateTime.parse(currentDay);
     final starts = {
       for (final n in novenas) n.id: nextStart(today, n.feast.startIn),
     };
@@ -32,7 +33,7 @@ class NovenasScreen extends ConsumerWidget {
               title: Text(n.title),
               subtitle: Text(
                 progress?.novenaId == n.id
-                    ? l.novenaInProgress(progress!.nextDay)
+                    ? l.novenaInProgress(progress!.shownDay(currentDay))
                     : l.novenaStartsOn(
                         DateFormat('dd/MM').format(starts[n.id]!),
                       ),
