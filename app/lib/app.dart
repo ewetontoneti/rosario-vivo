@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/current_day.dart';
 import 'core/router.dart';
 import 'core/theme/rv_theme.dart';
+import 'features/home_widget/widget_sync.dart';
 import 'features/me/display_settings.dart';
 import 'features/novenas/novena_progress.dart';
 import 'features/reminders/notifier_port.dart';
@@ -30,6 +31,7 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     },
   );
   StreamSubscription<String>? _taps;
+  StreamSubscription<Uri?>? _widgetClicks;
 
   @override
   void initState() {
@@ -42,6 +44,14 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
       ..listenManual(reminderSettingsProvider, (_, _) => sync())
       ..listenManual(novenaProgressProvider, (_, _) => sync());
     sync();
+    // Atalho do terço na tela inicial (Android): grava os dias ao abrir e
+    // quando o dia muda; o toque nele abre o terço.
+    void syncWidget() => unawaited(ref.read(widgetSyncProvider).run());
+    ref.listenManual(currentDayProvider, (_, _) => syncWidget());
+    syncWidget();
+    final widget = ref.read(homeWidgetPortProvider);
+    _widgetClicks = widget.clicks.listen(_openFromWidget);
+    unawaited(widget.initialLaunch().then(_openFromWidget));
     // Toque num lembrete abre a tela dele.
     final port = ref.read(notifierProvider);
     _taps = port.taps.listen(_open);
@@ -52,6 +62,12 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     );
   }
 
+  void _openFromWidget(Uri? uri) {
+    if (uri != null && uri.scheme == 'rosariovivo' && uri.host == 'terco') {
+      _open('/terco');
+    }
+  }
+
   void _open(String route) {
     if (mounted) ref.read(routerProvider).go(route);
   }
@@ -59,6 +75,7 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
   @override
   void dispose() {
     _taps?.cancel();
+    _widgetClicks?.cancel();
     _lifecycle.dispose();
     super.dispose();
   }

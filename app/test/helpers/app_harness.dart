@@ -10,6 +10,7 @@ import 'package:rosario_vivo/core/brightness_port.dart';
 import 'package:rosario_vivo/core/clock.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:rosario_vivo/core/screen_awake.dart';
+import 'package:rosario_vivo/features/home_widget/widget_sync.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -17,6 +18,7 @@ import 'package:rosario_vivo/features/offering/offering_providers.dart';
 
 import 'fake_billing.dart';
 import 'fake_brightness.dart';
+import 'fake_home_widget.dart';
 import 'fake_notifier.dart';
 import 'fake_screen_awake.dart';
 import 'fixed_clock.dart';
@@ -32,6 +34,7 @@ Future<List<Override>> testOverrides({
   FakeBrightness? brightness,
   FakeNotifier? notifier,
   FakeBilling? billing,
+  FakeHomeWidget? homeWidget,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   final sp = await SharedPreferences.getInstance();
@@ -42,6 +45,7 @@ Future<List<Override>> testOverrides({
     brightnessProvider.overrideWithValue(brightness ?? FakeBrightness()),
     notifierProvider.overrideWithValue(notifier ?? FakeNotifier()),
     billingProvider.overrideWithValue(billing ?? FakeBilling()),
+    homeWidgetPortProvider.overrideWithValue(homeWidget ?? FakeHomeWidget()),
     // Lê os arquivos reais do projeto de forma síncrona.
     assetTextLoaderProvider.overrideWithValue(
       (key) => Future.sync(() => File(key).readAsStringSync()),
@@ -58,6 +62,7 @@ Future<void> pumpApp(
   FakeBrightness? brightness,
   FakeNotifier? notifier,
   FakeBilling? billing,
+  FakeHomeWidget? homeWidget,
   List<Override> extra = const [],
 }) async {
   final overrides = await testOverrides(
@@ -67,6 +72,7 @@ Future<void> pumpApp(
     brightness: brightness,
     notifier: notifier,
     billing: billing,
+    homeWidget: homeWidget,
   );
   addTearDown(() => t.pumpWidget(const SizedBox()));
   await t.pumpWidget(

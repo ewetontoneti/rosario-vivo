@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fundo creme com letra escura (contraste acima de 7:1); a faixa à esquerda
+     leva a cor do dia litúrgico. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/terco_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8EC"
+    android:orientation="horizontal">
+
+    <View
+        android:id="@+id/terco_faixa"
+        android:layout_width="10dp"
+        android:layout_height="match_parent"
+        android:background="#1F3A5F" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/terco_hoje"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/terco_widget_hoje"
+            android:textColor="#4A4036"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/terco_titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#1F1A14"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
