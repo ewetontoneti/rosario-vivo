@@ -6,6 +6,7 @@ from pathlib import Path
 PAGINAS = ["index.html", "termos.html", "privacidade.html"]
 PROIBIDAS = ["assinatura", "apoiador", "teste grátis", "doação", "doar"]
 EMAIL = "contato@tonetisistemas.com.br"
+CNPJ = "CNPJ 30.035.475/0001-84"
 
 
 def main(pasta):
@@ -22,6 +23,8 @@ def main(pasta):
             erros.append(f'{nome}: falta lang="pt-BR"')
         if EMAIL not in html:
             erros.append(f"{nome}: falta o e-mail de contato")
+        if CNPJ not in html:
+            erros.append(f"{nome}: falta o CNPJ")
         for p in PROIBIDAS:
             if p in baixo:
                 erros.append(f'{nome}: aparece "{p}"')
