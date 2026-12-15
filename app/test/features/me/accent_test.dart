@@ -36,6 +36,25 @@ void main() {
     }
   });
 
+  test('cor de destaque lê bem sobre o fundo e os cartões de cada tema', () {
+    for (final c in AppThemeChoice.values) {
+      for (final a in AccentChoice.values) {
+        final s = rvTheme(c, accent: a).colorScheme;
+        for (final bg in [
+          s.surface,
+          s.surfaceContainerLow,
+          s.surfaceContainer,
+        ]) {
+          expect(
+            _contrast(s.primary, bg),
+            greaterThanOrEqualTo(4.5),
+            reason: '$c $a $bg',
+          );
+        }
+      }
+    }
+  });
+
   test('manto: cor real e contraste dos temas existentes', () {
     for (final c in AppThemeChoice.values) {
       final s = rvTheme(c).colorScheme;
@@ -51,15 +70,17 @@ void main() {
       }
     }
     expect(
-      rvTheme(AppThemeChoice.sepia, accent: AccentChoice.verde)
-          .colorScheme
-          .primary,
+      rvTheme(
+        AppThemeChoice.sepia,
+        accent: AccentChoice.verde,
+      ).colorScheme.primary,
       const Color(0xFF2E6B4F),
     );
     expect(
-      rvTheme(AppThemeChoice.escuro, accent: AccentChoice.manto)
-          .colorScheme
-          .primary,
+      rvTheme(
+        AppThemeChoice.escuro,
+        accent: AccentChoice.manto,
+      ).colorScheme.primary,
       rvTheme(AppThemeChoice.escuro).colorScheme.primary,
     );
   });
@@ -130,10 +151,9 @@ void main() {
     await t.pumpAndSettle();
     await t.tap(find.text('Padrão'));
     await t.pumpAndSettle();
-    final loc = GoRouter.of(t.element(find.byType(Scaffold).first))
-        .state
-        .uri
-        .path;
+    final loc = GoRouter.of(
+      t.element(find.byType(Scaffold).first),
+    ).state.uri.path;
     expect(loc, '/eu');
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('tela.cor'), 'manto');

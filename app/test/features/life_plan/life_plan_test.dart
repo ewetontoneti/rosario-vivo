@@ -153,4 +153,30 @@ void main() {
     );
     expect(find.byKey(const Key('life-day-2028-02-29')), findsOneWidget);
   });
+
+  testWidgets('big_text_does_not_overflow_and_weekday_letters', (t) async {
+    await pumpApp(
+      t,
+      billing: apoiador,
+      prefs: {
+        'display.textScale': 2.0,
+        'vida.dias':
+            '{"2026-12-01":["terco","novena"],"2026-12-03":["terco","novena"]}',
+      },
+    );
+    await go(t, '/eu/plano-de-vida');
+    expect(t.takeException(), isNull);
+    expect(find.text('S'), findsNWidgets(3));
+    expect(find.text('Q'), findsNWidgets(2));
+    expect(find.text('T'), findsOneWidget);
+    expect(find.text('D'), findsOneWidget);
+    for (final name in ['segunda-feira', 'domingo']) {
+      expect(
+        find.byWidgetPredicate(
+          (w) => w is Semantics && w.properties.label == name,
+        ),
+        findsOneWidget,
+      );
+    }
+  });
 }

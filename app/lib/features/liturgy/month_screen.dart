@@ -114,7 +114,7 @@ class _MonthDay extends ConsumerWidget {
       title: Text(label[0].toUpperCase() + label.substring(1)),
       subtitle: lit == null ? null : Text(lit.main.name),
       trailing: const Icon(Icons.chevron_right),
-      onTap: () => context.go('/hoje/dia/$dayKey'),
+      onTap: () => context.push('/hoje/dia/$dayKey'),
     );
   }
 }

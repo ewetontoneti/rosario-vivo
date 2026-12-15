@@ -83,9 +83,13 @@ class SupporterNotifier extends Notifier<Supporter> {
     if (out == PurchaseOutcome.success) await refresh();
     if (out == PurchaseOutcome.alreadyOwned) {
       // A conta já comprou (ex.: reinstalou): restaura em vez de falhar.
-      return await restore() == RestoreOutcome.restored
-          ? PurchaseOutcome.success
-          : PurchaseOutcome.failed;
+      // Se a loja não acha a compra, continua "já comprado" (a tela diz que
+      // nenhuma compra foi encontrada); se a loja não responde, é falha.
+      return switch (await restore()) {
+        RestoreOutcome.restored => PurchaseOutcome.success,
+        RestoreOutcome.none => PurchaseOutcome.alreadyOwned,
+        RestoreOutcome.unavailable => PurchaseOutcome.failed,
+      };
     }
     return out;
   }

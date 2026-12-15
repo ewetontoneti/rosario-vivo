@@ -15,7 +15,7 @@ Color accentPrimary(AccentChoice a, Brightness b) {
   final light = b == Brightness.light;
   return Color(switch (a) {
     AccentChoice.manto => light ? 0xFF1F3A5F : 0xFF9DB8DC,
-    AccentChoice.rosa => light ? 0xFFB84A62 : 0xFFE79AAB,
+    AccentChoice.rosa => light ? 0xFF9C3752 : 0xFFE79AAB,
     AccentChoice.verde => light ? 0xFF2E6B4F : 0xFF8CC9A8,
     AccentChoice.dourado => light ? 0xFF7A5C14 : 0xFFD4A64A,
   });

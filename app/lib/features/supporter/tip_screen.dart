@@ -65,7 +65,20 @@ class _TipScreenState extends ConsumerState<TipScreen> {
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(16),
-                child: Text(l.supporterStoreDown),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(l.supporterStoreDown),
+                    const SizedBox(height: 8),
+                    TextButton(
+                      style: TextButton.styleFrom(
+                        minimumSize: const Size(96, 56),
+                      ),
+                      onPressed: () => ref.invalidate(tipOffersProvider),
+                      child: Text(l.tryAgain),
+                    ),
+                  ],
+                ),
               ),
             )
           else

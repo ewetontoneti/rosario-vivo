@@ -12,6 +12,7 @@ class FakeBilling implements BillingPort {
     List<TipOffer>? tipList,
     this.nextBuy = PurchaseOutcome.success,
     this.storeDown = false,
+    this.afterBuy,
   }) : offerList = offerList ?? defaultOffers,
        tipList = tipList ?? defaultTips;
 
@@ -46,6 +47,9 @@ class FakeBilling implements BillingPort {
 
   /// Loja sem resposta: status/restaurar lançam erro; preços vêm vazios.
   bool storeDown;
+
+  /// Situação depois de uma compra com sucesso (padrão: apoio anual ativo).
+  Supporter? afterBuy;
   final boughtPlans = <SupporterPlan>[];
   final boughtTips = <TipAmount>[];
   final _changes = StreamController<Supporter>.broadcast();
@@ -76,11 +80,13 @@ class FakeBilling implements BillingPort {
   Future<PurchaseOutcome> buy(SupporterPlan plan) async {
     boughtPlans.add(plan);
     if (nextBuy == PurchaseOutcome.success) {
-      current = Supporter(
-        active: true,
-        expiresAt: DateTime.utc(2099),
-        willRenew: true,
-      );
+      current =
+          afterBuy ??
+          Supporter(
+            active: true,
+            expiresAt: DateTime.utc(2099),
+            willRenew: true,
+          );
     }
     return nextBuy;
   }

@@ -499,9 +499,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get supporterLifetime => 'Para sempre';
 
   @override
-  String get supporterTrial => '7 dias grátis';
-
-  @override
   String get supporterRestore => 'Restaurar compra';
 
   @override
@@ -629,4 +626,76 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get lifePlanMarkNovena => 'novena';
+
+  @override
+  String get tryAgain => 'Tentar de novo';
+
+  @override
+  String get continueLabel => 'Continuar';
+
+  @override
+  String supporterPerMonth(String price) {
+    return '$price por mês';
+  }
+
+  @override
+  String supporterPerYear(String price) {
+    return '$price por ano';
+  }
+
+  @override
+  String supporterOnce(String price) {
+    return '$price uma vez só';
+  }
+
+  @override
+  String supporterTrialThenMonth(String price) {
+    return '7 dias grátis; depois, $price por mês';
+  }
+
+  @override
+  String supporterTrialThenYear(String price) {
+    return '7 dias grátis; depois, $price por ano';
+  }
+
+  @override
+  String get supporterAutoRenew =>
+      'A assinatura renova sozinha no fim de cada período, a menos que seja cancelada até 24 horas antes. O \"Para sempre\" é pago uma vez só.';
+
+  @override
+  String get supporterCancelPlay =>
+      'Cancele quando quiser na Play Store, em Assinaturas.';
+
+  @override
+  String get supporterCancelIos =>
+      'Cancele quando quiser nos Ajustes do iPhone, em Assinaturas.';
+
+  @override
+  String get termsOfUse => 'Termos de uso';
+
+  @override
+  String get privacyPolicy => 'Política de privacidade';
+
+  @override
+  String get trialPermissionNote =>
+      'Para avisar 2 dias antes do fim do teste, o app precisa poder mandar avisos.';
+
+  @override
+  String supporterRenews(String date) {
+    return 'Renova em $date';
+  }
+
+  @override
+  String supporterEnds(String date) {
+    return 'Termina em $date';
+  }
+
+  @override
+  String supporterTrialUntil(String date) {
+    return 'Teste grátis até $date';
+  }
+
+  @override
+  String get reportErrorFallback =>
+      'Escreva para contato@tonetisistemas.com.br';
 }

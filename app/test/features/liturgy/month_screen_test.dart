@@ -69,4 +69,20 @@ void main() {
     await t.pumpAndSettle();
     expect(find.text('Seja Apoiador'), findsOneWidget);
   });
+
+  testWidgets('tapping_a_day_then_back_returns_to_month', (t) async {
+    await pumpApp(
+      t,
+      billing: FakeBilling(current: const Supporter(active: true)),
+    );
+    await openMonth(t);
+    final row = find.byKey(const Key('month-day-2026-12-25'));
+    await t.scrollUntilVisible(row, 300);
+    await t.tap(row);
+    await t.pumpAndSettle();
+    expect(find.text('Dezembro de 2026'), findsNothing);
+    GoRouter.of(t.element(find.byType(Scaffold).last)).pop();
+    await t.pumpAndSettle();
+    expect(find.text('Dezembro de 2026'), findsOneWidget);
+  });
 }

@@ -73,10 +73,11 @@ class _LifePlanScreenState extends ConsumerState<LifePlanScreen> {
       cells.add(null);
     }
     final text = Theme.of(context).textTheme;
-    // 2026-12-07 é uma segunda-feira.
+    // 2026-12-07 é uma segunda-feira. Na tela, uma letra (S T Q Q S S D);
+    // para o leitor de tela, o nome inteiro.
     final weekdays = [
       for (var i = 0; i < 7; i++)
-        DateFormat('E', 'pt_BR').format(DateTime(2026, 12, 7 + i)),
+        DateFormat('EEEE', 'pt_BR').format(DateTime(2026, 12, 7 + i)),
     ];
     return Scaffold(
       appBar: AppBar(
@@ -103,21 +104,30 @@ class _LifePlanScreenState extends ConsumerState<LifePlanScreen> {
             children: [
               for (final w in weekdays)
                 Expanded(
-                  child: Center(child: Text(w, style: text.labelMedium)),
+                  child: Semantics(
+                    label: w,
+                    excludeSemantics: true,
+                    child: Center(
+                      child: Text(w[0].toUpperCase(), style: text.labelMedium),
+                    ),
+                  ),
                 ),
             ],
           ),
           const SizedBox(height: 8),
           for (var r = 0; r < cells.length ~/ 7; r++)
-            Row(
-              children: [
-                for (final k in cells.sublist(r * 7, r * 7 + 7))
-                  Expanded(
-                    child: k == null
-                        ? const SizedBox(height: 56)
-                        : _DayCell(dayKey: k, kinds: log[k] ?? const {}),
-                  ),
-              ],
+            IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (final k in cells.sublist(r * 7, r * 7 + 7))
+                    Expanded(
+                      child: k == null
+                          ? const SizedBox(height: 56)
+                          : _DayCell(dayKey: k, kinds: log[k] ?? const {}),
+                    ),
+                ],
+              ),
             ),
           const SizedBox(height: 24),
           Text(l.lifePlanRosaryDays(rosary), style: text.titleMedium),
@@ -143,6 +153,7 @@ class _DayCell extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final color = Theme.of(context).colorScheme.primary;
+    final scale = MediaQuery.textScalerOf(context);
     final day = int.parse(dayKey.substring(8));
     final marks = [
       if (kinds.contains(PrayerKind.terco)) l.lifePlanMarkRosary,
@@ -152,25 +163,22 @@ class _DayCell extends StatelessWidget {
       container: true,
       label: [day.toString(), ...marks].join(', '),
       excludeSemantics: true,
-      child: SizedBox(
+      child: ConstrainedBox(
         key: Key('life-day-$dayKey'),
-        height: 56,
+        constraints: const BoxConstraints(minHeight: 56),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text('$day'),
             const SizedBox(height: 2),
-            SizedBox(
-              height: 14,
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  if (kinds.contains(PrayerKind.terco))
-                    Icon(Icons.circle, size: 10, color: color),
-                  if (kinds.contains(PrayerKind.novena))
-                    Icon(Icons.star, size: 12, color: color),
-                ],
-              ),
+            Wrap(
+              alignment: WrapAlignment.center,
+              children: [
+                if (kinds.contains(PrayerKind.terco))
+                  Icon(Icons.circle, size: scale.scale(10), color: color),
+                if (kinds.contains(PrayerKind.novena))
+                  Icon(Icons.star, size: scale.scale(12), color: color),
+              ],
             ),
           ],
         ),

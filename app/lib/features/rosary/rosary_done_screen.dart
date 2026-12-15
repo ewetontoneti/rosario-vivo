@@ -90,7 +90,7 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
               },
               child: Text(l.prayAgain),
             ),
-            const SupporterInviteCard(),
+            if (!church) const SupporterInviteCard(),
           ],
         ),
       ),

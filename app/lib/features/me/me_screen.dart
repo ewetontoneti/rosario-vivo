@@ -160,16 +160,25 @@ class MeScreen extends ConsumerWidget {
             leading: const Icon(Icons.bug_report_outlined),
             title: Text(l.reportError),
             trailing: const Icon(Icons.chevron_right),
-            onTap: () => ref
-                .read(linkPortProvider)
-                .open(
-                  Uri(
-                    scheme: 'mailto',
-                    path: 'contato@tonetisistemas.com.br',
-                    query:
-                        'subject=${Uri.encodeComponent('Rosário Vivo – erro')}',
-                  ),
-                ),
+            onTap: () async {
+              final opened = await ref
+                  .read(linkPortProvider)
+                  .open(
+                    Uri(
+                      scheme: 'mailto',
+                      path: 'contato@tonetisistemas.com.br',
+                      query:
+                          'subject=${Uri.encodeComponent('Rosário Vivo – erro')}',
+                    ),
+                  );
+              if (!opened && context.mounted) {
+                ScaffoldMessenger.of(context)
+                  ..hideCurrentSnackBar()
+                  ..showSnackBar(
+                    SnackBar(content: Text(l.reportErrorFallback)),
+                  );
+              }
+            },
           ),
           const Divider(height: 32),
           Text(l.creditsVoices, style: text.bodySmall),

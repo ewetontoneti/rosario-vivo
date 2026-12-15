@@ -2,12 +2,18 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:intl/intl.dart';
+import 'package:timezone/timezone.dart' as tz;
 
+import '../../core/clock.dart';
 import '../../core/link_port.dart';
+import '../../core/site.dart';
 import '../../l10n/app_localizations.dart';
+import '../reminders/notifier_port.dart';
 import 'supporter.dart';
 import 'supporter_gate.dart';
 import 'supporter_providers.dart';
+import 'trial_reminder.dart';
 
 /// Ofertas da loja, pedidas ao abrir a tela do Apoiador.
 final supporterOffersProvider =
@@ -51,6 +57,8 @@ class _SupporterScreenState extends ConsumerState<SupporterScreen> {
     setState(() => _busy = false);
     switch (out) {
       case PurchaseOutcome.success:
+        await _askNoticePermission();
+        if (!mounted) return;
         if (widget.extra != null) {
           final messenger = ScaffoldMessenger.of(context);
           _close();
@@ -60,10 +68,44 @@ class _SupporterScreenState extends ConsumerState<SupporterScreen> {
         break; // A pessoa desistiu: nada a dizer.
       case PurchaseOutcome.pending:
         _snack(l.supporterPending);
-      case PurchaseOutcome.unavailable ||
-          PurchaseOutcome.failed ||
-          PurchaseOutcome.alreadyOwned:
+      case PurchaseOutcome.alreadyOwned:
+        _snack(l.supporterRestoreNone);
+      case PurchaseOutcome.unavailable || PurchaseOutcome.failed:
         _snack(l.supporterStoreDown);
+    }
+  }
+
+  /// No teste grátis, o aviso do 5º dia precisa da permissão de avisos:
+  /// explica em uma frase e pede (Android 13+ e iPhone não dão sozinhos).
+  Future<void> _askNoticePermission() async {
+    if (!ref.read(supporterProvider).inTrial) return;
+    final port = ref.read(notifierProvider);
+    try {
+      if (await port.permissionGranted()) return;
+      if (!mounted) return;
+      final l = AppLocalizations.of(context);
+      await showDialog<void>(
+        context: context,
+        builder: (ctx) => AlertDialog(
+          content: Text(l.trialPermissionNote),
+          actions: [
+            TextButton(
+              style: TextButton.styleFrom(minimumSize: const Size(96, 56)),
+              onPressed: () => Navigator.of(ctx).pop(),
+              child: Text(l.continueLabel),
+            ),
+          ],
+        ),
+      );
+      if (!await port.requestPermission()) return;
+      await syncTrialReminder(
+        port,
+        ref.read(supporterProvider),
+        tz.TZDateTime.from(ref.read(clockProvider).now(), tz.local),
+      );
+    } catch (e) {
+      // Melhor-esforço: sem a permissão, só não há o aviso.
+      debugPrint('Aviso do teste (permissão): $e');
     }
   }
 
@@ -87,6 +129,16 @@ class _SupporterScreenState extends ConsumerState<SupporterScreen> {
       case RestoreOutcome.unavailable:
         _snack(l.supporterStoreDown);
     }
+  }
+
+  /// "Renova em ...", "Termina em ..." ou "Teste grátis até ..."; nada no
+  /// vitalício.
+  String? _statusLine(AppLocalizations l, Supporter s) {
+    final exp = s.expiresAt;
+    if (s.lifetime || exp == null) return null;
+    final date = DateFormat('dd/MM/yyyy').format(exp.toLocal());
+    if (s.inTrial) return l.supporterTrialUntil(date);
+    return s.willRenew ? l.supporterRenews(date) : l.supporterEnds(date);
   }
 
   Uri _manageUri(Supporter s) =>
@@ -134,6 +186,10 @@ class _SupporterScreenState extends ConsumerState<SupporterScreen> {
           const SizedBox(height: 16),
           if (active) ...[
             Text(l.supporterThanks, style: theme.textTheme.titleMedium),
+            if (_statusLine(l, supporter) case final line?) ...[
+              const SizedBox(height: 4),
+              Text(line, key: const Key('supporter-status')),
+            ],
             const SizedBox(height: 12),
             OutlinedButton(
               style: OutlinedButton.styleFrom(
@@ -149,7 +205,20 @@ class _SupporterScreenState extends ConsumerState<SupporterScreen> {
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(16),
-                child: Text(l.supporterStoreDown),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(l.supporterStoreDown),
+                    const SizedBox(height: 8),
+                    TextButton(
+                      style: TextButton.styleFrom(
+                        minimumSize: const Size(96, 56),
+                      ),
+                      onPressed: () => ref.invalidate(supporterOffersProvider),
+                      child: Text(l.tryAgain),
+                    ),
+                  ],
+                ),
               ),
             )
           else ...[
@@ -185,6 +254,38 @@ class _SupporterScreenState extends ConsumerState<SupporterScreen> {
               onPressed: _busy ? null : _restore,
               child: Text(l.supporterRestore),
             ),
+            const SizedBox(height: 8),
+            Text(
+              defaultTargetPlatform == TargetPlatform.iOS
+                  ? l.supporterCancelIos
+                  : l.supporterCancelPlay,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodyMedium,
+            ),
+            const SizedBox(height: 8),
+            Text(
+              l.supporterAutoRenew,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodySmall,
+            ),
+            Wrap(
+              alignment: WrapAlignment.center,
+              children: [
+                for (final (label, page) in [
+                  (l.termsOfUse, 'termos.html'),
+                  (l.privacyPolicy, 'privacidade.html'),
+                ])
+                  TextButton(
+                    style: TextButton.styleFrom(
+                      minimumSize: const Size(96, 56),
+                    ),
+                    onPressed: () => ref
+                        .read(linkPortProvider)
+                        .open(Uri.parse('$kSiteUrl/$page')),
+                    child: Text(label),
+                  ),
+              ],
+            ),
           ],
         ],
       ),
@@ -200,10 +301,22 @@ class _OfferCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final name = switch (offer.plan) {
-      SupporterPlan.monthly => l.supporterMonthly,
-      SupporterPlan.annual => l.supporterAnnual,
-      SupporterPlan.lifetime => l.supporterLifetime,
+    final (name, price, trial) = switch (offer.plan) {
+      SupporterPlan.monthly => (
+        l.supporterMonthly,
+        l.supporterPerMonth(offer.price),
+        l.supporterTrialThenMonth(offer.price),
+      ),
+      SupporterPlan.annual => (
+        l.supporterAnnual,
+        l.supporterPerYear(offer.price),
+        l.supporterTrialThenYear(offer.price),
+      ),
+      SupporterPlan.lifetime => (
+        l.supporterLifetime,
+        l.supporterOnce(offer.price),
+        '',
+      ),
     };
     return Card(
       key: ValueKey('offer-${offer.plan.name}'),
@@ -213,8 +326,8 @@ class _OfferCard extends StatelessWidget {
         subtitle: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(offer.price, style: theme.textTheme.titleMedium),
-            if (offer.hasTrial) Text(l.supporterTrial),
+            Text(price, style: theme.textTheme.titleMedium),
+            if (offer.hasTrial) Text(trial),
           ],
         ),
       ),
