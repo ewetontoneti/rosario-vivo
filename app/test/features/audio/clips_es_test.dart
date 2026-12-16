@@ -95,4 +95,15 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(const Key('audio-toggle')), findsOneWidget);
   });
+
+  test('amostra de voz: pasta por idioma e arquivo existe', () {
+    for (final v in RosaryVoice.values) {
+      final es = voiceSampleAsset(v, AppLanguage.es);
+      expect(es, 'assets/audio/es_${v.name}/gloria.mp3');
+      expect(File(es).existsSync(), isTrue);
+      final pt = voiceSampleAsset(v, AppLanguage.pt);
+      expect(pt, 'assets/audio/${v.name}/gloria.mp3');
+      expect(File(pt).existsSync(), isTrue);
+    }
+  });
 }

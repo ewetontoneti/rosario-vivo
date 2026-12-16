@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/audio_port.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../audio/audio_prefs.dart';
 import '../audio/clips.dart';
@@ -92,7 +93,10 @@ class _VoiceSection extends ConsumerWidget {
       ref.read(rosaryAudioProvider.notifier).pause();
       ref
           .read(audioPortProvider)
-          .playClip('assets/audio/${v.name}/gloria.mp3', speed: p.speed);
+          .playClip(
+            voiceSampleAsset(v, ref.read(appLanguageProvider)),
+            speed: p.speed,
+          );
     }
 
     return Column(

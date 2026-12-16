@@ -15,6 +15,10 @@ String clipAsset(RosaryStep step, RosaryVoice voice, AppLanguage lang) {
   return 'assets/audio/$folder/$id.mp3';
 }
 
+/// Amostra da voz (Glória) no idioma escolhido, para ouvir antes de trocar.
+String voiceSampleAsset(RosaryVoice voice, AppLanguage lang) =>
+    'assets/audio/${lang == AppLanguage.es ? 'es_' : ''}${voice.name}/gloria.mp3';
+
 /// As vozes em espanhol estão no app (pastas es_leo e es_elena no pubspec).
 const kEsClipsBundled = true;
 
