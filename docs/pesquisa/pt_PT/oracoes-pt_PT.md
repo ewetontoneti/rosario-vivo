@@ -26,7 +26,35 @@ Não foi possível abrir os sites da Conferência Episcopal Portuguesa nem a tra
 | Oração do Anjo (`oracao_do_anjo_de_fatima`) | F2 (1 fonte) | "Meu Deus, eu creio, adoro, espero e amo-Vos…". Pendente de 2.ª fonte; é a oração do próprio Santuário. |
 | Sinal da Cruz (`sinal`) | D1 (1ª frase); D1 + V1 (2ª frase) | "livre-nos Deus Nosso Senhor" só em D1. Pendente 2.ª fonte para a 1ª frase. |
 
-## Orações NÃO conferidas em 2 fontes (texto base brasileiro, só com ortografia e vocabulário de Portugal)
+## Conferência (16/12/2026, 2.ª passagem)
+
+Novas fontes lidas: **[V3]** Compêndio do Catecismo (vatican.va, edição de Portugal), Apêndice A "Orações comuns" (mesma página de V1, secção final); **[D1]** Devocionário do Opus Dei (texto extraído do PDF); **[VN]** Vatican News em português, Ângelus de 27/10/2019 (versículos e oração final do Ângelus): https://www.vaticannews.va/pt/papa-francisco/angelus/2019-10/angelus-27-outubro-2019.html ; **[O1]** opusdei.org/pt-pt "Rezar o Angelus": https://opusdei.org/pt-pt/article/rezar-o-angelus/. Ortografia dos textos passada para o Acordo (proteção, ato) mantendo "Ámen" e as maiúsculas de reverência das fontes.
+
+Estados: CONFIRMADA (2 fontes iguais), CONFIRMADA COM VARIANTE (2 fontes, diferenças pequenas listadas; ficou a de V3 salvo indicação), UMA FONTE, TRADUÇÃO NOSSA.
+
+| Oração (id) | Estado | Fontes | Variantes / notas |
+|---|---|---|---|
+| Pai-Nosso, Avé Maria, Glória, Salve Rainha, Ato de contrição | CONFIRMADA | ver acima | - |
+| Creio, Ó meu Jesus | CONFIRMADA COM VARIANTE | ver acima | ver acima |
+| Ato de esperança, Ato de caridade | CONFIRMADA | V3 + D1 | iguais |
+| Ato de fé | CONFIRMADA COM VARIANTE | V3 + D1 | D1 "creio em tudo o que Vós revelastes"; V3 "creio tudo". Ficou V3 |
+| Anjo da Guarda (`santo_anjo`) | CONFIRMADA | V3 + D1 | "pois que a ti me confiou a Piedade divina" (substitui o texto brasileiro) |
+| Eterno descanso | CONFIRMADA | V3 + D1 | "Entre os esplendores da luz perpétua" (substitui o texto brasileiro) |
+| Magnificat | CONFIRMADA | V3 + D1 | texto de Portugal (substitui o brasileiro) |
+| Te Deum | CONFIRMADA | V3 + D1 | texto em prosa de Portugal (substitui a versão métrica brasileira) |
+| Rainha do Céu | CONFIRMADA COM VARIANTE | V3 + D1 | D1 "Rainha do Céu" e "Vosso ventre"; V3 "Rainha dos céus" e "vosso seio". Ficou V3 |
+| Lembrai-vos | CONFIRMADA COM VARIANTE | V3 + D1 | V3 "puríssima", "tenha recorrido", "aos Vossos pés"; D1 "piíssima", "têm recorrido", "a Vossos pés", "de que nunca". Ficou D1 |
+| Sob a vossa proteção | CONFIRMADA COM VARIANTE | V3 + D1 | D1 "nos acolhemos" e "nas necessidades"; V3 "recorremos" e "em nossas necessidades". Ficou V3 |
+| Alma de Cristo | CONFIRMADA COM VARIANTE | V3 + D1 | D1 "Nas vossas chagas", "que me separe", "Na hora de minha morte"; V3 "Dentro das Vossas chagas", "que eu me separe". Ficou V3 |
+| Ângelus | CONFIRMADA COM VARIANTE | VN + O1 (versículos), D1 e V3 divergem | Ficaram os versículos de VN+O1 ("Ela concebeu do Espírito Santo", "Eis a escrava", "E o Verbo divino encarnou", "habitou no meio de nós"). D1/V3: "pelo Espírito Santo", "se fez homem"/"Divino encarnou", "entre nós". Oração final de VN (UMA FONTE no texto exato; D1 e V3 têm formas próximas) |
+| Oração do Anjo de Fátima, São Miguel, Louvores divinos (Bendito seja Deus) | UMA FONTE | F2 / D1 / D1 | São Miguel e Louvores passaram a ser o texto de D1 (Portugal). Falta 2.ª fonte |
+| Sinal da Cruz | UMA FONTE (1.ª frase) | D1; 2.ª frase D1 + V3 | |
+| Vinde, Espírito Santo | UMA FONTE | D1 | texto atual igual em sentido a D1 (D1 "haveis instruído", "conhecer as coisas rectas"); ficou o nosso, a rever |
+| Todas as restantes (Oferecimento, Agradecimento, Consagração, Oferecimento do dia, orações do dia, antes/depois da refeição, Regina... outras, ladainha, São José, Santo António, São Judas, São Bento, Oração de São Francisco, pelos doentes etc.) | TRADUÇÃO NOSSA | - | texto base brasileiro adaptado em ortografia e vocabulário; várias são orações de devoção sem texto fixo oficial. A Ladainha de Nossa Senhora, a Oração a São José e a de São Francisco ficam por conferir com missal/devocionário de Portugal |
+
+Pendente: a Conferência Episcopal Portuguesa e o Missal português continuam sem abrir; um católico português deve ler as orações "UMA FONTE" e "TRADUÇÃO NOSSA" antes da publicação.
+
+## Notas da 1.ª passagem (já tratadas acima onde indicado)
 
 Todas as outras orações (Oferecimento, Agradecimento, Ato de fé/esperança/caridade, Sob a vossa proteção, Lembrai-vos, Magnificat, Anjo do Senhor, Rainha do Céu, Alma de Cristo, Vinde Espírito Santo, Santo Anjo, ladainhas etc.). Divergências já vistas entre Portugal e o texto brasileiro, a tratar na conferência final:
 
