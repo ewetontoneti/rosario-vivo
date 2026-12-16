@@ -57,7 +57,7 @@
 
 ---
 
-### Tarefa 1: Idioma e país escolhidos num lugar só
+### Task 1: Idioma e país escolhidos num lugar só
 
 **Arquivos:**
 - Criar:
@@ -105,7 +105,7 @@
 - [ ] **Passo 6:** rodar `flutter gen-l10n && flutter test`. Esperado: tudo PASSA, inclusive os testes antigos.
 - [ ] **Passo 7:** commit `feat(idioma): escolha de idioma e país do calendário; textos em espanhol` e push.
 
-### Tarefa 2: Calendário com regras nacionais (o Brasil vira a primeira)
+### Task 2: Calendário com regras nacionais (o Brasil vira a primeira)
 
 **Arquivos:**
 - Criar:
@@ -168,7 +168,7 @@ LiturgicalDay dayOf(DateTime date, Santoral santoral,
 - [ ] **Passo 4:** rodar `flutter test test/features/liturgy`. Esperado: os testes novos e todos os antigos (`calendar_test`, `dates_test`, `review_fixes_test`…) PASSAM.
 - [ ] **Passo 5:** commit `refactor(liturgia): regras nacionais; Brasil sem mudança` e push.
 
-### Tarefa 3: Nomes da liturgia em espanhol e leituras em espanhol
+### Task 3: Nomes da liturgia em espanhol e leituras em espanhol
 
 **Arquivos:**
 - Criar:
@@ -202,7 +202,7 @@ LiturgicalDay dayOf(DateTime date, Santoral santoral,
 - [ ] **Passo 4:** rodar `flutter test`. Esperado: PASSA.
 - [ ] **Passo 5:** commit `feat(liturgia): nomes e referências em espanhol` e push.
 
-### Tarefa 4: Calendários dos 21 países
+### Task 4: Calendários dos 21 países
 
 **Arquivos:**
 - Criar:
@@ -231,7 +231,7 @@ Os países de conferência rigorosa (`MX CO AR ES PE US`) usam 2 fontes e confer
 - [ ] **Passo 4:** commit `feat(liturgia): calendários de México, Colômbia, Argentina, Espanha, Peru e EUA` e push.
 - [ ] **Passo 5:** repetir os passos 1 a 4 para os outros 15 países: amostragem, pelo menos 3 datas por país. Commit `feat(liturgia): calendários dos demais países de língua espanhola`.
 
-### Tarefa 5: Terço e orações em espanhol
+### Task 5: Terço e orações em espanhol
 
 **Arquivos:**
 - Criar:
@@ -256,7 +256,7 @@ Os países de conferência rigorosa (`MX CO AR ES PE US`) usam 2 fontes e confer
 - [ ] **Passo 4:** um revisor separado (subagente novo) lê `oracoes-es.md` contra as fontes e os textos dos mistérios só para naturalidade. Corrigir o que ele apontar.
 - [ ] **Passo 5:** rodar `flutter test`. Esperado: PASSA. Commit `feat(conteúdo): terço e orações em espanhol` e push.
 
-### Tarefa 6: Santos do dia e novenas em espanhol
+### Task 6: Santos do dia e novenas em espanhol
 
 **Arquivos:**
 - Criar:
@@ -275,7 +275,7 @@ Os países de conferência rigorosa (`MX CO AR ES PE US`) usam 2 fontes e confer
 - [ ] **Passo 4:** um revisor separado confere os fatos (datas, lugares, títulos) por amostragem de 1 em cada 5, mais todos os santos próprios nacionais. Corrigir.
 - [ ] **Passo 5:** rodar `flutter test`. Esperado: PASSA. Commit `feat(conteúdo): santos do dia e novenas em espanhol` e push.
 
-### Tarefa 7: Vozes em espanhol
+### Task 7: Vozes em espanhol
 
 **Arquivos:**
 - Modificar:
@@ -293,7 +293,7 @@ Os países de conferência rigorosa (`MX CO AR ES PE US`) usam 2 fontes e confer
 - [ ] **Passo 3:** gerar os 32 trechos por voz com o mesmo acabamento de hoje (-16 LUFS, mono, 64 kbps).
 - [ ] **Passo 4:** rodar `flutter test`. Esperado: PASSA. Commit `feat(áudio): vozes do terço em espanhol` e push. As vozes brutas ficam fora do git, como hoje.
 
-### Tarefa 8: Ajustes de idioma e país
+### Task 8: Ajustes de idioma e país
 
 **Arquivos:**
 - Modificar: `app/lib/features/me/me_screen.dart` e `display_settings.dart`, com dois itens novos:
@@ -310,7 +310,7 @@ Os países de conferência rigorosa (`MX CO AR ES PE US`) usam 2 fontes e confer
 - [ ] **Passo 3:** implementar com `pref.language` e `pref.calendarCountry` (Tarefa 1).
 - [ ] **Passo 4:** rodar. Esperado: PASSA. Commit `feat(ajustes): idioma e país do calendário` e push.
 
-### Tarefa 9: Avisos, widget e telas em espanhol
+### Task 9: Avisos, widget e telas em espanhol
 
 **Arquivos:**
 - Modificar:
@@ -326,7 +326,7 @@ Os países de conferência rigorosa (`MX CO AR ES PE US`) usam 2 fontes e confer
 - [ ] **Passo 3:** implementar. Onde o texto estourar, encurtar a frase no `app_es.arb` antes de mexer no layout.
 - [ ] **Passo 4:** rodar `flutter test`. Esperado: tudo PASSA. Commit `feat: avisos, widget e telas conferidos em espanhol` e push.
 
-### Tarefa 10: Site, loja e versão 1.1.0
+### Task 10: Site, loja e versão 1.1.0
 
 **Arquivos:**
 - Criar:
