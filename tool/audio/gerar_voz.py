@@ -38,8 +38,11 @@ VOZES = {
     "leo": "EbiSUflQjzm4g7S895SC",  # Leo Antonio (masculina)
     "elena": "S4M4JhZIzYGUlDsYIOow",  # Elena Vinter (feminina)
 }
-# Vozes em espanhol: preencher depois que o dono aprovar as amostras.
-VOZES_ES: dict[str, str] = {}
+# Vozes em espanhol (escolhidas pelo dono).
+VOZES_ES = {
+    "leo": "Wl3O9lmFSMgGFTTwuS6f",  # Martin Alvarez (masculina)
+    "elena": "2rigMbVWLdqtBSCahJFX",  # Tatiana Martin (feminina)
+}
 MODELO = "eleven_multilingual_v2"
 AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
            "use_speaker_boost": True}

@@ -56,15 +56,19 @@ void main() {
       }
       expect(faltando, isEmpty);
     },
-    skip: 'aguarda vozes es (parte B)',
   );
 
-  testWidgets('em es sem as vozes o botão de voz some e nada quebra', (t) async {
+  testWidgets('em es sem as vozes o botão de voz some e nada quebra', (
+    t,
+  ) async {
     final port = FakeAudioPort();
     await pumpApp(
       t,
       prefs: {'terco.sessao': _s, 'pref.language': 'es'},
-      extra: [audioPortProvider.overrideWithValue(port)],
+      extra: [
+        audioPortProvider.overrideWithValue(port),
+        esClipsBundledProvider.overrideWithValue(false),
+      ],
     );
     await t.tap(find.text('Continuar el rosario'));
     await t.pumpAndSettle();

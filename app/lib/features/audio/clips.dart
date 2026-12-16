@@ -15,9 +15,8 @@ String clipAsset(RosaryStep step, RosaryVoice voice, AppLanguage lang) {
   return 'assets/audio/$folder/$id.mp3';
 }
 
-/// As vozes em espanhol já estão no app? Vira true quando as pastas
-/// `assets/audio/es_leo/` e `es_elena/` entram no pacote (e no pubspec).
-const kEsClipsBundled = false;
+/// As vozes em espanhol estão no app (pastas es_leo e es_elena no pubspec).
+const kEsClipsBundled = true;
 
 final esClipsBundledProvider = Provider<bool>((_) => kEsClipsBundled);
 

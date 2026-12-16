@@ -49,8 +49,7 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   /// Igreja e dormir baixam o brilho; dormir deixa a tela apagar.
   /// Carro e dormir só valem quando há voz; sem voz, a tela é a normal.
   RosaryMode _mode() =>
-      ref.read(audioReadyProvider) &&
-          ref.read(audioPrefsProvider).enabled
+      ref.read(audioReadyProvider) && ref.read(audioPrefsProvider).enabled
       ? ref.read(rosaryModeProvider)
       : RosaryMode.normal;
 
@@ -90,8 +89,7 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
       _applyMode();
     });
     final voiceOk =
-        ref.watch(audioReadyProvider) &&
-        ref.watch(audioPrefsProvider).enabled;
+        ref.watch(audioReadyProvider) && ref.watch(audioPrefsProvider).enabled;
     final mode = voiceOk ? ref.watch(rosaryModeProvider) : RosaryMode.normal;
     final playback = ref.watch(rosaryAudioProvider);
     final showAudio =

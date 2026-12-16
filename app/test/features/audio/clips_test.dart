@@ -40,7 +40,11 @@ void main() {
       'assets/audio/elena/misterio_dolorosos_3.mp3',
     );
     expect(
-      clipAsset(const RosaryStep('ave_maria', bead: 4), RosaryVoice.leo, AppLanguage.pt),
+      clipAsset(
+        const RosaryStep('ave_maria', bead: 4),
+        RosaryVoice.leo,
+        AppLanguage.pt,
+      ),
       'assets/audio/leo/ave_maria.mp3',
     );
   });

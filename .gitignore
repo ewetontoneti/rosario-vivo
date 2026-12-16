@@ -8,3 +8,4 @@ key.properties
 pesquisa/voz-amostras/
 chave/
 tool/audio/bruto/
+__pycache__/
