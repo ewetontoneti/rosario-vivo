@@ -1,0 +1,70 @@
+name: Telas da loja
+
+# Fotografa as telas do app rodando num celular virtual (Pixel 6, Android 14)
+# para montar as imagens das lojas. Só roda quando pedido: pelo botão ou com
+# uma etiqueta "telas-..." (ex.: telas-1.0.0).
+on:
+  workflow_dispatch:
+  push:
+    tags: ['telas-*']
+
+permissions:
+  contents: read
+
+jobs:
+  telas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Liberar espaço
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/boost \
+            /usr/local/share/powershell /usr/share/swift
+          df -h /
+      - name: Liberar a aceleração do celular virtual
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
+            | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: 3.44.6
+          channel: stable
+          cache: true
+      - run: flutter pub get
+        working-directory: app
+      # Monta o app ANTES de ligar o celular virtual: os dois juntos esgotam
+      # a máquina do GitHub. Sem a chave da loja (o app usa a "sem loja";
+      # o teste põe preços de exemplo na tela Ofertar).
+      - name: Montar o app das fotos
+        working-directory: app
+        run: |
+          flutter build apk --debug --target=integration_test/telas_test.dart
+          (cd android && ./gradlew --stop) || true
+      - timeout-minutes: 25
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          cores: 4
+          ram-size: 3072M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          working-directory: app
+          script: flutter drive --use-application-binary=build/app/outputs/flutter-apk/app-debug.apk --driver=test_driver/integration_test.dart --target=integration_test/telas_test.dart -d emulator-5554
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: telas-loja
+          path: app/build/telas
+          retention-days: 14
