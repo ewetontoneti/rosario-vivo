@@ -1,87 +1,74 @@
-# Prières en français : sources et divergences
+# Prières en français : sources et statuts (conférence 16/12/2026)
 
-Langue : français liturgique actuel (Notre Père de 2013, « ne nous laisse pas entrer en tentation »).
+Langue : français liturgique actuel. Notre Père : forme en vigueur depuis le 3 décembre 2017 (« ne nous laisse pas entrer en tentation »). Magnificat : nouvelle traduction officielle en vigueur depuis le 29 novembre 2026.
 
-## Méthode et limites honnêtes
+Méthode : les pages ont été téléchargées et comparées mot à mot au texte de l’application par un script (`tool/conferencia/oracoes_fontes.py`). Sources lues : Compendium du Catéchisme (Appendice, vatican.va), page du Rosaire du Saint-Siège, pages « prières » de l’Église catholique en France (CEF), AELF, diocèse de Paris, Chevaliers de Colomb (« Le temps de la prière »), Éditions des Béatitudes (extrait), liturgie.catholique.fr. Les sites opusdei.org et pressbooks.pub bloquent le téléchargement automatique et n’ont pas été utilisés.
 
-- **Source réellement consultée** : page du Saint-Siège sur le Rosaire en français (https://www.vatican.va/roman_curia/pontifical_councils/migrants/Rosario/rc_pc_migrants_rosario_fr.html). Elle confirme : Signe de la croix, Je vous salue Marie, Gloire au Père, prière de Fatima, Salut ô Reine, oraison finale. Statut V.
-- **Divergence 1 (Notre Père)** : cette page du Vatican reproduit l'ancienne forme (« ne nous soumets pas à la tentation »). On a gardé la forme liturgique 2013 exigée par le cahier des charges ; elle est celle de la CEF/AELF.
-- **Divergence 2 (Gloire au Père)** : la forme liturgique de l'AELF ajoute « pour les siècles des siècles » ; on a gardé la forme « comme il était au commencement, maintenant et toujours, et pour les siècles des siècles » (forme du chapelet).
-- **Divergence 3 (Signe de la croix)** : le portugais a la longue forme « Pelo sinal da Santa Cruz… » ; on garde la forme officielle courte.
-- **Divergence 4 (Salut ô Reine)** : texte du Vatican gardé ; la ligne « notre vie, notre douceur et notre espérance » est la forme traditionnelle (la page résumée disait « consolation/espoir »). À CONFIRMER contre le texte imprimé de la CEF.
-- Les outils de recherche disponibles n'ont pas permis de relire le texte intégral d'une 2e source (eglise.catholique.fr, aelf.org) pour chaque prière. Les prières de statut **L** (texte liturgique/traditionnel connu) sont donc **à confirmer par une 2e source avant publication** ; la règle « 2 sources identiques » n'est pas encore satisfaite pour elles. Sources à utiliser : eglise.catholique.fr (prières), aelf.org (Notre Père, Angélus, Magnificat, Te Deum), vatican.va (Memorare, Litanies de Lorette), opusdei.org/fr (Sous l'abri, Memorare).
-- Fragments de confirmation partielle (opusdei.org/fr-fr/prayers) : Angélus (« L'ange du Seigneur apporta l'annonce à Marie. Et elle conçut du Saint-Esprit »), Regina Caeli, Magnificat (« Mon âme exalte le Seigneur, exulte mon esprit en Dieu, mon Sauveur ! »), Sub tuum (« Sous l'abri de votre miséricorde, nous nous réfugions, sainte Mère de Dieu »), Memorare (« Souvenez-vous, ô très miséricordieuse/pieuse Vierge Marie… » : la page donne « très miséricordieuse », nous avons « très pieuse », forme traditionnelle ; à trancher).
-- Litanies de Lorette : invocations de 2020 (Mère de miséricorde, Mère de l'espérance, Consolation des migrants) incluses, comme dans le texte portugais.
+Statuts : CONFIRMADA = 2 sources avec texte identique ; UMA FONTE = 1 source officielle identique, l’autre absente ou en variante (indiquée) ; TRADUÇÃO NOSSA = pas de source (texte de mémoire ou propre à l’app).
 
-## Statut par prière
-
-V = confirmé dans une source officielle ; L = texte établi, 2e source à confirmer ; N = « tradução nossa » (prière sans texte français établi, ou propre à l'application, ou adaptation brésilienne remplacée par la forme française usuelle : Actes de foi/espérance/charité traduits de la version brésilienne ; Acte de contrition = texte français usuel).
-
-| id | titre | statut |
-|---|---|---|
-| sinal | Signe de la croix | Conférée dans une source officielle (Vatican, page du Rosaire en français) : le texte coïncide |
-| pai_nosso | Notre Père | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| ave_maria | Je vous salue, Marie | Conférée dans une source officielle (Vatican, page du Rosaire en français) : le texte coïncide |
-| gloria | Gloire au Père | Conférée dans une source officielle (Vatican, page du Rosaire en français) : le texte coïncide |
-| creio | Je crois en Dieu (Symbole des Apôtres) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| o_meu_jesus | Ô mon Jésus (prière de Fatima) | Conférée dans une source officielle (Vatican, page du Rosaire en français) : le texte coïncide |
-| ato_de_fe | Acte de foi | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| ato_de_esperanca | Acte d’espérance | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| ato_de_caridade | Acte de charité | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| salve_rainha | Salut, ô Reine (Salve Regina) | Conférée dans une source officielle (Vatican, page du Rosaire en français) : le texte coïncide |
-| sob_a_vossa_protecao | Sous l’abri de votre miséricorde | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| lembrai_vos | Souvenez-vous (Memorare) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| consagracao_a_nossa_senhora | Consécration à Notre-Dame | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| magnificat | Magnificat (cantique de Marie, Lc 1,46-55) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| o_maria_concebida | Ô Marie, conçue sans péché | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| oferecimento | Offrande du chapelet | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| agradecimento | Action de grâce | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| nossa_senhora_aparecida | À Notre-Dame d’Aparecida | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| oferecimento_do_dia | Offrande de la journée | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| oracao_ao_acordar | Au réveil | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| oracao_antes_do_trabalho | Avant les tâches de la journée | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| oracao_ao_sair_de_casa | En quittant la maison | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| antes_da_refeicao | Avant le repas | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| depois_da_refeicao | Après le repas | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| angelus | Angélus | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| regina_caeli | Reine du ciel (Regina Caeli) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| oracao_da_noite | Prière du soir | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| vinde_espirito_santo | Viens, Esprit Saint | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| pedido_dos_dons | Demander les dons de l’Esprit Saint | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| alma_de_cristo | Âme du Christ | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| comunhao_espiritual | Communion spirituelle | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| oracao_do_anjo_de_fatima | Prière de l’Ange (Fatima) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| gracas_e_louvores | Louange au Saint-Sacrement | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| antes_da_missa | Avant la messe | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| depois_da_comunhao | Après la communion | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| diante_do_santissimo | Devant le Saint-Sacrement | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| santo_anjo | Ange gardien | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| sao_miguel | À saint Michel Archange | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| sao_jose | À saint Joseph | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| santo_antonio | À saint Antoine de Padoue | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| sao_judas_tadeu | À saint Jude | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| sao_bento | À saint Benoît | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| ao_santo_do_dia | Au saint du jour | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| ladainha_nossa_senhora | Litanies de la Sainte Vierge (de Lorette) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| te_deum | Te Deum (Toi, Dieu, nous te louons) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| bendito | Béni soit le Saint-Sacrement | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| louvores_divinos | Louanges divines (Béni soit Dieu) | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| ato_de_contricao | Acte de contrition | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| oracao_de_sao_francisco | Prière de saint François | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| jesus_manso_e_humilde | Jésus, doux et humble | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| antes_da_confissao | Avant la confession | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| oracao_de_confianca | Prière de confiance | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| na_aflicao | Dans l’épreuve | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| eterno_descanso | Repos éternel | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| pelos_falecidos | Pour les défunts | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| pela_familia | Pour la famille | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| pelos_filhos_e_netos | Pour les enfants et petits-enfants | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| pelos_doentes | Pour les malades | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| pelos_idosos | Pour les personnes âgées et celles qui vivent seules | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| pelo_papa_e_pela_igreja | Pour le Pape et pour l’Église | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| pela_paz | Pour la paix | Traduction nôtre (pas de texte français établi / prière propre à l’app) |
-| eterno_pai | Père éternel | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| pela_sua_dolorosa | Par sa douloureuse Passion | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-| deus_santo | Dieu saint | Texte liturgique/traditionnel français établi ; 2e source À CONFIRMER |
-
-Priez aussi (terco.json) : Père éternel, Par sa douloureuse Passion, Dieu saint (chapelet de la Miséricorde) : statut L.
+| id | titre | statut | sources / remarques |
+|---|---|---|---|
+| sinal | Signe de la croix | UMA FONTE | Compendium du CEC, Appendice (vatican.va) https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : identique. Page du Rosaire (vatican.va) a la forme courte ancienne « du Père, du Fils et du Saint Esprit » : variante. 2e source identique non trouvée. |
+| pai_nosso | Notre Père | CONFIRMADA | https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/372214-notre-pere/ (forme en vigueur depuis le 3/12/2017 : « ne nous laisse pas entrer en tentation ») + https://files.kofc.org/download/assets/Le+temps+de+la+pri%C3%A8re.pdf/b060cf786b7a11f1808852b077e62e58 (identiques). |
+| ave_maria | Je vous salue, Marie | CONFIRMADA | https://www.vatican.va/roman_curia/pontifical_councils/migrants/Rosario/rc_pc_migrants_rosario_fr.html ; https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html ; https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/372212-je-vous-salue-marie/ ; https://dioceseparis.fr/je-vous-salue-marie.html (identiques). |
+| gloria | Gloire au Père | UMA FONTE | https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (Doxologie) ; la page du Rosaire https://www.vatican.va/roman_curia/pontifical_councils/migrants/Rosario/rc_pc_migrants_rosario_fr.html ne diffère que par « et » avant « dans les siècles » ; https://files.kofc.org/download/assets/Le+temps+de+la+pri%C3%A8re.pdf/b060cf786b7a11f1808852b077e62e58 et la forme liturgique CEF/AELF (« pour les siècles des siècles ») diffèrent. Texte du Compendium gardé. |
+| creio | Je crois en Dieu (Symbole des Apôtres) | CONFIRMADA | https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html ; https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/372210-credo-symbole-des-apotres/ (identiques). |
+| o_meu_jesus | Ô mon Jésus (prière de Fatima) | UMA FONTE | https://www.vatican.va/roman_curia/pontifical_councils/migrants/Rosario/rc_pc_migrants_rosario_fr.html (prière facultative du Rosaire) : identique. 2e source non trouvée. |
+| ato_de_fe | Acte de foi | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris. L’ancien texte (traduit du portugais du Brésil) a été remplacé. |
+| ato_de_esperanca | Acte d’espérance | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris, sans la phrase finale « Dans cette foi, puis-je vivre et mourir » (probable doublon d’impression du Compendium). |
+| ato_de_caridade | Acte de charité | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris ; « Amen » ajouté. |
+| salve_rainha | Salut, ô Reine (Salve Regina) | UMA FONTE | https://www.vatican.va/roman_curia/pontifical_councils/migrants/Rosario/rc_pc_migrants_rosario_fr.html : identique pour le corps du texte. https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/383276-salve-regina-salut-o-reine/ est identique sauf « vos entrailles » (nous : « votre sein », comme le Vatican). Le Compendium a une autre traduction en « tu ». Versets V/R finaux : forme de l’Angélus. |
+| sob_a_vossa_protecao | Sous l’abri de votre miséricorde | UMA FONTE | Édition Béatitudes (extrait PDF, https://www.editions-beatitudes.com/wp-content/uploads/2025/03/Les-100-plus-belles-prieres-a-la-Vierge-Marie_Extrait-Site.pdf) identique en « vous/ta » ; le Compendium (vatican.va) a la même traduction mais finit par « Vierge glorieuse, Vierge bienheureuse ». Fin gardée : « glorieuse et bénie ». |
+| lembrai_vos | Souvenez-vous (Memorare) | UMA FONTE | Compendium du CEC, Appendice (vatican.va) https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris tel quel (« très miséricordieuse »). Aleteia cite l’incipit avec « ont eu recours » : variante. Corrigé : l’ancien texte disait « très pieuse ». |
+| consagracao_a_nossa_senhora | Consécration à Notre-Dame | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| magnificat | Magnificat (cantique de Marie, Lc 1,46-55) | CONFIRMADA | Nouvelle traduction officielle en France depuis le 29/11/2026 : https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/372204-magnificat/ + AELF (https://www.aelf.org/ , Vêpres : « Sa miséricorde s’étend d’âge en âge… sa descendance »). Ancien texte (« son amour… sa race ») remplacé. |
+| o_maria_concebida | Ô Marie, conçue sans péché | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| oferecimento | Offrande du chapelet | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| agradecimento | Action de grâce | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| nossa_senhora_aparecida | À Notre-Dame d’Aparecida | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| oferecimento_do_dia | Offrande de la journée | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| oracao_ao_acordar | Au réveil | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| oracao_antes_do_trabalho | Avant les tâches de la journée | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| oracao_ao_sair_de_casa | En quittant la maison | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| antes_da_refeicao | Avant le repas | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| depois_da_refeicao | Après le repas | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| angelus | Angélus | UMA FONTE | Compendium du CEC, Appendice (vatican.va) https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris (« Que ta grâce, Seigneur notre Père… »). Le diocèse de Paris donne la même structure en « vous » : variante de pronoms. Corrigé : « Seigneur notre Dieu » → « notre Père ». |
+| regina_caeli | Reine du ciel (Regina Caeli) | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris. Vatican News et Aleteia donnent une version en « vous » : variante. |
+| oracao_da_noite | Prière du soir | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| vinde_espirito_santo | Viens, Esprit Saint | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| pedido_dos_dons | Demander les dons de l’Esprit Saint | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| alma_de_cristo | Âme du Christ | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris (« ennemi perfide », « Ordonne-moi de venir à toi… »). |
+| comunhao_espiritual | Communion spirituelle | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| oracao_do_anjo_de_fatima | Prière de l’Ange (Fatima) | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| gracas_e_louvores | Louange au Saint-Sacrement | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| antes_da_missa | Avant la messe | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| depois_da_comunhao | Après la communion | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| diante_do_santissimo | Devant le Saint-Sacrement | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| santo_anjo | Ange gardien | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (« Ange de Dieu ») : texte repris. Les Chevaliers de Colomb ont une version en « vous » : variante. |
+| sao_miguel | À saint Michel Archange | UMA FONTE | https://liturgie.catholique.fr/ (CEF, PDF « Saints archanges », prière de Léon XIII, forme en « tu ») : texte repris. Ancien texte (« défendez-nous ») remplacé. |
+| sao_jose | À saint Joseph | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| santo_antonio | À saint Antoine de Padoue | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| sao_judas_tadeu | À saint Jude | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| sao_bento | À saint Benoît | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| ao_santo_do_dia | Au saint du jour | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| ladainha_nossa_senhora | Litanies de la Sainte Vierge (de Lorette) | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| te_deum | Te Deum (Toi, Dieu, nous te louons) | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| bendito | Béni soit le Saint-Sacrement | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| louvores_divinos | Louanges divines (Béni soit Dieu) | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| ato_de_contricao | Acte de contrition | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html : texte repris (forme en « vous »). Diocèse de Paris https://dioceseparis.fr/l-acte-de-contrition.html : même texte avec une variante (« infiniment aimable ») ; Chevaliers de Colomb : version en « Tu ». |
+| oracao_de_sao_francisco | Prière de saint François | UMA FONTE | https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/372202-priere-de-saint-francois-dassise/ (CEF, Assemblée plénière) : texte repris. Ancien texte de mémoire remplacé. |
+| jesus_manso_e_humilde | Jésus, doux et humble | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| antes_da_confissao | Avant la confession | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| oracao_de_confianca | Prière de confiance | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| na_aflicao | Dans l’épreuve | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| eterno_descanso | Repos éternel | UMA FONTE | Compendium du CEC https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html (« Le repos éternel ») : texte repris (« la lumière de ta face »), mis en V/R. |
+| pelos_falecidos | Pour les défunts | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| pela_familia | Pour la famille | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| pelos_filhos_e_netos | Pour les enfants et petits-enfants | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| pelos_doentes | Pour les malades | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| pelos_idosos | Pour les personnes âgées et celles qui vivent seules | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| pelo_papa_e_pela_igreja | Pour le Pape et pour l’Église | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| pela_paz | Pour la paix | TRADUÇÃO NOSSA | Prière propre à l’application ou adaptation du texte brésilien ; pas de texte français établi. |
+| eterno_pai | Père éternel | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| pela_sua_dolorosa | Par sa douloureuse Passion | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |
+| deus_santo | Dieu saint | TRADUÇÃO NOSSA | Texte écrit de mémoire (forme liturgique/traditionnelle supposée) ; AUCUNE source lue qui le confirme. À CONFIRMER avant publication. |

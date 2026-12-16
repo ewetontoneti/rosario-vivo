@@ -56,7 +56,7 @@
    "id": "gloria",
    "titulo": "Gloire au Père",
    "categoria": "essenciais",
-   "texto": "Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et pour les siècles des siècles. Amen."
+   "texto": "Gloire au Père, au Fils et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen."
   },
   {
    "id": "creio",
@@ -68,43 +68,43 @@
    "id": "o_meu_jesus",
    "titulo": "Ô mon Jésus (prière de Fatima)",
    "categoria": "essenciais",
-   "texto": "Ô mon Jésus, pardonne-nous nos péchés, préserve-nous du feu de l’enfer et conduis toutes les âmes au ciel, surtout celles qui ont le plus besoin de ta miséricorde."
+   "texto": "Ô mon Jésus, pardonne-nous nos péchés, préserve-nous du feu de l’enfer et conduis toutes les âmes au Ciel, nous te prions spécialement pour celles qui ont le plus besoin de ta miséricorde."
   },
   {
    "id": "ato_de_fe",
    "titulo": "Acte de foi",
    "categoria": "essenciais",
-   "texto": "Mon Dieu, je crois fermement tout ce que tu as révélé et que la sainte Église catholique nous propose de croire, parce que tu es la Vérité même et que tu ne peux ni te tromper ni nous tromper. Je crois en un seul Dieu en trois personnes, le Père, le Fils et le Saint-Esprit, et que le Fils de Dieu s’est fait homme, est mort sur la croix pour nous sauver et est ressuscité le troisième jour. Dans cette foi, je veux vivre et mourir. Amen."
+   "texto": "Mon Dieu, je crois fermement toutes les vérités que vous m’avez révélées et que vous nous enseignez par votre sainte Église, parce que vous ne pouvez ni vous tromper, ni nous tromper. Dans cette foi, puis-je vivre et mourir. Amen."
   },
   {
    "id": "ato_de_esperanca",
    "titulo": "Acte d’espérance",
    "categoria": "essenciais",
-   "texto": "Mon Dieu, j’espère avec une ferme confiance que, par les mérites de Jésus Christ, tu me donneras la vie éternelle et les grâces nécessaires pour y parvenir, parce que tu l’as promis et que tu es fidèle à tes promesses. Amen."
+   "texto": "Mon Dieu, j’espère avec une ferme confiance que vous me donnerez, par les mérites de Jésus-Christ, votre grâce en ce monde et le bonheur éternel dans l’autre, parce que vous l’avez promis et que vous tenez toujours vos promesses. Amen."
   },
   {
    "id": "ato_de_caridade",
    "titulo": "Acte de charité",
    "categoria": "essenciais",
-   "texto": "Mon Dieu, je t’aime de tout mon cœur et par-dessus toute chose, parce que tu es infiniment bon et digne d’être aimé ; et j’aime mon prochain comme moi-même pour l’amour de toi. Amen."
+   "texto": "Mon Dieu, je vous aime de tout mon cœur et plus que tout, parce que vous êtes infiniment bon, et j’aime mon prochain comme moi-même pour l’amour de vous. Amen."
   },
   {
    "id": "salve_rainha",
    "titulo": "Salut, ô Reine (Salve Regina)",
    "categoria": "nossa_senhora",
-   "texto": "Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève, de cette terre d’exil nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre avocate, tournez vers nous vos regards compatissants. Et, après cet exil, obtenez-nous de contempler Jésus, le fruit béni de votre sein, ô clémente, ô miséricordieuse, ô douce Vierge Marie.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ. Amen."
+   "texto": "Salut, ô Reine, Mère de miséricorde, notre vie, notre consolation, notre espoir, salut ! Enfants d’Ève, de cette terre d’exil nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre Avocate, tournez vers nous vos regards compatissants. Et, après cet exil, obtenez-nous de contempler Jésus, le fruit béni de votre sein, ô clémente, ô miséricordieuse, ô douce Vierge Marie.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ. Amen."
   },
   {
    "id": "sob_a_vossa_protecao",
    "titulo": "Sous l’abri de votre miséricorde",
    "categoria": "nossa_senhora",
-   "texto": "Sous l’abri de votre miséricorde, nous nous réfugions, sainte Mère de Dieu ; ne rejetez pas les prières que nous vous adressons dans nos besoins, mais de tous les dangers délivrez-nous toujours, Vierge glorieuse et bénie. Amen."
+   "texto": "Sous l’abri de ta miséricorde, nous nous réfugions, sainte Mère de Dieu. Ne méprise pas nos prières quand nous sommes dans l’épreuve, mais de tous les dangers délivre-nous toujours, Vierge glorieuse et bénie. Amen."
   },
   {
    "id": "lembrai_vos",
    "titulo": "Souvenez-vous (Memorare)",
    "categoria": "nossa_senhora",
-   "texto": "Souvenez-vous, ô très pieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné. Animé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds. Ô Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer. Amen."
+   "texto": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui avaient eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné. Animé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds. Ô Mère du Verbe, ne méprisez pas mes prières, mais accueillez-les favorablement et daignez les exaucer. Amen."
   },
   {
    "id": "consagracao_a_nossa_senhora",
@@ -116,7 +116,7 @@
    "id": "magnificat",
    "titulo": "Magnificat (cantique de Marie, Lc 1,46-55)",
    "categoria": "nossa_senhora",
-   "texto": "Mon âme exalte le Seigneur, exulte mon esprit en Dieu, mon Sauveur !\nIl s’est penché sur son humble servante ; désormais tous les âges me diront bienheureuse.\nLe Puissant fit pour moi des merveilles ; Saint est son nom !\nSon amour s’étend d’âge en âge sur ceux qui le craignent.\nDéployant la force de son bras, il disperse les superbes.\nIl renverse les puissants de leurs trônes, il élève les humbles.\nIl comble de biens les affamés, renvoie les riches les mains vides.\nIl relève Israël son serviteur, il se souvient de son amour,\nde la promesse faite à nos pères, en faveur d’Abraham et de sa race, à jamais.\nGloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et pour les siècles des siècles. Amen."
+   "texto": "Mon âme exalte le Seigneur,\nexulte mon esprit en Dieu, mon Sauveur !\nIl s’est penché sur son humble servante ;\ndésormais, tous les âges me diront bienheureuse.\nLe Puissant fit pour moi des merveilles ;\nSaint est son nom !\nSa miséricorde s’étend d’âge en âge\nsur ceux qui le craignent.\nDéployant la force de son bras, il disperse les superbes.\nIl renverse les puissants de leurs trônes, il élève les humbles.\nIl comble de biens les affamés,\nrenvoie les riches les mains vides.\nIl relève Israël, son serviteur, il se souvient de son amour,\nde la promesse faite à nos pères, en faveur d’Abraham et de sa descendance, à jamais.\nGloire au Père, et au Fils, et au Saint-Esprit,\npour les siècles des siècles. Amen."
   },
   {
    "id": "o_maria_concebida",
@@ -182,13 +182,13 @@
    "id": "angelus",
    "titulo": "Angélus",
    "categoria": "ao_longo_do_dia",
-   "texto": "V. L’ange du Seigneur apporta l’annonce à Marie.\nR. Et elle conçut du Saint-Esprit.\nJe vous salue, Marie…\nV. Voici la servante du Seigneur.\nR. Que tout m’advienne selon ta parole.\nJe vous salue, Marie…\nV. Et le Verbe s’est fait chair.\nR. Et il a habité parmi nous.\nJe vous salue, Marie…\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ.\nPrions. Que ta grâce, Seigneur notre Dieu, se répande en nos cœurs : par le message de l’ange, tu nous as fait connaître l’incarnation de ton Fils bien-aimé ; conduis-nous, par sa passion et par sa croix, jusqu’à la gloire de la résurrection. Par le Christ, notre Seigneur. Amen."
+   "texto": "V. L’ange du Seigneur apporta l’annonce à Marie.\nR. Et elle a conçu du Saint-Esprit.\nJe vous salue, Marie…\nV. Voici la servante du Seigneur.\nR. Qu’il me soit fait selon ta parole.\nJe vous salue, Marie…\nV. Et le Verbe s’est fait chair.\nR. Et il a habité parmi nous.\nJe vous salue, Marie…\nV. Prie pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ.\nPrions. Que ta grâce, Seigneur notre Père, se répande en nos cœurs : par le message de l’ange, tu nous as fait connaître l’incarnation de ton Fils bien-aimé ; conduis-nous, par sa passion et par sa croix, jusqu’à la gloire de la Résurrection. Par Jésus, le Christ, notre Seigneur. Amen."
   },
   {
    "id": "regina_caeli",
    "titulo": "Reine du ciel (Regina Caeli)",
    "categoria": "ao_longo_do_dia",
-   "texto": "V. Reine du ciel, réjouis-toi, alléluia !\nR. Car celui que tu as mérité de porter, alléluia !\nV. Est ressuscité comme il l’avait dit, alléluia !\nR. Prie Dieu pour nous, alléluia !\nV. Réjouis-toi, Vierge Marie, alléluia !\nR. Car le Seigneur est vraiment ressuscité, alléluia !\nPrions. Dieu qui as bien voulu réjouir le monde par la résurrection de ton Fils, notre Seigneur Jésus Christ, accorde-nous, par l’intercession de sa Mère, la Vierge Marie, de parvenir aux joies de la vie éternelle. Par le Christ, notre Seigneur. Amen."
+   "texto": "Reine du ciel, réjouis-toi, alléluia.\nCar celui qu’il te fut donné de porter, alléluia,\nest ressuscité comme il l’avait dit, alléluia.\nPrie Dieu pour nous, alléluia.\nV. Sois heureuse et réjouis-toi, Vierge Marie, alléluia.\nR. Car le Seigneur est vraiment ressuscité, alléluia.\nPrions. Dieu qui, par la résurrection de ton Fils notre Seigneur Jésus Christ, as bien voulu réjouir le monde, fais, nous t’en prions, que par la Vierge Marie, sa mère, nous arrivions aux joies de la vie éternelle. Par le Christ notre Seigneur. Amen."
   },
   {
    "id": "oracao_da_noite",
@@ -212,7 +212,7 @@
    "id": "alma_de_cristo",
    "titulo": "Âme du Christ",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l’ennemi défends-moi.\nÀ l’heure de ma mort, appelle-moi\net ordonne-moi de venir à toi,\npour qu’avec tes saints je te loue\npour les siècles des siècles. Amen."
+   "texto": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l’ennemi perfide, défends-moi.\nÀ l’heure de ma mort, appelle-moi.\nOrdonne-moi de venir à toi, pour qu’avec tes saints je te loue, toi, dans les siècles des siècles. Amen."
   },
   {
    "id": "comunhao_espiritual",
@@ -254,13 +254,13 @@
    "id": "santo_anjo",
    "titulo": "Ange gardien",
    "categoria": "santos_anjos",
-   "texto": "Ange de Dieu, qui es mon gardien et à qui la bonté divine m’a confié, éclaire-moi, garde-moi, dirige-moi et gouverne-moi. Amen."
+   "texto": "Ange de Dieu, qui es mon gardien, et à qui j’ai été confié par la Bonté divine, éclaire-moi, défends-moi, conduis-moi et dirige-moi. Amen."
   },
   {
    "id": "sao_miguel",
    "titulo": "À saint Michel Archange",
    "categoria": "santos_anjos",
-   "texto": "Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours contre la malice et les embûches du démon. Que Dieu lui commande, nous vous en supplions ; et vous, prince de la milice céleste, par la vertu divine, repoussez en enfer Satan et les autres esprits mauvais qui rôdent dans le monde pour la perte des âmes. Amen."
+   "texto": "Saint Michel archange, défends-nous dans le combat ; sois notre secours contre la méchanceté et les embûches du démon.\nNous le demandons en suppliant : que Dieu lui commande ; et toi, chef de l’armée du ciel, par la force de Dieu repousse en enfer Satan et les autres esprits mauvais qui rôdent dans le monde pour perdre les âmes. Amen."
   },
   {
    "id": "sao_jose",
@@ -320,13 +320,13 @@
    "id": "ato_de_contricao",
    "titulo": "Acte de contrition",
    "categoria": "arrependimento_confianca",
-   "texto": "Mon Dieu, j’ai un très grand regret de t’avoir offensé, parce que tu es infiniment bon et que le péché te déplaît. Je prends la ferme résolution, avec le secours de ta sainte grâce, de ne plus t’offenser et de faire pénitence. Amen."
+   "texto": "Mon Dieu, j’ai un très grand regret de vous avoir offensé parce que vous êtes infiniment bon et que le péché vous déplaît. Je prends la ferme résolution, avec le secours de votre sainte grâce, de ne plus vous offenser et de faire pénitence. Amen."
   },
   {
    "id": "oracao_de_sao_francisco",
    "titulo": "Prière de saint François",
    "categoria": "arrependimento_confianca",
-   "texto": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l’amour.\nLà où est l’offense, que je mette le pardon.\nLà où est la discorde, que je mette l’union.\nLà où est l’erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l’espérance.\nLà où sont les ténèbres, que je mette ta lumière.\nLà où est la tristesse, que je mette la joie.\nÔ Maître, que je ne cherche pas tant\nà être consolé qu’à consoler,\nà être compris qu’à comprendre,\nà être aimé qu’à aimer.\nCar c’est en donnant que l’on reçoit,\nc’est en s’oubliant que l’on trouve,\nc’est en pardonnant que l’on est pardonné,\nc’est en mourant que l’on ressuscite à l’éternelle vie."
+   "texto": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l’amour.\nLà où est l’offense, que je mette le pardon.\nLà où est la discorde, que je mette l’union.\nLà où est l’erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l’espérance.\nLà où sont les ténèbres, que je mette la lumière.\nLà où est la tristesse, que je mette la joie.\nÔ Seigneur, que je ne cherche pas tant\nà être consolé qu’à consoler,\nà être compris qu’à comprendre,\nà être aimé qu’à aimer.\nCar c’est en se donnant qu’on reçoit,\nc’est en s’oubliant qu’on se retrouve,\nc’est en pardonnant qu’on est pardonné,\nc’est en mourant qu’on ressuscite à l’éternelle vie."
   },
   {
    "id": "jesus_manso_e_humilde",
@@ -356,7 +356,7 @@
    "id": "eterno_descanso",
    "titulo": "Repos éternel",
    "categoria": "pelos_outros",
-   "texto": "V. Donne-leur, Seigneur, le repos éternel.\nR. Et que brille sur eux la lumière sans déclin.\nV. Qu’ils reposent en paix.\nR. Amen."
+   "texto": "V. Donne-leur, Seigneur, le repos éternel.\nR. Et que brille sur eux la lumière de ta face.\nV. Qu’ils reposent en paix.\nR. Amen."
   },
   {
    "id": "pelos_falecidos",
