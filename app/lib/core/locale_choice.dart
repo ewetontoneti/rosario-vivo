@@ -17,8 +17,8 @@ const kBrazilCalendar = 'BR';
 
 enum AppLanguage { pt, es }
 
-const _prefLanguage = 'pref.language';
-const _prefCalendarCountry = 'pref.calendarCountry';
+const kPrefLanguage = 'pref.language';
+const kPrefCalendarCountry = 'pref.calendarCountry';
 
 /// Idioma do app. Ordem: escolha manual; celular em `es`; celular em `pt`;
 /// outro idioma num país de língua espanhola; senão português.
@@ -78,7 +78,7 @@ final appLanguageProvider = Provider<AppLanguage>((ref) {
   final prefs = ref.watch(sharedPreferencesProvider);
   return resolveLanguage(
     device: ref.watch(deviceLocaleProvider),
-    manual: manualLanguage(prefs.getString(_prefLanguage)),
+    manual: manualLanguage(prefs.getString(kPrefLanguage)),
   );
 });
 
@@ -88,6 +88,44 @@ final calendarCountryProvider = Provider<String>((ref) {
   return resolveCalendarCountry(
     lang: ref.watch(appLanguageProvider),
     device: ref.watch(deviceLocaleProvider),
-    manual: prefs.getString(_prefCalendarCountry),
+    manual: prefs.getString(kPrefCalendarCountry),
   );
 });
+
+/// Grava as escolhas de idioma e país e faz o app inteiro trocar na hora.
+class LocaleChoices {
+  LocaleChoices(this._ref);
+  final Ref _ref;
+
+  /// Idioma escolhido; `null` é automático.
+  AppLanguage? get language => manualLanguage(
+    _ref.read(sharedPreferencesProvider).getString(kPrefLanguage),
+  );
+
+  /// País escolhido (`BR`, `ROMANO` ou um país); `null` é automático.
+  String? get calendar =>
+      _ref.read(sharedPreferencesProvider).getString(kPrefCalendarCountry);
+
+  Future<void> setLanguage(AppLanguage? l) async {
+    final p = _ref.read(sharedPreferencesProvider);
+    if (l == null) {
+      await p.remove(kPrefLanguage);
+    } else {
+      await p.setString(kPrefLanguage, l.name);
+    }
+    _ref.invalidate(appLanguageProvider);
+    _ref.invalidate(calendarCountryProvider);
+  }
+
+  Future<void> setCalendar(String? code) async {
+    final p = _ref.read(sharedPreferencesProvider);
+    if (code == null) {
+      await p.remove(kPrefCalendarCountry);
+    } else {
+      await p.setString(kPrefCalendarCountry, code);
+    }
+    _ref.invalidate(calendarCountryProvider);
+  }
+}
+
+final localeChoicesProvider = Provider<LocaleChoices>(LocaleChoices.new);

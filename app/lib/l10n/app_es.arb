@@ -365,5 +365,15 @@
   "audioChannelName": "Rosario en audio",
   "remindersChannelName": "Recordatorios de oración",
   "sleepMusicLicense": "Música para dormir",
-  "reportSubject": "Rosario Vivo – error"
+  "reportSubject": "Rosario Vivo – error",
+  "languageTitle": "Idioma",
+  "languageAuto": "Automático (idioma del teléfono)",
+  "languagePt": "Português",
+  "languageEs": "Español",
+  "calendarCountryTitle": "País del calendario",
+  "calendarAuto": "Automático",
+  "calendarBrazil": "Brasil",
+  "calendarRoman": "Calendario Romano General",
+  "calendarCountryName": "{code, select, MX{México}CO{Colombia}AR{Argentina}ES{España}PE{Perú}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panamá}UY{Uruguay}PR{Puerto Rico}GQ{Guinea Ecuatorial}US{Estados Unidos} other{{code}}}",
+  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

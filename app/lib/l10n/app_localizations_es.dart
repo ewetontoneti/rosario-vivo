@@ -705,4 +705,57 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get reportSubject => 'Rosario Vivo – error';
+
+  @override
+  String get languageTitle => 'Idioma';
+
+  @override
+  String get languageAuto => 'Automático (idioma del teléfono)';
+
+  @override
+  String get languagePt => 'Português';
+
+  @override
+  String get languageEs => 'Español';
+
+  @override
+  String get calendarCountryTitle => 'País del calendario';
+
+  @override
+  String get calendarAuto => 'Automático';
+
+  @override
+  String get calendarBrazil => 'Brasil';
+
+  @override
+  String get calendarRoman => 'Calendario Romano General';
+
+  @override
+  String calendarCountryName(String code) {
+    String _temp0 = intl.Intl.selectLogic(code, {
+      'MX': 'México',
+      'CO': 'Colombia',
+      'AR': 'Argentina',
+      'ES': 'España',
+      'PE': 'Perú',
+      'VE': 'Venezuela',
+      'EC': 'Ecuador',
+      'CL': 'Chile',
+      'GT': 'Guatemala',
+      'BO': 'Bolivia',
+      'PY': 'Paraguay',
+      'DO': 'República Dominicana',
+      'HN': 'Honduras',
+      'CR': 'Costa Rica',
+      'SV': 'El Salvador',
+      'NI': 'Nicaragua',
+      'PA': 'Panamá',
+      'UY': 'Uruguay',
+      'PR': 'Puerto Rico',
+      'GQ': 'Guinea Ecuatorial',
+      'US': 'Estados Unidos',
+      'other': '$code',
+    });
+    return '$_temp0';
+  }
 }
