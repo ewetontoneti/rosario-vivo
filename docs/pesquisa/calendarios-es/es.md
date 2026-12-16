@@ -1,5 +1,7 @@
 # Calendário litúrgico: Espanha (ES)
 
+**Fonte oficial pendente** (site da conferência de bispos não pôde ser lido; ver Fontes).
+
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário.
 
 ## Fontes
@@ -59,3 +61,18 @@ Epifania 6/1; Ascensão no domingo; Corpus Christi no domingo (a maioria das dio
 - 06/11 pedro_poveda_and_companions: San Pedro Poveda, Inocencio Canoura y compañeros, mártires (memoria, red)
 - 13/11 leander_of_seville: San Leandro de Sevilla, obispo (facultativa, white)
 - 10/12 eulalia_of_merida: Santa Eulalia de Mérida, virgen y mártir (facultativa, red)
+
+## Leituras próprias (só referências)
+
+Formato do leituras.json (refEs converte). Quando a fonte do país não foi encontrada, usa-se uma série padrão do Común do Missal e marca-se "común".
+
+- 02/14 San Cirilo, monje, y San Metodio, obispo (`ES.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 04/29 Santa Catalina de Siena, virgen y doctora de la Iglesia (`ES.catherine_of_siena_virgin`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 07/11 San Benito, abad (`ES.benedict_of_nursia_abbot`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 07/23 Santa Brígida, religiosa (`ES.bridget_of_sweden_religious`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 07/25 Santiago, apóstol (`0725`): leituras já existentes em leituras.json
+- 08/09 Santa Teresa Benedicta de la Cruz, virgen y mártir (`ES.teresa_benedicta_of_the_cross_stein_virgin`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 10/12 Nuestra Señora del Pilar (`ES.our_lady_of_the_pillar`): 1ª leitura 1Cr 15,3-4.15-16; 16,1-2 (Dominicos: https://www.dominicos.org/predicacion/pdf-evangelio-del-dia/12-10-2026.pdf); evangelho Lc 11,27-28 conforme Dominicos de 2009 e 2015; salmo: Magnificat (común, não confirmado)
+- 10/15 Santa Teresa de Jesús, virgen y doctora de la Iglesia (`ES.teresa_of_jesus_of_avila_virgin`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+
+Memórias nacionais ficam com as leituras do dia de semana (correto liturgicamente).

@@ -154,6 +154,52 @@ void main() {
     expectDay(es, 2028, 5, 10, 'john_of_avila_priest', Rank.memorial);
   });
 
+  test('national_feasts_have_own_readings', () {
+    final own = parseReadings(
+      File('assets/conteudo/leituras_propias.json').readAsStringSync(),
+    );
+    final all = {...table, ...own};
+    for (final code in ['MX', 'CO', 'AR', 'ES', 'PE', 'US']) {
+      final r = rulesOf(code);
+      for (final e in r.proper) {
+        if (e.grade != 'solenidade' && e.grade != 'festa') continue;
+        final key = e.readingKey!;
+        expect(all[key], isNotNull, reason: '$code ${e.id} $key');
+        final kinds = all[key]!.map((l) => l.kind).toSet();
+        expect(
+          kinds,
+          containsAll([
+            ReadingKind.first,
+            ReadingKind.psalm,
+            ReadingKind.gospel,
+          ]),
+          reason: '$code ${e.id}',
+        );
+        // Em ano comum a celebração cai num dia sem domingo: usa a chave própria.
+        for (final y in [2026, 2027, 2028]) {
+          final l = day(r, y, e.month, e.day);
+          if (l.main.id == e.id) {
+            expect(readingsKeyFor(l, all), key, reason: '$code ${e.id} $y');
+          }
+        }
+      }
+    }
+  });
+
+  test('mx_guadalupe_2027_moves_to_13_with_own_readings', () {
+    final own = parseReadings(
+      File('assets/conteudo/leituras_propias.json').readAsStringSync(),
+    );
+    final all = {...table, ...own};
+    expect(day(mx, 2027, 12, 12).main.id, 'advent_3_sunday');
+    final g = day(mx, 2027, 12, 13);
+    expect(g.main.id, 'our_lady_of_guadalupe');
+    expect(g.main.rank, Rank.solemnity);
+    final key = readingsKeyFor(g, all);
+    expect(key, 'LATAM.our_lady_of_guadalupe');
+    expect(all[key]!.first.ref, 'Zc 2,14-17');
+  });
+
   test('co_known_days', () {
     expectDay(
       co,

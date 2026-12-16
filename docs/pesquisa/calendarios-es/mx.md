@@ -1,5 +1,7 @@
 # Calendário litúrgico: México (MX)
 
+**Fonte oficial pendente** (site da conferência de bispos não pôde ser lido; ver Fontes).
+
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário.
 
 ## Fontes
@@ -49,3 +51,14 @@ Epifania no domingo de 2 a 8/1; Ascensão no domingo; Corpus Christi na quinta-f
 - 09/12 juan_diego_cuauhtlatoatzin: San Juan Diego Cuauhtlatoatzin (memoria, white)
 - 30/08 rose_of_lima_virgin: Santa Rosa de Lima, virgen (festa, white)
 - 12/12 our_lady_of_guadalupe: Nuestra Señora de Guadalupe (solenidade, white)
+
+## Leituras próprias (só referências)
+
+Formato do leituras.json (refEs converte). Quando a fonte do país não foi encontrada, usa-se uma série padrão do Común do Missal e marca-se "común".
+
+- 02/05 San Felipe de Jesús, mártir (`MX.felipe_de_jesus`): Sb 3,1-9 / Sl 124 / Lc 9,23-26: missal diário do 5/2/2025 (https://virgendeguadalupe.org.mx/wp-content/uploads/2026/01/5-de-febrero.pdf; https://laverdadcatolica.org/misal-miercoles-5-de-febrero-del-2025/)
+- 10/24 San Rafael Guízar y Valencia, obispo (`MX.rafael_guizar_y_valencia`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 08/30 Santa Rosa de Lima, virgen (`0823`): leituras já existentes em leituras.json
+- 12/12 Nuestra Señora de Guadalupe (`LATAM.our_lady_of_guadalupe`): Zc 2,14-17 / Jt 13,18-19 / Lc 1,39-47: https://www.aciprensa.com/calendario/2025-12-12 e https://www.ewtn.com/es/catolicismo/lecturas/2025-12-12 (conferem a 1ª leitura e o evangelho; ACI dá como alternativa Ap 11,19; 12,1-6.10)
+
+Memórias nacionais ficam com as leituras do dia de semana (correto liturgicamente).

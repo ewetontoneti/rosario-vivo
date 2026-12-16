@@ -1,5 +1,7 @@
 # Calendário litúrgico: Colômbia (CO)
 
+**Fonte oficial pendente** (site da conferência de bispos não pôde ser lido; ver Fontes).
+
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário.
 
 ## Fontes
@@ -41,3 +43,13 @@ Epifania no domingo; Ascensão e Corpus Christi no domingo; Chiquinquirá 9/7 fe
 - 09/10 louis_bertrand: San Luis Beltrán, presbítero (memoria, white)
 - 21/10 laura_montoya: Santa Laura Montoya, virgen (facultativa, white)
 - 12/12 our_lady_of_guadalupe: Nuestra Señora de Guadalupe (festa, white)
+
+## Leituras próprias (só referências)
+
+Formato do leituras.json (refEs converte). Quando a fonte do país não foi encontrada, usa-se uma série padrão do Común do Missal e marca-se "común".
+
+- 07/09 Nuestra Señora del Rosario de Chiquinquirá, Patrona de Colombia (`CO.our_lady_of_the_rosary_of_chiquinquira`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 08/23 Santa Rosa de Lima, virgen (`0823`): leituras já existentes em leituras.json
+- 12/12 Nuestra Señora de Guadalupe (`LATAM.our_lady_of_guadalupe`): Zc 2,14-17 / Jt 13,18-19 / Lc 1,39-47: https://www.aciprensa.com/calendario/2025-12-12 e https://www.ewtn.com/es/catolicismo/lecturas/2025-12-12 (conferem a 1ª leitura e o evangelho; ACI dá como alternativa Ap 11,19; 12,1-6.10)
+
+Memórias nacionais ficam com as leituras do dia de semana (correto liturgicamente).

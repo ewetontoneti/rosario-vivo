@@ -18,6 +18,7 @@ library;
 
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/assets.dart';
@@ -79,7 +80,8 @@ final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
     try {
       final text = await load('assets/conteudo/calendarios/$code.json');
       out[code] = rulesFromJson(text);
-    } catch (_) {
+    } catch (e) {
+      debugPrint('Calendário $code não carregou, usando o Romano Geral: $e');
       out[code] = romanRules;
     }
   }

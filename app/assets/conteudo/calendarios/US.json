@@ -24,7 +24,7 @@
   },
   {
    "id": "andre_bessette",
-   "nombre": "San André Bessette, religioso",
+   "nombre": "San Andrés Bessette, religioso",
    "mes": 1,
    "dia": 6,
    "grau": "facultativa",
@@ -157,7 +157,7 @@
    "dia": 12,
    "grau": "festa",
    "cor": "white",
-   "clave": "1212"
+   "clave": "LATAM.our_lady_of_guadalupe"
   }
  ]
 }

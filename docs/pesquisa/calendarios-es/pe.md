@@ -1,5 +1,7 @@
 # Calendário litúrgico: Peru (PE)
 
+**Fonte oficial pendente** (site da conferência de bispos não pôde ser lido; ver Fontes).
+
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário.
 
 ## Fontes
@@ -42,3 +44,20 @@ Epifania no domingo; Ascensão e Corpus Christi no domingo; Santa Rosa de Lima 3
 - 29/10 simon_and_jude_apostles: San Simón y San Judas, apóstoles (festa, red)
 - 03/11 martin_de_porres_religious: San Martín de Porres, religioso (solenidade, white)
 - 12/12 our_lady_of_guadalupe: Nuestra Señora de Guadalupe (festa, white)
+
+## Leituras próprias (só referências)
+
+Formato do leituras.json (refEs converte). Quando a fonte do país não foi encontrada, usa-se uma série padrão do Común do Missal e marca-se "común".
+
+- 04/27 Santo Toribio de Mogrovejo, obispo (`PE.turibius_of_mogrovejo_bishop`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 05/26 Santa Mariana de Jesús Paredes y Flórez, virgen (`PE.mariana_de_jesus_paredes`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 07/14 San Francisco Solano, presbítero (`PE.francis_solanus`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 07/28 Nuestra Señora, Reina de la Paz (`PE.our_lady_queen_of_peace`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 08/30 Santa Rosa de Lima, virgen (`0823`): leituras já existentes em leituras.json
+- 09/18 San Juan Macías, religioso (`PE.juan_macias`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 10/28 Señor de los Milagros (`PE.our_lord_of_miracles`): común (Común do Missal: série padrão de referências; leitura própria do país não encontrada)
+- 10/29 San Simón y San Judas, apóstoles (`1028`): leituras já existentes em leituras.json
+- 11/03 San Martín de Porres, religioso (`PE.martin_de_porres_religious`): Fl 2,5-11 e Sl 22 coincidem com ACI/EWTN para 3/11/2026 (https://www.ewtn.com/es/catolicismo/lecturas/2026-11-03); evangelho Mt 11,25-30 é do común
+- 12/12 Nuestra Señora de Guadalupe (`LATAM.our_lady_of_guadalupe`): Zc 2,14-17 / Jt 13,18-19 / Lc 1,39-47: https://www.aciprensa.com/calendario/2025-12-12 e https://www.ewtn.com/es/catolicismo/lecturas/2025-12-12 (conferem a 1ª leitura e o evangelho; ACI dá como alternativa Ap 11,19; 12,1-6.10)
+
+Memórias nacionais ficam com as leituras do dia de semana (correto liturgicamente).
