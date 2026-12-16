@@ -1,0 +1,369 @@
+{
+  "@@locale": "nl",
+  "appTitle": "Rosário Vivo",
+  "tabToday": "Vandaag",
+  "tabRosary": "Rozenkrans",
+  "tabPrayers": "Gebeden",
+  "tabMe": "Ik",
+  "tabOffering": "Gift",
+  "displayTitle": "Lettergrootte",
+  "displaySample": "Wees gegroet, Maria, vol van genade, de Heer is met u.",
+  "decreaseFont": "Letters kleiner maken",
+  "increaseFont": "Letters groter maken",
+  "themeTitle": "Thema",
+  "themeLight": "Licht",
+  "themeDark": "Donker",
+  "themeSepia": "Sepia",
+  "accentTitle": "Accentkleur",
+  "accentManto": "Standaard",
+  "accentRosa": "Roze",
+  "accentVerde": "Groen",
+  "accentDourado": "Goud",
+  "rosaryOptionsTitle": "Instellingen rozenkrans",
+  "optOferecimento": "Opdracht",
+  "optAbertura": "Credo en openingsgebeden",
+  "optOMeuJesus": "O mijn Jezus (na het Eer aan de Vader)",
+  "optAgradecimento": "Dankgebed",
+  "optSalveRainha": "Zegegroet, Koningin",
+  "optAppliesNext": "Geldt vanaf de volgende rozenkrans",
+  "rosaryToday": "Rozenkrans van vandaag",
+  "rosaryPray": "De rozenkrans bidden",
+  "rosaryContinue": "Rozenkrans voortzetten",
+  "rosaryRestart": "Opnieuw beginnen",
+  "rosaryOtherTitle": "Een andere rozenkrans beginnen?",
+  "rosaryOtherBody": "Je bent midden in een rozenkrans. Als je een andere begint, gaat de plek waar je gebleven was verloren.",
+  "rosaryOtherConfirm": "Andere beginnen",
+  "rosaryRestartTitle": "Opnieuw vanaf het begin?",
+  "rosaryRestartBody": "De rozenkrans gaat terug naar het kruisteken.",
+  "cancel": "Annuleren",
+  "rosaryOthers": "Andere rozenkransen",
+  "rosaryFull": "Volledige rozenkrans",
+  "rosaryMercy": "Rozenkrans van de Goddelijke Barmhartigheid",
+  "tapForNext": "Tik voor het volgende gebed",
+  "back": "Terug",
+  "backOnePrayer": "Een gebed terug",
+  "close": "Sluiten",
+  "rosaryDone": "Rozenkrans voltooid",
+  "rosaryDoneText": "Moge Onze Lieve Vrouw voor u bidden.",
+  "backHome": "Terug naar het begin",
+  "prayAgain": "Opnieuw bidden",
+  "introLabel": "Openingsgebeden",
+  "mysteryOrdinal": "{n}e {set, select, gozosos{Vreugdevol} luminosos{Licht} dolorosos{Droevig} other{Glorievol}} geheim",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "{n}e Wees gegroet",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "{n}e tientje",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "{n}e kraal",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Kerkmodus",
+  "audioPlay": "Met stem bidden",
+  "audioPause": "Pauzeren",
+  "voiceSection": "Stem",
+  "audioEnabled": "Met stem bidden",
+  "voiceMale": "Mannenstem (Leo)",
+  "voiceFemale": "Vrouwenstem (Elena)",
+  "voicePreview": "Beluisteren",
+  "speedTitle": "Biddtempo",
+  "speedHint": "Naar links langzamer, naar rechts sneller.",
+  "sleepMusicTitle": "Muziek om te slapen",
+  "sleepMusicHint": "Speelt zachtjes onder de stem, alleen in de slaapmodus.",
+  "sleepTrack1": "Gymnopédie nr. 1 — Satie",
+  "sleepTrack2": "Prelude in C-groot — Bach",
+  "sleepTrack3": "Nocturne in e-klein (postuum) — Chopin",
+  "voicesGenerated": "De stemmen worden door een computer gemaakt.",
+  "creditsVoices": "Stemmen van de rozenkrans: Leo Antonio en Elena Vinter, gemaakt met ElevenLabs.",
+  "modeMenu": "Standen van de rozenkrans",
+  "modeNormal": "Gewone stand",
+  "modeCar": "Autostand",
+  "modeSleep": "Slaapstand",
+  "rankSolemnity": "Hoogfeest",
+  "rankFeast": "Feest",
+  "rankMemorial": "Gedachtenis",
+  "rankOptional": "Vrije gedachtenis",
+  "seasonAdvent": "Advent",
+  "seasonChristmas": "Kersttijd",
+  "seasonOrdinary": "Tijd door het jaar",
+  "seasonLent": "Veertigdagentijd",
+  "seasonTriduum": "Paastriduüm",
+  "seasonEaster": "Paastijd",
+  "seasonWeek": "Week {n}",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "Jaar {c}",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "Jaar {n, select, 1{I} other{II}}",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "1e lezing",
+  "readingPsalm": "Psalm",
+  "readingSecond": "2e lezing",
+  "readingGospel": "Evangelie",
+  "readingShort": "korte vorm: {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Vrije gedachtenis: {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Liturgische kleur: {color, select, green{groen} red{rood} purple{paars} rose{roze} other{wit}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Het evangelie van vandaag lezen",
+  "linkFailed": "De website kon niet worden geopend.",
+  "nextDays": "Komende dagen",
+  "liturgyToday": "Liturgie van vandaag",
+  "creditsCalendar": "Kalender berekend met romcal (MIT-licentie).",
+  "creditsReadings": "Verwijzingen naar de lezingen gecontroleerd met malbq/lectionary en LiturgicalCalendarAPI.",
+  "searchPrayers": "Gebed zoeken",
+  "noPrayerFound": "Geen gebed gevonden.",
+  "favorites": "Favorieten",
+  "prayerNotFound": "Gebed niet gevonden.",
+  "addFavorite": "{title} als favoriet markeren",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "{title} uit de favorieten halen",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Noveens",
+  "novenaStart": "De noveen beginnen",
+  "novenaDayOf": "Dag {n} van 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Ik heb dag {n} gebeden",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Vandaag gebeden",
+  "novenaDone": "Noveen voltooid. God zij geloofd!",
+  "novenaStartsOn": "Begint op {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "Bezig · dag {n} van 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "Bezig · vandaag is dag {n} van 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · dag {n} van 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Bidden",
+  "novenaSwitchTitle": "Van noveen wisselen?",
+  "novenaSwitchBody": "Je bidt nu de {title}. Als je wisselt, stopt die op de dag waar je bent.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Wisselen",
+  "novenaOpening": "Om te beginnen",
+  "novenaClosingPrayer": "Slotgebed",
+  "novenaStop": "Deze noveen stoppen",
+  "novenaStopTitle": "De noveen stoppen?",
+  "novenaStopBody": "De voortgang van de al gebeden dagen wordt gewist.",
+  "novenaStopConfirm": "Stoppen",
+  "novenaNotFound": "Noveen niet gevonden.",
+  "saintOfDay": "Heilige van de dag",
+  "readMore": "Meer lezen",
+  "readLess": "Minder lezen",
+  "reminders": "Herinneringen",
+  "reminderRosary": "Elke dag aan de rozenkrans herinneren",
+  "reminderTime": "Tijd: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Angelus om twaalf uur",
+  "reminderAngelusHint": "In de Paastijd het Regina Caeli.",
+  "reminderNovena": "Herinneren aan de lopende noveen",
+  "reminderNovenaHint": "Elke dag, tot de noveen voorbij is.",
+  "reminderNovenaStart": "Waarschuwen als een noveen begint",
+  "reminderNovenaStartHint": "Om 9 uur op de eerste dag van elke noveen.",
+  "remindersOffInPhone": "De meldingen van Rosário Vivo staan uit op je telefoon, dus de herinneringen komen niet aan.",
+  "remindersAllow": "Meldingen toestaan",
+  "remindersDenied": "Om herinneringen te ontvangen, sta meldingen van Rosário Vivo toe in de instellingen van je telefoon.",
+  "reminderRosaryTitle": "Tijd voor de rozenkrans",
+  "reminderRosaryBody": "Zullen we de rozenkrans van vandaag bidden?",
+  "reminderAngelusTitle": "Angelus",
+  "reminderReginaTitle": "Regina Caeli",
+  "reminderAngelusBody": "Twaalf uur: een moment met Onze Lieve Vrouw.",
+  "reminderNovenaBody": "Tijd om de dag van je noveen te bidden.",
+  "reminderNovenaStartTitle": "Vandaag begint een noveen",
+  "notNow": "Nu niet",
+  "tipTitle": "Een gift doen",
+  "tipIntro": "Rosário Vivo is gratis, zonder advertenties en zonder registratie, voor iedereen. Als de app je helpt bij het bidden, kun je helpen met een gift, zo vaak je wilt.",
+  "storeUnavailable": "Er kon nu geen verbinding met de winkel worden gemaakt. Controleer je internet en probeer opnieuw.",
+  "offeringPending": "Betaling wordt gecontroleerd. Dank u wel!",
+  "offeringInviteTitle": "Heeft Rosário Vivo je vandaag geholpen?",
+  "offeringInviteBody": "De app is gratis en zonder advertenties. Een gift helpt om dat zo te houden.",
+  "offeringInviteOpen": "Een gift doen",
+  "offeringLink": "💛 Een gift doen",
+  "offeringInviteChristmas": "Zalig en gezegend Kerstfeest! Heeft Rosário Vivo je dit jaar vergezeld?",
+  "offeringInviteEaster": "Zalig Pasen! Heeft Rosário Vivo je geholpen in de Goede Week?",
+  "offeringInviteAparecida": "Onze Lieve Vrouw ter Nood, bid voor ons! Wil je Rosário Vivo helpen?",
+  "offeringInviteNewYear": "Gelukkig Nieuwjaar met Maria! Wil je Rosário Vivo helpen?",
+  "offeringInviteNovena": "Noveen voltooid! Heeft Rosário Vivo je in deze negen dagen geholpen?",
+  "offeringInviteRosaryDay": "Vandaag is het feest van Onze Lieve Vrouw van de Rozenkrans! Wil je Rosário Vivo helpen?",
+  "offeringInviteRosaryMonth": "Oktober, rozenkransmaand! Helpt Rosário Vivo je bij het bidden?",
+  "offeringInviteFatima": "Onze Lieve Vrouw van Fatima vroeg om elke dag de rozenkrans. Wil je Rosário Vivo helpen?",
+  "offeringInviteMothersDay": "Fijne Moederdag, met de Moeder van God! Wil je Rosário Vivo helpen?",
+  "offeringInviteMaryMonth": "Mei, Mariamaand! Helpt Rosário Vivo je bij het bidden?",
+  "offeringInviteImmaculate": "Onbevlekt Ontvangen Maria, bid voor ons! Wil je Rosário Vivo helpen?",
+  "offeringInvitePentecost": "Kom, Heilige Geest! Wil je Rosário Vivo helpen?",
+  "offeringInviteAnniversary": "Het is een jaar geleden dat we samen bidden! Wil je Rosário Vivo helpen?",
+  "offeringInviteFullRosary": "Volledige rozenkrans! Wat een zegen. Heeft Rosário Vivo je vandaag geholpen?",
+  "milestoneDays7": "Wat een zegen: 7 dagen de rozenkrans gebeden! 🙏",
+  "milestoneDays30": "Wat een zegen: 30 dagen de rozenkrans gebeden! 🙏",
+  "milestoneRosaries100": "Wat een zegen: 100 rozenkransen gebeden! 🙏",
+  "shareApp": "Rosário Vivo delen",
+  "shareText": "Ik bid de rozenkrans met Rosário Vivo: rozenkrans met stem, liturgie van de dag en noveens, gratis en zonder advertenties. Download: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "De app beoordelen",
+  "tipThanks": "God vergelde u uw gift!",
+  "reportError": "Een fout melden",
+  "monthCalendarOpen": "De hele maand bekijken",
+  "monthPrevious": "Vorige maand",
+  "monthNext": "Volgende maand",
+  "lifePlanTitle": "Levensplan",
+  "lifePlanRosaryDays": "{n, plural, =1{Deze maand: 1 dag met rozenkrans} other{Deze maand: {n} dagen met rozenkrans}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, =1{1 dag noveen} other{{n} dagen noveen}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Als je bidt, verschijnen de dagen hier.",
+  "lifePlanMarkRosary": "rozenkrans",
+  "lifePlanMarkNovena": "noveen",
+  "tryAgain": "Opnieuw proberen",
+  "contentError": "Deze inhoud kon niet worden geopend. Probeer opnieuw; als het blijft mislukken, sluit de app en open hem weer.",
+  "termsOfUse": "Gebruiksvoorwaarden",
+  "privacyPolicy": "Privacybeleid",
+  "reportErrorFallback": "Schrijf naar contato@tonetisistemas.com.br",
+  "publicDomain": "Publiek domein",
+  "sacredArtZoom": "Het schilderij vergroten",
+  "audioChannelName": "Rozenkrans in audio",
+  "remindersChannelName": "Gebedsherinneringen",
+  "sleepMusicLicense": "Muziek om te slapen",
+  "reportSubject": "Rosário Vivo – fout"
+}
