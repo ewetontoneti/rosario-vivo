@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Prières essentielles"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Notre-Dame"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Au fil de la journée"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Esprit Saint et Eucharistie"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Saints et anges"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litanies et louanges"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Repentir et confiance"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Pour les autres"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Signe de la croix",
+   "categoria": "essenciais",
+   "texto": "Au nom du Père, et du Fils, et du Saint-Esprit. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Notre Père",
+   "categoria": "essenciais",
+   "texto": "Notre Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd’hui notre pain de ce jour. Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Je vous salue, Marie",
+   "categoria": "essenciais",
+   "texto": "Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Gloire au Père",
+   "categoria": "essenciais",
+   "texto": "Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et pour les siècles des siècles. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Je crois en Dieu (Symbole des Apôtres)",
+   "categoria": "essenciais",
+   "texto": "Je crois en Dieu, le Père tout-puissant, créateur du ciel et de la terre. Et en Jésus Christ, son Fils unique, notre Seigneur, qui a été conçu du Saint-Esprit, est né de la Vierge Marie, a souffert sous Ponce Pilate, a été crucifié, est mort et a été enseveli, est descendu aux enfers, le troisième jour est ressuscité des morts, est monté aux cieux, est assis à la droite de Dieu le Père tout-puissant, d’où il viendra juger les vivants et les morts. Je crois en l’Esprit Saint, à la sainte Église catholique, à la communion des saints, à la rémission des péchés, à la résurrection de la chair, à la vie éternelle. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ô mon Jésus (prière de Fatima)",
+   "categoria": "essenciais",
+   "texto": "Ô mon Jésus, pardonne-nous nos péchés, préserve-nous du feu de l’enfer et conduis toutes les âmes au ciel, surtout celles qui ont le plus besoin de ta miséricorde."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Acte de foi",
+   "categoria": "essenciais",
+   "texto": "Mon Dieu, je crois fermement tout ce que tu as révélé et que la sainte Église catholique nous propose de croire, parce que tu es la Vérité même et que tu ne peux ni te tromper ni nous tromper. Je crois en un seul Dieu en trois personnes, le Père, le Fils et le Saint-Esprit, et que le Fils de Dieu s’est fait homme, est mort sur la croix pour nous sauver et est ressuscité le troisième jour. Dans cette foi, je veux vivre et mourir. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Acte d’espérance",
+   "categoria": "essenciais",
+   "texto": "Mon Dieu, j’espère avec une ferme confiance que, par les mérites de Jésus Christ, tu me donneras la vie éternelle et les grâces nécessaires pour y parvenir, parce que tu l’as promis et que tu es fidèle à tes promesses. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Acte de charité",
+   "categoria": "essenciais",
+   "texto": "Mon Dieu, je t’aime de tout mon cœur et par-dessus toute chose, parce que tu es infiniment bon et digne d’être aimé ; et j’aime mon prochain comme moi-même pour l’amour de toi. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salut, ô Reine (Salve Regina)",
+   "categoria": "nossa_senhora",
+   "texto": "Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève, de cette terre d’exil nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre avocate, tournez vers nous vos regards compatissants. Et, après cet exil, obtenez-nous de contempler Jésus, le fruit béni de votre sein, ô clémente, ô miséricordieuse, ô douce Vierge Marie.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ. Amen."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Sous l’abri de votre miséricorde",
+   "categoria": "nossa_senhora",
+   "texto": "Sous l’abri de votre miséricorde, nous nous réfugions, sainte Mère de Dieu ; ne rejetez pas les prières que nous vous adressons dans nos besoins, mais de tous les dangers délivrez-nous toujours, Vierge glorieuse et bénie. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Souvenez-vous (Memorare)",
+   "categoria": "nossa_senhora",
+   "texto": "Souvenez-vous, ô très pieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection, imploré votre assistance, réclamé votre secours, ait été abandonné. Animé d’une pareille confiance, ô Vierge des vierges, ô ma Mère, je cours vers vous et, gémissant sous le poids de mes péchés, je me prosterne à vos pieds. Ô Mère du Verbe incarné, ne méprisez pas mes prières, mais écoutez-les favorablement et daignez les exaucer. Amen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Consécration à Notre-Dame",
+   "categoria": "nossa_senhora",
+   "texto": "Ô ma Souveraine, ô ma Mère, je m’offre tout entier à vous et, en témoignage de ma dévotion envers vous, je vous consacre en ce jour mes yeux, mes oreilles, ma bouche, mon cœur et tout mon être. Puisque je suis ainsi à vous, ô incomparable Mère, gardez-moi et défendez-moi comme votre bien et votre propriété. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (cantique de Marie, Lc 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Mon âme exalte le Seigneur, exulte mon esprit en Dieu, mon Sauveur !\nIl s’est penché sur son humble servante ; désormais tous les âges me diront bienheureuse.\nLe Puissant fit pour moi des merveilles ; Saint est son nom !\nSon amour s’étend d’âge en âge sur ceux qui le craignent.\nDéployant la force de son bras, il disperse les superbes.\nIl renverse les puissants de leurs trônes, il élève les humbles.\nIl comble de biens les affamés, renvoie les riches les mains vides.\nIl relève Israël son serviteur, il se souvient de son amour,\nde la promesse faite à nos pères, en faveur d’Abraham et de sa race, à jamais.\nGloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et pour les siècles des siècles. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "Ô Marie, conçue sans péché",
+   "categoria": "nossa_senhora",
+   "texto": "Ô Marie, conçue sans péché, priez pour nous qui avons recours à vous."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Offrande du chapelet",
+   "categoria": "nossa_senhora",
+   "texto": "Jésus divin, nous t’offrons ce chapelet que nous allons prier en méditant les mystères de notre rédemption. Accorde-nous, par l’intercession de la Vierge Marie, Mère de Dieu et notre Mère, les vertus qui nous sont nécessaires pour bien le prier, et la grâce de gagner les indulgences attachées à cette sainte dévotion."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Action de grâce",
+   "categoria": "nossa_senhora",
+   "texto": "Nous te rendons infiniment grâce, Reine souveraine, pour les bienfaits que nous recevons chaque jour de tes mains généreuses. Daigne, maintenant et pour toujours, nous prendre sous ta puissante protection et, pour mieux nous attacher à toi, nous te saluons d’un Salut, ô Reine."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "À Notre-Dame d’Aparecida",
+   "categoria": "nossa_senhora",
+   "texto": "Notre-Dame de la Conception d’Aparecida, Mère de Dieu et notre Mère, patronne du Brésil, regardez avec tendresse vos enfants. Présentez à Jésus nos besoins, nos joies et nos peines. Protégez nos familles, consolez ceux qui souffrent et apprenez-nous à faire tout ce que votre Fils nous dira. Amen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Offrande de la journée",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Ô Jésus, par le Cœur Immaculé de Marie, je t’offre en ce jour mes prières, mes actions, mes joies et mes souffrances, en réparation de nos péchés et pour toutes les intentions de ton divin Cœur, en union avec le sacrifice eucharistique offert dans le monde entier. Je te les offre en particulier pour les intentions du Saint-Père. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Au réveil",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mon Dieu, je te remercie pour ce nouveau jour et pour le repos de la nuit. Que tout ce que je ferai aujourd’hui soit pour ta gloire. Garde-moi du péché, donne-moi de la patience envers tous et apprends-moi à reconnaître ta présence à chaque instant. Notre-Dame, ma Mère, accompagne-moi. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Avant les tâches de la journée",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Seigneur, bénis le travail et les tâches que je vais commencer. Donne-moi courage, attention et bonne humeur, pour que je fasse tout avec amour et honnêteté, et que mon effort serve le bien de ma famille et de mes frères. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "En quittant la maison",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Seigneur, garde mon départ et mon retour. Accompagne-moi sur le chemin, délivre-moi de tout danger et fais que je porte ta paix à ceux que je rencontrerai. Saint Ange gardien, protège-moi. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Avant le repas",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Bénis-nous, Seigneur, bénis ce repas et ceux qui l’ont préparé, et donne du pain à ceux qui n’en ont pas. Par le Christ, notre Seigneur. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Après le repas",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Nous te rendons grâce, Dieu tout-puissant, pour tous tes bienfaits, toi qui vis et règnes pour les siècles des siècles. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Angélus",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. L’ange du Seigneur apporta l’annonce à Marie.\nR. Et elle conçut du Saint-Esprit.\nJe vous salue, Marie…\nV. Voici la servante du Seigneur.\nR. Que tout m’advienne selon ta parole.\nJe vous salue, Marie…\nV. Et le Verbe s’est fait chair.\nR. Et il a habité parmi nous.\nJe vous salue, Marie…\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ.\nPrions. Que ta grâce, Seigneur notre Dieu, se répande en nos cœurs : par le message de l’ange, tu nous as fait connaître l’incarnation de ton Fils bien-aimé ; conduis-nous, par sa passion et par sa croix, jusqu’à la gloire de la résurrection. Par le Christ, notre Seigneur. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Reine du ciel (Regina Caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Reine du ciel, réjouis-toi, alléluia !\nR. Car celui que tu as mérité de porter, alléluia !\nV. Est ressuscité comme il l’avait dit, alléluia !\nR. Prie Dieu pour nous, alléluia !\nV. Réjouis-toi, Vierge Marie, alléluia !\nR. Car le Seigneur est vraiment ressuscité, alléluia !\nPrions. Dieu qui as bien voulu réjouir le monde par la résurrection de ton Fils, notre Seigneur Jésus Christ, accorde-nous, par l’intercession de sa Mère, la Vierge Marie, de parvenir aux joies de la vie éternelle. Par le Christ, notre Seigneur. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Prière du soir",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mon Dieu, au terme de cette journée, je te remercie pour tous les bienfaits que j’ai reçus de ta bonté.\nJe te demande pardon pour le mal que j’ai fait et pour le bien que j’ai omis. J’en ai du regret de tout mon cœur et je me propose, avec ta grâce, d’être meilleur demain.\nGarde-moi cette nuit, moi et tous ceux que j’aime. Donne le repos à ceux qui sont fatigués, le soulagement aux malades et le repos éternel à ceux qui sont morts.\nEntre tes mains, Seigneur, je remets mon esprit. Que Notre-Dame et mon saint Ange gardien veillent sur moi. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Viens, Esprit Saint",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Viens, Esprit Saint, remplis le cœur de tes fidèles et allume en eux le feu de ton amour.\nV. Envoie ton Esprit, et tout sera créé.\nR. Et tu renouvelleras la face de la terre.\nPrions. Ô Dieu, toi qui as instruit le cœur de tes fidèles par la lumière du Saint-Esprit, donne-nous, dans ce même Esprit, de goûter ce qui est droit et de jouir toujours de sa consolation. Par le Christ, notre Seigneur. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Demander les dons de l’Esprit Saint",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Esprit Saint, toi qui procèdes du Père et du Fils, viens habiter en moi. Donne-moi la sagesse pour choisir le bien, l’intelligence pour comprendre la Parole de Dieu, le conseil dans les doutes, la force dans les épreuves, la science pour voir les choses comme Dieu les voit, la piété pour prier avec amour et la crainte de Dieu pour ne jamais m’éloigner de lui. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Âme du Christ",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l’ennemi défends-moi.\nÀ l’heure de ma mort, appelle-moi\net ordonne-moi de venir à toi,\npour qu’avec tes saints je te loue\npour les siècles des siècles. Amen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Communion spirituelle",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mon Jésus, je crois que tu es présent dans le très saint Sacrement de l’autel. Je t’aime par-dessus toute chose et je désire te recevoir dans mon âme. Puisque je ne puis maintenant te recevoir sacramentellement, viens au moins spirituellement dans mon cœur. Comme si tu étais déjà venu, je t’embrasse et je m’unis tout entier à toi. Ne permets pas que je sois jamais séparé de toi. Amen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Prière de l’Ange (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mon Dieu, je crois, j’adore, j’espère et je vous aime. Je vous demande pardon pour ceux qui ne croient pas, n’adorent pas, n’espèrent pas et ne vous aiment pas."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Louange au Saint-Sacrement",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Louange et adoration, à tout moment, au très saint et très divin Sacrement."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Avant la messe",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Seigneur Jésus, je vais participer à la sainte messe, mémorial de ta passion, de ta mort et de ta résurrection. Ouvre mon cœur pour écouter ta Parole, m’unir à ton sacrifice et te recevoir avec foi et amour. Éloigne de moi les distractions et fais que je sorte de ta maison plus semblable à toi. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Après la communion",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Seigneur Jésus, je t’adore présent en moi et je te remercie d’être venu dans mon cœur. Reste avec moi, fortifie ma foi et aide-moi à vivre aujourd’hui en ton disciple. Je te confie ma vie, ma famille et toutes mes intentions. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Devant le Saint-Sacrement",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Seigneur Jésus, réellement présent dans l’Eucharistie, je t’adore et je t’aime. Me voici devant toi, avec ce que je suis et ce que je porte dans mon cœur. Veille sur moi, console-moi et apprends-moi à demeurer avec toi. Béni sois-tu pour toujours. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Ange gardien",
+   "categoria": "santos_anjos",
+   "texto": "Ange de Dieu, qui es mon gardien et à qui la bonté divine m’a confié, éclaire-moi, garde-moi, dirige-moi et gouverne-moi. Amen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "À saint Michel Archange",
+   "categoria": "santos_anjos",
+   "texto": "Saint Michel Archange, défendez-nous dans le combat ; soyez notre secours contre la malice et les embûches du démon. Que Dieu lui commande, nous vous en supplions ; et vous, prince de la milice céleste, par la vertu divine, repoussez en enfer Satan et les autres esprits mauvais qui rôdent dans le monde pour la perte des âmes. Amen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "À saint Joseph",
+   "categoria": "santos_anjos",
+   "texto": "C’est à vous, bienheureux Joseph, que nous avons recours dans notre tribulation et, après avoir imploré le secours de votre très sainte Épouse, nous sollicitons aussi avec confiance votre patronage. Par le lien sacré de charité qui vous unissait à la Vierge Immaculée, Mère de Dieu, et par l’amour paternel dont vous avez entouré l’Enfant Jésus, jetez, nous vous en supplions, un regard bienveillant sur l’héritage que Jésus Christ a conquis par son sang, et secourez-nous dans nos besoins par votre crédit et votre force. Protégez, ô très prévoyant gardien de la divine Famille, la race choisie de Jésus Christ ; éloignez de nous, ô père très aimant, la peste de l’erreur et du vice ; assistez-nous du haut du ciel, ô notre très puissant soutien, dans le combat contre le pouvoir des ténèbres ; et, comme autrefois vous avez sauvé de la mort la vie menacée de l’Enfant Jésus, défendez aujourd’hui la sainte Église de Dieu contre les embûches de ses ennemis et contre toute adversité. Étendez sur chacun de nous votre constant patronage, afin que, soutenus par votre exemple et par votre secours, nous puissions vivre saintement, mourir pieusement et obtenir au ciel l’éternelle béatitude. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "À saint Antoine de Padoue",
+   "categoria": "santos_anjos",
+   "texto": "Glorieux saint Antoine, ami des pauvres et des affligés, toi qui as tant aimé la Parole de Dieu, intercède pour nous auprès de Jésus. Obtiens-nous la grâce dont nous avons besoin, si c’est pour le bien de notre âme, et aide-nous à retrouver ce que nous avons perdu, surtout la foi, la paix et la charité. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "À saint Jude",
+   "categoria": "santos_anjos",
+   "texto": "Saint Jude, apôtre de Jésus, ceux qui sont dans une grande détresse ont recours à toi. Veille sur moi en ce moment difficile et présente à Dieu ma demande. Que j’accepte avec confiance la volonté du Père et que je ne perde jamais l’espérance. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "À saint Benoît",
+   "categoria": "santos_anjos",
+   "texto": "Glorieux saint Benoît, père des moines et maître de prière, toi qui as enseigné à ne rien préférer à l’amour du Christ, protège-nous contre les pièges de l’ennemi. Délivre notre maison de tout mal et apprends-nous à unir la prière et le travail, dans la paix et l’humilité. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Au saint du jour",
+   "categoria": "santos_anjos",
+   "texto": "Dieu de bonté, toi qui nous donnes dans les saints des exemples de vie et des amis dans le ciel, je te remercie pour le saint que nous fêtons aujourd’hui. Par son intercession, accorde-moi d’imiter ses vertus et de suivre Jésus avec fidélité, jusqu’à ta maison, où tous les saints te louent pour toujours. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Litanies de la Sainte Vierge (de Lorette)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Seigneur, prends pitié de nous.\nÔ Christ, prends pitié de nous.\nSeigneur, prends pitié de nous.\nÔ Christ, écoute-nous.\nÔ Christ, exauce-nous.\nDieu, Père du ciel, prends pitié de nous.\nDieu, Fils, Rédempteur du monde, prends pitié de nous.\nDieu, Esprit Saint, prends pitié de nous.\nTrinité sainte, un seul Dieu, prends pitié de nous.\nSainte Marie, priez pour nous.\nSainte Mère de Dieu,\nSainte Vierge des vierges,\nMère du Christ,\nMère de l’Église,\nMère de miséricorde,\nMère de la divine grâce,\nMère de l’espérance,\nMère très pure,\nMère très chaste,\nMère toujours vierge,\nMère immaculée,\nMère aimable,\nMère admirable,\nMère du bon conseil,\nMère du Créateur,\nMère du Sauveur,\nVierge très prudente,\nVierge vénérable,\nVierge digne de louange,\nVierge puissante,\nVierge pleine de bonté,\nVierge fidèle,\nMiroir de justice,\nTrône de la sagesse,\nCause de notre joie,\nVase spirituel,\nVase d’honneur,\nVase insigne de dévotion,\nRose mystique,\nTour de David,\nTour d’ivoire,\nMaison d’or,\nArche d’alliance,\nPorte du ciel,\nÉtoile du matin,\nSanté des malades,\nRefuge des pécheurs,\nConsolation des migrants,\nConsolatrice des affligés,\nSecours des chrétiens,\nReine des anges,\nReine des patriarches,\nReine des prophètes,\nReine des apôtres,\nReine des martyrs,\nReine des confesseurs,\nReine des vierges,\nReine de tous les saints,\nReine conçue sans le péché originel,\nReine élevée au ciel,\nReine du très saint Rosaire,\nReine de la famille,\nReine de la paix,\nAgneau de Dieu, qui enlèves les péchés du monde, pardonne-nous, Seigneur.\nAgneau de Dieu, qui enlèves les péchés du monde, exauce-nous, Seigneur.\nAgneau de Dieu, qui enlèves les péchés du monde, prends pitié de nous.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ.\nPrions. Accorde à tes serviteurs, Dieu très bon, de posséder la santé de l’âme et du corps, et, par la glorieuse intercession de la bienheureuse Vierge Marie, d’être libérés des tristesses de ce monde et de goûter les joies de l’éternité. Par Jésus Christ, notre Seigneur. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (Toi, Dieu, nous te louons)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Toi, Dieu, nous te louons, Toi, Seigneur, nous t’acclamons !\nToi, Père éternel, toute la terre te vénère.\nÀ toi les anges, à toi les cieux et toutes les Puissances,\nà toi les Chérubins et les Séraphins\nredisent sans fin : Saint, Saint, Saint, le Seigneur, Dieu de l’univers !\nLe ciel et la terre sont remplis de ta gloire.\nToi, le chœur glorieux des Apôtres,\ntoi, la multitude admirable des prophètes,\ntoi, l’armée éclatante des martyrs,\nte louent d’une seule voix.\nPar toute la terre, la sainte Église proclame sa foi en toi :\nPère, infiniment grand,\nFils unique, digne d’être adoré,\nEsprit Saint, Défenseur et Consolateur.\nTu es le Roi de gloire, ô Christ,\ntu es le Fils éternel du Père.\nTu n’as pas craint de naître d’une Vierge pour libérer l’homme.\nAprès avoir vaincu la mort,\ntu as ouvert aux croyants le Royaume des cieux.\nTu sièges à la droite de Dieu dans la gloire du Père.\nNous croyons que tu viendras pour le jugement.\nAussi nous te supplions : viens au secours de tes serviteurs\nque tu as rachetés par ton sang précieux.\nAvec tes saints, accueille-nous dans la gloire éternelle."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Béni soit le Saint-Sacrement",
+   "categoria": "ladainhas_louvores",
+   "texto": "Béni et loué soit le très saint Sacrement de l’Eucharistie, fruit du sein très pur de la Vierge Marie. Amen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Louanges divines (Béni soit Dieu)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Béni soit Dieu.\nBéni soit son saint nom.\nBéni soit Jésus Christ, vrai Dieu et vrai homme.\nBéni soit le nom de Jésus.\nBéni soit son très sacré Cœur.\nBéni soit son très précieux Sang.\nBéni soit Jésus au très saint Sacrement de l’autel.\nBéni soit l’Esprit Saint Paraclet.\nBénie soit la grande Mère de Dieu, Marie très sainte.\nBénie soit sa sainte et immaculée Conception.\nBénie soit sa glorieuse Assomption.\nBéni soit le nom de Marie, Vierge et Mère.\nBéni soit saint Joseph, son très chaste époux.\nBéni soit Dieu dans ses anges et dans ses saints."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Acte de contrition",
+   "categoria": "arrependimento_confianca",
+   "texto": "Mon Dieu, j’ai un très grand regret de t’avoir offensé, parce que tu es infiniment bon et que le péché te déplaît. Je prends la ferme résolution, avec le secours de ta sainte grâce, de ne plus t’offenser et de faire pénitence. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Prière de saint François",
+   "categoria": "arrependimento_confianca",
+   "texto": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l’amour.\nLà où est l’offense, que je mette le pardon.\nLà où est la discorde, que je mette l’union.\nLà où est l’erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l’espérance.\nLà où sont les ténèbres, que je mette ta lumière.\nLà où est la tristesse, que je mette la joie.\nÔ Maître, que je ne cherche pas tant\nà être consolé qu’à consoler,\nà être compris qu’à comprendre,\nà être aimé qu’à aimer.\nCar c’est en donnant que l’on reçoit,\nc’est en s’oubliant que l’on trouve,\nc’est en pardonnant que l’on est pardonné,\nc’est en mourant que l’on ressuscite à l’éternelle vie."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Jésus, doux et humble",
+   "categoria": "arrependimento_confianca",
+   "texto": "Jésus, doux et humble de cœur, rends notre cœur semblable au tien."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Avant la confession",
+   "categoria": "arrependimento_confianca",
+   "texto": "Seigneur, toi qui ne veux pas la mort du pécheur mais qu’il se convertisse et qu’il vive, éclaire ma conscience pour que je reconnaisse mes péchés. Donne-moi un vrai repentir, le courage de les confesser avec sincérité et la ferme résolution de ne plus pécher. J’ai confiance en ta miséricorde, plus grande que toutes mes fautes. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Prière de confiance",
+   "categoria": "arrependimento_confianca",
+   "texto": "Seigneur, je m’abandonne entre tes mains. Tu connais mes inquiétudes mieux que moi. Quand je ne comprendrai pas tes chemins, donne-moi la grâce de faire confiance ; quand la peur me serrera, rappelle-moi que tu es Père et que tu ne m’abandonnes jamais. Que ta volonté soit faite, aujourd’hui et toujours. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "Dans l’épreuve",
+   "categoria": "arrependimento_confianca",
+   "texto": "Seigneur, je suis dans l’angoisse et mon cœur est lourd. Viens à mon secours, hâte-toi de m’aider. Apaise mon âme, donne-moi la force de traverser cette heure et ne permets pas que je perde la foi. Notre-Dame des Douleurs, reste près de moi. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Repos éternel",
+   "categoria": "pelos_outros",
+   "texto": "V. Donne-leur, Seigneur, le repos éternel.\nR. Et que brille sur eux la lumière sans déclin.\nV. Qu’ils reposent en paix.\nR. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Pour les défunts",
+   "categoria": "pelos_outros",
+   "texto": "Seigneur, Dieu des vivants, nous te recommandons nos défunts, en particulier ceux qui nous ont été les plus chers. Pardonne-leur les fautes commises par faiblesse humaine et accueille-les dans ta lumière. Console ceux qui pleurent leur départ et garde en nous l’espérance de la résurrection, quand nous serons tous réunis auprès de toi. Par le Christ, notre Seigneur. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Pour la famille",
+   "categoria": "pelos_outros",
+   "texto": "Seigneur, bénis notre famille. Fais de notre maison un lieu de paix, de pardon et de prière. Protège ceux qui sont proches et ceux qui sont loin, guéris les blessures entre nous et donne-nous de la patience les uns envers les autres. Sainte Famille de Nazareth, Jésus, Marie et Joseph, soyez notre modèle et notre soutien. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Pour les enfants et petits-enfants",
+   "categoria": "pelos_outros",
+   "texto": "Père du ciel, je te confie mes enfants et mes petits-enfants. Garde-les de tout mal, conduis-les sur le chemin du bien et conserve en eux la foi. Là où je ne pourrai pas être, sois présent. Notre-Dame, couvre-les de ton manteau. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Pour les malades",
+   "categoria": "pelos_outros",
+   "texto": "Seigneur Jésus, toi qui as parcouru le monde en faisant le bien et en guérissant les malades, regarde avec bonté les malades, en particulier ceux que je te présente maintenant. Donne-leur le soulagement dans la douleur, la patience dans la souffrance et, si c’est ta volonté, la santé du corps. Fortifie ceux qui prennent soin d’eux. Notre-Dame, santé des malades, priez pour eux. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Pour les personnes âgées et celles qui vivent seules",
+   "categoria": "pelos_outros",
+   "texto": "Seigneur, toi qui n’abandonnes jamais tes enfants, souviens-toi des personnes âgées, de celles qui vivent seules et de celles qui se sentent oubliées. Sois leur compagnie, donne-leur courage et paix, et éveille en nous l’attention et la reconnaissance envers ceux qui nous ont tant donné. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Pour le Pape et pour l’Église",
+   "categoria": "pelos_outros",
+   "texto": "Seigneur, protège ton Église. Éclaire et fortifie le Pape, les évêques, les prêtres et les diacres, pour qu’ils soient des pasteurs selon ton cœur. Appelle de nombreux jeunes au sacerdoce et à la vie consacrée, et fais de nous tous des disciples fidèles et des missionnaires de ton amour. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Pour la paix",
+   "categoria": "pelos_outros",
+   "texto": "Seigneur, Dieu de la paix, regarde le monde blessé par la violence et la division. Convertis les cœurs, inspire à ceux qui gouvernent la recherche de la justice et console les victimes des guerres et des conflits. Fais de moi, dans ma maison et dans ma rue, un artisan de paix. Amen."
+  }
+ ]
+}

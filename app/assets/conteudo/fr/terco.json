@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Signe de la croix",
+   "texto": "Au nom du Père, et du Fils, et du Saint-Esprit. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Offrande",
+   "texto": "Jésus divin, nous t’offrons ce chapelet que nous allons prier en méditant les mystères de notre rédemption. Accorde-nous, par l’intercession de la Vierge Marie, Mère de Dieu et notre Mère, les vertus qui nous sont nécessaires pour bien le prier, et la grâce de gagner les indulgences attachées à cette sainte dévotion."
+  },
+  {
+   "id": "creio",
+   "titulo": "Je crois en Dieu",
+   "texto": "Je crois en Dieu, le Père tout-puissant, créateur du ciel et de la terre. Et en Jésus Christ, son Fils unique, notre Seigneur, qui a été conçu du Saint-Esprit, est né de la Vierge Marie, a souffert sous Ponce Pilate, a été crucifié, est mort et a été enseveli, est descendu aux enfers, le troisième jour est ressuscité des morts, est monté aux cieux, est assis à la droite de Dieu le Père tout-puissant, d’où il viendra juger les vivants et les morts. Je crois en l’Esprit Saint, à la sainte Église catholique, à la communion des saints, à la rémission des péchés, à la résurrection de la chair, à la vie éternelle. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Notre Père",
+   "texto": "Notre Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd’hui notre pain de ce jour. Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Je vous salue, Marie",
+   "texto": "Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Gloire au Père",
+   "texto": "Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et pour les siècles des siècles. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ô mon Jésus",
+   "texto": "Ô mon Jésus, pardonne-nous nos péchés, préserve-nous du feu de l’enfer et conduis toutes les âmes au ciel, surtout celles qui ont le plus besoin de ta miséricorde."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Action de grâce",
+   "texto": "Nous te rendons infiniment grâce, Reine souveraine, pour les bienfaits que nous recevons chaque jour de tes mains généreuses. Daigne, maintenant et pour toujours, nous prendre sous ta puissante protection et, pour mieux nous attacher à toi, nous te saluons d’un Salut, ô Reine."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salut, ô Reine",
+   "texto": "Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève, de cette terre d’exil nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre avocate, tournez vers nous vos regards compatissants. Et, après cet exil, obtenez-nous de contempler Jésus, le fruit béni de votre sein, ô clémente, ô miséricordieuse, ô douce Vierge Marie.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ. Amen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Père éternel",
+   "texto": "Père éternel, je t’offre le Corps et le Sang, l’Âme et la Divinité de ton Fils bien-aimé, notre Seigneur Jésus Christ, en réparation de nos péchés et de ceux du monde entier."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Par sa douloureuse Passion",
+   "texto": "Par sa douloureuse Passion, sois miséricordieux pour nous et pour le monde entier."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Dieu saint",
+   "texto": "Dieu saint, Dieu fort, Dieu immortel, prends pitié de nous et du monde entier."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "L’annonce de l’ange Gabriel à Marie",
+    "referencia": "Lc 1,26-38"
+   },
+   {
+    "titulo": "La visite de Marie à sa cousine Élisabeth",
+    "referencia": "Lc 1,39-56"
+   },
+   {
+    "titulo": "La naissance de Jésus à Bethléem",
+    "referencia": "Lc 2,1-20"
+   },
+   {
+    "titulo": "La présentation de l’Enfant Jésus au Temple",
+    "referencia": "Lc 2,22-38"
+   },
+   {
+    "titulo": "Jésus perdu et retrouvé au Temple",
+    "referencia": "Lc 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Le baptême de Jésus dans le Jourdain",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Jésus se révèle aux noces de Cana",
+    "referencia": "Jn 2,1-12"
+   },
+   {
+    "titulo": "L’annonce du Royaume de Dieu et l’appel à la conversion",
+    "referencia": "Mc 1,14-15"
+   },
+   {
+    "titulo": "La transfiguration de Jésus",
+    "referencia": "Lc 9,28-36"
+   },
+   {
+    "titulo": "L’institution de l’Eucharistie",
+    "referencia": "Lc 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "L’agonie de Jésus au jardin des Oliviers",
+    "referencia": "Lc 22,39-46"
+   },
+   {
+    "titulo": "La flagellation de Jésus",
+    "referencia": "Jn 19,1"
+   },
+   {
+    "titulo": "Le couronnement d’épines",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Jésus portant sa croix sur le chemin du Calvaire",
+    "referencia": "Jn 19,16-17"
+   },
+   {
+    "titulo": "La crucifixion et la mort de Jésus",
+    "referencia": "Lc 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "La résurrection de Jésus",
+    "referencia": "Mc 16,1-8"
+   },
+   {
+    "titulo": "L’ascension de Jésus au ciel",
+    "referencia": "Ac 1,6-11"
+   },
+   {
+    "titulo": "La venue de l’Esprit Saint sur Marie et les Apôtres",
+    "referencia": "Ac 2,1-4"
+   },
+   {
+    "titulo": "L’assomption de Marie au ciel",
+    "referencia": "Ap 12,1"
+   },
+   {
+    "titulo": "Le couronnement de Marie, Reine du ciel et de la terre",
+    "referencia": "Ap 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Mystères joyeux",
+  "luminosos": "Mystères lumineux",
+  "dolorosos": "Mystères douloureux",
+  "gloriosos": "Mystères glorieux"
+ }
+}
