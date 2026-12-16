@@ -92,6 +92,19 @@ void main() {
     expect(aparecida, findsOneWidget);
   });
 
+  testWidgets('novena_do_calendario_em_curso_mostra_andamento', (t) async {
+    // Santo Antônio (13/06) começa em 04/06; em 06/06 é o dia 3.
+    await pumpApp(t, clock: FixedClock(DateTime(2027, 6, 6, 9)));
+    await go(t, '/oracoes/novenas');
+    final f = find.text('Em andamento · hoje é o dia 3 de 9');
+    await t.scrollUntilVisible(f, 300, scrollable: listScroll());
+    expect(f, findsOneWidget);
+    expect(find.text('Começa em 04/06'), findsNothing);
+    // Aparece no topo da lista, antes das que ainda vão começar.
+    final tiles = t.widgetList<ListTile>(find.byType(ListTile)).toList();
+    expect((tiles.first.title as Text).data, antonio);
+  });
+
   testWidgets('switch_novena', (t) async {
     await pumpApp(
       t,

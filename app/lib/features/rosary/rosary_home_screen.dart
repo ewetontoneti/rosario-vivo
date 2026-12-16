@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/content_error.dart';
 import '../../l10n/app_localizations.dart';
 import 'rosary_content.dart';
 import 'rosary_script.dart';
@@ -15,7 +16,8 @@ class RosaryHomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
-    final content = ref.watch(rosaryContentProvider).value;
+    final contentAsync = ref.watch(rosaryContentProvider);
+    final content = contentAsync.value;
     final today = ref.watch(mysteryOfDayProvider);
     final session = ref.watch(rosarySessionProvider);
     final text = Theme.of(context).textTheme;
@@ -25,7 +27,11 @@ class RosaryHomeScreen extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(title: Text(l.tabRosary)),
       body: content == null
-          ? const Center(child: CircularProgressIndicator())
+          ? contentAsync.hasError
+                ? ContentError(
+                    onRetry: () => ref.invalidate(rosaryContentProvider),
+                  )
+                : const Center(child: CircularProgressIndicator())
           : ListView(
               padding: const EdgeInsets.all(16),
               children: [

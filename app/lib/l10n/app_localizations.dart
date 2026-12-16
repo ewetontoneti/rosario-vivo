@@ -772,6 +772,12 @@ abstract class AppLocalizations {
   /// **'Em andamento · dia {n} de 9'**
   String novenaInProgress(int n);
 
+  /// No description provided for @novenaRunningNow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Em andamento · hoje é o dia {n} de 9'**
+  String novenaRunningNow(int n);
+
   /// No description provided for @novenaCard.
   ///
   /// In pt, this message translates to:
@@ -916,6 +922,18 @@ abstract class AppLocalizations {
   /// **'Às 9h do primeiro dia de cada novena.'**
   String get reminderNovenaStartHint;
 
+  /// No description provided for @remindersOffInPhone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Os avisos do Rosário Vivo estão desligados no celular, então os lembretes não vão chegar.'**
+  String get remindersOffInPhone;
+
+  /// No description provided for @remindersAllow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Permitir avisos'**
+  String get remindersAllow;
+
   /// No description provided for @remindersDenied.
   ///
   /// In pt, this message translates to:
@@ -979,7 +997,7 @@ abstract class AppLocalizations {
   /// No description provided for @tipIntro.
   ///
   /// In pt, this message translates to:
-  /// **'O Rosário Vivo é grátis, sem anúncio e sem cadastro, para todos. Se ele te ajuda a rezar, você pode ajudar com uma oferta, do valor que quiser, quantas vezes quiser.'**
+  /// **'O Rosário Vivo é grátis, sem anúncio e sem cadastro, para todos. Se ele te ajuda a rezar, você pode ajudar com uma oferta de R\$ 5 a R\$ 50, quantas vezes quiser.'**
   String get tipIntro;
 
   /// No description provided for @storeUnavailable.
@@ -1129,7 +1147,7 @@ abstract class AppLocalizations {
   /// No description provided for @shareText.
   ///
   /// In pt, this message translates to:
-  /// **'Estou rezando o terço com o Rosário Vivo: voz humana, liturgia do dia e novenas, grátis e sem anúncio. Baixe: {url}'**
+  /// **'Estou rezando o terço com o Rosário Vivo: terço com voz, liturgia do dia e novenas, grátis e sem anúncio. Baixe: {url}'**
   String shareText(String url);
 
   /// No description provided for @rateApp.
@@ -1209,6 +1227,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Tentar de novo'**
   String get tryAgain;
+
+  /// No description provided for @contentError.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não foi possível abrir este conteúdo. Tente de novo; se continuar, feche e abra o app.'**
+  String get contentError;
 
   /// No description provided for @termsOfUse.
   ///

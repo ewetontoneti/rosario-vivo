@@ -399,6 +399,11 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String novenaRunningNow(int n) {
+    return 'Em andamento · hoje é o dia $n de 9';
+  }
+
+  @override
   String novenaCard(String title, int n) {
     return '$title · dia $n de 9';
   }
@@ -477,6 +482,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get reminderNovenaStartHint => 'Às 9h do primeiro dia de cada novena.';
 
   @override
+  String get remindersOffInPhone =>
+      'Os avisos do Rosário Vivo estão desligados no celular, então os lembretes não vão chegar.';
+
+  @override
+  String get remindersAllow => 'Permitir avisos';
+
+  @override
   String get remindersDenied =>
       'Para receber lembretes, permita as notificações do Rosário Vivo nos ajustes do celular.';
 
@@ -509,7 +521,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get tipIntro =>
-      'O Rosário Vivo é grátis, sem anúncio e sem cadastro, para todos. Se ele te ajuda a rezar, você pode ajudar com uma oferta, do valor que quiser, quantas vezes quiser.';
+      'O Rosário Vivo é grátis, sem anúncio e sem cadastro, para todos. Se ele te ajuda a rezar, você pode ajudar com uma oferta de R\$ 5 a R\$ 50, quantas vezes quiser.';
 
   @override
   String get storeUnavailable =>
@@ -601,7 +613,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String shareText(String url) {
-    return 'Estou rezando o terço com o Rosário Vivo: voz humana, liturgia do dia e novenas, grátis e sem anúncio. Baixe: $url';
+    return 'Estou rezando o terço com o Rosário Vivo: terço com voz, liturgia do dia e novenas, grátis e sem anúncio. Baixe: $url';
   }
 
   @override
@@ -658,6 +670,10 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get tryAgain => 'Tentar de novo';
+
+  @override
+  String get contentError =>
+      'Não foi possível abrir este conteúdo. Tente de novo; se continuar, feche e abra o app.';
 
   @override
   String get termsOfUse => 'Termos de uso';

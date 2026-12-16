@@ -15,9 +15,10 @@ class RevenueCatBilling implements BillingPort {
 
   Future<void> _init() =>
       _ready ??= Purchases.configure(PurchasesConfiguration(_apiKey))
-          .catchError((Object e) {
+          .catchError((Object e, StackTrace st) {
             _ready = null; // deixa "Tentar de novo" configurar outra vez
-            throw e;
+            // Repassa o erro com o rastro original (rethrow não vale aqui).
+            Error.throwWithStackTrace(e, st);
           });
 
   /// Traduz o erro da loja no resultado da compra.

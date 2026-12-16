@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/content_error.dart';
 import '../../core/clock.dart';
 import '../../core/current_day.dart';
 import '../../l10n/app_localizations.dart';
@@ -87,7 +88,9 @@ class _NovenaScreenState extends ConsumerState<NovenaScreen> {
     if (n == null) {
       return Scaffold(
         appBar: AppBar(),
-        body: all.isLoading
+        body: all.hasError
+            ? ContentError(onRetry: () => ref.invalidate(novenasProvider))
+            : all.isLoading
             ? const SizedBox.shrink()
             : Padding(
                 padding: const EdgeInsets.all(24),

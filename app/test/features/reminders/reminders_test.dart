@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
 import 'package:rosario_vivo/core/clock.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:rosario_vivo/core/assets.dart';
@@ -164,5 +165,95 @@ void main() {
       isFalse,
     );
     expect(find.textContaining('permita as notificações'), findsOneWidget);
+  });
+
+  Future<void> resume(WidgetTester t) async {
+    t.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    t.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await t.pumpAndSettle();
+  }
+
+  testWidgets('permissao_retirada_depois_mostra_aviso_e_religa', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, notifier: fake, prefs: {'lembretes.terco': true});
+    GoRouter.of(t.element(find.byType(Scaffold).last)).go('/eu/lembretes');
+    await t.pumpAndSettle();
+    const aviso = 'Os avisos do Rosário Vivo estão desligados no celular';
+    expect(find.textContaining(aviso), findsNothing);
+
+    // A pessoa tira a permissão nos ajustes do celular e volta ao app.
+    fake.granted = false;
+    fake.grantOnRequest = false;
+    await resume(t);
+    expect(find.textContaining(aviso), findsOneWidget);
+    // O lembrete continua ligado (é a escolha da pessoa).
+    expect(
+      t
+          .widget<SwitchListTile>(find.byKey(const ValueKey('lembrete-terco')))
+          .value,
+      isTrue,
+    );
+
+    // Recusou de novo: explica onde permitir, sem travar.
+    await t.tap(find.text('Permitir avisos'));
+    await t.pumpAndSettle();
+    expect(find.textContaining('permita as notificações'), findsOneWidget);
+    expect(find.textContaining(aviso), findsOneWidget);
+
+    // Agora permite: o aviso some e os lembretes voltam a ser agendados.
+    fake.grantOnRequest = true;
+    fake.scheduled.clear();
+    await t.tap(find.text('Permitir avisos'));
+    await t.pumpAndSettle();
+    expect(find.textContaining(aviso), findsNothing);
+    expect(fake.inRange(3000), isNotEmpty);
+  });
+
+  test('rainha_do_ceu_bordas_do_tempo_pascal', () async {
+    // 2027: Páscoa 28/3, Pentecostes 16/5.
+    Future<List<String>> routes(DateTime now) async {
+      final (c, fake) = await make(now);
+      c.read(reminderSettingsProvider.notifier).setAngelus(true);
+      await c.read(reminderSyncProvider).run();
+      return [
+        for (final s in fake.inRange(kAngelusNotifBase))
+          '${hm(s)} ${s.route.split('/').last}',
+      ];
+    }
+
+    final pascoa = await routes(DateTime(2027, 3, 26, 13));
+    expect(pascoa.take(3), [
+      '3/27 12:00 angelus', // Sábado Santo
+      '3/28 12:00 regina_caeli', // Domingo de Páscoa
+      '3/29 12:00 regina_caeli',
+    ]);
+    final pentecostes = await routes(DateTime(2027, 5, 15, 13));
+    expect(pentecostes.take(2), [
+      '5/16 12:00 regina_caeli', // Pentecostes ainda é tempo pascal
+      '5/17 12:00 angelus',
+    ]);
+  });
+
+  testWidgets('toque_no_aviso_com_app_aberto_abre_a_tela', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, notifier: fake);
+    fake.tap('/oracoes/oracao/regina_caeli');
+    await t.pumpAndSettle();
+    expect(find.text('Rainha do Céu (Regina Caeli)'), findsWidgets);
+    fake.tap('/oracoes/novenas/santo_antonio');
+    await t.pumpAndSettle();
+    expect(find.text('Começar a novena'), findsOneWidget);
+    fake.tap('/terco');
+    await t.pumpAndSettle();
+    expect(find.text('Rezar o terço'), findsOneWidget);
+  });
+
+  testWidgets('aviso_que_abriu_o_app_abre_a_tela', (t) async {
+    final fake = FakeNotifier(
+      granted: true,
+      launch: '/oracoes/novenas/santo_antonio',
+    );
+    await pumpApp(t, notifier: fake);
+    expect(find.text('Começar a novena'), findsOneWidget);
   });
 }

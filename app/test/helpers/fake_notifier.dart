@@ -14,8 +14,11 @@ class Scheduled {
 
 /// Avisador falso: guarda o que foi agendado.
 class FakeNotifier implements NotifierPort {
-  FakeNotifier({this.granted = false, this.grantOnRequest = true});
+  FakeNotifier({this.granted = false, this.grantOnRequest = true, this.launch});
   bool granted;
+
+  /// Rota do aviso que "abriu o app".
+  String? launch;
   bool grantOnRequest;
   int requests = 0;
   final scheduled = <int, Scheduled>{};
@@ -48,7 +51,7 @@ class FakeNotifier implements NotifierPort {
   }) async => scheduled[id] = Scheduled(id, at, title, body, route);
 
   @override
-  Future<String?> launchRoute() async => null;
+  Future<String?> launchRoute() async => launch;
 
   @override
   Stream<String> get taps => _taps.stream;

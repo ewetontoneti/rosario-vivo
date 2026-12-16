@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/content_error.dart';
 import '../../core/audio_port.dart';
 import '../../core/brightness_port.dart';
 import '../../core/screen_awake.dart';
@@ -101,10 +102,23 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
     final churchOn = ref.watch(churchModeProvider);
     final church = churchOn || mode == RosaryMode.dormir;
     final session = ref.watch(rosarySessionProvider);
-    final content = ref.watch(rosaryContentProvider).value;
+    final contentAsync = ref.watch(rosaryContentProvider);
+    final content = contentAsync.value;
     final step = session?.current;
     if (session == null || step == null || content == null) {
-      return const Scaffold(body: SizedBox.shrink());
+      // Sem terço ou sem os textos: nunca deixa a tela vazia sem saída.
+      return Scaffold(
+        appBar: AppBar(
+          leading: IconButton(
+            tooltip: l.close,
+            icon: const Icon(Icons.close),
+            onPressed: () => context.go('/terco'),
+          ),
+        ),
+        body: contentAsync.hasError
+            ? ContentError(onRetry: () => ref.invalidate(rosaryContentProvider))
+            : const SizedBox.shrink(),
+      );
     }
     final n = ref.read(rosarySessionProvider.notifier);
     final base = Theme.of(context).textTheme;

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/content_error.dart';
 import '../../l10n/app_localizations.dart';
 import 'favorites.dart';
 import 'prayers_content.dart';
@@ -20,7 +21,8 @@ class _PrayersScreenState extends ConsumerState<PrayersScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
-    final book = ref.watch(prayerBookProvider).value;
+    final bookAsync = ref.watch(prayerBookProvider);
+    final book = bookAsync.value;
     final favs = ref.watch(favoritesProvider);
     final text = Theme.of(context).textTheme;
     final q = normalize(_query.trim());
@@ -50,6 +52,11 @@ class _PrayersScreenState extends ConsumerState<PrayersScreen> {
           onTap: () => context.go('/oracoes/novenas'),
         ),
     ];
+    if (book == null && bookAsync.hasError) {
+      children.add(
+        ContentError(onRetry: () => ref.invalidate(prayerBookProvider)),
+      );
+    }
     if (book != null) {
       if (q.isNotEmpty) {
         final found = [

@@ -24,8 +24,8 @@ void main() {
     expect(
       find.text(
         'O Rosário Vivo é grátis, sem anúncio e sem cadastro, para todos. '
-        'Se ele te ajuda a rezar, você pode ajudar com uma oferta, do valor '
-        'que quiser, quantas vezes quiser.',
+        'Se ele te ajuda a rezar, você pode ajudar com uma oferta de R\$ 5 a '
+        'R\$ 50, quantas vezes quiser.',
       ),
       findsOneWidget,
     );

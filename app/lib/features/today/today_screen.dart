@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
+import '../../core/content_error.dart';
 import '../../core/current_day.dart';
 import 'package:go_router/go_router.dart';
 
@@ -25,7 +26,8 @@ class TodayScreen extends ConsumerWidget {
     final todayKey = ref.watch(currentDayProvider);
     final day = DateTime.parse(todayKey);
     final set = ref.watch(mysteryOfDayProvider);
-    final content = ref.watch(rosaryContentProvider).value;
+    final contentAsync = ref.watch(rosaryContentProvider);
+    final content = contentAsync.value;
     final session = ref.watch(rosarySessionProvider);
     final text = Theme.of(context).textTheme;
     final date = DateFormat("EEEE, d 'de' MMMM", 'pt_BR').format(day);
@@ -41,6 +43,8 @@ class TodayScreen extends ConsumerWidget {
           const SizedBox(height: 16),
           if (session != null && !session.finished)
             ContinueRosaryCard(session: session),
+          if (content == null && contentAsync.hasError)
+            ContentError(onRetry: () => ref.invalidate(rosaryContentProvider)),
           if (content != null)
             Card(
               child: Padding(

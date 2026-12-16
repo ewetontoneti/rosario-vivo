@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../l10n/app_localizations.dart';
-import 'notifier_port.dart';
+import 'notification_permission.dart';
 import 'reminder_settings.dart';
 
 /// Ajustes dos lembretes (aba Eu). Ligar um pede a permissão de avisos.
@@ -17,24 +17,23 @@ class RemindersScreen extends ConsumerWidget {
     final l = AppLocalizations.of(context);
     final s = ref.watch(reminderSettingsProvider);
     final n = ref.read(reminderSettingsProvider.notifier);
+    final permission = ref.watch(notificationPermissionProvider);
 
-    Future<void> turn(bool on, void Function(bool) set) async {
-      if (!on) return set(false);
-      final port = ref.read(notifierProvider);
-      bool ok;
-      try {
-        ok = await port.permissionGranted() || await port.requestPermission();
-      } catch (e) {
-        debugPrint('Lembretes: falha ao pedir permissão: $e');
-        ok = false;
-      }
-      if (ok) {
-        set(true);
-      } else if (context.mounted) {
+    Future<bool> allow() async {
+      final ok = await ref
+          .read(notificationPermissionProvider.notifier)
+          .ensure();
+      if (!ok && context.mounted) {
         ScaffoldMessenger.of(
           context,
         ).showSnackBar(SnackBar(content: Text(l.remindersDenied)));
       }
+      return ok;
+    }
+
+    Future<void> turn(bool on, void Function(bool) set) async {
+      if (!on) return set(false);
+      if (await allow()) set(true);
     }
 
     Future<void> pick(int current, void Function(int) set) async {
@@ -49,6 +48,30 @@ class RemindersScreen extends ConsumerWidget {
       appBar: AppBar(title: Text(l.reminders)),
       body: ListView(
         children: [
+          // Lembrete ligado, mas o celular não deixa mostrar avisos (a
+          // pessoa tirou a permissão nos ajustes): avisa e oferece religar.
+          if (s.anyOn && permission == false)
+            Card(
+              key: const ValueKey('lembretes-sem-permissao'),
+              margin: const EdgeInsets.all(16),
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      l.remindersOffInPhone,
+                      style: Theme.of(context).textTheme.bodyLarge,
+                    ),
+                    const SizedBox(height: 12),
+                    FilledButton(
+                      onPressed: allow,
+                      child: Text(l.remindersAllow),
+                    ),
+                  ],
+                ),
+              ),
+            ),
           SwitchListTile(
             key: const ValueKey('lembrete-terco'),
             title: Text(l.reminderRosary),

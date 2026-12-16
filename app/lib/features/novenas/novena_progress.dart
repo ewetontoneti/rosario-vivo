@@ -76,3 +76,14 @@ DateTime nextStart(DateTime today, DateTime Function(int year) startIn) {
   final s = startIn(t.year);
   return s.isBefore(t) ? startIn(t.year + 1) : s;
 }
+
+/// Se a novena está acontecendo no calendário em [today], o dia dela (1 a 9);
+/// senão null. Olha também o ano anterior (novena que vira o ano).
+int? calendarDay(DateTime today, DateTime Function(int year) startIn) {
+  final t = DateTime.utc(today.year, today.month, today.day);
+  for (final y in [t.year, t.year - 1]) {
+    final d = t.difference(startIn(y)).inDays;
+    if (d >= 0 && d < 9) return d + 1;
+  }
+  return null;
+}

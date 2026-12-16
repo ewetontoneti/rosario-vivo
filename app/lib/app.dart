@@ -9,6 +9,7 @@ import 'core/theme/rv_theme.dart';
 import 'features/home_widget/widget_sync.dart';
 import 'features/me/display_settings.dart';
 import 'features/novenas/novena_progress.dart';
+import 'features/reminders/notification_permission.dart';
 import 'features/reminders/notifier_port.dart';
 import 'features/reminders/reminder_settings.dart';
 import 'features/reminders/reminder_sync.dart';
@@ -28,6 +29,8 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     onResume: () {
       ref.read(currentDayProvider.notifier).refresh();
       unawaited(ref.read(reminderSyncProvider).checkTimezone());
+      // A pessoa pode ter tirado (ou devolvido) a permissão de avisos.
+      unawaited(ref.read(notificationPermissionProvider.notifier).refresh());
     },
   );
   StreamSubscription<String>? _taps;
@@ -42,7 +45,11 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     ref
       ..listenManual(currentDayProvider, (_, _) => sync())
       ..listenManual(reminderSettingsProvider, (_, _) => sync())
-      ..listenManual(novenaProgressProvider, (_, _) => sync());
+      ..listenManual(novenaProgressProvider, (_, _) => sync())
+      // Permissão de avisos devolvida: agenda de novo.
+      ..listenManual(notificationPermissionProvider, (before, now) {
+        if (now == true && before == false) sync();
+      });
     sync();
     // Atalho do terço na tela inicial (Android): grava os dias ao abrir e
     // quando o dia muda; o toque nele abre o terço.

@@ -40,6 +40,7 @@ Future<List<Override>> testOverrides({
   FakeHomeWidget? homeWidget,
   FakeSharePort? share,
   FakeReviewPort? review,
+  Future<String> Function(String key)? assetLoader,
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
   final sp = await SharedPreferences.getInstance();
@@ -55,7 +56,7 @@ Future<List<Override>> testOverrides({
     reviewPortProvider.overrideWithValue(review ?? FakeReviewPort()),
     // Lê os arquivos reais do projeto de forma síncrona.
     assetTextLoaderProvider.overrideWithValue(
-      (key) => Future.sync(() => File(key).readAsStringSync()),
+      assetLoader ?? (key) => Future.sync(() => File(key).readAsStringSync()),
     ),
   ];
 }
@@ -72,6 +73,7 @@ Future<void> pumpApp(
   FakeHomeWidget? homeWidget,
   FakeSharePort? share,
   FakeReviewPort? review,
+  Future<String> Function(String key)? assetLoader,
   List<Override> extra = const [],
 }) async {
   final overrides = await testOverrides(
@@ -84,6 +86,7 @@ Future<void> pumpApp(
     homeWidget: homeWidget,
     share: share,
     review: review,
+    assetLoader: assetLoader,
   );
   addTearDown(() => t.pumpWidget(const SizedBox()));
   await t.pumpWidget(

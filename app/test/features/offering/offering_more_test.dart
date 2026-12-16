@@ -222,6 +222,8 @@ void main() {
     await t.tap(shareItem);
     await t.pumpAndSettle();
     expect(share.shared, [_l.shareText(kSiteUrl)]);
+    expect(share.shared.single, isNot(contains('voz humana')));
+    expect(share.shared.single, contains('terço com voz'));
     expect(share.shared.single, contains(kSiteUrl));
     await t.scrollUntilVisible(rateItem, 200);
     await t.tap(rateItem);
