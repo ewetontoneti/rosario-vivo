@@ -371,10 +371,11 @@
   "languageAuto": "Automático (idioma do celular)",
   "languagePt": "Português",
   "languageEs": "Español",
+  "languageEn": "English",
   "calendarCountryTitle": "País do calendário",
   "calendarAuto": "Automático",
   "calendarBrazil": "Brasil",
   "calendarRoman": "Calendário Romano Geral",
-  "calendarCountryName": "{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos} other{{code}}}",
+  "calendarCountryName": "{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul} other{{code}}}",
   "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

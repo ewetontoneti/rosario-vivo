@@ -32,7 +32,7 @@ class TodayScreen extends ConsumerWidget {
     final session = ref.watch(rosarySessionProvider);
     final text = Theme.of(context).textTheme;
     final date = DateFormat(
-      "EEEE, d 'de' MMMM",
+      longDatePattern(ref.watch(appLanguageProvider)),
       dateLocale(ref.watch(appLanguageProvider)),
     ).format(day);
     return Scaffold(
@@ -108,7 +108,7 @@ class _NextDay extends ConsumerWidget {
     final key = DateFormat('yyyy-MM-dd').format(date);
     final lit = ref.watch(liturgicalDayProvider(key));
     final label = DateFormat(
-      "EEEE, d/M",
+      shortDatePattern(ref.watch(appLanguageProvider)),
       dateLocale(ref.watch(appLanguageProvider)),
     ).format(date);
     return ListTile(

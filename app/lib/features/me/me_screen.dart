@@ -287,6 +287,7 @@ class _LanguageTile extends ConsumerWidget {
       (null, l.languageAuto),
       (AppLanguage.pt, l.languagePt),
       (AppLanguage.es, l.languageEs),
+      (AppLanguage.en, l.languageEn),
     ];
     return ListTile(
       leading: const Icon(Icons.language),
@@ -313,7 +314,7 @@ class _CalendarCountryTile extends ConsumerWidget {
     ref.watch(calendarCountryProvider); // refaz a tela quando a escolha muda
     final choices = ref.read(localeChoicesProvider);
     final current = choices.calendar;
-    final countries = [...kSpanishCountries]
+    final countries = {...kSpanishCountries, ...kEnglishCountries}.toList()
       ..sort(
         (a, b) => _plain(
           l.calendarCountryName(a),

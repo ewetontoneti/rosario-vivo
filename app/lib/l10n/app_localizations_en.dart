@@ -724,6 +724,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get languageEs => 'Español';
 
   @override
+  String get languageEn => 'English';
+
+  @override
   String get calendarCountryTitle => 'Calendar country';
 
   @override

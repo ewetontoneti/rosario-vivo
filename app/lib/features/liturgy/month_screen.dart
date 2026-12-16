@@ -32,7 +32,7 @@ class MonthScreen extends ConsumerWidget {
     final mon = (parts.length > 1 ? int.tryParse(parts[1]) : null) ?? 1;
     final first = DateTime(year, mon);
     final title = DateFormat(
-      "MMMM 'de' y",
+      monthYearPattern(ref.watch(appLanguageProvider)),
       dateLocale(ref.watch(appLanguageProvider)),
     ).format(first);
     String route(DateTime d) => '/hoje/mes/${DateFormat('yyyy-MM').format(d)}';

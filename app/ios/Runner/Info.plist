@@ -10,6 +10,7 @@
 	<array>
 		<string>pt</string>
 		<string>es</string>
+		<string>en</string>
 	</array>
 	<key>CFBundleDisplayName</key>
 	<string>Rosário Vivo</string>

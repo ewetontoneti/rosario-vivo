@@ -37,4 +37,28 @@ void main() {
       expect(s, contains(k));
     }
   });
+
+  test('ios_declara_ingles', () {
+    expect(
+      File('ios/Runner/Info.plist').readAsStringSync(),
+      matches(
+        RegExp(
+          r'CFBundleLocalizations</key>\s*<array>[\s\S]*?<string>en</string>',
+        ),
+      ),
+    );
+  });
+
+  test('android_widget_tem_textos_em_ingles', () {
+    final s = File(
+      'android/app/src/main/res/values-en/strings.xml',
+    ).readAsStringSync();
+    for (final k in [
+      'terco_widget_hoje',
+      'terco_widget_gozosos',
+      'terco_widget_desc',
+    ]) {
+      expect(s, contains(k));
+    }
+  });
 }

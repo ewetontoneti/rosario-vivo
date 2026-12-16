@@ -13,6 +13,9 @@ Padroeira do Brasil: só com o calendário `BR`. Nos outros países, 12/10 cai n
 | CO, PE, VE, EC, CL | 2º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | HN | 2º domingo de maio (11/5/2025) | [timeanddate](https://www.timeanddate.com/holidays/honduras/mother-day) |
 | UY | 2º domingo de maio, por costume (em 2025 foi adiado por eleições) | [Cámara Nacional de Comercio y Servicios, via Telenoche](https://www.telenoche.com.uy/vida-y-ocio/cuando-se-celebra-dia-la-madre-uruguay-n5348354/amp) |
+| CA, AU, NZ, PH, IN, ZA, GH, UG, TZ, KE, ZM | 2º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day), tabela "Dates around the world" (conferido em 16/12/2026) |
+| GB, IE, NG | Mothering Sunday: 4º domingo da Quaresma (Páscoa menos 21 dias) | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
+| MW | 15 de outubro "ou o dia útil seguinte": regra ambígua, sem convite | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | ES | 1º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | MX, GT, SV | 10 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PY | 15 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |

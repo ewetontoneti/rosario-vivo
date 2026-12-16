@@ -75,6 +75,16 @@ String dateLocale(AppLanguage l) => switch (l) {
   AppLanguage.en => 'en',
 };
 
+/// Padrões de data por idioma: o inglês não leva "de" nem o dia antes do mês.
+String longDatePattern(AppLanguage l) =>
+    l == AppLanguage.en ? 'EEEE, MMMM d' : "EEEE, d 'de' MMMM";
+
+String monthYearPattern(AppLanguage l) =>
+    l == AppLanguage.en ? 'MMMM y' : "MMMM 'de' y";
+
+String shortDatePattern(AppLanguage l) =>
+    l == AppLanguage.en ? 'EEEE, MMM d' : 'EEEE, d/M';
+
 /// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/` e
 /// `en` em `assets/conteudo/en/`.
 String contentPath(String file, AppLanguage l) => switch (l) {

@@ -45,6 +45,9 @@ bool _fixed(DateTime d, int month, int day) => d.month == month && d.day == day;
 
 _MothersRule _secondSundayOfMay = (d) => _nthSunday(d, 5, 2);
 
+bool _motheringSunday(DateTime d) =>
+    _sameDay(d, easter(d.year).subtract(const Duration(days: 21)));
+
 final Map<String, _MothersRule> _mothersDay = {
   'BR': _secondSundayOfMay,
   'US': _secondSundayOfMay,
@@ -56,6 +59,23 @@ final Map<String, _MothersRule> _mothersDay = {
   'CL': _secondSundayOfMay,
   'HN': _secondSundayOfMay,
   'UY': _secondSundayOfMay,
+  // Países de língua inglesa: 2º domingo de maio.
+  'CA': _secondSundayOfMay,
+  'AU': _secondSundayOfMay,
+  'NZ': _secondSundayOfMay,
+  'PH': _secondSundayOfMay,
+  'IN': _secondSundayOfMay,
+  'ZA': _secondSundayOfMay,
+  'GH': _secondSundayOfMay,
+  'UG': _secondSundayOfMay,
+  'TZ': _secondSundayOfMay,
+  'KE': _secondSundayOfMay,
+  'ZM': _secondSundayOfMay,
+  // Mothering Sunday: 4º domingo da Quaresma, 21 dias antes da Páscoa.
+  'GB': _motheringSunday,
+  'IE': _motheringSunday,
+  'NG': _motheringSunday,
+  // MW (15/10 "ou o dia útil seguinte") fica de fora: regra ambígua.
   'ES': (d) => _nthSunday(d, 5, 1),
   'AR': (d) => _nthSunday(d, 10, 3),
   'MX': (d) => _fixed(d, 5, 10),

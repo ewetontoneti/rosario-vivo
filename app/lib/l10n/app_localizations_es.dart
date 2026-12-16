@@ -722,6 +722,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get languageEs => 'Español';
 
   @override
+  String get languageEn => 'English';
+
+  @override
   String get calendarCountryTitle => 'País del calendario';
 
   @override
@@ -757,6 +760,21 @@ class AppLocalizationsEs extends AppLocalizations {
       'PR': 'Puerto Rico',
       'GQ': 'Guinea Ecuatorial',
       'US': 'Estados Unidos',
+      'PH': 'Filipinas',
+      'NG': 'Nigeria',
+      'IN': 'India',
+      'UG': 'Uganda',
+      'TZ': 'Tanzania',
+      'KE': 'Kenia',
+      'CA': 'Canadá',
+      'GB': 'Reino Unido',
+      'IE': 'Irlanda',
+      'AU': 'Australia',
+      'NZ': 'Nueva Zelanda',
+      'GH': 'Ghana',
+      'ZM': 'Zambia',
+      'MW': 'Malaui',
+      'ZA': 'Sudáfrica',
       'other': '$code',
     });
     return '$_temp0';

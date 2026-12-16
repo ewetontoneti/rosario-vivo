@@ -114,7 +114,10 @@ void main() {
     );
     addTearDown(c.dispose);
     final content = await c.read(rosaryContentProvider.future);
-    expect(content.prayer('ave_maria').text, startsWith('Hail, Mary, full of grace'));
+    expect(
+      content.prayer('ave_maria').text,
+      startsWith('Hail, Mary, full of grace'),
+    );
     expect(content.setTitle(MysterySet.gozosos), contains('Joyful'));
     for (final kind in RosaryKind.values) {
       for (final set in MysterySet.values) {

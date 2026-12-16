@@ -1324,6 +1324,12 @@ abstract class AppLocalizations {
   /// **'Español'**
   String get languageEs;
 
+  /// No description provided for @languageEn.
+  ///
+  /// In pt, this message translates to:
+  /// **'English'**
+  String get languageEn;
+
   /// No description provided for @calendarCountryTitle.
   ///
   /// In pt, this message translates to:
@@ -1351,7 +1357,7 @@ abstract class AppLocalizations {
   /// No description provided for @calendarCountryName.
   ///
   /// In pt, this message translates to:
-  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos} other{{code}}}'**
+  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul} other{{code}}}'**
   String calendarCountryName(String code);
 }
 

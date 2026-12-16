@@ -31,6 +31,13 @@ Future<void> _pick(WidgetTester t, String item, String option) async {
   await _reveal(t, item);
   await t.tap(find.text(item));
   await t.pumpAndSettle();
+  if (find.text(option).evaluate().isEmpty) {
+    await t.scrollUntilVisible(
+      find.text(option),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+  }
   await t.tap(find.text(option).last);
   await t.pumpAndSettle();
 }
@@ -84,6 +91,71 @@ void main() {
       scrollable: find.byType(Scrollable).last,
     );
     expect(find.text('Calendário Romano Geral'), findsOneWidget);
+  });
+
+  testWidgets('escolher English troca o app na hora', (t) async {
+    await pumpApp(t);
+    await _openMe(t, 'Eu');
+    await _pick(t, 'Idioma', 'English');
+    expect(find.text('Today'), findsWidgets);
+    expect(find.text('Hoje'), findsNothing);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.language'), 'en');
+  });
+
+  testWidgets('país IE faz o 17/3 virar Saint Patrick', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 3, 17, 10)),
+      prefs: {'pref.language': 'en'},
+    );
+    await _openMe(t, 'Me');
+    await _pick(t, 'Calendar country', 'Ireland');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.calendarCountry'), 'IE');
+    await _openMe(t, 'Today');
+    expect(find.textContaining('Patrick'), findsWidgets);
+  });
+
+  testWidgets('lista de países em inglês traz os 16 países, em ordem', (
+    t,
+  ) async {
+    await pumpApp(t, prefs: {'pref.language': 'en'});
+    await _openMe(t, 'Me');
+    await _reveal(t, 'Calendar country');
+    await t.tap(find.text('Calendar country'));
+    await t.pumpAndSettle();
+    double y(String s) => t.getTopLeft(find.text(s).first).dy;
+    expect(y('Argentina'), lessThan(y('Australia')));
+    expect(y('Australia'), lessThan(y('Bolivia')));
+    final seen = <String>{};
+    final names = ['Ireland', 'Kenya', 'Philippines', 'South Africa'];
+    for (var k = 0; k < 30 && seen.length < names.length; k++) {
+      for (final n in names) {
+        if (find.text(n).evaluate().isNotEmpty) seen.add(n);
+      }
+      await t.drag(
+        find.descendant(
+          of: find.byType(AlertDialog),
+          matching: find.byType(ListView),
+        ),
+        const Offset(0, -150),
+      );
+      await t.pumpAndSettle();
+    }
+    expect(seen, names.toSet());
+  });
+
+  testWidgets('app em inglês com país MX: festa própria com nome em inglês', (
+    t,
+  ) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2026, 12, 12, 10)),
+      prefs: {'pref.language': 'en', 'pref.calendarCountry': 'MX'},
+    );
+    expect(find.textContaining('Guadalupe'), findsWidgets);
+    expect(find.textContaining('Nuestra Señora'), findsNothing);
   });
 
   test('a escolha fica guardada e o automático segue o celular', () async {

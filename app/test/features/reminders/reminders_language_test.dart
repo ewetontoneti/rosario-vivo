@@ -51,6 +51,27 @@ void main() {
     );
   });
 
+  testWidgets('reminders_resync_on_language_change para inglês', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, prefs: {'lembretes.terco': true}, notifier: fake);
+    await _container(t).read(localeChoicesProvider).setLanguage(AppLanguage.en);
+    await t.pumpAndSettle();
+    expect(fake.scheduled[3000]!.title, 'Time for the rosary');
+    expect(
+      fake.scheduled.values.every((s) => s.title == 'Time for the rosary'),
+      isTrue,
+    );
+  });
+
+  testWidgets('o atalho da tela inicial vai para o inglês', (t) async {
+    final widget = FakeHomeWidget();
+    await pumpApp(t, homeWidget: widget);
+    await _container(t).read(localeChoicesProvider).setLanguage(AppLanguage.en);
+    await t.pumpAndSettle();
+    expect(widget.saved['dias'], contains('Mysteries'));
+    expect(widget.saved['dias'], isNot(contains('Mistérios')));
+  });
+
   testWidgets('o atalho da tela inicial troca de idioma na hora', (t) async {
     final widget = FakeHomeWidget();
     await pumpApp(t, homeWidget: widget);

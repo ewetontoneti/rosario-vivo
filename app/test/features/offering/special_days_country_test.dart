@@ -91,4 +91,30 @@ void main() {
       expect(s.length, lessThan(110));
     }
   });
+
+  test('Dia das Mães em países de língua inglesa', () {
+    for (final c in [
+      'US',
+      'CA',
+      'AU',
+      'NZ',
+      'PH',
+      'IN',
+      'ZA',
+      'GH',
+      'UG',
+      'TZ',
+      'KE',
+      'ZM',
+    ]) {
+      expect(isMothersDay(c, DateTime(2027, 5, 9)), isTrue, reason: c);
+      expect(isMothersDay(c, DateTime(2027, 5, 2)), isFalse, reason: c);
+    }
+    // Mothering Sunday 2027: Páscoa 28/3 menos 21 dias = 7/3.
+    for (final c in ['GB', 'IE', 'NG']) {
+      expect(isMothersDay(c, DateTime(2027, 3, 7)), isTrue, reason: c);
+      expect(isMothersDay(c, DateTime(2027, 5, 9)), isFalse, reason: c);
+    }
+    expect(isMothersDay('MW', DateTime(2027, 5, 9)), isFalse);
+  });
 }
