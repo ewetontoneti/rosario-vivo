@@ -1,0 +1,94 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:rosario_vivo/features/offering/special_days.dart';
+import 'package:rosario_vivo/l10n/app_localizations_es.dart';
+import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
+
+void main() {
+  final pt = AppLocalizationsPt();
+  final es = AppLocalizationsEs();
+
+  String? msg(DateTime d, String country, {bool spanish = true}) =>
+      specialOfferMessage(d, spanish ? es : pt, country: country);
+
+  test('Aparecida só com o calendário do Brasil', () {
+    final d = DateTime(2027, 10, 12);
+    expect(specialOfferMessage(d, pt), pt.offeringInviteAparecida);
+    expect(msg(d, 'BR', spanish: false), pt.offeringInviteAparecida);
+    for (final c in ['MX', 'AR', 'ES', 'ROMANO', 'US']) {
+      expect(msg(d, c), isNot(es.offeringInviteAparecida), reason: c);
+      // Fora do Brasil cai no convite do mês do Rosário.
+      expect(msg(d, c), es.offeringInviteRosaryMonth, reason: c);
+    }
+  });
+
+  test('Dia das Mães por país (tabela com fontes)', () {
+    // 2027: 1º domingo de maio = 2/5; 2º = 9/5; último = 30/5;
+    // 3º domingo de outubro = 17/10.
+    final cases = <String, DateTime>{
+      'BR': DateTime(2027, 5, 9),
+      'US': DateTime(2027, 5, 9),
+      'CO': DateTime(2027, 5, 9),
+      'PE': DateTime(2027, 5, 9),
+      'VE': DateTime(2027, 5, 9),
+      'EC': DateTime(2027, 5, 9),
+      'CL': DateTime(2027, 5, 9),
+      'HN': DateTime(2027, 5, 9),
+      'UY': DateTime(2027, 5, 9),
+      'PR': DateTime(2027, 5, 9),
+      'ES': DateTime(2027, 5, 2),
+      'MX': DateTime(2027, 5, 10),
+      'GT': DateTime(2027, 5, 10),
+      'SV': DateTime(2027, 5, 10),
+      'PY': DateTime(2027, 5, 15),
+      'BO': DateTime(2027, 5, 27),
+      'NI': DateTime(2027, 5, 30),
+      'DO': DateTime(2027, 5, 30),
+      'AR': DateTime(2027, 10, 17),
+      'CR': DateTime(2027, 8, 15),
+    };
+    for (final e in cases.entries) {
+      final l = e.key == 'BR' ? pt : es;
+      expect(
+        specialOfferMessage(e.value, l, country: e.key),
+        l.offeringInviteMothersDay,
+        reason: '${e.key} ${e.value}',
+      );
+    }
+  });
+
+  test('Dia das Mães: dias errados e países sem data não convidam', () {
+    final mx = DateTime(2027, 5, 9); // domingo, mas no México é 10/5
+    expect(msg(mx, 'MX'), isNot(es.offeringInviteMothersDay));
+    expect(msg(DateTime(2027, 5, 2), 'AR'), isNot(es.offeringInviteMothersDay));
+    // Sem país conhecido (calendário romano, Guiné Equatorial): sem convite.
+    for (final c in ['ROMANO', 'GQ', 'XX']) {
+      expect(
+        msg(DateTime(2027, 5, 9), c),
+        isNot(es.offeringInviteMothersDay),
+        reason: c,
+      );
+      expect(
+        msg(DateTime(2027, 10, 17), c),
+        isNot(es.offeringInviteMothersDay),
+        reason: c,
+      );
+    }
+    // Panamá: 8/12 já é a Imaculada (não repete).
+    expect(msg(DateTime(2027, 12, 8), 'PA'), es.offeringInviteImmaculate);
+  });
+
+  test('sem país o comportamento é o do Brasil (como antes)', () {
+    expect(
+      specialOfferMessage(DateTime(2027, 5, 9), pt),
+      pt.offeringInviteMothersDay,
+    );
+    expect(isSpecialOfferDay(DateTime(2027, 5, 9)), isTrue);
+    expect(isSpecialOfferDay(DateTime(2027, 5, 9), country: 'ES'), isTrue);
+  });
+
+  test('textos em espanhol, curtos e sem culpa', () {
+    for (final s in [es.offeringInviteMothersDay, es.offeringInviteAparecida]) {
+      expect(s.length, lessThan(110));
+    }
+  });
+}

@@ -580,7 +580,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get offeringInviteMothersDay =>
-      '¡Feliz Día de las Madres, con la Madre de Dios! ¿Quieres ayudar a Rosario Vivo?';
+      '¡Feliz Día de las Madres, con la Madre de Dios! Si quieres, puedes ayudar a Rosario Vivo.';
 
   @override
   String get offeringInviteMaryMonth =>

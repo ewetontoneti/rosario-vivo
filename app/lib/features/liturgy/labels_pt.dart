@@ -3,7 +3,17 @@ import 'labels.dart';
 
 /// Textos do calendário litúrgico em português (Brasil).
 class PtLabels implements LiturgyLabels {
-  const PtLabels();
+  /// [names] (`calendarios/nomes_pt.json`, chave `PAIS.id`) dá nomes em
+  /// português às festas próprias dos países de língua espanhola;
+  /// [country] é o calendário em uso.
+  const PtLabels([this.names = const {}, this.country = '']);
+
+  final Map<String, String> names;
+  final String country;
+
+  @override
+  String get cacheId =>
+      names.isEmpty ? 'PtLabels' : 'PtLabels$country${names.length}';
 
   static const _weekdays = [
     'Domingo',
@@ -43,9 +53,6 @@ class PtLabels implements LiturgyLabels {
   };
 
   @override
-  String get cacheId => 'PtLabels';
-
-  @override
   String weekday(int wd) => _weekdays[wd - 1];
 
   @override
@@ -83,8 +90,9 @@ class PtLabels implements LiturgyLabels {
     throw StateError('Celebração do Tempo sem nome: $id');
   }
 
-  /// O nome do santoral já vem em português; só as memórias móveis têm nome
-  /// aqui.
+  /// O nome do santoral já vem em português; as memórias móveis têm nome aqui
+  /// e as festas próprias de outros países, em [names].
   @override
-  String saint(String id, String fallback) => _movable[id] ?? fallback;
+  String saint(String id, String fallback) =>
+      _movable[id] ?? names['$country.$id'] ?? fallback;
 }
