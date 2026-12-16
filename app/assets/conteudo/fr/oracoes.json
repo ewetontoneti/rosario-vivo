@@ -68,7 +68,7 @@
    "id": "o_meu_jesus",
    "titulo": "Ô mon Jésus (prière de Fatima)",
    "categoria": "essenciais",
-   "texto": "Ô mon Jésus, pardonne-nous nos péchés, préserve-nous du feu de l’enfer et conduis toutes les âmes au Ciel, nous te prions spécialement pour celles qui ont le plus besoin de ta miséricorde."
+   "texto": "Ô mon Jésus, pardonnez-nous, préservez-nous du feu de l’enfer ; emmenez au Paradis toutes les âmes, surtout celles qui ont le plus besoin."
   },
   {
    "id": "ato_de_fe",
@@ -170,13 +170,13 @@
    "id": "antes_da_refeicao",
    "titulo": "Avant le repas",
    "categoria": "ao_longo_do_dia",
-   "texto": "Bénis-nous, Seigneur, bénis ce repas et ceux qui l’ont préparé, et donne du pain à ceux qui n’en ont pas. Par le Christ, notre Seigneur. Amen."
+   "texto": "Bénissez-nous, Seigneur, ainsi que ces présents que nous sommes sur le point de recevoir de ta bonté. Par Jésus-Christ notre Seigneur. Amen."
   },
   {
    "id": "depois_da_refeicao",
    "titulo": "Après le repas",
    "categoria": "ao_longo_do_dia",
-   "texto": "Nous te rendons grâce, Dieu tout-puissant, pour tous tes bienfaits, toi qui vis et règnes pour les siècles des siècles. Amen."
+   "texto": "Nous te remercions, Dieu tout-puissant, pour tous tes bienfaits, toi qui vis et règnes pour les siècles des siècles. Amen."
   },
   {
    "id": "angelus",
@@ -212,19 +212,19 @@
    "id": "alma_de_cristo",
    "titulo": "Âme du Christ",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l’ennemi perfide, défends-moi.\nÀ l’heure de ma mort, appelle-moi.\nOrdonne-moi de venir à toi, pour qu’avec tes saints je te loue, toi, dans les siècles des siècles. Amen."
+   "texto": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l’ennemi défends-moi.\nÀ ma mort appelle-moi.\nOrdonne-moi de venir à toi,\npour qu’avec tes saints je te loue,\ndans les siècles des siècles. Amen."
   },
   {
    "id": "comunhao_espiritual",
    "titulo": "Communion spirituelle",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Mon Jésus, je crois que tu es présent dans le très saint Sacrement de l’autel. Je t’aime par-dessus toute chose et je désire te recevoir dans mon âme. Puisque je ne puis maintenant te recevoir sacramentellement, viens au moins spirituellement dans mon cœur. Comme si tu étais déjà venu, je t’embrasse et je m’unis tout entier à toi. Ne permets pas que je sois jamais séparé de toi. Amen."
+   "texto": "Mon Jésus, je crois à votre présence dans le Très Saint Sacrement. Je vous aime plus que toute chose et je désire que vous veniez dans mon âme. Je ne puis maintenant vous recevoir sacramentellement dans mon cœur : venez-y au moins spirituellement. Je vous embrasse comme si vous étiez déjà venu, et je m’unis à vous tout entier. Ne permettez pas que j’aie jamais le malheur de me séparer de vous. Amen."
   },
   {
    "id": "oracao_do_anjo_de_fatima",
    "titulo": "Prière de l’Ange (Fatima)",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Mon Dieu, je crois, j’adore, j’espère et je vous aime. Je vous demande pardon pour ceux qui ne croient pas, n’adorent pas, n’espèrent pas et ne vous aiment pas."
+   "texto": "Mon Dieu, je crois, j’adore, j’espère et je vous aime. Je vous demande pardon pour ceux qui ne croient pas, qui n’adorent pas, qui n’espèrent pas et ne vous aiment pas."
   },
   {
    "id": "gracas_e_louvores",
@@ -266,7 +266,7 @@
    "id": "sao_jose",
    "titulo": "À saint Joseph",
    "categoria": "santos_anjos",
-   "texto": "C’est à vous, bienheureux Joseph, que nous avons recours dans notre tribulation et, après avoir imploré le secours de votre très sainte Épouse, nous sollicitons aussi avec confiance votre patronage. Par le lien sacré de charité qui vous unissait à la Vierge Immaculée, Mère de Dieu, et par l’amour paternel dont vous avez entouré l’Enfant Jésus, jetez, nous vous en supplions, un regard bienveillant sur l’héritage que Jésus Christ a conquis par son sang, et secourez-nous dans nos besoins par votre crédit et votre force. Protégez, ô très prévoyant gardien de la divine Famille, la race choisie de Jésus Christ ; éloignez de nous, ô père très aimant, la peste de l’erreur et du vice ; assistez-nous du haut du ciel, ô notre très puissant soutien, dans le combat contre le pouvoir des ténèbres ; et, comme autrefois vous avez sauvé de la mort la vie menacée de l’Enfant Jésus, défendez aujourd’hui la sainte Église de Dieu contre les embûches de ses ennemis et contre toute adversité. Étendez sur chacun de nous votre constant patronage, afin que, soutenus par votre exemple et par votre secours, nous puissions vivre saintement, mourir pieusement et obtenir au ciel l’éternelle béatitude. Amen."
+   "texto": "Nous recourons à vous dans notre tribulation, ô bienheureux Joseph, et après avoir imploré le secours de votre sainte Épouse, nous sollicitons aussi avec confiance votre patronage. Par l’affection qui vous a uni à la Vierge immaculée, Mère de Dieu, par l’amour paternel dont vous avez entouré l’Enfant Jésus, nous vous supplions de regarder avec bonté l’héritage que Jésus-Christ a conquis au prix de son sang, et de nous assister dans nos besoins.\nProtégez, ô très sage gardien de la divine Famille, la race élue de Jésus-Christ. Préservez-nous, ô Père très aimant, de toute souillure d’erreur et de corruption, soyez-nous favorable, ô notre très puissant libérateur. Du haut du ciel, protégez-nous dans le combat que nous livrons à la puissance des ténèbres. Et de même que vous avez arraché autrefois l’Enfant Jésus au péril de la mort, défendez aujourd’hui la sainte Église de Dieu, des embûches de l’ennemi et de toute adversité.\nCouvrez chacun de nous de votre perpétuelle protection, afin que, à votre exemple, et soutenus par votre secours, nous puissions vivre saintement, pieusement mourir, et parvenir à la béatitude éternelle. Amen."
   },
   {
    "id": "santo_antonio",
@@ -296,13 +296,13 @@
    "id": "ladainha_nossa_senhora",
    "titulo": "Litanies de la Sainte Vierge (de Lorette)",
    "categoria": "ladainhas_louvores",
-   "texto": "Seigneur, prends pitié de nous.\nÔ Christ, prends pitié de nous.\nSeigneur, prends pitié de nous.\nÔ Christ, écoute-nous.\nÔ Christ, exauce-nous.\nDieu, Père du ciel, prends pitié de nous.\nDieu, Fils, Rédempteur du monde, prends pitié de nous.\nDieu, Esprit Saint, prends pitié de nous.\nTrinité sainte, un seul Dieu, prends pitié de nous.\nSainte Marie, priez pour nous.\nSainte Mère de Dieu,\nSainte Vierge des vierges,\nMère du Christ,\nMère de l’Église,\nMère de miséricorde,\nMère de la divine grâce,\nMère de l’espérance,\nMère très pure,\nMère très chaste,\nMère toujours vierge,\nMère immaculée,\nMère aimable,\nMère admirable,\nMère du bon conseil,\nMère du Créateur,\nMère du Sauveur,\nVierge très prudente,\nVierge vénérable,\nVierge digne de louange,\nVierge puissante,\nVierge pleine de bonté,\nVierge fidèle,\nMiroir de justice,\nTrône de la sagesse,\nCause de notre joie,\nVase spirituel,\nVase d’honneur,\nVase insigne de dévotion,\nRose mystique,\nTour de David,\nTour d’ivoire,\nMaison d’or,\nArche d’alliance,\nPorte du ciel,\nÉtoile du matin,\nSanté des malades,\nRefuge des pécheurs,\nConsolation des migrants,\nConsolatrice des affligés,\nSecours des chrétiens,\nReine des anges,\nReine des patriarches,\nReine des prophètes,\nReine des apôtres,\nReine des martyrs,\nReine des confesseurs,\nReine des vierges,\nReine de tous les saints,\nReine conçue sans le péché originel,\nReine élevée au ciel,\nReine du très saint Rosaire,\nReine de la famille,\nReine de la paix,\nAgneau de Dieu, qui enlèves les péchés du monde, pardonne-nous, Seigneur.\nAgneau de Dieu, qui enlèves les péchés du monde, exauce-nous, Seigneur.\nAgneau de Dieu, qui enlèves les péchés du monde, prends pitié de nous.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ.\nPrions. Accorde à tes serviteurs, Dieu très bon, de posséder la santé de l’âme et du corps, et, par la glorieuse intercession de la bienheureuse Vierge Marie, d’être libérés des tristesses de ce monde et de goûter les joies de l’éternité. Par Jésus Christ, notre Seigneur. Amen."
+   "texto": "Seigneur, prends pitié.\nÔ Christ, prends pitié.\nSeigneur, prends pitié.\nChrist, écoute-nous.\nChrist, exauce-nous.\nPère du Ciel, toi qui es Dieu, aie pitié de nous.\nFils, Rédempteur du monde, toi qui es Dieu, aie pitié de nous.\nEsprit Saint, toi qui es Dieu, aie pitié de nous.\nTrinité sainte, toi qui es un seul Dieu, aie pitié de nous.\nSainte Marie, prie pour nous.\nSainte Mère de Dieu,\nSainte Vierge des vierges,\nMère du Christ,\nMère de l’Église,\nMère de Miséricorde,\nMère de la grâce divine,\nMère de l’Espérance,\nMère très pure,\nMère très chaste,\nMère toujours vierge,\nMère sans taches,\nMère très aimable,\nMère admirable,\nMère du bon conseil,\nMère du Créateur,\nMère du Sauveur,\nMère très prudente,\nMère digne d’honneur,\nMère digne de louange,\nVierge puissante,\nVierge clémente,\nVierge fidèle,\nMiroir de la sainteté divine,\nSiège de la Sagesse,\nCause de notre joie,\nTemple de l’Esprit Saint,\nTabernacle de la gloire éternelle,\nDemeure toute consacrée à Dieu,\nRose mystique,\nTour de David,\nTour d’ivoire,\nMaison d’or,\nArche d’alliance,\nPorte du ciel,\nÉtoile du matin,\nSalut des malades,\nRefuge des pécheurs,\nRéconfort des migrants,\nConsolatrice des affligés,\nSecours des chrétiens,\nReine des anges,\nReine des patriarches,\nReine des prophètes,\nReine des apôtres,\nReine des martyrs,\nReine des confesseurs,\nReine des vierges,\nReine de tous les saints,\nReine conçue sans le péché originel,\nReine élevée au ciel,\nReine du Saint Rosaire,\nReine de la famille,\nReine de la paix.\nAgneau de Dieu, qui enlèves le péché du monde, pardonne-nous, Seigneur.\nAgneau de Dieu, qui enlèves le péché du monde, écoute-nous, Seigneur.\nAgneau de Dieu, qui enlèves le péché du monde, aie pitié de nous, Seigneur.\nV. Prie pour nous, sainte Mère de Dieu.\nR. Afin que nous devenions dignes des promesses du Christ.\nPrions. Accorde à tes fidèles, Seigneur notre Dieu, de bénéficier de la santé de l’âme et du corps ; par la glorieuse intercession de la bienheureuse Marie toujours vierge, délivre-nous des tristesses du temps présent et conduis-nous au bonheur éternel. Par Jésus, le Christ, notre Seigneur. Amen."
   },
   {
    "id": "te_deum",
    "titulo": "Te Deum (Toi, Dieu, nous te louons)",
    "categoria": "ladainhas_louvores",
-   "texto": "Toi, Dieu, nous te louons, Toi, Seigneur, nous t’acclamons !\nToi, Père éternel, toute la terre te vénère.\nÀ toi les anges, à toi les cieux et toutes les Puissances,\nà toi les Chérubins et les Séraphins\nredisent sans fin : Saint, Saint, Saint, le Seigneur, Dieu de l’univers !\nLe ciel et la terre sont remplis de ta gloire.\nToi, le chœur glorieux des Apôtres,\ntoi, la multitude admirable des prophètes,\ntoi, l’armée éclatante des martyrs,\nte louent d’une seule voix.\nPar toute la terre, la sainte Église proclame sa foi en toi :\nPère, infiniment grand,\nFils unique, digne d’être adoré,\nEsprit Saint, Défenseur et Consolateur.\nTu es le Roi de gloire, ô Christ,\ntu es le Fils éternel du Père.\nTu n’as pas craint de naître d’une Vierge pour libérer l’homme.\nAprès avoir vaincu la mort,\ntu as ouvert aux croyants le Royaume des cieux.\nTu sièges à la droite de Dieu dans la gloire du Père.\nNous croyons que tu viendras pour le jugement.\nAussi nous te supplions : viens au secours de tes serviteurs\nque tu as rachetés par ton sang précieux.\nAvec tes saints, accueille-nous dans la gloire éternelle."
+   "texto": "À toi Dieu, notre louange !\nNous t’acclamons, tu es Seigneur !\nÀ toi Père éternel,\nl’hymne de l’univers.\nDevant toi se prosternent les archanges,\nles anges et les esprits des cieux ;\nils te rendent grâce ;\nils adorent et ils chantent :\nSaint, Saint, Saint, le Seigneur,\nDieu de l’univers ;\nle ciel et la terre sont remplis de ta gloire.\nC’est toi que les Apôtres glorifient,\ntoi que proclament les prophètes,\ntoi dont témoignent les martyrs ;\nc’est toi que par le monde entier\nl’Église annonce et reconnaît.\nDieu, nous t’adorons :\nPère infiniment saint,\nFils éternel et bien-aimé,\nEsprit de puissance et de paix.\nChrist, le Fils du Dieu vivant,\nle Seigneur de la gloire,\ntu n’as pas craint de prendre chair\ndans le corps d’une vierge\npour libérer l’humanité captive.\nPar ta victoire sur la mort,\ntu as ouvert à tout croyant\nles portes du Royaume ;\ntu règnes à la droite du Père ;\ntu viendras pour le jugement.\nMontre-toi le défenseur et l’ami\ndes hommes sauvés par ton sang :\nprends-les avec tous les saints\ndans ta joie et dans ta lumière."
   },
   {
    "id": "bendito",
@@ -314,7 +314,7 @@
    "id": "louvores_divinos",
    "titulo": "Louanges divines (Béni soit Dieu)",
    "categoria": "ladainhas_louvores",
-   "texto": "Béni soit Dieu.\nBéni soit son saint nom.\nBéni soit Jésus Christ, vrai Dieu et vrai homme.\nBéni soit le nom de Jésus.\nBéni soit son très sacré Cœur.\nBéni soit son très précieux Sang.\nBéni soit Jésus au très saint Sacrement de l’autel.\nBéni soit l’Esprit Saint Paraclet.\nBénie soit la grande Mère de Dieu, Marie très sainte.\nBénie soit sa sainte et immaculée Conception.\nBénie soit sa glorieuse Assomption.\nBéni soit le nom de Marie, Vierge et Mère.\nBéni soit saint Joseph, son très chaste époux.\nBéni soit Dieu dans ses anges et dans ses saints."
+   "texto": "Dieu soit béni.\nBéni soit son saint nom.\nBéni soit Jésus Christ, vrai Dieu et vrai homme.\nBéni soit le nom de Jésus.\nBéni soit son Sacré-Cœur.\nBéni soit son très précieux Sang.\nBéni soit Jésus-Christ dans le très saint Sacrement de l’autel.\nBéni soit le Saint-Esprit Consolateur.\nBénie soit l’auguste Mère de Dieu, la très sainte Vierge Marie.\nBénie soit sa sainte et immaculée Conception.\nBénie soit sa glorieuse Assomption.\nBéni soit le nom de Marie, Vierge et Mère.\nBéni soit saint Joseph, son très chaste époux.\nBéni soit Dieu dans ses anges et dans ses saints."
   },
   {
    "id": "ato_de_contricao",
