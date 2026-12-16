@@ -4,18 +4,17 @@
 > Tudo aqui foi conferido no código do app (ramo plano-6) e em `site/privacidade.html`.
 
 ## Nome do app (até 30 caracteres)
-Rosário Vivo: Sem Anúncios
+Rosário Vivo: Terço e Liturgia
 
-> 26 caracteres. É o nome com que o app foi criado na Play Console.
-> "Rosário Vivo: Terço sem Anúncios" teria 32 (a Play aceita no máximo 30), por isso "Terço"
-> abre a descrição curta. "Grátis" NÃO vai no nome nem no ícone (regra da Play sobre preço e
-> promoção no título); ele aparece na descrição curta, na 1ª linha da descrição, na imagem de
-> destaque e na 1ª imagem da galeria.
+> 30 caracteres (o máximo). Trocado em 16/12 a pedido do dono: o nome antigo
+> "Rosário Vivo: Sem Anúncios" não dizia para que serve o app. "Terço" e "liturgia" são o que
+> as pessoas procuram. "Grátis" e "sem anúncios" NÃO vão no nome (a regra da Play proíbe
+> palavras de preço e promoção no título); eles abrem a descrição curta e aparecem nas imagens.
 
 ## Descrição curta (até 80 caracteres)
-Terço com voz, liturgia do dia e novenas. Grátis, sem anúncios e sem cadastro.
+Grátis e sem anúncios: terço com voz, liturgia diária, novenas e orações.
 
-> 78 caracteres.
+> 73 caracteres.
 
 ## Descrição completa (até 4000 caracteres)
 
