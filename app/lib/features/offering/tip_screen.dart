@@ -102,14 +102,8 @@ class _TipScreenState extends ConsumerState<TipScreen> {
             alignment: WrapAlignment.center,
             children: [
               for (final (label, page) in [
-                (
-                  l.termsOfUse,
-                  es ? 'terminos.html' : 'termos.html',
-                ),
-                (
-                  l.privacyPolicy,
-                  es ? 'privacidad.html' : 'privacidade.html',
-                ),
+                (l.termsOfUse, es ? 'terminos.html' : 'termos.html'),
+                (l.privacyPolicy, es ? 'privacidad.html' : 'privacidade.html'),
               ])
                 TextButton(
                   style: TextButton.styleFrom(minimumSize: const Size(96, 56)),

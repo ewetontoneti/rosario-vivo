@@ -8,6 +8,8 @@ const _allowedFiles = {
   'lib/features/liturgy/labels_pt.dart',
   'lib/features/liturgy/labels_es.dart',
   'lib/features/liturgy/refs_es.dart',
+  'lib/features/liturgy/labels_en.dart',
+  'lib/features/liturgy/refs_en.dart',
 };
 
 /// Uma linha com este marcador não é texto da tela (por exemplo, uma tabela

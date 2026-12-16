@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/prayers/prayers_content.dart';
 
 import 'package:rosario_vivo/features/novenas/novena_progress.dart';
@@ -99,11 +100,14 @@ void main() {
     for (final f in Directory('assets/conteudo/calendarios').listSync()) {
       if (f is! File ||
           !f.path.endsWith('.json') ||
-          f.uri.pathSegments.last.startsWith('nomes_')) {
+          !RegExp(r'^[A-Z]{2}\.json$').hasMatch(f.uri.pathSegments.last)) {
         continue;
       }
       final j = read(f.path);
       final code = j['codigo'] as String;
+      // Os países só de língua inglesa são testados com os santos em inglês
+      // (Tarefa 3 do plano do inglês).
+      if (!kSpanishCountries.contains(code)) continue;
       for (final e in (j['propio'] as List? ?? const [])) {
         n++;
         final id = e['id'] as String;

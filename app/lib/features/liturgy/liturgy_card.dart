@@ -71,7 +71,14 @@ class LiturgyCard extends ConsumerWidget {
       onPressed: () async {
         final ok = await ref
             .read(linkPortProvider)
-            .open(Uri.parse(readingsUrlFor(ref.read(appLanguageProvider))));
+            .open(
+              Uri.parse(
+                readingsUrlFor(
+                  ref.read(appLanguageProvider),
+                  ref.read(calendarCountryProvider),
+                ),
+              ),
+            );
         if (!ok && context.mounted) {
           ScaffoldMessenger.of(
             context,

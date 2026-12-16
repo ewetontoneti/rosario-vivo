@@ -5,11 +5,15 @@ import 'dart:convert';
 
 import '../../core/locale_choice.dart';
 import 'calendar.dart';
+import 'refs_en.dart';
 import 'refs_es.dart';
 
 /// A referência como o idioma do app a mostra (em português, a da CNBB).
-String readingRefFor(AppLanguage language, String ref) =>
-    language == AppLanguage.es ? refEs(ref) : ref;
+String readingRefFor(AppLanguage language, String ref) => switch (language) {
+  AppLanguage.pt => ref,
+  AppLanguage.es => refEs(ref),
+  AppLanguage.en => refEn(ref),
+};
 
 enum ReadingKind { first, psalm, second, gospel }
 

@@ -1,8 +1,10 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/liturgy/calendar.dart';
+import 'package:rosario_vivo/features/liturgy/labels_en.dart';
 import 'package:rosario_vivo/features/liturgy/readings.dart';
 import 'package:rosario_vivo/features/liturgy/rules_loader.dart';
 
@@ -67,7 +69,7 @@ void main() {
   test(
     'every_country_json_has_no_brazil_only',
     () {
-      for (final code in kSpanishCountries) {
+      for (final code in {...kSpanishCountries, ...kEnglishCountries}) {
         final r = rulesOf(code);
         expect(r.removed.containsAll(brazilOnlyIds), isTrue, reason: code);
         for (
@@ -350,11 +352,166 @@ void main() {
     );
   });
 
+  test('english_countries_known_days', () {
+    const s = Rank.solemnity, f = Rank.feast, m = Rank.memorial;
+    const o = Rank.optionalMemorial;
+    // Datas das fontes em docs/pesquisa/calendarios-en/<PAIS>.md (gcatholic e
+    // Universalis; a conferência quando o .md diz "read"). Dias 2026-2027.
+    final cases = <(String, int, int, int, String, Rank)>[
+      // Filipinas
+      ('PH', 2026, 9, 28, 'lawrence_ruiz_and_companions_martyrs', f),
+      ('PH', 2027, 9, 28, 'lawrence_ruiz_and_companions_martyrs', f),
+      ('PH', 2026, 10, 21, 'pedro_calungsod_martyr', f),
+      ('PH', 2027, 10, 21, 'pedro_calungsod_martyr', f),
+      ('PH', 2026, 1, 9, 'jesus_nazareno', f),
+      ('PH', 2027, 1, 17, 'santo_nino', f),
+      ('PH', 2027, 1, 3, 'epiphany', s),
+      ('PH', 2027, 5, 9, 'ascension_of_the_lord', s),
+      ('PH', 2027, 5, 30, 'corpus_christi', s),
+      // Estados Unidos (nomes e 2 memórias em inglês)
+      ('US', 2026, 12, 12, 'our_lady_of_guadalupe', f),
+      ('US', 2026, 1, 5, 'john_neumann', m),
+      ('US', 2026, 7, 14, 'kateri_tekakwitha', m),
+      ('US', 2027, 5, 9, 'ascension_of_the_lord', s),
+      ('US', 2026, 11, 13, 'frances_xavier_cabrini', m),
+      ('US', 2027, 11, 13, 'frances_xavier_cabrini', m),
+      ('US', 2026, 1, 4, 'epiphany', s),
+      // Inglaterra e País de Gales
+      ('GB', 2026, 4, 23, 'george_of_lydda_martyr', s),
+      ('GB', 2027, 4, 23, 'george_of_lydda_martyr', s),
+      ('GB', 2027, 1, 6, 'epiphany', s),
+      ('GB', 2027, 5, 6, 'ascension_of_the_lord', s),
+      ('GB', 2027, 5, 30, 'corpus_christi', s),
+      ('GB', 2026, 3, 17, 'patrick_of_ireland_bishop', f),
+      ('GB', 2026, 9, 24, 'our_lady_of_walsingham', f),
+      ('GB', 2027, 6, 22, 'john_fisher_bishop_and_thomas_more_martyrs', f),
+      // Irlanda
+      ('IE', 2026, 3, 17, 'patrick_of_ireland_bishop', s),
+      ('IE', 2027, 3, 17, 'patrick_of_ireland_bishop', s),
+      ('IE', 2027, 2, 1, 'brigid_of_kildare_abbess', f),
+      ('IE', 2026, 8, 17, 'our_lady_of_knock', m),
+      ('IE', 2026, 6, 9, 'columba_of_iona_abbot', f),
+      ('IE', 2026, 11, 6, 'all_saints_of_ireland', f),
+      ('IE', 2027, 5, 9, 'ascension_of_the_lord', s),
+      // Austrália
+      ('AU', 2026, 8, 8, 'mary_of_the_cross_mackillop_religious', s),
+      ('AU', 2027, 8, 8, 'mary_of_the_cross_mackillop_religious', s),
+      ('AU', 2026, 3, 17, 'patrick_of_ireland_bishop', s),
+      ('AU', 2027, 5, 24, 'our_lady_help_of_christians', s),
+      ('AU', 2026, 4, 28, 'peter_chanel_priest', m),
+      ('AU', 2026, 5, 17, 'ascension_of_the_lord', s),
+      // Canadá
+      ('CA', 2026, 12, 12, 'our_lady_of_guadalupe', f),
+      (
+        'CA',
+        2026,
+        9,
+        26,
+        'john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs',
+        f,
+      ),
+      ('CA', 2027, 7, 26, 'joachim_and_anne_parents_of_mary', f),
+      ('CA', 2026, 10, 16, 'marguerite_dyouville_religious', m),
+      ('CA', 2026, 1, 7, 'andre_bessette', m),
+      ('CA', 2027, 4, 17, 'kateri_tekakwitha', m),
+      // Nigéria
+      ('NG', 2026, 1, 20, 'cyprian_michael_iwene_tansi_priest', f),
+      ('NG', 2026, 3, 17, 'patrick_of_ireland_bishop', f),
+      ('NG', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('NG', 2026, 10, 1, 'our_lady_queen_of_nigeria', s),
+      ('NG', 2027, 10, 1, 'our_lady_queen_of_nigeria', s),
+      ('NG', 2026, 11, 6, 'all_saints_of_africa', m),
+      ('NG', 2027, 5, 6, 'ascension_of_the_lord', s),
+      // Índia
+      ('IN', 2026, 7, 3, 'thomas_apostle', s),
+      ('IN', 2026, 12, 3, 'francis_xavier_priest', f),
+      ('IN', 2026, 7, 28, 'alphonsa_of_the_immaculate_conception_virgin', m),
+      ('IN', 2026, 5, 17, 'ascension_of_the_lord', s),
+      // Uganda
+      ('UG', 2026, 6, 3, 'charles_lwanga_and_companions_martyrs', s),
+      ('UG', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('UG', 2026, 11, 6, 'all_saints_of_africa', m),
+      // Tanzânia
+      ('TZ', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('TZ', 2026, 11, 6, 'all_saints_of_africa', m),
+      ('TZ', 2027, 5, 9, 'ascension_of_the_lord', s),
+      // Quênia
+      ('KE', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('KE', 2026, 11, 6, 'all_saints_of_africa', m),
+      ('KE', 2027, 5, 30, 'corpus_christi', s),
+      // Nova Zelândia
+      ('NZ', 2027, 4, 28, 'peter_chanel_priest', f),
+      ('NZ', 2026, 8, 8, 'mary_of_the_cross_mackillop_religious', f),
+      ('NZ', 2027, 3, 17, 'patrick_of_ireland_bishop', f),
+      ('NZ', 2027, 5, 9, 'ascension_of_the_lord', s),
+      // Gana (Ascensão e Corpus Christi na quinta)
+      ('GH', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('GH', 2027, 5, 6, 'ascension_of_the_lord', s),
+      ('GH', 2027, 5, 27, 'corpus_christi', s),
+      // Zâmbia
+      ('ZM', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('ZM', 2026, 11, 6, 'all_saints_of_africa', m),
+      ('ZM', 2027, 5, 9, 'ascension_of_the_lord', s),
+      // Malawi
+      ('MW', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('MW', 2026, 11, 6, 'all_saints_of_africa', m),
+      ('MW', 2027, 5, 30, 'corpus_christi', s),
+      // África do Sul
+      ('ZA', 2026, 4, 30, 'our_lady_mother_of_africa', f),
+      ('ZA', 2027, 2, 1, 'benedict_daswa_martyr', m),
+      ('ZA', 2026, 10, 10, 'daniel_comboni_bishop', m),
+      ('ZA', 2027, 5, 30, 'corpus_christi', s),
+      ('ZA', 2026, 8, 16, 'assumption_of_the_blessed_virgin_mary', s),
+    ];
+    for (final (code, y, mo, dd, id, rank) in cases) {
+      expectDay(rulesOf(code), y, mo, dd, id, rank);
+    }
+    expect(o, Rank.optionalMemorial);
+  });
+
+  test('us_in_english_adds_the_two_missing_memorials', () {
+    final extra =
+        jsonDecode(
+              File(
+                'assets/conteudo/calendarios/US.en.missing_propio.json',
+              ).readAsStringSync(),
+            )
+            as List;
+    final en = rulesFromJson(
+      File('assets/conteudo/calendarios/US.json').readAsStringSync(),
+      extraProper: extra,
+    );
+    for (final (y, mo, dd, id) in [
+      (2027, 5, 10, 'damien_de_veuster_priest'),
+      (2027, 7, 5, 'elizabeth_of_portugal'),
+    ]) {
+      expect(
+        // Textos em inglês: o cache do ano é por país e por textos.
+        dayOf(
+          d(y, mo, dd),
+          santoral,
+          rules: en,
+          labels: const EnLabels(),
+        ).optional.map((c) => c.id),
+        contains(id),
+        reason: id,
+      );
+      expect(
+        day(us, y, mo, dd).optional.map((c) => c.id),
+        isNot(contains(id)),
+        reason: '$id não entra no espanhol',
+      );
+    }
+  });
+
   test(
     'national_proper_always_has_readings',
     () {
       final falhas = <String>[];
-      for (final code in kSpanishCountries.followedBy(['ROMANO'])) {
+      for (final code in {
+        ...kSpanishCountries,
+        ...kEnglishCountries,
+      }.followedBy(['ROMANO'])) {
         final f = File('assets/conteudo/calendarios/$code.json');
         final r = f.existsSync()
             ? rulesFromJson(f.readAsStringSync())

@@ -8,28 +8,33 @@ import 'package:rosario_vivo/features/liturgy/liturgy_providers.dart';
 import '../../helpers/app_harness.dart';
 
 void main() {
-  test('nomes_pt cobre todo o próprio dos 21 países', () {
-    final names =
-        (jsonDecode(
-                  File(
-                    'assets/conteudo/calendarios/nomes_pt.json',
-                  ).readAsStringSync(),
-                )
-                as Map<String, dynamic>)
-            .cast<String, String>();
-    var total = 0;
-    for (final f in Directory(
-      'assets/conteudo/calendarios',
-    ).listSync().whereType<File>().where((f) => !f.path.contains('nomes_'))) {
-      final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
-      for (final e in (j['propio'] as List)) {
-        total++;
-        final k = '${j['codigo']}.${e['id']}';
-        expect(names[k], isNotNull, reason: k);
+  test(
+    'nomes_pt cobre todo o próprio dos 21 países em espanhol e dos 16 em inglês',
+    () {
+      final names =
+          (jsonDecode(
+                    File(
+                      'assets/conteudo/calendarios/nomes_pt.json',
+                    ).readAsStringSync(),
+                  )
+                  as Map<String, dynamic>)
+              .cast<String, String>();
+      var total = 0;
+      for (final f
+          in Directory('assets/conteudo/calendarios')
+              .listSync()
+              .whereType<File>()
+              .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))) {
+        final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+        for (final e in (j['propio'] as List)) {
+          total++;
+          final k = '${j['codigo']}.${e['id']}';
+          expect(names[k], isNotNull, reason: k);
+        }
       }
-    }
-    expect(names.length, total);
-  });
+      expect(names.length, total);
+    },
+  );
 
   test('PtLabels usa o nome em português do país antes do fallback', () {
     const l = PtLabels({

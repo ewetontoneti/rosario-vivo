@@ -34,11 +34,17 @@ LitColor _colorOf(String c) => switch (c) {
 };
 
 /// Lê o JSON de um país e devolve as regras dele.
-CalendarRules rulesFromJson(String source) {
+///
+/// [extraProper] soma entradas ao `propio` (no formato do JSON): os EUA em
+/// inglês ganham as 2 memórias que o `US.json` em espanhol não tem.
+CalendarRules rulesFromJson(
+  String source, {
+  List<dynamic> extraProper = const [],
+}) {
   final j = jsonDecode(source) as Map<String, dynamic>;
   final code = j['codigo'] as String;
   final proper = <String, SantoralEntry>{for (final r in grcRestore) r.id: r};
-  for (final e in (j['propio'] as List? ?? const [])) {
+  for (final e in [...(j['propio'] as List? ?? const []), ...extraProper]) {
     final id = e['id'] as String;
     final grade = e['grau'] as String;
     proper[id] = SantoralEntry(
@@ -69,17 +75,33 @@ CalendarRules rulesFromJson(String source) {
   );
 }
 
-/// Regras de todos os países de língua espanhola, por código. País sem JSON
-/// (ou com JSON ilegível) fica com o Calendário Romano Geral.
+/// Regras de todos os países de língua espanhola e inglesa, por código. País
+/// sem JSON (ou com JSON ilegível) fica com o Calendário Romano Geral. Com o
+/// app em inglês, os EUA somam `US.en.missing_propio.json`.
 final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
   ref,
 ) async {
   final load = ref.read(assetTextLoaderProvider);
+  final english = ref.watch(appLanguageProvider) == AppLanguage.en;
   final out = <String, CalendarRules>{};
-  for (final code in kSpanishCountries) {
+  for (final code in {...kSpanishCountries, ...kEnglishCountries}) {
     try {
       final text = await load('assets/conteudo/calendarios/$code.json');
-      out[code] = rulesFromJson(text);
+      var extra = <dynamic>[];
+      if (english && code == 'US') {
+        try {
+          extra =
+              jsonDecode(
+                    await load(
+                      'assets/conteudo/calendarios/US.en.missing_propio.json',
+                    ),
+                  )
+                  as List;
+        } catch (e) {
+          debugPrint('Memórias extras dos EUA não carregaram: $e');
+        }
+      }
+      out[code] = rulesFromJson(text, extraProper: extra);
     } catch (e) {
       debugPrint('Calendário $code não carregou, usando o Romano Geral: $e');
       out[code] = romanRules;

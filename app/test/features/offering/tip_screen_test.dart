@@ -85,7 +85,9 @@ void main() {
     ]);
   });
 
-  testWidgets('termos_e_privacidade_em_espanhol_abrem_as_paginas_es', (t) async {
+  testWidgets('termos_e_privacidade_em_espanhol_abrem_as_paginas_es', (
+    t,
+  ) async {
     final link = FakeLinkPort();
     await pumpApp(
       t,
