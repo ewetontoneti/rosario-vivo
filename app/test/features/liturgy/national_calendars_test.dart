@@ -354,7 +354,6 @@ void main() {
 
   test('english_countries_known_days', () {
     const s = Rank.solemnity, f = Rank.feast, m = Rank.memorial;
-    const o = Rank.optionalMemorial;
     // Datas das fontes em docs/pesquisa/calendarios-en/<PAIS>.md (gcatholic e
     // Universalis; a conferência quando o .md diz "read"). Dias 2026-2027.
     final cases = <(String, int, int, int, String, Rank)>[
@@ -466,7 +465,6 @@ void main() {
     for (final (code, y, mo, dd, id, rank) in cases) {
       expectDay(rulesOf(code), y, mo, dd, id, rank);
     }
-    expect(o, Rank.optionalMemorial);
   });
 
   test('us_in_english_adds_the_two_missing_memorials', () {
@@ -513,8 +511,18 @@ void main() {
         ...kEnglishCountries,
       }.followedBy(['ROMANO'])) {
         final f = File('assets/conteudo/calendarios/$code.json');
+        // Em inglês os EUA somam as 2 memórias que o calendário em espanhol
+        // não tem (Damien 10/5 e Elizabeth de Portugal 5/7).
+        final extra = code == 'US'
+            ? jsonDecode(
+                    File(
+                      'assets/conteudo/calendarios/US.en.missing_propio.json',
+                    ).readAsStringSync(),
+                  )
+                  as List
+            : const [];
         final r = f.existsSync()
-            ? rulesFromJson(f.readAsStringSync())
+            ? rulesFromJson(f.readAsStringSync(), extraProper: extra)
             : romanRules;
         for (
           var x = d(2026, 12, 1);

@@ -75,9 +75,13 @@ String dateLocale(AppLanguage l) => switch (l) {
   AppLanguage.en => 'en',
 };
 
-/// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/`.
-String contentPath(String file, AppLanguage l) =>
-    l == AppLanguage.es ? 'assets/conteudo/es/$file' : 'assets/conteudo/$file';
+/// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/` e
+/// `en` em `assets/conteudo/en/`.
+String contentPath(String file, AppLanguage l) => switch (l) {
+  AppLanguage.pt => 'assets/conteudo/$file',
+  AppLanguage.es => 'assets/conteudo/es/$file',
+  AppLanguage.en => 'assets/conteudo/en/$file',
+};
 
 /// Idioma do celular (nos testes é sobrescrito).
 final deviceLocaleProvider = Provider<Locale>(
