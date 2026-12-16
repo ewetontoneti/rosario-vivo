@@ -43,6 +43,9 @@ class PtLabels implements LiturgyLabels {
   };
 
   @override
+  String get cacheId => 'PtLabels';
+
+  @override
   String weekday(int wd) => _weekdays[wd - 1];
 
   @override

@@ -97,7 +97,7 @@ class Santoral {
 
   /// O que cai em [day] segundo as regras e o idioma; guardado por ano.
   List<_Cand> _on(DateTime day, CalendarRules rules, LiturgyLabels labels) {
-    final key = '${rules.code}|${labels.runtimeType}|${day.year}';
+    final key = '${rules.code}|${labels.cacheId}|${day.year}';
     return (_years[key] ??= _place(this, day.year, rules, labels))[day] ??
         const [];
   }

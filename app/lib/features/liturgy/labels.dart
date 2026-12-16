@@ -2,6 +2,9 @@ import 'dates.dart';
 
 /// Textos do calendário litúrgico num idioma.
 abstract class LiturgyLabels {
+  /// Chave do cache do santoral: textos diferentes não podem compartilhar.
+  String get cacheId => runtimeType.toString();
+
   /// Dia da semana; 1 = domingo.
   String weekday(int wd);
 

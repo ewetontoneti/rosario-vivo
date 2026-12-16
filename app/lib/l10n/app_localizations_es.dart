@@ -327,7 +327,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get readOnCnbb => 'Leer en el sitio de los obispos';
+  String get readOnCnbb => 'Leer el Evangelio del día';
 
   @override
   String get linkFailed => 'No se pudo abrir el sitio.';

@@ -82,6 +82,7 @@ flutter:
 
   assets:
     - assets/conteudo/
+    - assets/conteudo/es/
     - assets/arte/
     - assets/audio/leo/
     - assets/audio/elena/
