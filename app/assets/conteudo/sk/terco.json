@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Znamenie kríža",
+   "texto": "V mene Otca i Syna i Ducha Svätého. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Obetovanie ruženca",
+   "texto": "Božský Ježišu, obetujeme ti tento ruženec, ktorý sa chceme pomodliť, a rozjímame pri ňom o tajomstvách nášho vykúpenia. Vypros nám na príhovor Panny Márie, Božej Matky a našej Matky, čnosti, ktoré potrebujeme, aby sme ho dobre sa modlili, a milosť získať odpustky tejto svätej pobožnosti."
+  },
+  {
+   "id": "creio",
+   "titulo": "Verím v Boha",
+   "texto": "Verím v Boha, Otca všemohúceho, Stvoriteľa neba i zeme, i v Ježiša Krista, jeho jediného Syna, nášho Pána, ktorý sa počal z Ducha Svätého, narodil sa z Márie Panny, trpel za vlády Poncia Piláta, bol ukrižovaný, umrel a bol pochovaný. Zostúpil k zosnulým, tretieho dňa vstal z mŕtvych, vystúpil na nebesia, sedí po pravici Boha Otca všemohúceho, odtiaľ príde súdiť živých i mŕtvych. Verím v Ducha Svätého, v svätú Cirkev katolícku, v spoločenstvo svätých, v odpustenie hriechov, vo vzkriesenie tela a v život večný. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Otče náš",
+   "texto": "Otče náš, ktorý si na nebesiach, posväť sa meno tvoje, príď kráľovstvo tvoje, buď vôľa tvoja ako v nebi, tak i na zemi. Chlieb náš každodenný daj nám dnes a odpusť nám naše viny, ako i my odpúšťame svojim vinníkom, a neuveď nás do pokušenia, ale zbav nás zlého. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Zdravas, Mária",
+   "texto": "Zdravas, Mária, milosti plná, Pán s tebou, požehnaná si medzi ženami a požehnaný je plod života tvojho, Ježiš. Svätá Mária, Matka Božia, pros za nás hriešnych teraz i v hodinu smrti našej. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Sláva Otcu",
+   "texto": "Sláva Otcu i Synu i Duchu Svätému, ako bolo na počiatku, tak nech je i teraz i vždycky, i na veky vekov. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ó, Ježišu, odpusť nám",
+   "texto": "Ó, Ježišu, odpusť nám naše hriechy, zachráň nás od pekelného ohňa a priveď do neba všetky duše, najmä tie, ktoré najviac potrebujú tvoje milosrdenstvo."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Poďakovanie po ruženci",
+   "texto": "Nekonečne ti ďakujeme, vznešená Kráľovná, za dobrodenia, ktoré dostávame každý deň z tvojich štedrých rúk. Teraz i navždy nás prijmi pod svoju mocnú ochranu a aby sme ťa zaviazali ešte viac, pozdravujeme ťa modlitbou Zdravas, Kráľovná."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Zdravas, Kráľovná",
+   "texto": "Zdravas, Kráľovná, matka milosrdenstva; život náš i sladkosť a nádej naša, zdravas. K tebe voláme, hriešni synovia Evy, v tomto slzavom údolí stenajúci, plačúci. A preto teda, Orodovnica naša, obráť k nám tie svoje premilosrdné oči. A nám Ježiša, ktorý je požehnaný plod života tvojho, tam vo večnosti ukáž. Ó milostivá a nad všetky pobožná, ó presladká Panna, Matka Božia Mária.\nV. Oroduj za nás, svätá Božia Rodička.\nR. Aby sme sa stali hodní Kristových prisľúbení. Amen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Večný Otče",
+   "texto": "Večný Otče, obetujem ti Telo a Krv, Dušu i Božstvo tvojho najmilšieho Syna a nášho Pána Ježiša Krista na odčinenie našich hriechov i hriechov celého sveta."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Pre jeho bolestné umučenie",
+   "texto": "Pre jeho bolestné umučenie maj milosrdenstvo s nami i s celým svetom."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Svätý Bože",
+   "texto": "Svätý Bože, Svätý Mocný, Svätý Nesmrteľný, zmiluj sa nad nami i nad celým svetom."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Zvestovanie anjela Gabriela Panne Márii",
+    "referencia": "Lk 1,26-38"
+   },
+   {
+    "titulo": "Návšteva Panny Márie u Alžbety",
+    "referencia": "Lk 1,39-56"
+   },
+   {
+    "titulo": "Narodenie Ježiša v Betleheme",
+    "referencia": "Lk 2,1-20"
+   },
+   {
+    "titulo": "Obetovanie dieťaťa Ježiša v chráme",
+    "referencia": "Lk 2,22-38"
+   },
+   {
+    "titulo": "Nájdenie dvanásťročného Ježiša v chráme",
+    "referencia": "Lk 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Krst Ježiša v Jordáne",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Ježišovo zjavenie sa na svadbe v Káne",
+    "referencia": "Jn 2,1-12"
+   },
+   {
+    "titulo": "Ohlasovanie Božieho kráľovstva a výzva na obrátenie",
+    "referencia": "Mk 1,14-15"
+   },
+   {
+    "titulo": "Premenenie Ježiša",
+    "referencia": "Lk 9,28-36"
+   },
+   {
+    "titulo": "Ustanovenie Eucharistie",
+    "referencia": "Lk 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Ježišova smrteľná úzkosť v Getsemanskej záhrade",
+    "referencia": "Lk 22,39-46"
+   },
+   {
+    "titulo": "Bičovanie Ježiša",
+    "referencia": "Jn 19,1"
+   },
+   {
+    "titulo": "Korunovanie tŕním",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Ježiš nesie kríž na Golgotu",
+    "referencia": "Jn 19,16-17"
+   },
+   {
+    "titulo": "Ukrižovanie a smrť Ježiša",
+    "referencia": "Lk 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Zmŕtvychvstanie Ježiša",
+    "referencia": "Mk 16,1-8"
+   },
+   {
+    "titulo": "Nanebovstúpenie Ježiša",
+    "referencia": "Sk 1,6-11"
+   },
+   {
+    "titulo": "Zoslanie Ducha Svätého na Pannu Máriu a apoštolov",
+    "referencia": "Sk 2,1-4"
+   },
+   {
+    "titulo": "Nanebovzatie Panny Márie",
+    "referencia": "Zjv 12,1"
+   },
+   {
+    "titulo": "Korunovanie Panny Márie za Kráľovnú neba a zeme",
+    "referencia": "Zjv 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Radostné tajomstvá",
+  "luminosos": "Tajomstvá svetla",
+  "dolorosos": "Bolestné tajomstvá",
+  "gloriosos": "Slávnostné tajomstvá"
+ }
+}

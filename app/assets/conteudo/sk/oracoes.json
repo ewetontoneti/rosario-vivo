@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Základné modlitby"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Panna Mária"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Počas dňa"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Duch Svätý a Eucharistia"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Svätí a anjeli"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litánie a chvály"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Ľútosť a dôvera"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Za druhých"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Znamenie kríža",
+   "categoria": "essenciais",
+   "texto": "V mene Otca i Syna i Ducha Svätého. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Otče náš",
+   "categoria": "essenciais",
+   "texto": "Otče náš, ktorý si na nebesiach, posväť sa meno tvoje, príď kráľovstvo tvoje, buď vôľa tvoja ako v nebi, tak i na zemi. Chlieb náš každodenný daj nám dnes a odpusť nám naše viny, ako i my odpúšťame svojim vinníkom, a neuveď nás do pokušenia, ale zbav nás zlého. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Zdravas, Mária",
+   "categoria": "essenciais",
+   "texto": "Zdravas, Mária, milosti plná, Pán s tebou, požehnaná si medzi ženami a požehnaný je plod života tvojho, Ježiš. Svätá Mária, Matka Božia, pros za nás hriešnych teraz i v hodinu smrti našej. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Sláva Otcu",
+   "categoria": "essenciais",
+   "texto": "Sláva Otcu i Synu i Duchu Svätému, ako bolo na počiatku, tak nech je i teraz i vždycky, i na veky vekov. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Verím v Boha",
+   "categoria": "essenciais",
+   "texto": "Verím v Boha, Otca všemohúceho, Stvoriteľa neba i zeme, i v Ježiša Krista, jeho jediného Syna, nášho Pána, ktorý sa počal z Ducha Svätého, narodil sa z Márie Panny, trpel za vlády Poncia Piláta, bol ukrižovaný, umrel a bol pochovaný. Zostúpil k zosnulým, tretieho dňa vstal z mŕtvych, vystúpil na nebesia, sedí po pravici Boha Otca všemohúceho, odtiaľ príde súdiť živých i mŕtvych. Verím v Ducha Svätého, v svätú Cirkev katolícku, v spoločenstvo svätých, v odpustenie hriechov, vo vzkriesenie tela a v život večný. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ó, Ježišu, odpusť nám",
+   "categoria": "essenciais",
+   "texto": "Ó, Ježišu, odpusť nám naše hriechy, zachráň nás od pekelného ohňa a priveď do neba všetky duše, najmä tie, ktoré najviac potrebujú tvoje milosrdenstvo."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Úkon viery",
+   "categoria": "essenciais",
+   "texto": "Pane, Bože, pevne verím a vyznávam všetko, čo svätá katolícka Cirkev predkladá na uverenie, lebo ty, Bože, si to všetko zjavil, ty, ktorý si večná pravda a múdrosť, čo sa nemôže ani mýliť, ani oklamať. V tejto viere chcem žiť a umrieť. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Úkon nádeje",
+   "categoria": "essenciais",
+   "texto": "Pane, Bože, dúfam, že mi z tvojej milosti odpustíš všetky hriechy a po tomto živote ma urobíš účastným večného šťastia, lebo si to prisľúbil ty, ktorý si nekonečne mocný, verný, dobrotivý a milosrdný. V tejto nádeji chcem žiť a umrieť. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Úkon lásky",
+   "categoria": "essenciais",
+   "texto": "Pane, Bože, milujem ťa nado všetko a svojho blížneho pre teba, lebo ty si najvyššie, nekonečné a najdokonalejšie dobro, hodné každej lásky. V tejto láske chcem žiť a umrieť. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Zdravas, Kráľovná",
+   "categoria": "nossa_senhora",
+   "texto": "Zdravas, Kráľovná, matka milosrdenstva; život náš i sladkosť a nádej naša, zdravas. K tebe voláme, hriešni synovia Evy, v tomto slzavom údolí stenajúci, plačúci. A preto teda, Orodovnica naša, obráť k nám tie svoje premilosrdné oči. A nám Ježiša, ktorý je požehnaný plod života tvojho, tam vo večnosti ukáž. Ó milostivá a nad všetky pobožná, ó presladká Panna, Matka Božia Mária.\nV. Oroduj za nás, svätá Božia Rodička.\nR. Aby sme sa stali hodní Kristových prisľúbení. Amen."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Pod tvoju ochranu",
+   "categoria": "nossa_senhora",
+   "texto": "Pod tvoju ochranu sa utiekame, svätá Božia Rodička, neodvracaj zrak od našich prosieb, pomôž nám v núdzi a z každého nebezpečenstva nás vysloboď, ty Panna slávna a požehnaná. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Spomeň si, Panna Mária",
+   "categoria": "nossa_senhora",
+   "texto": "Spomeň si, svätá Panna Mária, že nikdy nebolo počuť, žeby bol niekto opustený, kto sa utiekal pod tvoju ochranu, teba prosil o pomoc a žiadal o tvoje orodovanie. Povzbudený touto dôverou aj ja sa utiekam k tebe, Matka, Panna panien; k tebe prichádzam, pred tebou stojím ako úbohý a kajúci hriešnik. Matka večného Slova, neodmietni moje slová, ale ma milostivo vypočuj a vyslyš. Amen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Zasvätenie Panne Márii",
+   "categoria": "nossa_senhora",
+   "texto": "Ó Pani moja, ó Matka moja, celý sa ti odovzdávam a na dôkaz svojej lásky k tebe ti dnes zasväcujem svoje oči, svoje uši, svoje ústa, svoje srdce a celú svoju bytosť. A pretože som tvoj, ó neporovnateľná Matka, chráň ma a bráň ako svoj majetok. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Máriin chválospev, Lk 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Velebí moja duša Pána\na môj duch jasá v Bohu, mojom Spasiteľovi,\nlebo zhliadol na poníženosť svojej služobnice.\nHľa, od tejto chvíle blahoslaviť ma budú všetky pokolenia,\nlebo veľké veci mi urobil ten, ktorý je mocný,\na sväté je jeho meno\na jeho milosrdenstvo z pokolenia na pokolenie\ns tými, čo sa ho boja.\nUkázal silu svojho ramena,\nrozptýlil tých, čo v srdci pyšne zmýšľajú.\nMocnárov zosadil z trónov\na povýšil ponížených.\nHladných nakŕmil dobrotami\na bohatých prepustil naprázdno.\nUjal sa Izraela, svojho služobníka,\nlebo pamätá na svoje milosrdenstvo,\nako sľúbil našim otcom,\nAbrahámovi a jeho potomstvu naveky.\nSláva Otcu i Synu i Duchu Svätému, ako bolo na počiatku, tak nech je i teraz i vždycky, i na veky vekov. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "Ó Mária, počatá bez hriechu",
+   "categoria": "nossa_senhora",
+   "texto": "Ó Mária, počatá bez poškvrny dedičného hriechu, oroduj za nás, čo sa k tebe utiekame."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Obetovanie ruženca",
+   "categoria": "nossa_senhora",
+   "texto": "Božský Ježišu, obetujeme ti tento ruženec, ktorý sa chceme pomodliť, a rozjímame pri ňom o tajomstvách nášho vykúpenia. Vypros nám na príhovor Panny Márie, Božej Matky a našej Matky, čnosti, ktoré potrebujeme, aby sme ho dobre sa modlili, a milosť získať odpustky tejto svätej pobožnosti."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Poďakovanie po ruženci",
+   "categoria": "nossa_senhora",
+   "texto": "Nekonečne ti ďakujeme, vznešená Kráľovná, za dobrodenia, ktoré dostávame každý deň z tvojich štedrých rúk. Teraz i navždy nás prijmi pod svoju mocnú ochranu a aby sme ťa zaviazali ešte viac, pozdravujeme ťa modlitbou Zdravas, Kráľovná."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "K Sedembolestnej Panne Márii",
+   "categoria": "nossa_senhora",
+   "texto": "Sedembolestná Panna Mária, Matka Božia a naša Matka, patrónka Slovenska, pozri s láskou na svoje deti. Predlož Ježišovi naše potreby, naše radosti i naše bolesti. Chráň naše rodiny, potešuj trpiacich a nauč nás zostať s tebou pod krížom a robiť všetko, čo nám povie tvoj Syn. Pre tajomstvo tvojich bolestí vypros nám milosrdenstvo u Boha Otca. Amen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Ranné obetovanie dňa",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Božské Srdce Ježišovo, skrze Nepoškvrnené Srdce Márie ti obetujem modlitby, skutky a utrpenia tohto dňa na odčinenie urážok, ktoré ti boli spôsobené, a za všetky úmysly, v ktorých sa neustále obetuješ na oltári. Obetujem ti ich osobitne na úmysly Svätého Otca. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Po zobudení",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Bože môj, ďakujem ti za tento nový deň a za nočný odpočinok. Nech všetko, čo dnes urobím, slúži na tvoju slávu. Chráň ma pred hriechom, daj mi trpezlivosť so všetkými a nauč ma spoznávať tvoju prítomnosť v každej chvíli. Panna Mária, moja Matka, sprevádzaj ma. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Pred denným úsilím",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Pane, požehnaj prácu a povinnosti, ktoré sa chystám začať. Daj mi ochotu, pozornosť a dobrú náladu, aby som všetko robil s láskou a čestne a aby moje úsilie slúžilo dobru mojej rodiny a mojich bratov a sestier. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Pri odchode z domu",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Pane, ochraňuj môj odchod i môj návrat. Sprevádzaj ma na ceste, vysloboď ma z každého nebezpečenstva a daj, aby som každému, koho stretnem, priniesol tvoj pokoj. Svätý anjel strážca, chráň ma. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Pred jedlom",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Požehnaj nás, Pane, i tieto dary, ktoré budeme jesť z tvojej dobroty. Skrze Krista, nášho Pána. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Po jedle",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Ďakujeme ti, všemohúci Bože, za všetky tvoje dobrodenia, ty, ktorý žiješ a kraľuješ na veky vekov. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Anjel Pána",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Anjel Pána zvestoval Panne Márii,\nR. a ona počala z Ducha Svätého.\nZdravas, Mária…\nV. Hľa, služobnica Pána,\nR. nech sa mi stane podľa tvojho slova.\nZdravas, Mária…\nV. A Slovo sa telom stalo,\nR. a prebývalo medzi nami.\nZdravas, Mária…\nV. Oroduj za nás, svätá Božia Rodička.\nR. Aby sme sa stali hodní Kristových prisľúbení.\nModlime sa. Bože, z anjelovho zvestovania vieme, že tvoj Syn, Ježiš Kristus, sa stal človekom; prosíme ťa, vlej nám do duše svoju milosť, aby nás jeho umučenie a kríž priviedli k slávnemu vzkrieseniu. Skrze Krista, nášho Pána. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Raduj sa, nebies Kráľovná (Regina Caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Raduj sa, nebies Kráľovná, aleluja.\nR. Lebo koho si nosila, aleluja,\nV. z mŕtvych vstal, jak predpovedal, aleluja.\nR. Pros, aby nás k sebe prijal, aleluja.\nV. Raduj sa a veseľ sa, Panna Mária, aleluja.\nR. Lebo Pán naozaj vstal z mŕtvych, aleluja.\nModlime sa. Bože, ty si zmŕtvychvstaním svojho Syna, nášho Pána Ježiša Krista, potešil celý svet; prosíme ťa, daj, aby sme na príhovor jeho Rodičky Panny Márie dosiahli radosti večného života. Skrze Krista, nášho Pána. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Večerná modlitba",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Bože môj, na konci tohto dňa ti ďakujem za všetky dobrodenia, ktoré som dostal z tvojej dobroty.\nProsím o odpustenie za zlo, ktoré som urobil, i za dobro, ktoré som zanedbal. Zo srdca ľutujem a s pomocou tvojej milosti sa rozhodujem byť zajtra lepší.\nChráň ma počas tejto noci, mňa i všetkých, ktorých milujem. Daj odpočinok unaveným, úľavu chorým a večný pokoj zosnulým.\nDo tvojich rúk, Pane, porúčam svojho ducha. Panna Mária a môj svätý anjel strážca nech nado mnou bdejú. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Príď, Duchu Svätý",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Príď, Duchu Svätý, naplň srdcia svojich veriacich a zapáľ v nich oheň svojej lásky.\nV. Zošli svojho Ducha a všetko bude stvorené.\nR. A obnovíš tvárnosť zeme.\nModlime sa. Bože, ty osvecuješ srdcia veriacich svetlom Ducha Svätého; daj, prosíme, aby sme v tomto Duchu poznávali, čo je správne, a vždy sa radovali z jeho útechy a posily. Skrze Krista, nášho Pána. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Prosba o dary Ducha Svätého",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Duchu Svätý, ktorý vychádzaš z Otca i Syna, príď bývať vo mne. Daj mi múdrosť, aby som volil dobro, rozum, aby som chápal Božie slovo, radu v pochybnostiach, silu v skúškach, poznanie, aby som veci videl tak, ako ich vidí Boh, nábožnosť, aby som sa modlil s láskou, a bázeň pred Bohom, aby som sa od neho nikdy neodlúčil. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Duša Kristova",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Duša Kristova, posväť ma.\nTelo Kristovo, spas ma.\nKrvi Kristova, opoj ma.\nVodo z boku Kristovho, umy ma.\nUmučenie Kristovo, posilni ma.\nÓ dobrý Ježišu, vyslyš ma.\nVo svojich ranách ma ukry.\nNedopusť, aby som sa od teba odlúčil.\nPred zlým nepriateľom ma bráň.\nV hodine mojej smrti ma zavolaj\na povedz mi, aby som prišiel k tebe,\naby som ťa so všetkými tvojimi svätými chválil\nna veky vekov. Amen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Duchovné prijímanie",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Ježišu môj, verím, že si prítomný v Najsvätejšej sviatosti oltárnej. Milujem ťa nado všetko a túžim ťa prijať do svojej duše. Pretože ťa teraz nemôžem prijať vo sviatosti, príď aspoň duchovne do môjho srdca. Ako keby som ťa už prijal, objímam ťa a celý sa s tebou spájam. Nedopusť, aby som sa od teba niekedy odlúčil. Amen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Modlitba anjela (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Bože môj, verím, klaniam sa, dúfam a milujem ťa. Prosím ťa o odpustenie pre tých, ktorí neveria, neklaňajú sa, nedúfajú a nemilujú ťa."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Vďaky a chvály",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Nech sú v každej chvíli vzdávané vďaky a chvály Najsvätejšej a Najbožskejšej sviatosti."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Pred svätou omšou",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Pane Ježišu, idem na svätú omšu, pamiatku tvojho umučenia, smrti a zmŕtvychvstania. Otvor moje srdce, aby som počúval tvoje slovo, spojil sa s tvojou obetou a prijal ťa s vierou a láskou. Odožeň odo mňa roztržitosť a daj, aby som z tvojho domu odišiel viac podobný tebe. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Po svätom prijímaní",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Pane Ježišu, klaniam sa ti, prítomnému vo mne, a ďakujem ti, že si prišiel do môjho srdca. Zostaň so mnou, posilni moju vieru a pomáhaj mi dnes žiť ako tvoj učeník. Odovzdávam ti svoj život, svoju rodinu a všetky svoje úmysly. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Pred Oltárnou sviatosťou",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Pane Ježišu, skutočne prítomný v Eucharistii, klaniam sa ti a milujem ťa. Som tu pred tebou taký, aký som, a so všetkým, čo nosím v srdci. Pozri na mňa, poteš ma a nauč ma zotrvávať s tebou. Buď zvelebený naveky. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Anjel strážca",
+   "categoria": "santos_anjos",
+   "texto": "Anjel Boží, strážca môj, prosím ťa: vždy pri mne stoj! Pomocnú mi ruku daj, vo všetkom mi pomáhaj, aby som vždy, v každej chvíli, viedol život Bohu milý. A tak tebou chránený, bol raz v nebi spasený. Amen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "K svätému Michalovi archanjelovi",
+   "categoria": "santos_anjos",
+   "texto": "Svätý Michal archanjel, bráň nás v boji, buď nám ochrancom proti zlobe a úkladom diabla. Pokorne prosíme, nech mu Boh ukáže svoju moc. A ty, knieža nebeských zástupov, Božou mocou zažeň do pekla satana a iných zlých duchov, ktorí sa na skazu duší potulujú po svete. Amen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "K svätému Jozefovi",
+   "categoria": "santos_anjos",
+   "texto": "K tebe sa utiekame, svätý Jozef, vo svojich súženiach a po tom, čo sme prosili o pomoc tvoju najsvätejšiu nevestu, s dôverou prosíme aj o tvoju ochranu. Pre posvätné puto lásky, ktoré ťa spojilo s nepoškvrnenou Pannou, Božou Matkou, a pre otcovskú lásku, ktorou si miloval dieťa Ježiša, vrúcne prosíme, aby si láskavo pozrel na dedičstvo, ktoré Ježiš Kristus získal svojou krvou, a svojou mocou a pomocou nám pomáhal v našich potrebách. Ochraňuj, starostlivý strážca Svätej rodiny, vyvolený ľud Ježiša Krista. Odvráť od nás, láskavý otče, každý omyl a neresť. Pomáhaj nám zhora, najmocnejší ochranca, v boji proti moci temnôt; a ako si kedysi zachránil pred smrťou ohrozený život dieťaťa Ježiša, tak teraz bráň svätú Božiu Cirkev pred nástrahami jej nepriateľov a pred každým protivenstvom. Každého z nás ochraňuj svojou stálou ochranou, aby sme na tvoj príklad a s tvojou pomocou mohli žiť čnostne, nábožne zomrieť a dosiahnuť v nebi večné blaženstvo. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "K svätému Antonovi",
+   "categoria": "santos_anjos",
+   "texto": "Slávny svätý Anton, priateľ chudobných a trpiacich, ty, ktorý si tak miloval Božie slovo, oroduj za nás u Ježiša. Vypros nám milosť, ktorú potrebujeme, ak je to na dobro našej duše, a pomáhaj nám znovu nájsť to, čo sme stratili, predovšetkým vieru, pokoj a lásku. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "K svätému Júdovi Tadeášovi",
+   "categoria": "santos_anjos",
+   "texto": "Svätý Júda Tadeáš, apoštol Ježiša, k tebe sa utiekajú tí, ktorí sú vo veľkej úzkosti. Pozri na mňa v tejto ťažkej chvíli a predlož Bohu moju prosbu. Daj, aby som s dôverou prijal vôľu Otca a nikdy nestratil nádej. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "K svätému Benediktovi",
+   "categoria": "santos_anjos",
+   "texto": "Slávny svätý Benedikt, otec mníchov a učiteľ modlitby, ty, ktorý si učil, aby sme nič nekládli pred lásku ku Kristovi, chráň nás pred úkladmi nepriateľa. Zbav náš dom každého zla a nauč nás spájať modlitbu s prácou v pokoji a pokore. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "K svätému dňa",
+   "categoria": "santos_anjos",
+   "texto": "Dobrotivý Bože, v svätých nám dávaš príklady života a priateľov v nebi; ďakujem ti za svätého, na ktorého si dnes spomíname. Na jeho príhovor mi daj nasledovať jeho čnosti a verne ísť za Ježišom, až kým neprídem do tvojho domu, kde ťa všetci svätí chvália naveky. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Loretánske litánie",
+   "categoria": "ladainhas_louvores",
+   "texto": "Pane, zmiluj sa nad nami.\nKriste, zmiluj sa nad nami.\nPane, zmiluj sa nad nami.\nKriste, vyslyš nás.\nKriste, vyslyš nás.\nOtče nebeský, Bože, zmiluj sa nad nami.\nSyn, Vykupiteľ sveta, Bože, zmiluj sa nad nami.\nDuchu Svätý, Bože, zmiluj sa nad nami.\nSvätá Trojica, jeden Bože, zmiluj sa nad nami.\nSvätá Mária, oroduj za nás.\nSvätá Božia Rodička,\nSvätá Panna panien,\nMatka Kristova,\nMatka Cirkvi,\nMatka milosrdenstva,\nMatka Božej milosti,\nMatka nádeje,\nMatka najčistejšia,\nMatka najnevinnejšia,\nMatka panenská,\nMatka nepoškvrnená,\nMatka hodná lásky,\nMatka obdivuhodná,\nMatka dobrej rady,\nMatka Stvoriteľa,\nMatka Spasiteľa,\nPanna najmúdrejšia,\nPanna hodná úcty,\nPanna hodná chvály,\nPanna mocná,\nPanna dobrotivá,\nPanna verná,\nZrkadlo spravodlivosti,\nSídlo múdrosti,\nPríčina našej radosti,\nPríbytok Ducha Svätého,\nPríbytok hoden cti,\nVznešený príbytok nábožnosti,\nRuža tajomná,\nVeža Dávidovho mesta,\nVeža zo slonovej kosti,\nDom zlatý,\nArcha zmluvy,\nBrána do neba,\nHviezda ranná,\nUzdravenie chorých,\nÚtočisko hriešnikov,\nÚtecha migrantov,\nÚtecha zarmútených,\nPomocnica kresťanov,\nKráľovná anjelov,\nKráľovná patriarchov,\nKráľovná prorokov,\nKráľovná apoštolov,\nKráľovná mučeníkov,\nKráľovná vyznávačov,\nKráľovná panien,\nKráľovná všetkých svätých,\nKráľovná počatá bez poškvrny dedičného hriechu,\nKráľovná nanebovzatá,\nKráľovná posvätného ruženca,\nKráľovná rodiny,\nKráľovná pokoja,\nBaránok Boží, ty snímaš hriechy sveta, zľutuj sa nad nami, Pane.\nBaránok Boží, ty snímaš hriechy sveta, vyslyš nás, Pane.\nBaránok Boží, ty snímaš hriechy sveta, zmiluj sa nad nami.\nV. Oroduj za nás, svätá Božia Rodička.\nR. Aby sme sa stali hodní Kristových prisľúbení.\nModlime sa. Pane a Bože náš, dopraj nám tešiť sa zo stáleho zdravia tela i duše a na mocný príhovor preblahoslavenej Panny Márie ochraňuj nás v ťažkostiach tohto života a priveď nás do večnej radosti. Skrze Krista, nášho Pána. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (Teba, Bože, chválime)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Teba, Bože, chválime,\nteba, Pane, velebíme,\nteba, večný Otče,\nuctieva celá zem.\nTebe všetci anjeli,\ntebe nebesia i všetky mocnosti,\ntebe cherubíni a serafíni\nbez prestania prespevujú:\nSvätý, svätý, svätý\nPán, Boh zástupov.\nPlné sú nebo i zem\ntvojej veleby a slávy.\nTeba oslavuje\nslávny zbor apoštolov;\nteba velebí\nveľký počet prorokov;\nteba chváli\nvznešený zástup mučeníkov;\nteba oslavuje\nsvätá Cirkev po celej zemi,\nteba, Otče,\nnesmierne velebeného,\ni tvojho milovaného,\npravého a jediného Syna,\naj Ducha Svätého,\nTešiteľa nášho.\nKriste,\nty si kráľ slávy.\nTy si Otcov Syn\nod večnosti.\nTy si neváhal vstúpiť do života Panny,\nstal si sa človekom, aby si vykúpil človeka.\nTy si zvíťazil nad smrťou\na otvoril si veriacim nebeské kráľovstvo.\nTy sedíš po pravici Boha\nv sláve svojho Otca.\nVeríme,\nže ako sudca ešte raz prídeš.\nPreto ťa prosíme, pomáhaj svojim služobníkom,\nktorých si vykúpil predrahou krvou.\nPripočítaj nás ku svojim svätým\nvo večnej sláve."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Nech je zvelebená Oltárna sviatosť",
+   "categoria": "ladainhas_louvores",
+   "texto": "Nech je zvelebená a chválená Najsvätejšia oltárna sviatosť, plod života prečistej Panny, svätej Márie. Amen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Božie chvály (Nech je pochválený Boh)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Nech je pochválený Boh.\nNech je pochválené Jeho sväté meno.\nNech je pochválený Ježiš Kristus, pravý Boh a pravý človek.\nNech je pochválené meno Ježiš.\nNech je pochválené Jeho Najsvätejšie Srdce.\nNech je pochválená Jeho Predrahá Krv.\nNech je pochválený Ježiš v Najsvätejšej sviatosti oltárnej.\nNech je pochválený Duch Svätý Potešiteľ.\nNech je pochválená slávna Matka Božia, Najsvätejšia Mária.\nNech je pochválené jej sväté Nepoškvrnené počatie.\nNech je pochválené jej slávne nanebovzatie.\nNech je pochválené meno Márie, Panny a Matky.\nNech je pochválený svätý Jozef, jej prečistý ženích.\nNech je pochválený Boh vo svojich anjeloch a svätých."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Úkon ľútosti",
+   "categoria": "arrependimento_confianca",
+   "texto": "Bože môj, z celého srdca ľutujem všetky svoje hriechy, a protivím sa im, lebo som si nimi nielen zaslúžil tresty, ktoré si spravodlivo určil, ale najmä som urazil teba, najvyššie dobro, hodné lásky nado všetko. Preto sa pevne rozhodujem, že s pomocou tvojej milosti už nebudem hrešiť a budem sa vyhýbať príležitostiam k hriechu. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Modlitba svätého Františka",
+   "categoria": "arrependimento_confianca",
+   "texto": "Pane, urob ma nástrojom svojho pokoja.\nKde je nenávisť, nech prinášam lásku;\nkde je urážka, odpustenie;\nkde je roztržka, jednotu;\nkde je pochybnosť, vieru;\nkde je blud, pravdu;\nkde je zúfalstvo, nádej;\nkde je smútok, radosť;\nkde je tma, svetlo.\nÓ Učiteľ, daj, aby som sa viac usiloval\ntešiť než byť tešený;\nchápať než byť chápaný;\nmilovať než byť milovaný.\nLebo kto dáva, dostáva;\nkto odpúšťa, tomu je odpustené;\na kto umiera, rodí sa pre večný život."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Ježišu, tichý a pokorný",
+   "categoria": "arrependimento_confianca",
+   "texto": "Ježišu, tichý a pokorného srdca, daj, aby sa naše srdce podobalo tvojmu."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Pred spoveďou",
+   "categoria": "arrependimento_confianca",
+   "texto": "Pane, ty nechceš smrť hriešnika, ale aby sa obrátil a žil, osvieť moje svedomie, aby som spoznal svoje hriechy. Daj mi úprimnú ľútosť, odvahu vyznať ich úprimne a pevné predsavzatie už nehrešiť. Dôverujem tvojmu milosrdenstvu, ktoré je väčšie než všetky moje viny. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Modlitba dôvery",
+   "categoria": "arrependimento_confianca",
+   "texto": "Pane, odovzdávam sa do tvojich rúk. Poznáš moje starosti lepšie než ja. Keď nepochopím tvoje cesty, daj mi milosť dôverovať; keď ma zovrie strach, pripomeň mi, že si Otec a nikdy ma neopustíš. Buď vôľa tvoja, dnes i vždy. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "V hodine úzkosti",
+   "categoria": "arrependimento_confianca",
+   "texto": "Pane, som v úzkosti a moje srdce je ťažké. Príď mi na pomoc, ponáhľaj sa mi pomôcť. Utíš moju dušu, daj mi silu prejsť touto hodinou a nedopusť, aby som stratil vieru. Panna Mária, Matka bolestná, zostaň pri mne. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Večný odpočinok",
+   "categoria": "pelos_outros",
+   "texto": "V. Odpočinutie večné daj im, Pane.\nR. A svetlo večné nech im svieti.\nV. Nech odpočívajú v pokoji.\nR. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Za zosnulých",
+   "categoria": "pelos_outros",
+   "texto": "Pane, Bože živých, porúčame ti našich zosnulých, osobitne tých, ktorí nám boli najdrahší. Odpusť im viny, ktoré spáchali z ľudskej slabosti, a prijmi ich do svojho svetla. Poteš tých, ktorí nariekajú nad ich odchodom, a zachovaj v nás nádej na vzkriesenie, keď budeme všetci zjednotení s tebou. Skrze Krista, nášho Pána. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Za rodinu",
+   "categoria": "pelos_outros",
+   "texto": "Pane, požehnaj našu rodinu. Urob z nášho domova miesto pokoja, odpustenia a modlitby. Chráň tých, ktorí sú nablízku, i tých, ktorí sú ďaleko, uzdrav rany medzi nami a daj nám trpezlivosť jedných s druhými. Svätá rodina z Nazareta, Ježiš, Mária a Jozef, buďte naším vzorom a našou oporou. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Za deti a vnúčatá",
+   "categoria": "pelos_outros",
+   "texto": "Nebeský Otče, porúčam ti svoje deti a vnúčatá. Chráň ich pred každým zlom, veď ich po ceste dobra a zachovaj v nich vieru. Kde nemôžem byť ja, buď ty. Panna Mária, prikry ich svojím plášťom. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Za chorých",
+   "categoria": "pelos_outros",
+   "texto": "Pane Ježišu, ty si prešiel svetom, dobre činil a uzdravoval chorých; zhliadni láskavo na chorých, osobitne na tých, ktorých ti teraz predkladám. Daj im úľavu v bolesti, trpezlivosť v utrpení a, ak je to tvoja vôľa, zdravie tela. Posilni tých, ktorí sa o nich starajú. Panna Mária, Uzdravenie chorých, oroduj za nich. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Za starých a osamelých",
+   "categoria": "pelos_outros",
+   "texto": "Pane, ty nikdy neopúšťaš svoje deti, pamätaj na starých, na osamelých a na tých, ktorí sa cítia zabudnutí. Buď ich spoločníkom, daj im odvahu a pokoj a prebuď v nás starostlivosť a vďačnosť voči tým, ktorí nám toľko dali. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Za pápeža a za Cirkev",
+   "categoria": "pelos_outros",
+   "texto": "Pane, ochraňuj svoju Cirkev. Osvieť a posilni pápeža, biskupov, kňazov a diakonov, aby boli pastiermi podľa tvojho srdca. Povolaj mnohých mladých ku kňazstvu a k zasvätenému životu a urob z nás všetkých verných učeníkov a misionárov tvojej lásky. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Za pokoj",
+   "categoria": "pelos_outros",
+   "texto": "Pane, Bože pokoja, pozri na svet zranený násilím a rozdelením. Obráť srdcia, inšpiruj vládcov, aby hľadali spravodlivosť, a poteš obete vojen a konfliktov. Urob zo mňa v mojom dome i v mojej ulici niekoho, kto buduje pokoj. Amen."
+  }
+ ]
+}
