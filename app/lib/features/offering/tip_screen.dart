@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/link_port.dart';
+import '../../core/locale_choice.dart';
 import '../../core/site.dart';
 import '../../l10n/app_localizations.dart';
 import 'offering.dart';
@@ -52,6 +53,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
+    final es = ref.watch(appLanguageProvider) == AppLanguage.es;
     final offers = ref.watch(tipOffersProvider);
     final list = offers.value ?? const <TipOffer>[];
     return Scaffold(
@@ -100,8 +102,14 @@ class _TipScreenState extends ConsumerState<TipScreen> {
             alignment: WrapAlignment.center,
             children: [
               for (final (label, page) in [
-                (l.termsOfUse, 'termos.html'),
-                (l.privacyPolicy, 'privacidade.html'),
+                (
+                  l.termsOfUse,
+                  es ? 'terminos.html' : 'termos.html',
+                ),
+                (
+                  l.privacyPolicy,
+                  es ? 'privacidad.html' : 'privacidade.html',
+                ),
               ])
                 TextButton(
                   style: TextButton.styleFrom(minimumSize: const Size(96, 56)),
