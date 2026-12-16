@@ -76,4 +76,19 @@ void main() {
     expect(rulesForCode('MX'), same(romanRules));
     expect(rulesForCode('ROMANO'), same(romanRules));
   });
+
+  test('advent_starting_in_november', () {
+    // Segunda-feira da 1ª semana: a chave leva o ciclo do domingo.
+    final mon = dayOf(d(2027, 11, 29), santoral);
+    expect(mon.main.id, 'advent_1_2');
+    expect(mon.readingsKey, 'advent.week1.2.c');
+    expect(mon.main.name, 'Segunda-feira da 1ª Semana do Advento');
+    final mon2 = dayOf(d(2032, 11, 29), santoral);
+    expect(mon2.readingsKey, 'advent.week1.2.b');
+    // 30/11 é Santo André, apóstolo (festa): vence o dia de semana.
+    expect(dayOf(d(2027, 11, 30), santoral).main.id, isNot('advent_1_3'));
+    final late = dayOf(d(2027, 12, 17), santoral);
+    expect(late.readingsKey, '1217');
+    expect(late.main.name, 'Sexta-feira, 17 de dezembro');
+  });
 }

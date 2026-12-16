@@ -330,7 +330,7 @@ _Cand _temporal(DateTime day, CalendarRules rules, LiturgyLabels labels) {
           'advent.week$w.1.$c',
         );
       }
-      final late = day.day >= 17;
+      final late = day.month == 12 && day.day >= 17;
       return cand(
         'advent_${w}_$wd',
         Rank.weekday,

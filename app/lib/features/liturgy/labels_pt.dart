@@ -56,7 +56,7 @@ class PtLabels implements LiturgyLabels {
     if (id.startsWith('easter_octave_')) return '$name da Oitava da Páscoa';
     if (id.startsWith('advent_')) {
       if (sunday) return '$wº Domingo do Advento';
-      return date.day >= 17
+      return date.month == 12 && date.day >= 17
           ? '$name, ${date.day} de dezembro'
           : '$name da $wª Semana do Advento';
     }

@@ -1426,7 +1426,7 @@
 2027-11-26|ordinary_34_6|Sexta-feira da 34ª Semana do Tempo Comum|weekday|green|ordinary.week34.6.odd|||ordinary|34|b
 2027-11-27|ordinary_34_7|Sábado da 34ª Semana do Tempo Comum|weekday|green|ordinary.week34.7.odd|||ordinary|34|b
 2027-11-28|advent_1_sunday|1º Domingo do Advento|sunday|purple|advent.week1.1.c|||advent|1|c
-2027-11-29|advent_1_2|Segunda-feira, 29 de dezembro|weekday|purple|1229|||advent|1|c
+2027-11-29|advent_1_2|Segunda-feira da 1ª Semana do Advento|weekday|purple|advent.week1.2.c|||advent|1|c
 2027-11-30|andrew_apostle|Santo André, apóstolo|feast|red|1130|||advent|1|c
 2027-12-01|advent_1_4|Quarta-feira da 1ª Semana do Advento|weekday|purple|advent.week1.4|||advent|1|c
 2027-12-02|advent_1_5|Quinta-feira da 1ª Semana do Advento|weekday|purple|advent.week1.5|||advent|1|c
@@ -3253,7 +3253,7 @@
 2032-11-26|ordinary_34_6|Sexta-feira da 34ª Semana do Tempo Comum|weekday|green|ordinary.week34.6.even|||ordinary|34|a
 2032-11-27|ordinary_34_7|Sábado da 34ª Semana do Tempo Comum|weekday|green|ordinary.week34.7.even|||ordinary|34|a
 2032-11-28|advent_1_sunday|1º Domingo do Advento|sunday|purple|advent.week1.1.b|||advent|1|b
-2032-11-29|advent_1_2|Segunda-feira, 29 de dezembro|weekday|purple|1229|||advent|1|b
+2032-11-29|advent_1_2|Segunda-feira da 1ª Semana do Advento|weekday|purple|advent.week1.2.b|||advent|1|b
 2032-11-30|andrew_apostle|Santo André, apóstolo|feast|red|1130|||advent|1|b
 2032-12-01|advent_1_4|Quarta-feira da 1ª Semana do Advento|weekday|purple|advent.week1.4|||advent|1|b
 2032-12-02|advent_1_5|Quinta-feira da 1ª Semana do Advento|weekday|purple|advent.week1.5|||advent|1|b
