@@ -70,3 +70,46 @@ Método: o texto da KEP 2020 (opoka.org.pl, PDF integral) foi baixado e comparad
 - Todas as demais (atos de fé/esperança/caridade/contrição, oferecimentos, bênçãos de mesa, orações a santos, orações "pelos...", nossa_senhora_aparecida — trocar por Matka Boża Częstochowska ou omitir, etc.): TRADUÇÃO NOSSA.
 
 Contagem (61 orações): CONFIRMADA 2; UMA FONTE 16; PENDENTE/TRADUÇÃO NOSSA 43 (inclui te_deum e oracao_de_sao_francisco).
+
+## Segunda rodada (16/12) — 2ª fonte para as orações tradicionais
+
+Método: cada texto do app foi comparado por script (normalizando maiúsculas, pontuação e quebras de linha) com o texto de cada página baixada; "idêntico" = a sequência inteira aparece sem diferença de palavra. Fontes aceitas: diocese/arquidiocese (diecezja.zamojskolubaczowska.pl = Zamość-Lubaczów; ministranci.archpoznan.pl = textos unificados da KEP; diecezja.kielce.pl; wzgorza.diecezja.krakow.pl; Warszawsko-Praska via se.pl), santuários (faustyna.pl/Łagiewniki, sekretariatfatimski.pl, fatima.pl), brewiarz.pl (Liturgia das Horas, © KEP/Pallottinum; voltou a abrir por acesso comum), opoka.org.pl, niezbednik.niedziela.pl, eliturgia.pl, biblicum.pl, opusdei.org.
+
+**CONFIRMADA (24 das 61):**
+
+| id | Fontes idênticas |
+|---|---|
+| pai_nosso, ave_maria | KEP 2020 + Modlitewnik JMJ 2016 (rodada 1) |
+| sinal | diecezja Zamość-Lubaczów + parafia (opoka.org.pl, Rzeszów) |
+| gloria | diecezja Zamość-Lubaczów + eliturgia.pl + niezbednik.niedziela.pl |
+| creio | diecezja Zamość-Lubaczów + opoka.org.pl (WAM 2011) + biblicum.pl |
+| magnificat | diecezja Zamość-Lubaczów + tradycyjnykatolik.pl |
+| salve_rainha | faustyna.pl + diecezja Zamość-Lubaczów + arch. Poznań (KEP) |
+| sob_a_vossa_protecao | arch. Poznań (KEP) + diecezja Zamość-Lubaczów + malykatechizm.pl |
+| lembrai_vos | faustyna.pl + arch. Poznań (KEP) + diecezja Zamość-Lubaczów + opusdei.org |
+| angelus | arch. Poznań (KEP) + diecezja Zamość-Lubaczów |
+| regina_caeli | diecezja Zamość-Lubaczów + teksty.kosciol.org; antífona também em arch. Poznań e diecezja Kielce (KEP) |
+| santo_anjo | arch. Poznań (KEP) + diecezja Zamość-Lubaczów |
+| eterno_descanso | arch. Poznań (KEP) + diecezja Zamość-Lubaczów + diecezja Kielce |
+| o_meu_jesus | diecezja Kielce + arch. Kraków (wzgorza) + arch. Poznań + fatima.pl |
+| oracao_do_anjo_de_fatima | arch. Poznań + sekretariatfatimski.pl + arch. Wrocław (Powidzko) |
+| ladainha_nossa_senhora | arch. Poznań (KEP) + niezbednik.niedziela.pl + biblicum.pl (invocações idênticas linha a linha; o app expande o refrão em cada linha) |
+| alma_de_cristo | brewiarz.pl (ILG) + parafia Zbawiciel Sosnowiec (opoka.org.pl) |
+| te_deum | **texto trocado** pelo oficial da Liturgia das Horas: brewiarz.pl (Godzina Czytań, "Tekst oficjalny") + dlapolski.pl + avevia.online + elefantsoftware (tradycyjnykatolik.pl idêntico, só com uma rubrica a mais). Fim do trecho igual ao do pt ("w wiekuistej chwale"). |
+| oracao_de_sao_francisco | **texto trocado** pelo dos franciscanos ("O Panie, uczyń z nas narzędzia Twego pokoju…", plural, termina "przez Jezusa Chrystusa, Pana naszego"): franciszkanie.pl + diecezja Zamość-Lubaczów + aleteia.pl |
+| sao_miguel | **texto trocado** pelo padronizado (Komisja Liturgiczna da diocese Warszawsko-Praska, via se.pl: "a przeciw niegodziwości i zasadzkom złego ducha") + diecezja Zamość-Lubaczów (a versão anterior, de katolik.pl, tinha as palavras em outra ordem) |
+| ato_de_fe, ato_de_esperanca, ato_de_caridade, ato_de_contricao | **textos trocados** pelas formas tradicionais polonesas em quadras rimadas ("Wierzę w Ciebie, Boże żywy…", "Ufam Tobie, boś Ty wierny…", "Boże, choć Cię nie pojmuję…", "Ach, żałuję za me złości…"): diecezja Zamość-Lubaczów + parafia Postoliska + adonai.pl; akt wiary também em niezbednik.niedziela.pl, akt żalu em niezbednik.niedziela.pl e hozana. As versões longas anteriores eram tradução nossa do português. |
+
+Coroninha (terco.json, fora das 61): eterno_pai, pela_sua_dolorosa, deus_santo = CONFIRMADA: faustyna.pl (Łagiewniki) + milosierdzieboze.pl (+ religijni.pl, modlitwa7.pl), além da KEP.
+
+**UMA FONTE (1):** nossa_senhora_aparecida → agora "Do Matki Bożej Częstochowskiej" (ver abaixo): texto do Apel Jasnogórski, vatican.va (Secretaria de Estado, 2 de maio de 2009), versos citados sem mudança; a fórmula inicial "Maryjo, Królowo Polski, jestem przy Tobie, pamiętam, czuwam!" é fixa e aparece também em Vatican News.
+
+**PENDENTE / TRADUÇÃO NOSSA (36):** o resto. Tradicionais ainda sem 2ª fonte por falta de acesso à busca (o buscador bloqueou depois de uma bateria de consultas): vinde_espirito_santo (circulam ao menos 4 variantes polonesas diferentes, nenhuma oficial única; o do app não bate com nenhuma), bendito, louvores_divinos, jesus_manso_e_humilde (a forma polonesa é a resposta da Litania do Serca Jezusa), comunhao_espiritual, o_maria_concebida (medalha: "O Maryjo bez grzechu poczęta, módl się za nami, którzy się do Ciebie uciekamy"), gracas_e_louvores. As demais são orações do próprio app (oferecimentos, orações pelos..., santos, bênçãos de mesa), sem texto tradicional a conferir.
+
+## Decisão: padroeira nacional (Controller)
+
+No pt a oração e a nowenna `nossa_senhora_aparecida` são da padroeira do Brasil. No pl os **ids ficam** (estrutura igual ao pt), mas título e texto passaram a ser da Matka Boża Częstochowska / Królowa Polski:
+- oracoes.json: "Do Matki Bożej Częstochowskiej" (texto do Apel Jasnogórski, acima).
+- novenas.json: "Nowenna do Matki Bożej Częstochowskiej", festa 26/08 (uroczystość em 26 de agosto), 9 dias com textos curtos e factuais **escritos por nós**, só com fatos históricos conhecidos: ícone e paulinos (1382), cortes de 1430, defesa de Jasna Góra (1655, Kordecki), Votos de Lwów (1.4.1656), coroação (8.9.1717), peregrinos, Apel (desde 1953), Votos de Jasna Góra (26.8.1956) e Grande Novena (1957-66), Caná (Jo 2,5). Nenhuma frase copiada. Fatos a conferir pelo revisor polonês: dia 7 ("pierwszy raz odmówiono go w roku 1953") e dia 8.
+- santoral_names.json: o id legado `our_lady_of_aparecida` agora diz "Najświętsza Maryja Panna Częstochowska, Królowa Polski" (não aparece em santos.json; 10/12 do pl é Wilfryd).
+- Mantida a novena do Carmo (Matka Boża Szkaplerzna), universal.

@@ -25,3 +25,11 @@ Lidos todos os textos de 0105, 0110, ... 1230 contra conhecimento histórico e c
 
 ## Nomes
 Estilo harmonizado entre santos.json e santoral_names.json em 29 datas (apóstolos com minúscula, "Św. Jan Kanty" etc.). Nomes oficiais conferidos de memória do calendário da KEP, NÃO contra uma fonte baixada.
+
+## Segunda rodada (16/12): nomes conferidos com fonte
+
+Fonte: brewiarz.pl, "Czytelnia, Święci i błogosławieni" de cada dia (https://brewiarz.pl/czytelnia/swieci/MM-DD.php3; Martyrologium Rzymskie e calendário, © KEP/Pallottinum). Os 366 nomes de santos.json foram comparados por script com os títulos do dia; 269 batiam no nome; os que diferiam foram revistos à mão.
+
+Corrigidos (santos.json e, onde o id existe, santoral_names.json): 0111 Teodozy; 0216 Juliana; 0224 Etelbert; 0302 Agnieszka z Pragi; 0306 Koleta Boylet (estava "Kolety", genitivo); 0414 Ludwina; 0417 Katarzyna Tekakwitha; 0418 Galdin; 0426 Klet; 0831 Rajmund Nonnat; 0907 Klodoald; 1127 Wirgiliusz; 1128 Jakub z Marchii; 1205 Saba Jerozolimski, prezbiter; 0516 Szymon Stock, zakonnik; títulos completados com a categoria oficial (biskup, dziewica, opat etc.) em 0105, 0110, 0112, 0114, 0118, 0119, 0201, 0209, 0219, 0305, 0312, 0315, 0704, 0816, 0818, 1013; título mariano oficial "Najświętsza Maryja Panna ..." em 0211, 0513, 0716, 0915, 1007, 1210, 1212.
+
+**Não tratado (calendário próprio da Polônia):** a KEP tem dias próprios que diferem do Calendário Romano Geral usado no santos.json: 3/5 NMP Królowa Polski (uroczystość), 8/5 św. Stanisław, 23/4 św. Wojciech, 26/8 NMP Częstochowska, 27/1 bł. Jerzy Matulewicz, 18/9 św. Stanisław Kostka, 13/11 pierwsi męczennicy Polski, 18/11 bł. Karolina Kózkówna, 24/7 św. Kinga, 14/10? etc. Decisão do dono: trocar o santo desses dias pelo calendário polonês ou não.
