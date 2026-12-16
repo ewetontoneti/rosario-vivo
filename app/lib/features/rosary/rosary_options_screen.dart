@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/audio_port.dart';
 import '../../l10n/app_localizations.dart';
 import '../audio/audio_prefs.dart';
+import '../audio/clips.dart';
 import '../audio/rosary_audio.dart';
 import '../audio/sleep_music.dart';
 import 'rosary_script.dart';
@@ -64,7 +65,7 @@ class RosaryOptionsScreen extends ConsumerWidget {
             padding: const EdgeInsets.all(16),
             child: Text(l.optAppliesNext),
           ),
-          if (ref.watch(audioPortProvider).available) ...[
+          if (ref.watch(audioReadyProvider)) ...[
             const Divider(),
             const _VoiceSection(),
           ],
