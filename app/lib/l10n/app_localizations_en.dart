@@ -197,10 +197,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get audioEnabled => 'Pray with voice';
 
   @override
-  String get voiceMale => 'Male voice (Leo)';
+  String get voiceMale => 'Male voice (Jon)';
 
   @override
-  String get voiceFemale => 'Female voice (Elena)';
+  String get voiceFemale => 'Female voice (Victoria)';
 
   @override
   String get voicePreview => 'Listen';
@@ -235,7 +235,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Rosary voices: Leo Antonio and Elena Vinter, generated with ElevenLabs.';
+      'Rosary voices: Jon and Victoria, generated with ElevenLabs.';
 
   @override
   String get modeMenu => 'Rosary modes';

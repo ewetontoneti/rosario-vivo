@@ -6,20 +6,27 @@ import '../rosary/rosary_script.dart';
 import 'audio_prefs.dart';
 
 /// Arquivo de áudio de um passo do terço na voz e no idioma escolhidos.
-/// Em espanhol os arquivos ficam em `assets/audio/es_<voz>/`.
+/// Em espanhol os arquivos ficam em `assets/audio/es_<voz>/` e em inglês em
+/// `assets/audio/en_<voz>/`.
+String _folder(RosaryVoice voice, AppLanguage lang) => switch (lang) {
+  AppLanguage.pt => voice.name,
+  AppLanguage.es => 'es_${voice.name}',
+  AppLanguage.en => 'en_${voice.name}',
+};
+
 String clipAsset(RosaryStep step, RosaryVoice voice, AppLanguage lang) {
   final id = step.announce
       ? 'misterio_${step.set!.name}_${step.mystery}'
       : step.prayerId;
-  final folder = lang == AppLanguage.es ? 'es_${voice.name}' : voice.name;
-  return 'assets/audio/$folder/$id.mp3';
+  return 'assets/audio/${_folder(voice, lang)}/$id.mp3';
 }
 
 /// Amostra da voz (Glória) no idioma escolhido, para ouvir antes de trocar.
 String voiceSampleAsset(RosaryVoice voice, AppLanguage lang) =>
-    'assets/audio/${lang == AppLanguage.es ? 'es_' : ''}${voice.name}/gloria.mp3';
+    'assets/audio/${_folder(voice, lang)}/gloria.mp3';
 
-/// As vozes em espanhol estão no app (pastas es_leo e es_elena no pubspec).
+/// As vozes em espanhol e em inglês estão no app (pastas es_* e en_* no
+/// pubspec).
 const kEsClipsBundled = true;
 
 final esClipsBundledProvider = Provider<bool>((_) => kEsClipsBundled);
