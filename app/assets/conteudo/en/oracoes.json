@@ -68,7 +68,7 @@
    "id": "o_meu_jesus",
    "titulo": "O My Jesus (Fatima Prayer)",
    "categoria": "essenciais",
-   "texto": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those most in need of thy mercy."
+   "texto": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those in most need of thy mercy."
   },
   {
    "id": "ato_de_fe",
@@ -122,7 +122,7 @@
    "id": "o_maria_concebida",
    "titulo": "O Mary, Conceived Without Sin",
    "categoria": "nossa_senhora",
-   "texto": "O Mary, conceived without sin, pray for us who have recourse to thee."
+   "texto": "O Mary, conceived without sin, pray for us who have recourse to you."
   },
   {
    "id": "oferecimento",
@@ -176,7 +176,7 @@
    "id": "depois_da_refeicao",
    "titulo": "Grace After Meals",
    "categoria": "ao_longo_do_dia",
-   "texto": "We give thee thanks, almighty God, for all thy benefits, who livest and reignest for ever and ever. Amen."
+   "texto": "We give thee thanks for all thy benefits, O Almighty God, who livest and reignest world without end. Amen."
   },
   {
    "id": "angelus",
@@ -200,7 +200,7 @@
    "id": "vinde_espirito_santo",
    "titulo": "Come, Holy Spirit",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Come, Holy Spirit, fill the hearts of thy faithful and kindle in them the fire of thy love.\nV. Send forth thy Spirit and they shall be created.\nR. And thou shalt renew the face of the earth.\nLet us pray. O God, who didst instruct the hearts of the faithful by the light of the Holy Spirit, grant that by the same Spirit we may be truly wise and ever rejoice in his consolation. Through Christ our Lord. Amen."
+   "texto": "Come, Holy Spirit, fill the hearts of thy faithful and enkindle in them the fire of thy love.\nV. Send forth thy Spirit and they shall be created.\nR. And thou shalt renew the face of the earth.\nLet us pray. O God, who didst instruct the hearts of the faithful by the light of the Holy Spirit, grant us in the same Spirit to be truly wise, and ever to rejoice in his consolation. Through Christ our Lord. Amen."
   },
   {
    "id": "pedido_dos_dons",
@@ -224,7 +224,7 @@
    "id": "oracao_do_anjo_de_fatima",
    "titulo": "Prayer of the Angel (Fatima)",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "My God, I believe, I adore, I trust and I love thee! I beg pardon for those who do not believe, do not adore, do not trust and do not love thee."
+   "texto": "My God, I believe, I adore, I hope and I love You! I ask pardon of You for those who do not believe, do not adore, do not hope and do not love You!"
   },
   {
    "id": "gracas_e_louvores",
@@ -266,7 +266,7 @@
    "id": "sao_jose",
    "titulo": "Prayer to Saint Joseph",
    "categoria": "santos_anjos",
-   "texto": "To thee, O blessed Joseph, we have recourse in our tribulation, and having implored the help of thy most holy Spouse, we confidently invoke thy patronage also. Through that charity which bound thee to the Immaculate Virgin Mother of God, and through the paternal love with which thou didst cherish the Child Jesus, we humbly beg thee to look graciously upon the inheritance which Jesus Christ purchased by his blood, and to help us in our needs with thy power and strength.\nDefend, O most watchful guardian of the Holy Family, the chosen children of Jesus Christ. Keep from us, O most loving father, all taint of error and corruption. Aid us from on high, most valiant defender, in our struggle with the powers of darkness; and, as of old thou didst rescue the Child Jesus from the peril of his life, so now defend God's holy Church from the snares of the enemy and from all adversity. Shield each one of us by thy constant protection, so that, supported by thy example and thy aid, we may live a holy life, die a happy death, and attain to everlasting happiness in heaven. Amen."
+   "texto": "To thee, O blessed Joseph, we have recourse in our affliction, and having implored the help of thy thrice holy Spouse, we now, with hearts filled with confidence, earnestly beg thee also to take us under thy protection. By that charity wherewith thou wert united to the Immaculate Virgin Mother of God, and by that fatherly love with which thou didst cherish the Child Jesus, we beseech thee and we humbly pray that thou wilt look down with gracious eye upon that inheritance which Jesus Christ purchased by his blood, and wilt succor us in our need by thy power and strength.\nDefend, O most watchful guardian of the Holy Family, the chosen offspring of Jesus Christ. Keep from us, O most loving Father, all blight of error and corruption. Aid us from on high, most valiant defender, in this conflict with the powers of darkness. And even as of old thou didst rescue the Child Jesus from the peril of his life, so now defend God's Holy Church from the snares of the enemy and from all adversity. Shield us ever under thy patronage, that, following thine example and strengthened by thy help, we may live a holy life, die a happy death, and attain to everlasting bliss in Heaven. Amen."
   },
   {
    "id": "santo_antonio",
@@ -296,7 +296,7 @@
    "id": "ladainha_nossa_senhora",
    "titulo": "Litany of Our Lady (Loreto)",
    "categoria": "ladainhas_louvores",
-   "texto": "Lord, have mercy on us.\nChrist, have mercy on us.\nLord, have mercy on us.\nChrist, hear us.\nChrist, graciously hear us.\nGod the Father of heaven, have mercy on us.\nGod the Son, Redeemer of the world, have mercy on us.\nGod the Holy Spirit, have mercy on us.\nHoly Trinity, one God, have mercy on us.\nHoly Mary, pray for us.\nHoly Mother of God\nHoly Virgin of virgins\nMother of Christ\nMother of the Church\nMother of mercy\nMother of divine grace\nMother of hope\nMother most pure\nMother most chaste\nMother inviolate\nMother undefiled\nMother most amiable\nMother most admirable\nMother of good counsel\nMother of our Creator\nMother of our Savior\nVirgin most prudent\nVirgin most venerable\nVirgin most renowned\nVirgin most powerful\nVirgin most merciful\nVirgin most faithful\nMirror of justice\nSeat of wisdom\nCause of our joy\nSpiritual vessel\nVessel of honor\nSingular vessel of devotion\nMystical rose\nTower of David\nTower of ivory\nHouse of gold\nArk of the covenant\nGate of heaven\nMorning star\nHealth of the sick\nRefuge of sinners\nComfort of migrants\nComforter of the afflicted\nHelp of Christians\nQueen of angels\nQueen of patriarchs\nQueen of prophets\nQueen of apostles\nQueen of martyrs\nQueen of confessors\nQueen of virgins\nQueen of all saints\nQueen conceived without original sin\nQueen assumed into heaven\nQueen of the most holy Rosary\nQueen of families\nQueen of peace\nLamb of God, who takest away the sins of the world, spare us, O Lord.\nLamb of God, who takest away the sins of the world, graciously hear us, O Lord.\nLamb of God, who takest away the sins of the world, have mercy on us.\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\nLet us pray. Grant, we beseech thee, O Lord God, that we thy servants may enjoy perpetual health of mind and body; and by the glorious intercession of blessed Mary ever Virgin, may be delivered from present sorrow and enter into the joy of eternal happiness. Through Christ our Lord. Amen."
+   "texto": "Lord, have mercy.\nChrist, have mercy.\nLord, have mercy.\nChrist, hear us.\nChrist, graciously hear us.\nGod the Father of heaven, have mercy on us.\nGod the Son, Redeemer of the world, have mercy on us.\nGod the Holy Spirit, have mercy on us.\nHoly Trinity, one God, have mercy on us.\nHoly Mary, pray for us.\nHoly Mother of God\nHoly Virgin of virgins\nMother of Christ\nMother of the Church\nMother of mercy\nMother of divine grace\nMother of hope\nMother most pure\nMother most chaste\nMother inviolate\nMother undefiled\nMother most amiable\nMother most admirable\nMother of good counsel\nMother of our Creator\nMother of our Savior\nVirgin most prudent\nVirgin most venerable\nVirgin most renowned\nVirgin most powerful\nVirgin most merciful\nVirgin most faithful\nMirror of justice\nSeat of wisdom\nCause of our joy\nSpiritual vessel\nVessel of honour\nSingular vessel of devotion\nMystical rose\nTower of David\nTower of ivory\nHouse of gold\nArk of the covenant\nGate of heaven\nMorning star\nHealth of the sick\nRefuge of sinners\nSolace of migrants\nComforter of the afflicted\nHelp of Christians\nQueen of angels\nQueen of patriarchs\nQueen of prophets\nQueen of apostles\nQueen of martyrs\nQueen of confessors\nQueen of virgins\nQueen of all saints\nQueen conceived without original sin\nQueen assumed into heaven\nQueen of the most holy Rosary\nQueen of families\nQueen of peace\nLamb of God, who takes away the sins of the world, spare us, O Lord.\nLamb of God, who takes away the sins of the world, graciously hear us, O Lord.\nLamb of God, who takes away the sins of the world, have mercy on us.\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\nLet us pray. Grant, we beseech thee, O Lord God, that we, your servants, may enjoy perpetual health of mind and body; and by the glorious intercession of the Blessed Mary, ever Virgin, may be delivered from present sorrow, and obtain eternal joy. Through Christ our Lord. Amen."
   },
   {
    "id": "te_deum",
@@ -326,7 +326,7 @@
    "id": "oracao_de_sao_francisco",
    "titulo": "Peace Prayer (attributed to Saint Francis)",
    "categoria": "arrependimento_confianca",
-   "texto": "Lord, make me an instrument of your peace.\nWhere there is hatred, let me sow love;\nwhere there is injury, pardon;\nwhere there is discord, unity;\nwhere there is doubt, faith;\nwhere there is error, truth;\nwhere there is despair, hope;\nwhere there is sadness, joy;\nwhere there is darkness, light.\nDivine Master, grant that I may not so much seek\nto be consoled as to console;\nto be understood as to understand;\nto be loved as to love.\nFor it is in giving that we receive;\nit is in pardoning that we are pardoned,\nand it is in dying that we are born to eternal life."
+   "texto": "Lord, make me an instrument of your peace:\nwhere there is hatred, let me sow love;\nwhere there is injury, pardon;\nwhere there is doubt, faith;\nwhere there is despair, hope;\nwhere there is darkness, light;\nwhere there is sadness, joy.\nO divine Master, grant that I may not so much seek\nto be consoled as to console,\nto be understood as to understand,\nto be loved as to love.\nFor it is in giving that we receive,\nit is in pardoning that we are pardoned,\nand it is in dying that we are born to eternal life."
   },
   {
    "id": "jesus_manso_e_humilde",

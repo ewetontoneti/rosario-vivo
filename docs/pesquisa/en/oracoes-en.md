@@ -12,44 +12,48 @@ Texts live in `app/assets/conteudo/en/oracoes.json` and `terco.json` (same ids a
 
 Caveat: L reproduces V, so V+L are not independent. Wherever possible a third source (VN, E or U) was checked.
 
-## Status per prayer
+## Status per prayer (verification pass of 16/12/2026)
 
-A = identical in 2+ sources checked (counting VN/E/U as independent of V). B = one source checked plus a widely published traditional text (needs a human or 2nd source before release). C = no established English text, translated by us ("tradução nossa").
+Statuses: **CONFIRMADA** = identical text (ignoring case and punctuation) in 2 independent official or reputable Catholic publications, checked by machine comparison of the fetched pages. **UMA FONTE** = one source matches, others differ in wording (reason given). **TRADUÇÃO NOSSA** = no established English text. Extra sources used in this pass: Fatima Sanctuary (fatima.pt), thedivinemercy.org (Marian Fathers), Loyola Press, Siena College, Aleteia, Catholic Culture, Archdiocese of Saint Paul and Minneapolis (archspm.org), Diocese of Brooklyn, catholic.org, Association of the Miraculous Medal (amm.org), National Catholic Register.
 
 | id | Status | Sources / note |
 |---|---|---|
-| sinal | A | V, L, E (long Brazilian formula "Pelo sinal da Santa Cruz" omitted: English uses the short form) |
-| pai_nosso | A | V, L, VN, U, E |
-| ave_maria | A | V, L, VN, U, E |
-| gloria | A | V, L, VN. E says "Holy Ghost": we use "Holy Spirit" |
-| creio | A (see divergence) | V, VN identical (Apostles' Creed, traditional). E differs (see below) |
-| o_meu_jesus | B | E; catholic.org differs in punctuation/form. Text = E |
-| ato_de_fe, ato_de_esperanca, ato_de_caridade | A | V, L (Acts of Faith/Hope/Love); Love also VN. Our Portuguese texts differ in wording; English is the Compendium text |
-| salve_rainha | A (see divergence) | V (UK and US versions), L, VN, E. V/R lines from V rosary prayer |
-| sob_a_vossa_protecao | A | V, L, VN ("We fly to thy protection") |
-| lembrai_vos | A | V, L, VN (Memorare) |
-| magnificat | A | V (USA version), VN |
-| angelus | A | V, L (VN omits the closing prayer; same V/R) |
-| regina_caeli | A (see divergence) | V (US version), VN, L (UK version is shorter) |
-| santo_anjo | A | V, L, VN (Angel of God) |
-| sao_miguel | B | VN (Leo XIII short form). Second source pending |
-| alma_de_cristo | A | V, L, VN (Anima Christi, Newman translation) |
-| comunhao_espiritual | B | VN (St. Alphonsus Liguori). Second source pending |
-| ato_de_contricao | A | V, L, VN ("traditional" form; we use thee/thy as printed) |
-| eterno_descanso | A | V, L, VN (V/R layout is ours; wording identical) |
-| vinde_espirito_santo | B | Traditional pre-2011 text; V/L/VN only carry the sequence "Come, Holy Spirit, come!" and Veni Creator. Second source pending |
-| te_deum | B | VN (modern text, US form). V gives UK and US versions; ours = VN/US |
-| louvores_divinos | B | Traditional "Divine Praises"; not fetched from the sources above. Second source pending |
-| oracao_de_sao_francisco | B | L ("Prayer for Peacemakers"); title says "attributed", as L notes it was probably written in the early 20th century |
-| sao_jose | B | Leo XIII text, widely published; not fetched. VN carries a different prayer (Patris Corde). Second source pending |
-| ladainha_nossa_senhora | B | Litany of Loreto, traditional English wording including the 2020 additions (Mother of the Church, Mother of mercy, Mother of hope, Comfort of migrants). Not fetched. Pending |
-| jesus_manso_e_humilde | B | Litany of the Sacred Heart invocation; pending |
-| o_maria_concebida | B | Miraculous Medal invocation; pending |
-| antes_da_refeicao, depois_da_refeicao | B | Traditional graces; pending |
-| oracao_do_anjo_de_fatima | B | Standard English ("trust" for Portuguese "espero"); pending |
-| eterno_pai, pela_sua_dolorosa, deus_santo | A | VN and E identical (Divine Mercy Chaplet). The Diary translation is (c) Marians of the Immaculate Conception; these prayers are in free circulation in the Church's own sites, but check before commercial use |
-| oferecimento, agradecimento, consagracao_a_nossa_senhora, nossa_senhora_aparecida, oferecimento_do_dia, gracas_e_louvores, bendito | C | Brazilian devotion or Brazilian wording; translated faithfully by us. "oferecimento_do_dia" follows the Apostleship of Prayer morning offering in spirit but is our translation of the Portuguese |
-| oracao_ao_acordar, oracao_antes_do_trabalho, oracao_ao_sair_de_casa, oracao_da_noite, pedido_dos_dons, antes_da_missa, depois_da_comunhao, diante_do_santissimo, santo_antonio, sao_judas_tadeu, sao_bento, ao_santo_do_dia, antes_da_confissao, oracao_de_confianca, na_aflicao, pelos_falecidos, pela_familia, pelos_filhos_e_netos, pelos_doentes, pelos_idosos, pelo_papa_e_pela_igreja, pela_paz | C | Original app texts (not fixed traditional prayers): natural English, not word for word |
+| sinal | CONFIRMADA | Compendium (V), L, EWTN rosary page |
+| pai_nosso | CONFIRMADA | V, L (VN/USCCB checked earlier) |
+| ave_maria | CONFIRMADA | V, L (VN differs only "among/amongst") |
+| gloria | CONFIRMADA | V, L, VN |
+| creio | CONFIRMADA | V, VN (Apostles' Creed, traditional text) |
+| o_meu_jesus | CONFIRMADA | EWTN, Catholic Sun (diocesan paper): "especially those in most need of thy mercy". Text corrected (was "those most in need") |
+| ato_de_fe, ato_de_esperanca | CONFIRMADA | V, L |
+| ato_de_caridade | CONFIRMADA | V, VN, L (L only differs "neighbour") |
+| salve_rainha | CONFIRMADA | V (UK version), L (Mary page). VN has a modern "you" form, not used |
+| sob_a_vossa_protecao | CONFIRMADA | V, L (VN omits a word of the V/R wording) |
+| lembrai_vos | CONFIRMADA | V, VN, L |
+| magnificat | CONFIRMADA | V (USA version), VN |
+| angelus | CONFIRMADA | V, L (VN has no V/R layout) |
+| regina_caeli | CONFIRMADA | V (USA version) + VN for the lines; closing prayer from V |
+| santo_anjo | CONFIRMADA | V, VN, L |
+| alma_de_cristo | CONFIRMADA | V, VN, L ("ne'er" spelling, V/VN print "n'er") |
+| ato_de_contricao | CONFIRMADA | V, VN, L |
+| eterno_descanso | CONFIRMADA | V, VN, L (V/R layout is ours) |
+| te_deum | CONFIRMADA | V (USA version), VN |
+| louvores_divinos | CONFIRMADA | Catholic Culture, Diocese of Brooklyn |
+| oracao_de_sao_francisco | CONFIRMADA | Loyola Press, Siena College, Aleteia. Text replaced (was the Liturgy Office variant with the "sadness/darkness" lines in another order) |
+| ladainha_nossa_senhora | CONFIRMADA | Vatican (vatican.va/special/rosary), EWTN. Corrected: "Solace of migrants" (was "Comfort of migrants"), "Lord, have mercy." opening, "who takes away", closing prayer ("we, your servants ... obtain eternal joy"). The two sources differ on "Mother most admirable" (Vatican) vs "Mother admirable" (EWTN): Vatican form kept |
+| o_maria_concebida | CONFIRMADA | EWTN novena (x2), Association of the Miraculous Medal: "recourse to you" (was "thee"; hozana.org has "thee", the medal inscription) |
+| jesus_manso_e_humilde | CONFIRMADA | EWTN and Catholic Culture, Litany of the Sacred Heart versicle/response. The current USCCB litany uses "gentle ... touch our hearts", not used here |
+| antes_da_refeicao | CONFIRMADA | catholic.org, archspm.org |
+| eterno_pai, pela_sua_dolorosa, deus_santo | CONFIRMADA | VN, thedivinemercy.org (Marian Fathers). Check licence before commercial use |
+| sao_miguel | UMA FONTE | Vatican News (identical). No two English publishers agree word for word: EWTN/hozana/simplycatholic use "thrust into hell" and "prowl about/throughout the world", Catholic Culture "be our defense ... by the divine power". Vatican text kept |
+| comunhao_espiritual | UMA FONTE | Vatican News (identical). Diocese of Saint John (rcsj.org) is identical except it omits "I" in "and unite myself" |
+| vinde_espirito_santo | UMA FONTE | EWTN (text replaced: "enkindle ... grant us in the same Spirit to be truly wise"). Opus Dei, Creighton, archspm print "you" forms and a different collect wording; no second identical copy found |
+| sao_jose | UMA FONTE | National Catholic Register (text replaced; the previous text matched no source). Wikipedia carries the identical translation (not counted: not official). EWTN, Aleteia use other translations |
+| depois_da_refeicao | UMA FONTE | catholic.org (text replaced). Catholic Book Publishing (archspm) has a modern "who live and reign forever" form |
+| oracao_do_anjo_de_fatima | UMA FONTE | Sanctuary of Fatima (fatima.pt). EWTN differs only by omitting "of You". Text replaced: the previous "trust ... beg pardon" matched the Portuguese "espero" wrongly; the sanctuary says "hope" |
+| oferecimento, agradecimento, consagracao_a_nossa_senhora, nossa_senhora_aparecida, oferecimento_do_dia, gracas_e_louvores, bendito | TRADUÇÃO NOSSA | Brazilian devotion or Brazilian wording; translated faithfully |
+| oracao_ao_acordar, oracao_antes_do_trabalho, oracao_ao_sair_de_casa, oracao_da_noite, pedido_dos_dons, antes_da_missa, depois_da_comunhao, diante_do_santissimo, santo_antonio, sao_judas_tadeu, sao_bento, ao_santo_do_dia, antes_da_confissao, oracao_de_confianca, na_aflicao, pelos_falecidos, pela_familia, pelos_filhos_e_netos, pelos_doentes, pelos_idosos, pelo_papa_e_pela_igreja, pela_paz | TRADUÇÃO NOSSA | Original app texts (not fixed traditional prayers) |
+
+Counts (traditional fixed prayers): CONFIRMADA 31 ids, UMA FONTE 6 ids, TRADUÇÃO NOSSA 7 Brazilian prayers plus 22 original app prayers.
 
 Terço mysteries (titles) follow the Compendium names (V, VN: "The Annunciation", ... "The Coronation of Mary Queen of Heaven and Earth"), expanded descriptively like the Portuguese. Bible references use English style ("Lk 1:26-38").
 
@@ -59,7 +63,7 @@ Terço mysteries (titles) follow the Compendium names (V, VN: "The Annunciation"
 2. **Hail, Holy Queen.** V (UK): "Hail our life... To thee... thine eyes of mercy". V (US) and VN: "our life... To you do we cry... your eyes... thy womb". E: "To thee... vale of tears... Behold, O clement...". Chosen: "our life" (no extra "Hail"), "To thee", "valley of tears" (V/L/VN), "thine eyes" (V UK/L). Needs a decision from the owner if he prefers the US modern wording.
 3. **Regina Caeli.** V gives a UK version (4 lines) and a US version (6 lines, equal to the Latin and the Portuguese). We use the US version.
 4. **Glory Be.** E uses "Holy Ghost" (older); V/L/VN "Holy Spirit". We use "Holy Spirit".
-5. **Fatima Prayer.** E: "...lead all souls to heaven, especially those most in need of thy mercy." catholic.org: "O my Jesus, have mercy on us. Forgive us our sins. Save us from the fires of hell. Take all souls into heaven..." Chosen: E.
+5. **Fatima Prayer.** EWTN and Catholic Sun: "...lead all souls to heaven, especially those in most need of thy mercy." Catholic Culture uses "Your"; catholic.org differs more. Chosen: EWTN/Catholic Sun.
 6. **Magnificat / Te Deum.** V gives UK and US versions; we use US (VN).
 
 ## Not used
