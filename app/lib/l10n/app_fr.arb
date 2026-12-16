@@ -1,0 +1,369 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Rosário Vivo",
+  "tabToday": "Aujourd’hui",
+  "tabRosary": "Chapelet",
+  "tabPrayers": "Prières",
+  "tabMe": "Moi",
+  "tabOffering": "Offrir",
+  "displayTitle": "Taille du texte",
+  "displaySample": "Je vous salue, Marie, pleine de grâce, le Seigneur est avec vous.",
+  "decreaseFont": "Réduire le texte",
+  "increaseFont": "Agrandir le texte",
+  "themeTitle": "Thème",
+  "themeLight": "Clair",
+  "themeDark": "Sombre",
+  "themeSepia": "Sépia",
+  "accentTitle": "Couleur d’accent",
+  "accentManto": "Par défaut",
+  "accentRosa": "Rose",
+  "accentVerde": "Vert",
+  "accentDourado": "Doré",
+  "rosaryOptionsTitle": "Réglages du chapelet",
+  "optOferecimento": "Offrande du chapelet",
+  "optAbertura": "Credo et prières d’ouverture",
+  "optOMeuJesus": "Ô mon Jésus (après le Gloire au Père)",
+  "optAgradecimento": "Action de grâce",
+  "optSalveRainha": "Salve Regina",
+  "optAppliesNext": "Valable à partir du prochain chapelet",
+  "rosaryToday": "Chapelet du jour",
+  "rosaryPray": "Prier le chapelet",
+  "rosaryContinue": "Continuer le chapelet",
+  "rosaryRestart": "Recommencer",
+  "rosaryOtherTitle": "Commencer un autre chapelet ?",
+  "rosaryOtherBody": "Vous êtes au milieu d’un chapelet. Si vous en commencez un autre, l’endroit où vous vous êtes arrêté sera perdu.",
+  "rosaryOtherConfirm": "En commencer un autre",
+  "rosaryRestartTitle": "Recommencer depuis le début ?",
+  "rosaryRestartBody": "Le chapelet revient au signe de croix.",
+  "cancel": "Annuler",
+  "rosaryOthers": "Autres chapelets",
+  "rosaryFull": "Rosaire complet",
+  "rosaryMercy": "Chapelet de la Miséricorde",
+  "tapForNext": "Touchez pour la prière suivante",
+  "back": "Retour",
+  "backOnePrayer": "Revenir d’une prière",
+  "close": "Fermer",
+  "rosaryDone": "Chapelet terminé",
+  "rosaryDoneText": "Que Notre-Dame intercède pour vous.",
+  "backHome": "Retour à l’accueil",
+  "prayAgain": "Prier à nouveau",
+  "introLabel": "Prières d’ouverture",
+  "mysteryOrdinal": "{n, plural, =1{1er} other{{n}e}} mystère {set, select, gozosos{joyeux} luminosos{lumineux} dolorosos{douloureux} other{glorieux}}",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "{n, plural, =1{1re} other{{n}e}} Je vous salue, Marie",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "{n, plural, =1{1re} other{{n}e}} dizaine",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "{n, plural, =1{1re} other{{n}e}} perle",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Mode église",
+  "audioPlay": "Prier avec la voix",
+  "audioPause": "Pause",
+  "voiceSection": "Voix",
+  "audioEnabled": "Prier avec la voix",
+  "voiceMale": "Voix masculine (Leo)",
+  "voiceFemale": "Voix féminine (Elena)",
+  "voicePreview": "Écouter",
+  "speedTitle": "Vitesse de la prière",
+  "speedHint": "À gauche, plus lentement ; à droite, plus vite.",
+  "sleepMusicTitle": "Musique pour s’endormir",
+  "sleepMusicHint": "Joue tout doucement sous la voix, seulement en mode sommeil.",
+  "sleepTrack1": "Gymnopédie nº 1 — Satie",
+  "sleepTrack2": "Prélude en do majeur — Bach",
+  "sleepTrack3": "Nocturne en mi mineur (posthume) — Chopin",
+  "voicesGenerated": "Les voix sont générées par ordinateur.",
+  "creditsVoices": "Voix du chapelet : Leo Antonio et Elena Vinter, générées avec ElevenLabs.",
+  "modeMenu": "Modes du chapelet",
+  "modeNormal": "Mode normal",
+  "modeCar": "Mode voiture",
+  "modeSleep": "Mode sommeil",
+  "rankSolemnity": "Solennité",
+  "rankFeast": "Fête",
+  "rankMemorial": "Mémoire",
+  "rankOptional": "Mémoire facultative",
+  "seasonAdvent": "Avent",
+  "seasonChristmas": "Temps de Noël",
+  "seasonOrdinary": "Temps ordinaire",
+  "seasonLent": "Carême",
+  "seasonTriduum": "Triduum pascal",
+  "seasonEaster": "Temps pascal",
+  "seasonWeek": "{n, plural, =1{1re} other{{n}e}} semaine",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "Année {c}",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "Année {n, select, 1{I} other{II}}",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "1re lecture",
+  "readingPsalm": "Psaume",
+  "readingSecond": "2e lecture",
+  "readingGospel": "Évangile",
+  "readingShort": "forme brève : {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Mémoire facultative : {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Couleur liturgique : {color, select, green{vert} red{rouge} purple{violet} rose{rose} other{blanc}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Lire sur le site des évêques",
+  "linkFailed": "Impossible d’ouvrir le site.",
+  "nextDays": "Prochains jours",
+  "liturgyToday": "Liturgie du jour",
+  "creditsCalendar": "Calendrier calculé avec romcal (licence MIT).",
+  "creditsReadings": "Références des lectures vérifiées avec malbq/lectionary et LiturgicalCalendarAPI.",
+  "searchPrayers": "Chercher une prière",
+  "noPrayerFound": "Aucune prière trouvée.",
+  "favorites": "Favorites",
+  "prayerNotFound": "Prière introuvable.",
+  "addFavorite": "Ajouter {title} aux favorites",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Retirer {title} des favorites",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Neuvaines",
+  "novenaStart": "Commencer la neuvaine",
+  "novenaDayOf": "Jour {n} sur 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "J’ai prié le jour {n}",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Prié aujourd’hui",
+  "novenaDone": "Neuvaine terminée. Gloire à Dieu !",
+  "novenaStartsOn": "Commence le {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "En cours · jour {n} sur 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "En cours · aujourd’hui, jour {n} sur 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · jour {n} sur 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Prier",
+  "novenaSwitchTitle": "Changer de neuvaine ?",
+  "novenaSwitchBody": "Vous priez actuellement la neuvaine {title}. Si vous changez, elle s’arrêtera au jour où vous en êtes.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Changer",
+  "novenaOpening": "Pour commencer",
+  "novenaClosingPrayer": "Prière finale",
+  "novenaStop": "Arrêter cette neuvaine",
+  "novenaStopTitle": "Arrêter la neuvaine ?",
+  "novenaStopBody": "La progression des jours déjà priés sera effacée.",
+  "novenaStopConfirm": "Arrêter",
+  "novenaNotFound": "Neuvaine introuvable.",
+  "saintOfDay": "Saint du jour",
+  "readMore": "Lire la suite",
+  "readLess": "Lire moins",
+  "reminders": "Rappels",
+  "reminderRosary": "Me rappeler le chapelet chaque jour",
+  "reminderTime": "Heure : {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Angélus à midi",
+  "reminderAngelusHint": "Pendant le Temps pascal, le Regina Caeli.",
+  "reminderNovena": "Me rappeler la neuvaine en cours",
+  "reminderNovenaHint": "Chaque jour, jusqu’à la fin de la neuvaine.",
+  "reminderNovenaStart": "Me prévenir quand une neuvaine commence",
+  "reminderNovenaStartHint": "À 9 h le premier jour de chaque neuvaine.",
+  "remindersOffInPhone": "Les notifications de Rosário Vivo sont désactivées sur votre téléphone ; les rappels ne vous parviendront donc pas.",
+  "remindersAllow": "Autoriser les notifications",
+  "remindersDenied": "Pour recevoir des rappels, autorisez les notifications de Rosário Vivo dans les réglages du téléphone.",
+  "reminderRosaryTitle": "L’heure du chapelet",
+  "reminderRosaryBody": "Si nous priions le chapelet d’aujourd’hui ?",
+  "reminderAngelusTitle": "Angélus",
+  "reminderReginaTitle": "Regina Caeli",
+  "reminderAngelusBody": "Midi : un moment avec Notre-Dame.",
+  "reminderNovenaBody": "C’est l’heure de prier le jour de votre neuvaine.",
+  "reminderNovenaStartTitle": "Une neuvaine commence aujourd’hui",
+  "notNow": "Pas maintenant",
+  "tipTitle": "Faire une offrande",
+  "tipIntro": "Rosário Vivo est gratuit, sans publicité et sans inscription, pour tous. S’il vous aide à prier, vous pouvez aider par une offrande, autant de fois que vous le souhaitez.",
+  "storeUnavailable": "Impossible de joindre la boutique pour le moment. Vérifiez votre connexion et réessayez.",
+  "offeringPending": "Paiement en cours de vérification. Merci !",
+  "offeringInviteTitle": "Rosário Vivo vous a-t-il aidé aujourd’hui ?",
+  "offeringInviteBody": "Il est gratuit et sans publicité. Une offrande aide à le garder ainsi.",
+  "offeringInviteOpen": "Faire une offrande",
+  "offeringLink": "💛 Faire une offrande",
+  "offeringInviteChristmas": "Joyeux et saint Noël ! Rosário Vivo vous a-t-il accompagné cette année ?",
+  "offeringInviteEaster": "Joyeuses Pâques ! Rosário Vivo vous a-t-il aidé pendant cette Semaine sainte ?",
+  "offeringInviteAparecida": "Notre-Dame d’Aparecida, priez pour nous ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteNewYear": "Bonne année avec Marie ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteNovena": "Neuvaine terminée ! Rosário Vivo vous a-t-il aidé pendant ces neuf jours ?",
+  "offeringInviteRosaryDay": "Aujourd’hui, c’est la fête de Notre-Dame du Rosaire ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteRosaryMonth": "Octobre, mois du Rosaire ! Rosário Vivo vous aide-t-il à prier ?",
+  "offeringInviteFatima": "Notre-Dame de Fatima a demandé le chapelet tous les jours. Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteMothersDay": "Bonne fête des mères, avec la Mère de Dieu ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteMaryMonth": "Mai, mois de Marie ! Rosário Vivo vous aide-t-il à prier ?",
+  "offeringInviteImmaculate": "Immaculée Conception, priez pour nous ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInvitePentecost": "Viens, Esprit Saint ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteAnniversary": "Cela fait un an que nous prions ensemble ! Voulez-vous aider Rosário Vivo ?",
+  "offeringInviteFullRosary": "Rosaire complet ! Quelle bénédiction. Rosário Vivo vous a-t-il aidé aujourd’hui ?",
+  "milestoneDays7": "Quelle bénédiction : 7 jours de chapelet ! 🙏",
+  "milestoneDays30": "Quelle bénédiction : 30 jours de chapelet ! 🙏",
+  "milestoneRosaries100": "Quelle bénédiction : 100 chapelets priés ! 🙏",
+  "shareApp": "Partager Rosário Vivo",
+  "shareText": "Je prie le chapelet avec Rosário Vivo : chapelet avec voix, liturgie du jour et neuvaines, gratuit et sans publicité. Téléchargez-le : {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Noter l’application",
+  "tipThanks": "Que Dieu vous le rende pour votre offrande !",
+  "reportError": "Signaler une erreur",
+  "monthCalendarOpen": "Voir tout le mois",
+  "monthPrevious": "Mois précédent",
+  "monthNext": "Mois suivant",
+  "lifePlanTitle": "Plan de vie",
+  "lifePlanRosaryDays": "{n, plural, =1{Ce mois-ci : 1 jour de chapelet} other{Ce mois-ci : {n} jours de chapelet}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, =1{1 jour de neuvaine} other{{n} jours de neuvaine}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Quand vous prierez, les jours apparaîtront ici.",
+  "lifePlanMarkRosary": "chapelet",
+  "lifePlanMarkNovena": "neuvaine",
+  "tryAgain": "Réessayer",
+  "contentError": "Impossible d’ouvrir ce contenu. Réessayez ; si le problème continue, fermez puis rouvrez l’application.",
+  "termsOfUse": "Conditions d’utilisation",
+  "privacyPolicy": "Politique de confidentialité",
+  "reportErrorFallback": "Écrivez à contato@tonetisistemas.com.br",
+  "publicDomain": "Domaine public",
+  "sacredArtZoom": "Agrandir le tableau",
+  "audioChannelName": "Chapelet audio",
+  "remindersChannelName": "Rappels de prière",
+  "sleepMusicLicense": "Musiques pour s’endormir",
+  "reportSubject": "Rosário Vivo – erreur"
+}
