@@ -1,0 +1,26 @@
+# Calendrier liturgique : Rwanda (RW)
+
+Statut : **conférence standard**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+
+> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+
+Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+
+## Règles
+
+- **Épiphanie** : Dimanche.
+- **Ascension** : Jeudi (à confirmer).
+- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (à confirmer).
+- **Autres solennités** : À confirmer.
+
+## Propre national (date, rang, couleur, nom français)
+
+- Aucun propre national confirmé : suivre le Calendrier romain général.
+
+## Sources
+
+- https://www.aelf.org/calendrier/romain (général)
+
+## Remarques
+
+Aucun propre confirmé.
