@@ -13886,5 +13886,68 @@
     "ref": "Mt 13,16-17"
    }
   ]
+ },
+ "easter.week7.1.a": {
+  "titulo": "Domingo da 7ª Semana",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 1,12-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 26(27),1.4.7-8 (R. 13)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Pd 4,13-16"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 17,1-11a"
+   }
+  ]
+ },
+ "easter.week7.1.b": {
+  "titulo": "Domingo da 7ª Semana",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 1,15-17.20a.20c-26"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.11-12.19-20ab (R. 19a)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Jo 4,11-16"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 17,11b-19"
+   }
+  ]
+ },
+ "easter.week7.1.c": {
+  "titulo": "Domingo da 7ª Semana",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 7,55-60"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 96(97),1-2b.6-7c.9 (R. 1a.9a)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Ap 22,12-14.16-17.20"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 17,20-26"
+   }
+  ]
  }
 }

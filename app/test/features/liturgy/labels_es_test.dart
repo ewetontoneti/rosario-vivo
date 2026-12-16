@@ -123,11 +123,7 @@ void main() {
       );
       if (readingsFor(day, table) == null) missing.add('$x ${day.readingsKey}');
     }
-    // Lacuna conhecida: o 7º Domingo da Páscoa só existe em leituras.json como
-    // Ascensão (domingo, no Brasil); sem a Ascensão na quinta, falta a chave
-    // easter.week7.1.<ciclo>. Nada foi inventado; ver o relatório da Tarefa 3.
-    expect(missing.where((m) => !m.contains('easter.week7.1.')), isEmpty);
-    expect(missing, hasLength(5));
+    expect(missing, isEmpty);
   });
 
   test('readings_url_per_language', () {

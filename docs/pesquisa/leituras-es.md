@@ -33,9 +33,9 @@ Nomes do Tempo (`labels_es.dart`): "Natividad del Señor", "Miércoles de Ceniza
 
 Espanhol: https://www.vaticannews.va/es/evangelio-de-hoy.html ("Leer el Evangelio del día"). Português: CNBB, sem mudança.
 
-## Lacuna encontrada
+## 7º Domingo da Páscoa (lacuna corrigida)
 
-`leituras.json` não tem a chave `easter.week7.1.<ciclo>` (7º Domingo da Páscoa): no Brasil esse domingo é a Ascensão.
-Com `romanRules` (Ascensão na quinta) esse domingo fica sem leituras (2026-05-17, 2027-05-09, 2028-05-28, 2029-05-13, 2030-06-02).
-Os dias 2 a 5 de janeiro (0102 a 0105) existem. As referências desse domingo precisam ser acrescentadas
-(só referências) a partir do lecionário; não foram inventadas.
+`leituras.json` não tinha `easter.week7.1.<a|b|c>`, porque no Brasil esse domingo é a Ascensão. Foram acrescentadas só as referências do lecionário romano:
+A: At 1,12-14; Sl 26(27); 1Pd 4,13-16; Jo 17,1-11a. B: At 1,15-17.20a.20c-26; Sl 102(103); 1Jo 4,11-16; Jo 17,11b-19. C: At 7,55-60; Sl 96(97); Ap 22,12-14.16-17.20; Jo 17,20-26.
+Ano A confirmado online: USCCB (https://bible.usccb.org/es/bible/lecturas/051726-Sunday, At 1,12-14), América Magazine (Hch 1,12-14 | Sal 26 | 1 Pe 4,13-16 | Jn 17,1-11), Vienna International Religious Centre e leccionario de Valencia (Jn 17,1-11a). Os versículos exatos do salmo do ano A e os anos B e C: não confirmado online (vêm do controlador).
+Os dias 2 a 5 de janeiro (0102 a 0105) existem.
