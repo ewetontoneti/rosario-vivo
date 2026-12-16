@@ -1,0 +1,165 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Novena di Natale",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Signore Dio, Padre di bontà, in questi giorni prepariamo il cuore a celebrare la nascita del tuo Figlio Gesù. Come Maria e Giuseppe, vogliamo attendere con fede e accogliere con gioia. Allontana da noi la fretta, il rumore e l'egoismo che rubano il senso del Natale. Fa' che la nostra casa diventi una piccola Betlemme, dove Gesù trovi posto e dove nessuno si senta escluso. Amen.",
+   "dias": [
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    },
+    {
+     "tema": "tema",
+     "texto": "texto"
+    }
+   ],
+   "oracaoFinal": "Gesù Bambino, Figlio eterno del Padre, che hai voluto nascere povero a Betlemme per esserci vicino, vieni ad abitare nel nostro cuore e nella nostra casa. Benedici le nostre famiglie, in particolare i malati, gli anziani, chi è solo e chi passerà questo Natale con la nostalgia nel cuore. Dona pane a chi ha fame e pace a chi vive in mezzo alla guerra. Maria, tua Madre, e san Giuseppe, tuo custode, ci insegnino ad accoglierti con semplicità. Accogli la richiesta che oggi ti presentiamo, se è per il nostro bene. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Novena to Our Lady of Aparecida",
+   "festa": {
+    "mes": 10,
+    "dia": 12
+   },
+   "abertura": "Our Lady of Aparecida, Mother of God and our Mother, here we are, your sons and daughters who trust in you. As you were found in the waters of the river by simple fishermen, come and meet us in our lives, with their struggles and hopes. Teach us to listen to Jesus, your Son, and to do whatever he tells us. Receive this novena and present our petitions to God. Amen.",
+   "dias": [
+    {
+     "tema": "The empty nets",
+     "texto": "In the year 1717, three fishermen, Domingos Garcia, João Alves and Filipe Pedroso, were sent to catch fish for the visit of a dignitary to the region of Guaratinguetá in Brazil. They cast their nets into the Paraíba do Sul River, but for a long time they caught nothing. They knew well the weariness of working and seeing no result. How often we too cast our nets and come back empty-handed: at work, in the family, in our health, in worries about our children. The fishermen did not give up, and it was right in the middle of that difficulty that Our Lady appeared. Let us pray today: Mother of Aparecida, look upon those who are tired and discouraged, the unemployed, and those who work hard and earn little. Do not let us give up, and show us that God is present even in the hours of empty nets."
+    },
+    {
+     "tema": "Found in the waters",
+     "texto": "As they cast the net one more time, the fishermen drew from the river the body of a small clay statue, without its head. They cast again, and the head came up. They joined the two parts and recognized Our Lady. It was a simple, broken statue that had spent a long time at the bottom of the river. God likes to gather what is broken and give it back its dignity. Our lives, too, have broken pieces: hurts, losses, mistakes, damaged relationships. None of this is a reason to move away from God; on the contrary, it is exactly there that he wants to act. Mary, with a mother's love, helps to put the pieces together. Let us pray today: Our Lady of Aparecida, you who came whole out of the waters, help us rebuild what is broken in us and in our families, with patience and forgiveness."
+    },
+    {
+     "tema": "The great catch",
+     "texto": "After the statue was recovered, the fishermen cast their nets again, and the catch was so great that they could barely carry the fish. The people saw in this a sign of God's goodness through Mary's intercession. We recall the Gospel, when Jesus said to Peter: \"Put out into deep water and lower your nets for a catch\" (Lk 5:4). With Jesus, work that seemed useless bears fruit. God does not forget the material needs of his children: bread, a home, work. But the greatest abundance he gives us is his presence. Let us pray today: Mother of Aparecida, present to Jesus the needs of our homes. May no table lack bread, and may we generously share what we receive."
+    },
+    {
+     "tema": "Mother of the simple people",
+     "texto": "The statue of Our Lady of Aparecida is small and dark in color. It did not come from a palace but from the hands of poor fishermen. From the beginning it was humble people who welcomed her: farmworkers, enslaved people, muleteers, mothers of families. In her, all felt like children, regardless of color, condition or place. Mary does not choose her children by appearance; she loves everyone with the same heart. She herself sang: \"He has cast down the mighty from their thrones and has lifted up the lowly\" (Lk 1:52). Let us pray today: Mother of Aparecida, you who welcome everyone, free our hearts from all prejudice and indifference. Protect the poor, the forgotten, those who suffer because of the color of their skin or their origin, and make the world a home of brothers and sisters."
+    },
+    {
+     "tema": "Prayer in the family",
+     "texto": "The statue stayed with the family of one of the fishermen. Neighbors began to gather there to pray the rosary before it. So, before any great church, the devotion was born in a simple home, among family and neighbors. This reminds us that the home is the first place of faith. It is at home that we learn to pray, to forgive, to share. Many of us learned the rosary from a mother or a grandmother. Today, when the rush of life separates families, praying together can unite them again. Let us pray today: Our Lady of Aparecida, visit our homes. Help us to pray together, to talk with affection, and to hand on the faith to our children and grandchildren. Protect couples in crisis and divided families."
+    },
+    {
+     "tema": "The Immaculate Conception",
+     "texto": "The small statue found in the river represents the Immaculate Conception, that is, Mary preserved from original sin from the first moment of her existence, by God's grace and in view of the merits of Jesus. The angel greeted her: \"Hail, full of grace, the Lord is with you\" (Lk 1:28). Mary belongs entirely to God. Contemplating her purity does not take us away from her; on the contrary, it shows what God wants to do in us: cleanse our hearts and fill them with grace. Through Baptism and Confession, he continues this work in each of us. Let us pray today: Immaculate Virgin, help us to struggle against sin and to seek confession with confidence. Give us a clean heart, able to see God in people and in simple things."
+    },
+    {
+     "tema": "Queen and Patroness of Brazil",
+     "texto": "Over the years, devotion to Our Lady of Aparecida spread throughout the country. In 1904 the statue was crowned, and in 1930 Pope Pius XI proclaimed her Patroness of Brazil. Mary is not a queen in the manner of the powerful of this world; she reigns by serving, like her Son. To be a patroness means to protect, to intercede, to care. Brazil has many riches, but also many wounds: violence, hunger, corruption, inequality. Mary invites us to be honest citizens and caring brothers and sisters. Let us pray today: Our Lady of Aparecida, Patroness of Brazil, intercede for our nation. Enlighten those who govern, protect children and the elderly, console the victims of violence, and help us build a more just and fraternal country."
+    },
+    {
+     "tema": "The pilgrims",
+     "texto": "Every year, millions of people go to the Shrine of Aparecida. Many travel from far away, some on foot, others by bus or car, bringing thanksgivings, petitions and tears. A pilgrimage is an image of our life: we are pilgrims on the way to the Father's house. On the road there is weariness, but also sharing, singing and solidarity among strangers. Even those who cannot travel can be pilgrims in heart, joining in prayer with those who are there. What matters is to walk with Mary toward Jesus. Let us pray today: Mother of Aparecida, accompany all pilgrims and protect them on the roads. Remember also those who, because of age or illness, can no longer travel. May we all one day arrive, with joy, at the Father's house."
+    },
+    {
+     "tema": "Do whatever he tells you",
+     "texto": "At the wedding feast of Cana, when the wine ran out, Mary noticed before anyone else and spoke to Jesus. Then she said to the servants: \"Do whatever he tells you\" (Jn 2:5). These are the last words of Mary recorded in the Gospels, and they sum up her whole mission: to lead us to Jesus. True devotion to Our Lady does not end with her; it passes through her and reaches her Son. As we close this novena, Mary asks us to listen to the Gospel, to take part in Mass, to live charity. Let us pray today: Our Lady of Aparecida, you who noticed the lack of wine at Cana, notice also what is lacking in our lives and present it to Jesus. We thank you for all the graces received and entrust our petition to you, open to the will of God."
+    }
+   ],
+   "oracaoFinal": "O Most Holy Mary, Our Lady of the Conception Aparecida, Mother of God and Patroness of Brazil, we thank you for your loving presence in the history of our people. Look upon our families, our sick, our young people and our elderly. Console those who weep, strengthen those who are discouraged, and bring back those who have drifted from the faith. Present to Jesus the petition we entrust to you today, and help us to accept God's answer with serenity. Keep Brazil in peace and justice. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Novena of the Immaculate Conception",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "God our Father of mercy, you prepared a worthy dwelling for your Son by preserving the Virgin Mary from every stain of sin; we praise you for this work of your love. During this novena we want to contemplate the beauty of Mary Immaculate and learn from her to live in your grace. Purify our hearts and receive our prayer. Amen.",
+   "dias": [
+    {
+     "tema": "Chosen from the beginning",
+     "texto": "Before the world existed, God was already thinking of each of us with love. Saint Paul writes that the Father \"chose us in Christ before the foundation of the world, to be holy and without blemish before him\" (Eph 1:4). In a unique way, God chose Mary to be the mother of his Son and prepared her for that mission from the first moment of her life. The Immaculate Conception reminds us that no one is in the world by chance. Each person has a place in God's heart and a mission to fulfill, even in old age or illness. Let us pray today: Lord, you who chose Mary with such love, help us recognize that we too are loved and called by you. In every stage of life, may we discover what you hope for from us."
+    },
+    {
+     "tema": "Full of grace",
+     "texto": "When the angel Gabriel entered Mary's house, he did not call her by name, but said: \"Hail, full of grace, the Lord is with you\" (Lk 1:28). Full of grace means full of God's love, with no empty space taken up by sin. Mary received everything as a gift; it was not her merit but the Lord's present, and she knew how to keep it faithfully. We, too, received grace in Baptism. It grows when we pray, when we receive Communion, when we practice charity, and it is lost when we turn away from God. Let us pray today: Mary, full of grace, teach us to value God's life in us. Help us care for it with prayer and the sacraments, and to return quickly to God whenever we fall."
+    },
+    {
+     "tema": "The first promise",
+     "texto": "Right after the first sin, when human beings hid from God, the Lord did not abandon them. He announced that there would be enmity between the serpent and the woman, between her offspring and the serpent's offspring (Gen 3:15). The Church sees in this passage the first announcement of Christ's victory over evil, a victory in which Mary has a special share. From the beginning, God had a plan of salvation. Even when we fail, he does not give up on us. The Immaculate One is a sign that evil does not have the last word. Let us pray today: Lord, you who did not abandon humanity after sin, give us trust in your mercy. Through Mary's intercession, free us from temptations and strengthen those who struggle with addictions and bad habits."
+    },
+    {
+     "tema": "The faith of the Church",
+     "texto": "For centuries, Christians believed that Mary had been preserved from original sin. On December 8, 1854, Pope Pius IX solemnly declared this a truth of faith: Mary, from the first instant of her conception, by a singular grace of God and in view of the merits of Jesus Christ, was preserved from every stain of original sin. Four years later, at Lourdes, Saint Bernadette heard the Lady introduce herself as the Immaculate Conception. It is important to remember: Mary, too, was saved by Jesus, in an anticipated and perfect way. All her greatness comes from the Son. Let us pray today: Lord, increase our faith and our love for the Church. May we humbly welcome what she teaches, and may Mary always lead us closer to Jesus."
+    },
+    {
+     "tema": "A pure heart",
+     "texto": "Jesus said: \"Blessed are the clean of heart, for they will see God\" (Mt 5:8). Purity of heart is not only avoiding impure things; it is having clean intentions, without falsehood, without hidden motives, without stored-up resentment. Mary lived this way: everything she did was for God and for others. Today's world fills our eyes and ears with many things, not always good. Sometimes the heart grows heavy with judgments, envy and hurt. The Immaculate One invites us to an inner cleansing, made through prayer, confession and forgiveness. Let us pray today: Purest Virgin, purify our gaze, our words and our thoughts. Protect children and young people from everything that can wound their innocence, and give us a sincere heart."
+    },
+    {
+     "tema": "The humble servant",
+     "texto": "Mary, the holiest of creatures, never placed herself above others. Before the angel she called herself a servant: \"Behold, I am the handmaid of the Lord\" (Lk 1:38). In her song of praise she acknowledged: \"He has looked upon his handmaid's lowliness\" (Lk 1:48). The fuller of grace, the more humble. True holiness does not make a person proud, but makes them simple and available. Mary spent most of her life hidden in Nazareth, in household tasks, without applause. Our ordinary life too, made of small tasks, can be holy. Let us pray today: Mary, humble servant of the Lord, free us from pride and vanity. Teach us to serve without expecting praise, and to see the value of small things done with love."
+    },
+    {
+     "tema": "The new Eve",
+     "texto": "The early Fathers of the Church compared Mary to Eve. Eve, listening to the serpent, disobeyed God; Mary, listening to the angel, obeyed with faith. That is why Mary is called the new Eve, mother of those who live according to God. Where there was mistrust, she put trust; where there was a no, she said yes. Mary's obedience was not sad submission, but the freedom of one who trusts in God's love. We too, every day, choose between listening to God's voice or the voice of selfishness. Each yes to God repairs the world a little. Let us pray today: Virgin Mary, new Eve, help us always to choose the good. When temptation seems strong, remind us that God's will is a path of life and true joy."
+    },
+    {
+     "tema": "Mother of us all",
+     "texto": "From the height of the cross, Jesus looked at his Mother and the beloved disciple and said: \"Woman, behold, your son\"; and to the disciple: \"Behold, your mother\" (Jn 19:26-27). At that moment, Mary received all the disciples of Jesus as her children, us included. The Immaculate One is not a distant figure placed on a high altar; she is a mother who knows her children's sorrows, because she stood at the foot of the cross. She knows what it is to lose, to wait, to suffer in silence. We can entrust our troubles to her as a child trusts a mother. Let us pray today: Immaculate Mother, welcome us as your children. Care for the sick, for those in mourning, for those who feel alone, and let none of us lose our way to Jesus."
+    },
+    {
+     "tema": "A sign of hope",
+     "texto": "In the Book of Revelation appears \"a great sign in the sky, a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars\" (Rev 12:1). The Church sees in this woman also a figure of Mary. She is a sign of hope: what God did in her, he wants to complete in us. Mary Immaculate is the beginning of the new creation, proof that God's love is stronger than sin. As we end this novena, let us look at her as one looks at the harbor at the end of a voyage. Let us pray today: Immaculate Virgin, sign of hope, accompany us to the end of our lives. Help us live in God's grace, and receive the petition we carry in our hearts, according to the Father's will."
+    }
+   ],
+   "oracaoFinal": "Virgin Mary, conceived without sin, all beautiful and full of grace, we praise you for the marvelous work God accomplished in you. Look kindly upon us, who so often fall and rise again. Help us to love purity, to flee from sin, and to trust in the mercy of your Son. Protect our families and the Church. Receive the petition we entrust to you in this novena and present it to God, who works all things for our good. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  }
+ ]
+}
