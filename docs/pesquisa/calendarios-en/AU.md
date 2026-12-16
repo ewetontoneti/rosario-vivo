@@ -1,16 +1,18 @@
 # Australia - liturgical calendar notes (English)
 
-Fonte oficial pendente: the official conference ordo was not read (only seen in search results or blocked). Names are in English. Access date 16/12/2026.
+Official conference ordo (ACBC/NLC) not readable; verified against two DIOCESAN liturgical calendars actually read (see Sources) on 16/12/2026. Names are in English.
 
 ## Sources
 
 - https://gcatholic.org/calendar/2027/AU-en (read, 2026-2028)
 - https://universalis.com/australia/calendar-2027.htm (read)
-- Official: NLC https://nlc.catholic.org.au/solemnities-feasts-and-days-of-prayer (seen in search, not read)
+- Archdiocese of Melbourne, Catholic Education (CEVN) 2025 Liturgical Calendar for Schools, PDF read 16/12/2026: https://www.macs.vic.edu.au/MelbourneArchdioceseCatholicSchools/media/Documentation/Documents/2025-Liturgical-Calendar.pdf (Patrick, Our Lady Help of Christians and MacKillop in the solemnity style; Ascension 1/6 and Corpus Christi 22/6/2025 both Sunday; Timothy and Titus listed 27/1/2025; Peter Chanel 28/4; Paulinus 23/6; Peter To Rot)
+- Diocese of Sale, Catholic Education Office (DOSCEL) 2026 Liturgical Calendar, PDF read 16/12/2026: https://toliveinchristjesus.ceosale.catholic.edu.au/application/third_party/ckfinder/userfiles/files/DOSCEL%202026%20Liturgical%20Calendar.pdf ("Solemnity of St Patrick" 17/3, "Solemnity of Our Lady Help of Christians" 25/5/2026, "Solemnity of St Mary of the Cross (MacKillop)" 8/8, Ascension Sunday 17/5)
+- NLC (nlc.catholic.org.au) pages fetched 16/12/2026 do not carry the 2027 calendar (only the 2025/2026 PDFs and a 2024-2033 table of Sundays)
 
 ## Transfer rules
 
-Epiphany Sunday; Ascension Sunday; Corpus Christi Sunday (both sources agree).
+Ascension Sunday and Corpus Christi Sunday: confirmed by the Melbourne (2025) and Sale (2026) diocesan calendars. Epiphany Sunday: only gcatholic and Universalis (Epiphany 2027 is a Sunday anyway); not seen in a diocesan source.
 
 JSON: epifania=domingo, ascension_domingo=True, corpus_domingo=True, al_domingo=[].
 
@@ -18,7 +20,7 @@ JSON: epifania=domingo, ascension_domingo=True, corpus_domingo=True, al_domingo=
 
 | Date | Rank | Id | Name |
 |---|---|---|---|
-| 23/01 | memoria | timothy_of_ephesus_and_titus_of_crete_bishops | Saint Timothy and Saint Titus, Bishops |
+| 27/01 | facultativa | timothy_of_ephesus_and_titus_of_crete_bishops | Saint Timothy and Saint Titus, Bishops |
 | 17/03 | solenidade | patrick_of_ireland_bishop | Saint Patrick, Bishop |
 | 16/04 | facultativa | bernadette_soubirous_virgin | Saint Bernadette Soubirous, Virgin |
 | 27/04 | facultativa | louis_grignion_de_montfort_priest | Saint Louis Grignion de Montfort, Priest |
@@ -28,13 +30,13 @@ JSON: epifania=domingo, ascension_domingo=True, corpus_domingo=True, al_domingo=
 | 23/06 | facultativa | paulinus_of_nola_bishop | Saint Paulinus of Nola, Bishop |
 | 07/07 | facultativa | peter_to_rot_martyr | Saint Peter To Rot, Martyr |
 | 03/08 | memoria | dominic_de_guzman_priest | Saint Dominic, Priest |
-| 08/08 | festa | mary_of_the_cross_mackillop_religious | Saint Mary of the Cross MacKillop, Religious |
+| 08/08 | solenidade | mary_of_the_cross_mackillop_religious | Saint Mary of the Cross MacKillop, Religious |
 
 ## Omissions and doubts
 
-- Timothy and Titus on 23/01 (instead of 26/01): only gcatholic; Universalis shows the weekday. Kept as a likely Australia Day move; unconfirmed.
+- Timothy and Titus: CORRECTED in the conference round 2 from 23/01 memorial to 27/01 optional. gcatholic AU says 23/01 memorial; Universalis AU 2027 (page read) lists it as an option on Wed 27/01, and the Melbourne diocesan calendar lists it on 27/1/2025 (26/1 is Australia Day). Two sources against one; the national ordo was not read.
 - Saint Mark 26/04 in 2027 is only the Easter-season transfer, not national (left out).
-- Mary MacKillop 08/08 is a feast (not on a Sunday in 2027; seen in 2026 and 2028).
+- Mary MacKillop 08/08: CORRECTED from feast to SOLEMNITY (Universalis AU 2027 'Solemnity'; Melbourne and Sale diocesan calendars show it in solemnity style; gcatholic AU 2027 omits it entirely). 8/8/2027 is a Sunday: a solemnity prevails over the Sunday in Ordinary Time.
 - Saint Peter To Rot is named Saint (canonized 2025), gcatholic 2027 still reads Blessed.
 
 ## Readings

@@ -7,6 +7,10 @@ Fonte oficial pendente: the GCBC ordo was not read. Names are in English. Access
 - gcatholic has no page for Ghana (404); GCBC site (cbcgha.org) shows only guidelines, no calendar read; a Ghana foreign-ministry page lists Ascension 18/5 and Corpus Domini 8/6 (a Thursday-dated list, year not stated)
 - Official body: GCBC; no national calendar page was readable.
 
+## Round 2 (16/12/2026)
+
+No GCBC calendar found; a search for a 2027 Ghana ordo returned only generic calendars. Ascension/Corpus Christi on Thursday remains an assumption. Pending.
+
 ## Transfer rules
 
 UNCONFIRMED. Assumed Epiphany Sunday, Ascension Thursday, Corpus Christi Thursday (no transfer), from the holiday list above.

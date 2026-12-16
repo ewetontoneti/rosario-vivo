@@ -7,6 +7,10 @@ Fonte oficial pendente: the ECM ordo was not read. Names are in English. Access 
 - gcatholic has no page for Malawi (404); ecmmw.org returned no calendar
 - Official body: ECM; no national calendar page was readable.
 
+## Round 2 (16/12/2026)
+
+No ECM calendar found; same Jesuit Ordo caveat as ZM. Pending.
+
 ## Transfer rules
 
 UNCONFIRMED. Assumed Sunday for all three, like Kenya/Uganda.

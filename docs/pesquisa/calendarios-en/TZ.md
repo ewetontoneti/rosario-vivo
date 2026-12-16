@@ -7,6 +7,10 @@ Fonte oficial pendente: the TEC ordo was not read. Names are in English. Access 
 - gcatholic has no page for Tanzania (404); search found no TEC calendar
 - Official body: TEC; no national calendar page was readable.
 
+## Round 2 (16/12/2026)
+
+No TEC or diocesan calendar found (searches return only generic calendars). Pending.
+
 ## Transfer rules
 
 UNCONFIRMED. Assumed the same as Kenya/Uganda (AMECEA region): Sunday for all three.

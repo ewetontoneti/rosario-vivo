@@ -8,6 +8,10 @@ Fonte oficial pendente: the official conference ordo was not read (only seen in 
 - https://universalis.com/canada/calendar-2027.htm (read)
 - Official: CCCB Ordo pastoral notes https://www.cccb.ca/wp-content/uploads/2023/05/Ordo_Pastoral_Notes.pdf (seen in search, not read)
 
+## Round 2 (16/12/2026)
+
+CCCB (cccb.ca) returned 403 for both the Ordo pastoral notes and the 2026-2027 calendar PDF; not bypassed. No other Canadian diocesan ordo for 2027 could be read (the only ordo fetched was the Ordinariate of the Chair of St Peter, not a territorial diocese). Still pending. Snippet-only facts: Canadian Martyrs 26/9 (Wikipedia and parish pages, via search); gcatholic's Halifax-Yarmouth 2027 page (read) lists Anne and Joachim 26/7 Feast, Bourgeoys 12/1 and Bessette 7/1 Memorials, Epiphany 3/1, Ascension 9/5, Corpus Christi 30/5 on Sundays (gcatholic diocesan page, not the diocese).
+
 ## Transfer rules
 
 Epiphany Sunday; Ascension Sunday; Corpus Christi Sunday (both sources agree).

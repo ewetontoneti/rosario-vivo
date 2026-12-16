@@ -3,7 +3,10 @@
  "epifania": "domingo",
  "ascension_domingo": true,
  "corpus_domingo": true,
- "al_domingo": [],
+ "al_domingo": [
+  "assumption_of_the_blessed_virgin_mary",
+  "all_saints"
+ ],
  "quitar": [],
  "propio": [
   {
@@ -19,8 +22,16 @@
    "nombre": "Blessed Benedict Daswa, Martyr",
    "mes": 2,
    "dia": 1,
-   "grau": "facultativa",
+   "grau": "memoria",
    "cor": "red"
+  },
+  {
+   "id": "pius_v_pope",
+   "nombre": "Saint Pius V, Pope",
+   "mes": 4,
+   "dia": 28,
+   "grau": "facultativa",
+   "cor": "white"
   },
   {
    "id": "our_lady_mother_of_africa",
@@ -28,6 +39,22 @@
    "mes": 4,
    "dia": 30,
    "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_help_of_christians",
+   "nombre": "Our Lady, Help of Christians",
+   "mes": 5,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "joseph_gerard_priest",
+   "nombre": "Blessed Joseph Gerard, Priest",
+   "mes": 5,
+   "dia": 29,
+   "grau": "facultativa",
    "cor": "white"
   },
   {
@@ -44,6 +71,14 @@
    "mes": 8,
    "dia": 18,
    "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "daniel_comboni_bishop",
+   "nombre": "Saint Daniel Comboni, Bishop",
+   "mes": 10,
+   "dia": 10,
+   "grau": "memoria",
    "cor": "white"
   },
   {

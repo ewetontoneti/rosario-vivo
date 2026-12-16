@@ -7,6 +7,10 @@ Fonte oficial pendente: the ZCCB ordo was not read. Names are in English. Access
 - gcatholic has no page for Zambia (404); search found nothing on the ZCCB rule
 - Official body: ZCCB; no national calendar page was readable.
 
+## Round 2 (16/12/2026)
+
+No ZCCB calendar found. The Jesuit Southern Africa Ordo (Lusaka) lists Epiphany, Ascension and Corpus Christi on Sunday for the province but says the Corpus Christi transfer is for SACBC territories only; weak support only. Pending.
+
 ## Transfer rules
 
 UNCONFIRMED. Assumed Sunday for all three, like Kenya/Uganda.

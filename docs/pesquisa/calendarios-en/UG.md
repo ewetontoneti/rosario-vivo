@@ -7,6 +7,10 @@ Fonte oficial pendente: the UEC ordo was not read. Names are in English. Access 
 - https://gcatholic.org/calendar/2027/UG-en (read, 2026-2028)
 - Official body: UEC; no national calendar page was readable.
 
+## Round 2 (16/12/2026)
+
+No UEC or diocesan source readable. Vatican News (June 2026, read) calls 3/6 the 'Feast of the Uganda Martyrs' and a public holiday but gives no liturgical rank and no readings. Search snippets (Universalis, Catholic Culture) only show the General Calendar memorial. Solemnity rank remains gcatholic-only; no proper readings found. Pending.
+
 ## Transfer rules
 
 Epiphany, Ascension (9/5/2027) and Corpus Christi (30/5/2027) all on Sunday in gcatholic. Epiphany 2027 falls on Sunday anyway, so the Epiphany rule is inferred from other years/countries only.

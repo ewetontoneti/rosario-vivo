@@ -7,6 +7,10 @@ Fonte oficial pendente: the KCCB ordo was not read. Names are in English. Access
 - https://gcatholic.org/calendar/2027/KE-en (read, 2026-2028)
 - Official body: KCCB; no national calendar page was readable.
 
+## Round 2 (16/12/2026)
+
+Universalis Kenya 2027 (https://universalis.com/africa.kenya/calendar-2027.htm, read) agrees with gcatholic KE: Epiphany Sun 3/1, Ascension SUNDAY 9/5, Corpus Christi Sun 30/5, Mother of Africa Feast 30/4, Tansi/Victoria/Daudi-Jildo/Anuarite optional, All Saints of Africa 6/11. Secondary source (not KCCB); pending kept.
+
 ## Transfer rules
 
 Epiphany, Ascension (9/5/2027) and Corpus Christi (30/5/2027) on Sunday in gcatholic.

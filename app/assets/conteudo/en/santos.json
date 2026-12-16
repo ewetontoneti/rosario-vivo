@@ -2282,5 +2282,25 @@
   "GB.teresa_of_calcutta_religious": {
     "nome": "Saint Teresa of Calcutta, Religious",
     "texto": "Agnes Gonxha Bojaxhiu (1910-1997), born in Skopje, came to India as a Loreto sister and in 1948 began to serve the poorest of the poor in Calcutta. In 1950 she founded the Missionaries of Charity. She died on 5 September 1997 and was canonized in 2016."
+  },
+  "NG.patrick_of_ireland_bishop": {
+    "nome": "Saint Patrick, Bishop, Secondary Patron of Nigeria",
+    "texto": "Patrick was born in Roman Britain around 385, was captured by raiders as a boy and held as a slave in Ireland. He escaped, became a priest and bishop, and returned to Ireland to preach the Gospel, using the shamrock, tradition says, to teach about the Trinity. He died around 461. In Nigeria he is honoured as a secondary patron."
+  },
+  "ZA.pius_v_pope": {
+    "nome": "Saint Pius V, Pope",
+    "texto": "Antonio Ghislieri was born in northern Italy in 1504 and entered the Dominican Order. Elected pope in 1566, with the name Pius V, he devoted himself to putting into practice the decisions of the Council of Trent: he published the Roman Catechism, the Breviary and the Roman Missal, which guided the liturgy for centuries. He lived austerely, even as pope. In 1571 he asked the faithful to pray the rosary when the Christian fleet faced the Ottoman fleet at Lepanto, and later he established the feast we now call Our Lady of the Rosary. He died in 1572. Pray a rosary today for peace."
+  },
+  "ZA.our_lady_help_of_christians": {
+    "nome": "Our Lady Help of Christians",
+    "texto": "Our Lady Help of Christians is a title of Mary. Pope Pius VII established the feast on 24 May after his return to Rome in 1814. Mary under this title is patron of Australia."
+  },
+  "ZA.joseph_gerard_priest": {
+    "nome": "Blessed Joseph Gerard, Priest",
+    "texto": "Joseph Gerard was born in France in 1831 and joined the Oblates of Mary Immaculate. In 1862 he went as a missionary to what is now Lesotho and South Africa, where he served for almost fifty years, travelling on horseback to remote villages, founding missions and schools and winning the trust of the Basotho. He died in 1914 and was beatified in 1988."
+  },
+  "ZA.daniel_comboni_bishop": {
+    "nome": "Saint Daniel Comboni, Bishop",
+    "texto": "Daniel Comboni was born in northern Italy in 1831 and gave his life to the mission in Africa, summed up in his plan to save Africa through Africans. Made a bishop and Vicar Apostolic of Central Africa, he founded the Comboni Missionaries and Sisters and died in Khartoum in 1881. He was canonized in 2003."
   }
 }

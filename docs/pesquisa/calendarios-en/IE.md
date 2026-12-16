@@ -8,6 +8,10 @@ Fonte oficial pendente: the official conference ordo was not read (only seen in 
 - https://universalis.com/ireland/calendar-2027.htm (read)
 - Official: https://www.catholicbishops.ie ; Dublin Diocesan Diary https://www.dublindiocese.ie/wp-content/uploads/2025/12/Diocesan-Diary-2025.pdf (seen in search, not read)
 
+## Brigid rank (round 2)
+
+Saint Brigid 1/2 stays FEAST: the Irish Catholic Bishops' Conference page https://www.catholicbishops.ie/2022/01/31/feast-of-saint-brigid/ (read 16/12/2026) calls it the 'Feast of Saint Brigid, Abbess and Secondary Patron of Ireland' (no explicit rank statement). The Kerry diocese page saying solemnity was not followed; Catholic Culture (search snippet only) also says Feast. IE transfer rules remain unconfirmed by an official ordo.
+
 ## Transfer rules
 
 Epiphany 6 January; Ascension Sunday; Corpus Christi Sunday (both sources agree).
