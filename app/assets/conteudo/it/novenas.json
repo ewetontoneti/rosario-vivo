@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Novena di Natale",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Signore Dio, Padre di bontà, in questi giorni prepariamo il cuore a celebrare la nascita del tuo Figlio Gesù. Come Maria e Giuseppe, vogliamo attendere con fede e accogliere con gioia. Allontana da noi la fretta, il rumore e l'egoismo che rubano il senso del Natale. Fa' che la nostra casa diventi una piccola Betlemme, dove Gesù trovi posto e dove nessuno si senta escluso. Amen.",
+   "dias": [
+    {
+     "tema": "La lunga attesa",
+     "texto": "Per secoli il popolo d'Israele ha atteso il Salvatore promesso. I profeti hanno tenuto viva questa speranza, anche nei tempi dell'esilio e della tristezza. Isaia annunciò: «Ecco, la vergine concepirà e partorirà un figlio e lo chiamerà Emmanuele» (Is 7,14). Dio non dimentica le sue promesse, anche se il tempo sembra lungo. Anche noi conosciamo l'attesa: aspettiamo la guarigione da una malattia, il ritorno di un figlio, la pace in una famiglia ferita. L'Avvento ci insegna ad attendere senza scoraggiarci, come chi tiene accesa la lampada. Chi spera in Dio non spera invano. Preghiamo oggi: Signore, donaci pazienza e speranza nelle nostre attese. Che il ritardo non spenga la nostra fede e che sappiamo riconoscere la tua venuta nei piccoli segni di ogni giorno."
+    },
+    {
+     "tema": "Maria dice sì",
+     "texto": "A Nazaret una giovane semplice ricevette la visita dell'angelo Gabriele. Dio le chiedeva qualcosa che non poteva comprendere fino in fondo: essere la madre del Salvatore. Maria domandò, rifletté e rispose con piena fiducia: «Ecco la serva del Signore: avvenga per me secondo la tua parola» (Lc 1,38). Quel sì aprì a Gesù la porta del mondo. Spesso Dio chiede anche a noi cose che non capiamo: accettare un cambiamento, prenderci cura di qualcuno, ricominciare dopo una perdita. Maria ci mostra che fidarsi non è sapere tutto, ma affidarsi a chi ci ama. Preghiamo oggi: Vergine Maria, insegnaci a dire sì a Dio nelle situazioni di ogni giorno, anche quando il cammino non è chiaro, e a custodire nel cuore la sua parola."
+    },
+    {
+     "tema": "Giuseppe, l'uomo giusto",
+     "texto": "Giuseppe era un falegname di Nazaret, promesso sposo di Maria. Quando seppe che lei aspettava un figlio, rimase turbato e pensò di allontanarsi in segreto, per non esporla alla vergogna. Ma in sogno l'angelo gli disse: «Giuseppe, figlio di Davide, non temere di prendere con te Maria, tua sposa» (Mt 1,20). Giuseppe si svegliò e fece ciò che Dio chiedeva. Non ci ha lasciato parole scritte, ma un esempio: proteggere, custodire, assumersi un compito. È modello dei padri, dei nonni, di tutti coloro che sostengono una famiglia con un lavoro silenzioso. Preghiamo oggi: San Giuseppe, insegnaci ad ascoltare la voce di Dio e a compiere con coraggio il nostro dovere. Proteggi le nostre famiglie e dona forza a tutti coloro che si prendono cura degli altri senza attendere riconoscimenti."
+    },
+    {
+     "tema": "La visita a Elisabetta",
+     "texto": "Subito dopo l'annuncio dell'angelo, Maria si mise in viaggio in fretta verso le montagne della Giudea, per visitare la parente Elisabetta, che, ormai anziana, aspettava un figlio. Quando udì il saluto di Maria, il bambino sussultò di gioia nel grembo di Elisabetta, ed ella esclamò: «Benedetta tu fra le donne e benedetto il frutto del tuo grembo!» (Lc 1,42). Maria portò Gesù in una casa e la riempì di gioia. Anche il Natale ci invita a far visita: telefonare a chi è solo, andare a trovare un malato, fare pace con un parente. A volte una visita vale più di tanti regali. Preghiamo oggi: Signore, rendici portatori della tua gioia. In questi giorni sappiamo uscire da noi stessi e portare affetto a chi ha bisogno di compagnia."
+    },
+    {
+     "tema": "Il viaggio a Betlemme",
+     "texto": "Per ordine dell'imperatore, tutti dovevano farsi registrare nella propria città d'origine. Giuseppe, che era della famiglia di Davide, salì da Nazaret a Betlemme con Maria, che era incinta (Lc 2,4-5). Fu un viaggio lungo e faticoso, su strade difficili. Il Figlio di Dio volle venire al mondo in mezzo alle decisioni dei potenti e ai disagi della gente comune. Egli conosce i nostri viaggi: i traslochi, le code, gli ospedali, le andate e i ritorni che ci stancano. Nulla di tutto questo è fuori dal suo sguardo. Dio cammina con noi anche quando la strada è dura. Preghiamo oggi: Signore, accompagna tutti coloro che sono in cammino, i migranti, chi viaggia per ritrovare la famiglia e chi si avvia al termine della vita. Donaci forza e un arrivo in pace."
+    },
+    {
+     "tema": "Non c'era posto",
+     "texto": "A Betlemme, per Maria giunse il tempo di partorire. Diede alla luce il suo figlio primogenito, lo avvolse in fasce e lo pose in una mangiatoia, «perché per loro non c'era posto nell'alloggio» (Lc 2,7). Il Signore dell'universo nacque tra gli animali, lontano da ogni comodità. Fin dall'inizio Gesù si è posto accanto ai poveri e a chi non trova posto. È una domanda per noi: c'è posto per Gesù nella nostra vita? C'è posto per il fratello bisognoso alla nostra tavola e nel nostro tempo? A volte la casa è piena di cose e il cuore pieno di preoccupazioni. Preghiamo oggi: Gesù Bambino, ti apriamo la porta della nostra casa. Insegnaci ad accogliere i poveri, i dimenticati e chi si sente rifiutato, perché in ciascuno di loro ci sei tu."
+    },
+    {
+     "tema": "I pastori",
+     "texto": "Quella notte alcuni pastori vegliavano il gregge nei campi di Betlemme. Erano uomini semplici, poco stimati dalla società. Fu a loro che l'angelo annunciò per primi: «Vi annuncio una grande gioia, che sarà di tutto il popolo: oggi è nato per voi un Salvatore» (Lc 2,10-11). I pastori non rimasero fermi: andarono senza indugio e trovarono Maria, Giuseppe e il bambino adagiato nella mangiatoia. Poi tornarono glorificando Dio. A Dio piace rivelarsi agli umili, a chi lavora di notte, a chi non ha titoli. Basta un cuore disponibile. Preghiamo oggi: Signore, donaci la semplicità dei pastori. Non rimandiamo a dopo l'incontro con te e, come loro, sappiamo raccontare agli altri la gioia di aver trovato il Salvatore."
+    },
+    {
+     "tema": "Il canto degli angeli",
+     "texto": "Insieme all'angelo apparve una moltitudine dell'esercito celeste, che lodava Dio: «Gloria a Dio nell'alto dei cieli e sulla terra pace agli uomini, che egli ama» (Lc 2,14). La nascita di Gesù unisce il cielo e la terra. La gloria di Dio e la pace tra le persone vanno insieme. Questo canto si ripete in ogni Messa, per ricordarci che la vera pace nasce da Dio. Quante famiglie vivono il Natale con vecchi rancori, quanti paesi soffrono per la guerra! La pace comincia in piccolo: una parola mite, un perdono offerto, un silenzio che evita la lite. Preghiamo oggi: Principe della pace, riversa la tua pace sul mondo, sulle nazioni in guerra e sulle nostre case. Rendici strumenti di riconciliazione in questo Natale."
+    },
+    {
+     "tema": "Dio con noi",
+     "texto": "San Giovanni riassume il mistero del Natale in una frase: «E il Verbo si fece carne e venne ad abitare in mezzo a noi» (Gv 1,14). Dio non è rimasto lontano a guardare. Si è fatto piccolo, fragile, bisognoso delle cure di una madre. Egli è l'Emmanuele, il Dio con noi, che conosce dall'interno la fame, il freddo, la stanchezza, la gioia e il dolore dell'uomo. Per questo nessuna nostra situazione gli è estranea. Nel presepe impariamo che la grandezza di Dio è l'amore che si fa vicino. Alla vigilia del Natale lasciamo da parte ciò che è solo ornamento e teniamo l'essenziale: Gesù è con noi. Preghiamo oggi: Signore Gesù, che ti sei fatto uno di noi, rinnova la nostra fede. Che questo Natale sia per la nostra famiglia un vero incontro con te, che resti ben oltre la festa."
+    }
+   ],
+   "oracaoFinal": "Gesù Bambino, Figlio eterno del Padre, che hai voluto nascere povero a Betlemme per esserci vicino, vieni ad abitare nel nostro cuore e nella nostra casa. Benedici le nostre famiglie, in particolare i malati, gli anziani, chi è solo e chi passerà questo Natale con la nostalgia nel cuore. Dona pane a chi ha fame e pace a chi vive in mezzo alla guerra. Maria, tua Madre, e san Giuseppe, tuo custode, ci insegnino ad accoglierti con semplicità. Accogli la richiesta che oggi ti presentiamo, se è per il nostro bene. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Novena a Nostra Signora Aparecida",
+   "festa": {
+    "mes": 10,
+    "dia": 12
+   },
+   "abertura": "Madonna Aparecida, Madre di Dio e Madre nostra, eccoci qui come figli e figlie che confidano in te. Come fosti trovata nelle acque del fiume da semplici pescatori, vieni incontro alla nostra vita, con le sue lotte e le sue speranze. Insegnaci ad ascoltare Gesù, tuo Figlio, e a fare tutto ciò che ci dirà. Accogli questa novena e presenta a Dio le nostre richieste. Amen.",
+   "dias": [
+    {
+     "tema": "Le reti vuote",
+     "texto": "Nell'anno 1717 tre pescatori, Domingos Garcia, João Alves e Filipe Pedroso, ricevettero l'incarico di procurare del pesce per la visita di un'autorità nella regione di Guaratinguetá. Gettarono le reti nel fiume Paraíba do Sul, ma per molto tempo non presero nulla. Conoscevano bene la fatica di lavorare senza vedere risultati. Quante volte anche noi gettiamo le reti e torniamo a mani vuote: nel lavoro, in famiglia, nella salute, nelle preoccupazioni per i figli. I pescatori non si arresero, e fu proprio in mezzo a quella difficoltà che la Madonna apparve. Preghiamo oggi: Madre Aparecida, guarda chi è stanco e scoraggiato, i disoccupati e chi lavora molto e guadagna poco. Non lasciarci rinunciare, e mostraci che Dio è presente anche nelle ore delle reti vuote."
+    },
+    {
+     "tema": "Trovata nelle acque",
+     "texto": "Gettando la rete ancora una volta, i pescatori ritirarono dal fiume il corpo di una piccola statua di terracotta, senza la testa. Gettarono di nuovo e venne la testa. Unirono le due parti e riconobbero la Madonna. Era un'immagine semplice, spezzata, rimasta a lungo in fondo al fiume. A Dio piace raccogliere ciò che è spezzato e restituirgli dignità. Anche la nostra vita ha parti spezzate: ferite, perdite, errori, relazioni rotte. Niente di tutto questo è motivo per allontanarci da Dio; al contrario, è proprio lì che egli vuole agire. Maria, con il suo amore di madre, aiuta a rimettere insieme i pezzi. Preghiamo oggi: Madonna Aparecida, tu che sei venuta intera dalle acque, aiutaci a ricostruire ciò che in noi e nelle nostre famiglie è spezzato, con pazienza e perdono."
+    },
+    {
+     "tema": "La pesca abbondante",
+     "texto": "Dopo che l'immagine fu raccolta, i pescatori gettarono di nuovo le reti e la pesca fu così grande che a stento riuscivano a portare i pesci. Il popolo vide in questo un segno della bontà di Dio per intercessione di Maria. Ricordiamo il Vangelo, quando Gesù disse a Pietro: «Prendi il largo e gettate le vostre reti per la pesca» (Lc 5,4). Con Gesù il lavoro che sembrava inutile porta frutto. Dio non dimentica le necessità materiali dei suoi figli: il pane, la casa, il lavoro. Ma la più grande abbondanza che ci dona è la sua presenza. Preghiamo oggi: Madre Aparecida, presenta a Gesù le necessità delle nostre case. Non manchi il pane su nessuna tavola e sappiamo condividere con generosità ciò che riceviamo."
+    },
+    {
+     "tema": "Madre del popolo semplice",
+     "texto": "L'immagine della Madonna Aparecida è piccola e di colore scuro. Non è venuta da un palazzo, ma dalle mani di poveri pescatori. Fin dall'inizio fu la gente umile ad accoglierla: contadini, schiavi, mulattieri, madri di famiglia. In lei tutti si sentirono figli, senza distinzione di colore, di condizione o di luogo. Maria non sceglie i suoi figli dall'apparenza; ama tutti con lo stesso cuore. Ella stessa cantò: «Ha rovesciato i potenti dai troni, ha innalzato gli umili» (Lc 1,52). Preghiamo oggi: Madre Aparecida, che accogli tutti, libera il nostro cuore da ogni pregiudizio e da ogni indifferenza. Proteggi i poveri, i dimenticati, chi soffre a causa del colore della pelle o della propria origine, e fa' del Brasile una casa di fratelli."
+    },
+    {
+     "tema": "Una preghiera in famiglia",
+     "texto": "L'immagine rimase presso la famiglia di uno dei pescatori. I vicini cominciarono a radunarsi lì per recitare il rosario davanti ad essa. Così, prima di qualsiasi grande chiesa, la devozione nacque in una casa semplice, in famiglia e tra vicini. Questo ci ricorda che la casa è il primo luogo della fede. È in casa che si impara a pregare, a perdonare, a condividere. Molti di noi hanno imparato il rosario dalla mamma o dalla nonna. Oggi, quando la fretta separa le famiglie, la preghiera in comune può unirle di nuovo. Preghiamo oggi: Madonna Aparecida, visita le nostre case. Aiutaci a pregare insieme, a parlare con affetto e a trasmettere la fede ai figli e ai nipoti. Proteggi le coppie in crisi e le famiglie divise."
+    },
+    {
+     "tema": "L'Immacolata Concezione",
+     "texto": "La piccola immagine ritrovata nel fiume rappresenta l'Immacolata Concezione, cioè Maria preservata dal peccato originale fin dal primo istante della sua esistenza, per grazia di Dio e in vista dei meriti di Gesù. L'angelo la salutò: «Rallegrati, piena di grazia: il Signore è con te» (Lc 1,28). Maria è tutta di Dio. Contemplare la sua purezza non ci allontana da lei; al contrario, mostra ciò che Dio desidera fare in noi: purificare il nostro cuore e riempirlo di grazia. Con il Battesimo e la Confessione egli continua quest'opera in ciascuno di noi. Preghiamo oggi: Vergine Immacolata, aiutaci a combattere il peccato e a cercare la confessione con fiducia. Donaci un cuore pulito, capace di vedere Dio nelle persone e nelle cose semplici."
+    },
+    {
+     "tema": "Regina e Patrona del Brasile",
+     "texto": "Con il passare degli anni la devozione alla Madonna Aparecida si diffuse in tutto il paese. Nel 1904 l'immagine fu incoronata e nel 1930 Papa Pio XI la proclamò Patrona del Brasile. Maria non è regina alla maniera dei potenti di questo mondo; regna servendo, come suo Figlio. Essere patrona significa proteggere, intercedere, prendersi cura. Il Brasile ha molte ricchezze, ma anche molte ferite: la violenza, la fame, la corruzione, la disuguaglianza. Maria ci invita a essere cittadini onesti e fratelli solidali. Preghiamo oggi: Madonna Aparecida, Patrona del Brasile, intercedi per la nostra nazione. Illumina chi governa, proteggi i bambini e gli anziani, consola le vittime della violenza e aiutaci a costruire un paese più giusto e fraterno."
+    },
+    {
+     "tema": "I pellegrini",
+     "texto": "Ogni anno milioni di persone vanno al Santuario di Aparecida. Molti viaggiano da lontano, alcuni a piedi, altri in autobus o in auto, portando ringraziamenti, richieste e lacrime. Il pellegrinaggio è un'immagine della nostra vita: siamo pellegrini in cammino verso la casa del Padre. Lungo la strada c'è la stanchezza, ma anche la condivisione, i canti e la solidarietà tra sconosciuti. Anche chi non può viaggiare può essere pellegrino nel cuore, unendosi in preghiera a chi è là. L'importante è camminare con Maria verso Gesù. Preghiamo oggi: Madre Aparecida, accompagna tutti i pellegrini e proteggili sulle strade. Ricordati anche di chi, per l'età o per la malattia, non può più viaggiare. Che tutti noi possiamo giungere un giorno, con gioia, alla casa del Padre."
+    },
+    {
+     "tema": "Fate quello che vi dirà",
+     "texto": "Alle nozze di Cana, quando venne a mancare il vino, Maria se ne accorse prima di tutti e parlò con Gesù. Poi disse ai servitori: «Qualsiasi cosa vi dica, fatela» (Gv 2,5). Sono le ultime parole di Maria riportate nei Vangeli e riassumono tutta la sua missione: condurci a Gesù. La vera devozione alla Madonna non finisce in lei; passa per lei e arriva a suo Figlio. Concludendo questa novena, Maria ci chiede di ascoltare il Vangelo, di partecipare alla Messa, di vivere la carità. Preghiamo oggi: Madre Aparecida, tu che hai notato la mancanza del vino a Cana, nota anche ciò che manca nella nostra vita e presentalo a Gesù. Ti ringraziamo per tutte le grazie ricevute e ti affidiamo la nostra richiesta, aperti alla volontà di Dio."
+    }
+   ],
+   "oracaoFinal": "O Maria santissima, Madonna della Concezione Aparecida, Madre di Dio e Patrona del Brasile, ti ringraziamo per la tua presenza amorevole nella storia del nostro popolo. Guarda le nostre famiglie, i nostri malati, i nostri giovani e i nostri anziani. Consola chi piange, rafforza chi è scoraggiato e riporta chi si è allontanato dalla fede. Presenta a Gesù la richiesta che oggi ti affidiamo e aiutaci ad accogliere con serenità la risposta di Dio. Custodisci il Brasile nella pace e nella giustizia. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Novena dell'Immacolata Concezione",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Dio Padre di misericordia, che hai preparato per il tuo Figlio una degna dimora preservando la Vergine Maria da ogni macchia di peccato, ti lodiamo per quest'opera del tuo amore. Durante questa novena vogliamo contemplare la bellezza di Maria Immacolata e imparare da lei a vivere nella tua grazia. Purifica il nostro cuore e accogli la nostra preghiera. Amen.",
+   "dias": [
+    {
+     "tema": "Scelta da sempre",
+     "texto": "Prima che il mondo esistesse, Dio pensava già a ciascuno di noi con amore. San Paolo scrive che il Padre «ci ha scelti in Cristo prima della creazione del mondo, per essere santi e immacolati di fronte a lui nella carità» (Ef 1,4). In modo unico, Dio scelse Maria per essere la madre del suo Figlio e la preparò a questa missione fin dal primo istante della sua vita. L'Immacolata Concezione ci ricorda che nessuno è al mondo per caso. Ogni persona ha un posto nel cuore di Dio e una missione da compiere, anche nella vecchiaia o nella malattia. Preghiamo oggi: Signore, che hai scelto Maria con tanto amore, aiutaci a riconoscere che anche noi siamo amati e chiamati da te. Scopriamo, in ogni stagione della vita, ciò che attendi da noi."
+    },
+    {
+     "tema": "Piena di grazia",
+     "texto": "Quando l'angelo Gabriele entrò nella casa di Maria, non la chiamò per nome, ma disse: «Rallegrati, piena di grazia: il Signore è con te» (Lc 1,28). Piena di grazia vuol dire piena dell'amore di Dio, senza alcuno spazio vuoto occupato dal peccato. Maria ricevette tutto come dono; non fu merito suo, ma regalo del Signore, e seppe custodirlo con fedeltà. Anche noi riceviamo la grazia nel Battesimo. Essa cresce quando preghiamo, quando ci accostiamo alla Comunione, quando pratichiamo la carità, e si perde quando ci allontaniamo da Dio. Preghiamo oggi: Maria, piena di grazia, insegnaci a dare valore alla vita di Dio in noi. Aiutaci a custodirla con la preghiera e i sacramenti, e a tornare presto a Dio ogni volta che cadiamo."
+    },
+    {
+     "tema": "La prima promessa",
+     "texto": "Subito dopo il primo peccato, quando l'essere umano si nascose da Dio, il Signore non lo abbandonò. Annunciò che ci sarebbe stata inimicizia tra il serpente e la donna, tra la stirpe di lei e la stirpe del serpente (Gn 3,15). La Chiesa vede in questo passo il primo annuncio della vittoria di Cristo sul male, vittoria alla quale Maria partecipa in modo speciale. Fin dall'inizio Dio aveva un progetto di salvezza. Anche quando sbagliamo, egli non rinuncia a noi. L'Immacolata è segno che il male non ha l'ultima parola. Preghiamo oggi: Signore, che non hai abbandonato l'umanità dopo il peccato, donaci fiducia nella tua misericordia. Per intercessione di Maria, liberaci dalle tentazioni e rafforza chi lotta contro vizi e cattive abitudini."
+    },
+    {
+     "tema": "La fede della Chiesa",
+     "texto": "Per secoli i cristiani hanno creduto che Maria fosse stata preservata dal peccato originale. L'8 dicembre 1854 Papa Pio IX dichiarò solennemente che questa è una verità di fede: Maria, fin dal primo istante del suo concepimento, per singolare grazia di Dio e in vista dei meriti di Gesù Cristo, fu preservata da ogni macchia del peccato originale. Quattro anni dopo, a Lourdes, santa Bernadette sentì la Signora presentarsi come l'Immacolata Concezione. È importante ricordare: anche Maria è stata salvata da Gesù, in modo anticipato e perfetto. Tutta la sua grandezza viene dal Figlio. Preghiamo oggi: Signore, accresci la nostra fede e il nostro amore alla Chiesa. Sappiamo accogliere con umiltà ciò che essa ci insegna, e Maria ci conduca sempre più vicino a Gesù."
+    },
+    {
+     "tema": "Un cuore puro",
+     "texto": "Gesù disse: «Beati i puri di cuore, perché vedranno Dio» (Mt 5,8). Purezza di cuore non è solo evitare le cose impure; è avere intenzioni pulite, senza falsità, senza secondi fini, senza rancore custodito. Maria visse così: tutto ciò che faceva era per Dio e per gli altri. Il mondo di oggi riempie i nostri occhi e le nostre orecchie di tante cose, non sempre buone. A volte il cuore si appesantisce di giudizi, invidie e rancori. L'Immacolata ci invita a una pulizia interiore, fatta con la preghiera, la confessione e il perdono. Preghiamo oggi: Vergine purissima, purifica il nostro sguardo, le nostre parole e i nostri pensieri. Proteggi i bambini e i giovani da tutto ciò che può ferire la loro innocenza e donaci un cuore sincero."
+    },
+    {
+     "tema": "L'umile serva",
+     "texto": "Maria, la creatura più santa, non si pose mai al di sopra degli altri. Davanti all'angelo si definì serva: «Ecco la serva del Signore» (Lc 1,38). Nel suo canto di lode riconobbe: «Il Signore ha guardato l'umiltà della sua serva» (Lc 1,48). Quanto più piena di grazia, tanto più umile. La vera santità non rende la persona orgogliosa, ma la rende semplice e disponibile. Maria trascorse la maggior parte della vita nascosta a Nazaret, nelle faccende di casa, senza applausi. Anche la nostra vita ordinaria, fatta di piccoli compiti, può essere santa. Preghiamo oggi: Maria, umile serva del Signore, liberaci dall'orgoglio e dalla vanità. Insegnaci a servire senza attendere elogi e a vedere il valore delle cose piccole fatte con amore."
+    },
+    {
+     "tema": "La nuova Eva",
+     "texto": "Gli antichi Padri della Chiesa paragonavano Maria a Eva. Eva, ascoltando il serpente, disobbedì a Dio; Maria, ascoltando l'angelo, obbedì con fede. Per questo Maria è chiamata la nuova Eva, madre di coloro che vivono secondo Dio. Dove c'era stata sfiducia, lei pose fiducia; dove c'era stato un no, lei disse sì. L'obbedienza di Maria non fu una sottomissione triste, ma la libertà di chi si fida dell'amore di Dio. Anche noi, ogni giorno, scegliamo tra ascoltare la voce di Dio o la voce dell'egoismo. Ogni sì a Dio ripara un poco il mondo. Preghiamo oggi: Vergine Maria, nuova Eva, aiutaci a scegliere sempre il bene. Quando la tentazione sembra forte, ricordaci che la volontà di Dio è via di vita e di vera gioia."
+    },
+    {
+     "tema": "Madre di tutti noi",
+     "texto": "Dall'alto della croce, Gesù guardò sua Madre e il discepolo amato e disse: «Donna, ecco tuo figlio!»; e al discepolo: «Ecco tua madre!» (Gv 19,26-27). In quel momento Maria ricevette come figli tutti i discepoli di Gesù, anche noi. L'Immacolata non è una figura lontana, posta su un altare alto; è una madre che conosce i dolori dei figli, perché stette presso la croce. Sa che cosa significa perdere, attendere, soffrire in silenzio. Possiamo affidarle le nostre angosce come un bambino si affida alla mamma. Preghiamo oggi: Madre Immacolata, accoglici come figli. Prenditi cura dei malati, di chi è in lutto, di chi si sente solo, e non lasciare che nessuno di noi si perda lungo il cammino di Gesù."
+    },
+    {
+     "tema": "Segno di speranza",
+     "texto": "Nel libro dell'Apocalisse appare «un segno grandioso nel cielo: una donna vestita di sole, con la luna sotto i suoi piedi e sul suo capo una corona di dodici stelle» (Ap 12,1). La Chiesa vede in questa donna anche la figura di Maria. Ella è segno di speranza: ciò che Dio ha fatto in lei, vuole portarlo a compimento in noi. Maria Immacolata è l'inizio della nuova creazione, la prova che l'amore di Dio è più forte del peccato. Al termine di questa novena guardiamo a lei come si guarda al porto alla fine del viaggio. Preghiamo oggi: Vergine Immacolata, segno di speranza, accompagnaci fino alla fine della nostra vita. Aiutaci a vivere nella grazia di Dio e accogli la richiesta che portiamo nel cuore, secondo la volontà del Padre."
+    }
+   ],
+   "oracaoFinal": "Vergine Maria, concepita senza peccato, tutta bella e piena di grazia, ti lodiamo per l'opera meravigliosa che Dio ha compiuto in te. Guarda con bontà noi, che tante volte cadiamo e ci rialziamo. Aiutaci ad amare la purezza, a fuggire il peccato e a confidare nella misericordia di tuo Figlio. Proteggi le nostre famiglie e la Chiesa. Accogli la richiesta che ti affidiamo in questa novena e presentala a Dio, che dispone ogni cosa per il nostro bene. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Novena a sant'Antonio",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Dio di bontà, che hai dato a sant'Antonio un grande amore per la tua Parola e per i poveri, ti ringraziamo per questo amico che il popolo ama tanto. In questa novena vogliamo imparare da lui a confidare in te, a servire i bisognosi e a cercare, prima di tutto, il tuo Regno. Per sua intercessione, accogli la nostra preghiera. Amen.",
+   "dias": [
+    {
+     "tema": "Fernando di Lisbona",
+     "texto": "Sant'Antonio nacque a Lisbona, in Portogallo, verso l'anno 1195, e ricevette nel Battesimo il nome di Fernando. Veniva da una famiglia benestante e studiò alla scuola della cattedrale. Ancora giovane, sentì che Dio lo chiamava a una vita interamente dedicata a lui ed entrò tra i Canonici regolari di sant'Agostino, prima a Lisbona e poi a Coimbra. Là dedicò anni allo studio della Sacra Scrittura e alla preghiera. Quel tempo nascosto preparò il grande predicatore che sarebbe diventato. Dio non spreca mai gli anni di preparazione. Preghiamo oggi: Sant'Antonio, aiutaci ad ascoltare la chiamata di Dio in ogni stagione della vita. Benedici i giovani che cercano la loro strada e donaci generosità per rispondere al Signore."
+    },
+    {
+     "tema": "Il coraggio dei martiri",
+     "texto": "A Coimbra Fernando conobbe alcuni frati francescani, uomini poveri e lieti. Nel 1220 giunsero a Coimbra i corpi di cinque di questi frati, uccisi in Marocco per aver annunciato il Vangelo. Quell'avvenimento toccò profondamente il giovane canonico. Anch'egli desiderò dare la vita per Cristo. Chiese di entrare nell'Ordine di san Francesco e ricevette il nome di Antonio. Lasciò la sicurezza che aveva per abbracciare una vita semplice e missionaria. A volte un esempio di fede ci risveglia e ci fa rivedere le nostre priorità. Preghiamo oggi: Sant'Antonio, donaci il coraggio di vivere la fede senza paura. Rafforza i cristiani perseguitati nel mondo intero e aiutaci a lasciare ciò che ci impedisce di seguire Gesù con tutto il cuore."
+    },
+    {
+     "tema": "Quando i piani cambiano",
+     "texto": "Frate Antonio partì per il Marocco come missionario, ma lì si ammalò gravemente e dovette tornare. Durante il viaggio di ritorno una tempesta deviò la nave, che approdò in Sicilia, nel sud dell'Italia. Nulla andò come aveva progettato. Ma fu proprio per questa strada inaspettata che Dio lo condusse vicino a san Francesco e alla missione che gli riservava. Quante volte i nostri piani vanno in fumo: una malattia, un cambiamento, una perdita. Sembra che tutto sia andato storto. Sant'Antonio ci insegna a confidare che Dio sa scrivere dritto anche su strade che non abbiamo scelto. Preghiamo oggi: Sant'Antonio, aiutaci ad accettare con pace i cambiamenti che non ci aspettavamo. Donaci la fiducia che Dio guida la nostra vita, anche quando il vento soffia contro."
+    },
+    {
+     "tema": "Nascosto e umile",
+     "texto": "Nel 1221 Antonio partecipò a un grande raduno dei frati ad Assisi, dove c'era anche san Francesco. Nessuno sapeva chi fosse né conosceva la sua formazione. Fu mandato in un piccolo eremo a Montepaolo, dove viveva in preghiera e faceva servizi semplici, senza dire a nessuno quanto avesse studiato. Là trascorse circa un anno in silenzio. Antonio non cercò di mettersi in mostra; preferì servire dove lo avevano collocato. L'umiltà è la base di tutte le virtù, perché lascia spazio a Dio perché agisca. Preghiamo oggi: Sant'Antonio, liberaci dal bisogno di apparire e di essere lodati. Insegnaci a fare bene i compiti piccoli, con gioia, e a lasciare che Dio mostri, a suo tempo, i doni che ci ha dato."
+    },
+    {
+     "tema": "La parola che tocca",
+     "texto": "Un giorno, durante un'ordinazione a Forlì, mancò chi tenesse la predica e i superiori chiesero ad Antonio di parlare. Tutti rimasero ammirati per la sapienza e il fuoco delle sue parole. Da allora fu mandato a predicare in Italia e nel sud della Francia. Folle intere venivano ad ascoltarlo; molti si convertivano, restituivano ciò che avevano rubato e si riconciliavano con i nemici. Antonio predicava con la vita prima che con la bocca. Nei suoi sermoni diceva che la parola ha forza quando parlano le opere. Preghiamo oggi: Sant'Antonio, le nostre parole siano vere e i nostri atteggiamenti coerenti con la fede. Benedici i sacerdoti, i catechisti e tutti coloro che annunciano il Vangelo, perché tocchino i cuori."
+    },
+    {
+     "tema": "Amico della Parola di Dio",
+     "texto": "Sant'Antonio conosceva così bene la Bibbia che sembrava averla tutta nel cuore. Lo stesso san Francesco gli scrisse una lettera autorizzandolo a insegnare teologia ai frati, purché non spegnesse in loro lo spirito di preghiera. Nel 1946 Papa Pio XII lo dichiarò Dottore della Chiesa, con il titolo di Dottore evangelico. Il suo grande amore era la Parola di Dio, letta, meditata e vissuta. Il salmista prega: «Lampada per i miei passi è la tua parola, luce sul mio cammino» (Sal 119,105). Preghiamo oggi: Sant'Antonio, risveglia in noi l'amore per la Sacra Scrittura. Aiutaci a leggere un po' di Vangelo ogni giorno, a lasciare che illumini le nostre decisioni e a custodirlo nel cuore come un tesoro."
+    },
+    {
+     "tema": "Padre dei poveri",
+     "texto": "Sant'Antonio aveva grande compassione per i poveri. Nelle sue prediche difendeva chi era sfruttato dagli usurai e dagli esattori ingiusti, e chiedeva ai ricchi di condividere. Per questo, nel corso dei secoli, nacque l'usanza del pane di sant'Antonio: offrire cibo ai bisognosi in ringraziamento per una grazia ricevuta. È una devozione bella, perché trasforma la gratitudine in carità. Gesù disse: «Tutto quello che avete fatto a uno solo di questi miei fratelli più piccoli, l'avete fatto a me» (Mt 25,40). Preghiamo oggi: Sant'Antonio, amico dei poveri, apri il nostro cuore a chi ha fame. Non permettere che manchi il pane nelle nostre case e insegnaci a condividere ciò che abbiamo con chi ha meno."
+    },
+    {
+     "tema": "Ciò che si è perso",
+     "texto": "Il popolo invoca sant'Antonio per ritrovare gli oggetti smarriti. La tradizione racconta che un novizio portò via senza permesso un libro di salmi del santo e, dopo la sua preghiera, si sentì spinto a restituirlo. Ma ci sono perdite più grandi di quelle degli oggetti: la fede che si è raffreddata, la pace che è sparita, un figlio che si è allontanato, la speranza che se n'è andata. Sant'Antonio, che tanto lavorò per la conversione delle persone, è anche intercessore perché ritroviamo ciò che è più importante. Il popolo lo ricorda anche come protettore dei fidanzati e delle famiglie. Preghiamo oggi: Sant'Antonio, aiutaci a ritrovare ciò che abbiamo perso, soprattutto la fede, la pace e l'amore. Proteggi le coppie, i fidanzati e le famiglie, e riporta a Dio chi si è allontanato."
+    },
+    {
+     "tema": "Una morte serena",
+     "texto": "Logorato dal lavoro e dalla malattia, sant'Antonio morì vicino a Padova, in Italia, il 13 giugno 1231, a circa 36 anni. La tradizione racconta che, verso la fine, disse ai confratelli di vedere il suo Signore. La sua santità era così nota che fu canonizzato meno di un anno dopo, nel 1232. Visse poco, ma visse intensamente per Dio. La vita non si misura soltanto dagli anni, ma dall'amore che vi mettiamo. Al termine di questa novena chiediamo la grazia di vivere bene ogni giorno che Dio ci dona e di prepararci con serenità all'incontro con lui. Preghiamo oggi: Sant'Antonio, ottienici la grazia di una vita fedele e di una morte in pace. Presenta a Dio la richiesta che ti affidiamo."
+    }
+   ],
+   "oracaoFinal": "Glorioso sant'Antonio, sacerdote e predicatore del Vangelo, amico dei poveri e degli afflitti, ricorriamo con fiducia alla tua intercessione. Tu che hai tanto amato la Parola di Dio, aiutaci a viverla nella vita di ogni giorno. Veglia sulle nostre famiglie, su chi cerca lavoro, sui malati e su chi ha perso la speranza. Presenta a Gesù la richiesta che portiamo nel cuore e ottienici la grazia di accettare la volontà di Dio. Sul tuo esempio, siamo generosi con i bisognosi. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Novena a san Giuseppe",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Glorioso san Giuseppe, sposo della Vergine Maria e custode di Gesù, ti scegliamo come protettore della nostra famiglia. Tu che hai avuto cura con amore del Figlio di Dio e di sua Madre, abbi cura anche di noi. In questa novena vogliamo imparare dal tuo silenzio, dal tuo lavoro e dalla tua fede. Accogli le nostre richieste e presentale a Dio. Amen.",
+   "dias": [
+    {
+     "tema": "L'uomo giusto",
+     "texto": "Il Vangelo presenta san Giuseppe con una sola parola: «Giuseppe suo sposo, che era giusto» (Mt 1,19). Nella Bibbia il giusto è colui che vive secondo la volontà di Dio, con rettitudine e bontà. Quando Giuseppe seppe che Maria aspettava un figlio e non comprendeva ancora il mistero, non volle esporla alla vergogna. La sua giustizia era piena di misericordia. Non agì per rabbia né per ciò che gli altri avrebbero detto, ma cercò il bene di Maria. Che bella lezione per noi, che tante volte giudichiamo in fretta. Essere giusti non è essere duri, è essere fedeli a Dio e buoni con il prossimo. Preghiamo oggi: San Giuseppe, uomo giusto, insegnaci ad agire con onestà e misericordia. Liberaci dai giudizi affrettati e donaci un cuore retto."
+    },
+    {
+     "tema": "Obbediente al sogno di Dio",
+     "texto": "In sogno l'angelo del Signore rivelò a Giuseppe che il bambino che Maria aspettava veniva dallo Spirito Santo. E il Vangelo dice: «Quando si destò dal sonno, Giuseppe fece come gli aveva ordinato l'angelo del Signore» (Mt 1,24). Giuseppe non discusse, non rimandò, non chiese altre prove. Credette e agì. Spesso sappiamo che cosa Dio ci chiede, ma rimandiamo: il perdono che dobbiamo dare, la confessione che rinviamo, la visita che non abbiamo fatto. Giuseppe ci insegna l'obbedienza pronta, che nasce dalla fiducia. Chi obbedisce a Dio non perde la libertà; trova la strada giusta. Preghiamo oggi: San Giuseppe, aiutaci ad ascoltare la voce di Dio nella nostra coscienza e a mettere in pratica, senza indugio, ciò che ci chiede."
+    },
+    {
+     "tema": "Sposo di Maria",
+     "texto": "Giuseppe accolse Maria nella sua casa e visse con lei un amore puro, rispettoso e fedele. Fu il compagno di tutte le ore: nella gioia della nascita di Gesù, nei viaggi, nelle difficoltà e nel lavoro di ogni giorno. Tra i due c'erano fiducia, dialogo e uno stesso amore a Dio. La Sacra Famiglia è modello per le coppie di oggi. Il matrimonio non è fatto solo di grandi momenti, ma di piccole attenzioni, di pazienza e di perdono rinnovato. Molte coppie stanno insieme da decenni e conoscono il valore di questa fedeltà. Preghiamo oggi: San Giuseppe, sposo fedele, benedici le coppie. Donaci pazienza nei momenti difficili, rinnova l'amore di chi è stanco e consola i vedovi e le vedove che sentono la mancanza di chi se n'è andato."
+    },
+    {
+     "tema": "Padre che accoglie a Betlemme",
+     "texto": "Fu Giuseppe a condurre Maria a Betlemme e a cercare un luogo per la nascita di Gesù. Non trovò alloggio e dovette accontentarsi di un riparo povero. Eppure fece ciò che poteva per proteggere la madre e il bambino. Giuseppe diede a Gesù il nome, come l'angelo aveva chiesto, e assunse la missione di padre. Non era il padre biologico, ma fu veramente padre nell'amore, nella cura e nella responsabilità. Ricorda tutti coloro che crescono figli che non hanno generato: patrigni, nonni, zii, genitori adottivi. Preghiamo oggi: San Giuseppe, protettore dell'infanzia di Gesù, benedici i padri e tutti coloro che si prendono cura dei bambini. Aiutali a fare del loro meglio con ciò che hanno, senza scoraggiarsi di fronte alla povertà o alle porte chiuse."
+    },
+    {
+     "tema": "Protettore nella fuga",
+     "texto": "Quando il re Erode volle uccidere il bambino, l'angelo avvertì Giuseppe in sogno ed egli «si alzò, nella notte, prese il bambino e sua madre e si rifugiò in Egitto» (Mt 2,14). Fu una fuga precipitosa, verso una terra straniera, con lingua e usanze diverse. Giuseppe divenne migrante per salvare la vita del Figlio di Dio. Conosce l'angoscia di chi deve lasciare tutto alle spalle. Oggi ci sono tante famiglie che fuggono dalla guerra, dalla violenza e dalla fame. Giuseppe è il protettore di tutte loro. Preghiamo oggi: San Giuseppe, proteggi le famiglie che devono fuggire, i rifugiati e i migranti. Proteggi anche la nostra famiglia dai pericoli del corpo e dell'anima e donaci coraggio per prendere le decisioni necessarie."
+    },
+    {
+     "tema": "Il lavoratore di Nazaret",
+     "texto": "Tornato a Nazaret, Giuseppe mantenne la famiglia con il suo lavoro. La gente chiamava Gesù «il figlio del falegname» (Mt 13,55). Con le mani incallite Giuseppe guadagnava il pane quotidiano e insegnò il mestiere a Gesù. Il lavoro onesto ha una grande dignità, perché collabora con l'opera di Dio e sostiene la vita. San Giuseppe è patrono dei lavoratori e la Chiesa lo celebra anche il 1° maggio. Ricorda chi ha lavorato tutta la vita, i pensionati che hanno dato il meglio di sé e chi oggi cerca un impiego. Preghiamo oggi: San Giuseppe lavoratore, benedici il lavoro delle nostre mani. Dona un impiego a chi ne ha bisogno, un giusto salario a chi lavora e un meritato riposo a chi ha lavorato molto."
+    },
+    {
+     "tema": "La ricerca nel Tempio",
+     "texto": "Quando Gesù aveva dodici anni, la famiglia salì a Gerusalemme per la festa di Pasqua. Al ritorno si accorsero che il ragazzo non era con loro. Per tre giorni Giuseppe e Maria lo cercarono pieni di angoscia. Quando lo trovarono nel Tempio, Maria disse: «Tuo padre e io, angosciati, ti cercavamo» (Lc 2,48). Giuseppe conobbe l'angoscia di non sapere dove sia un figlio. Quanti genitori e nonni vivono oggi questo dolore, con figli lontani, persi nelle dipendenze o lontani dalla fede. Preghiamo oggi: San Giuseppe, che hai cercato Gesù con tanta angoscia, consola i genitori e i nonni che soffrono per i loro figli e nipoti. Aiutaci a non smettere di cercarli con amore e preghiera, e riconducili sulla via di Dio."
+    },
+    {
+     "tema": "Il silenzio di Giuseppe",
+     "texto": "I Vangeli non riportano nessuna parola di san Giuseppe. Egli parlò con la vita: con l'obbedienza, il lavoro, la protezione, la fedeltà. Il suo silenzio non era vuoto; era pieno di ascolto e di preghiera. Viviamo in un tempo di molto rumore, di molte opinioni, di televisione e cellulare accesi tutto il giorno. Ci manca il silenzio per ascoltare Dio e per ascoltare le persone. A volte una parola in meno evita una lite, e un momento di silenzio davanti a Dio porta più pace di lunghe conversazioni. Preghiamo oggi: San Giuseppe, uomo del silenzio, insegnaci ad ascoltare. Donaci momenti di raccoglimento per pregare e aiutaci a parlare meno degli altri e più con Dio."
+    },
+    {
+     "tema": "Patrono della Chiesa e della buona morte",
+     "texto": "Nel 1870 Papa Pio IX dichiarò san Giuseppe patrono della Chiesa universale. Come protesse Gesù e Maria a Nazaret, così oggi protegge il Corpo di Cristo, che è la Chiesa. Il popolo cristiano lo invoca anche come patrono della buona morte, perché, secondo la tradizione, morì assistito da Gesù e da Maria. Non c'è compagnia migliore per l'ultima ora. Concludendo questa novena chiediamo a san Giuseppe di prendersi cura della Chiesa, del Papa, dei vescovi e di tutti noi, fino al termine del nostro cammino. Preghiamo oggi: San Giuseppe, protettore della Chiesa, custodiscici nella fede. Quando giungerà la nostra ora, ottienici la grazia di partire in pace, con Gesù e Maria accanto a noi. Presenta a Dio la nostra richiesta."
+    }
+   ],
+   "oracaoFinal": "San Giuseppe, padre adottivo di Gesù e castissimo sposo di Maria, a te affidiamo la nostra vita e la nostra famiglia. Tu che hai conosciuto la fatica del lavoro, l'angoscia della fuga e la gioia di vedere Gesù crescere, comprendi le nostre lotte. Proteggi le nostre case, dona lavoro a chi ne ha bisogno, sostieni i malati e accompagna chi è vicino alla morte. Presenta a Gesù la richiesta che ti rivolgiamo con fiducia e aiutaci ad accettare la volontà del Padre, come tu l'hai sempre accettata. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Novena a san Giuda Taddeo",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Signore Gesù, che hai scelto san Giuda Taddeo come uno dei dodici apostoli, ti ringraziamo per la testimonianza di fede che ci ha lasciato. In questa novena vogliamo imparare da lui a perseverare nella speranza, anche nelle situazioni difficili. Per sua intercessione, guarda alle nostre necessità e rafforza la nostra fiducia in te. Amen.",
+   "dias": [
+    {
+     "tema": "Chiamato tra i Dodici",
+     "texto": "Gesù trascorse una notte intera in preghiera e, al mattino, scelse dodici discepoli perché fossero suoi apostoli. Tra loro c'era Giuda di Giacomo (Lc 6,16), che il Vangelo di Matteo chiama Taddeo (Mt 10,3). Non fu scelto perché importante o istruito, ma perché Gesù lo volle. Visse con il Maestro, ascoltò le sue parole, vide i suoi miracoli e imparò ad amare come lui. Anche noi siamo stati chiamati dal Battesimo a essere discepoli. Non importa l'età o la condizione: Gesù continua a chiamare ciascuno per nome. Preghiamo oggi: San Giuda Taddeo, aiutaci a riconoscere che Gesù ci ha scelti e ci ama. Siamo discepoli fedeli, che ascoltano il Maestro e lo seguono ogni giorno."
+    },
+    {
+     "tema": "Un nome che non brillava",
+     "texto": "Per molto tempo san Giuda Taddeo fu poco ricordato, forse perché il suo nome era uguale a quello di Giuda Iscariota, colui che tradì Gesù. Gli evangelisti ebbero cura di distinguerli. Eppure Taddeo visse nell'ombra, senza grande fama. Ma la sua fedeltà non dipendeva dall'essere riconosciuto. Ci sono molte persone buone che vengono confuse, fraintese o dimenticate. C'è anche chi porta la cattiva fama di altri, senza colpa. Dio, però, vede il cuore di ciascuno e non si sbaglia. Ciò che conta è essere fedeli davanti a lui. Preghiamo oggi: San Giuda Taddeo, consola chi subisce ingiustizie, calunnie o dimenticanza. Aiutaci a non vivere in cerca di applausi, ma a essere fedeli a Dio nel luogo in cui ci troviamo."
+    },
+    {
+     "tema": "La domanda nell'Ultima Cena",
+     "texto": "Nell'Ultima Cena Gesù disse che si sarebbe manifestato ai suoi discepoli. Giuda, non l'Iscariota, gli domandò: «Signore, come è accaduto che devi manifestarti a noi e non al mondo?» (Gv 14,22). Gesù rispose: «Se uno mi ama, osserverà la mia parola e il Padre mio lo amerà e noi verremo a lui e prenderemo dimora presso di lui» (Gv 14,23). La domanda di san Giuda ci ha lasciato una risposta preziosa: Dio vuole abitare in noi. Non occorre aver paura di rivolgere domande a Dio; la preghiera sincera è fatta anche di dubbi. Preghiamo oggi: San Giuda Taddeo, insegnaci a parlare con Gesù con sincerità. Aiutaci a osservare la sua parola, perché il Padre e il Figlio prendano dimora nel nostro cuore e nella nostra casa."
+    },
+    {
+     "tema": "Testimone della Risurrezione",
+     "texto": "Dopo la morte di Gesù gli apostoli ebbero paura e si chiusero in casa. Ma il Signore risorto apparve loro e donò la pace. San Giuda Taddeo fu tra coloro che videro Gesù vivo. Poi, insieme a Maria e agli altri discepoli, perseverò nella preghiera nel cenacolo (At 1,13-14) e ricevette lo Spirito Santo a Pentecoste. La paura lasciò il posto al coraggio. Anche noi attraversiamo momenti in cui ci chiudiamo per paura: della malattia, del futuro, della solitudine. Gesù risorto entra a porte chiuse e ci porta la pace. Preghiamo oggi: San Giuda Taddeo, testimone della Risurrezione, aiutaci a vincere la paura. Lo Spirito Santo ci doni coraggio e gioia per vivere e annunciare che Gesù è vivo."
+    },
+    {
+     "tema": "Missionario del Vangelo",
+     "texto": "Dopo Pentecoste gli apostoli partirono per annunciare Gesù in molte terre. La tradizione racconta che san Giuda Taddeo predicò il Vangelo in regioni dell'Oriente, spesso insieme a san Simone, con il quale la Chiesa lo celebra nello stesso giorno. Non abbiamo molti dettagli, ma sappiamo che lasciò la sua terra per portare ad altri la buona notizia che aveva ricevuto. La fede non è fatta per essere custodita solo per noi; cresce quando viene condivisa. Ognuno può essere missionario in casa, nel quartiere, al lavoro, con una parola di speranza o un gesto di carità. Preghiamo oggi: San Giuda Taddeo, risveglia in noi il desiderio di annunciare Gesù. Benedici i missionari e donaci il coraggio di parlare di Dio con semplicità."
+    },
+    {
+     "tema": "Conservatevi nell'amore di Dio",
+     "texto": "La tradizione della Chiesa attribuisce a san Giuda la breve lettera che porta il suo nome nel Nuovo Testamento. In essa l'autore esorta i cristiani a restare saldi nella fede ricevuta e dice: «Conservatevi nell'amore di Dio, attendendo la misericordia del Signore nostro Gesù Cristo per la vita eterna» (Gd 21). Chiede anche di avere compassione per quelli che dubitano (Gd 22). Sono consigli molto attuali. In tempi di confusione e di tante opinioni occorre fermezza nella fede, ma senza durezza verso chi ha dubbi. Preghiamo oggi: San Giuda Taddeo, aiutaci a rimanere nell'amore di Dio. Rafforza la nostra fede quando vacilla e donaci pazienza e bontà verso chi è confuso o lontano."
+    },
+    {
+     "tema": "Fedele fino alla fine",
+     "texto": "La tradizione racconta che san Giuda Taddeo diede la vita per Cristo, morendo martire. I dettagli non sono noti con certezza, ma la Chiesa lo ha sempre venerato come apostolo fedele fino alla fine. Seguì Gesù non solo nei giorni belli, ma anche sulla croce. La fedeltà è una virtù che si costruisce giorno dopo giorno, nelle cose piccole, fino a giungere alle grandi prove. Molti di noi conoscono questa fedeltà: anni di matrimonio, di lavoro, di preghiera, di cura di un malato. Preghiamo oggi: San Giuda Taddeo, ottienici la grazia della perseveranza. Non ci scoraggiamo sulla via del bene, anche quando costa, e rimaniamo fedeli a Gesù fino all'ultimo giorno della nostra vita."
+    },
+    {
+     "tema": "Speranza nelle cause difficili",
+     "texto": "Nel corso del tempo il popolo cominciò a invocare san Giuda Taddeo nelle cause difficili e nelle situazioni che sembrano senza uscita. Malattie gravi, debiti, problemi in famiglia, angosce che non lasciano dormire. Questa devozione nasce dalla fede che per Dio nulla è impossibile (Lc 1,37). Ciò non significa che tutto avverrà come vogliamo, ma che Dio non ci abbandona mai e può sempre aprire una strada, a volte diversa da quella che immaginavamo. La speranza cristiana non è ottimismo ingenuo; è fiducia in chi ci ama. Preghiamo oggi: San Giuda Taddeo, intercessore nelle ore difficili, guarda alle situazioni che ci affliggono. Presenta a Dio le nostre angosce e ottienici forza, pace e la grazia di cui abbiamo più bisogno."
+    },
+    {
+     "tema": "Gratitudine e fiducia",
+     "texto": "Al termine di questa novena rivolgiamo il cuore alla gratitudine. Quante volte Dio ci ha già soccorso! Molte grazie sono passate inosservate: un pericolo evitato, un aiuto arrivato al momento giusto, una persona che ci ha teso la mano. La gratitudine accresce la nostra fiducia, perché ci fa ricordare che il Signore è stato fedele in passato e continuerà a esserlo. San Paolo raccomanda: «In ogni cosa rendete grazie» (1Ts 5,18). Anche quando attendiamo ancora una risposta, possiamo ringraziare per ciò che abbiamo già ricevuto. Preghiamo oggi: San Giuda Taddeo, insegnaci a essere riconoscenti. Accogli la richiesta che ti abbiamo affidato in questi giorni e presentala a Gesù. Sappiamo accogliere la volontà di Dio con pace nel cuore."
+    }
+   ],
+   "oracaoFinal": "San Giuda Taddeo, apostolo di Gesù e servo fedele, ti invochiamo con fiducia. Tu che sei vissuto con il Signore e hai dato testimonianza di lui fino alla fine, guarda le nostre afflizioni e difficoltà. Intercedi per noi presso Dio, perché nelle ore di angoscia non perdiamo la fede né la speranza. Aiutaci nelle cause difficili, ma soprattutto aiutaci ad amare Gesù e a vivere la sua parola. Presentagli la nostra richiesta e ottienici la grazia di accettare la sua santa volontà. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Novena a santa Rita da Cascia",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Signore Dio, che hai dato a santa Rita la grazia di amarti come figlia, sposa, madre, vedova e religiosa, ti ringraziamo per il suo esempio di pazienza e di perdono. In questa novena vogliamo imparare da lei a portare la croce con amore e a confidare in te nelle ore più difficili. Per sua intercessione, accogli la nostra preghiera. Amen.",
+   "dias": [
+    {
+     "tema": "Un'infanzia di preghiera",
+     "texto": "Santa Rita nacque verso il 1381 a Roccaporena, un piccolo paese di montagna vicino a Cascia, in Italia. La tradizione racconta che i suoi genitori erano già avanti negli anni quando nacque e che la accolsero come un dono di Dio. Erano persone di fede, conosciute per aiutare a pacificare le liti tra vicini. Rita crebbe in una casa semplice, dove imparò a pregare e ad amare Gesù crocifisso. La fede che riceviamo da bambini è un seme che può dare frutti per tutta la vita. Preghiamo oggi: Santa Rita, benedici i bambini e le famiglie. Aiuta i genitori e i nonni a trasmettere la fede con l'esempio e fa' crescere in noi il seme di preghiera che abbiamo ricevuto quando eravamo piccoli."
+    },
+    {
+     "tema": "Sposa paziente",
+     "texto": "Ancora giovane, Rita si sposò con Paolo Mancini, secondo l'usanza dell'epoca, per volontà dei genitori. La tradizione racconta che il marito aveva un carattere difficile e a volte era violento. Rita rispose con pazienza, preghiera e bontà, e con il tempo lui cambiò vita. Questo non significa che si debba accettare la violenza in silenzio; oggi sappiamo che è necessario proteggere chi subisce maltrattamenti. Ma l'esempio di Rita mostra la forza della preghiera e della mitezza nel trasformare i cuori. Preghiamo oggi: Santa Rita, intercedi per le coppie in difficoltà. Proteggi le donne e tutti coloro che subiscono violenza in casa, donaci il coraggio di cercare aiuto e converti i cuori induriti dalla rabbia."
+    },
+    {
+     "tema": "Madre dedita",
+     "texto": "Rita e Paolo ebbero due figli. Lei li educò con affetto e cercò di insegnare loro il timore di Dio. Come ogni madre, soffrì per le preoccupazioni e i pericoli che circondavano i figli, soprattutto in un'epoca di molte faide tra famiglie. Rita sapeva di non poter controllare tutto e per questo pregava molto per loro. La preghiera di una madre e di una nonna ha grande valore davanti a Dio. Anche santa Monica, legata alla famiglia agostiniana, pregò per anni per il figlio Agostino. Preghiamo oggi: Santa Rita, veglia sulle madri e sulle nonne che piangono per i loro figli e nipoti. Donaci perseveranza nella preghiera e speranza nel cuore, e proteggi i giovani dalle dipendenze, dalla violenza e da ogni male."
+    },
+    {
+     "tema": "Il perdono che libera",
+     "texto": "Un giorno Paolo fu assassinato, vittima delle rivalità tra famiglie. Rita rimase vedova e provò un dolore immenso. A quel tempo l'usanza era la vendetta. Ma Rita perdonò gli assassini del marito e temeva che i figli volessero vendicare il padre. Poco dopo anche i due figli morirono, ancora giovani. Rita conobbe il lutto più profondo. Eppure non si lasciò dominare dall'odio. Il perdono non cancella il dolore, ma impedisce che si trasformi in veleno. Gesù ci ha insegnato a pregare: «Rimetti a noi i nostri debiti come anche noi li rimettiamo ai nostri debitori». Preghiamo oggi: Santa Rita, consola chi ha perso persone care in modo violento. Aiutaci a perdonare, anche quando costa molto, e liberaci dal rancore."
+    },
+    {
+     "tema": "Costruttrice di pace",
+     "texto": "Vedova e senza figli, Rita desiderò entrare nel monastero delle monache agostiniane di Santa Maria Maddalena a Cascia. La tradizione racconta che all'inizio non fu accolta, e che uno dei motivi era l'inimicizia tra la sua famiglia e quella di chi aveva ucciso Paolo. Rita lavorò per la riconciliazione tra le famiglie e solo dopo fu accolta nel monastero. Prima di cercare la pace per sé, cercò la pace tra gli altri. Gesù disse: «Beati gli operatori di pace, perché saranno chiamati figli di Dio» (Mt 5,9). Preghiamo oggi: Santa Rita, fa' di noi dei costruttori di pace. Aiutaci a riconciliare fratelli che non si parlano, famiglie divise da eredità e vecchie liti, e vicini che vivono in discordia."
+    },
+    {
+     "tema": "La vita nel monastero",
+     "texto": "Nel monastero Rita visse circa quarant'anni in preghiera, lavoro e obbedienza, seguendo la regola di sant'Agostino. La tradizione racconta che la superiora, per mettere alla prova la sua obbedienza, le ordinò di innaffiare ogni giorno un tronco secco, e che lei lo fece con semplicità. Più importante di questo racconto è ciò che insegna: la fedeltà ai compiti di ogni giorno, anche quando non vediamo il risultato. Rita era umile, serviva le consorelle e curava i malati. La vita consacrata ci ricorda che Dio merita il nostro tempo e tutto il nostro cuore. Preghiamo oggi: Santa Rita, benedici le religiose e i religiosi. Insegnaci a perseverare nella preghiera e nel servizio, anche nei giorni in cui sembra che nulla fiorisca."
+    },
+    {
+     "tema": "La spina della croce",
+     "texto": "Santa Rita aveva una profonda devozione alla Passione di Gesù. La tradizione racconta che, dopo aver ascoltato una predica sulle sofferenze del Signore, mentre pregava davanti al crocifisso, ricevette sulla fronte una ferita, come se fosse una spina della corona di Cristo. Portò quella ferita per circa quindici anni, con pazienza. Rita unì i suoi dolori ai dolori di Gesù. Anche noi portiamo delle spine: malattie, dolori cronici, tristezze che non passano. Quando sono offerte a Dio con amore, non sono inutili; ci uniscono a Cristo, che ha sofferto per noi. San Paolo scrive: «Do compimento a ciò che, dei patimenti di Cristo, manca nella mia carne, a favore del suo corpo che è la Chiesa» (Col 1,24). Preghiamo oggi: Santa Rita, aiuta i malati e chi soffre a unire i propri dolori a quelli di Gesù, con pazienza e speranza."
+    },
+    {
+     "tema": "La rosa d'inverno",
+     "texto": "La tradizione racconta che, ormai malata negli ultimi tempi di vita, santa Rita chiese a una parente di portarle una rosa dal giardino della sua vecchia casa a Roccaporena. Era inverno, eppure la parente avrebbe trovato una rosa fiorita. Per questo la rosa divenne simbolo di santa Rita, e in molte chiese nel suo giorno si benedicono le rose. La rosa d'inverno parla di speranza: Dio può far fiorire la vita anche nelle stagioni più fredde della nostra storia. La vecchiaia, la malattia o il lutto non sono la fine della bellezza. Preghiamo oggi: Santa Rita, fa' fiorire la speranza nei nostri inverni. Consola gli anziani che si sentono dimenticati e mostraci che Dio ha ancora dei fiori in serbo per noi."
+    },
+    {
+     "tema": "Santa dei casi impossibili",
+     "texto": "Santa Rita morì il 22 maggio 1457 nel monastero di Cascia. Da allora folle di persone visitano la sua tomba. Fu canonizzata nel 1900 da Papa Leone XIII. Il popolo la chiama santa dei casi impossibili, perché lei stessa visse situazioni che sembravano senza via d'uscita: un matrimonio difficile, la violenza, il lutto, la porta chiusa del monastero. In tutte confidò in Dio. Ricordiamo le parole dell'angelo a Maria: «Nulla è impossibile a Dio» (Lc 1,37). Non è la promessa che tutto andrà come vogliamo, ma la certezza che Dio non ci abbandona mai. Preghiamo oggi: Santa Rita, presenta a Dio la richiesta che ti affidiamo in questa novena. Ottienici la fede, la pazienza e la pace per accettare la sua volontà."
+    }
+   ],
+   "oracaoFinal": "Santa Rita da Cascia, sposa, madre, vedova e religiosa, che hai conosciuto le gioie e i dolori della vita, ricorriamo a te con fiducia. Tu che hai perdonato di cuore e hai lavorato per la pace, aiutaci a vincere il rancore e a costruire la riconciliazione nelle nostre famiglie. Veglia su chi soffre malattie, violenza e lutto. Presenta a Gesù crocifisso la richiesta che portiamo, anche se sembra difficile, e ottienici la grazia di confidare nella sua volontà. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Novena alla Madonna delle Grazie",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "O Maria, concepita senza peccato, prega per noi che ricorriamo a te. Madre di Dio e Madre nostra, che hai voluto ricordare al mondo il tuo amore e la tua intercessione, ci poniamo sotto il tuo sguardo. In questa novena aiutaci ad aprire il cuore alle grazie di Dio e a vivere da veri figli. Presenta a Gesù le nostre necessità. Amen.",
+   "dias": [
+    {
+     "tema": "Una bambina senza mamma",
+     "texto": "Caterina Labouré nacque nel 1806 in una famiglia di contadini in Francia. Quando aveva nove anni, sua madre morì. Si racconta che, in quel tempo di dolore, la piccola Caterina prese un'immagine della Madonna e le chiese di essere sua madre. Crebbe occupandosi della casa e dei fratelli, lavorando molto e pregando in silenzio. Più tardi entrò tra le Figlie della Carità, la congregazione fondata da san Vincenzo de' Paoli. Maria non lascia mai senza risposta la fiducia di un cuore semplice. Preghiamo oggi: Madonna delle Grazie, sii madre degli orfani, dei bambini abbandonati e di tutti coloro che sentono la mancanza della mamma che se n'è andata. Accoglici come figli e prenditi cura di noi con il tuo affetto."
+    },
+    {
+     "tema": "La Madre che viene incontro",
+     "texto": "Nel 1830, a Parigi, nella cappella delle Figlie della Carità di rue du Bac, la giovane suor Caterina vide la Madonna. Secondo il suo racconto, Maria le parlò con bontà e le affidò una missione. La Chiesa ha riconosciuto queste apparizioni e Caterina fu proclamata santa nel 1947. Maria non venne per portare un nuovo Vangelo, ma per ricordare ciò che Gesù ci ha già dato e per mostrare la sua premura di madre. Come a Cana, si avvicina alle nostre necessità. In tempi di confusione e di crisi ci invita a tornare all'altare, alla preghiera e ai sacramenti. Preghiamo oggi: Vergine Maria, che sei venuta incontro a una giovane umile, vieni incontro anche a noi. Aiutaci a tornare a Gesù con il cuore aperto."
+    },
+    {
+     "tema": "Mani piene di grazie",
+     "texto": "Il 27 novembre 1830 santa Caterina vide la Madonna con le mani aperte, dalle quali uscivano raggi di luce. Secondo il suo racconto, Maria spiegò che quei raggi erano le grazie che ottiene per le persone che le chiedono. Caterina notò che alcune pietre degli anelli di Maria non brillavano; erano, secondo il racconto, le grazie che nessuno chiedeva. Questo ci insegna a pregare con fiducia e umiltà. Dio desidera donarci molto più di quanto immaginiamo, ma rispetta la nostra libertà e aspetta che chiediamo. Gesù disse: «Chiedete e vi sarà dato» (Mt 7,7). Preghiamo oggi: Madonna delle Grazie, insegnaci a chiedere le grazie di cui abbiamo davvero bisogno: la fede, la pazienza, il perdono, la conversione. Non lasciare che restino spente per mancanza di preghiera."
+    },
+    {
+     "tema": "Concepita senza peccato",
+     "texto": "Intorno all'immagine che Caterina vide erano scritte le parole: «O Maria, concepita senza peccato, prega per noi che ricorriamo a te». Ventiquattro anni dopo, nel 1854, la Chiesa proclamò il dogma dell'Immacolata Concezione. Questa piccola preghiera si diffuse in tutto il mondo e aiutò molti cristiani a crescere nell'amore verso Maria Immacolata. Ella fu preservata dal peccato originale per grazia di Dio, in vista dei meriti di Gesù. Per questo è tutta pura e tutta di Dio. E per questo è anche un'intercessora potente: in lei nulla si oppone all'amore di Dio. Preghiamo oggi: Vergine concepita senza peccato, prega per noi. Aiutaci a vincere il peccato, a cercare la confessione e a vivere nella grazia di Dio, con un cuore pulito e sincero."
+    },
+    {
+     "tema": "Il male vinto",
+     "texto": "Nell'immagine della medaglia la Madonna appare in piedi sul globo, mentre schiaccia la testa di un serpente. È un richiamo alla promessa di Dio all'inizio della storia, quando annunciò l'inimicizia tra il serpente e la donna (Gn 3,15). La vittoria sul male appartiene a Cristo e Maria vi partecipa come la prima redenta. Il globo ricorda che Maria intercede per il mondo intero e per ogni persona in particolare. Non dobbiamo vivere nella paura del male; dobbiamo combatterlo con le armi della fede: la preghiera, i sacramenti, la carità. Preghiamo oggi: Madonna delle Grazie, proteggi il mondo dai mali che lo minacciano: la guerra, la violenza, la menzogna, i vizi. Rafforzaci nelle tentazioni e custodisci le nostre famiglie."
+    },
+    {
+     "tema": "Ai piedi della croce",
+     "texto": "Sul retro della medaglia compare la lettera M, iniziale di Maria, unita a una croce. Questo segno ricorda che Maria fu sempre unita a Gesù, in modo speciale sul Calvario. Il Vangelo dice: «Stavano presso la croce di Gesù sua madre» (Gv 19,25). Ella non fuggì dal dolore del Figlio; rimase accanto a lui. Anche noi abbiamo le nostre croci e Maria rimane accanto a noi in esse. La croce e la lettera M ricordano che non c'è salvezza senza la croce e che nella croce non siamo soli. Preghiamo oggi: Madre addolorata, che stavi presso la croce, resta accanto a noi nelle ore di sofferenza. Sostieni i malati, chi è in ospedale e chi veglia i propri cari durante la notte."
+    },
+    {
+     "tema": "I due cuori",
+     "texto": "Sotto la lettera M, nella medaglia, ci sono due cuori: il Cuore di Gesù, circondato di spine, e il Cuore di Maria, trafitto da una spada. La spada ricorda la profezia del vecchio Simeone: «Anche a te una spada trafiggerà l'anima» (Lc 2,35). I due cuori battono allo stesso ritmo d'amore per noi. Il Cuore di Gesù ci ama fino all'estremo e il Cuore di Maria ci conduce a lui. Contemplare questi cuori ci insegna ad amare con tenerezza e con coraggio, fino a soffrire per gli altri. Preghiamo oggi: Sacro Cuore di Gesù e Cuore Immacolato di Maria, rendete il nostro cuore simile al vostro. Liberaci dalla durezza e dall'indifferenza e insegnaci ad amare chi soffre."
+    },
+    {
+     "tema": "Dodici stelle",
+     "texto": "Intorno alla lettera M e ai due cuori ci sono dodici stelle. Esse ricordano i dodici apostoli, fondamento della Chiesa, e la donna descritta nell'Apocalisse, con una corona di dodici stelle (Ap 12,1). Maria è Madre della Chiesa. Fu con gli apostoli in preghiera nel cenacolo, in attesa dello Spirito Santo. Oggi continua ad accompagnare la Chiesa pellegrina, con le sue gioie e le sue ferite. Amare Maria è anche amare la Chiesa, pregare per il Papa, per i vescovi, per i sacerdoti e per le comunità. Preghiamo oggi: Madonna delle Grazie, Madre della Chiesa, proteggi il Papa, i vescovi e i sacerdoti. Dona vocazioni al servizio di Dio e unità alle nostre parrocchie. Siamo una Chiesa di fratelli."
+    },
+    {
+     "tema": "Un segno, non un amuleto",
+     "texto": "La medaglia fu coniata nel 1832 e si diffuse presto durante una grave epidemia a Parigi. Furono attribuite tante grazie all'intercessione di Maria che il popolo cominciò a chiamarla Medaglia Miracolosa. Santa Caterina, da parte sua, custodì il segreto e visse per decine di anni servendo gli anziani in un ospizio, in modo nascosto. La medaglia non è un amuleto né un oggetto magico. È un segno che ricorda l'amore di Maria e ci invita a pregare e a confidare. Ciò che conta è la fede e la vita cristiana di chi la porta. Preghiamo oggi: Madonna delle Grazie, al termine di questa novena, presenta a Dio la richiesta che ti affidiamo. Aiutaci a vivere con fede, umiltà e carità, come santa Caterina."
+    }
+   ],
+   "oracaoFinal": "Vergine Maria, Madonna delle Grazie, Madre di Gesù e Madre nostra, pieni di fiducia ci poniamo davanti a te. Stendi su di noi le tue mani, che intercedono presso Dio per tutti i tuoi figli. Ottienici le grazie di cui abbiamo più bisogno per il corpo e per l'anima, soprattutto la fede salda, la speranza viva e l'amore sincero. Veglia sui malati, sui peccatori e su chi è lontano da Dio. Presenta la nostra richiesta a tuo Figlio, secondo la sua volontà. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Novena alla Madonna del Carmine",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Vergine Maria, Signora del Monte Carmelo, Madre e sorella di tutti coloro che desiderano vivere alla presenza di Dio, ci poniamo sotto la tua protezione. Rivestici della tua bontà e insegnaci la via della preghiera e del silenzio. In questa novena presenta a Gesù le nostre richieste e aiutaci a seguire tuo Figlio con fedeltà. Amen.",
+   "dias": [
+    {
+     "tema": "Il monte Carmelo",
+     "texto": "Il Carmelo è un monte della Terra Santa, vicino al mare, conosciuto nella Bibbia per la sua bellezza e per essere stato luogo di preghiera. Qui il profeta Elia difese la fede nell'unico vero Dio, quando il popolo esitava tra il Signore e i falsi dèi. Elia domandò: «Fino a quando zoppicherete con i due piedi?» (1Re 18,21). Anche noi possiamo vivere divisi, con un piede nella fede e l'altro nelle cose che ci allontanano da Dio. Il Carmelo ci chiama a una decisione chiara: il Signore è il nostro Dio. Preghiamo oggi: Madonna del Carmine, aiutaci a scegliere Dio con tutto il cuore. Liberaci dagli idoli di oggi, come il denaro, il potere e la vanità, e rafforza la nostra fede nell'unico Signore."
+    },
+    {
+     "tema": "La piccola nube",
+     "texto": "Dopo una lunga siccità Elia salì in cima al Carmelo e pregò, con il volto tra le ginocchia. Mandò il suo servo a guardare verso il mare sette volte. La settima volta il servo vide «una nuvola, piccola come una mano d'uomo, che sale dal mare» (1Re 18,44). Subito venne la pioggia che restituì la vita alla terra. Antichi autori cristiani videro in quella piccola nube una figura di Maria, umile e nascosta, per mezzo della quale venne al mondo Gesù, la pioggia della grazia. La preghiera di Elia ci insegna anche a perseverare. Preghiamo oggi: Madonna del Carmine, quando la nostra vita è arida e senza speranza, insegnaci a pregare con perseveranza. Sappiamo vedere i piccoli segni di Dio, che annunciano la pioggia della sua grazia."
+    },
+    {
+     "tema": "Gli eremiti del Carmelo",
+     "texto": "Alla fine del dodicesimo secolo alcuni cristiani andarono a vivere sul monte Carmelo, come eremiti, ispirati dall'esempio di Elia. Vivevano in preghiera, meditando giorno e notte la legge del Signore. Vi costruirono una piccola cappella dedicata alla Madonna. Da questo gruppo nacque l'Ordine del Carmelo, i carmelitani, che si diffuse in Europa e poi nel mondo. Si chiamavano fratelli della Beata Vergine Maria del Monte Carmelo. La loro vita era semplice: preghiera, lavoro, vita fraterna. Preghiamo oggi: Madonna del Carmine, benedici i carmelitani e tutte le persone consacrate. Insegnaci a riservare, anche in mezzo ai compiti della giornata, un tempo per stare soli con Dio."
+    },
+    {
+     "tema": "Maria, maestra di preghiera",
+     "texto": "I carmelitani hanno sempre visto in Maria il modello della vita di preghiera. Il Vangelo dice che lei «custodiva tutte queste cose, meditandole nel suo cuore» (Lc 2,19). Maria non capiva tutto subito, ma custodiva, pensava, pregava. La preghiera è questo: stare con Dio, lasciare che la sua parola si approfondisca in noi. Non occorre usare parole difficili. Basta un cuore sincero e un po' di silenzio. Molti di noi non hanno più la fretta di un tempo; questo tempo può essere un dono per pregare di più. Preghiamo oggi: Vergine del Carmine, insegnaci a pregare. Aiutaci a custodire nel cuore la Parola di Dio e a parlare con lui con semplicità, come figli che parlano con il Padre."
+    },
+    {
+     "tema": "La veste di Maria",
+     "texto": "Lo scapolare è una parte dell'abito dei carmelitani, una specie di grembiule sulle spalle. Col tempo la Chiesa permise che anche i fedeli laici lo portassero in formato piccolo, come segno di appartenenza alla famiglia del Carmelo. La tradizione racconta che nel tredicesimo secolo la Madonna apparve a san Simone Stock, superiore dei carmelitani, e gli diede lo scapolare come segno della sua protezione. Lo scapolare è come una veste che Maria ci dona, per ricordarci che siamo suoi figli e che si prende cura di noi. Preghiamo oggi: Madonna del Carmine, rivestici della tua protezione. Lo scapolare ci ricordi ogni giorno che ti apparteniamo e che siamo chiamati a vivere da veri figli di Dio."
+    },
+    {
+     "tema": "Un impegno di vita",
+     "texto": "Lo scapolare è un sacramentale, cioè un segno sacro approvato dalla Chiesa che ci dispone a ricevere la grazia di Dio. Non è un amuleto né una garanzia automatica di salvezza. Chi lo porta assume l'impegno di vivere da cristiano: pregare, partecipare alla Messa, praticare la carità, seguire i comandamenti, imitare le virtù di Maria. La forza dello scapolare sta nella fede e nella vita di chi lo indossa e nell'intercessione materna di Maria. Gesù disse: «Non chiunque mi dice: Signore, Signore, entrerà nel regno dei cieli, ma colui che fa la volontà del Padre mio» (Mt 7,21). Preghiamo oggi: Vergine del Carmine, aiutaci a vivere secondo ciò che professiamo. La nostra devozione sia sincera e si traduca in opere d'amore."
+    },
+    {
+     "tema": "I santi del Carmelo",
+     "texto": "La famiglia del Carmelo ha dato alla Chiesa grandi santi. Santa Teresa d'Avila, nel sedicesimo secolo, rinnovò la vita carmelitana e insegnò che la preghiera è un dialogo di amicizia con Colui da cui sappiamo di essere amati. San Giovanni della Croce parlò della notte oscura, quando sembra che Dio sia lontano, ma in realtà ci sta purificando e conducendo. Entrambi sono Dottori della Chiesa. Ci ricordano che la santità passa attraverso difficoltà, aridità nella preghiera e prove, ma termina nell'unione con Dio. Preghiamo oggi: Madonna del Carmine, Madre dei santi carmelitani, donaci la perseveranza di santa Teresa e la fede di san Giovanni della Croce. Nelle notti oscure della nostra vita sostienici nella fiducia che Dio è presente."
+    },
+    {
+     "tema": "Fiore del Carmelo",
+     "texto": "I carmelitani chiamano Maria Fiore del Carmelo e Stella del Mare. Fiore, perché è la più bella di tutte le creature, tutta pura e piena di grazia. Stella del Mare, perché guida i naviganti nella notte e li aiuta ad arrivare al porto. Il Monte Carmelo sorge in riva al mare e chi era in barca vedeva il monte come punto di riferimento. Così è Maria per noi: un punto di luce nelle tempeste della vita. Quando il mare della vita è agitato, tra malattie, preoccupazioni e perdite, guardiamo alla stella e invochiamo Maria. Preghiamo oggi: Stella del Mare, guidaci nelle tempeste. Non lasciare che lo scoraggiamento ci affondi e conducici con sicurezza al porto di tuo Figlio Gesù."
+    },
+    {
+     "tema": "Verso l'incontro con Dio",
+     "texto": "La tradizione carmelitana ha sempre affidato a Maria l'ora della morte e la purificazione delle anime. I fedeli che portano lo scapolare chiedono che li accompagni fino alla fine e li presenti a suo Figlio. La Chiesa ci insegna a pregare per i defunti e a prepararci alla morte con serenità e speranza, confidando nella misericordia di Dio. Per chi ha vissuto con fede la morte non è la fine, ma il passaggio alla casa del Padre. Preghiamo oggi: Madonna del Carmine, al termine di questa novena ricordiamo i nostri defunti e li affidiamo a te. Prega per noi adesso e nell'ora della nostra morte. Presenta a Dio la nostra richiesta e accoglici un giorno in cielo."
+    }
+   ],
+   "oracaoFinal": "O Vergine del Monte Carmelo, Fiore di bellezza e Stella del Mare, Madre e protettrice di chi si consacra a te, ti preghiamo: rivestici del manto della tua protezione. Insegnaci a pregare con il cuore, a cercare Dio nel silenzio e a vivere i suoi comandamenti. Soccorrici nei pericoli del corpo e dell'anima, consola gli afflitti e accompagna chi è vicino alla morte. Presenta a Gesù la richiesta che ti affidiamo e aiutaci ad accettare la volontà di Dio. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Novena alla Madonna di Fatima",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Vergine Maria, Madonna di Fatima, Signora del Rosario, che hai visitato tre bambini semplici per chiamare il mondo alla preghiera e alla conversione, ci poniamo davanti a te con fiducia. In questa novena insegnaci a recitare il rosario con amore, a fare penitenza per i nostri peccati e a chiedere la pace per il mondo. Presenta a Gesù le nostre richieste. Amen.",
+   "dias": [
+    {
+     "tema": "Tre pastorelli",
+     "texto": "Nel 1917, in un povero villaggio del Portogallo chiamato Fatima, tre bambini badavano alle pecore: Lucia, di dieci anni, e i suoi cugini Francesco, di nove, e Giacinta, di sette. Non sapevano leggere, non avevano studiato, venivano da semplici famiglie di contadini. Fu a questi bambini che la Madonna volle apparire. Gesù disse: «Ti rendo lode, Padre, Signore del cielo e della terra, perché hai nascosto queste cose ai sapienti e ai dotti e le hai rivelate ai piccoli» (Mt 11,25). Dio non cerca gente importante; cerca cuori disponibili. Preghiamo oggi: Madonna di Fatima, donaci un cuore semplice come quello dei pastorelli. Benedici i bambini, i nonni che si prendono cura di loro e le famiglie di campagna. Insegnaci ad accogliere Dio con la fiducia dei piccoli."
+    },
+    {
+     "tema": "Non abbiate paura",
+     "texto": "Il 13 maggio 1917, nella Cova da Iria, i bambini videro una Signora vestita di bianco, più luminosa del sole. Secondo il racconto di Lucia, le prime parole furono di tranquillità: non avessero paura, perché non avrebbe fatto loro del male. Così cominciano molti incontri con Dio nella Bibbia. L'angelo disse a Maria: «Non temere» (Lc 1,30). Era tempo di guerra, di fame e di incertezza in Europa. La Madonna veniva a portare speranza. Anche oggi abbiamo molte paure: della malattia, della violenza, del futuro, della solitudine. Maria ci invita a confidare. Preghiamo oggi: Madonna di Fatima, allontana dal nostro cuore la paura che paralizza. Donaci la pace che viene da Dio e il coraggio di affrontare ogni giorno con fede."
+    },
+    {
+     "tema": "Il rosario di ogni giorno",
+     "texto": "In tutte le apparizioni la Madonna chiese che si recitasse il rosario ogni giorno, per la pace nel mondo e per la fine della guerra. Nel mese di ottobre si presentò come la Signora del Rosario. Il rosario è una preghiera semplice, che tutti possono recitare: in casa, sull'autobus, in ospedale, a letto prima di dormire. Ripetendo l'Ave Maria, contempliamo i misteri della vita di Gesù con gli occhi di sua Madre. Molti anziani recitano il rosario da decenni e sanno quanta pace porta. È una preghiera che unisce le famiglie e sostiene la fede. Preghiamo oggi: Signora del Rosario, aiutaci a recitare il rosario con fedeltà e attenzione. Sia per noi un incontro con Gesù e una preghiera per la pace nel mondo intero."
+    },
+    {
+     "tema": "Conversione e penitenza",
+     "texto": "Il messaggio di Fatima ripete l'appello del Vangelo: «Convertitevi e credete nel Vangelo» (Mc 1,15). La Madonna chiese preghiera e sacrifici per la conversione dei peccatori, e che non si offendesse più Dio. Penitenza non è tristezza né castigo; è cambiare vita, volgersi a Dio, accettare con amore le difficoltà e offrire piccole rinunce per il bene degli altri. I pastorelli offrivano cose semplici: una merenda data a un povero, una sete sopportata senza lamentarsi. La confessione è un grande segno di conversione. Preghiamo oggi: Madonna di Fatima, aiutaci a riconoscere i nostri peccati e a cercare la misericordia di Dio. Insegnaci a offrire le piccole croci della giornata per la conversione di chi è lontano da Dio."
+    },
+    {
+     "tema": "Il Cuore Immacolato",
+     "texto": "A Fatima la Madonna parlò del suo Cuore Immacolato e chiese che i fedeli si consacrassero a esso. Il Cuore di Maria è il suo amore di madre, totalmente donato a Dio e pieno di tenerezza per i figli. Consacrarsi al Cuore Immacolato è affidarsi a Maria perché ci conduca a Gesù. Diversi Papi hanno consacrato il mondo al Cuore di Maria, chiedendo la pace. Lucia raccontò che la Madonna annunciò: «Alla fine, il mio Cuore Immacolato trionferà». Questo ci riempie di speranza: l'amore è più forte del male. Preghiamo oggi: Cuore Immacolato di Maria, ti affidiamo la nostra vita e la nostra famiglia. Sii il nostro rifugio nelle afflizioni e la via che ci conduce a Dio."
+    },
+    {
+     "tema": "San Francesco Marto",
+     "texto": "Francesco era un bambino calmo, che amava pregare da solo. Dopo le apparizioni desiderava soprattutto consolare Nostro Signore, che vedeva triste a causa dei peccati del mondo. Passava ore davanti al Santissimo Sacramento, nella chiesa del villaggio, facendo compagnia a Gesù nascosto, come diceva lui. Si ammalò durante un'epidemia di influenza e morì nel 1919, a soli dieci anni, sereno e fiducioso. Fu canonizzato nel 2017 da Papa Francesco. Francesco ci insegna ad amare Gesù per se stesso, non solo per ciò che ci dona. Preghiamo oggi: San Francesco Marto, insegnaci a fare compagnia a Gesù nell'Eucaristia. Sappiamo visitarlo, adorarlo e consolarlo con il nostro amore, e le nostre visite in chiesa siano incontri di amicizia."
+    },
+    {
+     "tema": "Santa Giacinta Marto",
+     "texto": "Giacinta era la più piccola dei tre, allegra e piena di vita. Dopo le apparizioni divenne molto generosa. Aveva grande compassione per i peccatori e pregava e offriva sacrifici perché si salvassero. Pregava molto anche per il Santo Padre, il Papa. Si ammalò gravemente, soffrì molto e morì nel 1920, in un ospedale a Lisbona, lontana dalla famiglia, a nove anni. Fu canonizzata insieme al fratello. Giacinta ci insegna che nessuna sofferenza è inutile se offerta con amore e che possiamo aiutare gli altri con la nostra preghiera, anche da un letto d'ospedale. Preghiamo oggi: Santa Giacinta, intercedi per i bambini malati e per chi soffre da solo negli ospedali. Aiutaci a pregare con generosità per i peccatori e per il Papa."
+    },
+    {
+     "tema": "Lucia, la lunga fedeltà",
+     "texto": "Lucia visse molti anni dopo i cugini. Divenne religiosa e, più tardi, monaca carmelitana a Coimbra, dove visse in preghiera fino alla morte nel 2005, a quasi novantotto anni. Per obbedienza scrisse le sue memorie, in cui racconta ciò che vide e udì a Fatima. La sua vita fu lunga e nascosta, segnata dalla fedeltà di ogni giorno. Lucia ricorda a tutti coloro che invecchiano che la missione non finisce con l'età: la preghiera degli anziani sostiene la Chiesa e il mondo. Una vita lunga, vissuta con fede, è una grande testimonianza. Preghiamo oggi: Madonna di Fatima, benedici gli anziani. Donaci salute, pazienza e gioia e aiutali a scoprire il valore della loro preghiera. Viviamo con fedeltà ogni anno che Dio ci dona."
+    },
+    {
+     "tema": "Il segno e la pace",
+     "texto": "Il 13 ottobre 1917 una grande folla si radunò nella Cova da Iria, sotto la pioggia. Molti testimoni raccontarono che il sole sembrò girare e muoversi nel cielo, in un fenomeno che impressionò credenti e non credenti. Nel 1930 il vescovo di Leiria riconobbe le apparizioni come degne di fede. Più importante dei segni, però, è il messaggio: preghiera, conversione, pace. Da allora milioni di pellegrini vanno a Fatima a pregare. San Giovanni Paolo II, dopo l'attentato subito un 13 maggio, vi andò a ringraziare per la protezione di Maria. Preghiamo oggi: Madonna di Fatima, Regina della Pace, ottieni la pace per il mondo e per le nostre famiglie. Presenta a Dio la richiesta di questa novena, secondo la sua volontà."
+    }
+   ],
+   "oracaoFinal": "Madonna di Fatima, Signora del Rosario, che hai chiesto ai pastorelli preghiera e penitenza, ti affidiamo la nostra vita. Insegnaci a recitare il rosario con amore e a cambiare vita ogni giorno. Converti i peccatori, consola chi soffre, proteggi i bambini e gli anziani e dona al mondo la pace che solo Dio può dare. Cuore Immacolato di Maria, sii il nostro rifugio e la via che ci conduce a Gesù. Presentagli la nostra richiesta, se è per la gloria di Dio e per il nostro bene. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Novena al Sacro Cuore di Gesù",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Signore Gesù, che ci hai amati fino alla fine e ci hai mostrato il tuo Cuore aperto, eccoci davanti a te. In questa novena vogliamo conoscere meglio il tuo amore, ringraziare per la tua misericordia e riparare le nostre mancanze d'amore. Rendi il nostro cuore simile al tuo, mite e umile. Accogli le nostre richieste e le nostre famiglie. Amen.",
+   "dias": [
+    {
+     "tema": "Il fianco aperto",
+     "texto": "Quando Gesù era già morto sulla croce, «uno dei soldati con una lancia gli colpì il fianco, e subito ne uscì sangue e acqua» (Gv 19,34). I santi della Chiesa hanno visto in quel fianco aperto la fonte dei sacramenti: l'acqua del Battesimo e il sangue dell'Eucaristia. Il Cuore di Gesù, aperto dalla lancia, è la prova che ci ha amati fino alla fine, senza tenere nulla per sé. La devozione al Sacro Cuore non è sentimentalismo; è contemplare l'amore di Dio fatto carne, che ha sofferto per noi. Preghiamo oggi: Cuore di Gesù, aperto sulla croce, lavaci con l'acqua del tuo amore e nutrici con il tuo sangue. Aiutaci a comprendere quanto siamo amati da te."
+    },
+    {
+     "tema": "Mite e umile",
+     "texto": "Gesù disse: «Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro. Prendete il mio giogo sopra di voi e imparate da me, che sono mite e umile di cuore» (Mt 11,28-29). È l'unico punto dei Vangeli in cui Gesù parla del proprio cuore. E ciò che vuole che impariamo è la mitezza e l'umiltà. Mitezza è non rispondere con violenza, avere pazienza, parlare con calma. Umiltà è riconoscere che tutto viene da Dio e non porsi al di sopra degli altri. In un mondo così irritato, queste virtù sono una medicina. Preghiamo oggi: Gesù, mite e umile di cuore, rendi il nostro cuore simile al tuo. Dona ristoro agli stanchi e aiutaci a trattare gli altri con pazienza e bontà."
+    },
+    {
+     "tema": "Compassione per le folle",
+     "texto": "Il Vangelo racconta che Gesù, vedendo le folle, «ne sentì compassione, perché erano stanche e sfinite come pecore che non hanno pastore» (Mt 9,36). Il Cuore di Gesù si commuove davanti alla sofferenza umana. Guarì i malati, diede da mangiare agli affamati, pianse davanti alla tomba dell'amico Lazzaro, accolse bambini e peccatori. Nulla di ciò che ci accade gli è indifferente. Egli vede le nostre lacrime, conosce i nostri dolori e ne ha compassione. E ci chiede di avere compassione gli uni degli altri. Preghiamo oggi: Cuore compassionevole di Gesù, guarda chi soffre: i malati, gli affamati, i senza casa, gli scoraggiati. Donaci un cuore sensibile ai dolori del prossimo e mani pronte ad aiutare."
+    },
+    {
+     "tema": "Il Buon Pastore",
+     "texto": "Gesù si presentò come il Buon Pastore: «Io sono il buon pastore. Il buon pastore dà la propria vita per le pecore» (Gv 10,11). Conosce ogni pecora per nome, cerca quella smarrita e la porta sulle spalle. Il Cuore di Gesù non si stanca di cercare chi si è allontanato. Pensiamo ai nostri figli, nipoti, amici che hanno lasciato la fede o che sono persi tra dipendenze e tristezze. Gesù li ama più di noi e li cerca senza sosta. La nostra preghiera può accompagnare questa ricerca. Preghiamo oggi: Buon Pastore, Sacro Cuore di Gesù, cerca chi si è smarrito dal tuo gregge. Riporta alla fede i nostri cari e custodiscici sempre vicino a te."
+    },
+    {
+     "tema": "Il Padre che corre incontro",
+     "texto": "Per mostrare com'è il cuore di Dio, Gesù raccontò la parabola del figlio che lasciò la casa e sperperò tutto. Quando tornò, «quando era ancora lontano, suo padre lo vide, ebbe compassione, gli corse incontro, gli si gettò al collo e lo baciò» (Lc 15,20). Il padre non pretese spiegazioni; fece festa. Questo è il Cuore di Dio rivelato da Gesù. Non esiste peccato più grande della sua misericordia. Spesso ci vergogniamo di tornare, pensiamo di non meritare il perdono. Ma Dio ci aspetta. Preghiamo oggi: Cuore misericordioso di Gesù, donaci il coraggio di tornare a te con la confessione. Aiutaci anche a perdonare e ad accogliere chi ci ha offeso, come il Padre accolse il figlio."
+    },
+    {
+     "tema": "Il Cuore nell'Eucaristia",
+     "texto": "La notte in cui fu tradito, Gesù prese il pane e disse: «Questo è il mio corpo, che è dato per voi» (Lc 22,19). Nell'Eucaristia il Cuore di Gesù continua a donarsi ogni giorno. Egli è realmente presente nel Santissimo Sacramento, sull'altare e nel tabernacolo. Ogni Messa è un incontro con il suo amore. Chi non può andare in chiesa per l'età o per la malattia può ricevere la Comunione a casa, tramite i ministri, e fare anche la comunione spirituale, desiderando di ricevere Gesù nel cuore. Preghiamo oggi: Gesù, presente nell'Eucaristia, accresci la nostra fede nel tuo amore nascosto nel pane. Benedici i malati che non possono andare a Messa e i ministri che portano loro la Comunione."
+    },
+    {
+     "tema": "Santa Margherita Maria",
+     "texto": "Nel diciassettesimo secolo, in Francia, santa Margherita Maria Alacoque, una religiosa dell'Ordine della Visitazione, ricevette rivelazioni in cui Gesù le mostrava il suo Cuore ardente d'amore per gli uomini e così poco amato in cambio. La Chiesa riconobbe l'autenticità di quell'esperienza e la canonizzò nel 1920. Da queste rivelazioni nacque l'usanza dei primi venerdì del mese, con la Comunione e la preghiera di riparazione, e si diffuse la festa del Sacro Cuore, estesa a tutta la Chiesa nel 1856. Margherita Maria soffrì incomprensioni, ma rimase umile e fedele. Preghiamo oggi: Santa Margherita Maria, insegnaci a corrispondere all'amore di Gesù. La nostra devozione non sia fatta solo di parole, ma di vita, e sappiamo amare colui che tanto ci ha amati."
+    },
+    {
+     "tema": "Consolare e riparare",
+     "texto": "Riparare significa offrire amore dove c'è stata indifferenza, rimediare con il bene a ciò che il male ha rovinato. Quando vediamo il mondo ferito da tanta violenza, disprezzo della vita e dimenticanza di Dio, possiamo rispondere con preghiere, gesti di bontà e fedeltà. Una Comunione ben fatta, un rosario recitato per i peccatori, la visita a un malato, un perdono concesso: tutto questo consola il Cuore di Gesù. Anche le sofferenze accettate con pazienza possono essere offerte in riparazione. Nessuno è troppo piccolo per collaborare. Preghiamo oggi: Sacro Cuore di Gesù, accetta la nostra povera offerta d'amore. Perdona le nostre colpe e quelle del mondo intero e fa' di noi segni della tua bontà in un tempo che ha tanto bisogno di tenerezza."
+    },
+    {
+     "tema": "Fiducia e consacrazione",
+     "texto": "Molte famiglie hanno in casa un quadro del Sacro Cuore di Gesù e si sono consacrate a lui. Consacrarsi è dire: Signore, questa casa è tua, noi siamo tuoi. Non è un gesto magico, ma la decisione di vivere con Gesù al centro della casa, pregando insieme, perdonandosi e condividendo. Nel 1899 Papa Leone XIII consacrò tutta l'umanità al Sacro Cuore. Al termine di questa novena possiamo rinnovare questo affidamento con una preghiera semplice e fiduciosa: Sacro Cuore di Gesù, confido in te. Preghiamo oggi: Cuore di Gesù, regna nella nostra famiglia. Benedici ogni persona che abita nella nostra casa e chi è lontano. Accogli la richiesta che ti affidiamo e aiutaci ad accettare la tua volontà con pace."
+    }
+   ],
+   "oracaoFinal": "Sacro Cuore di Gesù, fonte di vita e di santità, ti adoriamo e ti ringraziamo per l'amore senza misura con cui ci hai amati. Perdona le nostre ingratitudini e le nostre mancanze d'amore. Accogli nel tuo Cuore le nostre famiglie, i malati, chi soffre, chi si è allontanato da te e chi morirà oggi. Donaci un cuore mite e umile come il tuo, capace di perdonare e di servire. Accogli la richiesta che ti presentiamo, perché confidiamo in te. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Novena allo Spirito Santo",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Vieni, Santo Spirito, riempi i cuori dei tuoi fedeli e accendi in essi il fuoco del tuo amore. Come gli apostoli riuniti con Maria nel cenacolo, in questi nove giorni vogliamo attendere la tua venuta in preghiera. Rinnova la nostra fede, illumina la nostra mente e rafforza la nostra volontà. Riversa su di noi e sulla Chiesa i tuoi doni. Amen.",
+   "dias": [
+    {
+     "tema": "Con Maria nel cenacolo",
+     "texto": "Dopo che Gesù salì al cielo, gli apostoli tornarono a Gerusalemme e si riunirono nella stanza al piano superiore. «Tutti questi erano assidui e concordi nella preghiera, con alcune donne e con Maria, la madre di Gesù» (At 1,14). Attesero insieme, in preghiera, la promessa del Padre. Fu la prima novena della Chiesa: i giorni tra l'Ascensione e la Pentecoste. Maria era lì, come madre, ad aiutarli ad attendere con fede. Anche noi ci prepariamo alla Pentecoste pregando insieme, uniti alla Chiesa. Preghiamo oggi: Spirito Santo, che sei sceso sugli apostoli riuniti con Maria, vieni anche su di noi. Unisci la nostra famiglia e la nostra comunità nella preghiera e prepara il nostro cuore a ricevere i tuoi doni."
+    },
+    {
+     "tema": "Il dono della sapienza",
+     "texto": "Il profeta Isaia annunciò che sul Messia si sarebbe posato lo Spirito del Signore, spirito di sapienza e di intelligenza, spirito di consiglio e di fortezza, spirito di conoscenza e di timore del Signore (Is 11,2). La tradizione della Chiesa vede in questo passo i sette doni dello Spirito Santo. Il primo è la sapienza. Non significa avere molti studi, ma gustare le cose di Dio, vedere la vita con i suoi occhi, dare valore a ciò che davvero conta. Molte nonne senza istruzione sono sagge, perché vivono vicino a Dio. Preghiamo oggi: Spirito Santo, donaci il dono della sapienza. Insegnaci a mettere Dio al primo posto e a giudicare le cose della vita secondo il suo amore, e non secondo le apparenze."
+    },
+    {
+     "tema": "Il dono dell'intelletto",
+     "texto": "Il dono dell'intelletto ci aiuta a comprendere dall'interno le verità della fede. Non si tratta di spiegare tutto, ma di cogliere il senso profondo della Parola di Dio, dei sacramenti e degli avvenimenti. I discepoli di Emmaus camminarono con Gesù senza riconoscerlo, finché egli spiegò loro le Scritture e spezzò il pane. Allora dissero: «Non ardeva forse in noi il nostro cuore mentre egli conversava con noi lungo la via?» (Lc 24,32). Lo Spirito apre la nostra mente e scalda il nostro cuore. Preghiamo oggi: Spirito Santo, donaci il dono dell'intelletto. Quando leggiamo la Bibbia o ascoltiamo l'omelia, illumina la nostra mente, perché la Parola di Dio faccia ardere il nostro cuore e trasformi la nostra vita."
+    },
+    {
+     "tema": "Il dono del consiglio",
+     "texto": "Ogni giorno prendiamo decisioni, piccole e grandi: che cosa dire, come agire, quale strada seguire. Il dono del consiglio ci aiuta a scegliere bene, secondo la volontà di Dio. È come una voce interiore che ci orienta. Ci rende anche capaci di consigliare gli altri con prudenza e bontà. Molti di noi, con l'esperienza della vita, sono cercati da figli, nipoti e amici che chiedono un orientamento. È una bella missione, che ha bisogno della luce dello Spirito Santo. Preghiamo oggi: Spirito Santo, donaci il dono del consiglio. Nelle decisioni difficili mostraci la strada giusta. E quando qualcuno ci chiederà un'indicazione, metti sulle nostre labbra parole di verità, di pace e di speranza."
+    },
+    {
+     "tema": "Il dono della fortezza",
+     "texto": "Prima della Pentecoste gli apostoli avevano paura. Dopo aver ricevuto lo Spirito Santo, Pietro annunciò Gesù davanti alla folla senza alcun timore (At 2,14). Il dono della fortezza ci dà il coraggio di fare il bene e di sopportare le difficoltà senza scoraggiarci. Non è forza fisica, ma forza interiore. È ciò che sostiene il malato nella lunga infermità, la madre che si prende cura di un figlio disabile, il vedovo che impara a vivere da solo, l'anziano che affronta i limiti con serenità. Preghiamo oggi: Spirito Santo, donaci il dono della fortezza. Sostieni chi è stanco di lottare, i malati e chi si prende cura di loro. Donaci il coraggio di testimoniare la fede e di perseverare nel bene fino alla fine."
+    },
+    {
+     "tema": "Il dono della scienza",
+     "texto": "Il dono della scienza ci aiuta a vedere le creature e gli avvenimenti alla luce di Dio. Ci insegna a usare bene le cose del mondo, senza attaccarci a esse come se fossero tutto. La natura, il denaro, il lavoro, la salute, tutto è dono di Dio, ma nulla di tutto questo può prendere il suo posto. Chi ha questo dono ammira la bellezza del creato e loda il Creatore, ma sa anche che tutto passa. Gesù disse: «Dove è il tuo tesoro, là sarà anche il tuo cuore» (Mt 6,21). Preghiamo oggi: Spirito Santo, donaci il dono della scienza. Aiutaci a usare i beni della terra con saggezza e generosità, a custodire il creato e a non dimenticare mai che il nostro vero tesoro è Dio."
+    },
+    {
+     "tema": "Il dono della pietà",
+     "texto": "Il dono della pietà risveglia in noi l'affetto di figli verso Dio. Per mezzo dello Spirito possiamo chiamare Dio Padre con fiducia. San Paolo scrive: «Avete ricevuto lo Spirito che rende figli adottivi, per mezzo del quale gridiamo: Abbà! Padre!» (Rm 8,15). La pietà non è solo pregare molto, ma pregare con amore, come un figlio che parla con il padre. Ci fa anche trattare gli altri come fratelli, con rispetto e tenerezza, specialmente i più fragili. Preghiamo oggi: Spirito Santo, donaci il dono della pietà. La nostra preghiera non sia fredda o frettolosa, ma piena di fiducia filiale. Aiutaci a vedere in ogni persona un fratello, figlio dello stesso Padre, e a trattarla con bontà."
+    },
+    {
+     "tema": "Il dono del timore di Dio",
+     "texto": "Timore di Dio non è paura di Dio. È il rispetto amoroso di chi riconosce la grandezza del Signore e non vuole offenderlo, come un figlio che non vuole addolorare il padre che ama. La Bibbia dice che «principio della sapienza è il timore del Signore» (Sal 111,10). Questo dono ci aiuta a stare attenti al peccato, a prendere Dio sul serio e a vivere nell'umiltà. Ci libera dall'arroganza di credere di non aver bisogno di nessuno. Chi teme Dio non teme più nulla. Preghiamo oggi: Spirito Santo, donaci il dono del timore di Dio. Viviamo alla tua presenza con rispetto e amore, evitando tutto ciò che ti offende e confidando sempre nella tua misericordia."
+    },
+    {
+     "tema": "I frutti dello Spirito",
+     "texto": "Quando lo Spirito Santo abita in noi, la nostra vita porta frutto. San Paolo li elenca: «amore, gioia, pace, pazienza, benevolenza, bontà, fedeltà, mitezza, dominio di sé» (Gal 5,22-23). È dai frutti che si riconosce l'albero. Non basta dire di avere fede; essa appare nel modo in cui trattiamo le persone, nella pace che portiamo, nella pazienza con i limiti degli altri e con i nostri. Concludendo questa novena chiediamo che lo Spirito faccia maturare questi frutti in noi e nella nostra famiglia. Preghiamo oggi: Spirito Santo, rinnova la faccia della terra e rinnova il nostro cuore. Fa' crescere in noi i tuoi frutti e accogli la richiesta che ti presentiamo, secondo la volontà del Padre."
+    }
+   ],
+   "oracaoFinal": "Spirito Santo, Amore del Padre e del Figlio, luce dei cuori e consolatore degli afflitti, ti adoriamo e ti preghiamo: vieni ad abitare in noi. Illumina la nostra mente, scalda il nostro cuore e rafforza la nostra volontà. Riversa i tuoi sette doni sulla Chiesa, sul Papa e sui vescovi, sulle nostre famiglie e su ciascuno di noi. Consola chi piange e dona pace a chi vive in guerra. Accogli la nostra richiesta, secondo la volontà del Padre. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Novena a san Michele Arcangelo",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Dio onnipotente, che hai creato gli angeli per lodarti e per servire alla salvezza degli uomini, ti ringraziamo per la protezione di san Michele e dei santi arcangeli. In questa novena vogliamo imparare da loro la fedeltà, l'umiltà e il coraggio. Difendici da ogni male e guidaci sulla via del bene. Accogli la nostra preghiera. Amen.",
+   "dias": [
+    {
+     "tema": "Chi come Dio?",
+     "texto": "Il nome Michele, in lingua ebraica, significa «Chi come Dio?». È una domanda e, allo stesso tempo, una professione di fede: nessuno è uguale a Dio. L'orgoglio è voler occupare il posto di Dio, decidere da soli che cosa è bene e che cosa è male. San Michele ci ricorda che la vera grandezza sta nel riconoscere che Dio è Dio e che noi siamo sue creature, amate da lui. Questa umiltà non ci sminuisce; al contrario, ci dà pace, perché non dobbiamo portare il mondo sulle spalle. Preghiamo oggi: San Michele Arcangelo, liberaci dall'orgoglio e dall'autosufficienza. Insegnaci a dare a Dio il primo posto nella nostra vita e a confidare in lui più che nelle nostre forze."
+    },
+    {
+     "tema": "Il combattimento contro il male",
+     "texto": "Il libro dell'Apocalisse descrive una battaglia nel cielo: «Michele e i suoi angeli combattevano contro il drago» (Ap 12,7). Il drago rappresenta il demonio, il nemico di Dio e dell'umanità. La Chiesa insegna che il male esiste e che c'è un combattimento spirituale nella nostra vita. Ma non dobbiamo vivere nella paura: Cristo ha già vinto il male con la sua croce e risurrezione. Le armi del cristiano sono la preghiera, la Parola di Dio, i sacramenti e la carità. San Michele è il simbolo di questa vittoria di Dio. Preghiamo oggi: San Michele Arcangelo, difendici nel combattimento contro il male. Proteggici dalle tentazioni, dalle menzogne e dalle divisioni e rafforzaci nella fede, perché rimaniamo sempre dalla parte di Dio."
+    },
+    {
+     "tema": "Protettore del popolo di Dio",
+     "texto": "Nel libro di Daniele san Michele è chiamato «il gran principe che vigila sui figli del tuo popolo» (Dn 12,1). Fin dall'Antico Testamento è visto come difensore del popolo di Dio nelle ore di angoscia. Per questo la Chiesa lo ha sempre invocato come suo protettore. In tempi di persecuzione, di crisi e di confusione i cristiani sono ricorsi a san Michele. Anche oggi la Chiesa affronta difficoltà dall'esterno e ferite dall'interno. Abbiamo bisogno di protezione e di conversione. Preghiamo oggi: San Michele Arcangelo, protettore del popolo di Dio, difendi la Chiesa. Custodisci il Papa, i vescovi, i sacerdoti e tutti i fedeli. Proteggi i cristiani perseguitati nel mondo e aiutaci a essere una Chiesa santa e unita."
+    },
+    {
+     "tema": "Fermezza senza odio",
+     "texto": "La Lettera di san Giuda racconta che l'arcangelo Michele, nel confronto con il diavolo, non usò parole di insulto, ma disse soltanto: «Ti rimproveri il Signore!» (Gd 9). Che lezione per noi! Anche nel combattimento contro il male san Michele non si lasciò trascinare dalla rabbia. Lasciò il giudizio a Dio. Spesso, di fronte a ingiustizie o a persone che ci feriscono, abbiamo voglia di rispondere con insulti e odio. Ma il male non si vince con altro male. Possiamo essere fermi nella verità senza perdere la mitezza. Preghiamo oggi: San Michele Arcangelo, insegnaci ad affrontare le difficoltà con fermezza e senza odio. Custodisci la nostra lingua dalle offese e affida a Dio il giudizio su ciò che non possiamo risolvere."
+    },
+    {
+     "tema": "Servitori di Dio",
+     "texto": "Gli angeli sono creature spirituali, create da Dio. La Lettera agli Ebrei dice che sono «spiriti incaricati di un ministero, inviati per servire coloro che erediteranno la salvezza» (Eb 1,14). Adorano Dio senza sosta e si prendono cura di noi. San Michele, il primo tra loro nella devozione della Chiesa, è esempio di servizio fedele. Gli angeli ci ricordano che il mondo è più grande di ciò che vediamo e che Dio agisce in molti modi per aiutarci. Anche noi siamo chiamati a servire, ciascuno con i doni che ha ricevuto. Preghiamo oggi: San Michele e tutti i santi angeli, insegnateci ad adorare Dio con gioia e a servire i fratelli con generosità. Non ci manchi la disponibilità a fare il bene."
+    },
+    {
+     "tema": "San Gabriele, il messaggero",
+     "texto": "Il 29 settembre la Chiesa celebra anche gli arcangeli Gabriele e Raffaele. Gabriele è il messaggero delle grandi notizie di Dio. Annunciò a Zaccaria la nascita di Giovanni Battista, dicendo: «Io sono Gabriele, che sto davanti a Dio» (Lc 1,19). E fu mandato a Nazaret per annunciare a Maria che sarebbe stata la madre del Salvatore (Lc 1,26-27). Gabriele ci ricorda che Dio parla, che ha una parola per noi e che questa parola è una buona notizia. Dobbiamo essere attenti per ascoltarla, nella Bibbia, nella preghiera, nella voce della Chiesa. Preghiamo oggi: San Gabriele Arcangelo, aiutaci ad ascoltare la Parola di Dio e ad accoglierla come Maria. Siamo anche noi messaggeri di buone notizie e di speranza per gli altri."
+    },
+    {
+     "tema": "San Raffaele, il compagno",
+     "texto": "Il libro di Tobia racconta come l'arcangelo Raffaele accompagnò il giovane Tobia in un lungo viaggio, proteggendolo, consigliandolo e aiutando a guarire la cecità di suo padre Tobi. Alla fine rivelò: «Io sono Raffaele, uno dei sette angeli che stanno davanti alla gloria del Signore» (Tb 12,15). Il nome Raffaele significa «Dio guarisce». Per questo è invocato dai malati, dai viaggiatori e da chi cerca un buon matrimonio. Raffaele cammina con noi in modo discreto, come un amico. Preghiamo oggi: San Raffaele Arcangelo, accompagna chi viaggia e proteggilo sulle strade. Intercedi per i malati, per i medici e per gli infermieri. Benedici i fidanzati e le coppie e guarisci le ferite del nostro corpo e del nostro cuore, se è volontà di Dio."
+    },
+    {
+     "tema": "Gli angeli custodi",
+     "texto": "Gesù disse, parlando dei bambini: «I loro angeli nei cieli vedono sempre il volto del Padre mio che è nei cieli» (Mt 18,10). La Chiesa insegna che ogni persona ha un angelo che la protegge e la guida durante la vita. Molti di noi hanno imparato da bambini a pregare l'Angelo di Dio. È bello riprendere questa preghiera nell'età matura e affidargli le nostre giornate. L'angelo custode non toglie la nostra libertà, ma ci ispira il bene, ci protegge dai pericoli e ci accompagna fino alla fine. Preghiamo oggi: Santo Angelo custode, grazie perché ti prendi cura di noi fin dalla nascita. Proteggici di giorno e di notte, custodisci i nostri bambini e i nostri anziani e conducici sempre sulla via di Dio."
+    },
+    {
+     "tema": "Nell'ora della nostra morte",
+     "texto": "La tradizione della Chiesa ha sempre chiesto a san Michele di accompagnare le anime nell'ora della morte e di presentarle a Dio. Nell'antica liturgia dei defunti si pregava perché il portastendardo san Michele le conducesse nella luce santa. La morte è il momento più importante della vita, il passaggio all'incontro definitivo con il Signore. Non dobbiamo temerla, se viviamo nella grazia di Dio e confidiamo nella sua misericordia. Gli angeli ci accompagnano anche in quell'ora. Preghiamo oggi: San Michele Arcangelo, assistici nell'ora della nostra morte. Accompagna chi è in agonia in questo giorno e chi muore da solo. Preghiamo anche per i nostri defunti. Al termine di questa novena presenta a Dio la nostra richiesta, secondo la sua volontà."
+    }
+   ],
+   "oracaoFinal": "San Michele Arcangelo, principe delle schiere celesti, difensore del popolo di Dio, ricorriamo alla tua protezione. Difendici nel combattimento contro il male, custodisci le nostre famiglie e la Chiesa e allontana da noi tutto ciò che ci separa da Dio. San Gabriele, aiutaci ad accogliere la Parola; san Raffaele, guarisci e accompagna i nostri passi; Santo Angelo custode, proteggici giorno e notte. Presenta a Dio la richiesta che portiamo e assistici nell'ora della nostra morte. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Novena a santa Teresa di Gesù Bambino",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Dio, nostro Padre, che riveli ai piccoli i segreti del tuo Regno, ti ringraziamo per santa Teresa di Gesù Bambino, che ci ha insegnato la via della fiducia e dell'amore. In questa novena vogliamo imparare da lei a fare le piccole cose con grande amore e ad affidarci a te come bambini. Per sua intercessione, accogli la nostra preghiera. Amen.",
+   "dias": [
+    {
+     "tema": "Una famiglia santa",
+     "texto": "Teresa Martin nacque il 2 gennaio 1873 ad Alençon, in Francia. Era la più piccola di nove figli, dei quali cinque ragazze giunsero all'età adulta. I suoi genitori, Luigi e Zelia Martin, erano cristiani fervorosi, lavoratori e caritatevoli; sono stati canonizzati nel 2015. In casa si pregava insieme, si andava a Messa e si aiutavano i poveri. Teresa crebbe circondata di affetto e di fede. La sua santità cominciò in famiglia, nell'esempio dei genitori. Molti di noi devono la fede a una famiglia così, semplice e devota. Preghiamo oggi: Santa Teresa, benedici le nostre famiglie. Aiuta i genitori e i nonni a vivere la fede con gioia e fa' delle nostre case luoghi di preghiera, di lavoro onesto e di carità."
+    },
+    {
+     "tema": "Il dolore e il sorriso",
+     "texto": "Quando Teresa aveva quattro anni, sua madre morì di cancro. La famiglia si trasferì a Lisieux e la bambina, prima allegra, divenne molto sensibile e piangeva spesso. A dieci anni si ammalò gravemente. Lei stessa raccontò, più tardi, di essere guarita quando l'immagine della Madonna che si trovava nella sua camera le parve sorridere. Teresa conobbe fin da piccola il dolore della perdita. Anche noi portiamo lutti, a volte fin dall'infanzia. Maria, con il suo sorriso di madre, ci consola e ci restituisce la speranza. Preghiamo oggi: Santa Teresa, che hai conosciuto il dolore di perdere la mamma, consola gli orfani e chi è in lutto. Aiutaci a sentire l'affetto di Maria nelle ore di tristezza e a ritrovare la gioia di vivere."
+    },
+    {
+     "tema": "La grazia del Natale",
+     "texto": "Teresa raccontò che, la notte di Natale del 1886, tornando dalla Messa, sentì il padre fare un commento stanco sui suoi regali. In passato avrebbe pianto. Ma quella notte trattenne le lacrime e accolse i regali con gioia, pensando al padre. Comprese che Gesù le aveva dato la forza di vincere se stessa e di cominciare a vivere per gli altri. Chiamò quel momento la sua conversione. La santità comincia così, con piccole vittorie sul nostro egoismo e sulla nostra sensibilità ferita. Preghiamo oggi: Santa Teresa, ottienici la grazia di vincere il nostro amor proprio. Non lasciamoci dominare dai piccoli rancori e sappiamo pensare prima alla felicità degli altri."
+    },
+    {
+     "tema": "Il Carmelo a quindici anni",
+     "texto": "Teresa desiderava entrare nel Carmelo di Lisieux, dove c'erano già due sue sorelle, ma era troppo giovane. Andò fino a Roma con il padre e, durante un'udienza, chiese il permesso a Papa Leone XIII. Il Papa rispose che sarebbe entrata se fosse stata volontà di Dio. Poco tempo dopo, a quindici anni, fu accolta, nell'aprile del 1888, e ricevette il nome di Teresa di Gesù Bambino e del Volto Santo. Teresa mostrò perseveranza, ma accettò anche di attendere. A volte Dio ci chiede insistenza; altre volte, pazienza. Preghiamo oggi: Santa Teresa, aiuta i giovani che sentono la chiamata di Dio. Donaci perseveranza nei nostri buoni desideri e pazienza per attendere il tempo di Dio, che è sempre il migliore."
+    },
+    {
+     "tema": "La piccola via",
+     "texto": "Teresa si sentiva troppo piccola per essere santa come i grandi santi. Allora scoprì ciò che chiamò la piccola via: la fiducia di un bambino tra le braccia del padre. Non doveva salire da sola la scala della santità; Gesù l'avrebbe portata in braccio. Trovò nella Bibbia la frase: «Chi è piccolo venga a me» (Pr 9,4). E comprese che Dio ama la debolezza che si affida a lui. Questa via è per tutti, specialmente per chi si sente debole, malato o incapace. Preghiamo oggi: Santa Teresa, insegnaci la tua piccola via. Non ci scoraggino i nostri limiti, ma ci affidiamo a Dio con la fiducia di un bambino che sa di essere amato."
+    },
+    {
+     "tema": "Piccole cose con amore",
+     "texto": "Nel convento la vita di Teresa era semplice e nascosta: preghiera, lavoro, convivenza con le consorelle. Cercò di trasformare ogni piccolo gesto in un atto d'amore: sorridere a una consorella che la irritava, accettare senza lamentele un lavoro faticoso, non scusarsi quando veniva accusata ingiustamente. Diceva che ciò che conta non è la grandezza delle opere, ma l'amore con cui sono fatte. Anche la nostra vita è fatta di piccole cose: lavare i piatti, curare il nipote, prendere la medicina all'ora giusta, ascoltare qualcuno con pazienza. Tutto può essere offerto a Dio. Preghiamo oggi: Santa Teresa, insegnaci a fare le cose piccole con grande amore. Aiutaci ad avere pazienza con le persone difficili e a sorridere anche quando costa."
+    },
+    {
+     "tema": "Patrona delle missioni",
+     "texto": "Teresa non uscì mai dal convento dopo esservi entrata, ma aveva un cuore missionario. Pregava e offriva sacrifici per i missionari, e scambiò lettere con due sacerdoti che lavoravano in terre lontane, sostenendoli come sorella spirituale. Scoprì che la sua vocazione era l'amore, che è il cuore della Chiesa. Per questo, nel 1927, Papa Pio XI la proclamò patrona delle missioni, insieme a san Francesco Saverio. Questo ci mostra che, anche senza uscire di casa, possiamo essere missionari con la preghiera e l'offerta. Preghiamo oggi: Santa Teresa, patrona delle missioni, benedici i missionari e le missionarie. Aiutaci a pregare per loro e a offrire i nostri dolori e limiti per l'evangelizzazione del mondo."
+    },
+    {
+     "tema": "La notte della fede",
+     "texto": "Nell'ultimo anno e mezzo di vita Teresa soffrì di tubercolosi, con molti dolori. Inoltre attraversò una grande prova interiore: sentiva oscurità nella fede, come se il cielo fosse chiuso. Eppure continuò a fare atti di fede e di amore, anche senza sentire consolazione. Ci mostra che la fede non dipende dai sentimenti. Molti malati e anziani attraversano notti oscure, in cui la preghiera sembra vuota. Teresa ci insegna a continuare a dire a Gesù che lo amiamo, nonostante tutto. Morì il 30 settembre 1897, a ventiquattro anni. Le sue ultime parole furono: «Mio Dio, io ti amo». Preghiamo oggi: Santa Teresa, sostieni chi soffre nella fede. Donagli perseveranza e fiducia, anche nell'oscurità."
+    },
+    {
+     "tema": "Fare del bene sulla terra",
+     "texto": "Poco prima di morire Teresa disse che desiderava trascorrere il suo cielo facendo del bene sulla terra. Per questo il popolo la immagina mentre fa scendere sul mondo una pioggia di rose, cioè di grazie. I suoi scritti, raccolti nel libro Storia di un'anima, si sono diffusi nel mondo e hanno toccato milioni di persone. Fu canonizzata nel 1925 e, nel 1997, Papa Giovanni Paolo II la dichiarò Dottore della Chiesa. La rosa è segno del suo amore e della sua intercessione, non una condizione perché Dio ci ascolti. Concludendo questa novena le affidiamo la nostra richiesta. Preghiamo oggi: Santa Teresa, presenta a Dio ciò che portiamo nel cuore. Ottienici la grazia di amare Gesù con fiducia e di accettare la sua volontà con pace."
+    }
+   ],
+   "oracaoFinal": "Santa Teresa di Gesù Bambino e del Volto Santo, che hai vissuto con tanta fiducia nell'amore di Dio, insegnaci la tua piccola via. Aiutaci a fare le cose semplici di ogni giorno con grande amore, ad accettare le nostre debolezze e ad affidarci a Dio come bambini. Sostieni i malati, chi soffre nella fede e i missionari. Tu che hai promesso di fare del bene sulla terra, presenta a Gesù la richiesta che ti affidiamo, secondo la sua volontà. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Novena a san Francesco d'Assisi",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Signore Gesù, che hai chiamato san Francesco d'Assisi a seguire il tuo Vangelo con semplicità e gioia, ti ringraziamo per il suo esempio di povertà, di pace e di amore verso tutte le creature. In questa novena vogliamo imparare da lui a spogliarci di ciò che ci appesantisce e a vivere da fratelli. Per sua intercessione, accogli la nostra preghiera. Amen.",
+   "dias": [
+    {
+     "tema": "Il giovane che sognava la gloria",
+     "texto": "Francesco nacque ad Assisi, in Italia, verso il 1181, figlio di un ricco mercante di stoffe. Da giovane amava le feste, i bei vestiti e gli amici. Sognava di diventare cavaliere e conquistare la fama. Partecipò a una guerra tra Assisi e Perugia, fu fatto prigioniero e rimase circa un anno in carcere. Poi si ammalò. In quel tempo di debolezza cominciò a rendersi conto che la gloria del mondo non riempiva il suo cuore. Spesso è nelle sconfitte e nelle malattie che Dio ci parla più chiaramente. Preghiamo oggi: San Francesco, aiutaci a scoprire ciò che dà davvero senso alla vita. Le nostre debolezze e delusioni siano occasione per incontrare Dio e non cerchiamo la nostra gloria, ma la sua."
+    },
+    {
+     "tema": "Ripara la mia casa",
+     "texto": "Raccontano i primi biografi di san Francesco che, mentre pregava nella piccola chiesa di San Damiano, che era in rovina, sentì il crocifisso dirgli: «Francesco, va', ripara la mia casa». All'inizio lo intese alla lettera e si mise a ricostruire con le proprie mani quella chiesa e altre cappelle. Solo più tardi comprese che Dio lo chiamava a rinnovare l'intera Chiesa con la testimonianza del Vangelo. Ognuno di noi può riparare la casa di Dio: in famiglia, in parrocchia, nel quartiere, con la preghiera, il perdono e il servizio. Preghiamo oggi: San Francesco, aiutaci ad amare la Chiesa e a lavorare per lei. Siamo pietre vive, pronte a ricostruire ciò che è ferito nelle nostre comunità."
+    },
+    {
+     "tema": "Spogliato davanti al vescovo",
+     "texto": "Il padre di Francesco andò su tutte le furie vedendolo spendere denaro per i poveri e per le chiese e lo condusse davanti al vescovo di Assisi. Davanti a tutti Francesco restituì al padre il denaro e perfino i vestiti che indossava, dicendo che da quel momento avrebbe chiamato Padre soltanto Dio, che è nei cieli. Il vescovo lo coprì con il suo mantello. Fu un gesto radicale di fiducia in Dio. Non tutti sono chiamati a lasciare tutto come Francesco, ma tutti siamo chiamati a non essere schiavi dei beni. Gesù disse: «Non potete servire Dio e la ricchezza» (Mt 6,24). Preghiamo oggi: San Francesco, liberaci dall'attaccamento al denaro e alle cose. Insegnaci a confidare nella provvidenza del Padre e a condividere con chi ha bisogno."
+    },
+    {
+     "tema": "L'abbraccio al lebbroso",
+     "texto": "Nel suo Testamento, scritto alla fine della vita, Francesco racconta che prima gli sembrava cosa troppo amara vedere i lebbrosi, ma che il Signore lo condusse tra loro ed egli usò misericordia con loro; e ciò che prima gli sembrava amaro si cambiò in dolcezza di anima e di corpo. I lebbrosi erano esclusi dalla società. Francesco vinse la repulsione, li abbracciò e si prese cura di loro. Là incontrò Cristo. Tutti abbiamo i nostri lebbrosi: persone che evitiamo, che ci mettono a disagio, che preferiamo non vedere. Preghiamo oggi: San Francesco, aiutaci a vincere la repulsione e il pregiudizio. Donaci il coraggio di avvicinarci ai malati, ai senzatetto e agli esclusi e di riconoscere in loro il volto di Gesù."
+    },
+    {
+     "tema": "Fratelli nel Vangelo",
+     "texto": "Altri giovani cominciarono a seguire Francesco. Egli non voleva fondare una grande istituzione, ma vivere il Vangelo alla lettera, con semplicità. Verso il 1209 andò a Roma con i primi compagni e Papa Innocenzo III approvò a voce il loro modo di vita. Così nacquero i Frati Minori. Poco dopo anche santa Chiara lasciò tutto per seguire questa via, dando origine alle Sorelle Clarisse. Francesco chiamava tutti fratelli e voleva che vivessero con gioia, senza pretendere di comandarsi a vicenda. Preghiamo oggi: San Francesco, benedici i frati, le sorelle e tutti coloro che seguono la tua via. Aiutaci a vivere da fratelli nelle nostre famiglie e comunità, senza orgoglio e con gioia."
+    },
+    {
+     "tema": "Messaggero di pace",
+     "texto": "Francesco salutava le persone augurando loro la pace del Signore. In un'epoca di guerre e di crociate, nel 1219 andò in Egitto e, disarmato, incontrò il sultano al-Kamil, capo musulmano, per parlargli di Cristo. Fu accolto con rispetto e tornò in pace. Questo incontro mostra il suo coraggio e il suo desiderio di annunciare il Vangelo con il dialogo e con la testimonianza, non con la violenza. Gesù disse: «Beati gli operatori di pace» (Mt 5,9). Nei nostri giorni, così pieni di aggressività, anche sui social e nelle conversazioni di famiglia, c'è bisogno di persone di pace. Preghiamo oggi: San Francesco, fa' di noi messaggeri di pace. Aiutaci a dialogare con rispetto, a evitare le liti e a desiderare il bene anche a chi la pensa diversamente."
+    },
+    {
+     "tema": "Il presepe di Greccio",
+     "texto": "A Natale del 1223, nel villaggio di Greccio, Francesco volle vedere con gli occhi la povertà in cui Gesù era nato. Preparò una mangiatoia con il fieno, un bue e un asino e lì, in una grotta, fu celebrata la Messa della notte di Natale, con il popolo riunito. Francesco predicò con grande tenerezza sul Bambino di Betlemme. Da lì si diffuse l'usanza di allestire il presepe. Francesco amava l'umiltà di Dio, che si è fatto piccolo per noi, e l'umiltà di Gesù nell'Eucaristia. Preghiamo oggi: San Francesco, insegnaci a contemplare l'amore di Dio che si è fatto bambino. Il presepe nelle nostre case ci ricordi la semplicità e la Messa sia sempre per noi un incontro con Gesù umile."
+    },
+    {
+     "tema": "Le stimmate di Cristo",
+     "texto": "Nel 1224 Francesco si ritirò a pregare sul monte della Verna. Lì ricevette nel corpo le stimmate di Cristo, nelle mani, nei piedi e nel costato, come testimoniarono i suoi compagni. Fu il segno del suo amore a Gesù crocifisso, al quale volle assomigliare in tutto. Negli ultimi anni di vita Francesco soffrì molto, con malattie agli occhi e al corpo. Eppure conservò la gioia. San Paolo scrive: «Io porto le stigmate di Gesù nel mio corpo» (Gal 6,17). Preghiamo oggi: San Francesco, aiutaci ad amare Gesù crocifisso. I nostri dolori e le nostre malattie, uniti alla croce di Cristo, non ci tolgano la gioia né la fede. Consola i malati e chi soffre di dolori costanti."
+    },
+    {
+     "tema": "Cantico delle creature e sorella morte",
+     "texto": "Ormai malato e quasi cieco, Francesco compose il Cantico di frate Sole, una lode a Dio per tutte le creature: il sole, la luna, le stelle, il vento, l'acqua, il fuoco, la terra. Le chiamava tutte fratelli e sorelle. Alla fine aggiunse una lode per sorella morte corporale. Vedeva il creato come dono di Dio, da custodire con rispetto. Morì il 3 ottobre 1226, presso la cappella della Porziuncola, disteso sulla nuda terra, in povertà. Fu canonizzato due anni dopo. Preghiamo oggi: San Francesco, insegnaci a lodare Dio per la bellezza del creato e a prendercene cura. Aiutaci ad accogliere sorella morte con serenità, quando verrà l'ora. Presenta a Dio la richiesta di questa novena."
+    }
+   ],
+   "oracaoFinal": "Glorioso san Francesco d'Assisi, povero e umile seguace di Gesù, che hai amato Dio con tutto il cuore e hai visto in ogni creatura un fratello, intercedi per noi. Aiutaci a vivere con semplicità, a condividere con i poveri, a custodire il creato e a portare la pace dovunque passiamo. Liberaci dall'attaccamento alle cose e dall'orgoglio. Consola i malati e chi soffre. Presenta a Gesù la richiesta che portiamo nel cuore e ottienici la grazia di accettare la volontà del Padre. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}
