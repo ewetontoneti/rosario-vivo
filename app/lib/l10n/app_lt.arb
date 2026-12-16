@@ -1,0 +1,369 @@
+{
+  "@@locale": "lt",
+  "appTitle": "Rosario Vivo",
+  "tabToday": "Šiandien",
+  "tabRosary": "Rožinis",
+  "tabPrayers": "Maldos",
+  "tabMe": "Aš",
+  "tabOffering": "Auka",
+  "displayTitle": "Raidžių dydis",
+  "displaySample": "Sveika, Marija, malonės pilnoji! Viešpats su tavimi.",
+  "decreaseFont": "Sumažinti raides",
+  "increaseFont": "Padidinti raides",
+  "themeTitle": "Tema",
+  "themeLight": "Šviesi",
+  "themeDark": "Tamsi",
+  "themeSepia": "Sepija",
+  "accentTitle": "Akcento spalva",
+  "accentManto": "Numatytoji",
+  "accentRosa": "Rožinė",
+  "accentVerde": "Žalia",
+  "accentDourado": "Auksinė",
+  "rosaryOptionsTitle": "Rožinio nustatymai",
+  "optOferecimento": "Pradžios aukojimas",
+  "optAbertura": "Tikėjimo išpažinimas ir pradžios maldos",
+  "optOMeuJesus": "„O mano Jėzau“ (po „Garbė Dievui“)",
+  "optAgradecimento": "Padėka",
+  "optSalveRainha": "Sveika, Karaliene",
+  "optAppliesNext": "Galios nuo kito rožinio",
+  "rosaryToday": "Šiandienos rožinis",
+  "rosaryPray": "Melstis rožinį",
+  "rosaryContinue": "Tęsti rožinį",
+  "rosaryRestart": "Pradėti iš naujo",
+  "rosaryOtherTitle": "Pradėti kitą rožinį?",
+  "rosaryOtherBody": "Jūs esate pusiaukelėje. Pradėjus kitą rožinį, sustojimo vieta bus prarasta.",
+  "rosaryOtherConfirm": "Pradėti kitą",
+  "rosaryRestartTitle": "Pradėti iš pradžių?",
+  "rosaryRestartBody": "Rožinis grįš prie Kryžiaus ženklo.",
+  "cancel": "Atšaukti",
+  "rosaryOthers": "Kiti rožiniai",
+  "rosaryFull": "Visas rožinis",
+  "rosaryMercy": "Dievo Gailestingumo vainikėlis",
+  "tapForNext": "Palieskite, kad pereitumėte prie kitos maldos",
+  "back": "Atgal",
+  "backOnePrayer": "Grįžti viena malda atgal",
+  "close": "Uždaryti",
+  "rosaryDone": "Rožinis baigtas",
+  "rosaryDoneText": "Tegul Švenčiausioji Mergelė Marija užtaria jus.",
+  "backHome": "Grįžti į pradžią",
+  "prayAgain": "Melstis dar kartą",
+  "introLabel": "Pradžios maldos",
+  "mysteryOrdinal": "{n}-asis {set, select, gozosos{džiaugsmo} luminosos{šviesos} dolorosos{kančios} other{garbės}} slėpinys",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "{n}-oji Sveika, Marija",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "{n}-a dešimtis",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "{n}-asis karoliukas",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Bažnyčios režimas",
+  "audioPlay": "Melstis su balsu",
+  "audioPause": "Pristabdyti",
+  "voiceSection": "Balsas",
+  "audioEnabled": "Melstis su balsu",
+  "voiceMale": "Vyro balsas (Leo)",
+  "voiceFemale": "Moters balsas (Elena)",
+  "voicePreview": "Pasiklausyti",
+  "speedTitle": "Maldos greitis",
+  "speedHint": "Į kairę – lėčiau, į dešinę – greičiau.",
+  "sleepMusicTitle": "Muzika miegui",
+  "sleepMusicHint": "Tyliai skamba po balsu, tik miego režimu.",
+  "sleepTrack1": "Gymnopédie Nr. 1 — Satie",
+  "sleepTrack2": "Preliudas do mažore — Bachas",
+  "sleepTrack3": "Noktiurnas e minore (pomirtinis) — Šopenas",
+  "voicesGenerated": "Balsus sukūrė kompiuteris.",
+  "creditsVoices": "Rožinio balsai: Leo Antonio ir Elena Vinter, sukurti naudojant ElevenLabs.",
+  "modeMenu": "Rožinio režimai",
+  "modeNormal": "Įprastas režimas",
+  "modeCar": "Automobilio režimas",
+  "modeSleep": "Miego režimas",
+  "rankSolemnity": "Iškilmė",
+  "rankFeast": "Šventė",
+  "rankMemorial": "Privalomas atminimas",
+  "rankOptional": "Neprivalomas atminimas",
+  "seasonAdvent": "Adventas",
+  "seasonChristmas": "Kalėdų laikas",
+  "seasonOrdinary": "Eilinis laikas",
+  "seasonLent": "Gavėnia",
+  "seasonTriduum": "Velykų tridienis",
+  "seasonEaster": "Velykų laikas",
+  "seasonWeek": "{n}-oji savaitė",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "{c} ciklas",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "{n, select, 1{I} other{II}} metai",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "1-asis skaitinys",
+  "readingPsalm": "Psalmė",
+  "readingSecond": "2-asis skaitinys",
+  "readingGospel": "Evangelija",
+  "readingShort": "trumpoji forma: {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Neprivalomas atminimas: {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Liturginė spalva: {color, select, green{žalia} red{raudona} purple{violetinė} rose{rožinė} other{balta}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Skaityti dienos Evangeliją",
+  "linkFailed": "Nepavyko atidaryti svetainės.",
+  "nextDays": "Artimiausios dienos",
+  "liturgyToday": "Šiandienos liturgija",
+  "creditsCalendar": "Kalendorius apskaičiuotas naudojant romcal (MIT licencija).",
+  "creditsReadings": "Skaitinių nuorodos patikrintos naudojant malbq/lectionary ir LiturgicalCalendarAPI.",
+  "searchPrayers": "Ieškoti maldos",
+  "noPrayerFound": "Maldų nerasta.",
+  "favorites": "Mėgstamiausios",
+  "prayerNotFound": "Malda nerasta.",
+  "addFavorite": "Pažymėti „{title}“ kaip mėgstamiausią",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Pašalinti „{title}“ iš mėgstamiausių",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Novenos",
+  "novenaStart": "Pradėti noveną",
+  "novenaDayOf": "{n}-oji diena iš 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Pasimeldžiau {n}-ąją dieną",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Šiandien pasimelsta",
+  "novenaDone": "Novena baigta. Garbė Dievui!",
+  "novenaStartsOn": "Prasideda {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "Vyksta · {n}-oji diena iš 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "Vyksta · šiandien {n}-oji diena iš 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · {n}-oji diena iš 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Melstis",
+  "novenaSwitchTitle": "Pakeisti noveną?",
+  "novenaSwitchBody": "Jūs meldžiatės: {title}. Pakeitus, ji sustos toje dienoje, kurioje esate.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Pakeisti",
+  "novenaOpening": "Pradžiai",
+  "novenaClosingPrayer": "Baigiamoji malda",
+  "novenaStop": "Nutraukti šią noveną",
+  "novenaStopTitle": "Nutraukti noveną?",
+  "novenaStopBody": "Jau sumeldytų dienų pažanga bus ištrinta.",
+  "novenaStopConfirm": "Nutraukti",
+  "novenaNotFound": "Novena nerasta.",
+  "saintOfDay": "Dienos šventasis",
+  "readMore": "Skaityti daugiau",
+  "readLess": "Skaityti mažiau",
+  "reminders": "Priminimai",
+  "reminderRosary": "Kasdien priminti apie rožinį",
+  "reminderTime": "Laikas: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Viešpaties angelas vidurdienį",
+  "reminderAngelusHint": "Velykų laiku – Dangaus Karaliene.",
+  "reminderNovena": "Priminti apie vykstančią noveną",
+  "reminderNovenaHint": "Kasdien, kol novena baigsis.",
+  "reminderNovenaStart": "Pranešti, kai prasidės novena",
+  "reminderNovenaStartHint": "9 val. pirmąją kiekvienos novenos dieną.",
+  "remindersOffInPhone": "Rosario Vivo pranešimai telefone išjungti, todėl priminimai nepasieks.",
+  "remindersAllow": "Leisti pranešimus",
+  "remindersDenied": "Norėdami gauti priminimus, telefono nustatymuose leiskite Rosario Vivo pranešimus.",
+  "reminderRosaryTitle": "Rožinio valanda",
+  "reminderRosaryBody": "Pasimelskime šiandienos rožinį?",
+  "reminderAngelusTitle": "Viešpaties angelas",
+  "reminderReginaTitle": "Dangaus Karaliene",
+  "reminderAngelusBody": "Vidurdienis: akimirka su Švenčiausiąja Mergele Marija.",
+  "reminderNovenaBody": "Metas pasimelsti jūsų novenos dieną.",
+  "reminderNovenaStartTitle": "Šiandien prasideda novena",
+  "notNow": "Ne dabar",
+  "tipTitle": "Paaukoti",
+  "tipIntro": "Rosario Vivo yra nemokama, be reklamų ir be registracijos, visiems. Jei ji padeda jums melstis, galite padėti auka, kiek kartų norite.",
+  "storeUnavailable": "Šiuo metu nepavyko susisiekti su parduotuve. Patikrinkite internetą ir bandykite dar kartą.",
+  "offeringPending": "Mokėjimas tikrinamas. Ačiū!",
+  "offeringInviteTitle": "Ar Rosario Vivo jums šiandien padėjo?",
+  "offeringInviteBody": "Ji nemokama ir be reklamų. Auka padeda tokią išlaikyti.",
+  "offeringInviteOpen": "Paaukoti",
+  "offeringLink": "💛 Paaukoti",
+  "offeringInviteChristmas": "Linksmų ir šventų Kalėdų! Ar Rosario Vivo jus lydėjo šiais metais?",
+  "offeringInviteEaster": "Šventų Velykų! Ar Rosario Vivo jums padėjo šią Didžiąją savaitę?",
+  "offeringInviteAparecida": "Aušros Vartų Gailestingumo Motina, melski už mus! Ar norite paremti Rosario Vivo?",
+  "offeringInviteNewYear": "Laimingų Naujųjų metų su Marija! Ar norite paremti Rosario Vivo?",
+  "offeringInviteNovena": "Novena baigta! Ar Rosario Vivo jums padėjo per šias devynias dienas?",
+  "offeringInviteRosaryDay": "Šiandien Rožinio Švč. Mergelės Marijos šventė! Ar norite paremti Rosario Vivo?",
+  "offeringInviteRosaryMonth": "Spalis – Rožinio mėnuo! Ar Rosario Vivo padeda jums melstis?",
+  "offeringInviteFatima": "Fatimos Dievo Motina prašė kasdien kalbėti rožinį. Ar norite paremti Rosario Vivo?",
+  "offeringInviteMothersDay": "Laimingos Motinos dienos su Dievo Motina! Ar norite paremti Rosario Vivo?",
+  "offeringInviteMaryMonth": "Gegužė – Marijos mėnuo! Ar Rosario Vivo padeda jums melstis?",
+  "offeringInviteImmaculate": "Nekaltai pradėtoji, melski už mus! Ar norite paremti Rosario Vivo?",
+  "offeringInvitePentecost": "Ateik, Šventoji Dvasia! Ar norite paremti Rosario Vivo?",
+  "offeringInviteAnniversary": "Jau metai, kai meldžiamės kartu! Ar norite paremti Rosario Vivo?",
+  "offeringInviteFullRosary": "Visas rožinis! Kokia palaima. Ar Rosario Vivo jums šiandien padėjo?",
+  "milestoneDays7": "Kokia palaima: 7 dienos meldžiantis rožinį! 🙏",
+  "milestoneDays30": "Kokia palaima: 30 dienų meldžiantis rožinį! 🙏",
+  "milestoneRosaries100": "Kokia palaima: 100 sumeldytų rožinių! 🙏",
+  "shareApp": "Pasidalinti Rosario Vivo",
+  "shareText": "Meldžiuosi rožinį su Rosario Vivo: rožinis su balsu, dienos liturgija ir novenos, nemokamai ir be reklamų. Atsisiųskite: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Įvertinti programėlę",
+  "tipThanks": "Tegul Dievas jums atlygina už auką!",
+  "reportError": "Pranešti apie klaidą",
+  "monthCalendarOpen": "Rodyti visą mėnesį",
+  "monthPrevious": "Ankstesnis mėnuo",
+  "monthNext": "Kitas mėnuo",
+  "lifePlanTitle": "Gyvenimo planas",
+  "lifePlanRosaryDays": "{n, plural, one{Šį mėnesį: {n} diena su rožiniu} few{Šį mėnesį: {n} dienos su rožiniu} other{Šį mėnesį: {n} dienų su rožiniu}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, one{{n} novenos diena} few{{n} novenos dienos} other{{n} novenos dienų}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Kai pasimelsite, dienos atsiras čia.",
+  "lifePlanMarkRosary": "rožinis",
+  "lifePlanMarkNovena": "novena",
+  "tryAgain": "Bandyti dar kartą",
+  "contentError": "Nepavyko atidaryti šio turinio. Bandykite dar kartą; jei nepavyks, uždarykite ir vėl atidarykite programėlę.",
+  "termsOfUse": "Naudojimo sąlygos",
+  "privacyPolicy": "Privatumo politika",
+  "reportErrorFallback": "Rašykite adresu contato@tonetisistemas.com.br",
+  "publicDomain": "Viešoji nuosavybė",
+  "sacredArtZoom": "Padidinti paveikslą",
+  "audioChannelName": "Rožinis garsu",
+  "remindersChannelName": "Maldos priminimai",
+  "sleepMusicLicense": "Muzika miegui",
+  "reportSubject": "Rosario Vivo – klaida"
+}
