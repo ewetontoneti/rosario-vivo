@@ -1,0 +1,112 @@
+{
+ "codigo": "VA",
+ "epifania": "6gen",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Santi Cirillo, monaco, e Metodio, vescovo, patroni d'Europa",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Santa Caterina da Siena, vergine e dottore della Chiesa, patrona d'Italia e d'Europa",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.catherine_of_siena_virgin"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "San Benedetto, abate, patrono d'Europa",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.benedict_of_nursia_abbot"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Santa Brigida, religiosa, patrona d'Europa",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.bridget_of_sweden_religious"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Santa Teresa Benedetta della Croce, vergine e martire, patrona d'Europa",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red",
+   "clave": "IT.teresa_benedicta_of_the_cross_stein_virgin"
+  },
+  {
+   "id": "francis_of_assisi",
+   "nombre": "San Francesco d'Assisi, patrono d'Italia",
+   "mes": 10,
+   "dia": 4,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.francis_of_assisi"
+  },
+  {
+   "id": "vincent_pallotti_priest",
+   "nombre": "San Vincenzo Pallotti, sacerdote",
+   "mes": 1,
+   "dia": 22,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_baptist_de_rossi_priest",
+   "nombre": "San Giovanni Battista De Rossi, sacerdote",
+   "mes": 5,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_salus_populi_romani",
+   "nombre": "Beata Vergine Maria «Salus Populi Romani»",
+   "mes": 6,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "anna_maria_taigi",
+   "nombre": "Beata Anna Maria Taigi, madre di famiglia",
+   "mes": 6,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "first_martyrs_of_the_holy_roman_church",
+   "nombre": "Santi Protomartiri della Chiesa di Roma",
+   "mes": 6,
+   "dia": 30,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "holy_bishops_of_the_roman_church",
+   "nombre": "Santi Vescovi di Santa Romana Chiesa",
+   "mes": 7,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
+}

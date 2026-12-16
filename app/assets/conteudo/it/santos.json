@@ -1462,5 +1462,77 @@
  "1231": {
   "nome": "San Silvestro I, papa",
   "texto": "Silvestro fu vescovo di Roma dal 314 al 335, subito dopo che l'imperatore Costantino concesse libertà di culto ai cristiani. Dopo secoli di persecuzioni, la Chiesa poté costruire le sue prime grandi basiliche, come quella del Laterano e la prima basilica di San Pietro. Durante il suo pontificato si tenne il Concilio di Nicea, nel 325, che proclamò la fede in Gesù vero Dio, e al quale il papa inviò dei rappresentanti. Morì nel 335 ed è stato uno dei primi santi venerati senza essere martire. Nell'ultimo giorno dell'anno ringraziamo Dio per tutto ciò che abbiamo vissuto."
+ },
+ "SM.marinus_of_rimini_deacon": {
+  "nome": "San Marino, diacono",
+  "texto": "Secondo la tradizione Marino, scalpellino originario della Dalmazia, lavorò a Rimini e si ritirò sul monte Titano per sfuggire alla persecuzione di Diocleziano. Lì fondò una piccola comunità cristiana, il 3 settembre dell'anno 301 secondo la tradizione. Da lui prende il nome la Repubblica di San Marino, di cui è patrono."
+ },
+ "SM.leo_of_montefeltro_priest": {
+  "nome": "San Leone, sacerdote",
+  "texto": "Leone, compagno di Marino secondo la tradizione, nacque in Dalmazia e predicò il Vangelo nel Montefeltro, dove visse da eremita. La città di San Leo porta il suo nome ed è legata al suo culto."
+ },
+ "SM.quirinus_of_siscia_bishop_and_martyr": {
+  "nome": "San Quirino, vescovo e martire",
+  "texto": "Quirino fu vescovo di Siscia, nella Pannonia (oggi in Croazia), e subì il martirio intorno al 309, durante la persecuzione di Diocleziano. Il suo nome è ricordato nel martirologio romano il 4 giugno."
+ },
+ "SM.our_lady_of_graces": {
+  "nome": "Beata Vergine Maria Madre delle Grazie",
+  "texto": "Nella diocesi di San Marino-Montefeltro si celebra una festa propria in onore di Maria con il titolo di Madre delle Grazie. Il titolo ricorda che da lei viene la grazia di Cristo."
+ },
+ "SM.dedication_of_the_cathedral": {
+  "nome": "Anniversario della dedicazione della chiesa cattedrale",
+  "texto": "La chiesa cattedrale è la chiesa del vescovo e il segno dell'unità della diocesi. Ogni anno si ricorda il giorno in cui fu dedicata a Dio, con una festa propria."
+ },
+ "SM.bridget_of_sweden_religious": {
+  "nome": "Santa Brigida, religiosa",
+  "texto": "Brigida nacque in Svezia intorno al 1303, fu sposa e madre di otto figli, e dopo la morte del marito fondò l'Ordine del Santissimo Salvatore. Si stabilì a Roma, dove morì nel 1373. Nel 1999 san Giovanni Paolo II la dichiarò patrona d'Europa. A San Marino la festa è il 20 luglio."
+ },
+ "SM.apollinaris_of_ravenna_bishop": {
+  "nome": "Sant'Apollinare, vescovo e martire",
+  "texto": "Apollinare è il primo vescovo di Ravenna, venerato come martire. Secondo la tradizione fu discepolo di san Pietro. Nella diocesi di San Marino-Montefeltro si celebra come festa il 23 luglio."
+ },
+ "SM.dominic_spadafora_religious": {
+  "nome": "Beato Domenico Spadafora, religioso",
+  "texto": "Domenico Spadafora nacque a Randazzo, in Sicilia, intorno al 1450 ed entrò nell'Ordine dei Predicatori. Morì a Montecerignone, nel Montefeltro, il 21 dicembre 1521. Fu beatificato nel 1921."
+ },
+ "SM.our_lady_of_mercy_montefeltro": {
+  "nome": "Beata Vergine Maria della Misericordia",
+  "texto": "La diocesi di San Marino-Montefeltro ricorda Maria con il titolo di Madre della Misericordia: colei che ha accolto il Figlio di Dio e ci accompagna verso di lui."
+ },
+ "VA.vincent_pallotti_priest": {
+  "nome": "San Vincenzo Pallotti, sacerdote",
+  "texto": "Vincenzo Pallotti nacque a Roma nel 1795 e fu ordinato sacerdote nel 1818. Nel 1835 fondò la Società dell'Apostolato Cattolico, i Pallottini, per coinvolgere sacerdoti e laici nell'apostolato. Morì a Roma il 22 gennaio 1850 ed è stato canonizzato nel 1963."
+ },
+ "VA.john_baptist_de_rossi_priest": {
+  "nome": "San Giovanni Battista De Rossi, sacerdote",
+  "texto": "Giovanni Battista De Rossi nacque a Voltaggio, in Liguria, nel 1698 e passò la vita a Roma come sacerdote, confessore e amico dei poveri e dei malati. Morì il 23 maggio 1764 ed è stato canonizzato nel 1881."
+ },
+ "VA.our_lady_salus_populi_romani": {
+  "nome": "Beata Vergine Maria «Salus Populi Romani»",
+  "texto": "Con il titolo di «Salvezza del popolo romano» a Roma si venera un'antica icona di Maria con il Bambino, custodita nella basilica di Santa Maria Maggiore. Il popolo romano le si affida nelle prove."
+ },
+ "VA.anna_maria_taigi": {
+  "nome": "Beata Anna Maria Taigi, madre di famiglia",
+  "texto": "Anna Maria Giannetti nacque a Siena nel 1769 e visse a Roma, dove sposò Domenico Taigi. Fu madre di famiglia e, tra le fatiche della casa, visse una profonda vita di preghiera. Morì il 9 giugno 1837 e fu beatificata nel 1920."
+ },
+ "VA.holy_bishops_of_the_roman_church": {
+  "nome": "Santi Vescovi di Santa Romana Chiesa",
+  "texto": "La Chiesa di Roma ricorda insieme i santi vescovi che l'hanno guidata nel corso dei secoli, successori di Pietro nel servizio all'unità di tutta la Chiesa."
+ },
+ "CH.nicholas_of_flue_hermit": {
+  "nome": "San Nicolao della Flüe, eremita",
+  "texto": "Nicolao della Flüe nacque nel 1417 a Flüeli, nella Svizzera centrale, e fu contadino, magistrato e padre di dieci figli. Nel 1467, con il consenso della moglie, si ritirò a vivere da eremita nella gola del Ranft. Nel 1481 il suo consiglio aiutò a evitare la guerra civile tra i cantoni alla Dieta di Stans. Morì il 21 marzo 1487 ed è stato canonizzato nel 1947. È patrono della Svizzera."
+ },
+ "CH.abundius_of_como_bishop": {
+  "nome": "Sant'Abbondio di Como, vescovo",
+  "texto": "Abbondio fu vescovo di Como nel V secolo e ne è il patrono. Il suo nome è legato alla diffusione del cristianesimo nella regione dei laghi lombardi e ticinesi."
+ },
+ "CH.our_lady_of_sasso": {
+  "nome": "Beata Vergine Maria del Sasso",
+  "texto": "Il santuario della Madonna del Sasso sorge su una rupe sopra Locarno, a Orselina. Secondo la tradizione ebbe origine nel 1480 dalla devozione del frate Bartolomeo da Ivrea. È il santuario mariano più noto del Ticino."
+ },
+ "CH.dedication_of_the_cathedral_lugano": {
+  "nome": "Anniversario della dedicazione della chiesa cattedrale",
+  "texto": "La cattedrale di Lugano, dedicata a san Lorenzo, è la chiesa del vescovo e segno dell'unità della diocesi. Ogni anno si ricorda il giorno della sua dedicazione."
  }
 }
