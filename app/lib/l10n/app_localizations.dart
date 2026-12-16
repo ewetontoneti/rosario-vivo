@@ -392,7 +392,7 @@ abstract class AppLocalizations {
   ///
   /// In pt, this message translates to:
   /// **'{n}º Mistério {set, select, gozosos{Gozoso} luminosos{Luminoso} dolorosos{Doloroso} other{Glorioso}}'**
-  String mysteryOrdinal(int n, String set);
+  String mysteryOrdinal(String n, String set);
 
   /// No description provided for @aveOrdinal.
   ///

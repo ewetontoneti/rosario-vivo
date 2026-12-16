@@ -52,7 +52,7 @@
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
-        "type": "int"
+        "type": "String"
       },
       "set": {
         "type": "String"

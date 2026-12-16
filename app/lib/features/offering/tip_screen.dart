@@ -53,7 +53,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
-    final es = ref.watch(appLanguageProvider) == AppLanguage.es;
+    final lang = ref.watch(appLanguageProvider);
     final offers = ref.watch(tipOffersProvider);
     final list = offers.value ?? const <TipOffer>[];
     return Scaffold(
@@ -102,8 +102,22 @@ class _TipScreenState extends ConsumerState<TipScreen> {
             alignment: WrapAlignment.center,
             children: [
               for (final (label, page) in [
-                (l.termsOfUse, es ? 'terminos.html' : 'termos.html'),
-                (l.privacyPolicy, es ? 'privacidad.html' : 'privacidade.html'),
+                (
+                  l.termsOfUse,
+                  switch (lang) {
+                    AppLanguage.es => 'terminos.html',
+                    AppLanguage.en => 'terms.html',
+                    AppLanguage.pt => 'termos.html',
+                  },
+                ),
+                (
+                  l.privacyPolicy,
+                  switch (lang) {
+                    AppLanguage.es => 'privacidad.html',
+                    AppLanguage.en => 'privacy.html',
+                    AppLanguage.pt => 'privacidade.html',
+                  },
+                ),
               ])
                 TextButton(
                   style: TextButton.styleFrom(minimumSize: const Size(96, 56)),

@@ -155,7 +155,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get introLabel => 'Oraciones iniciales';
 
   @override
-  String mysteryOrdinal(int n, String set) {
+  String mysteryOrdinal(String n, String set) {
     String _temp0 = intl.Intl.selectLogic(set, {
       'gozosos': 'Gozoso',
       'luminosos': 'Luminoso',

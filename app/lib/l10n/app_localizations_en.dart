@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Rosário Vivo';
+  String get appTitle => 'Rosario Vivo';
 
   @override
   String get tabToday => 'Today';
@@ -156,14 +156,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get introLabel => 'Opening prayers';
 
   @override
-  String mysteryOrdinal(int n, String set) {
-    String _temp0 = intl.Intl.selectLogic(set, {
+  String mysteryOrdinal(String n, String set) {
+    String _temp0 = intl.Intl.selectLogic(n, {
+      '1': 'First',
+      '2': 'Second',
+      '3': 'Third',
+      '4': 'Fourth',
+      'other': 'Fifth',
+    });
+    String _temp1 = intl.Intl.selectLogic(set, {
       'gozosos': 'Joyful',
       'luminosos': 'Luminous',
       'dolorosos': 'Sorrowful',
       'other': 'Glorious',
     });
-    return '$_temp0 Mystery $n';
+    return '$_temp0 $_temp1 Mystery';
   }
 
   @override
@@ -330,7 +337,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get readOnCnbb => 'Read on the bishops\' website';
+  String get readOnCnbb => 'Read the day\'s readings online';
 
   @override
   String get linkFailed => 'The website could not be opened.';
@@ -490,14 +497,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get remindersOffInPhone =>
-      'Rosário Vivo notifications are turned off on your phone, so reminders will not arrive.';
+      'Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.';
 
   @override
   String get remindersAllow => 'Allow notifications';
 
   @override
   String get remindersDenied =>
-      'To receive reminders, allow Rosário Vivo notifications in your phone settings.';
+      'To receive reminders, allow Rosario Vivo notifications in your phone settings.';
 
   @override
   String get reminderRosaryTitle => 'Time for the rosary';
@@ -528,7 +535,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tipIntro =>
-      'Rosário Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.';
+      'Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.';
 
   @override
   String get storeUnavailable =>
@@ -538,7 +545,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get offeringPending => 'Payment under review. Thank you!';
 
   @override
-  String get offeringInviteTitle => 'Did Rosário Vivo help you today?';
+  String get offeringInviteTitle => 'Did Rosario Vivo help you today?';
 
   @override
   String get offeringInviteBody =>
@@ -552,59 +559,59 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get offeringInviteChristmas =>
-      'Merry and blessed Christmas! Has Rosário Vivo been with you this year?';
+      'Merry and blessed Christmas! Has Rosario Vivo been with you this year?';
 
   @override
   String get offeringInviteEaster =>
-      'Happy Easter! Did Rosário Vivo help you this Holy Week?';
+      'Happy Easter! Did Rosario Vivo help you this Holy Week?';
 
   @override
   String get offeringInviteAparecida =>
-      'Our Lady of Aparecida, pray for us! Would you like to help Rosário Vivo?';
+      'Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteNewYear =>
-      'Happy New Year with Mary! Would you like to help Rosário Vivo?';
+      'Happy New Year with Mary! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteNovena =>
-      'Novena complete! Did Rosário Vivo help you through these nine days?';
+      'Novena complete! Did Rosario Vivo help you through these nine days?';
 
   @override
   String get offeringInviteRosaryDay =>
-      'Today is the feast of Our Lady of the Rosary! Would you like to help Rosário Vivo?';
+      'Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteRosaryMonth =>
-      'October, the month of the Rosary! Does Rosário Vivo help you pray?';
+      'October, the month of the Rosary! Does Rosario Vivo help you pray?';
 
   @override
   String get offeringInviteFatima =>
-      'Our Lady of Fatima asked for the rosary every day. Would you like to help Rosário Vivo?';
+      'Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteMothersDay =>
-      'Happy Mother\'s Day, with the Mother of God! Would you like to help Rosário Vivo?';
+      'Happy Mother\'s Day, with the Mother of God! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteMaryMonth =>
-      'May, the month of Mary! Does Rosário Vivo help you pray?';
+      'May, the month of Mary! Does Rosario Vivo help you pray?';
 
   @override
   String get offeringInviteImmaculate =>
-      'Immaculate Conception, pray for us! Would you like to help Rosário Vivo?';
+      'Immaculate Conception, pray for us! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInvitePentecost =>
-      'Come, Holy Spirit! Would you like to help Rosário Vivo?';
+      'Come, Holy Spirit! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteAnniversary =>
-      'We have been praying together for a year! Would you like to help Rosário Vivo?';
+      'We have been praying together for a year! Would you like to help Rosario Vivo?';
 
   @override
   String get offeringInviteFullRosary =>
-      'Full rosary! What a blessing. Did Rosário Vivo help you today?';
+      'Full rosary! What a blessing. Did Rosario Vivo help you today?';
 
   @override
   String get milestoneDays7 =>
@@ -618,11 +625,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get milestoneRosaries100 => 'What a blessing: 100 rosaries prayed! 🙏';
 
   @override
-  String get shareApp => 'Share Rosário Vivo';
+  String get shareApp => 'Share Rosario Vivo';
 
   @override
   String shareText(String url) {
-    return 'I\'m praying the rosary with Rosário Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: $url';
+    return 'I\'m praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: $url';
   }
 
   @override
@@ -709,7 +716,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sleepMusicLicense => 'Music for sleep';
 
   @override
-  String get reportSubject => 'Rosário Vivo – problem';
+  String get reportSubject => 'Rosario Vivo – problem';
 
   @override
   String get languageTitle => 'Language';
