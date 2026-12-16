@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Essential prayers"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Our Lady"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Throughout the day"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "The Holy Spirit and the Eucharist"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Saints and angels"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litanies and praises"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Repentance and trust"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "For others"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Sign of the Cross",
+   "categoria": "essenciais",
+   "texto": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Our Father",
+   "categoria": "essenciais",
+   "texto": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Hail Mary",
+   "categoria": "essenciais",
+   "texto": "Hail, Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Glory Be",
+   "categoria": "essenciais",
+   "texto": "Glory be to the Father, and to the Son, and to the Holy Spirit, as it was in the beginning, is now, and ever shall be, world without end. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Apostles' Creed",
+   "categoria": "essenciais",
+   "texto": "I believe in God, the Father almighty, Creator of heaven and earth; and in Jesus Christ, his only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died, and was buried. He descended into hell; the third day he rose again from the dead; he ascended into heaven, and sits at the right hand of God the Father almighty; from thence he shall come to judge the living and the dead. I believe in the Holy Spirit, the holy Catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O My Jesus (Fatima Prayer)",
+   "categoria": "essenciais",
+   "texto": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those most in need of thy mercy."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Act of Faith",
+   "categoria": "essenciais",
+   "texto": "O my God, I firmly believe that you are one God in three divine Persons, Father, Son, and Holy Spirit. I believe that your divine Son became man and died for our sins and that he will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches because you have revealed them, who are eternal truth and wisdom, who can neither deceive nor be deceived. In this faith I intend to live and die. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Act of Hope",
+   "categoria": "essenciais",
+   "texto": "O Lord God, I hope by your grace for the pardon of all my sins and after life here to gain eternal happiness, because you have promised it, who are infinitely powerful, faithful, kind, and merciful. In this hope I intend to live and die. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Act of Love",
+   "categoria": "essenciais",
+   "texto": "O Lord God, I love you above all things and I love my neighbor for your sake, because you are the highest, infinite and perfect good, worthy of all my love. In this love I intend to live and die. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Hail, Holy Queen",
+   "categoria": "nossa_senhora",
+   "texto": "Hail, Holy Queen, Mother of Mercy, our life, our sweetness and our hope! To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us, and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "We Fly to Thy Protection",
+   "categoria": "nossa_senhora",
+   "texto": "We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "The Memorare",
+   "categoria": "nossa_senhora",
+   "texto": "Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thy intercession, was left unaided. Inspired by this confidence, I fly unto thee, O Virgin of virgins, my Mother. To thee do I come, before thee I stand, sinful and sorrowful. O Mother of the Word Incarnate, despise not my petitions, but in thy mercy hear and answer me. Amen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Consecration to Our Lady",
+   "categoria": "nossa_senhora",
+   "texto": "O my Lady, O my Mother, I offer myself entirely to thee; and, in proof of my devotion to thee, I consecrate to thee this day my eyes, my ears, my mouth, my heart, and my whole being without reserve. Wherefore, good Mother, as I am thine own, keep me, defend me, as thy property and possession. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Canticle of Mary, Lk 1:46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "My soul proclaims the greatness of the Lord,\nmy spirit rejoices in God my Savior,\nfor he has looked with favor on his lowly servant.\nFrom this day all generations will call me blessed:\nthe Almighty has done great things for me,\nand holy is his Name.\nHe has mercy on those who fear him\nin every generation.\nHe has shown the strength of his arm,\nhe has scattered the proud in their conceit.\nHe has cast down the mighty from their thrones,\nand has lifted up the lowly.\nHe has filled the hungry with good things,\nand the rich he has sent away empty.\nHe has come to the help of his servant Israel,\nfor he has remembered his promise of mercy,\nthe promise he made to our fathers,\nto Abraham and his children forever.\nGlory to the Father and to the Son and to the Holy Spirit,\nas it was in the beginning, is now, and will be forever. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "O Mary, Conceived Without Sin",
+   "categoria": "nossa_senhora",
+   "texto": "O Mary, conceived without sin, pray for us who have recourse to thee."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Offering of the Rosary",
+   "categoria": "nossa_senhora",
+   "texto": "Divine Jesus, we offer thee this rosary which we are about to pray, meditating on the mysteries of our redemption. Grant us, through the intercession of the Virgin Mary, Mother of God and our Mother, the virtues we need to pray it well, and the grace to gain the indulgences of this holy devotion."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Thanksgiving after the Rosary",
+   "categoria": "nossa_senhora",
+   "texto": "We give thee infinite thanks, sovereign Queen, for the blessings we receive every day from thy generous hands. Deign, now and for ever, to take us under thy powerful protection, and, to oblige thee the more, we greet thee with a Hail, Holy Queen."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "To Our Lady of Aparecida",
+   "categoria": "nossa_senhora",
+   "texto": "Our Lady of the Conception Aparecida, Mother of God and our Mother, patroness of Brazil, look with love upon thy children. Present to Jesus our needs, our joys and our sorrows. Protect our families, console those who suffer, and teach us to do whatever thy Son tells us. Amen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Morning Offering",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Divine Heart of Jesus, I offer thee, through the Immaculate Heart of Mary, the prayers, works and sufferings of this day, in reparation for the offenses committed against thee, and for all the intentions for which thou dost continually offer thyself upon the altar. I offer them to thee in a particular way for the intentions of the Holy Father. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "On Waking",
+   "categoria": "ao_longo_do_dia",
+   "texto": "My God, I thank you for this new day and for the night's rest. May everything I do today be for your glory. Keep me from sin, give me patience with everyone, and teach me to recognize your presence in every moment. Our Lady, my Mother, walk with me. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Before the Day's Tasks",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lord, bless the work and the tasks I am about to begin. Give me energy, attention and good cheer, so that I may do everything with love and honesty, and so that my effort may serve the good of my family and my brothers and sisters. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Leaving Home",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lord, guard my going out and my coming in. Walk with me on the way, free me from every danger, and let me bring your peace to everyone I meet. Holy Guardian Angel, protect me. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Grace Before Meals",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty, through Christ our Lord. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Grace After Meals",
+   "categoria": "ao_longo_do_dia",
+   "texto": "We give thee thanks, almighty God, for all thy benefits, who livest and reignest for ever and ever. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "The Angelus",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. The Angel of the Lord declared unto Mary.\nR. And she conceived of the Holy Spirit.\nHail Mary…\nV. Behold the handmaid of the Lord.\nR. Be it done unto me according to thy word.\nHail Mary…\nV. And the Word was made flesh.\nR. And dwelt among us.\nHail Mary…\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\nLet us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts; that we, to whom the Incarnation of Christ, thy Son, was made known by the message of an angel, may by his Passion and Cross be brought to the glory of his Resurrection. Through the same Christ our Lord. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Regina Caeli (Queen of Heaven)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Queen of heaven, rejoice, alleluia.\nR. The Son whom you merited to bear, alleluia,\nV. has risen as he said, alleluia.\nR. Pray for us to God, alleluia.\nV. Rejoice and be glad, O Virgin Mary, alleluia!\nR. For the Lord has truly risen, alleluia.\nLet us pray. O God, who through the resurrection of your Son, our Lord Jesus Christ, did vouchsafe to give joy to the world; grant, we beseech you, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Evening Prayer",
+   "categoria": "ao_longo_do_dia",
+   "texto": "My God, as this day comes to an end, I thank you for all the blessings I have received from your goodness.\nI ask forgiveness for the wrong I have done and the good I have left undone. I am sorry with all my heart, and with your grace I resolve to do better tomorrow.\nKeep me through this night, me and all those I love. Give rest to the weary, comfort to the sick, and eternal rest to the departed.\nInto your hands, Lord, I commend my spirit. May Our Lady and my holy Guardian Angel watch over me. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Come, Holy Spirit",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Come, Holy Spirit, fill the hearts of thy faithful and kindle in them the fire of thy love.\nV. Send forth thy Spirit and they shall be created.\nR. And thou shalt renew the face of the earth.\nLet us pray. O God, who didst instruct the hearts of the faithful by the light of the Holy Spirit, grant that by the same Spirit we may be truly wise and ever rejoice in his consolation. Through Christ our Lord. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Asking for the Gifts of the Holy Spirit",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Holy Spirit, who proceed from the Father and the Son, come and dwell in me. Give me wisdom to choose the good, understanding to grasp the Word of God, counsel in my doubts, fortitude in trials, knowledge to see things as God sees them, piety to pray with love, and fear of the Lord, that I may never turn away from him. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Anima Christi (Soul of Christ)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Soul of Christ, be my sanctification.\nBody of Christ, be my salvation.\nBlood of Christ, fill all my veins.\nWater of Christ's side, wash out my stains.\nPassion of Christ, my comfort be.\nO good Jesus, listen to me.\nIn thy wounds I fain would hide,\nNe'er to be parted from thy side.\nGuard me, should the foe assail me.\nCall me when my life shall fail me.\nBid me come to thee above,\nWith thy saints to sing thy love,\nWorld without end. Amen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Spiritual Communion",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "My Jesus, I believe that you are present in the Most Blessed Sacrament. I love you above all things, and I desire to receive you into my soul. Since I cannot now receive you sacramentally, come at least spiritually into my heart. I embrace you as if you were already there, and I unite myself wholly to you. Never permit me to be separated from you."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Prayer of the Angel (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "My God, I believe, I adore, I trust and I love thee! I beg pardon for those who do not believe, do not adore, do not trust and do not love thee."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Praise and Thanks to the Blessed Sacrament",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Let thanks and praise be given at every moment to the Most Holy and Most Divine Sacrament."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Before Mass",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lord Jesus, I am about to take part in the holy Mass, the memorial of your passion, death and resurrection. Open my heart to hear your Word, to unite myself to your sacrifice, and to receive you with faith and love. Take distractions away from me, and let me leave your house more like you. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "After Communion",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lord Jesus, I adore you present within me, and I thank you for coming into my heart. Stay with me, strengthen my faith, and help me to live today as your disciple. I entrust to you my life, my family and all my intentions. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Before the Blessed Sacrament",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lord Jesus, truly present in the Eucharist, I adore you and I love you. Here I am before you, with all that I am and all that I carry in my heart. Look upon me, console me, and teach me to remain with you. Blessed be you for ever. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Angel of God",
+   "categoria": "santos_anjos",
+   "texto": "Angel of God, my guardian dear, to whom God's love commits me here, ever this day be at my side, to light and guard, to rule and guide. Amen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Prayer to Saint Michael the Archangel",
+   "categoria": "santos_anjos",
+   "texto": "Saint Michael the Archangel, defend us in battle; be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray; and do thou, O Prince of the heavenly host, by the power of God, cast into hell Satan and all the evil spirits who prowl through the world seeking the ruin of souls. Amen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Prayer to Saint Joseph",
+   "categoria": "santos_anjos",
+   "texto": "To thee, O blessed Joseph, we have recourse in our tribulation, and having implored the help of thy most holy Spouse, we confidently invoke thy patronage also. Through that charity which bound thee to the Immaculate Virgin Mother of God, and through the paternal love with which thou didst cherish the Child Jesus, we humbly beg thee to look graciously upon the inheritance which Jesus Christ purchased by his blood, and to help us in our needs with thy power and strength.\nDefend, O most watchful guardian of the Holy Family, the chosen children of Jesus Christ. Keep from us, O most loving father, all taint of error and corruption. Aid us from on high, most valiant defender, in our struggle with the powers of darkness; and, as of old thou didst rescue the Child Jesus from the peril of his life, so now defend God's holy Church from the snares of the enemy and from all adversity. Shield each one of us by thy constant protection, so that, supported by thy example and thy aid, we may live a holy life, die a happy death, and attain to everlasting happiness in heaven. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Prayer to Saint Anthony",
+   "categoria": "santos_anjos",
+   "texto": "Glorious Saint Anthony, friend of the poor and the afflicted, you who loved the Word of God so much, intercede for us with Jesus. Obtain for us the grace we need, if it is for the good of our soul, and help us to find again what we have lost, above all faith, peace and charity. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Prayer to Saint Jude Thaddeus",
+   "categoria": "santos_anjos",
+   "texto": "Saint Jude Thaddeus, apostle of Jesus, those in great distress turn to you. Watch over me in this difficult moment and present my request to God. May I accept the Father's will with trust and never lose hope. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Prayer to Saint Benedict",
+   "categoria": "santos_anjos",
+   "texto": "Glorious Saint Benedict, father of monks and teacher of prayer, you who taught us to prefer nothing to the love of Christ, protect us against the snares of the enemy. Free our home from every evil and teach us to join prayer and work in peace and humility. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "To the Saint of the Day",
+   "categoria": "santos_anjos",
+   "texto": "God of goodness, you give us the saints as examples of life and as friends in heaven. I thank you for the saint we remember today. Through his or her intercession, grant that I may imitate the saint's virtues and follow Jesus faithfully, until I come to your house, where all the saints praise you for ever. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Litany of Our Lady (Loreto)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Lord, have mercy on us.\nChrist, have mercy on us.\nLord, have mercy on us.\nChrist, hear us.\nChrist, graciously hear us.\nGod the Father of heaven, have mercy on us.\nGod the Son, Redeemer of the world, have mercy on us.\nGod the Holy Spirit, have mercy on us.\nHoly Trinity, one God, have mercy on us.\nHoly Mary, pray for us.\nHoly Mother of God\nHoly Virgin of virgins\nMother of Christ\nMother of the Church\nMother of mercy\nMother of divine grace\nMother of hope\nMother most pure\nMother most chaste\nMother inviolate\nMother undefiled\nMother most amiable\nMother most admirable\nMother of good counsel\nMother of our Creator\nMother of our Savior\nVirgin most prudent\nVirgin most venerable\nVirgin most renowned\nVirgin most powerful\nVirgin most merciful\nVirgin most faithful\nMirror of justice\nSeat of wisdom\nCause of our joy\nSpiritual vessel\nVessel of honor\nSingular vessel of devotion\nMystical rose\nTower of David\nTower of ivory\nHouse of gold\nArk of the covenant\nGate of heaven\nMorning star\nHealth of the sick\nRefuge of sinners\nComfort of migrants\nComforter of the afflicted\nHelp of Christians\nQueen of angels\nQueen of patriarchs\nQueen of prophets\nQueen of apostles\nQueen of martyrs\nQueen of confessors\nQueen of virgins\nQueen of all saints\nQueen conceived without original sin\nQueen assumed into heaven\nQueen of the most holy Rosary\nQueen of families\nQueen of peace\nLamb of God, who takest away the sins of the world, spare us, O Lord.\nLamb of God, who takest away the sins of the world, graciously hear us, O Lord.\nLamb of God, who takest away the sins of the world, have mercy on us.\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\nLet us pray. Grant, we beseech thee, O Lord God, that we thy servants may enjoy perpetual health of mind and body; and by the glorious intercession of blessed Mary ever Virgin, may be delivered from present sorrow and enter into the joy of eternal happiness. Through Christ our Lord. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (We Praise You, O God)",
+   "categoria": "ladainhas_louvores",
+   "texto": "You are God: we praise you;\nYou are God: we acclaim you;\nYou are the eternal Father:\nAll creation worships you.\nTo you all angels, all the powers of heaven,\nCherubim and Seraphim, sing in endless praise:\nHoly, holy, holy, Lord, God of power and might,\nHeaven and earth are full of your glory.\nThe glorious company of apostles praise you.\nThe noble fellowship of prophets praise you.\nThe white-robed army of martyrs praise you.\nThroughout the world the holy Church acclaims you:\nFather, of majesty unbounded,\nYour true and only Son, worthy of all worship,\nAnd the Holy Spirit, advocate and guide.\nYou, Christ, are the king of glory,\nThe eternal Son of the Father.\nWhen you became man to set us free\nYou did not spurn the Virgin’s womb.\nYou overcame the sting of death,\nAnd opened the kingdom of heaven to all believers.\nYou are seated at God’s right hand in glory.\nWe believe that you will come, and be our judge.\nCome then, Lord, and help your people,\nBought with the price of your own blood,\nAnd bring us with your saints\nTo glory everlasting.\nSave your people, Lord, and bless your inheritance.\nGovern and uphold them now and always.\nDay by day we bless you.\nWe praise your name forever.\nKeep us today, Lord, from all sin.\nHave mercy on us, Lord, have mercy.\nLord, show us your love and mercy;\nFor we put our trust in you.\nIn you, Lord, is our hope:\nAnd we shall never hope in vain."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Blessed and Praised Be",
+   "categoria": "ladainhas_louvores",
+   "texto": "Blessed and praised be the Most Holy Sacrament of the Eucharist, fruit of the sacred womb of the purest Virgin, holy Mary. Amen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "The Divine Praises",
+   "categoria": "ladainhas_louvores",
+   "texto": "Blessed be God.\nBlessed be his holy Name.\nBlessed be Jesus Christ, true God and true man.\nBlessed be the name of Jesus.\nBlessed be his most Sacred Heart.\nBlessed be his most Precious Blood.\nBlessed be Jesus in the most holy Sacrament of the altar.\nBlessed be the Holy Spirit, the Paraclete.\nBlessed be the great Mother of God, Mary most holy.\nBlessed be her holy and Immaculate Conception.\nBlessed be her glorious Assumption.\nBlessed be the name of Mary, Virgin and Mother.\nBlessed be Saint Joseph, her most chaste spouse.\nBlessed be God in his angels and in his saints."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Act of Contrition",
+   "categoria": "arrependimento_confianca",
+   "texto": "O my God, I am heartily sorry for having offended thee, and I detest all my sins because of thy just punishments, but most of all because they offend thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of thy grace, to sin no more and to avoid the near occasion of sin. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Peace Prayer (attributed to Saint Francis)",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lord, make me an instrument of your peace.\nWhere there is hatred, let me sow love;\nwhere there is injury, pardon;\nwhere there is discord, unity;\nwhere there is doubt, faith;\nwhere there is error, truth;\nwhere there is despair, hope;\nwhere there is sadness, joy;\nwhere there is darkness, light.\nDivine Master, grant that I may not so much seek\nto be consoled as to console;\nto be understood as to understand;\nto be loved as to love.\nFor it is in giving that we receive;\nit is in pardoning that we are pardoned,\nand it is in dying that we are born to eternal life."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Jesus, Meek and Humble",
+   "categoria": "arrependimento_confianca",
+   "texto": "Jesus, meek and humble of heart, make our hearts like unto thine."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Before Confession",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lord, you do not desire the death of the sinner, but that he turn from his ways and live. Enlighten my conscience, that I may recognize my sins. Give me true repentance, the courage to confess them sincerely, and a firm purpose not to sin again. I trust in your mercy, which is greater than all my failings. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Prayer of Trust",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lord, I place myself in your hands. You know my worries better than I do. When I do not understand your ways, give me the grace to trust; when fear tightens its grip, remind me that you are my Father and that you never abandon me. Thy will be done, today and always. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "In Time of Distress",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lord, I am distressed and my heart is heavy. Come to my help; hasten to assist me. Calm my soul, give me strength to get through this hour, and do not let me lose my faith. Our Lady, Mother of Sorrows, stay close to me. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Eternal Rest",
+   "categoria": "pelos_outros",
+   "texto": "V. Eternal rest grant unto them, O Lord.\nR. And let perpetual light shine upon them.\nV. May they rest in peace.\nR. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "For the Departed",
+   "categoria": "pelos_outros",
+   "texto": "Lord, God of the living, we commend to you our departed, especially those who were dearest to us. Forgive the faults they committed through human weakness and receive them into your light. Console those who mourn their passing and keep alive in us the hope of the resurrection, when we shall all be gathered together with you. Through Christ our Lord. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "For the Family",
+   "categoria": "pelos_outros",
+   "texto": "Lord, bless our family. Make our home a place of peace, forgiveness and prayer. Protect those who are near and those who are far away, heal the wounds between us, and give us patience with one another. Holy Family of Nazareth, Jesus, Mary and Joseph, be our model and our shelter. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "For Children and Grandchildren",
+   "categoria": "pelos_outros",
+   "texto": "Father in heaven, I entrust to you my children and grandchildren. Keep them from all evil, lead them along the path of goodness, and preserve their faith. Where I cannot be, be you there. Our Lady, cover them with your mantle. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "For the Sick",
+   "categoria": "pelos_outros",
+   "texto": "Lord Jesus, who went about doing good and healing the sick, look kindly upon those who are ill, especially those I bring before you now. Give them relief in pain, patience in suffering and, if it be your will, health of body. Strengthen those who care for them. Our Lady, Health of the Sick, pray for them. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "For the Elderly and Those Who Live Alone",
+   "categoria": "pelos_outros",
+   "texto": "Lord, who never abandon your children, remember the elderly, those who live alone and those who feel forgotten. Be their companion, give them courage and peace, and awaken in us care and gratitude for those who have given us so much. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "For the Pope and the Church",
+   "categoria": "pelos_outros",
+   "texto": "Lord, protect your Church. Enlighten and strengthen the Pope, the bishops, the priests and the deacons, that they may be shepherds after your own heart. Call many young people to the priesthood and the consecrated life, and make all of us faithful disciples and missionaries of your love. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "For Peace",
+   "categoria": "pelos_outros",
+   "texto": "Lord, God of peace, look upon a world wounded by violence and division. Convert hearts, inspire leaders to seek justice, and console the victims of wars and conflicts. Make me, in my home and in my street, a builder of peace. Amen."
+  }
+ ]
+}

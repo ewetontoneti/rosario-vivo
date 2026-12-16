@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Sign of the Cross",
+   "texto": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Offering of the Rosary",
+   "texto": "Divine Jesus, we offer thee this rosary which we are about to pray, meditating on the mysteries of our redemption. Grant us, through the intercession of the Virgin Mary, Mother of God and our Mother, the virtues we need to pray it well, and the grace to gain the indulgences of this holy devotion."
+  },
+  {
+   "id": "creio",
+   "titulo": "Apostles' Creed",
+   "texto": "I believe in God, the Father almighty, Creator of heaven and earth; and in Jesus Christ, his only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died, and was buried. He descended into hell; the third day he rose again from the dead; he ascended into heaven, and sits at the right hand of God the Father almighty; from thence he shall come to judge the living and the dead. I believe in the Holy Spirit, the holy Catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Our Father",
+   "texto": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Hail Mary",
+   "texto": "Hail, Mary, full of grace, the Lord is with thee; blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Glory Be",
+   "texto": "Glory be to the Father, and to the Son, and to the Holy Spirit, as it was in the beginning, is now, and ever shall be, world without end. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O My Jesus (Fatima Prayer)",
+   "texto": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to heaven, especially those most in need of thy mercy."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Thanksgiving after the Rosary",
+   "texto": "We give thee infinite thanks, sovereign Queen, for the blessings we receive every day from thy generous hands. Deign, now and for ever, to take us under thy powerful protection, and, to oblige thee the more, we greet thee with a Hail, Holy Queen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Hail, Holy Queen",
+   "texto": "Hail, Holy Queen, Mother of Mercy, our life, our sweetness and our hope! To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us, and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Eternal Father",
+   "texto": "Eternal Father, I offer you the Body and Blood, Soul and Divinity of your dearly beloved Son, our Lord Jesus Christ, in atonement for our sins and those of the whole world."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "For the Sake of His Sorrowful Passion",
+   "texto": "For the sake of his sorrowful Passion, have mercy on us and on the whole world."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Holy God",
+   "texto": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on the whole world."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "The Annunciation of the Angel Gabriel to Our Lady",
+    "referencia": "Lk 1:26-38"
+   },
+   {
+    "titulo": "The Visitation of Our Lady to her cousin Elizabeth",
+    "referencia": "Lk 1:39-56"
+   },
+   {
+    "titulo": "The birth of Jesus in Bethlehem",
+    "referencia": "Lk 2:1-20"
+   },
+   {
+    "titulo": "The Presentation of the Child Jesus in the Temple",
+    "referencia": "Lk 2:22-38"
+   },
+   {
+    "titulo": "The finding of the Child Jesus in the Temple",
+    "referencia": "Lk 2:41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "The Baptism of Jesus in the Jordan",
+    "referencia": "Mt 3:13-17"
+   },
+   {
+    "titulo": "The self-revelation of Jesus at the wedding feast of Cana",
+    "referencia": "Jn 2:1-12"
+   },
+   {
+    "titulo": "The proclamation of the Kingdom of God with the call to conversion",
+    "referencia": "Mk 1:14-15"
+   },
+   {
+    "titulo": "The Transfiguration of Jesus",
+    "referencia": "Lk 9:28-36"
+   },
+   {
+    "titulo": "The institution of the Eucharist",
+    "referencia": "Lk 22:14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "The Agony of Jesus in the Garden of Olives",
+    "referencia": "Lk 22:39-46"
+   },
+   {
+    "titulo": "The Scourging of Jesus at the pillar",
+    "referencia": "Jn 19:1"
+   },
+   {
+    "titulo": "The crowning with thorns",
+    "referencia": "Mt 27:27-31"
+   },
+   {
+    "titulo": "Jesus carries the cross on the way to Calvary",
+    "referencia": "Jn 19:16-17"
+   },
+   {
+    "titulo": "The Crucifixion and death of Jesus",
+    "referencia": "Lk 23:33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "The Resurrection of Jesus",
+    "referencia": "Mk 16:1-8"
+   },
+   {
+    "titulo": "The Ascension of Jesus into heaven",
+    "referencia": "Acts 1:6-11"
+   },
+   {
+    "titulo": "The descent of the Holy Spirit upon Our Lady and the Apostles",
+    "referencia": "Acts 2:1-4"
+   },
+   {
+    "titulo": "The Assumption of Our Lady into heaven",
+    "referencia": "Rev 12:1"
+   },
+   {
+    "titulo": "The Coronation of Our Lady as Queen of heaven and earth",
+    "referencia": "Rev 12:1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "The Joyful Mysteries",
+  "luminosos": "The Luminous Mysteries",
+  "dolorosos": "The Sorrowful Mysteries",
+  "gloriosos": "The Glorious Mysteries"
+ }
+}
