@@ -1,0 +1,81 @@
+"""Aplica em santos.json (pt_PT): 1) datas do Calendário Romano Geral onde o Brasil difere; 2) próprio nacional de Portugal;
+3) tira referências ao Brasil dos textos. Uso: python tool/conferencia/santos_ptpt.py"""
+import json,re,sys,pathlib
+sys.stdout.reconfigure(encoding="utf-8")
+root=pathlib.Path(__file__).resolve().parents[2]
+P=root/"app/assets/conteudo/pt_PT/santos.json"
+S=json.loads(P.read_bytes().decode("utf-8"))
+NOVOS={
+"0608":("São Medardo, bispo","Medardo viveu no século VI, no norte da França. Foi bispo de Vermand e depois de Noyon, e ficou conhecido pelo cuidado com os pobres e pelo zelo pastoral. Diz a tradição que consagrou ao serviço de Deus Santa Radegunda, rainha dos francos. Morreu em meados do século VI. Hoje, está atento às necessidades de quem vive perto de ti."),
+"0609":("Santo Efrém, diácono e doutor da Igreja","Efrém nasceu por volta de 306 em Nísibis, na antiga Mesopotâmia, hoje no sudeste da Turquia. Foi diácono e mestre na escola da sua cidade. Quando Nísibis passou para o domínio persa, mudou-se para Edessa. Escreveu muitos hinos e poemas em língua siríaca para ensinar a fé ao povo, tanto que lhe chamaram a harpa do Espírito Santo. Cantou sobretudo a Virgem Maria e os mistérios de Cristo. Pouco antes de morrer, organizou socorros para os famintos numa grande fome. Morreu em 373. Em 1920 foi declarado doutor da Igreja. Hoje, louva a Deus com um cântico."),
+"0708":("São Quilião, bispo e mártir","Quilião foi um missionário irlandês que, por volta de 686, viajou com os companheiros Colmano e Totnano até à Francónia, na atual Alemanha, e pregou o Evangelho em Würzburg, onde batizou o duque local, Gozberto. Quando Quilião lhe disse que o casamento com a viúva do irmão não era lícito, a duquesa terá mandado matá-lo, a ele e aos companheiros, por volta de 689. Hoje, pede a Deus a coragem de dizer a verdade com caridade."),
+"0709":("Santos Agostinho Zhao Rong, presbítero, e companheiros, mártires","Hoje a Igreja recorda cento e vinte mártires da China, mortos entre os séculos XVII e XX: sacerdotes, religiosos, catequistas e muitos leigos, entre eles crianças e pais de família. Agostinho Zhao Rong era um soldado que escoltava um missionário preso; tocado pela fé dele, converteu-se, tornou-se padre e morreu na prisão, depois de torturado, em 1815. Estes mártires foram canonizados por São João Paulo II no ano 2000. Mostram que a fé atravessa culturas e fronteiras. Reza hoje pelos cristãos que ainda sofrem perseguição no mundo."),
+"0813":("Santos Ponciano, papa, e Hipólito, presbítero, mártires","Ponciano foi papa de 230 a 235. No tempo do imperador Maximino, o Trácio, foi deportado para a Sardenha, condenado a trabalhos forçados nas minas. Aí encontrou Hipólito, presbítero e teólogo romano que se tinha oposto a vários papas. Diz-se que os dois se reconciliaram, e Ponciano renunciou ao cargo para que a Igreja de Roma pudesse ser governada. Ambos morreram na ilha, vencidos pelos maus-tratos. Os seus corpos foram depois trazidos para Roma. Hoje, procura a reconciliação com quem está de ti afastado."),
+"1003":("São Gerardo de Brogne, abade","Gerardo nasceu perto de Namur, na atual Bélgica, por volta do ano 895. Reconstruiu uma capela nas suas terras de Brogne e, poucos anos depois, substituiu os cónegos por monges e fez-se ele próprio monge. Renovou depois muitos mosteiros na Flandres e em regiões vizinhas, restaurando a observância da Regra de São Bento. Morreu em 959. Hoje, pede a Deus a graça de renovar o que arrefeceu na tua vida."),
+"1005":("Santa Faustina Kowalska, virgem","Helena Kowalska nasceu em 1905, numa família pobre do campo, na Polónia, e estudou muito pouco. Entrou na Congregação das Irmãs de Nossa Senhora da Misericórdia com o nome de Maria Faustina, e trabalhou como cozinheira, jardineira e porteira. Viveu uma intensa vida de oração e deixou um diário espiritual que ajudou a espalhar pelo mundo a devoção à Divina Misericórdia, com a breve oração «Jesus, eu confio em Vós». Morreu de tuberculose em 1938, aos 33 anos, e foi canonizada no ano 2000. Hoje, repete com fé: «Jesus, eu confio em Vós»."),
+"1006":("São Bruno, presbítero","Bruno nasceu em Colónia, na Alemanha, por volta de 1030, e tornou-se um mestre respeitado. Atraído por uma vida de silêncio e oração, retirou-se com alguns companheiros para um vale isolado nas montanhas perto de Grenoble e fundou aí, em 1084, a Ordem dos Cartuxos. Foi depois chamado a Roma pelo Papa Urbano II, que tinha sido seu aluno, mas voltou depressa à solidão, na Calábria, no sul de Itália, onde morreu em 1101. Hoje, reserva alguns momentos de silêncio para estares a sós com Deus."),
+"1019":("Santos João de Brébeuf e Isaac Jogues, presbíteros, e companheiros, mártires","João de Brébeuf e Isaac Jogues foram missionários jesuítas que levaram o Evangelho aos povos nativos da América do Norte no século XVII. Brébeuf trabalhou entre os Hurões e foi morto em 1649. Isaac Jogues foi capturado e torturado pelos Mohawks em 1642, fugiu e voltou à missão, onde foi morto em 1646. Com seis companheiros, padres e leigos, são conhecidos como os Mártires da América do Norte e foram canonizados em 1930. Neste dia a Igreja recorda também São Paulo da Cruz, fundador dos Passionistas. Hoje, pede a Deus coragem para partilhar a tua fé com mansidão e perseverança."),
+"1025":("Santos Crispim e Crispiniano, mártires","Crispim e Crispiniano são venerados como irmãos que, segundo a tradição, vieram de Roma para a Gália no século III e pregaram o Evangelho em Soissons, trabalhando como sapateiros. Foram mortos pela fé por volta do ano 286. São padroeiros dos sapateiros e dos curtidores. A sua história lembra que o trabalho de todos os dias pode ser um lugar de testemunho. Hoje, faz o teu trabalho diário como oferta a Deus."),
+# próprio nacional de Portugal
+"0110":("Beato Gonçalo de Amarante, presbítero","Gonçalo nasceu por volta de 1187, perto de Vizela. Foi ordenado padre e ficou à frente da paróquia de São Paio de Vizela. Partiu depois em peregrinação a Roma e a Jerusalém, onde ficou cerca de catorze anos. Quando regressou, retirou-se como eremita para junto do rio Tâmega, em Amarante, e entrou na Ordem dos Pregadores, os dominicanos. É-lhe atribuída a construção de uma ponte de granito sobre o Tâmega. Morreu em Amarante, no século XIII, e foi beatificado em 1561. Hoje, atravessa uma ponte: reconcilia-te com alguém."),
+"0207":("Cinco Chagas do Senhor","Em Portugal celebra-se a festa das Cinco Chagas do Senhor: as feridas das mãos, dos pés e do lado de Jesus na cruz. Esta devoção está ligada à história do país, pois as cinco quinas do escudo nacional lembram, segundo a tradição, as Chagas de Cristo. São Pedro escreve: «Pelas suas chagas fomos curados» (1Pe 2,24). Hoje, contempla o crucifixo e agradece o amor que se entregou por ti."),
+"0218":("São Teotónio, presbítero","Teotónio nasceu por volta de 1082, perto de Valença do Minho. Foi arcediago de Viseu e fez duas peregrinações à Terra Santa. Em 1131 tornou-se o primeiro prior do Mosteiro de Santa Cruz de Coimbra, de cónegos regrantes de Santo Agostinho, e foi conselheiro e confessor do primeiro rei de Portugal, D. Afonso Henriques. Morreu em 1162 e é considerado o primeiro santo português canonizado. Hoje, reza pelos governantes do teu país."),
+"0512":("Beata Joana de Portugal, virgem","Joana nasceu em Lisboa, em 1452, filha do rei D. Afonso V. Desde nova desejava a vida religiosa e recusou vários casamentos que lhe foram propostos. Em 1475 entrou no Mosteiro de Jesus, em Aveiro, das dominicanas, onde viveu em oração e penitência, apesar da vida de corte que a esperava. Morreu em 1490 e foi beatificada em 1693. Hoje, pergunta a Deus o que te pede e responde com generosidade."),
+"0610":("Santo Anjo da Guarda de Portugal","Em Portugal celebra-se hoje o Anjo da Guarda de Portugal, que a tradição liga à proteção de Deus sobre a nação. Em 1916, o Anjo da Paz apareceu três vezes aos pastorinhos de Fátima, Lúcia, Francisco e Jacinta, ensinando-lhes a rezar: «Meu Deus, eu creio, adoro, espero e amo-Vos». A Igreja ensina que cada pessoa tem um anjo que a protege e acompanha. Hoje, agradece ao teu Anjo da Guarda e pede-lhe que te guie."),
+"0620":("Beatas Teresa, Sancha e Mafalda, virgens","Teresa, Sancha e Mafalda eram filhas do rei D. Sancho I de Portugal e viveram entre os séculos XII e XIII. Teresa foi rainha de Leão e, depois da anulação do casamento, tornou-se monja em Lorvão. Sancha fundou a vida religiosa em Celas, perto de Coimbra. Mafalda renovou o mosteiro de Arouca. Foram beatificadas pela Igreja. Mostram que as riquezas e a posição social podem ser postas ao serviço de Deus e dos outros. Hoje, pergunta-te como podes pôr ao serviço dos outros o que recebeste."),
+"0718":("São Bartolomeu dos Mártires, bispo","Bartolomeu nasceu em Lisboa, em 1514, e entrou na Ordem dos Pregadores, os dominicanos. Em 1559 foi nomeado arcebispo de Braga e participou no Concílio de Trento, onde defendeu a reforma dos costumes e a residência dos bispos. Em Braga visitou a pé as paróquias, apoiou os pobres e cuidou da formação dos padres. Em 1582 renunciou ao cargo e retirou-se para um convento de Viana do Castelo, onde morreu em 1590. Foi canonizado pelo Papa Francisco em 2019. Hoje, serve com humildade onde estás."),
+"0817":("Santa Beatriz da Silva, virgem","Beatriz nasceu por volta de 1424, em Ceuta, numa família nobre portuguesa. Foi dama de honor da rainha em Castela, onde viveu momentos difíceis por causa da sua beleza e da inveja da corte. Retirou-se para um mosteiro em Toledo e, em 1484, fundou a Ordem da Imaculada Conceição, as concecionistas, dedicada a venerar a Virgem Maria. Morreu em 1492 e foi canonizada em 1976. Hoje, entrega a Maria um pedido do teu coração."),
+"1027":("Beato Gonçalo de Lagos, presbítero","Gonçalo nasceu por volta de 1360, em Lagos, no Algarve, e entrou na Ordem dos Eremitas de Santo Agostinho. Dedicou-se à pregação e foi superior de alguns conventos da sua ordem. Morreu em Torres Vedras, em 1422, e foi beatificado em 1778. É invocado pelos pescadores do Algarve, que pedem a sua proteção no mar. Hoje, reza pelos que enfrentam o perigo no seu trabalho."),
+"1106":("São Nuno de Santa Maria, religioso","Nuno Álvares Pereira nasceu em 1360 e tornou-se condestável do reino. Foi o grande comandante português na batalha de Aljubarrota, em 1385, que garantiu a independência do país. Depois de enviuvar e de criar a sua família, deu os seus bens aos pobres e, em 1423, entrou como irmão no convento do Carmo, em Lisboa, que ele próprio tinha mandado construir, com o nome de Nuno de Santa Maria. Morreu em 1431 e foi canonizado por Bento XVI em 2009. Hoje, põe os teus talentos ao serviço de Deus e do próximo."),
+"1201":("Beata Maria Clara do Menino Jesus, religiosa","Maria Clara nasceu em 1843, na Amadora, de família nobre, e ficou órfã ainda jovem. Entrou na vida religiosa e fundou, em Lisboa, em 1871, a Congregação das Irmãs Franciscanas Hospitaleiras da Imaculada Conceição, aprovada em 1876. As irmãs cuidaram de pobres, de doentes e de crianças, e seguiram para Angola, a Índia, a Guiné e Cabo Verde. Maria Clara morreu em Lisboa, em 1899, e foi beatificada em 2011. Hoje, cuida com carinho de alguém que precisa."),
+"1205":("Santos Frutuoso, Martinho de Dume e Geraldo, bispos","Hoje a Igreja em Portugal lembra três bispos de Braga. Frutuoso, do século VII, foi monge e fundador de mosteiros, antes de ser bispo. Martinho de Dume, do século VI, nasceu na Panónia e foi o apóstolo dos suevos, que levou da heresia ariana à fé católica. Geraldo, do século XI, era francês e, como bispo de Braga, reconstruiu a catedral e organizou a diocese. Hoje, agradece pela fé que chegou até nós."),
+}
+# datas onde também se mexe no nome (Santo Efrém passou para 0609 etc.) - ver NOVOS
+for d,(n,t) in NOVOS.items(): S[d]={"nome":n,"texto":t}
+EDIT={ # data: [(frase antiga, frase nova)]
+"0115":[("No Brasil, é muito querido e dá nome a cidades e bairros.","")],
+"0116":[("tão amado no Brasil.","tão amado em Portugal.")],
+"0120":[("No Brasil é padroeiro de muitas cidades, entre elas o Rio de Janeiro.","")],
+"0131":[("Os salesianos estão no Brasil desde 1883.","")],
+"0312":[("Esteve no Brasil e na Argentina, onde iniciou obras que continuam até hoje.","Deixou obras que continuam até hoje.")],
+"0423":[("É padroeiro da Inglaterra e de Portugal e muito querido no Brasil, sobretudo no Rio de Janeiro.","É padroeiro da Inglaterra e de Portugal.")],
+"0426":[("Neste dia, muitas comunidades no Brasil celebram também Nossa Senhora do Bom Conselho.","")],
+"0512":[("No Brasil, muita gente o invoca pedindo trabalho e sustento.","")],
+"0513":[("No Brasil a devoção é imensa.","Em Portugal e no mundo inteiro a devoção é imensa.")],
+"0516":[("de Nossa Senhora do Carmo, muito usado no Brasil.","de Nossa Senhora do Carmo.")],
+"0524":[("celebra Nossa Senhora Auxiliadora, muito amada no Brasil.","celebra Nossa Senhora Auxiliadora.")],
+"0612":[("No Brasil é muito popular, e muitos o invocam pedindo o pão de cada dia.","")],
+"0613":[("No Brasil é amado como santo casamenteiro, protetor dos pobres e santo das festas juninas.","É amado como santo casamenteiro e protetor dos pobres, e em Lisboa a sua festa é celebrada com os Santos Populares.")],
+"0624":[("No Brasil, a data é marcada pelas festas juninas.","Em Portugal, a data é marcada pelas festas populares, sobretudo no Porto.")],
+"0629":[("No Brasil, é também o dia do papa.","")],
+"0714":[("e sua obra é muito presente no Brasil.","e a sua obra continua viva em muitos países.")],
+"0716":[("O escapulário do Carmo, muito difundido no Brasil, é sinal","O escapulário do Carmo é sinal"),("Nossa Senhora do Carmo é padroeira de muitas cidades brasileiras.","")],
+"0724":[("No Brasil, é muito querido, especialmente entre os descendentes de libaneses.","")],
+"0726":[("e por isso neste dia se celebra no Brasil o Dia dos Avós.","e por isso são lembrados como padroeiros dos avós.")],
+"0731":[("Os jesuítas tiveram papel enorme no Brasil desde 1549, com Nóbrega e Anchieta.","Dos portos de Lisboa partiram jesuítas para as missões da Índia, do Japão e do Brasil.")],
+"0801":[("No Brasil, seus filhos espirituais cuidam do Santuário de Aparecida.","")],
+"0804":[("No Brasil, neste mês, celebra-se o Dia do Padre.","")],
+"0831":[("No Brasil, é muito invocado pelas gestantes e dá nome a uma cidade no Piauí.","É invocado pelas grávidas.")],
+"0908":[("Muitas comunidades no Brasil celebram neste dia suas padroeiras, como Nossa Senhora da Natividade.","")],
+"0915":[("No Brasil, muitas cidades e paróquias têm Nossa Senhora das Dores como padroeira.","")],
+"0919":[("No Brasil, sua festa é muito celebrada pelas comunidades de origem italiana, como no tradicional bairro da Mooca, em São Paulo.","")],
+"0924":[("No Brasil, muitas comunidades celebram neste dia Nossa Senhora das Mercês.","")],
+"0926":[("No Brasil, são muito queridos, padroeiros dos médicos e lembrados com a partilha de doces com as crianças.","São muito queridos, como padroeiros dos médicos.")],
+"0927":[("os vicentinos estão presentes em quase todas as paróquias do Brasil.","os vicentinos estão presentes em muitas paróquias do mundo.")],
+"0930":[("Por isso, no Brasil, setembro é o Mês da Bíblia.","")],
+"1007":[("No Brasil, a devoção é antiga e está ligada às irmandades do Rosário, especialmente entre os negros.","Em Fátima, Nossa Senhora pediu que se rezasse o terço todos os dias.")],
+"1016":[("No Brasil, é muito invocada pelos endividados.","")],
+"1022":[("visitou o Brasil várias vezes,","visitou Portugal em 1982, 1991 e 2000,")],
+"1028":[("No Brasil, São Judas Tadeu é muito invocado nas causas difíceis e desesperadas.","São Judas Tadeu é muito invocado nas causas difíceis.")],
+"1208":[("Nossa Senhora da Conceição é padroeira de muitas cidades brasileiras.","Nossa Senhora da Conceição é a padroeira de Portugal desde 1646.")],
+"1213":[("No Brasil, é muito querida pelos devotos.","")],
+}
+for d,lst in EDIT.items():
+    t=S[d]["texto"]
+    for a,b in lst:
+        if a not in t: print("NAO ACHOU",d,a[:50]); continue
+        t=t.replace(a,b)
+    S[d]["texto"]=re.sub(r"\s{2,}"," ",t).replace(" .",".").strip()
+out=json.dumps(S,ensure_ascii=False,indent=1).replace("\n","\r\n")+"\r\n"
+P.write_bytes(out.encode("utf-8"))
+print("ok")
