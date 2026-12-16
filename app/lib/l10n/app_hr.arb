@@ -1,0 +1,369 @@
+{
+  "@@locale": "hr",
+  "appTitle": "Živa krunica",
+  "tabToday": "Danas",
+  "tabRosary": "Krunica",
+  "tabPrayers": "Molitve",
+  "tabMe": "Ja",
+  "tabOffering": "Dar",
+  "displayTitle": "Veličina slova",
+  "displaySample": "Zdravo, Marijo, milosti puna, Gospodin s tobom.",
+  "decreaseFont": "Smanji slova",
+  "increaseFont": "Povećaj slova",
+  "themeTitle": "Tema",
+  "themeLight": "Svijetla",
+  "themeDark": "Tamna",
+  "themeSepia": "Sepija",
+  "accentTitle": "Boja isticanja",
+  "accentManto": "Zadano",
+  "accentRosa": "Ružičasta",
+  "accentVerde": "Zelena",
+  "accentDourado": "Zlatna",
+  "rosaryOptionsTitle": "Postavke krunice",
+  "optOferecimento": "Prinos",
+  "optAbertura": "Vjerovanje i uvodne molitve",
+  "optOMeuJesus": "O moj Isuse (nakon Slava Ocu)",
+  "optAgradecimento": "Zahvala",
+  "optSalveRainha": "Zdravo, Kraljice",
+  "optAppliesNext": "Vrijedi od sljedeće krunice",
+  "rosaryToday": "Današnja krunica",
+  "rosaryPray": "Moli krunicu",
+  "rosaryContinue": "Nastavi krunicu",
+  "rosaryRestart": "Počni ispočetka",
+  "rosaryOtherTitle": "Započeti drugu krunicu?",
+  "rosaryOtherBody": "U sredini si krunice. Ako počneš drugu, mjesto na kojem si stao bit će izgubljeno.",
+  "rosaryOtherConfirm": "Počni drugu",
+  "rosaryRestartTitle": "Početi ispočetka?",
+  "rosaryRestartBody": "Krunica se vraća na znak križa.",
+  "cancel": "Odustani",
+  "rosaryOthers": "Druge krunice",
+  "rosaryFull": "Cijela krunica",
+  "rosaryMercy": "Krunica Božjeg milosrđa",
+  "tapForNext": "Dodirni za sljedeću molitvu",
+  "back": "Natrag",
+  "backOnePrayer": "Natrag jednu molitvu",
+  "close": "Zatvori",
+  "rosaryDone": "Krunica završena",
+  "rosaryDoneText": "Neka se Majka Božja zauzima za tebe.",
+  "backHome": "Natrag na početak",
+  "prayAgain": "Moli ponovno",
+  "introLabel": "Uvodne molitve",
+  "mysteryOrdinal": "{n}. {set, select, gozosos{radosno} luminosos{svjetlosno} dolorosos{žalosno} other{slavno}} otajstvo",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "{n}. Zdravo, Marijo",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "{n}. desetica",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "{n}. zrno",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Način za crkvu",
+  "audioPlay": "Moli s glasom",
+  "audioPause": "Pauziraj",
+  "voiceSection": "Glas",
+  "audioEnabled": "Moli s glasom",
+  "voiceMale": "Muški glas (Leo)",
+  "voiceFemale": "Ženski glas (Elena)",
+  "voicePreview": "Poslušaj",
+  "speedTitle": "Brzina molitve",
+  "speedHint": "Ulijevo sporije, udesno brže.",
+  "sleepMusicTitle": "Glazba za spavanje",
+  "sleepMusicHint": "Svira tiho ispod glasa, samo u načinu za spavanje.",
+  "sleepTrack1": "Gymnopédie br. 1 — Satie",
+  "sleepTrack2": "Preludij u C-duru — Bach",
+  "sleepTrack3": "Nokturno u e-molu (posthumni) — Chopin",
+  "voicesGenerated": "Glasove generira računalo.",
+  "creditsVoices": "Glasovi krunice: Leo Antonio i Elena Vinter, generirani pomoću ElevenLabs.",
+  "modeMenu": "Načini krunice",
+  "modeNormal": "Uobičajeni način",
+  "modeCar": "Način za auto",
+  "modeSleep": "Način za spavanje",
+  "rankSolemnity": "Svetkovina",
+  "rankFeast": "Blagdan",
+  "rankMemorial": "Spomendan",
+  "rankOptional": "Neobvezni spomendan",
+  "seasonAdvent": "Došašće",
+  "seasonChristmas": "Božićno vrijeme",
+  "seasonOrdinary": "Kroz godinu",
+  "seasonLent": "Korizma",
+  "seasonTriduum": "Vazmeno trodnevlje",
+  "seasonEaster": "Vazmeno vrijeme",
+  "seasonWeek": "{n}. tjedan",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "Godina {c}",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "Godina {n, select, 1{I} other{II}}",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "1. čitanje",
+  "readingPsalm": "Psalam",
+  "readingSecond": "2. čitanje",
+  "readingGospel": "Evanđelje",
+  "readingShort": "kraća verzija: {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Neobvezni spomendan: {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Liturgijska boja: {color, select, green{zelena} red{crvena} purple{ljubičasta} rose{ružičasta} other{bijela}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Čitaj na stranici HBK-a",
+  "linkFailed": "Nije moguće otvoriti stranicu.",
+  "nextDays": "Sljedeći dani",
+  "liturgyToday": "Današnja liturgija",
+  "creditsCalendar": "Kalendar izračunan pomoću romcala (MIT licenca).",
+  "creditsReadings": "Navodi čitanja provjereni uz malbq/lectionary i LiturgicalCalendarAPI.",
+  "searchPrayers": "Traži molitvu",
+  "noPrayerFound": "Nije pronađena nijedna molitva.",
+  "favorites": "Omiljene",
+  "prayerNotFound": "Molitva nije pronađena.",
+  "addFavorite": "Označi {title} kao omiljenu",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Ukloni {title} iz omiljenih",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Devetnice",
+  "novenaStart": "Započni devetnicu",
+  "novenaDayOf": "{n}. dan od 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Molio sam {n}. dan",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Danas pomoljeno",
+  "novenaDone": "Devetnica završena. Hvala Bogu!",
+  "novenaStartsOn": "Počinje {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "U tijeku · {n}. dan od 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "U tijeku · danas je {n}. dan od 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · {n}. dan od 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Moli",
+  "novenaSwitchTitle": "Promijeniti devetnicu?",
+  "novenaSwitchBody": "Moliš: {title}. Ako promijeniš, ona staje na danu na kojem je.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Promijeni",
+  "novenaOpening": "Za početak",
+  "novenaClosingPrayer": "Završna molitva",
+  "novenaStop": "Prekini ovu devetnicu",
+  "novenaStopTitle": "Prekinuti devetnicu?",
+  "novenaStopBody": "Napredak već pomoljenih dana bit će izbrisan.",
+  "novenaStopConfirm": "Prekini",
+  "novenaNotFound": "Devetnica nije pronađena.",
+  "saintOfDay": "Svetac dana",
+  "readMore": "Čitaj više",
+  "readLess": "Čitaj manje",
+  "reminders": "Podsjetnici",
+  "reminderRosary": "Podsjeti me na krunicu svaki dan",
+  "reminderTime": "Vrijeme: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Anđeo Gospodnji u podne",
+  "reminderAngelusHint": "U vazmeno vrijeme, Raduj se, Kraljice neba.",
+  "reminderNovena": "Podsjeti me na devetnicu u tijeku",
+  "reminderNovenaHint": "Svaki dan, dok devetnica ne završi.",
+  "reminderNovenaStart": "Obavijesti me kad počne devetnica",
+  "reminderNovenaStartHint": "U 9 sati prvoga dana svake devetnice.",
+  "remindersOffInPhone": "Obavijesti Žive krunice isključene su na telefonu pa podsjetnici neće stizati.",
+  "remindersAllow": "Dopusti obavijesti",
+  "remindersDenied": "Za primanje podsjetnika dopusti obavijesti Žive krunice u postavkama telefona.",
+  "reminderRosaryTitle": "Vrijeme za krunicu",
+  "reminderRosaryBody": "Hoćemo li moliti današnju krunicu?",
+  "reminderAngelusTitle": "Anđeo Gospodnji",
+  "reminderReginaTitle": "Raduj se, Kraljice neba",
+  "reminderAngelusBody": "Podne: trenutak s Majkom Božjom.",
+  "reminderNovenaBody": "Vrijeme je za molitvu dana tvoje devetnice.",
+  "reminderNovenaStartTitle": "Danas počinje devetnica",
+  "notNow": "Ne sada",
+  "tipTitle": "Dati dar",
+  "tipIntro": "Živa krunica besplatna je, bez oglasa i bez registracije, za sve. Ako ti pomaže moliti, možeš pomoći darom, koliko god puta želiš.",
+  "storeUnavailable": "Trenutno se ne možemo povezati s trgovinom. Provjeri internet i pokušaj ponovno.",
+  "offeringPending": "Plaćanje se provjerava. Hvala!",
+  "offeringInviteTitle": "Je li ti Živa krunica danas pomogla?",
+  "offeringInviteBody": "Besplatna je i bez oglasa. Dar pomaže da tako i ostane.",
+  "offeringInviteOpen": "Dati dar",
+  "offeringLink": "💛 Dati dar",
+  "offeringInviteChristmas": "Sretan i blagoslovljen Božić! Je li te Živa krunica pratila ove godine?",
+  "offeringInviteEaster": "Sretan Uskrs! Je li ti Živa krunica pomogla u ovom Velikom tjednu?",
+  "offeringInviteAparecida": "Majko Božja Bistrička, moli za nas! Želiš li pomoći Živoj krunici?",
+  "offeringInviteNewYear": "Sretna Nova godina s Marijom! Želiš li pomoći Živoj krunici?",
+  "offeringInviteNovena": "Devetnica završena! Je li ti Živa krunica pomogla ovih devet dana?",
+  "offeringInviteRosaryDay": "Danas je blagdan Gospe od Krunice! Želiš li pomoći Živoj krunici?",
+  "offeringInviteRosaryMonth": "Listopad, mjesec krunice! Pomaže li ti Živa krunica u molitvi?",
+  "offeringInviteFatima": "Gospa Fatimska tražila je krunicu svaki dan. Želiš li pomoći Živoj krunici?",
+  "offeringInviteMothersDay": "Sretan Majčin dan, s Majkom Božjom! Želiš li pomoći Živoj krunici?",
+  "offeringInviteMaryMonth": "Svibanj, Marijin mjesec! Pomaže li ti Živa krunica u molitvi?",
+  "offeringInviteImmaculate": "Bezgrješno začeta, moli za nas! Želiš li pomoći Živoj krunici?",
+  "offeringInvitePentecost": "Dođi, Duše Sveti! Želiš li pomoći Živoj krunici?",
+  "offeringInviteAnniversary": "Već godinu dana molimo zajedno! Želiš li pomoći Živoj krunici?",
+  "offeringInviteFullRosary": "Cijela krunica! Kakav blagoslov. Je li ti Živa krunica danas pomogla?",
+  "milestoneDays7": "Kakav blagoslov: 7 dana molitve krunice! 🙏",
+  "milestoneDays30": "Kakav blagoslov: 30 dana molitve krunice! 🙏",
+  "milestoneRosaries100": "Kakav blagoslov: 100 izmoljenih krunica! 🙏",
+  "shareApp": "Podijeli Živu krunicu",
+  "shareText": "Molim krunicu uz Živu krunicu: krunica s glasom, današnja liturgija i devetnice, besplatno i bez oglasa. Preuzmi: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Ocijeni aplikaciju",
+  "tipThanks": "Bog ti platio na daru!",
+  "reportError": "Prijavi grešku",
+  "monthCalendarOpen": "Prikaži cijeli mjesec",
+  "monthPrevious": "Prethodni mjesec",
+  "monthNext": "Sljedeći mjesec",
+  "lifePlanTitle": "Plan života",
+  "lifePlanRosaryDays": "{n, plural, one{Ovaj mjesec: {n} dan s krunicom} few{Ovaj mjesec: {n} dana s krunicom} other{Ovaj mjesec: {n} dana s krunicom}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, one{{n} dan devetnice} few{{n} dana devetnice} other{{n} dana devetnice}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Kad budeš molio, dani će se pojaviti ovdje.",
+  "lifePlanMarkRosary": "krunica",
+  "lifePlanMarkNovena": "devetnica",
+  "tryAgain": "Pokušaj ponovno",
+  "contentError": "Nije moguće otvoriti ovaj sadržaj. Pokušaj ponovno; ako se nastavi, zatvori i ponovno otvori aplikaciju.",
+  "termsOfUse": "Uvjeti korištenja",
+  "privacyPolicy": "Pravila privatnosti",
+  "reportErrorFallback": "Piši na contato@tonetisistemas.com.br",
+  "publicDomain": "Javno dobro",
+  "sacredArtZoom": "Povećaj sliku",
+  "audioChannelName": "Krunica u zvuku",
+  "remindersChannelName": "Podsjetnici za molitvu",
+  "sleepMusicLicense": "Glazba za spavanje",
+  "reportSubject": "Živa krunica – greška"
+}
