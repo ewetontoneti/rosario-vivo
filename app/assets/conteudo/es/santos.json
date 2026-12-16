@@ -729,82 +729,250 @@
  },
  "0701": {
   "nome": "San Junípero Serra, presbítero",
-  "texto": "Fraile franciscano nacido en 1713 en la isla de Mallorca, España. Era un respetado profesor de filosofía, pero dejó su cátedra para ser misionero en el Nuevo Mundo. Trabajó años en México y, ya pasados los cincuenta, partió hacia California, donde fundó misiones que dieron origen a ciudades como San Diego y San Francisco. Recorrió largas distancias a pie, a pesar de una llaga en la pierna que le hacía sufrir. Murió en 1784 y fue canonizado por el papa Francisco en 2015. Que hoy la edad y el cansancio no nos quiten las ganas de servir."
+  "texto": "Fraile franciscano nacido en 1713 en la isla de Mallorca, España. Era un respetado profesor de filosofía, pero dejó su cátedra para ser misionero en el Nuevo Mundo. Trabajó años en México y, ya pasados los cincuenta, partió hacia California, donde fundó misiones que dieron origen a ciudades como San Diego y San Francisco. Recorrió largas distancias a pie, a pesar de una llaga en la pierna que le hacía sufrir. Murió en 1784 y fue canonizado por el papa Francisco en 2015. Hoy, que la edad y el cansancio no te quiten las ganas de servir."
  },
  "0702": {
   "nome": "San Bernardino Realino, presbítero",
-  "texto": "Nació en 1530 en Carpi, Italia. Formado en derecho, ocupó cargos públicos e incluso fue juez. A los treinta y cuatro años ingresó en la Compañía de Jesús. Ya sacerdote, fue enviado a Lecce, en el sur de Italia, y allí permaneció el resto de su vida, como confesor, predicador y amigo de los pobres, los enfermos y los presos. Era tan querido que la ciudad lo consideraba su protector aun en vida. Murió en Lecce en 1616 y fue canonizado en 1947. Que sepamos florecer donde Dios nos ha plantado, con paciencia y fidelidad."
+  "texto": "Nació en 1530 en Carpi, Italia. Formado en derecho, ocupó cargos públicos e incluso fue juez. A los treinta y cuatro años ingresó en la Compañía de Jesús. Ya sacerdote, fue enviado a Lecce, en el sur de Italia, y allí permaneció el resto de su vida, como confesor, predicador y amigo de los pobres, los enfermos y los presos. Era tan querido que la ciudad lo consideraba su protector aun en vida. Murió en Lecce en 1616 y fue canonizado en 1947. Hoy, florece donde Dios te ha plantado, con paciencia y fidelidad."
  },
  "0703": {
   "nome": "Santo Tomás, apóstol",
-  "texto": "Tomás, llamado también Dídimo, fue uno de los Doce apóstoles. El Evangelio de Juan muestra su valentía cuando dijo: Vayamos también nosotros a morir con él (Jn 11,16). Sin embargo, se le recuerda sobre todo por su duda: ausente en la primera aparición de Jesús resucitado, quiso ver y tocar las heridas. Ocho días después, ante el Señor, hizo una de las más bellas profesiones de fe de la Biblia: ¡Señor mío y Dios mío! (Jn 20,28). La tradición dice que llevó el Evangelio a la India, donde se cree que murió mártir. Si hoy nuestra fe vacila, repitamos con Tomás: Señor mío y Dios mío."
+  "texto": "Tomás, llamado también Dídimo, fue uno de los Doce apóstoles. El Evangelio de Juan muestra su valentía cuando dijo: Vayamos también nosotros a morir con él (Jn 11,16). Sin embargo, se le recuerda sobre todo por su duda: ausente en la primera aparición de Jesús resucitado, quiso ver y tocar las heridas. Ocho días después, ante el Señor, hizo una de las más bellas profesiones de fe de la Biblia: ¡Señor mío y Dios mío! (Jn 20,28). La tradición dice que llevó el Evangelio a la India, donde se cree que murió mártir. Si hoy tu fe vacila, repite con Tomás: Señor mío y Dios mío."
  },
  "0704": {
   "nome": "Santa Isabel de Portugal",
-  "texto": "Princesa de Aragón, nacida hacia 1271, se casó joven con el rey Dionisio y fue reina de Portugal. Vivió un matrimonio difícil, pero conservó la paciencia y la oración. Se hizo conocida como pacificadora: más de una vez se interpuso entre su esposo y su hijo, el futuro Alfonso IV, para evitar la guerra. Cuidó de los pobres y los enfermos y, ya viuda, vivió junto a las clarisas de Coímbra. La tradición cuenta el milagro de las rosas, en que el pan que llevaba a los pobres se convirtió en flores. Murió en 1336, en Estremoz, en una última misión de paz. Hoy, seamos instrumentos de paz en nuestras familias."
+  "texto": "Princesa de Aragón, nacida hacia 1271, se casó joven con el rey Dionisio y fue reina de Portugal. Vivió un matrimonio difícil, pero conservó la paciencia y la oración. Se hizo conocida como pacificadora: más de una vez se interpuso entre su esposo y su hijo, el futuro Alfonso IV, para evitar la guerra. Cuidó de los pobres y los enfermos y, ya viuda, vivió junto a las clarisas de Coímbra. La tradición cuenta el milagro de las rosas, en que el pan que llevaba a los pobres se convirtió en flores. Murió en 1336, en Estremoz, en una última misión de paz. Hoy, sé instrumento de paz en tu familia."
  },
  "0705": {
   "nome": "San Antonio María Zaccaría, presbítero",
-  "texto": "Nació en Cremona, Italia, en 1502. Estudió medicina y atendió a los pobres enfermos, pero sintió que Dios lo llamaba a curar también las almas, y se hizo sacerdote. Fundó los Clérigos Regulares de San Pablo, conocidos como barnabitas, y una rama femenina, las Angélicas. Gran devoto de la Eucaristía y de san Pablo, impulsó la adoración del Santísimo Sacramento y la renovación de la vida cristiana en una época de mucha relajación. Murió muy joven, en 1539, a los treinta y seis años aproximadamente, y fue canonizado en 1897. Que nuestro trabajo diario sea también una forma de cuidar a las personas."
+  "texto": "Nació en Cremona, Italia, en 1502. Estudió medicina y atendió a los pobres enfermos, pero sintió que Dios lo llamaba a curar también las almas, y se hizo sacerdote. Fundó los Clérigos Regulares de San Pablo, conocidos como barnabitas, y una rama femenina, las Angélicas. Gran devoto de la Eucaristía y de san Pablo, impulsó la adoración del Santísimo Sacramento y la renovación de la vida cristiana en una época de mucha relajación. Murió muy joven, en 1539, a los treinta y seis años aproximadamente, y fue canonizado en 1897. Hoy, que tu trabajo diario sea también una forma de cuidar a las personas."
  },
  "0706": {
   "nome": "Santa María Goretti, virgen y mártir",
-  "texto": "Nació en 1890 en Corinaldo, Italia, en una familia pobre de campesinos. Tras la muerte de su padre, ayudó a su madre a cuidar la casa y a sus hermanos menores. En 1902, con solo once años, fue atacada por Alejandro, un joven vecino, cuando resistió un intento de violencia, y recibió varias puñaladas. Antes de morir perdonó a su agresor. Años después, en la cárcel, él se arrepintió, cambió de vida y estuvo presente en su canonización, celebrada por Pío XII en 1950. Que el perdón de María Goretti nos enseñe a no guardar rencor."
+  "texto": "Nació en 1890 en Corinaldo, Italia, en una familia pobre de campesinos. Tras la muerte de su padre, ayudó a su madre a cuidar la casa y a sus hermanos menores. En 1902, con solo once años, fue atacada por Alejandro, un joven vecino, cuando resistió un intento de violencia, y recibió varias puñaladas. Antes de morir perdonó a su agresor. Años después, en la cárcel, él se arrepintió, cambió de vida y estuvo presente en su canonización, celebrada por Pío XII en 1950. Que el perdón de María Goretti te enseñe hoy a no guardar rencor."
  },
  "0707": {
   "nome": "Beato Benedicto XI, papa",
-  "texto": "Nicolás Boccasini nació en Treviso, Italia, en 1240, en una familia humilde. Ingresó en la Orden de Predicadores, los dominicos, fue profesor y llegó a maestro general de la Orden. Más tarde fue hecho cardenal y, en 1303, elegido papa en un momento muy difícil, con conflictos entre la Iglesia y el rey de Francia. Tomó el nombre de Benedicto XI y buscó la reconciliación y la paz, con espíritu sencillo y humilde. Su pontificado duró menos de un año: murió en Perusa en 1304. Fue beatificado en el siglo XVIII. Que hoy busquemos la paz con mansedumbre."
+  "texto": "Nicolás Boccasini nació en Treviso, Italia, en 1240, en una familia humilde. Ingresó en la Orden de Predicadores, los dominicos, fue profesor y llegó a maestro general de la Orden. Más tarde fue hecho cardenal y, en 1303, elegido papa en un momento muy difícil, con conflictos entre la Iglesia y el rey de Francia. Tomó el nombre de Benedicto XI y buscó la reconciliación y la paz, con espíritu sencillo y humilde. Su pontificado duró menos de un año: murió en Perusa en 1304. Fue beatificado en el siglo XVIII. Hoy, busca la paz con mansedumbre."
  },
  "0708": {
   "nome": "San Kilian, obispo y mártir",
-  "texto": "Kilian fue un misionero irlandés que, hacia 686, viajó con sus compañeros Colmán y Totnán a Franconia, en la actual Alemania, y predicó el Evangelio en Wurzburgo, donde bautizó al duque local, Gozberto. Cuando Kilian le dijo al duque que su matrimonio con la viuda de su hermano no era lícito, se cuenta que la duquesa hizo matarlo a él y a sus compañeros hacia 689. Hoy pidamos a Dios valentía para decir la verdad con caridad."
+  "texto": "Kilian fue un misionero irlandés que, hacia 686, viajó con sus compañeros Colmán y Totnán a Franconia, en la actual Alemania, y predicó el Evangelio en Wurzburgo, donde bautizó al duque local, Gozberto. Cuando Kilian le dijo al duque que su matrimonio con la viuda de su hermano no era lícito, se cuenta que la duquesa hizo matarlo a él y a sus compañeros hacia 689. Hoy, pide a Dios valentía para decir la verdad con caridad."
  },
  "0709": {
   "nome": "San Agustín Zhao Rong, presbítero, y compañeros, mártires",
-  "texto": "Hoy la Iglesia recuerda a ciento veinte mártires de China, muertos entre los siglos XVII y XX: sacerdotes, religiosos, catequistas y muchos laicos, entre ellos niños y padres de familia. Agustín Zhao Rong era un soldado que escoltaba a un misionero arrestado; tocado por su fe, se convirtió, fue sacerdote y murió en la cárcel tras ser torturado, en 1815. Estos mártires fueron canonizados por san Juan Pablo II en el año 2000. Muestran que la fe cruza culturas y fronteras. Recemos hoy por los cristianos que aún sufren persecución en el mundo."
+  "texto": "Hoy la Iglesia recuerda a ciento veinte mártires de China, muertos entre los siglos XVII y XX: sacerdotes, religiosos, catequistas y muchos laicos, entre ellos niños y padres de familia. Agustín Zhao Rong era un soldado que escoltaba a un misionero arrestado; tocado por su fe, se convirtió, fue sacerdote y murió en la cárcel tras ser torturado, en 1815. Estos mártires fueron canonizados por san Juan Pablo II en el año 2000. Muestran que la fe cruza culturas y fronteras. Hoy, reza por los cristianos que aún sufren persecución en el mundo."
  },
  "0710": {
   "nome": "Santas Rufina y Secunda, vírgenes y mártires",
-  "texto": "Rufina y Secunda eran hermanas, cristianas de Roma, que dieron su vida por Cristo en el siglo III, durante las persecuciones contra los cristianos. La tradición dice que eran jóvenes de una familia noble, prometidas a jóvenes que abandonaron la fe por miedo; las hermanas, en cambio, decidieron permanecer fieles y consagrar su vida a Dios. Denunciadas, fueron arrestadas y martirizadas fuera de la ciudad, en la vía Cornelia. Desde la antigüedad, la Iglesia de Roma conserva su memoria. Que el ejemplo de las dos hermanas nos dé firmeza para no abandonar la fe cuando cuesta caro."
+  "texto": "Rufina y Secunda eran hermanas, cristianas de Roma, que dieron su vida por Cristo en el siglo III, durante las persecuciones contra los cristianos. La tradición dice que eran jóvenes de una familia noble, prometidas a jóvenes que abandonaron la fe por miedo; las hermanas, en cambio, decidieron permanecer fieles y consagrar su vida a Dios. Denunciadas, fueron arrestadas y martirizadas fuera de la ciudad, en la vía Cornelia. Desde la antigüedad, la Iglesia de Roma conserva su memoria. Que el ejemplo de las dos hermanas te dé firmeza para no abandonar la fe cuando cuesta caro."
  },
  "0711": {
   "nome": "San Benito, abad",
-  "texto": "Nació en Nursia, Italia, hacia 480. Joven estudiante en Roma, desanimado por la vida desordenada de la ciudad, se retiró a vivir como ermitaño en Subiaco. Poco a poco llegaron discípulos y, hacia 529, fundó el monasterio de Montecasino. Escribió una Regla para los monjes, llena de equilibrio y sentido común, que resume la vida en oración y trabajo. Sus monasterios conservaron durante siglos la fe y la cultura de Europa, y por eso Pablo VI lo proclamó patrono de Europa. Murió hacia 547. Que hoy sepamos unir oración y trabajo, sin prisa y sin pereza."
+  "texto": "Nació en Nursia, Italia, hacia 480. Joven estudiante en Roma, desanimado por la vida desordenada de la ciudad, se retiró a vivir como ermitaño en Subiaco. Poco a poco llegaron discípulos y, hacia 529, fundó el monasterio de Montecasino. Escribió una Regla para los monjes, llena de equilibrio y sentido común, que resume la vida en oración y trabajo. Sus monasterios conservaron durante siglos la fe y la cultura de Europa, y por eso Pablo VI lo proclamó patrono de Europa. Murió hacia 547. Hoy, une oración y trabajo, sin prisa y sin pereza."
  },
  "0712": {
   "nome": "Santos Luis Martin y Celia Guérin",
-  "texto": "Luis Martin era relojero y Celia Guérin encajera en Alençon, Francia. Se casaron en 1858 y tuvieron nueve hijos, cuatro de los cuales murieron pequeños. Las cinco hijas que sobrevivieron fueron todas religiosas, entre ellas santa Teresa del Niño Jesús. Vivieron su fe con sencillez: misa, oración en familia, caridad con los pobres y honradez en el trabajo. Celia murió de cáncer en 1877, y Luis crió solo a sus hijas hasta su muerte, en 1894. Fueron canonizados juntos por el papa Francisco en 2015. Que nuestros hogares sean lugares de fe, trabajo honrado y mucho amor."
+  "texto": "Luis Martin era relojero y Celia Guérin encajera en Alençon, Francia. Se casaron en 1858 y tuvieron nueve hijos, cuatro de los cuales murieron pequeños. Las cinco hijas que sobrevivieron fueron todas religiosas, entre ellas santa Teresa del Niño Jesús. Vivieron su fe con sencillez: misa, oración en familia, caridad con los pobres y honradez en el trabajo. Celia murió de cáncer en 1877, y Luis crió solo a sus hijas hasta su muerte, en 1894. Fueron canonizados juntos por el papa Francisco en 2015. Que tu hogar sea hoy un lugar de fe, trabajo honrado y mucho amor."
  },
  "0713": {
   "nome": "San Enrique",
-  "texto": "Enrique nació hacia 973 en Baviera, en la actual Alemania. Fue rey de Germania en 1002 y coronado emperador en Roma en 1014. A pesar de tanto poder, procuró gobernar con justicia y espíritu cristiano. Apoyó la reforma de la Iglesia, protegió los monasterios y fundó la diócesis de Bamberg, donde está sepultado. Su esposa, santa Cunegunda, también es venerada como santa. Murió en 1024 y fue canonizado en 1146. Muestra que se puede ser santo también en la política y en las grandes responsabilidades. Recemos hoy por quienes nos gobiernan."
+  "texto": "Enrique nació hacia 973 en Baviera, en la actual Alemania. Fue rey de Germania en 1002 y coronado emperador en Roma en 1014. A pesar de tanto poder, procuró gobernar con justicia y espíritu cristiano. Apoyó la reforma de la Iglesia, protegió los monasterios y fundó la diócesis de Bamberg, donde está sepultado. Su esposa, santa Cunegunda, también es venerada como santa. Murió en 1024 y fue canonizado en 1146. Muestra que se puede ser santo también en la política y en las grandes responsabilidades. Hoy, reza por quienes te gobiernan."
  },
  "0714": {
   "nome": "San Camilo de Lelis, presbítero",
-  "texto": "Nació en 1550 en Bucchianico, Italia. Fue un soldado de carácter fuerte y lo perdió todo en el juego. Se convirtió a los veinticinco años y, mientras se hacía curar una llaga en la pierna en un hospital de Roma, descubrió su vocación: cuidar a los enfermos como si cuidara al mismo Cristo. Se hizo sacerdote y fundó los Ministros de los Enfermos, los camilos, que llevan una cruz roja en el hábito. Murió en Roma en 1614. Es patrono de los enfermos, de los hospitales y de los trabajadores de la salud. Recemos hoy por quienes cuidan a los enfermos."
+  "texto": "Nació en 1550 en Bucchianico, Italia. Fue un soldado de carácter fuerte y lo perdió todo en el juego. Se convirtió a los veinticinco años y, mientras se hacía curar una llaga en la pierna en un hospital de Roma, descubrió su vocación: cuidar a los enfermos como si cuidara al mismo Cristo. Se hizo sacerdote y fundó los Ministros de los Enfermos, los camilos, que llevan una cruz roja en el hábito. Murió en Roma en 1614. Es patrono de los enfermos, de los hospitales y de los trabajadores de la salud. Hoy, reza por quienes cuidan a los enfermos."
  },
  "0715": {
   "nome": "San Buenaventura, obispo y doctor de la Iglesia",
-  "texto": "Nació en Bagnoregio, Italia, a comienzos del siglo XIII. Ingresó con los franciscanos y fue profesor en la Universidad de París, donde enseñó junto a los grandes maestros de su tiempo. En 1257 fue elegido ministro general de la Orden y, con sabiduría, ayudó a mantener unidos a los frailes. Escribió una vida de san Francisco y obras sobre el camino del alma hacia Dios. Fue nombrado cardenal y murió en 1274, durante el Concilio de Lyon. Se le llama el Doctor Seráfico, por unir inteligencia y amor. Que el estudio y la oración caminen juntos en nuestra vida."
+  "texto": "Nació en Bagnoregio, Italia, a comienzos del siglo XIII. Ingresó con los franciscanos y fue profesor en la Universidad de París, donde enseñó junto a los grandes maestros de su tiempo. En 1257 fue elegido ministro general de la Orden y, con sabiduría, ayudó a mantener unidos a los frailes. Escribió una vida de san Francisco y obras sobre el camino del alma hacia Dios. Fue nombrado cardenal y murió en 1274, durante el Concilio de Lyon. Se le llama el Doctor Seráfico, por unir inteligencia y amor. Que en tu vida el estudio y la oración caminen juntos."
  },
  "0716": {
   "nome": "Nuestra Señora del Monte Carmelo",
-  "texto": "El monte Carmelo, en Tierra Santa, es el lugar donde el profeta Elías defendió la fe en el verdadero Dios (1 Re 18). Allí, en el siglo XII, ermitaños cristianos empezaron a vivir en oración, bajo la protección de Nuestra Señora, y dieron origen a la Orden del Carmen. La fiesta de hoy da gracias a María por su protección a todos los que buscan a Dios en la oración. El escapulario del Carmen es signo de consagración a María y compromiso de vivir como cristiano. Que María nos enseñe hoy a escuchar a Dios en el silencio."
+  "texto": "El monte Carmelo, en Tierra Santa, es el lugar donde el profeta Elías defendió la fe en el verdadero Dios (1 Re 18). Allí, en el siglo XII, ermitaños cristianos empezaron a vivir en oración, bajo la protección de Nuestra Señora, y dieron origen a la Orden del Carmen. La fiesta de hoy da gracias a María por su protección a todos los que buscan a Dios en la oración. El escapulario del Carmen es signo de consagración a María y compromiso de vivir como cristiano. Que María te enseñe hoy a escuchar a Dios en el silencio."
  },
  "0717": {
   "nome": "Santos Mártires Escilitanos",
-  "texto": "Los mártires escilitanos fueron doce cristianos de la ciudad de Scilli, en el norte de África, juzgados en Cartago en el año 180. Su portavoz, Esperato, declaró con serena firmeza: No reconozco el imperio de este mundo, sino que sirvo a aquel Dios a quien ningún hombre ha visto. Ofrecido un plazo para reconsiderar, se negaron y fueron decapitados el 17 de julio. El acta de su juicio es el documento cristiano en latín más antiguo de África que lleva fecha. Hoy, seamos fieles a Cristo con la misma sencillez."
+  "texto": "Los mártires escilitanos fueron doce cristianos de la ciudad de Scilli, en el norte de África, juzgados en Cartago en el año 180. Su portavoz, Esperato, declaró con serena firmeza: No reconozco el imperio de este mundo, sino que sirvo a aquel Dios a quien ningún hombre ha visto. Ofrecido un plazo para reconsiderar, se negaron y fueron decapitados el 17 de julio. El acta de su juicio es el documento cristiano en latín más antiguo de África que lleva fecha. Hoy, sé fiel a Cristo con la misma sencillez."
  },
  "0718": {
   "nome": "Santa Sinforosa y sus siete hijos, mártires",
-  "texto": "Sinforosa vivió en Tívoli, cerca de Roma, en los primeros siglos del cristianismo, y el Martirologio Romano recuerda su martirio junto con sus hijos. La tradición dice que era viuda de un mártir y madre de siete jóvenes, y que, en tiempos del emperador Adriano, en el siglo II, se negó a ofrecer sacrificios a los dioses paganos. Ella y sus hijos habrían sido ejecutados por la fe. En la región de Tívoli su memoria se conserva desde la antigüedad. Sinforosa es ejemplo de las madres que transmiten la fe a sus hijos con su propia vida. Recemos hoy por las madres y los hijos."
+  "texto": "Sinforosa vivió en Tívoli, cerca de Roma, en los primeros siglos del cristianismo, y el Martirologio Romano recuerda su martirio junto con sus hijos. La tradición dice que era viuda de un mártir y madre de siete jóvenes, y que, en tiempos del emperador Adriano, en el siglo II, se negó a ofrecer sacrificios a los dioses paganos. Ella y sus hijos habrían sido ejecutados por la fe. En la región de Tívoli su memoria se conserva desde la antigüedad. Sinforosa es ejemplo de las madres que transmiten la fe a sus hijos con su propia vida. Hoy, reza por las madres y sus hijos."
  },
  "0719": {
   "nome": "Santa Macrina la Joven, virgen",
-  "texto": "Macrina nació hacia 327 en Capadocia, en la actual Turquía, en una familia de santos. Fue la hermana mayor de san Basilio Magno y de san Gregorio de Nisa, y tuvo gran influencia en la fe de sus hermanos. Tras la muerte de su prometido, decidió consagrarse a Dios. Convirtió la casa familiar, en el Ponto, en una comunidad de oración y trabajo, donde convivían mujeres ricas y antiguas sirvientas. Murió en 379, y su hermano Gregorio escribió su vida, donde cuenta cómo partió rezando en paz. Que hoy seamos, como Macrina, apoyo de fe para nuestra familia."
+  "texto": "Macrina nació hacia 327 en Capadocia, en la actual Turquía, en una familia de santos. Fue la hermana mayor de san Basilio Magno y de san Gregorio de Nisa, y tuvo gran influencia en la fe de sus hermanos. Tras la muerte de su prometido, decidió consagrarse a Dios. Convirtió la casa familiar, en el Ponto, en una comunidad de oración y trabajo, donde convivían mujeres ricas y antiguas sirvientas. Murió en 379, y su hermano Gregorio escribió su vida, donde cuenta cómo partió rezando en paz. Hoy, sé como Macrina un apoyo de fe para tu familia."
  },
  "0720": {
   "nome": "San Apolinar, obispo y mártir",
-  "texto": "Apolinar fue el primer obispo de Rávena, Italia, y vivió en los primeros siglos del cristianismo. La tradición dice que venía de Antioquía y que fue discípulo de san Pedro, quien lo habría enviado a anunciar el Evangelio. Sufrió persecuciones, cárcel y destierro, pero siempre volvió a cuidar de su comunidad, y por eso se le recuerda como mártir. Su memoria fue tan querida que, en el siglo VI, los cristianos levantaron en su honor la famosa basílica de Sant'Apollinare in Classe, cerca de Rávena. Que hoy no renunciemos a las personas que Dios nos ha confiado."
+  "texto": "Apolinar fue el primer obispo de Rávena, Italia, y vivió en los primeros siglos del cristianismo. La tradición dice que venía de Antioquía y que fue discípulo de san Pedro, quien lo habría enviado a anunciar el Evangelio. Sufrió persecuciones, cárcel y destierro, pero siempre volvió a cuidar de su comunidad, y por eso se le recuerda como mártir. Su memoria fue tan querida que, en el siglo VI, los cristianos levantaron en su honor la famosa basílica de Sant'Apollinare in Classe, cerca de Rávena. Hoy, no renuncies a las personas que Dios te ha confiado."
+ },
+ "0721": {
+  "nome": "San Lorenzo de Brindis, presbítero y doctor de la Iglesia",
+  "texto": "Nació en 1559 en Brindisi, Italia, e ingresó con los frailes capuchinos. Tenía una memoria impresionante y hablaba muchas lenguas, entre ellas el hebreo, lo que le ayudó a predicar y a explicar las Escrituras. Recorrió Europa como predicador, fue ministro general de la Orden y emprendió misiones de paz entre los gobernantes. Acompañó como capellán a las tropas cristianas en Hungría. Murió en Lisboa en 1619, durante una de esas misiones. Juan XXIII lo declaró doctor de la Iglesia. Que la Palabra de Dios sea hoy tu mejor alimento."
+ },
+ "0722": {
+  "nome": "Santa María Magdalena",
+  "texto": "María de Magdala fue liberada por Jesús de siete demonios (Lc 8,2) y empezó a seguirlo, sirviéndolo con sus bienes. Permaneció junto a la cruz cuando casi todos huyeron. En la mañana de Pascua fue al sepulcro, lloró, buscó al Señor y fue la primera en verlo resucitado; Jesús la llamó por su nombre y la envió a anunciarlo a los discípulos (Jn 20,11-18). Por eso se la llama apóstol de los apóstoles, y en 2016 el papa Francisco elevó su memoria a fiesta. Hoy, como ella, busca a Jesús con amor y anuncia que vive."
+ },
+ "0723": {
+  "nome": "Santa Brígida, religiosa",
+  "texto": "Nació en Suecia hacia 1303, en una familia noble. Se casó con Ulf Gudmarsson y tuvo ocho hijos, entre ellos santa Catalina de Suecia. Fue esposa y madre entregada, con una intensa vida de oración. Tras la muerte de su marido fundó la Orden del Santísimo Salvador y se trasladó a Roma, donde vivió en pobreza, ayudando a peregrinos y a pobres, y trabajó por el regreso del papa de Aviñón a Roma. Hizo una peregrinación a Tierra Santa y murió en Roma en 1373. Juan Pablo II la proclamó copatrona de Europa. Hoy, vive tu fe en cada etapa de la vida."
+ },
+ "0724": {
+  "nome": "San Charbel Makhlouf, presbítero",
+  "texto": "Youssef Makhlouf nació en 1828 en un pueblo de las montañas del Líbano. Ingresó en la Orden Libanesa Maronita y recibió el nombre de Charbel. Tras ser ordenado sacerdote, vivió en el monasterio de Annaya y pasó sus últimos veintitrés años como ermitaño, en oración, silencio y trabajo en el campo. Murió en la Nochebuena de 1898. Se le atribuyeron muchas gracias por su intercesión, y Pablo VI lo canonizó en 1977. Hoy, busca un momento de silencio para estar con Dios."
+ },
+ "0725": {
+  "nome": "Santiago, apóstol",
+  "texto": "Santiago, hijo de Zebedeo y hermano de san Juan, era pescador en Galilea cuando Jesús lo llamó (Mc 1,19-20). Se le llama el Mayor para distinguirlo del otro apóstol del mismo nombre. Con Pedro y Juan fue testigo de la Transfiguración y estuvo cerca de Jesús en Getsemaní. Fue el primero de los Doce en morir mártir, ejecutado por orden de Herodes Agripa (Hch 12,2), hacia el año 44. La tradición dice que anunció el Evangelio en España, y su sepulcro se venera en Santiago de Compostela, meta de peregrinos de todo el mundo. Hoy, bebe con valentía el cáliz del Señor."
+ },
+ "0726": {
+  "nome": "San Joaquín y Santa Ana, padres de la Virgen María",
+  "texto": "Los Evangelios no hablan de los padres de María, pero la tradición, a partir de un escrito cristiano del siglo II, cuenta que se llamaban Joaquín y Ana y que recibieron a su hija como respuesta a sus oraciones, ya en edad avanzada. En casa, María aprendió a confiar en Dios y a guardar su Palabra. La Iglesia los honra como los abuelos de Jesús. El papa Francisco estableció además, en julio, una Jornada Mundial de los Abuelos y de los Mayores. Hoy, da gracias a Dios por tus abuelos y por lo que te enseñaron."
+ },
+ "0727": {
+  "nome": "San Pantaleón, mártir",
+  "texto": "Pantaleón vivió en Nicomedia, en la actual Turquía, y era médico. La tradición cuenta que trabajó en la corte del emperador, se alejó de la fe y más tarde volvió a Cristo, y empezó a atender gratis a los enfermos, sobre todo a los pobres. Fue denunciado como cristiano y martirizado a comienzos del siglo IV, durante la persecución de Diocleciano. Tanto en Oriente como en Occidente se le venera como uno de los santos médicos, y muchos profesionales de la salud lo consideran su protector. Hoy, cuida de quienes sufren con generosidad, sin esperar nada a cambio."
+ },
+ "0728": {
+  "nome": "Santa Alfonsa de la Inmaculada Concepción, virgen",
+  "texto": "Anna Muttathupadathu nació en 1910 en Kerala, en el sur de la India, en una familia cristiana sirio-malabar. Perdió muy pronto a su madre. Ingresó en la congregación de las Hermanas Clarisas Franciscanas y recibió el nombre de Alfonsa. Su vida estuvo marcada por la enfermedad y mucho sufrimiento, que aceptó con paciencia y ofreció a Dios, siempre con una sonrisa para sus hermanas y alumnas. Murió en 1946, con solo treinta y cinco años. Benedicto XVI la canonizó en 2008, y fue la primera santa nacida en la India. Hoy, ofrece a Dios tus dolores con serenidad."
+ },
+ "0729": {
+  "nome": "Santa Marta, Santa María y San Lázaro",
+  "texto": "Marta, María y Lázaro eran hermanos y vivían en Betania, cerca de Jerusalén. Su casa era un lugar donde a Jesús le gustaba descansar entre amigos. Marta se afanaba en servir, María escuchaba la Palabra a los pies del Señor (Lc 10,38-42). Cuando Lázaro murió, Marta proclamó su fe: Yo creo que tú eres el Mesías, el Hijo de Dios (Jn 11,27), y Jesús resucitó a su amigo. En 2021 el papa Francisco quiso que los tres hermanos se celebraran juntos en este día. Que tu casa sea también lugar de acogida, de servicio y de escucha a Jesús."
+ },
+ "0730": {
+  "nome": "San Pedro Crisólogo, obispo y doctor de la Iglesia",
+  "texto": "Pedro nació en Imola, Italia, hacia 380 y fue obispo de Rávena, que en aquel tiempo era la capital del Imperio de Occidente. Se hizo famoso por sus homilías, breves, claras y llenas de calor, que el pueblo gustaba de escuchar. Por eso recibió el sobrenombre de Crisólogo, que significa palabra de oro. Se conservan muchos de estos sermones, que todavía se leen hoy en la Liturgia de las Horas. Murió hacia 450 y fue declarado doctor de la Iglesia. Que tus palabras de hoy sean pocas, verdaderas y llenas de bondad."
+ },
+ "0731": {
+  "nome": "San Ignacio de Loyola, presbítero",
+  "texto": "Nació en 1491 en el castillo de Loyola, en el País Vasco, España. Era un caballero vanidoso hasta que fue herido en la batalla de Pamplona, en 1521. Mientras se recuperaba leyó la vida de Cristo y las vidas de los santos y se convirtió. Rezando en Manresa escribió los Ejercicios Espirituales. Estudió en París, reunió compañeros y fundó la Compañía de Jesús, aprobada en 1540. Murió en Roma en 1556. Que todo lo que hagas hoy sea para mayor gloria de Dios."
+ },
+ "0801": {
+  "nome": "San Alfonso María de Ligorio, obispo y doctor de la Iglesia",
+  "texto": "Nació en Nápoles, Italia, en 1696. Fue un brillante abogado pero, tras perder un caso, dejó su carrera y se hizo sacerdote. En 1732 fundó la Congregación del Santísimo Redentor, los redentoristas, para evangelizar a los pobres del campo. Escribió libros muy populares, como Las glorias de María y Visitas al Santísimo Sacramento, y fue obispo de Sant'Agata de' Goti. Murió en 1787, a casi noventa y un años. Hoy, reza con la sencillez y la confianza que él enseñó."
+ },
+ "0802": {
+  "nome": "San Pedro Julián Eymard, presbítero",
+  "texto": "Nació en 1811 en La Mure, Francia. Tras algunos años como sacerdote diocesano y como religioso marista, sintió la llamada de dedicar su vida a la Eucaristía. En 1856 fundó la Congregación del Santísimo Sacramento, y más tarde una rama femenina, para promover la adoración y la comunión frecuente. Decía que la Eucaristía es el centro de la vida cristiana. Murió en 1868 y fue canonizado por Juan XXIII en 1962. En este día se puede recordar también a san Eusebio de Vercelli, obispo del siglo IV que defendió la fe contra el arrianismo. Hoy, busca un tiempo para adorar a Jesús."
+ },
+ "0803": {
+  "nome": "Santa Lidia",
+  "texto": "Lidia es una mujer del Nuevo Testamento. Natural de Tiatira, en Asia Menor, vendía púrpura, una tela cara, en la ciudad de Filipos, en Macedonia. Adoradora de Dios, estaba reunida en oración junto al río cuando oyó la predicación de san Pablo, y el Señor le abrió el corazón (Hch 16,14). Fue bautizada con toda su familia e insistió en que los misioneros se quedaran en su casa. Se la recuerda como la primera convertida conocida en Europa, y su casa fue lugar de reunión de la comunidad. Que hoy tu corazón esté abierto a la Palabra."
+ },
+ "0804": {
+  "nome": "San Juan María Vianney, presbítero",
+  "texto": "Nació en 1786 cerca de Lyon, Francia. Tuvo grandes dificultades en los estudios y estuvo a punto de no ser ordenado sacerdote. En 1818 fue enviado a la pequeña aldea de Ars, donde permaneció hasta su muerte. Rezaba mucho, vivía en pobreza y pasaba hasta dieciséis horas diarias en el confesonario, atendiendo a gente que venía de toda Francia. Con bondad y paciencia transformó la vida de la parroquia. Murió en 1859, fue canonizado en 1925 y es patrono de los párrocos. Hoy, reza por los sacerdotes que te sirven."
+ },
+ "0805": {
+  "nome": "La Dedicación de la Basílica de Santa María la Mayor",
+  "texto": "La Basílica de Santa María la Mayor, en Roma, es una de las iglesias más antiguas dedicadas a la Virgen María. Fue reconstruida por el papa Sixto III poco después del Concilio de Éfeso, en 431, que proclamó a María Madre de Dios. Sus antiguos mosaicos celebran justamente este misterio. La tradición cuenta que una nevada inesperada, en pleno verano romano, marcó el lugar de la iglesia, y por eso la fecha se recuerda también como Nuestra Señora de las Nieves. Hoy, confía tu hogar y tu familia a la Madre de Dios."
+ },
+ "0806": {
+  "nome": "La Transfiguración del Señor",
+  "texto": "Hoy la Iglesia celebra el día en que Jesús subió con Pedro, Santiago y Juan a un monte alto y se transfiguró ante ellos: su rostro brilló como el sol y sus vestidos se volvieron blancos como la luz. Aparecieron Moisés y Elías conversando con él, y una voz del cielo dijo: Este es mi Hijo amado; escúchenlo (Mt 17,5). Jesús quiso fortalecer a los discípulos antes de la Pasión mostrándoles un destello de su gloria. La tradición identifica el lugar con el monte Tabor. En los momentos difíciles, recuerda que la cruz no es la última palabra: vence la luz de Cristo."
+ },
+ "0807": {
+  "nome": "San Cayetano, presbítero",
+  "texto": "Cayetano de Thiene nació en Vicenza, Italia, en 1480. Estudió derecho y trabajó en Roma, pero dejó su carrera para hacerse sacerdote. Preocupado por el mal ejemplo de muchos sacerdotes, fundó en 1524 los clérigos regulares teatinos, que vivían en pobreza y confiaban por entero en la Providencia. Cuidó de los enfermos y ayudó a crear formas de crédito para librar a los pobres de la usura. Murió en Nápoles en 1547. Se le invoca como protector del pan y del trabajo. En este día recordamos también a san Sixto II, papa martirizado en 258. Hoy, reza por quienes buscan empleo."
+ },
+ "0808": {
+  "nome": "Santo Domingo de Guzmán, presbítero",
+  "texto": "Domingo de Guzmán nació hacia 1170 en Caleruega, España. Sacerdote, al pasar por el sur de Francia vio que muchos habían abandonado la fe por falta de buenos predicadores. Decidió anunciar el Evangelio viviendo en pobreza y estudiando a fondo la Palabra de Dios. Fundó la Orden de Predicadores, los dominicos, aprobada en 1216, y un monasterio de monjas. Murió en Bolonia en 1221. La tradición dice que difundió la oración del Rosario, que los dominicos siempre han promovido. Hoy, habla de Dios con la palabra y con el ejemplo."
+ },
+ "0809": {
+  "nome": "Santa Teresa Benedicta de la Cruz, virgen y mártir",
+  "texto": "Edith Stein nació en 1891 en Breslau, entonces en Alemania, en una familia judía. Llegó a ser una brillante filósofa. En su búsqueda de la verdad leyó la autobiografía de santa Teresa de Ávila y se convirtió; fue bautizada en 1922. Más tarde ingresó en el Carmelo, con el nombre de Teresa Benedicta de la Cruz. Por la persecución nazi fue trasladada a los Países Bajos, pero finalmente fue arrestada y asesinada en el campo de concentración de Auschwitz, en agosto de 1942. Fue canonizada en 1998 y es copatrona de Europa. Hoy, busca la verdad con el corazón abierto."
+ },
+ "0810": {
+  "nome": "San Lorenzo, diácono y mártir",
+  "texto": "Lorenzo era diácono de la Iglesia de Roma en tiempos del papa Sixto II y administraba los bienes de la comunidad y su ayuda a los pobres. Durante la persecución del emperador Valeriano, en 258, pocos días después del papa, también fue martirizado. La tradición cuenta que, cuando le ordenaron entregar los tesoros de la Iglesia, presentó a los pobres, los enfermos y los huérfanos, diciendo que ellos eran el verdadero tesoro. Se cuenta también que murió quemado en una parrilla. Es uno de los mártires más venerados de Roma. Hoy, ve en los pobres el tesoro de la Iglesia, pues Dios ama al que da con alegría (2 Co 9,7)."
+ },
+ "0811": {
+  "nome": "Santa Clara, virgen",
+  "texto": "Clara nació en Asís, Italia, hacia 1193, en una familia noble. Cautivada por la vida pobre de san Francisco, dejó su casa en 1212 y se consagró a Dios. Se estableció en el pequeño convento de San Damián, donde vivió más de cuarenta años en oración, pobreza y alegría, y dio origen a las clarisas. Luchó hasta el final para que sus hermanas pudieran vivir sin posesiones, y su Regla fue aprobada poco antes de su muerte, en 1253. La tradición cuenta que, con el Santísimo Sacramento en las manos, hizo huir a unos soldados que atacaban Asís. Que la sencillez de Clara ilumine hoy tus decisiones."
+ },
+ "0812": {
+  "nome": "Santa Juana Francisca de Chantal, religiosa",
+  "texto": "Nació en Dijon, Francia, en 1572. Se casó con el barón de Chantal y tuvo varios hijos. Quedó viuda joven, al morir su marido en un accidente de caza, y pasó por un gran dolor. Encontró en san Francisco de Sales un guía espiritual y con él fundó en 1610 la Orden de la Visitación, que acogía también a mujeres de salud frágil o de edad ya avanzada. Murió en 1641. Hoy, confía a Dios las pérdidas que todavía duelen."
+ },
+ "0813": {
+  "nome": "San Ponciano, papa, y San Hipólito, presbítero, mártires",
+  "texto": "Ponciano fue papa de 230 a 235. Bajo el emperador Maximino el Tracio fue deportado a Cerdeña, a trabajos forzados en las minas. Allí conoció a Hipólito, un presbítero y teólogo romano que se había opuesto a varios papas. Se cuenta que ambos se reconciliaron, y que Ponciano renunció a su cargo para que la Iglesia de Roma pudiera ser gobernada. Los dos murieron en la isla, agotados por las penalidades. Sus cuerpos fueron llevados después a Roma. Hoy, busca la reconciliación con aquellos de quienes estás distanciado."
+ },
+ "0814": {
+  "nome": "San Maximiliano María Kolbe, presbítero y mártir",
+  "texto": "Nació en Polonia en 1894 e ingresó en los franciscanos conventuales. Gran devoto de Nuestra Señora, fundó la Milicia de la Inmaculada y usó la prensa para evangelizar, incluso como misionero en Japón. Durante la Segunda Guerra Mundial fue arrestado por los nazis y llevado a Auschwitz. Cuando se eligió a un padre de familia para morir de hambre, Maximiliano se ofreció a morir en su lugar. Murió el 14 de agosto de 1941. El hombre al que salvó estuvo presente en su canonización, en 1982. Hoy, da un poco de tu vida por los demás."
+ },
+ "0815": {
+  "nome": "La Asunción de la Virgen María",
+  "texto": "Hoy la Iglesia celebra la Asunción de María: terminado el curso de su vida en la tierra, la Madre de Jesús fue llevada en cuerpo y alma a la gloria del cielo. Esta fe, vivida por los cristianos desde los primeros siglos, fue proclamada dogma por el papa Pío XII en 1950. María es la primera en participar plenamente de la resurrección de su Hijo, y en ella vemos el destino que Dios prepara para todos nosotros. Como ella misma cantó, todas las generaciones me llamarán bienaventurada (Lc 1,48). Hoy, mirando a María, renueva tu esperanza en la vida eterna."
+ },
+ "0816": {
+  "nome": "San Esteban de Hungría",
+  "texto": "Esteban nació hacia 975 y fue el primer rey cristiano de Hungría, coronado hacia el año 1000. Fue bautizado siendo joven y dedicó su reinado a afianzar la fe en su pueblo: fundó diócesis y monasterios, organizó el reino y procuró gobernar con justicia y caridad hacia los pobres. Dejó a su hijo, san Emerico, consejos sobre cómo ser un gobernante cristiano. Murió en 1038, el día de la Asunción, tras haber confiado el reino a Nuestra Señora. Es patrono de Hungría. Hoy, usa la autoridad que tengas para servir."
+ },
+ "0817": {
+  "nome": "San Jacinto, presbítero",
+  "texto": "Jacinto nació en Silesia, región de la actual Polonia, hacia 1185. Siendo aún joven sacerdote, conoció a santo Domingo en Roma e ingresó en la Orden de Predicadores. Volvió a su tierra y pasó su vida como incansable misionero, fundando conventos y anunciando el Evangelio en Polonia y en otras regiones del este y del norte de Europa. Por eso se le llama el apóstol del Norte. La tradición dice que, ante un ataque enemigo, salvó el Santísimo Sacramento y una imagen de Nuestra Señora. Murió en Cracovia en 1257. Hoy, no tengas miedo de llevar a Cristo adonde vayas."
+ },
+ "0818": {
+  "nome": "Santa Elena",
+  "texto": "Elena nació hacia 250 en Asia Menor, en una familia sencilla. Fue madre del emperador Constantino, que dio libertad a los cristianos. Llegó al cristianismo ya madura y vivió su fe con gran generosidad hacia los pobres. En su vejez peregrinó a Tierra Santa e hizo levantar iglesias en los lugares del nacimiento y de la ascensión de Jesús. La tradición dice que encontró la cruz de Cristo en Jerusalén. Murió hacia 330. En este día recordamos también a san Alberto Hurtado, sacerdote chileno que dedicó su vida a los pobres. Que nunca sea tarde para hacer grandes cosas por Dios."
+ },
+ "0819": {
+  "nome": "San Juan Eudes, presbítero",
+  "texto": "Nació en Normandía, Francia, en 1601. Sacerdote del Oratorio, se dedicó a las misiones populares, predicando en muchos pueblos y aldeas, y cuidó a las víctimas de la peste con riesgo de su vida. Fundó la Congregación de Jesús y María, los eudistas, para formar buenos sacerdotes, y la Orden de Nuestra Señora de la Caridad, para acoger a mujeres en dificultad. Fue gran promotor de la devoción a los Sagrados Corazones de Jesús y de María, para los que compuso misas y oraciones. Murió en 1680 y fue canonizado en 1925. Que hoy tu corazón se parezca un poco más al de Jesús."
+ },
+ "0820": {
+  "nome": "San Bernardo, abad y doctor de la Iglesia",
+  "texto": "Nació en 1090 cerca de Dijon, Francia. A los veintidós años ingresó en el monasterio de Císter, llevando consigo a unos treinta parientes y amigos. Poco después fundó la abadía de Claraval, que dirigió hasta su muerte. Gran predicador y consejero de papas y reyes, escribió hermosos textos sobre el amor de Dios y sobre Nuestra Señora, por lo que se le llama el Doctor Melifluo, de palabras dulces como la miel. Murió en 1153. Su consejo era: en las tormentas de la vida, mira a la estrella, invoca a María. En cualquier apuro de hoy, invoca a María."
+ },
+ "0821": {
+  "nome": "San Pío X, papa",
+  "texto": "Giuseppe Sarto nació en 1835 en Riese, Italia, en una familia pobre. Fue párroco, obispo de Mantua y patriarca de Venecia, y en 1903 fue elegido papa, con el lema Restaurar todas las cosas en Cristo. Impulsó la comunión frecuente y permitió que los niños la recibieran al llegar al uso de razón. Cuidó la catequesis, la música sagrada y la formación del clero. Murió en 1914, al comienzo de la Primera Guerra Mundial, entristecido por el conflicto. Fue canonizado en 1954. Hoy, busca a Jesús en la Eucaristía con la confianza de un niño."
+ },
+ "0822": {
+  "nome": "Santa María Reina",
+  "texto": "Una semana después de la Asunción, la Iglesia celebra a María como Reina del cielo y de la tierra. Es reina porque es la madre del Rey, Jesús, de quien el ángel dijo que su reino no tendrá fin (Lc 1,33), y porque estuvo unida a él en toda su obra de salvación. Su realeza no es de poder, sino de servicio y de intercesión. La fiesta fue instituida por el papa Pío XII en 1954, y Pablo VI la fijó en esta fecha. Es la Reina a quien saludamos cuando rezamos la Salve. Hoy, confíale tus necesidades, como un hijo que busca a su madre."
+ },
+ "0823": {
+  "nome": "Santa Rosa de Lima, virgen",
+  "texto": "Isabel Flores de Oliva nació en Lima, Perú, en 1586, y la llamaron Rosa por su belleza. Desde niña quiso consagrarse a Dios. Ayudó a su familia pobre con la costura y la jardinería y se hizo terciaria dominica, viviendo en oración y penitencia en una pequeña habitación en el patio de su casa. Allí también acogía y cuidaba a los enfermos y pobres de la ciudad. Murió en 1617, con solo treinta y un años. Fue la primera santa de América en ser canonizada y es patrona de América Latina. Que hoy tu amor a Dios se note en el cuidado de los necesitados."
+ },
+ "0824": {
+  "nome": "San Bartolomé, apóstol",
+  "texto": "Bartolomé figura entre los Doce apóstoles en los Evangelios y en los Hechos. Desde la antigüedad se le identifica con Natanael, a quien Felipe llevó a Jesús. Al verlo, el Señor dijo: Ahí tienen a un verdadero israelita, en quien no hay engaño (Jn 1,47). Sorprendido, Natanael respondió: Tú eres el Hijo de Dios. La tradición dice que, después de Pentecostés, predicó en tierras lejanas de Oriente, como Armenia, donde se cree que murió mártir. Hoy, sé como él: una persona sin doblez, de palabra honesta y corazón sincero."
+ },
+ "0825": {
+  "nome": "San Luis de Francia",
+  "texto": "Luis IX nació en 1214 y fue rey de Francia a los doce años, educado en la fe por su madre, Blanca de Castilla. Fue esposo fiel, padre de muchos hijos y gobernante justo, atento a los pobres, a quienes servía a menudo en persona. Hizo construir la Santa Capilla de París para guardar la corona de espinas de Cristo. Participó en dos cruzadas y murió de enfermedad cerca de Túnez en 1270. En este día recordamos también a san José de Calasanz, sacerdote que abrió las primeras escuelas gratuitas para niños pobres. Hoy, reza por quienes gobiernan y por quienes educan."
+ },
+ "0826": {
+  "nome": "Santa Teresa de Jesús Jornet e Ibars, virgen",
+  "texto": "Teresa Jornet nació en 1843 en Cataluña, España, en una familia de campesinos. Fue maestra e intentó la vida religiosa, pero su salud frágil le impidió continuar en su primer convento. En 1873, animada por un sacerdote, fundó las Hermanitas de los Ancianos Desamparados, para acoger a ancianos pobres y solos, tratándolos como miembros de la familia. La obra creció pronto y extendió casas por España y América Latina. Murió en 1897 y fue canonizada por Pablo VI en 1974. Hoy, muestra cariño y paciencia a los ancianos que viven contigo."
+ },
+ "0827": {
+  "nome": "Santa Mónica",
+  "texto": "Mónica nació en Tagaste, en el norte de África, hacia 331. Se casó con Patricio, hombre de carácter difícil y todavía pagano, al que ganó para la fe con paciencia. Sufrió mucho por su hijo Agustín, que llevaba una vida desordenada y seguía ideas contrarias a la fe. Rezó y lloró por él durante años, siguiéndolo hasta Italia. Un obispo la consoló diciéndole que el hijo de tantas lágrimas no se perdería. Vio la conversión y el bautismo de Agustín y murió en Ostia en 387. Hoy, no dejes de rezar por tus hijos y nietos."
+ },
+ "0828": {
+  "nome": "San Agustín, obispo y doctor de la Iglesia",
+  "texto": "Nació en 354 en Tagaste, en el norte de África. Inteligente e inquieto, fue maestro de retórica y vivió años lejos de la fe, buscando la verdad en distintas filosofías. En Milán, tocado por la predicación de san Ambrosio y por las oraciones de su madre, santa Mónica, se convirtió y fue bautizado en 387. Fue obispo de Hipona y escribió obras que marcaron a la Iglesia, como las Confesiones y La ciudad de Dios. Murió en 430. Una de sus frases es: Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti. Que hoy tu corazón descanse en Dios."
+ },
+ "0829": {
+  "nome": "El Martirio de San Juan Bautista",
+  "texto": "Hoy la Iglesia recuerda la muerte de Juan Bautista, el precursor de Jesús. Denunció al rey Herodes Antipas, que vivía con Herodías, la mujer de su hermano, y por eso fue encarcelado. Durante un banquete, la hija de Herodías bailó para el rey, que le prometió lo que pidiera; instruida por su madre, pidió la cabeza de Juan, y Herodes lo hizo decapitar (Mc 6,17-29). Juan murió fiel a la verdad, como había vivido. Él mismo dijo de Jesús: Es necesario que él crezca y que yo disminuya (Jn 3,30). Hoy, ten valor para ser fiel a la verdad, aun cuando cueste."
+ },
+ "0830": {
+  "nome": "San Félix y San Adaucto, mártires",
+  "texto": "Félix y Adaucto fueron mártires de Roma, a comienzos del siglo IV, durante la persecución de Diocleciano. La tradición cuenta que a Félix, sacerdote, lo llevaban a la muerte cuando un desconocido entre la multitud declaró en voz alta que también él era cristiano y pidió morir con él. Como no se sabía su nombre, empezó a llamarse Adaucto, que significa añadido. Ambos fueron sepultados juntos en una catacumba de la vía Ostiense, donde fueron venerados durante siglos. Hoy, ten el valor de declararte cristiano, aunque nadie te lo pregunte."
+ },
+ "0831": {
+  "nome": "San Ramón Nonato",
+  "texto": "Ramón nació hacia 1204 en Cataluña, España. Su apodo, Nonato, significa no nacido, porque vino al mundo mediante una operación quirúrgica tras morir su madre en el parto. Ingresó en la Orden de Nuestra Señora de la Merced, dedicada a liberar a los cristianos cautivos en el norte de África, e incluso se entregó como rehén. La tradición cuenta que, por predicar a los prisioneros, le cerraron los labios con un candado. Murió hacia 1240. Con frecuencia lo invocan las mujeres embarazadas. Hoy, reza por las madres que esperan un hijo."
  }
 }
