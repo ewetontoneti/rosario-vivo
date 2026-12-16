@@ -25,3 +25,11 @@ Todas marcadas **commune** (Comum do Missal), exceto onde a lecionário próprio
 
 ## Padroeira mariana (ponto 6)
 `nossa_senhora_aparecida` (id mantido) agora é **Madonna di Loreto** em `it/oracoes.json` e `it/novenas.json` (festa 10/12). Oração: *Preghiera per gli aviatori italiani* de São João Paulo II, 8/9/1979, texto de https://www.vatican.va/content/john-paul-ii/it/prayers/documents/hf_jp-ii_19790908_prayer-lauretana.html (Santa Sé, lido em 16/12/2026). Não achei oração em italiano no site do santuário nem na CEI; por isso usei o texto da Santa Sé. Novena: texto original em 9 dias, fatos: tradição da Santa Casa (1294, tradução hesitante), litanias lauretanas (Sisto V, 1587), Bento XV padroeira dos aviadores (1920), memória facultativa no Romano Geral (2019). Os fatos de datas devem ser conferidos no santuário (santuarioloreto.it).
+
+## Conferência 16/12/2026 (segunda passada)
+- **Leituras**: S. Francisco 4/10 (Gl 6,14-18; Sl 15; Mt 11,25-30) confirmado no Messale quotidiano Dehoniane (MQ online 2016-2021) e liturgia.silvestrini.org. Cirilo e Metodio (At 13,46-49; Lc 10,1-9) e Catarina (1Jo 1,5-2,2; Mt 11,25-30) mantidos como estavam: coerentes com o lecionário italiano, mas **não confirmados letra por letra** em fonte aberta. Não há conjunto próprio de GRC reaproveitável sem fonte.
+- **Ascensão no domingo**: prática pastoral italiana (7o domingo da Páscoa), sussidi diocesi di Como 2026; **Corpus Domini no domingo**: norma geral para onde não é de preceito; sem texto CEI achado (gcatholic IT segue como fonte).
+- **Imaculada em domingo do Advento**: pela norma geral passa a segunda 9/12; em 2024 a CEI pediu e obteve do Dicastério para o Culto a faculdade de celebrar em 8/12 (precedente de um ano, chiesacattolica.it). Nenhum caso em 2026-2027 (8/12/2026 é terça). Manter regra geral e rever quando cair em domingo (2030).
+- **S. Marino 3/9**: grau não confirmado; mantido como festa.
+- **VA Pallotti 22/1 e S. Vincenzo**: duas facultativas; aceitável, sem fonte de supressão.
+- **Oração de Loreto**: trocada pela *Preghiera alla Madonna di Loreto* de São João Paulo II, 10/12/1994 (dirigida a Maria, na Santa Casa), texto de vatican.va (Santa Sé). Fonte única (o santuário não publica texto citável). A oração dos aviadores (1979) foi retirada de oracoes.json. Alternativa lida: Bento XVI 1/9/2007 (voltada aos jovens da Agorà).
