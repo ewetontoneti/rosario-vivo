@@ -51,3 +51,22 @@ O `terco.json` do app só tem os títulos e referências dos mistérios (sem tex
 - Credo: F2 usa a forma tradicional do rosário ("umęczon", "ukrzyżowan", "pogrzebion"); a versão litúrgica atual diz "umęczony… ukrzyżowany, umarł i został pogrzebany". Ficou a tradicional, a que se reza no rosário. Decisão do dono se prefere a atual.
 - Pai-Nosso: a KEP deixou o "Amen" opcional; entra no rosário.
 - Ângelus no Tempo Pascal: a KEP manda rezar "Królowo nieba" no lugar (como no português).
+
+## Conferência (16/12) — status final por oração
+
+Método: o texto da KEP 2020 (opoka.org.pl, PDF integral) foi baixado e comparado frase a frase com oracoes.json por script.
+
+**CONFIRMADA (2 fontes):** pai_nosso, ave_maria — KEP 2020 + Modlitewnik oficial JMJ 2016 (papiez.wiara.pl).
+
+**UMA FONTE (texto oficial/único localizado):**
+- Texto oficial da KEP 2020 (verificado literalmente; é o texto obrigatório; 2ª fonte independente não localizada): salve_rainha, sob_a_vossa_protecao, lembrai_vos, angelus, regina_caeli, santo_anjo, eterno_descanso, o_meu_jesus, oracao_do_anjo_de_fatima, ladainha_nossa_senhora (Litania loretańska).
+- creio (Skład Apostolski, forma tradicional do rosário), gloria, magnificat, sinal: só o Modlitewnik oficial JMJ 2016 traz o texto (a KEP só remete). Wikipedia pl dá o Credo com "z Marii Panny" (forma antiga); mantido "z Maryi Panny".
+- alma_de_cristo: TEXTO CORRIGIDO nesta conferência para o de brewiarz.pl (© KEP/Pallottinum), https://brewiarz.pl/appendix/modlitwy/zbawiciel.php3. Parafia (czarnowasy.opole.opoka.org.pl) e adonai.pl trazem variantes menores ("W ranach swoich", "Od złego ducha"), por isso não contam como idênticas.
+- sao_miguel: TEXTO CORRIGIDO para o de katolik.pl (m.katolik.pl, "120 lat modlitwy papieża Leona XIII"); a 2ª fonte não pôde ser baixada.
+
+**PENDENTE / TRADUÇÃO NOSSA (sem 2 fontes):**
+- te_deum: o texto atual NÃO coincide com o oficial da Liturgia das Horas (brewiarz.pl usa "Tobie Cherubini i Serafini nieustannym głoszą pieniem"); o site bloqueou o acesso automático. Substituir pelo texto de brewiarz.pl por um revisor, ou retirar.
+- oracao_de_sao_francisco: existem várias versões polonesas; nenhuma fonte oficial lida. Revisor deve escolher uma.
+- Todas as demais (atos de fé/esperança/caridade/contrição, oferecimentos, bênçãos de mesa, orações a santos, orações "pelos...", nossa_senhora_aparecida — trocar por Matka Boża Częstochowska ou omitir, etc.): TRADUÇÃO NOSSA.
+
+Contagem (61 orações): CONFIRMADA 2; UMA FONTE 16; PENDENTE/TRADUÇÃO NOSSA 43 (inclui te_deum e oracao_de_sao_francisco).
