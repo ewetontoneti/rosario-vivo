@@ -28,14 +28,41 @@ void main() {
   test('es de país fora da lista vira calendário romano', () {
     expect(choose(const Locale('es', 'DE')), (AppLanguage.es, 'ROMANO'));
   });
-  test('en_US vira espanhol e Estados Unidos', () {
-    expect(choose(const Locale('en', 'US')), (AppLanguage.es, 'US'));
+  test('en_US vira inglês e Estados Unidos', () {
+    expect(choose(const Locale('en', 'US')), (AppLanguage.en, 'US'));
+  });
+  test('es_US continua espanhol e Estados Unidos', () {
+    expect(choose(const Locale('es', 'US')), (AppLanguage.es, 'US'));
+  });
+  test('en_PH vira inglês e Filipinas', () {
+    expect(choose(const Locale('en', 'PH')), (AppLanguage.en, 'PH'));
+  });
+  test('en_DE vira inglês e calendário romano', () {
+    expect(choose(const Locale('en', 'DE')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('en sem região vira inglês e calendário romano', () {
+    expect(choose(const Locale('en')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('língua sem suporte vira inglês e calendário romano', () {
+    expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('fil_PH vira inglês e Filipinas', () {
+    expect(choose(const Locale('fil', 'PH')), (AppLanguage.en, 'PH'));
+  });
+  test('pt_US continua português e Brasil', () {
+    expect(choose(const Locale('pt', 'US')), (AppLanguage.pt, 'BR'));
+  });
+  test('escolha manual de inglês num pt_BR dá calendário romano', () {
+    expect(choose(const Locale('pt', 'BR'), lang: AppLanguage.en), (
+      AppLanguage.en,
+      'ROMANO',
+    ));
   });
   test('ca_ES vira espanhol e Espanha', () {
     expect(choose(const Locale('ca', 'ES')), (AppLanguage.es, 'ES'));
   });
-  test('en_GB vira português e Brasil', () {
-    expect(choose(const Locale('en', 'GB')), (AppLanguage.pt, 'BR'));
+  test('en_GB vira inglês e Reino Unido', () {
+    expect(choose(const Locale('en', 'GB')), (AppLanguage.en, 'GB'));
   });
   test('portuguese_anywhere_keeps_brazil', () {
     for (final c in ['BR', 'PT', 'US']) {
@@ -64,6 +91,7 @@ void main() {
   test('dateLocale', () {
     expect(dateLocale(AppLanguage.pt), 'pt_BR');
     expect(dateLocale(AppLanguage.es), 'es');
+    expect(dateLocale(AppLanguage.en), 'en');
   });
 
   group('provedores', () {

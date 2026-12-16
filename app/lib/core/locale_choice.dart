@@ -10,33 +10,45 @@ const kSpanishCountries = {
   'DO', 'HN', 'CR', 'SV', 'NI', 'PA', 'UY', 'PR', 'GQ', 'US',
 };
 
+/// Países de língua inglesa que o app atende. Os EUA estão nas duas listas.
+const kEnglishCountries = {
+  'PH', 'US', 'NG', 'IN', 'UG', 'TZ', 'KE', 'CA', //
+  'GB', 'IE', 'AU', 'NZ', 'GH', 'ZM', 'MW', 'ZA',
+};
+
 /// Calendário geral, para quem usa o app em espanhol fora da lista.
 const kRomanCalendar = 'ROMANO';
 
 const kBrazilCalendar = 'BR';
 
-enum AppLanguage { pt, es }
+enum AppLanguage { pt, es, en }
 
 const kPrefLanguage = 'pref.language';
 const kPrefCalendarCountry = 'pref.calendarCountry';
 
-/// Idioma do app. Ordem: escolha manual; celular em `es`; celular em `pt`;
-/// outro idioma num país de língua espanhola; senão português.
+/// Idioma do app. Ordem: escolha manual; celular em `pt`; em `es`; em `en`;
+/// outro idioma num país de língua inglesa; num país de língua espanhola;
+/// qualquer outro caso, inglês.
 AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
   if (manual != null) return manual;
   switch (device.languageCode) {
-    case 'es':
-      return AppLanguage.es;
     case 'pt':
       return AppLanguage.pt;
+    case 'es':
+      return AppLanguage.es;
+    case 'en':
+      return AppLanguage.en;
   }
-  if (kSpanishCountries.contains(device.countryCode)) return AppLanguage.es;
-  return AppLanguage.pt;
+  final country = device.countryCode;
+  if (kEnglishCountries.contains(country)) return AppLanguage.en;
+  if (kSpanishCountries.contains(country)) return AppLanguage.es;
+  return AppLanguage.en;
 }
 
-/// País do calendário: `BR`, um código de [kSpanishCountries] ou `ROMANO`.
-/// Ordem: escolha manual; app em português → `BR`; app em espanhol com país
-/// do celular na lista → o país; senão `ROMANO`.
+/// País do calendário: `BR`, um código de [kSpanishCountries] ou de
+/// [kEnglishCountries], ou `ROMANO`. Ordem: escolha manual; português → `BR`;
+/// espanhol com país do celular em [kSpanishCountries] → o país; inglês com
+/// país em [kEnglishCountries] → o país; senão `ROMANO`.
 String resolveCalendarCountry({
   required AppLanguage lang,
   required Locale device,
@@ -45,17 +57,23 @@ String resolveCalendarCountry({
   if (manual != null &&
       (manual == kBrazilCalendar ||
           manual == kRomanCalendar ||
-          kSpanishCountries.contains(manual))) {
+          kSpanishCountries.contains(manual) ||
+          kEnglishCountries.contains(manual))) {
     return manual;
   }
   if (lang == AppLanguage.pt) return kBrazilCalendar;
   final country = device.countryCode;
-  if (country != null && kSpanishCountries.contains(country)) return country;
+  final list = lang == AppLanguage.es ? kSpanishCountries : kEnglishCountries;
+  if (country != null && list.contains(country)) return country;
   return kRomanCalendar;
 }
 
 /// Nome do idioma para o `DateFormat`.
-String dateLocale(AppLanguage l) => l == AppLanguage.es ? 'es' : 'pt_BR';
+String dateLocale(AppLanguage l) => switch (l) {
+  AppLanguage.pt => 'pt_BR',
+  AppLanguage.es => 'es',
+  AppLanguage.en => 'en',
+};
 
 /// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/`.
 String contentPath(String file, AppLanguage l) =>
@@ -70,6 +88,7 @@ final deviceLocaleProvider = Provider<Locale>(
 AppLanguage? manualLanguage(String? stored) => switch (stored) {
   'pt' => AppLanguage.pt,
   'es' => AppLanguage.es,
+  'en' => AppLanguage.en,
   _ => null,
 };
 

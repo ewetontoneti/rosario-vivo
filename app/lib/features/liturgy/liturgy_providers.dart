@@ -81,7 +81,9 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       }
       return PtLabels(ref.watch(ptNamesProvider).value ?? {}, code);
     }(),
-    AppLanguage.es => EsLabels(ref.watch(santoralNamesEsProvider).value ?? {}),
+    // TODO(en) Tarefa 2: textos litúrgicos em inglês.
+    AppLanguage.es ||
+    AppLanguage.en => EsLabels(ref.watch(santoralNamesEsProvider).value ?? {}),
   },
 );
 
