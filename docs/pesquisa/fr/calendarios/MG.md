@@ -1,23 +1,35 @@
-# Calendrier liturgique : Madagascar (MG)
+# Calendário litúrgico: Madagascar (MG)
 
-Statut : **conférence standard**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou ordo oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- https://www.lasalle.org/en/?p=8337 e ficha La Salle do B. Rafiringa («Madagascar : Memoria», 19/5) lida só como resumo de busca
+- https://rdb.mg/en/pastoral/saint-of-the-day/3227-saint-jacques-berthieu-en.html (Berthieu, 8/6, resumo de busca)
+- https://fr.allafrica.com/stories/202601050181.html (Epifania civil 6/1/2026, não é fonte litúrgica)
+- gcatholic: sem página para Madagascar.
 
-- **Épiphanie** : Dimanche.
-- **Ascension** : Jeudi (à confirmer).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (à confirmer).
-- **Autres solennités** : À confirmer auprès de la Conférence épiscopale de Madagascar.
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Sem regra confirmada: usado o Calendário Romano Geral (Epifania 6/1, Ascensão e Corpus Christi na quinta). Epifania em 6/1 vem só de reportagem civil; Ascensão e Corpus: não confirmados.
 
-- 22 août : Bienheureuse Victoire Rasoamanarivo (mémoire propre) — béatifiée 1989
-- Couleur : blanc pour toutes (rouge pour martyrs : Anuarite, Jean de Brébeuf et compagnons, Charles Lwanga, Denis, Isidore Bakanja).
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; memórias usam a leitura do dia.
 
-- https://www.aelf.org/calendrier/romain (général)
+- (nenhuma: só memórias)
+
+## Próprio nacional no JSON (3 entradas)
+
+- 19/05 raphael_louis_rafiringa_religious: Bienheureux Raphaël-Louis Rafiringa, religieux (memória, white), grau segundo a ficha La Salle
+- 08/06 jacques_berthieu_priest_martyr: Saint Jacques Berthieu, prêtre et martyr (facultativa, red), grau NÃO confirmado
+- 21/08 victoire_rasoamanarivo: Bienheureuse Victoire Rasoamanarivo (facultativa, white), grau NÃO confirmado; coexiste com São Pio X (memória)
+
+## Omissões, divergências e dúvidas
+
+- A data de Rafiringa no briefing (19/1) estava errada: ele morreu em 19/5/1919 e a ficha La Salle dá 19/5.
+- Berthieu: 8/6 é a data da morte e a festa da província jesuíta da França (outros jesuítas: 4/2); grau em Madagascar não confirmado.
+- Nenhum ordo da conferência episcopal (CEM) foi achado.
+- Conjunto pan-africano não aplicado (sem fonte).

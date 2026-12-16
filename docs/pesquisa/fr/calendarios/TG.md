@@ -1,26 +1,28 @@
-# Calendrier liturgique : Togo (TG)
+# Calendário litúrgico: Togo (TG)
 
-Statut : **conférence standard**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou ordo oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- (nenhuma; gcatholic sem página, busca web sem resultado)
 
-- **Épiphanie** : Dimanche.
-- **Ascension** : Jeudi (à confirmer).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (à confirmer).
-- **Autres solennités** : À confirmer.
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Sem regra confirmada: usado o Calendário Romano Geral (Epifania 6/1, Ascensão e Corpus Christi na quinta).
 
-- Aucun propre national confirmé : suivre le Calendrier romain général.
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; memórias usam a leitura do dia.
 
-- https://www.aelf.org/calendrier/romain (général)
+- (nenhuma)
 
-## Remarques
+## Próprio nacional no JSON (0 entradas)
 
-Aucun propre confirmé.
+(vazio)
+
+## Omissões, divergências e dúvidas
+
+- Nenhuma fonte encontrada: o gcatholic não tem página para Togo; a busca na internet não achou o calendário/ordo da conferência episcopal. O JSON repete o Calendário Romano Geral (propio vazio). Quando houver o ordo, preencher.
+- Conjunto pan-africano (Nossa Senhora Mãe da África, Mártires de Uganda, Tansi, Anuarite, Bakhita) não aplicado: nenhuma fonte o mostra para este país.

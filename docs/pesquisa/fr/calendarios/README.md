@@ -23,3 +23,14 @@ Fonte de todos os dados: gcatholic.org (2026 a 2028) e, onde existe, a API do AE
 
 - Duas entradas com o mesmo id no mesmo país não existem; entradas que movem um santo do Geral usam o mesmo id (o `propio` o substitui). Em CH e LU isso move São Pedro Canísio de 21/12 para 27/4.
 - Textos curtos, só fatos, sem trecho copiado; os de santos menos conhecidos (LU) merecem revisão.
+
+## Parte 2 (MG BI RW BF SN TG BJ GA CG)
+
+Fonte: só RW tem página no gcatholic; os outros 8 não têm página, e o AELF não tem zona africana (devolve o Geral). Nenhum ordo de conferência foi lido.
+
+### Regras de transferência não confirmadas
+
+- BI, BF, SN, TG, BJ, GA, CG: sem nenhuma fonte; JSON igual ao Calendário Romano Geral (Epifania 6/1, Ascensão e Corpus Christi na quinta).
+- MG: Geral mais 3 santos (Rafiringa, Berthieu, Victoire); regras de transferência não confirmadas.
+- RW: regras do gcatholic (Epifania, Ascensão, Corpus e Todos os Santos no domingo); ordo oficial não lido.
+- Móveis não codificados: RW Lwanga (domingo após o Corpus Christi), RW Kibeho em 2027, SN Popenguine (Pentecostes).

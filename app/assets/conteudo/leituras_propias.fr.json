@@ -151,5 +151,22 @@
     "ref": "Lc 10,1-9"
    }
   ]
+ },
+ "RW.our_lady_of_kibeho": {
+  "titulo": "Notre-Dame de Kibeho",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ga 4,4-7"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
  }
 }

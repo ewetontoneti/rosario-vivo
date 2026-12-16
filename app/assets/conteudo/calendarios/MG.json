@@ -1,0 +1,34 @@
+{
+ "codigo": "MG",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "raphael_louis_rafiringa_religious",
+   "nombre": "Bienheureux Raphaël-Louis Rafiringa, religieux",
+   "mes": 5,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "jacques_berthieu_priest_martyr",
+   "nombre": "Saint Jacques Berthieu, prêtre et martyr",
+   "mes": 6,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "victoire_rasoamanarivo",
+   "nombre": "Bienheureuse Victoire Rasoamanarivo",
+   "mes": 8,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  }
+ ]
+}

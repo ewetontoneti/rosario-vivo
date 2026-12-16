@@ -1,26 +1,37 @@
-# Calendrier liturgique : Rwanda (RW)
+# Calendário litúrgico: Ruanda (RW)
 
-Statut : **conférence standard**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou ordo oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- https://gcatholic.org/calendar/2026/RW-fr, /2027/RW-fr, /2028/RW-fr (comparados com o Calendário Romano Geral)
+- Ordo oficial existe (https://eglisecatholiquerwanda.org/IMG/pdf/ordo_pour_l_usage_du_rwanda_2024-_2025.pdf) mas o servidor devolveu 404: NÃO lido.
 
-- **Épiphanie** : Dimanche.
-- **Ascension** : Jeudi (à confirmer).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (à confirmer).
-- **Autres solennités** : À confirmer.
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Epifania no domingo; Ascensão no domingo; Corpus Christi no domingo; Todos os Santos passa para o domingo (`al_domingo: all_saints`, datas 1/11/2026, 7/11/2027, 5/11/2028 batem com o gcatholic).
 
-- Aucun propre national confirmé : suivre le Calendrier romain général.
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; memórias usam a leitura do dia.
 
-- https://www.aelf.org/calendrier/romain (général)
+- RW.our_lady_of_kibeho: commune (Nossa Senhora; Ga 4,4-7 / Lc 1,39-47), sem lecionário nacional
 
-## Remarques
+## Próprio nacional no JSON (6 entradas)
 
-Aucun propre confirmé.
+- 27/01 john_maria_muzeyi_martyr: Saint Jean-Marie Muzeyi, martyr (memória, red)
+- 26/05 denis_ssebuggwawo_and_andrew_kaggwa_martyrs: Saints Denis Ssebuggwawo et André Kaggwa, martyrs (memória, red)
+- 27/05 philip_neri_priest: Saint Philippe Néri, prêtre (memória, white; movido de 26/5)
+- 15/11 joseph_mukasa_balikuddembe_martyr: Saint Joseph Mukasa Balikuddembe, martyr (memória, red)
+- 28/11 our_lady_of_kibeho: Notre-Dame de Kibeho (solenidade, white)
+- 01/12 charles_de_foucauld_priest: Saint Charles de Foucauld, prêtre (memória, white)
+
+## Omissões, divergências e dúvidas
+
+- Fonte oficial pendente: dados só do gcatholic.
+- São Carlos Lwanga e companheiros: o gcatholic mostra solenidade em domingo móvel (14/6/2026, 6/6/2027, 25/6/2028; domingo depois do Corpus Christi). O motor não codifica isso; omitido, fica a memória de 3/6 do Geral. Pendente.
+- Kibeho: em 2027 o gcatholic desloca para 29/11 (28/11 é 1º domingo do Advento); regra não codificada.
+- Santa Ângela Mérici (27/1) continua como facultativa no mesmo dia de Muzeyi.
+- Santo Agostinho de Cantuária (27/5, facultativa) coexiste com Filipe Néri.

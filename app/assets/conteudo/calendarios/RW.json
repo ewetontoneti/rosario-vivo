@@ -1,0 +1,60 @@
+{
+ "codigo": "RW",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [
+  "all_saints"
+ ],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "john_maria_muzeyi_martyr",
+   "nombre": "Saint Jean-Marie Muzeyi, martyr",
+   "mes": 1,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "denis_ssebuggwawo_and_andrew_kaggwa_martyrs",
+   "nombre": "Saints Denis Ssebuggwawo et André Kaggwa, martyrs",
+   "mes": 5,
+   "dia": 26,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "philip_neri_priest",
+   "nombre": "Saint Philippe Néri, prêtre",
+   "mes": 5,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "joseph_mukasa_balikuddembe_martyr",
+   "nombre": "Saint Joseph Mukasa Balikuddembe, martyr",
+   "mes": 11,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_kibeho",
+   "nombre": "Notre-Dame de Kibeho",
+   "mes": 11,
+   "dia": 28,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "charles_de_foucauld_priest",
+   "nombre": "Saint Charles de Foucauld, prêtre",
+   "mes": 12,
+   "dia": 1,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
+}
