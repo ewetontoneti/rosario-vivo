@@ -56,7 +56,7 @@ for f, data in files():
         total += 1
         mine = c[LANG]
         other = max((v, k) for k, v in c.items() if k != LANG)
-        if other[0] > mine or mine < 0.12:
+        if other[0] >= mine*0.8 or mine < 0.12:
             bad += 1
             print(f'{f.name}{p}: n={n} {LANG}={mine:.2f} {other[1]}={other[0]:.2f} :: {t[:90]}')
 print(f'verificados={total} sinalizados={bad}')
