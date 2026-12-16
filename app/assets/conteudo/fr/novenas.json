@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Neuvaine de Noël",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Seigneur Dieu, Père plein de bonté, en ces jours nous préparons notre cœur à célébrer la naissance de votre Fils, Jésus. Comme Marie et Joseph, nous voulons attendre avec foi et accueillir avec joie. Éloignez de nous la hâte, le bruit et l’égoïsme qui volent le sens de Noël. Que notre maison devienne un petit Bethléem, où Jésus trouve une place et où personne ne se sente laissé dehors. Amen.",
+   "dias": [
+    {
+     "tema": "La longue attente",
+     "texto": "Pendant des siècles, le peuple d’Israël a attendu le Sauveur promis. Les prophètes ont tenu allumée cette espérance, même aux temps de l’exil et de la tristesse. Isaïe a annoncé : « Voici que la vierge est enceinte, elle enfantera un fils, et on lui donnera le nom d’Emmanuel » (Is 7, 14). Dieu n’oublie pas ses promesses, même si le temps paraît long. Nous aussi, nous connaissons l’attente : attendre la guérison d’une maladie, le retour d’un fils, la paix dans une famille blessée. L’Avent nous apprend à attendre sans nous décourager, comme celui qui garde sa lampe allumée. Qui espère en Dieu n’espère pas en vain. Prions aujourd’hui : Seigneur, donnez-nous patience et espérance dans nos attentes. Que le retard n’éteigne pas notre foi et que nous sachions reconnaître votre venue dans les petits signes de chaque jour."
+    },
+    {
+     "tema": "Marie dit oui",
+     "texto": "À Nazareth, une jeune fille simple reçut la visite de l’ange Gabriel. Dieu lui demandait quelque chose qu’elle ne pouvait comprendre tout entier : être la mère du Sauveur. Marie questionna, réfléchit, et répondit en toute confiance : « Voici la servante du Seigneur ; que tout m’advienne selon ta parole » (Lc 1, 38). Ce oui a ouvert au monde la porte de Jésus. Souvent, Dieu nous demande aussi des choses que nous ne comprenons pas : accepter un changement, prendre soin de quelqu’un, recommencer après une perte. Marie nous montre que faire confiance, ce n’est pas tout savoir, mais se remettre à celui qui nous aime. Prions aujourd’hui : Vierge Marie, apprenez-nous à dire oui à Dieu dans les situations de chaque jour, même quand le chemin n’est pas clair, et à garder dans notre cœur sa parole."
+    },
+    {
+     "tema": "Joseph, l’homme juste",
+     "texto": "Joseph était un charpentier de Nazareth, fiancé à Marie. Quand il apprit qu’elle attendait un enfant, il fut troublé et pensa se retirer en secret, pour ne pas l’exposer à la honte. Mais en songe l’ange lui dit : « Joseph, fils de David, ne crains pas de prendre chez toi Marie, ton épouse » (Mt 1, 20). Joseph s’éveilla et fit ce que Dieu demandait. Il n’a laissé aucune parole écrite, mais il a laissé un exemple : protéger, prendre soin, assumer. Il est le modèle des pères, des grands-parents, de tous ceux qui font vivre une famille par un travail silencieux. Prions aujourd’hui : Saint Joseph, apprenez-nous à écouter la voix de Dieu et à accomplir avec courage notre devoir. Protégez nos familles et donnez force à tous ceux qui s’occupent des autres sans attendre de reconnaissance."
+    },
+    {
+     "tema": "La visite à Élisabeth",
+     "texto": "Aussitôt après l’annonce de l’ange, Marie partit en hâte vers la montagne de Judée, pour rendre visite à sa cousine Élisabeth, qui, déjà âgée, attendait un fils. Quand Élisabeth entendit la salutation de Marie, l’enfant tressaillit de joie en elle, et elle s’écria : « Tu es bénie entre toutes les femmes, et le fruit de ton sein est béni » (Lc 1, 42). Marie porta Jésus dans une maison et la remplit de joie. Noël nous invite aussi à visiter : téléphoner à quelqu’un qui est seul, aller voir un malade, faire la paix avec un parent. Parfois une visite vaut mieux que bien des cadeaux. Prions aujourd’hui : Seigneur, faites de nous des porteurs de votre joie. Que ces jours-ci nous sachions sortir de nous-mêmes et apporter de l’affection à qui a besoin de compagnie."
+    },
+    {
+     "tema": "Le voyage à Bethléem",
+     "texto": "Sur l’ordre de l’empereur, tous devaient se faire recenser dans leur ville d’origine. Joseph, qui était de la famille de David, monta de Nazareth à Bethléem avec Marie, qui était enceinte (Lc 2, 4-5). Ce fut un voyage long et fatigant, par des routes difficiles. Le Fils de Dieu a voulu venir au monde au milieu des décisions des puissants et des désagréments des gens ordinaires. Il connaît nos voyages : déménagements, files d’attente, hôpitaux, allers et retours qui nous épuisent. Rien de tout cela n’échappe à son regard. Dieu marche avec nous même quand la route est dure. Prions aujourd’hui : Seigneur, accompagnez tous ceux qui sont en chemin, les migrants, ceux qui voyagent pour retrouver leur famille et ceux qui marchent vers la fin de leur vie. Donnez-leur force et une arrivée en paix."
+    },
+    {
+     "tema": "Il n’y avait pas de place",
+     "texto": "À Bethléem, le temps vint pour Marie d’accoucher. Elle mit au monde son fils premier-né, l’emmaillota et le coucha dans une mangeoire, « parce qu’il n’y avait pas de place pour eux dans la salle commune » (Lc 2, 7). Le Seigneur de l’univers est né parmi les animaux, loin du confort. Dès le commencement, Jésus s’est placé du côté des pauvres et de ceux qui ne trouvent pas de place. C’est une question pour nous : y a-t-il une place pour Jésus dans notre vie ? Y a-t-il une place pour le frère dans le besoin à notre table et dans notre temps ? Parfois la maison est pleine de choses, et le cœur plein de soucis. Prions aujourd’hui : Enfant Jésus, nous vous ouvrons la porte de notre maison. Apprenez-nous à accueillir les pauvres, les oubliés et ceux qui se sentent rejetés, car vous êtes en chacun d’eux."
+    },
+    {
+     "tema": "Les bergers",
+     "texto": "Cette nuit-là, des bergers veillaient sur leur troupeau dans les champs de Bethléem. C’étaient des hommes simples, peu considérés dans la société. C’est à eux que l’ange l’annonça en premier : « Voici que je vous annonce une grande joie, qui sera celle de tout le peuple : aujourd’hui vous est né un Sauveur » (Lc 2, 10-11). Les bergers ne restèrent pas immobiles ; ils allèrent en hâte et trouvèrent Marie, Joseph et l’enfant couché dans la mangeoire. Puis ils s’en retournèrent en glorifiant Dieu. Dieu aime se révéler aux humbles, à ceux qui travaillent de nuit, à ceux qui n’ont pas de titres. Un cœur disponible suffit. Prions aujourd’hui : Seigneur, donnez-nous la simplicité des bergers. Que nous ne remettions pas à plus tard la rencontre avec vous et que, comme eux, nous sachions dire aux autres la joie d’avoir trouvé le Sauveur."
+    },
+    {
+     "tema": "Le chant des anges",
+     "texto": "Avec l’ange apparut une troupe céleste innombrable, qui louait Dieu : « Gloire à Dieu au plus haut des cieux, et paix sur la terre aux hommes qu’il aime » (Lc 2, 14). La naissance de Jésus unit le ciel et la terre. La gloire de Dieu et la paix entre les personnes vont ensemble. Ce chant est repris à chaque messe, pour rappeler que la vraie paix naît de Dieu. Que de familles vivent Noël avec de vieilles blessures, que de pays souffrent de la guerre ! La paix commence petite : une parole douce, un pardon offert, un silence qui évite la dispute. Prions aujourd’hui : Prince de la paix, répandez votre paix sur le monde, sur les nations en guerre et sur nos foyers. Faites de nous des instruments de réconciliation en ce Noël."
+    },
+    {
+     "tema": "Dieu avec nous",
+     "texto": "Saint Jean résume le mystère de Noël en une phrase : « Et le Verbe s’est fait chair, il a habité parmi nous » (Jn 1, 14). Dieu n’est pas resté distant, à regarder de loin. Il s’est fait petit, fragile, dépendant des soins d’une mère. Il est l’Emmanuel, le Dieu avec nous, qui connaît de l’intérieur la faim, le froid, la fatigue, la joie et la douleur humaines. C’est pourquoi aucune de nos situations ne lui est étrangère. Devant la crèche, nous apprenons que la grandeur de Dieu est l’amour qui se rapproche. À la veille de Noël, laissons de côté ce qui n’est que décor et gardons l’essentiel : Jésus est avec nous. Prions aujourd’hui : Seigneur Jésus, qui vous êtes fait l’un de nous, renouvelez notre foi. Que ce Noël soit pour notre famille une vraie rencontre avec vous, qui dure bien après la fête."
+    }
+   ],
+   "oracaoFinal": "Enfant Jésus, Fils éternel du Père, qui avez voulu naître pauvre à Bethléem pour être proche de nous, venez habiter dans notre cœur et dans notre foyer. Bénissez nos familles, surtout les malades, les personnes âgées, ceux qui sont seuls et ceux qui passeront ce Noël dans la nostalgie. Donnez du pain à ceux qui ont faim et la paix à ceux qui vivent au milieu de la guerre. Que Marie, votre Mère, et saint Joseph, votre gardien, nous apprennent à vous accueillir avec simplicité. Recevez la demande que nous vous présentons aujourd’hui, si c’est pour notre bien. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Neuvaine à Notre-Dame Aparecida",
+   "festa": {
+    "mes": 10,
+    "dia": 12
+   },
+   "abertura": "Notre-Dame Aparecida, Mère de Dieu et notre Mère, nous voici, vos fils et vos filles, qui avons confiance en vous. Comme vous avez été trouvée dans les eaux du fleuve par de simples pêcheurs, venez à la rencontre de notre vie, avec ses luttes et ses espérances. Apprenez-nous à écouter Jésus, votre Fils, et à faire tout ce qu’il nous dira. Accueillez cette neuvaine et présentez à Dieu nos demandes. Amen.",
+   "dias": [
+    {
+     "tema": "Les filets vides",
+     "texto": "En l’année 1717, trois pêcheurs, Domingos Garcia, João Alves et Filipe Pedroso, furent chargés de se procurer du poisson pour la visite d’une autorité dans la région de Guaratinguetá. Ils jetèrent leurs filets dans le fleuve Paraíba do Sul, mais, pendant longtemps, ils ne prirent rien. Ils connaissaient bien la fatigue de travailler sans voir de résultat. Combien de fois nous aussi jetons-nous les filets et revenons les mains vides : au travail, en famille, dans la santé, dans les soucis pour nos enfants. Les pêcheurs n’abandonnèrent pas, et c’est justement au milieu de cette difficulté que Notre-Dame apparut. Prions aujourd’hui : Mère Aparecida, regardez ceux qui sont fatigués et découragés, les chômeurs et ceux qui travaillent beaucoup pour gagner peu. Ne nous laissez pas abandonner, et montrez-nous que Dieu est présent aussi aux heures de filets vides."
+    },
+    {
+     "tema": "Trouvée dans les eaux",
+     "texto": "En jetant le filet une fois de plus, les pêcheurs retirèrent du fleuve le corps d’une petite statue d’argile, sans tête. Ils jetèrent de nouveau le filet, et la tête vint. Ils joignirent les deux parties et reconnurent Notre-Dame. C’était une statue simple, brisée, restée longtemps au fond du fleuve. Dieu aime recueillir ce qui est brisé et lui rendre sa dignité. Notre vie aussi a des parties brisées : blessures, pertes, erreurs, relations rompues. Rien de cela n’est une raison de nous éloigner de Dieu ; au contraire, c’est là qu’il veut agir. Marie, avec son amour de mère, aide à rassembler les morceaux. Prions aujourd’hui : Notre-Dame Aparecida, vous qui êtes sortie entière des eaux, aidez-nous à reconstruire ce qui est brisé en nous et dans nos familles, avec patience et pardon."
+    },
+    {
+     "tema": "La pêche abondante",
+     "texto": "Après que la statue eut été recueillie, les pêcheurs jetèrent de nouveau les filets, et la pêche fut si grande qu’ils pouvaient à peine emporter les poissons. Le peuple y vit un signe de la bonté de Dieu par l’intercession de Marie. Nous nous souvenons de l’Évangile, quand Jésus dit à Pierre : « Avance au large, et jetez vos filets pour la pêche » (Lc 5, 4). Avec Jésus, le travail qui semblait inutile porte du fruit. Dieu n’oublie pas les besoins matériels de ses enfants : le pain, la maison, le travail. Mais la plus grande abondance qu’il nous donne est sa présence. Prions aujourd’hui : Mère Aparecida, présentez à Jésus les besoins de nos foyers. Que le pain ne manque sur aucune table, et que nous sachions partager avec générosité ce que nous recevons."
+    },
+    {
+     "tema": "Mère du peuple simple",
+     "texto": "La statue de Notre-Dame Aparecida est petite et de couleur sombre. Elle ne vient pas d’un palais, mais des mains de pauvres pêcheurs. Dès le début, ce sont les gens humbles qui l’ont accueillie : paysans, esclaves, muletiers, mères de famille. En elle, tous se sont sentis enfants, sans distinction de couleur, de condition ou de lieu. Marie ne choisit pas ses enfants selon l’apparence ; elle les aime tous du même cœur. Elle a chanté elle-même : « Il renverse les puissants de leurs trônes, il élève les humbles » (Lc 1, 52). Prions aujourd’hui : Mère Aparecida, qui accueillez tous, délivrez notre cœur de tout préjugé et de toute indifférence. Protégez les pauvres, les oubliés, ceux qui souffrent à cause de la couleur de leur peau ou de leur origine, et faites du monde une maison de frères."
+    },
+    {
+     "tema": "Une prière en famille",
+     "texto": "La statue resta dans la famille de l’un des pêcheurs. Les voisins commencèrent à s’y réunir pour réciter le chapelet devant elle. Ainsi, avant toute grande église, la dévotion est née dans une maison simple, en famille et entre voisins. Cela nous rappelle que le foyer est le premier lieu de la foi. C’est à la maison qu’on apprend à prier, à pardonner, à partager. Beaucoup d’entre nous ont appris le chapelet avec leur mère ou leur grand-mère. Aujourd’hui, quand la course effrénée sépare les familles, la prière en commun peut les réunir de nouveau. Prions aujourd’hui : Notre-Dame Aparecida, visitez nos maisons. Aidez-nous à prier ensemble, à nous parler avec tendresse et à transmettre la foi aux enfants et aux petits-enfants. Protégez les couples en crise et les familles divisées."
+    },
+    {
+     "tema": "L’Immaculée Conception",
+     "texto": "La petite statue trouvée dans le fleuve représente l’Immaculée Conception, c’est-à-dire Marie préservée du péché originel dès le premier instant de son existence, par la grâce de Dieu et en vue des mérites de Jésus. L’ange l’a saluée : « Réjouis-toi, comblée de grâce, le Seigneur est avec toi » (Lc 1, 28). Marie est toute à Dieu. Contempler sa pureté ne nous éloigne pas d’elle ; au contraire, cela montre ce que Dieu désire faire en nous : purifier notre cœur et le remplir de grâce. Par le baptême et la confession, il continue cette œuvre en chacun de nous. Prions aujourd’hui : Vierge Immaculée, aidez-nous à lutter contre le péché et à chercher la confession avec confiance. Donnez-nous un cœur pur, capable de voir Dieu dans les personnes et dans les choses simples."
+    },
+    {
+     "tema": "Reine et patronne du Brésil",
+     "texto": "Au fil des années, la dévotion à Notre-Dame Aparecida s’est répandue dans tout le pays. En 1904, la statue fut couronnée, et en 1930 le pape Pie XI la proclama patronne du Brésil. Marie n’est pas reine à la manière des puissants de ce monde ; elle règne en servant, comme son Fils. Être patronne, c’est protéger, intercéder, prendre soin. Le Brésil a beaucoup de richesses, mais aussi beaucoup de blessures : la violence, la faim, la corruption, l’inégalité. Marie nous invite à être des citoyens honnêtes et des frères solidaires. Prions aujourd’hui : Notre-Dame Aparecida, patronne du Brésil, intercédez pour notre nation. Éclairez ceux qui gouvernent, protégez les enfants et les personnes âgées, consolez les victimes de la violence et aidez-nous à construire un pays plus juste et fraternel."
+    },
+    {
+     "tema": "Les pèlerins",
+     "texto": "Chaque année, des millions de personnes se rendent au sanctuaire d’Aparecida. Beaucoup viennent de loin, certains à pied, d’autres en autocar ou en voiture, apportant remerciements, demandes et larmes. Le pèlerinage est une image de notre vie : nous sommes des pèlerins en route vers la maison du Père. En chemin, il y a la fatigue, mais aussi le partage, les chants et la solidarité entre inconnus. Même celui qui ne peut voyager peut être pèlerin dans son cœur, en s’unissant par la prière à ceux qui sont là-bas. L’important est de marcher avec Marie vers Jésus. Prions aujourd’hui : Mère Aparecida, accompagnez tous les pèlerins et protégez-les sur les routes. Souvenez-vous aussi de ceux qui, à cause de l’âge ou de la maladie, ne peuvent plus voyager. Que nous arrivions tous un jour, dans la joie, à la maison du Père."
+    },
+    {
+     "tema": "Faites tout ce qu’il vous dira",
+     "texto": "Aux noces de Cana, quand le vin vint à manquer, Marie s’en aperçut avant tous et en parla à Jésus. Puis elle dit à ceux qui servaient : « Tout ce qu’il vous dira, faites-le » (Jn 2, 5). Ce sont les dernières paroles de Marie rapportées dans les Évangiles, et elles résument toute sa mission : nous conduire à Jésus. La vraie dévotion à Notre-Dame ne s’arrête pas à elle ; elle passe par elle et parvient à son Fils. En terminant cette neuvaine, Marie nous demande d’écouter l’Évangile, de participer à la messe, de vivre la charité. Prions aujourd’hui : Mère Aparecida, vous qui avez remarqué le manque de vin à Cana, remarquez aussi ce qui manque dans notre vie et présentez-le à Jésus. Nous vous remercions pour toutes les grâces reçues et nous vous confions notre demande, ouverts à la volonté de Dieu."
+    }
+   ],
+   "oracaoFinal": "Ô Marie très sainte, Notre-Dame de la Conception Aparecida, Mère de Dieu et patronne du Brésil, nous vous remercions de votre présence affectueuse dans l’histoire de notre peuple. Regardez nos familles, nos malades, nos jeunes et nos aînés. Consolez ceux qui pleurent, fortifiez ceux qui sont découragés et ramenez ceux qui se sont éloignés de la foi. Présentez à Jésus la demande que nous vous confions aujourd’hui et aidez-nous à accepter, avec sérénité, la réponse de Dieu. Gardez le Brésil dans la paix et la justice. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Neuvaine de l’Immaculée Conception",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Dieu notre Père, plein de miséricorde, qui avez préparé à votre Fils une demeure digne en préservant la Vierge Marie de toute tache de péché, nous vous louons pour cette œuvre de votre amour. Pendant cette neuvaine, nous voulons contempler la beauté de Marie Immaculée et apprendre d’elle à vivre dans votre grâce. Purifiez notre cœur et accueillez notre prière. Amen.",
+   "dias": [
+    {
+     "tema": "Choisie depuis toujours",
+     "texto": "Avant que le monde existe, Dieu pensait déjà à chacun de nous avec amour. Saint Paul écrit que le Père « nous a choisis, dans le Christ, avant la fondation du monde, pour être saints et irréprochables devant lui » (Ep 1, 4). D’une manière unique, Dieu a choisi Marie pour être la mère de son Fils et l’a préparée à cette mission dès le premier instant de sa vie. L’Immaculée Conception nous rappelle que personne n’est au monde par hasard. Chaque personne a une place dans le cœur de Dieu et une mission à accomplir, même dans la vieillesse ou la maladie. Prions aujourd’hui : Seigneur, qui avez choisi Marie avec tant d’amour, aidez-nous à reconnaître que nous aussi nous sommes aimés et appelés par vous. Que nous découvrions, à chaque étape de la vie, ce que vous attendez de nous."
+    },
+    {
+     "tema": "Pleine de grâce",
+     "texto": "Quand l’ange Gabriel entra chez Marie, il ne l’appela pas par son nom, mais dit : « Réjouis-toi, comblée de grâce, le Seigneur est avec toi » (Lc 1, 28). Pleine de grâce veut dire pleine de l’amour de Dieu, sans aucune place vide occupée par le péché. Marie a tout reçu en don ; ce n’était pas son mérite, mais un cadeau du Seigneur, et elle a su le garder avec fidélité. Nous aussi, nous avons reçu la grâce au baptême. Elle grandit quand nous prions, quand nous communions, quand nous pratiquons la charité, et elle se perd quand nous nous éloignons de Dieu. Prions aujourd’hui : Marie, pleine de grâce, apprenez-nous à valoriser la vie de Dieu en nous. Aidez-nous à en prendre soin par la prière et les sacrements, et à revenir vite à Dieu chaque fois que nous tombons."
+    },
+    {
+     "tema": "La première promesse",
+     "texto": "Juste après le premier péché, quand l’être humain se cacha de Dieu, le Seigneur ne l’abandonna pas. Il annonça qu’il y aurait inimitié entre le serpent et la femme, entre sa descendance et la descendance du serpent (Gn 3, 15). L’Église voit dans ce passage la première annonce de la victoire du Christ sur le mal, victoire à laquelle Marie a une part particulière. Dès le commencement, Dieu avait un plan de salut. Même quand nous faillissons, il ne renonce pas à nous. L’Immaculée est le signe que le mal n’a pas le dernier mot. Prions aujourd’hui : Seigneur, qui n’avez pas abandonné l’humanité après le péché, donnez-nous confiance en votre miséricorde. Par l’intercession de Marie, délivrez-nous des tentations et fortifiez ceux qui luttent contre les vices et les mauvaises habitudes."
+    },
+    {
+     "tema": "La foi de l’Église",
+     "texto": "Pendant des siècles, les chrétiens ont cru que Marie avait été préservée du péché originel. Le 8 décembre 1854, le pape Pie IX déclara solennellement que c’est une vérité de foi : Marie, dès le premier instant de sa conception, par une grâce singulière de Dieu et en vue des mérites de Jésus Christ, fut préservée de toute tache du péché originel. Quatre ans plus tard, à Lourdes, sainte Bernadette entendit la Dame se présenter comme l’Immaculée Conception. Il est important de se rappeler que Marie aussi a été sauvée par Jésus, de manière anticipée et parfaite. Toute sa grandeur vient du Fils. Prions aujourd’hui : Seigneur, augmentez notre foi et notre amour pour l’Église. Que nous sachions accueillir avec humilité ce qu’elle nous enseigne, et que Marie nous conduise toujours plus près de Jésus."
+    },
+    {
+     "tema": "Un cœur pur",
+     "texto": "Jésus a dit : « Heureux les cœurs purs, car ils verront Dieu » (Mt 5, 8). La pureté du cœur, ce n’est pas seulement éviter les choses impures ; c’est avoir des intentions limpides, sans fausseté, sans arrière-pensées, sans rancune gardée. Marie a vécu ainsi : tout ce qu’elle faisait était pour Dieu et pour les autres. Le monde d’aujourd’hui remplit nos yeux et nos oreilles de bien des choses, pas toujours bonnes. Parfois le cœur devient lourd de jugements, d’envies et de blessures. L’Immaculée nous invite à un nettoyage intérieur, fait de prière, de confession et de pardon. Prions aujourd’hui : Vierge très pure, purifiez notre regard, nos paroles et nos pensées. Protégez les enfants et les jeunes de tout ce qui peut blesser leur innocence, et donnez-nous un cœur sincère."
+    },
+    {
+     "tema": "L’humble servante",
+     "texto": "Marie, la plus sainte des créatures, ne s’est jamais placée au-dessus des autres. Devant l’ange, elle s’est elle-même appelée servante : « Voici la servante du Seigneur » (Lc 1, 38). Dans son chant de louange, elle reconnaît : « Il s’est penché sur son humble servante » (Lc 1, 48). Plus elle est pleine de grâce, plus elle est humble. La vraie sainteté ne rend pas la personne orgueilleuse, mais la rend simple et disponible. Marie a passé la plus grande partie de sa vie cachée à Nazareth, dans les tâches de la maison, sans applaudissements. Notre vie ordinaire aussi, faite de petites tâches, peut être sainte. Prions aujourd’hui : Marie, humble servante du Seigneur, délivrez-nous de l’orgueil et de la vanité. Apprenez-nous à servir sans attendre de compliments, et à voir la valeur des petites choses faites avec amour."
+    },
+    {
+     "tema": "La nouvelle Ève",
+     "texto": "Les anciens Pères de l’Église comparaient Marie à Ève. Ève, en écoutant le serpent, désobéit à Dieu ; Marie, en écoutant l’ange, obéit avec foi. C’est pourquoi Marie est appelée la nouvelle Ève, mère de ceux qui vivent selon Dieu. Là où il y avait eu de la méfiance, elle a mis de la confiance ; là où il y avait eu un non, elle a dit oui. L’obéissance de Marie n’a pas été une soumission triste, mais la liberté de celle qui se confie à l’amour de Dieu. Nous aussi, chaque jour, nous choisissons entre écouter la voix de Dieu ou la voix de l’égoïsme. Chaque oui à Dieu répare un peu le monde. Prions aujourd’hui : Vierge Marie, nouvelle Ève, aidez-nous à choisir toujours le bien. Quand la tentation paraîtra forte, rappelez-nous que la volonté de Dieu est chemin de vie et de joie véritable."
+    },
+    {
+     "tema": "Mère de nous tous",
+     "texto": "Du haut de la croix, Jésus regarda sa Mère et le disciple qu’il aimait, et dit : « Femme, voici ton fils » ; puis au disciple : « Voici ta mère » (Jn 19, 26-27). À ce moment-là, Marie reçut pour enfants tous les disciples de Jésus, nous aussi. L’Immaculée n’est pas une figure lointaine, placée sur un autel élevé ; c’est une mère qui connaît les douleurs de ses enfants, parce qu’elle s’est tenue debout près de la croix. Elle sait ce que c’est que perdre, attendre, souffrir en silence. Nous pouvons lui confier nos angoisses comme un enfant se confie à sa mère. Prions aujourd’hui : Mère Immaculée, accueillez-nous comme vos enfants. Prenez soin des malades, de ceux qui sont en deuil, de ceux qui se sentent seuls, et ne laissez aucun de nous se perdre loin du chemin de Jésus."
+    },
+    {
+     "tema": "Signe d’espérance",
+     "texto": "Dans le livre de l’Apocalypse apparaît « un grand signe dans le ciel : une Femme, enveloppée de soleil, la lune sous ses pieds, et sur la tête une couronne de douze étoiles » (Ap 12, 1). L’Église voit aussi dans cette femme la figure de Marie. Elle est un signe d’espérance : ce que Dieu a fait en elle, il veut l’achever en nous. Marie Immaculée est le commencement de la nouvelle création, la preuve que l’amour de Dieu est plus fort que le péché. En terminant cette neuvaine, regardons-la comme on regarde le port au bout du voyage. Prions aujourd’hui : Vierge Immaculée, signe d’espérance, accompagnez-nous jusqu’à la fin de notre vie. Aidez-nous à vivre dans la grâce de Dieu, et accueillez la demande que nous portons dans notre cœur, selon la volonté du Père."
+    }
+   ],
+   "oracaoFinal": "Vierge Marie, conçue sans péché, toute belle et pleine de grâce, nous vous louons pour l’œuvre merveilleuse que Dieu a accomplie en vous. Regardez avec bonté ceux qui, comme nous, tombent si souvent et se relèvent. Aidez-nous à aimer la pureté, à fuir le péché et à nous confier à la miséricorde de votre Fils. Protégez nos familles et l’Église. Recevez la demande que nous vous confions dans cette neuvaine et présentez-la à Dieu, qui fait tout concourir à notre bien. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Neuvaine à saint Antoine",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Dieu de bonté, qui avez donné à saint Antoine un grand amour pour votre Parole et pour les pauvres, nous vous remercions pour cet ami que le peuple aime tant. Dans cette neuvaine, nous voulons apprendre de lui à nous confier à vous, à servir les nécessiteux et à chercher, avant tout, votre Royaume. Par son intercession, accueillez notre prière. Amen.",
+   "dias": [
+    {
+     "tema": "Fernand de Lisbonne",
+     "texto": "Saint Antoine naquit à Lisbonne, au Portugal, vers l’an 1195, et reçut au baptême le nom de Fernand. Il venait d’une famille aisée et étudia à l’école de la cathédrale. Encore jeune, il sentit que Dieu l’appelait à une vie entièrement consacrée à lui et entra chez les chanoines réguliers de saint Augustin, d’abord à Lisbonne, puis à Coimbra. Il y consacra des années à l’étude de l’Écriture sainte et à la prière. Ce temps caché prépara le grand prédicateur qu’il serait plus tard. Dieu ne gaspille jamais les années de préparation. Prions aujourd’hui : Saint Antoine, aidez-nous à entendre l’appel de Dieu à chaque étape de la vie. Bénissez les jeunes qui cherchent leur chemin et donnez-leur la générosité de répondre au Seigneur."
+    },
+    {
+     "tema": "Le courage des martyrs",
+     "texto": "À Coimbra, Fernand connut quelques frères franciscains, des hommes pauvres et joyeux. En 1220 arrivèrent à Coimbra les corps de cinq de ces frères, tués au Maroc pour avoir annoncé l’Évangile. Cet événement toucha profondément le jeune chanoine. Il désira lui aussi donner sa vie pour le Christ. Il demanda à entrer dans l’ordre de saint François et reçut le nom d’Antoine. Il quitta la sécurité qu’il avait pour embrasser une vie simple et missionnaire. Parfois, un exemple de foi nous réveille et nous fait revoir nos priorités. Prions aujourd’hui : Saint Antoine, donnez-nous le courage de vivre la foi sans crainte. Fortifiez les chrétiens persécutés dans le monde entier et aidez-nous à laisser de côté ce qui nous empêche de suivre Jésus de tout notre cœur."
+    },
+    {
+     "tema": "Quand les plans changent",
+     "texto": "Frère Antoine partit pour le Maroc comme missionnaire, mais il y tomba gravement malade et dut revenir. Sur le chemin du retour, une tempête dévia le navire, qui échoua en Sicile, dans le sud de l’Italie. Rien ne se passa comme il l’avait prévu. Mais c’est justement par ce chemin inattendu que Dieu le conduisit auprès de saint François et vers la mission qu’il lui réservait. Combien de fois nos plans s’effondrent : une maladie, un déménagement, une perte. Tout semble avoir mal tourné. Saint Antoine nous enseigne à croire que Dieu sait écrire droit même par des chemins que nous n’avons pas choisis. Prions aujourd’hui : Saint Antoine, aidez-nous à accepter dans la paix les changements que nous n’attendions pas. Donnez-nous la confiance que Dieu guide notre vie, même quand le vent souffle contre nous."
+    },
+    {
+     "tema": "Caché et humble",
+     "texto": "En 1221, Antoine participa à un grand rassemblement des frères à Assise, où se trouvait aussi saint François. Personne ne savait qui il était ni ne connaissait sa formation. Il fut envoyé dans un petit ermitage à Montepaolo, où il vivait en prière et faisait de modestes services, sans dire à personne combien il avait étudié. Il y passa environ un an dans le silence. Antoine ne chercha pas à se faire remarquer ; il préféra servir là où on l’avait placé. L’humilité est le fondement de toutes les vertus, parce qu’elle laisse de la place à l’action de Dieu. Prions aujourd’hui : Saint Antoine, délivrez-nous du besoin de paraître et d’être loués. Apprenez-nous à bien faire les petites tâches, avec joie, et à laisser Dieu montrer, au moment voulu, les dons qu’il nous a faits."
+    },
+    {
+     "tema": "La parole qui touche",
+     "texto": "Un jour, lors d’une ordination à Forlì, il manqua quelqu’un pour prêcher, et les supérieurs demandèrent à Antoine de parler. Tous furent émerveillés de la sagesse et du feu de ses paroles. À partir de là, il fut envoyé prêcher en Italie et dans le sud de la France. Des foules venaient l’écouter ; beaucoup se convertissaient, rendaient ce qu’ils avaient volé et se réconciliaient avec leurs ennemis. Antoine prêchait par sa vie avant de prêcher par sa bouche. Il disait, dans ses sermons, que la parole a de la force quand les actes parlent. Prions aujourd’hui : Saint Antoine, que nos paroles soient vraies et nos attitudes cohérentes avec la foi. Bénissez les prêtres, les catéchistes et tous ceux qui annoncent l’Évangile, afin qu’ils touchent les cœurs."
+    },
+    {
+     "tema": "Ami de la Parole de Dieu",
+     "texto": "Saint Antoine connaissait si bien la Bible qu’il semblait l’avoir tout entière dans le cœur. Saint François lui-même lui écrivit une lettre l’autorisant à enseigner la théologie aux frères, à condition de ne pas éteindre en eux l’esprit de prière. En 1946, le pape Pie XII le déclara docteur de l’Église, avec le titre de Docteur évangélique. Son grand amour était la Parole de Dieu, lue, méditée et vécue. Le psalmiste prie : « Ta parole est la lumière de mes pas, la lampe de ma route » (Ps 118, 105). Prions aujourd’hui : Saint Antoine, éveillez en nous l’amour de l’Écriture sainte. Aidez-nous à lire un peu d’Évangile chaque jour, à le laisser éclairer nos décisions et à le garder dans notre cœur comme un trésor."
+    },
+    {
+     "tema": "Père des pauvres",
+     "texto": "Saint Antoine avait une grande compassion pour les pauvres. Dans ses prédications, il défendait ceux qui étaient exploités par les usuriers et les collecteurs injustes, et demandait aux riches de partager. C’est pourquoi, au fil des siècles, est née la coutume du pain de saint Antoine : offrir de la nourriture aux nécessiteux en remerciement d’une grâce reçue. C’est une belle dévotion, parce qu’elle transforme la gratitude en charité. Jésus a dit : « Chaque fois que vous l’avez fait à l’un de ces plus petits de mes frères, c’est à moi que vous l’avez fait » (Mt 25, 40). Prions aujourd’hui : Saint Antoine, ami des pauvres, ouvrez notre cœur à ceux qui ont faim. Ne permettez pas que le pain manque dans nos maisons, et apprenez-nous à partager ce que nous avons avec ceux qui ont moins."
+    },
+    {
+     "tema": "Ce qui est perdu",
+     "texto": "Le peuple invoque saint Antoine pour retrouver les objets perdus. La tradition raconte qu’un novice emporta sans permission un livre de psaumes du saint et que, après la prière de celui-ci, il se sentit poussé à le rendre. Mais il y a des pertes plus grandes que celles des objets : la foi qui s’est refroidie, la paix qui a disparu, un enfant qui s’est éloigné, l’espérance qui s’en est allée. Saint Antoine, qui a tant travaillé à la conversion des personnes, est aussi un intercesseur pour que nous retrouvions ce qui est le plus important. Le peuple le rappelle aussi comme protecteur des fiancés et des familles. Prions aujourd’hui : Saint Antoine, aidez-nous à retrouver ce que nous avons perdu, surtout la foi, la paix et l’amour. Protégez les couples, les fiancés et les familles, et ramenez à Dieu ceux qui s’en sont éloignés."
+    },
+    {
+     "tema": "Une mort sereine",
+     "texto": "Épuisé par le travail et la maladie, saint Antoine mourut près de Padoue, en Italie, le 13 juin 1231, à environ trente-six ans. La tradition raconte que, près de la fin, il dit à ses frères qu’il voyait son Seigneur. Sa sainteté était si connue qu’il fut canonisé moins d’un an plus tard, en 1232. Il a peu vécu, mais il a vécu intensément pour Dieu. La vie ne se mesure pas seulement aux années, mais à l’amour que nous y mettons. En terminant cette neuvaine, nous demandons la grâce de bien vivre chaque jour que Dieu nous donne et de nous préparer avec sérénité à la rencontre avec lui. Prions aujourd’hui : Saint Antoine, obtenez-nous la grâce d’une vie fidèle et d’une mort dans la paix. Présentez à Dieu la demande que nous vous confions."
+    }
+   ],
+   "oracaoFinal": "Glorieux saint Antoine, prêtre et prédicateur de l’Évangile, ami des pauvres et des affligés, nous recourons à votre intercession avec confiance. Vous qui avez tant aimé la Parole de Dieu, aidez-nous à la vivre au quotidien. Veillez sur nos familles, sur ceux qui cherchent du travail, sur les malades et sur ceux qui ont perdu l’espérance. Présentez à Jésus la demande que nous portons dans notre cœur et obtenez-nous la grâce d’accepter la volonté de Dieu. Que, à votre exemple, nous soyons généreux envers les nécessiteux. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Neuvaine à saint Joseph",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Glorieux saint Joseph, époux de la Vierge Marie et gardien de Jésus, nous vous choisissons comme protecteur de notre famille. Vous qui avez pris soin avec amour du Fils de Dieu et de sa Mère, prenez soin de nous aussi. Dans cette neuvaine, nous voulons apprendre de votre silence, de votre travail et de votre foi. Accueillez nos demandes et présentez-les à Dieu. Amen.",
+   "dias": [
+    {
+     "tema": "L’homme juste",
+     "texto": "L’Évangile présente saint Joseph en un seul mot : « Joseph, son époux, était un homme juste » (Mt 1, 19). Dans la Bible, le juste est celui qui vit selon la volonté de Dieu, avec droiture et bonté. Quand Joseph apprit que Marie attendait un enfant et qu’il ne comprenait pas encore le mystère, il ne voulut pas l’exposer à la honte. Sa justice était pleine de miséricorde. Il n’agit ni par colère ni par crainte de ce que diraient les autres, mais chercha le bien de Marie. Quelle belle leçon pour nous, qui jugeons si souvent trop vite. Être juste, ce n’est pas être dur, c’est être fidèle à Dieu et bon envers le prochain. Prions aujourd’hui : Saint Joseph, homme juste, apprenez-nous à agir avec honnêteté et miséricorde. Délivrez-nous des jugements hâtifs et donnez-nous un cœur droit."
+    },
+    {
+     "tema": "Obéissant au songe de Dieu",
+     "texto": "En songe, l’ange du Seigneur révéla à Joseph que l’enfant que Marie attendait venait de l’Esprit Saint. Et l’Évangile dit : « Quand Joseph se réveilla, il fit ce que l’ange du Seigneur lui avait prescrit » (Mt 1, 24). Joseph ne discuta pas, ne remit pas à plus tard, ne demanda pas d’autres preuves. Il crut et agit. Souvent nous savons ce que Dieu nous demande, mais nous le remettons à plus tard : le pardon que nous devons donner, la confession que nous différons, la visite que nous n’avons pas faite. Joseph nous enseigne l’obéissance prompte, qui naît de la confiance. Qui obéit à Dieu ne perd pas sa liberté ; il trouve le bon chemin. Prions aujourd’hui : Saint Joseph, aidez-nous à écouter la voix de Dieu dans notre conscience et à mettre en pratique, sans tarder, ce qu’il nous demande."
+    },
+    {
+     "tema": "Époux de Marie",
+     "texto": "Joseph prit Marie chez lui et vécut avec elle un amour pur, respectueux et fidèle. Il fut le compagnon de toutes les heures : dans la joie de la naissance de Jésus, dans les voyages, dans les difficultés et dans le travail de chaque jour. Entre eux il y avait confiance, dialogue et un même amour de Dieu. La Sainte Famille est un modèle pour les couples d’aujourd’hui. Le mariage n’est pas fait seulement de grands moments, mais de petites attentions, de patience et de pardon renouvelé. Beaucoup de couples sont ensemble depuis des décennies et savent la valeur de cette fidélité. Prions aujourd’hui : Saint Joseph, époux fidèle, bénissez les couples. Donnez-leur de la patience dans les moments difficiles, renouvelez l’amour de ceux qui sont fatigués, et consolez les veufs et les veuves qui regrettent celui ou celle qui est parti."
+    },
+    {
+     "tema": "Père qui accueille à Bethléem",
+     "texto": "C’est Joseph qui conduisit Marie à Bethléem et chercha un lieu pour la naissance de Jésus. Il ne trouva pas de logement et dut se contenter d’un pauvre abri. Pourtant, il fit ce qu’il pouvait pour protéger la mère et l’enfant. Joseph donna à Jésus son nom, comme l’ange l’avait demandé, et assuma la mission de père. Il n’était pas le père biologique, mais il fut vraiment père par l’amour, le soin et la responsabilité. Il rappelle tous ceux qui élèvent des enfants qu’ils n’ont pas engendrés : beaux-pères, grands-parents, oncles, parents adoptifs. Prions aujourd’hui : Saint Joseph, protecteur de l’enfance de Jésus, bénissez les pères et tous ceux qui prennent soin des enfants. Aidez-les à faire de leur mieux avec ce qu’ils ont, sans se décourager devant la pauvreté ou les portes fermées."
+    },
+    {
+     "tema": "Protecteur dans la fuite",
+     "texto": "Quand le roi Hérode voulut tuer l’enfant, l’ange avertit Joseph en songe, et il « se leva, prit l’enfant et sa mère, de nuit, et se retira en Égypte » (Mt 2, 14). Ce fut une fuite précipitée, vers une terre étrangère, aux langue et coutumes différentes. Joseph devint migrant pour sauver la vie du Fils de Dieu. Il connaît l’angoisse de ceux qui doivent tout laisser derrière eux. Aujourd’hui, tant de familles fuient la guerre, la violence et la faim. Joseph est le protecteur de toutes. Prions aujourd’hui : Saint Joseph, protégez les familles qui doivent fuir, les réfugiés et les migrants. Protégez aussi notre famille des dangers du corps et de l’âme, et donnez-nous le courage de prendre les décisions nécessaires."
+    },
+    {
+     "tema": "Le travailleur de Nazareth",
+     "texto": "De retour à Nazareth, Joseph fit vivre la famille de son travail. On appelait Jésus « le fils du charpentier » (Mt 13, 55). De ses mains calleuses, Joseph gagnait le pain de chaque jour et enseigna le métier à Jésus. Le travail honnête a une grande dignité, parce qu’il collabore à l’œuvre de Dieu et fait vivre. Saint Joseph est le patron des travailleurs, et l’Église le célèbre aussi le 1er mai. Il rappelle ceux qui ont travaillé toute leur vie, les retraités qui ont donné le meilleur d’eux-mêmes, et ceux qui cherchent aujourd’hui un emploi. Prions aujourd’hui : Saint Joseph travailleur, bénissez le travail de nos mains. Donnez un emploi à qui en a besoin, un juste salaire à qui travaille et un repos mérité à qui a beaucoup travaillé."
+    },
+    {
+     "tema": "La recherche au Temple",
+     "texto": "Quand Jésus eut douze ans, la famille alla à Jérusalem pour la fête de la Pâque. Au retour, ils s’aperçurent que l’enfant n’était pas avec eux. Pendant trois jours, Joseph et Marie le cherchèrent, pleins d’angoisse. Quand ils le trouvèrent au Temple, Marie dit : « Ton père et moi, nous te cherchions, angoissés » (Lc 2, 48). Joseph connut l’angoisse de ne pas savoir où est un enfant. Combien de parents et de grands-parents vivent aujourd’hui cette douleur, avec des enfants éloignés, perdus dans les dépendances ou loin de la foi. Prions aujourd’hui : Saint Joseph, qui avez cherché Jésus avec tant d’angoisse, consolez les parents et grands-parents qui souffrent pour leurs enfants et petits-enfants. Aidez-nous à ne pas renoncer à les chercher par l’amour et la prière, et ramenez-les sur le chemin de Dieu."
+    },
+    {
+     "tema": "Le silence de Joseph",
+     "texto": "Les Évangiles ne rapportent aucune parole de saint Joseph. Il a parlé par sa vie : par l’obéissance, le travail, la protection, la fidélité. Son silence n’était pas vide ; il était plein d’écoute et de prière. Nous vivons à une époque de beaucoup de bruit, de beaucoup d’opinions, de télévision et de téléphone allumés toute la journée. Il nous manque du silence pour écouter Dieu et pour écouter les personnes. Parfois une parole de moins évite une dispute, et un moment de silence devant Dieu apporte plus de paix que de longues conversations. Prions aujourd’hui : Saint Joseph, homme du silence, apprenez-nous à écouter. Donnez-nous des moments de recueillement pour prier, et aidez-nous à parler moins des autres et davantage avec Dieu."
+    },
+    {
+     "tema": "Patron de l’Église et de la bonne mort",
+     "texto": "En 1870, le pape Pie IX déclara saint Joseph patron de l’Église universelle. Comme il protégea Jésus et Marie à Nazareth, il protège aujourd’hui le Corps du Christ, qui est l’Église. Le peuple chrétien l’invoque aussi comme patron de la bonne mort, car, selon la tradition, il serait mort assisté par Jésus et Marie. Il n’y a pas de meilleure compagnie pour la dernière heure. En concluant cette neuvaine, nous demandons à saint Joseph de veiller sur l’Église, sur le pape, sur les évêques et sur nous tous, jusqu’à la fin de notre chemin. Prions aujourd’hui : Saint Joseph, protecteur de l’Église, gardez-nous dans la foi. Quand notre heure viendra, obtenez-nous la grâce de partir en paix, avec Jésus et Marie à nos côtés. Présentez à Dieu notre demande."
+    }
+   ],
+   "oracaoFinal": "Saint Joseph, père adoptif de Jésus et très chaste époux de Marie, nous vous confions notre vie et notre famille. Vous qui avez connu la fatigue du travail, l’angoisse de la fuite et la joie de voir grandir Jésus, vous comprenez nos luttes. Protégez nos foyers, donnez du travail à qui en a besoin, soutenez les malades et accompagnez ceux qui sont proches de la mort. Présentez à Jésus la demande que nous vous faisons avec confiance, et aidez-nous à accepter la volonté du Père, comme vous l’avez toujours acceptée. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Neuvaine à saint Jude Thaddée",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Seigneur Jésus, qui avez choisi saint Jude Thaddée pour être l’un des douze apôtres, nous vous remercions du témoignage de foi qu’il nous a laissé. Dans cette neuvaine, nous voulons apprendre de lui à persévérer dans l’espérance, même dans les situations difficiles. Par son intercession, regardez nos besoins et fortifiez notre confiance en vous. Amen.",
+   "dias": [
+    {
+     "tema": "Appelé parmi les Douze",
+     "texto": "Jésus passa une nuit entière en prière et, au lever du jour, il choisit douze disciples pour être ses apôtres. Parmi eux se trouvait Jude, fils de Jacques (Lc 6, 16), que l’évangile de Matthieu appelle Thaddée (Mt 10, 3). Il ne fut pas choisi parce qu’il était important ou instruit, mais parce que Jésus l’a voulu. Il vécut avec le Maître, écouta ses paroles, vit ses miracles et apprit à aimer comme lui. Nous aussi, nous avons été appelés par le baptême à être disciples. Peu importent l’âge ou la condition : Jésus continue d’appeler chacun par son nom. Prions aujourd’hui : Saint Jude Thaddée, aidez-nous à reconnaître que Jésus nous a choisis et nous aime. Que nous soyons des disciples fidèles, qui écoutent le Maître et le suivent chaque jour."
+    },
+    {
+     "tema": "Un nom qui ne brillait pas",
+     "texto": "Pendant longtemps, saint Jude Thaddée fut peu rappelé, peut-être parce que son nom était le même que celui de Judas Iscariote, celui qui trahit Jésus. Les évangélistes ont pris soin de les distinguer. Malgré cela, Thaddée vécut dans l’ombre, sans grande renommée. Mais sa fidélité ne dépendait pas d’être reconnu. Il y a beaucoup de personnes bonnes qui sont confondues, mal comprises ou oubliées. Il y en a aussi qui portent sans faute la mauvaise réputation d’autres. Dieu, lui, voit le cœur de chacun et ne se trompe pas. Ce qui compte, c’est d’être fidèle devant lui. Prions aujourd’hui : Saint Jude Thaddée, consolez ceux qui sont victimes d’injustice, de calomnie ou d’oubli. Aidez-nous à ne pas vivre en quête d’applaudissements, mais à être fidèles à Dieu là où nous sommes."
+    },
+    {
+     "tema": "La question de la Cène",
+     "texto": "Lors de la dernière Cène, Jésus dit qu’il se manifesterait à ses disciples. Jude, non pas l’Iscariote, demanda : « Seigneur, que se passe-t-il ? Est-ce à nous que tu vas te manifester, et non pas au monde ? » (Jn 14, 22). Jésus répondit : « Si quelqu’un m’aime, il gardera ma parole ; mon Père l’aimera, nous viendrons vers lui, nous irons demeurer chez lui » (Jn 14, 23). La question de saint Jude nous a laissé une réponse précieuse : Dieu veut demeurer en nous. Il ne faut pas craindre de poser des questions à Dieu ; la prière sincère est faite aussi de doutes. Prions aujourd’hui : Saint Jude Thaddée, apprenez-nous à parler à Jésus avec sincérité. Aidez-nous à garder sa parole, pour que le Père et le Fils fassent demeure dans notre cœur et dans notre maison."
+    },
+    {
+     "tema": "Témoin de la Résurrection",
+     "texto": "Après la mort de Jésus, les apôtres eurent peur et s’enfermèrent. Mais le Seigneur ressuscité leur apparut et leur donna la paix. Saint Jude Thaddée fut parmi ceux qui virent Jésus vivant. Ensuite, avec Marie et les autres disciples, il persévéra dans la prière au Cénacle (Ac 1, 13-14) et reçut l’Esprit Saint à la Pentecôte. La peur fit place au courage. Nous aussi, nous traversons des moments où nous nous enfermons par peur : de la maladie, de l’avenir, de la solitude. Jésus ressuscité entre par les portes closes et nous apporte la paix. Prions aujourd’hui : Saint Jude Thaddée, témoin de la Résurrection, aidez-nous à vaincre la peur. Que l’Esprit Saint nous donne courage et joie pour vivre et annoncer que Jésus est vivant."
+    },
+    {
+     "tema": "Missionnaire de l’Évangile",
+     "texto": "Après la Pentecôte, les apôtres partirent annoncer Jésus en de nombreuses terres. La tradition raconte que saint Jude Thaddée prêcha l’Évangile dans des régions d’Orient, souvent avec saint Simon, avec qui l’Église le célèbre le même jour. Nous n’avons pas beaucoup de détails, mais nous savons qu’il quitta sa terre pour porter à d’autres la bonne nouvelle qu’il avait reçue. La foi n’est pas faite pour être gardée pour nous seuls ; elle grandit quand elle est partagée. Chacun peut être missionnaire chez soi, dans son quartier, au travail, par une parole d’espérance ou un geste de charité. Prions aujourd’hui : Saint Jude Thaddée, éveillez en nous le désir d’annoncer Jésus. Bénissez les missionnaires et donnez-nous le courage de parler de Dieu avec simplicité."
+    },
+    {
+     "tema": "Demeurez dans l’amour de Dieu",
+     "texto": "La tradition de l’Église attribue à saint Jude la brève lettre qui porte son nom dans le Nouveau Testament. L’auteur y exhorte les chrétiens à demeurer fermes dans la foi reçue et dit : « Maintenez-vous dans l’amour de Dieu, en attendant la miséricorde de notre Seigneur Jésus Christ pour la vie éternelle » (Jude 21). Il demande aussi d’avoir pitié de ceux qui hésitent (Jude 22). Ce sont des conseils très actuels. En des temps de confusion et de tant d’opinions, il faut de la fermeté dans la foi, mais sans dureté envers ceux qui ont des doutes. Prions aujourd’hui : Saint Jude Thaddée, aidez-nous à demeurer dans l’amour de Dieu. Fortifiez notre foi quand elle vacille, et donnez-nous patience et bonté envers ceux qui sont confus ou éloignés."
+    },
+    {
+     "tema": "Fidèle jusqu’au bout",
+     "texto": "La tradition raconte que saint Jude Thaddée donna sa vie pour le Christ, en mourant martyr. Les détails ne sont pas connus avec certitude, mais l’Église l’a toujours vénéré comme un apôtre fidèle jusqu’au bout. Il a suivi Jésus non seulement les jours heureux, mais aussi sur la croix. La fidélité est une vertu qui se construit jour après jour, dans les petites choses, jusqu’à arriver aux grandes épreuves. Beaucoup d’entre nous connaissent cette fidélité : des années de mariage, de travail, de prière, de soins à un malade. Prions aujourd’hui : Saint Jude Thaddée, obtenez-nous la grâce de la persévérance. Que nous ne nous découragions pas sur le chemin du bien, même quand cela coûte, et que nous restions fidèles à Jésus jusqu’au dernier jour de notre vie."
+    },
+    {
+     "tema": "Espérance dans les causes difficiles",
+     "texto": "Au fil du temps, le peuple s’est mis à invoquer saint Jude Thaddée dans les causes difficiles et les situations qui semblent sans issue. Maladies graves, dettes, problèmes de famille, angoisses qui empêchent de dormir. Cette dévotion naît de la foi que rien n’est impossible à Dieu (Lc 1, 37). Cela ne veut pas dire que tout arrivera comme nous le voulons, mais que Dieu ne nous abandonne jamais et peut toujours ouvrir un chemin, parfois différent de celui que nous imaginions. L’espérance chrétienne n’est pas un optimisme naïf ; c’est la confiance en celui qui nous aime. Prions aujourd’hui : Saint Jude Thaddée, intercesseur aux heures difficiles, regardez les situations qui nous affligent. Présentez à Dieu nos angoisses et obtenez-nous force, paix et la grâce dont nous avons le plus besoin."
+    },
+    {
+     "tema": "Gratitude et confiance",
+     "texto": "À la fin de cette neuvaine, tournons notre cœur vers la gratitude. Combien de fois Dieu nous a déjà secourus ! Beaucoup de grâces sont passées inaperçues : un danger évité, une aide arrivée au bon moment, une personne qui nous a tendu la main. La gratitude augmente notre confiance, parce qu’elle nous rappelle que le Seigneur a été fidèle par le passé et continuera de l’être. Saint Paul recommande : « En toute circonstance, rendez grâce » (1 Th 5, 18). Même quand nous attendons encore une réponse, nous pouvons remercier pour ce que nous avons déjà reçu. Prions aujourd’hui : Saint Jude Thaddée, apprenez-nous à être reconnaissants. Recevez la demande que nous vous avons confiée pendant ces jours et présentez-la à Jésus. Que nous sachions accueillir la volonté de Dieu avec la paix dans le cœur."
+    }
+   ],
+   "oracaoFinal": "Saint Jude Thaddée, apôtre de Jésus et fidèle serviteur, nous vous invoquons avec confiance. Vous qui avez vécu avec le Seigneur et lui avez rendu témoignage jusqu’au bout, regardez nos afflictions et nos difficultés. Intercédez pour nous auprès de Dieu, afin que, aux heures d’angoisse, nous ne perdions ni la foi ni l’espérance. Aidez-nous dans les causes difficiles, mais surtout aidez-nous à aimer Jésus et à vivre sa parole. Présentez-lui notre demande et obtenez-nous la grâce d’accepter sa sainte volonté. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Neuvaine à sainte Rita de Cascia",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Seigneur Dieu, qui avez donné à sainte Rita la grâce de vous aimer comme fille, épouse, mère, veuve et religieuse, nous vous remercions pour son exemple de patience et de pardon. Dans cette neuvaine, nous voulons apprendre d’elle à porter la croix avec amour et à nous confier à vous aux heures les plus difficiles. Par son intercession, accueillez notre prière. Amen.",
+   "dias": [
+    {
+     "tema": "Une enfance de prière",
+     "texto": "Sainte Rita naquit vers 1381 à Roccaporena, un petit village de montagne près de Cascia, en Italie. La tradition raconte que ses parents étaient déjà avancés en âge à sa naissance et qu’ils la reçurent comme un cadeau de Dieu. C’étaient des gens de foi, connus pour aider à apaiser les querelles entre voisins. Rita grandit dans un foyer simple, où elle apprit à prier et à aimer Jésus crucifié. La foi reçue dans l’enfance est une semence qui peut porter du fruit toute la vie. Prions aujourd’hui : Sainte Rita, bénissez les enfants et les familles. Aidez les parents et les grands-parents à transmettre la foi par l’exemple, et faites grandir en nous la semence de prière reçue quand nous étions petits."
+    },
+    {
+     "tema": "Épouse patiente",
+     "texto": "Encore jeune, Rita épousa Paul Mancini, selon la coutume de l’époque, par la volonté de ses parents. La tradition raconte que son mari avait un caractère difficile et parfois violent. Rita répondit par la patience, la prière et la bonté, et avec le temps il changea de vie. Cela ne veut pas dire qu’il faille accepter la violence en silence ; nous savons aujourd’hui qu’il faut protéger ceux qui subissent des mauvais traitements. Mais l’exemple de Rita montre la force de la prière et de la douceur pour transformer les cœurs. Prions aujourd’hui : Sainte Rita, intercédez pour les couples en difficulté. Protégez les femmes et tous ceux qui subissent la violence dans leur foyer, donnez-leur le courage de chercher de l’aide, et convertissez les cœurs endurcis par la colère."
+    },
+    {
+     "tema": "Mère dévouée",
+     "texto": "Rita et Paul eurent deux fils. Elle les éleva avec tendresse et chercha à leur enseigner la crainte de Dieu. Comme toute mère, elle souffrit des inquiétudes et des dangers qui entouraient ses enfants, surtout à une époque de nombreuses querelles entre familles. Rita savait qu’elle ne pouvait pas tout contrôler, et c’est pourquoi elle priait beaucoup pour eux. La prière d’une mère et d’une grand-mère a une grande valeur devant Dieu. Sainte Monique, elle aussi liée à la famille augustinienne, pria pendant des années pour son fils Augustin. Prions aujourd’hui : Sainte Rita, veillez sur les mères et les grands-mères qui pleurent pour leurs enfants et petits-enfants. Donnez-leur la persévérance dans la prière et l’espérance au cœur, et protégez les jeunes des dépendances, de la violence et de tout mal."
+    },
+    {
+     "tema": "Le pardon qui libère",
+     "texto": "Un jour, Paul fut assassiné, victime des rivalités entre familles. Rita devint veuve et connut une douleur immense. À cette époque, la coutume était la vengeance. Mais Rita pardonna aux meurtriers de son mari et craignait que ses fils ne veuillent venger leur père. Peu après, ses deux fils moururent aussi, encore jeunes. Rita connut le deuil le plus profond. Pourtant, elle ne se laissa pas dominer par la haine. Le pardon n’efface pas la douleur, mais empêche qu’elle ne se change en poison. Jésus nous a appris à prier : « Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. » Prions aujourd’hui : Sainte Rita, consolez ceux qui ont perdu des êtres chers de façon violente. Aidez-nous à pardonner, même quand cela coûte beaucoup, et libérez-nous de la rancune."
+    },
+    {
+     "tema": "Artisane de paix",
+     "texto": "Veuve et sans ses fils, Rita désira entrer au monastère des sœurs augustines de Sainte-Marie-Madeleine, à Cascia. La tradition raconte qu’au début elle ne fut pas acceptée, et que l’une des raisons était l’inimitié entre sa famille et celle des meurtriers de Paul. Rita travailla à la réconciliation entre les familles, et ce n’est qu’ensuite qu’elle fut reçue au monastère. Avant de chercher la paix pour elle-même, elle chercha la paix entre les autres. Jésus a dit : « Heureux les artisans de paix : ils seront appelés fils de Dieu » (Mt 5, 9). Prions aujourd’hui : Sainte Rita, faites de nous des artisans de paix. Aidez-nous à réconcilier des frères qui ne se parlent plus, des familles divisées par des héritages et de vieilles querelles, et des voisins qui vivent dans la discorde."
+    },
+    {
+     "tema": "La vie au monastère",
+     "texto": "Au monastère, Rita vécut environ quarante ans dans la prière, le travail et l’obéissance, suivant la règle de saint Augustin. La tradition raconte que la supérieure, pour éprouver son obéissance, lui ordonna d’arroser chaque jour un tronc sec, et qu’elle le fit avec simplicité. Plus important que ce récit est ce qu’il enseigne : la fidélité dans les tâches de chaque jour, même quand nous n’en voyons pas le résultat. Rita était humble, servait ses sœurs et soignait les malades. La vie consacrée nous rappelle que Dieu mérite notre temps et notre cœur tout entier. Prions aujourd’hui : Sainte Rita, bénissez les religieuses et les religieux. Apprenez-nous à persévérer dans la prière et le service, même les jours où il semble que rien ne fleurit."
+    },
+    {
+     "tema": "L’épine de la croix",
+     "texto": "Sainte Rita avait une profonde dévotion à la Passion de Jésus. La tradition raconte qu’après avoir entendu une prédication sur les souffrances du Seigneur, tandis qu’elle priait devant le crucifix, elle reçut au front une blessure, comme une épine de la couronne du Christ. Elle porta cette blessure une quinzaine d’années, avec patience. Rita unit ses douleurs à celles de Jésus. Nous aussi, nous portons des épines : maladies, douleurs chroniques, tristesses qui ne passent pas. Offertes à Dieu avec amour, elles ne sont pas inutiles ; elles nous unissent au Christ, qui a souffert pour nous. Saint Paul écrit : « Ce qui reste à souffrir des épreuves du Christ, je l’accomplis dans ma chair, pour son corps qui est l’Église » (Col 1, 24). Prions aujourd’hui : Sainte Rita, aidez les malades et ceux qui souffrent à unir leurs douleurs à celles de Jésus, avec patience et espérance."
+    },
+    {
+     "tema": "La rose en hiver",
+     "texto": "La tradition raconte que, déjà malade dans ses dernières années, sainte Rita demanda à une parente de lui apporter une rose du jardin de son ancienne maison à Roccaporena. C’était l’hiver, et pourtant la parente aurait trouvé une rose épanouie. C’est pourquoi la rose est devenue le symbole de sainte Rita, et dans beaucoup d’églises on bénit des roses le jour de sa fête. La rose en hiver parle d’espérance : Dieu peut faire fleurir la vie même dans les saisons les plus froides de notre histoire. La vieillesse, la maladie ou le deuil ne sont pas la fin de la beauté. Prions aujourd’hui : Sainte Rita, faites fleurir l’espérance dans nos hivers. Consolez les personnes âgées qui se sentent oubliées et montrez-nous que Dieu garde encore des fleurs pour nous."
+    },
+    {
+     "tema": "Sainte des causes impossibles",
+     "texto": "Sainte Rita mourut le 22 mai 1457, au monastère de Cascia. Depuis lors, des foules visitent son tombeau. Elle fut canonisée en 1900 par le pape Léon XIII. Le peuple l’appelle la sainte des causes impossibles, parce qu’elle a elle-même vécu des situations qui semblaient sans issue : un mariage difficile, la violence, le deuil, la porte fermée du monastère. Dans toutes, elle se confia à Dieu. Rappelons-nous les paroles de l’ange à Marie : « Rien n’est impossible à Dieu » (Lc 1, 37). Ce n’est pas la promesse que tout se passera à notre façon, mais la certitude que Dieu ne nous abandonne jamais. Prions aujourd’hui : Sainte Rita, présentez à Dieu la demande que nous vous confions dans cette neuvaine. Obtenez-nous la foi, la patience et la paix pour accepter sa volonté."
+    }
+   ],
+   "oracaoFinal": "Sainte Rita de Cascia, épouse, mère, veuve et religieuse, qui avez connu les joies et les douleurs de la vie, nous recourons à vous avec confiance. Vous qui avez pardonné de tout cœur et travaillé pour la paix, aidez-nous à vaincre la rancune et à construire la réconciliation dans nos familles. Veillez sur ceux qui souffrent de maladie, de violence et de deuil. Présentez à Jésus crucifié la demande que nous portons, même si elle paraît difficile, et obtenez-nous la grâce de nous confier à sa volonté. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Neuvaine à Notre-Dame des Grâces",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "Ô Marie, conçue sans péché, priez pour nous qui avons recours à vous. Mère de Dieu et notre Mère, qui avez voulu rappeler au monde votre amour et votre intercession, nous nous plaçons sous votre regard. Dans cette neuvaine, aidez-nous à ouvrir notre cœur aux grâces de Dieu et à vivre en vrais enfants. Présentez à Jésus nos besoins. Amen.",
+   "dias": [
+    {
+     "tema": "Une petite fille sans mère",
+     "texto": "Catherine Labouré naquit en 1806, dans une famille de cultivateurs en France. Quand elle avait neuf ans, sa mère mourut. On raconte que, en ce temps de douleur, la petite Catherine prit une statue de Notre-Dame et lui demanda d’être sa mère. Elle grandit en s’occupant de la maison et de ses frères et sœurs, en travaillant beaucoup et en priant en silence. Plus tard, elle entra chez les Filles de la Charité, la congrégation fondée par saint Vincent de Paul. Marie ne laisse jamais sans réponse la confiance d’un cœur simple. Prions aujourd’hui : Notre-Dame des Grâces, soyez la mère des orphelins, des enfants abandonnés et de tous ceux qui regrettent la mère partie. Accueillez-nous comme vos enfants et prenez soin de nous avec votre tendresse."
+    },
+    {
+     "tema": "La Mère qui vient à notre rencontre",
+     "texto": "En 1830, à Paris, dans la chapelle des Filles de la Charité de la rue du Bac, la jeune sœur Catherine vit Notre-Dame. Selon son récit, Marie lui parla avec bonté et lui confia une mission. L’Église a reconnu ces apparitions, et Catherine fut déclarée sainte en 1947. Marie n’est pas venue apporter un nouvel Évangile, mais rappeler ce que Jésus nous a déjà donné et montrer sa sollicitude de mère. Comme à Cana, elle s’approche de nos besoins. En des temps de confusion et de crise, elle nous invite à revenir à l’autel, à la prière et aux sacrements. Prions aujourd’hui : Vierge Marie, qui êtes venue à la rencontre d’une jeune fille humble, venez aussi à notre rencontre. Aidez-nous à revenir à Jésus le cœur ouvert."
+    },
+    {
+     "tema": "Des mains pleines de grâces",
+     "texto": "Le 27 novembre 1830, sainte Catherine vit Notre-Dame les mains étendues, d’où sortaient des rayons de lumière. Selon son récit, Marie expliqua que ces rayons étaient les grâces qu’elle obtient pour les personnes qui les demandent. Catherine remarqua que certaines pierres des bagues de Marie ne brillaient pas ; c’étaient, selon le récit, les grâces que personne ne demandait. Cela nous enseigne à prier avec confiance et humilité. Dieu désire nous donner beaucoup plus que ce que nous imaginons, mais il respecte notre liberté et attend que nous demandions. Jésus a dit : « Demandez, et l’on vous donnera » (Mt 7, 7). Prions aujourd’hui : Notre-Dame des Grâces, apprenez-nous à demander les grâces dont nous avons vraiment besoin : la foi, la patience, le pardon, la conversion. Ne les laissez pas rester éteintes faute de prière."
+    },
+    {
+     "tema": "Conçue sans péché",
+     "texto": "Autour de l’image que Catherine vit, étaient écrites les paroles : « Ô Marie, conçue sans péché, priez pour nous qui avons recours à vous. » Vingt-quatre ans plus tard, en 1854, l’Église proclama le dogme de l’Immaculée Conception. Cette petite prière s’est répandue dans le monde et a aidé beaucoup de chrétiens à grandir dans l’amour de Marie Immaculée. Elle fut préservée du péché originel par la grâce de Dieu, en vue des mérites de Jésus. C’est pourquoi elle est toute pure et toute à Dieu. Et c’est aussi pourquoi elle est une puissante intercesseure : rien en elle ne s’oppose à l’amour de Dieu. Prions aujourd’hui : Vierge conçue sans péché, priez pour nous. Aidez-nous à vaincre le péché, à chercher la confession et à vivre dans la grâce de Dieu, avec un cœur pur et sincère."
+    },
+    {
+     "tema": "Le mal vaincu",
+     "texto": "Sur l’image de la médaille, Notre-Dame apparaît debout sur le globe, écrasant la tête d’un serpent. C’est un rappel de la promesse de Dieu au début de l’histoire, quand il annonça l’inimitié entre le serpent et la femme (Gn 3, 15). La victoire sur le mal appartient au Christ, et Marie y participe comme la première rachetée. Le globe rappelle que Marie intercède pour le monde entier et pour chaque personne en particulier. Nous n’avons pas à vivre dans la peur du mal ; nous devons lutter contre lui avec les armes de la foi : la prière, les sacrements, la charité. Prions aujourd’hui : Notre-Dame des Grâces, protégez le monde des maux qui le menacent : la guerre, la violence, le mensonge, les vices. Fortifiez-nous dans les tentations et gardez nos familles."
+    },
+    {
+     "tema": "Au pied de la croix",
+     "texto": "Au revers de la médaille apparaît la lettre M, initiale de Marie, surmontée d’une croix. Ce signe rappelle que Marie fut toujours unie à Jésus, de façon particulière au Calvaire. L’Évangile dit : « Près de la croix de Jésus se tenait sa mère » (Jn 19, 25). Elle n’a pas fui la douleur de son Fils ; elle est restée à ses côtés. Nous aussi, nous avons nos croix, et Marie reste à nos côtés dans celles-ci. La croix et la lettre M rappellent qu’il n’y a pas de salut sans la croix, et que sur la croix nous ne sommes pas seuls. Prions aujourd’hui : Mère des douleurs, qui vous êtes tenue debout près de la croix, restez près de nous aux heures de souffrance. Soutenez les malades, ceux qui sont à l’hôpital et ceux qui veillent la nuit auprès de leurs proches."
+    },
+    {
+     "tema": "Les deux cœurs",
+     "texto": "Sous la lettre M, sur la médaille, il y a deux cœurs : le Cœur de Jésus, entouré d’épines, et le Cœur de Marie, transpercé d’un glaive. Le glaive rappelle la prophétie du vieux Syméon : « Et toi, ton âme sera traversée d’un glaive » (Lc 2, 35). Les deux cœurs battent au même rythme d’amour pour nous. Le Cœur de Jésus nous aime jusqu’à l’extrême, et le Cœur de Marie nous conduit à lui. Contempler ces cœurs nous apprend à aimer avec tendresse et avec courage, au point de souffrir pour les autres. Prions aujourd’hui : Sacré-Cœur de Jésus et Cœur Immaculé de Marie, rendez notre cœur semblable au vôtre. Délivrez-nous de la dureté et de l’indifférence, et apprenez-nous à aimer ceux qui souffrent."
+    },
+    {
+     "tema": "Douze étoiles",
+     "texto": "Autour de la lettre M et des deux cœurs, il y a douze étoiles. Elles rappellent les douze apôtres, fondement de l’Église, et la femme décrite dans l’Apocalypse, avec une couronne de douze étoiles (Ap 12, 1). Marie est la Mère de l’Église. Elle fut avec les apôtres en prière au Cénacle, dans l’attente de l’Esprit Saint. Aujourd’hui encore, elle accompagne l’Église en pèlerinage, avec ses joies et ses blessures. Aimer Marie, c’est aussi aimer l’Église, prier pour le pape, les évêques, les prêtres et les communautés. Prions aujourd’hui : Notre-Dame des Grâces, Mère de l’Église, protégez le pape, les évêques et les prêtres. Donnez des vocations au service de Dieu et l’unité à nos paroisses. Que nous soyons une Église de frères."
+    },
+    {
+     "tema": "Un signe, non un porte-bonheur",
+     "texto": "La médaille fut frappée en 1832, et se répandit vite lors d’une grave épidémie à Paris. Tant de grâces furent attribuées à l’intercession de Marie que le peuple se mit à l’appeler la Médaille miraculeuse. Sainte Catherine, de son côté, garda le secret et vécut des dizaines d’années au service des personnes âgées dans un hospice, de façon cachée. La médaille n’est pas un porte-bonheur ni un objet magique. C’est un signe qui rappelle l’amour de Marie et nous invite à prier et à nous confier. Ce qui compte, c’est la foi et la vie chrétienne de celui qui la porte. Prions aujourd’hui : Notre-Dame des Grâces, en terminant cette neuvaine, présentez à Dieu la demande que nous vous confions. Aidez-nous à vivre avec foi, humilité et charité, comme sainte Catherine."
+    }
+   ],
+   "oracaoFinal": "Vierge Marie, Notre-Dame des Grâces, Mère de Jésus et notre Mère, pleins de confiance, nous nous tenons devant vous. Étendez sur nous vos mains, qui intercèdent auprès de Dieu pour tous vos enfants. Obtenez-nous les grâces dont nous avons le plus besoin pour le corps et pour l’âme, surtout une foi ferme, une espérance vive et un amour sincère. Veillez sur les malades, sur les pécheurs et sur ceux qui sont loin de Dieu. Présentez notre demande à votre Fils, selon sa volonté. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Neuvaine à Notre-Dame du Mont-Carmel",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Vierge Marie, Dame du Mont-Carmel, Mère et sœur de tous ceux qui désirent vivre en présence de Dieu, nous nous plaçons sous votre protection. Revêtez-nous de votre bonté et enseignez-nous le chemin de la prière et du silence. Dans cette neuvaine, présentez à Jésus nos demandes et aidez-nous à suivre votre Fils avec fidélité. Amen.",
+   "dias": [
+    {
+     "tema": "Le mont Carmel",
+     "texto": "Le Carmel est une montagne de Terre sainte, près de la mer, connue dans la Bible pour sa beauté et pour avoir été un lieu de prière. C’est là que le prophète Élie défendit la foi au seul vrai Dieu, quand le peuple hésitait entre le Seigneur et les faux dieux. Élie demanda : « Jusqu’à quand clocherez-vous des deux jambes ? » (1 R 18, 21). Nous aussi, nous pouvons vivre divisés, avec un pied dans la foi et l’autre dans ce qui nous éloigne de Dieu. Le Carmel nous appelle à une décision claire : le Seigneur est notre Dieu. Prions aujourd’hui : Notre-Dame du Mont-Carmel, aidez-nous à choisir Dieu de tout notre cœur. Libérez-nous des idoles d’aujourd’hui, comme l’argent, le pouvoir et la vanité, et affermissez notre foi dans le seul Seigneur."
+    },
+    {
+     "tema": "Le petit nuage",
+     "texto": "Après une longue sécheresse, Élie monta au sommet du Carmel et pria, le visage entre les genoux. Il dit à son serviteur de regarder vers la mer sept fois. À la septième fois, le serviteur vit « un petit nuage, pas plus grand que la main, qui montait de la mer » (1 R 18, 44). Bientôt vint la pluie qui rendit la vie à la terre. D’anciens auteurs chrétiens ont vu dans ce petit nuage une figure de Marie, humble et cachée, par qui est venu au monde Jésus, la pluie de la grâce. La prière d’Élie nous enseigne aussi à persévérer. Prions aujourd’hui : Dame du Mont-Carmel, quand notre vie sera sèche et sans espérance, apprenez-nous à prier avec persévérance. Que nous sachions voir les petits signes de Dieu, qui annoncent la pluie de sa grâce."
+    },
+    {
+     "tema": "Les ermites du Carmel",
+     "texto": "À la fin du XIIe siècle, des chrétiens allèrent vivre sur le mont Carmel, en ermites, inspirés par l’exemple d’Élie. Ils vivaient dans la prière, méditant jour et nuit la loi du Seigneur. Ils bâtirent là une petite chapelle dédiée à Notre-Dame. De ce groupe naquit l’ordre du Carmel, les carmes, qui se répandit en Europe, puis dans le monde entier. Ils s’appelaient frères de la Bienheureuse Vierge Marie du Mont-Carmel. Leur vie était simple : prière, travail, vie fraternelle. Prions aujourd’hui : Notre-Dame du Mont-Carmel, bénissez les carmes et toutes les personnes consacrées. Apprenez-nous à réserver, même au milieu des tâches du jour, un temps pour être seuls avec Dieu."
+    },
+    {
+     "tema": "Marie, maîtresse de prière",
+     "texto": "Les carmes ont toujours vu en Marie le modèle de la vie de prière. L’Évangile dit qu’elle « conservait tous ces événements et les méditait dans son cœur » (Lc 2, 19). Marie ne comprenait pas tout tout de suite, mais elle gardait, réfléchissait, priait. La prière, c’est cela : être avec Dieu, laisser sa parole s’approfondir en nous. Il n’est pas nécessaire d’utiliser des mots difficiles. Un cœur sincère et un peu de silence suffisent. Beaucoup d’entre nous n’ont plus la même hâte qu’autrefois ; ce temps peut être un cadeau pour prier davantage. Prions aujourd’hui : Vierge du Carmel, apprenez-nous à prier. Aidez-nous à garder dans notre cœur la Parole de Dieu et à nous entretenir avec lui avec simplicité, comme des enfants qui parlent à leur Père."
+    },
+    {
+     "tema": "Le vêtement de Marie",
+     "texto": "Le scapulaire est une partie de l’habit des carmes, une sorte de tablier posé sur les épaules. Avec le temps, l’Église a permis que les fidèles laïcs le portent aussi en petit format, comme signe d’appartenance à la famille du Carmel. La tradition raconte qu’au XIIIe siècle, Notre-Dame apparut à saint Simon Stock, supérieur des carmes, et lui donna le scapulaire comme signe de sa protection. Le scapulaire est comme un vêtement que Marie nous donne, rappelant que nous sommes ses enfants et qu’elle prend soin de nous. Prions aujourd’hui : Notre-Dame du Mont-Carmel, revêtez-nous de votre protection. Que le scapulaire nous rappelle chaque jour que nous vous appartenons et que nous sommes appelés à vivre en vrais enfants de Dieu."
+    },
+    {
+     "tema": "Un engagement de vie",
+     "texto": "Le scapulaire est un sacramental, c’est-à-dire un signe sacré approuvé par l’Église, qui nous dispose à recevoir la grâce de Dieu. Ce n’est pas un porte-bonheur ni une garantie automatique de salut. Celui qui le porte prend l’engagement de vivre en chrétien : prier, participer à la messe, pratiquer la charité, suivre les commandements, imiter les vertus de Marie. La force du scapulaire est dans la foi et la vie de celui qui le revêt, et dans l’intercession maternelle de Marie. Jésus a dit : « Ceux qui me disent : “Seigneur, Seigneur !” n’entreront pas tous dans le royaume des Cieux, mais celui qui fait la volonté de mon Père » (Mt 7, 21). Prions aujourd’hui : Vierge du Carmel, aidez-nous à vivre selon ce que nous professons. Que notre dévotion soit sincère et se change en œuvres d’amour."
+    },
+    {
+     "tema": "Les saints du Carmel",
+     "texto": "La famille du Carmel a donné à l’Église de grands saints. Sainte Thérèse d’Avila, au XVIe siècle, renouvela la vie carmélitaine et enseigna que la prière est un entretien d’amitié avec celui dont nous savons qu’il nous aime. Saint Jean de la Croix parla de la nuit obscure, quand il semble que Dieu est loin, mais qu’en réalité il nous purifie et nous conduit. Tous deux sont docteurs de l’Église. Ils nous rappellent que la sainteté passe par les difficultés, la sécheresse dans la prière et les épreuves, mais s’achève dans l’union à Dieu. Prions aujourd’hui : Notre-Dame du Mont-Carmel, Mère des saints carmes, donnez-nous la persévérance de sainte Thérèse et la foi de saint Jean de la Croix. Dans les nuits obscures de notre vie, soutenez-nous dans la confiance que Dieu est présent."
+    },
+    {
+     "tema": "Fleur du Carmel",
+     "texto": "Les carmes appellent Marie Fleur du Carmel et Étoile de la mer. Fleur, parce qu’elle est la plus belle de toutes les créatures, toute pure et pleine de grâce. Étoile de la mer, parce qu’elle guide les navigateurs dans la nuit et aide à gagner le port. Le mont Carmel se dresse au bord de la mer, et ceux qui étaient en bateau voyaient la montagne comme un repère. Ainsi est Marie pour nous : un point de lumière dans les tempêtes de la vie. Quand la mer de la vie est agitée, de maladies, de soucis et de pertes, nous regardons l’étoile et nous appelons Marie. Prions aujourd’hui : Étoile de la mer, guidez-nous dans les tempêtes. Ne laissez pas le découragement nous engloutir, et conduisez-nous sûrement au port de votre Fils Jésus."
+    },
+    {
+     "tema": "Vers la rencontre avec Dieu",
+     "texto": "La tradition du Carmel a toujours confié à Marie l’heure de la mort et la purification des âmes. Les fidèles qui portent le scapulaire demandent qu’elle les accompagne jusqu’à la fin et les présente à son Fils. L’Église nous enseigne à prier pour les défunts et à nous préparer à la mort dans la sérénité et l’espérance, en nous confiant à la miséricorde de Dieu. Pour celui qui a vécu dans la foi, la mort n’est pas la fin, mais le passage vers la maison du Père. Prions aujourd’hui : Notre-Dame du Mont-Carmel, en terminant cette neuvaine, nous nous souvenons de nos défunts et nous les confions à vous. Priez pour nous maintenant et à l’heure de notre mort. Présentez à Dieu notre demande et accueillez-nous un jour au ciel."
+    }
+   ],
+   "oracaoFinal": "Ô Vierge du Mont-Carmel, Fleur de beauté et Étoile de la mer, Mère et protectrice de ceux qui se consacrent à vous, nous vous en prions : revêtez-nous du manteau de votre protection. Apprenez-nous à prier avec le cœur, à chercher Dieu dans le silence et à vivre ses commandements. Secourez-nous dans les dangers du corps et de l’âme, consolez les affligés et accompagnez ceux qui sont proches de la mort. Présentez à Jésus la demande que nous vous confions et aidez-nous à accepter la volonté de Dieu. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Neuvaine à Notre-Dame de Fatima",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Vierge Marie, Notre-Dame de Fatima, Dame du Rosaire, qui avez visité trois enfants simples pour appeler le monde à la prière et à la conversion, nous nous présentons devant vous avec confiance. Dans cette neuvaine, apprenez-nous à prier le chapelet avec amour, à faire pénitence pour nos péchés et à demander la paix pour le monde. Présentez à Jésus nos demandes. Amen.",
+   "dias": [
+    {
+     "tema": "Trois petits bergers",
+     "texto": "En 1917, dans un pauvre village du Portugal appelé Fatima, trois enfants gardaient des brebis : Lucie, dix ans, et ses cousins François, neuf ans, et Jacinthe, sept ans. Ils ne savaient pas lire, n’avaient pas fait d’études, venaient de familles simples de paysans. C’est à ces enfants que Notre-Dame voulut apparaître. Jésus a dit : « Père, Seigneur du ciel et de la terre, je proclame ta louange : ce que tu as caché aux sages et aux savants, tu l’as révélé aux tout-petits » (Mt 11, 25). Dieu ne cherche pas les gens importants ; il cherche des cœurs disponibles. Prions aujourd’hui : Notre-Dame de Fatima, donnez-nous un cœur simple comme celui des petits bergers. Bénissez les enfants, les grands-parents qui s’en occupent et les familles de la campagne. Apprenez-nous à accueillir Dieu avec la confiance des petits."
+    },
+    {
+     "tema": "N’ayez pas peur",
+     "texto": "Le 13 mai 1917, à la Cova da Iria, les enfants virent une Dame vêtue de blanc, plus brillante que le soleil. Selon le récit de Lucie, ses premières paroles furent rassurantes : ils ne devaient pas avoir peur, car elle ne leur ferait aucun mal. Ainsi commencent beaucoup de rencontres avec Dieu dans la Bible. L’ange dit à Marie : « Sois sans crainte » (Lc 1, 30). C’était un temps de guerre, de famine et d’incertitude en Europe. Notre-Dame venait apporter l’espérance. Aujourd’hui encore, nous avons bien des peurs : de la maladie, de la violence, de l’avenir, de la solitude. Marie nous invite à avoir confiance. Prions aujourd’hui : Notre-Dame de Fatima, éloignez de notre cœur la peur qui paralyse. Donnez-nous la paix qui vient de Dieu et le courage d’affronter chaque jour avec foi."
+    },
+    {
+     "tema": "Le chapelet de chaque jour",
+     "texto": "À toutes les apparitions, Notre-Dame demanda que l’on récite le chapelet chaque jour, pour la paix dans le monde et la fin de la guerre. Au mois d’octobre, elle se présenta comme la Dame du Rosaire. Le chapelet est une prière simple, que tous peuvent réciter : à la maison, dans le bus, à l’hôpital, au lit avant de s’endormir. En répétant le Je vous salue Marie, nous contemplons les mystères de la vie de Jésus avec les yeux de sa Mère. Beaucoup de personnes âgées récitent le chapelet depuis des décennies et savent quelle paix il apporte. C’est une prière qui unit les familles et soutient la foi. Prions aujourd’hui : Dame du Rosaire, aidez-nous à réciter le chapelet avec fidélité et attention. Qu’il soit pour nous une rencontre avec Jésus et une prière pour la paix dans le monde entier."
+    },
+    {
+     "tema": "Conversion et pénitence",
+     "texto": "Le message de Fatima reprend l’appel de l’Évangile : « Convertissez-vous et croyez à l’Évangile » (Mc 1, 15). Notre-Dame demanda prière et sacrifices pour la conversion des pécheurs, et qu’on n’offense plus Dieu. La pénitence n’est ni tristesse ni châtiment ; c’est changer de vie, se tourner vers Dieu, accepter avec amour les difficultés et offrir de petits renoncements pour le bien des autres. Les petits bergers offraient des choses simples : un goûter donné à un pauvre, une soif supportée sans se plaindre. La confession est un grand signe de conversion. Prions aujourd’hui : Notre-Dame de Fatima, aidez-nous à reconnaître nos péchés et à chercher la miséricorde de Dieu. Apprenez-nous à offrir les petites croix du jour pour la conversion de ceux qui sont loin de Dieu."
+    },
+    {
+     "tema": "Le Cœur Immaculé",
+     "texto": "À Fatima, Notre-Dame parla de son Cœur Immaculé et demanda que les fidèles s’y consacrent. Le Cœur de Marie, c’est son amour de mère, entièrement donné à Dieu et plein de tendresse pour ses enfants. Se consacrer au Cœur Immaculé, c’est se confier à Marie pour qu’elle nous conduise à Jésus. Plusieurs papes ont consacré le monde au Cœur de Marie, en demandant la paix. Lucie raconta que Notre-Dame annonça : « Enfin, mon Cœur Immaculé triomphera. » Cela nous remplit d’espérance : l’amour est plus fort que le mal. Prions aujourd’hui : Cœur Immaculé de Marie, nous vous confions notre vie et notre famille. Soyez notre refuge dans les afflictions et le chemin qui nous conduit à Dieu."
+    },
+    {
+     "tema": "Saint François Marto",
+     "texto": "François était un garçon calme, qui aimait prier seul. Après les apparitions, il désirait surtout consoler Notre-Seigneur, qu’il voyait triste à cause des péchés du monde. Il passait des heures devant le Saint-Sacrement, dans l’église du village, tenant compagnie à Jésus caché, comme il disait. Il tomba malade pendant une épidémie de grippe et mourut en 1919, à dix ans seulement, serein et confiant. Il fut canonisé en 2017 par le pape François. François nous apprend à aimer Jésus pour lui-même, et non seulement pour ce qu’il nous donne. Prions aujourd’hui : Saint François Marto, apprenez-nous à tenir compagnie à Jésus dans l’Eucharistie. Que nous sachions le visiter, l’adorer et le consoler par notre amour, et que nos visites à l’église soient des rencontres d’amitié."
+    },
+    {
+     "tema": "Sainte Jacinthe Marto",
+     "texto": "Jacinthe était la plus jeune des trois, joyeuse et pleine de vie. Après les apparitions, elle devint très généreuse. Elle avait une grande compassion pour les pécheurs et priait et offrait des sacrifices pour qu’ils se sauvent. Elle priait aussi beaucoup pour le Saint-Père, le pape. Elle tomba gravement malade, souffrit beaucoup et mourut en 1920, dans un hôpital de Lisbonne, loin de sa famille, à neuf ans. Elle fut canonisée en même temps que son frère. Jacinthe nous apprend qu’aucune souffrance n’est inutile quand elle est offerte avec amour, et que nous pouvons aider les autres par notre prière, même depuis un lit d’hôpital. Prions aujourd’hui : Sainte Jacinthe, intercédez pour les enfants malades et pour ceux qui souffrent seuls dans les hôpitaux. Aidez-nous à prier avec générosité pour les pécheurs et pour le pape."
+    },
+    {
+     "tema": "Lucie, la longue fidélité",
+     "texto": "Lucie vécut de nombreuses années après ses cousins. Elle devint religieuse puis, plus tard, carmélite à Coimbra, où elle vécut dans la prière jusqu’à sa mort en 2005, à près de quatre-vingt-dix-huit ans. Par obéissance, elle écrivit ses mémoires, où elle raconte ce qu’elle a vu et entendu à Fatima. Sa vie fut longue et cachée, marquée par la fidélité de chaque jour. Lucie rappelle à tous ceux qui vieillissent que la mission ne s’arrête pas avec l’âge : la prière des personnes âgées soutient l’Église et le monde. Une longue vie, vécue dans la foi, est un grand témoignage. Prions aujourd’hui : Notre-Dame de Fatima, bénissez les personnes âgées. Donnez-leur santé, patience et joie, et aidez-les à découvrir la valeur de leur prière. Que nous vivions chaque année que Dieu nous donne avec fidélité."
+    },
+    {
+     "tema": "Le signe et la paix",
+     "texto": "Le 13 octobre 1917, une grande foule se rassembla à la Cova da Iria, sous la pluie. De nombreux témoins rapportèrent que le soleil sembla tourner et se mouvoir dans le ciel, un phénomène qui impressionna croyants et non-croyants. En 1930, l’évêque de Leiria reconnut les apparitions comme dignes de foi. Plus important que les signes, cependant, est le message : prière, conversion, paix. Depuis lors, des millions de pèlerins vont prier à Fatima. Saint Jean-Paul II, après l’attentat dont il fut victime un 13 mai, s’y rendit pour remercier Marie de sa protection. Prions aujourd’hui : Notre-Dame de Fatima, Reine de la paix, obtenez la paix pour le monde et pour nos familles. Présentez à Dieu la demande de cette neuvaine, selon sa volonté."
+    }
+   ],
+   "oracaoFinal": "Notre-Dame de Fatima, Dame du Rosaire, qui avez demandé aux petits bergers prière et pénitence, nous vous confions notre vie. Apprenez-nous à réciter le chapelet avec amour et à changer de vie chaque jour. Convertissez les pécheurs, consolez ceux qui souffrent, protégez les enfants et les personnes âgées, et donnez au monde la paix que Dieu seul peut donner. Cœur Immaculé de Marie, soyez notre refuge et le chemin qui nous conduit à Jésus. Présentez-lui notre demande, si c’est pour la gloire de Dieu et notre bien. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Neuvaine au Sacré-Cœur de Jésus",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Seigneur Jésus, qui nous avez aimés jusqu’au bout et nous avez montré votre Cœur ouvert, nous voici devant vous. Dans cette neuvaine, nous voulons mieux connaître votre amour, rendre grâce pour votre miséricorde et réparer nos manques d’amour. Rendez notre cœur semblable au vôtre, doux et humble. Accueillez nos demandes et nos familles. Amen.",
+   "dias": [
+    {
+     "tema": "Le côté ouvert",
+     "texto": "Quand Jésus était déjà mort sur la croix, « un des soldats, de sa lance, lui perça le côté, et il en sortit aussitôt du sang et de l’eau » (Jn 19, 34). Les saints de l’Église ont vu dans ce côté ouvert la source des sacrements : l’eau du baptême et le sang de l’Eucharistie. Le Cœur de Jésus, ouvert par la lance, est la preuve qu’il nous a aimés jusqu’au bout, sans rien garder pour lui. La dévotion au Sacré-Cœur n’est pas du sentimentalisme ; c’est contempler l’amour de Dieu fait chair, qui a souffert pour nous. Prions aujourd’hui : Cœur de Jésus, ouvert sur la croix, lavez-nous dans l’eau de votre amour et nourrissez-nous de votre sang. Aidez-nous à comprendre combien nous sommes aimés de vous."
+    },
+    {
+     "tema": "Doux et humble",
+     "texto": "Jésus a dit : « Venez à moi, vous tous qui peinez sous le poids du fardeau, et moi, je vous procurerai le repos. Prenez sur vous mon joug, devenez mes disciples, car je suis doux et humble de cœur » (Mt 11, 28-29). C’est le seul endroit des Évangiles où Jésus parle de son propre cœur. Et ce qu’il veut que nous apprenions, c’est la douceur et l’humilité. La douceur, c’est ne pas répondre par la violence, avoir de la patience, parler avec calme. L’humilité, c’est reconnaître que tout vient de Dieu et ne pas se placer au-dessus des autres. Dans un monde de tant d’irritation, ces vertus sont un remède. Prions aujourd’hui : Jésus, doux et humble de cœur, rendez notre cœur semblable au vôtre. Donnez le repos à ceux qui sont fatigués et aidez-nous à traiter les autres avec patience et bonté."
+    },
+    {
+     "tema": "Compassion pour les foules",
+     "texto": "L’Évangile raconte que Jésus, voyant les foules, « fut saisi de compassion envers elles, parce qu’elles étaient désemparées et abattues comme des brebis sans berger » (Mt 9, 36). Le Cœur de Jésus s’émeut devant la souffrance humaine. Il a guéri des malades, donné à manger aux affamés, pleuré devant le tombeau de son ami Lazare, accueilli des enfants et des pécheurs. Rien de ce qui nous arrive ne lui est indifférent. Il voit nos larmes, connaît nos douleurs et s’en émeut. Et il nous demande d’avoir, nous aussi, compassion les uns des autres. Prions aujourd’hui : Cœur compatissant de Jésus, regardez ceux qui souffrent : les malades, les affamés, les sans-abri, les découragés. Donnez-nous un cœur sensible aux douleurs du prochain et des mains prêtes à aider."
+    },
+    {
+     "tema": "Le Bon Pasteur",
+     "texto": "Jésus s’est présenté comme le Bon Pasteur : « Moi, je suis le bon pasteur : le bon pasteur donne sa vie pour ses brebis » (Jn 10, 11). Il connaît chaque brebis par son nom, cherche celle qui s’est perdue et la porte sur ses épaules. Le Cœur de Jésus ne se lasse pas de chercher celui qui s’est éloigné. Nous pensons à nos enfants, petits-enfants, amis qui ont quitté la foi ou qui sont perdus dans les dépendances et les tristesses. Jésus les aime plus que nous et les cherche sans relâche. Notre prière peut accompagner cette recherche. Prions aujourd’hui : Bon Pasteur, Sacré-Cœur de Jésus, cherchez ceux qui se sont perdus loin de votre troupeau. Ramenez à la foi ceux que nous aimons et gardez-nous toujours près de vous."
+    },
+    {
+     "tema": "Le Père qui court à la rencontre",
+     "texto": "Pour montrer comment est le cœur de Dieu, Jésus a raconté la parabole du fils qui quitta la maison et dépensa tout. Quand il revint, « comme il était encore loin, son père l’aperçut et fut saisi de compassion ; il courut se jeter à son cou et le couvrit de baisers » (Lc 15, 20). Le père n’exigea pas d’explications ; il fit une fête. Tel est le Cœur de Dieu révélé par Jésus. Il n’y a pas de péché plus grand que sa miséricorde. Souvent nous avons honte de revenir, nous pensons ne pas mériter le pardon. Mais Dieu nous attend. Prions aujourd’hui : Cœur miséricordieux de Jésus, donnez-nous le courage de revenir à vous par la confession. Aidez-nous aussi à pardonner et à accueillir ceux qui nous ont offensés, comme le Père a accueilli son fils."
+    },
+    {
+     "tema": "Le Cœur dans l’Eucharistie",
+     "texto": "La nuit où il fut livré, Jésus prit le pain et dit : « Ceci est mon corps, donné pour vous » (Lc 22, 19). Dans l’Eucharistie, le Cœur de Jésus continue de se donner chaque jour. Il est réellement présent dans le Saint-Sacrement, sur l’autel et dans le tabernacle. Chaque messe est une rencontre avec son amour. Celui qui ne peut aller à l’église à cause de l’âge ou de la maladie peut recevoir la communion à la maison, par les ministres, et faire aussi la communion spirituelle, en désirant recevoir Jésus dans son cœur. Prions aujourd’hui : Jésus, présent dans l’Eucharistie, augmentez notre foi en votre amour caché dans le pain. Bénissez les malades qui ne peuvent aller à la messe et les ministres qui leur apportent la communion."
+    },
+    {
+     "tema": "Sainte Marguerite-Marie",
+     "texto": "Au XVIIe siècle, en France, sainte Marguerite-Marie Alacoque, religieuse de l’ordre de la Visitation, reçut des révélations où Jésus lui montrait son Cœur brûlant d’amour pour les hommes et si peu aimé en retour. L’Église a reconnu l’authenticité de cette expérience et l’a canonisée en 1920. De ces révélations est née la coutume des premiers vendredis du mois, avec communion et prière de réparation, et s’est répandue la fête du Sacré-Cœur, étendue à toute l’Église en 1856. Marguerite-Marie connut des incompréhensions, mais resta humble et fidèle. Prions aujourd’hui : Sainte Marguerite-Marie, apprenez-nous à répondre à l’amour de Jésus. Que notre dévotion ne soit pas seulement de paroles, mais de vie, et que nous sachions aimer celui qui nous a tant aimés."
+    },
+    {
+     "tema": "Consoler et réparer",
+     "texto": "Réparer, c’est offrir de l’amour là où il y a eu de l’indifférence, remettre en état par le bien ce que le mal a abîmé. Quand nous voyons le monde blessé par tant de violence, de mépris de la vie et d’oubli de Dieu, nous pouvons répondre par la prière, des gestes de bonté et la fidélité. Une communion bien faite, un chapelet récité pour les pécheurs, une visite à un malade, un pardon accordé, tout cela console le Cœur de Jésus. Les souffrances acceptées avec patience peuvent aussi être offertes en réparation. Personne n’est trop petit pour collaborer. Prions aujourd’hui : Sacré-Cœur de Jésus, acceptez notre pauvre offrande d’amour. Pardonnez nos fautes et celles du monde entier, et faites de nous des signes de votre bonté en un temps qui a tant besoin de tendresse."
+    },
+    {
+     "tema": "Confiance et consécration",
+     "texto": "Beaucoup de familles ont chez elles une image du Sacré-Cœur de Jésus et se sont consacrées à lui. Se consacrer, c’est dire : Seigneur, cette maison est à vous, nous sommes à vous. Ce n’est pas un geste magique, mais la décision de vivre avec Jésus au centre du foyer, en priant ensemble, en se pardonnant et en partageant. En 1899, le pape Léon XIII consacra toute l’humanité au Sacré-Cœur. En terminant cette neuvaine, nous pouvons renouveler ce don par une prière simple et confiante : Sacré-Cœur de Jésus, j’ai confiance en vous. Prions aujourd’hui : Cœur de Jésus, régnez dans notre famille. Bénissez chaque personne qui habite chez nous et ceux qui sont loin. Recevez la demande que nous vous confions et aidez-nous à accepter votre volonté avec paix."
+    }
+   ],
+   "oracaoFinal": "Sacré-Cœur de Jésus, source de vie et de sainteté, nous vous adorons et vous remercions de l’amour sans mesure dont vous nous avez aimés. Pardonnez nos ingratitudes et nos manques d’amour. Accueillez dans votre Cœur nos familles, les malades, ceux qui souffrent, ceux qui se sont éloignés de vous et ceux qui vont mourir aujourd’hui. Donnez-nous un cœur doux et humble comme le vôtre, capable de pardonner et de servir. Recevez la demande que nous vous présentons, car nous avons confiance en vous. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Neuvaine à l’Esprit Saint",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Viens, Esprit Saint, remplis le cœur de tes fidèles et allume en eux le feu de ton amour. Comme les apôtres réunis avec Marie au Cénacle, nous voulons, en ces neuf jours, attendre ta venue dans la prière. Renouvelle notre foi, éclaire notre intelligence et fortifie notre volonté. Répands sur nous et sur l’Église tes dons. Amen.",
+   "dias": [
+    {
+     "tema": "Avec Marie au Cénacle",
+     "texto": "Après que Jésus fut monté au ciel, les apôtres revinrent à Jérusalem et se réunirent dans la salle haute. « Tous, d’un même cœur, étaient assidus à la prière avec quelques femmes, dont Marie, la mère de Jésus » (Ac 1, 14). Ils attendirent ensemble, en prière, la promesse du Père. Ce fut la première neuvaine de l’Église : les jours entre l’Ascension et la Pentecôte. Marie était là, comme mère, les aidant à attendre avec foi. Nous aussi, nous nous préparons à la Pentecôte en priant ensemble, unis à l’Église. Prions aujourd’hui : Esprit Saint, qui êtes descendu sur les apôtres réunis avec Marie, venez aussi sur nous. Unissez notre famille et notre communauté dans la prière, et préparez notre cœur à recevoir vos dons."
+    },
+    {
+     "tema": "Le don de sagesse",
+     "texto": "Le prophète Isaïe a annoncé que sur le Messie reposerait l’Esprit du Seigneur, esprit de sagesse et d’intelligence, esprit de conseil et de force, esprit de connaissance et de crainte du Seigneur (Is 11, 2). La tradition de l’Église voit dans ce passage les sept dons de l’Esprit Saint. Le premier est la sagesse. Ce n’est pas avoir beaucoup d’études, mais goûter les choses de Dieu, voir la vie avec ses yeux, donner de la valeur à ce qui importe vraiment. Beaucoup de grands-mères sans instruction sont sages, parce qu’elles vivent près de Dieu. Prions aujourd’hui : Esprit Saint, donnez-nous le don de sagesse. Apprenez-nous à mettre Dieu en premier et à juger les choses de la vie selon son amour, et non selon les apparences."
+    },
+    {
+     "tema": "Le don d’intelligence",
+     "texto": "Le don d’intelligence nous aide à comprendre de l’intérieur les vérités de la foi. Il ne s’agit pas de tout expliquer, mais de percevoir le sens profond de la Parole de Dieu, des sacrements et des événements. Les disciples d’Emmaüs marchèrent avec Jésus sans le reconnaître, jusqu’à ce qu’il leur explique les Écritures et rompe le pain. Alors ils dirent : « Notre cœur n’était-il pas brûlant en nous, tandis qu’il nous parlait sur la route ? » (Lc 24, 32). L’Esprit ouvre notre intelligence et réchauffe notre cœur. Prions aujourd’hui : Esprit Saint, donnez-nous le don d’intelligence. Quand nous lirons la Bible ou entendrons l’homélie, éclairez notre esprit, afin que la Parole de Dieu embrase notre cœur et transforme notre vie."
+    },
+    {
+     "tema": "Le don de conseil",
+     "texto": "Chaque jour, nous prenons des décisions, petites et grandes : que dire, comment agir, quel chemin suivre. Le don de conseil nous aide à bien choisir, selon la volonté de Dieu. C’est comme une voix intérieure qui nous oriente. Il nous rend aussi capables de conseiller les autres avec prudence et bonté. Beaucoup d’entre nous, avec l’expérience de la vie, sont sollicités par des enfants, des petits-enfants et des amis qui demandent une orientation. C’est une belle mission, qui a besoin de la lumière de l’Esprit Saint. Prions aujourd’hui : Esprit Saint, donnez-nous le don de conseil. Dans les décisions difficiles, montrez-nous le bon chemin. Et quand quelqu’un nous demandera conseil, mettez sur nos lèvres des paroles de vérité, de paix et d’espérance."
+    },
+    {
+     "tema": "Le don de force",
+     "texto": "Avant la Pentecôte, les apôtres avaient peur. Après avoir reçu l’Esprit Saint, Pierre annonça Jésus devant la foule sans aucune crainte (Ac 2, 14). Le don de force nous donne le courage de faire le bien et de supporter les difficultés sans nous décourager. Ce n’est pas la force physique, mais la force intérieure. C’est elle qui soutient le malade dans la longue maladie, la mère qui s’occupe d’un enfant handicapé, le veuf qui apprend à vivre seul, la personne âgée qui affronte ses limites avec sérénité. Prions aujourd’hui : Esprit Saint, donnez-nous le don de force. Soutenez ceux qui sont fatigués de lutter, les malades et ceux qui s’en occupent. Donnez-nous le courage de témoigner de la foi et de persévérer dans le bien jusqu’au bout."
+    },
+    {
+     "tema": "Le don de science",
+     "texto": "Le don de science nous aide à voir les créatures et les événements à la lumière de Dieu. Il nous apprend à bien user des choses du monde, sans nous y attacher comme si elles étaient tout. La nature, l’argent, le travail, la santé, tout est don de Dieu, mais rien de cela ne peut prendre sa place. Celui qui a ce don admire la beauté de la création et loue le Créateur, mais sait aussi que tout passe. Jésus a dit : « Là où est ton trésor, là aussi sera ton cœur » (Mt 6, 21). Prions aujourd’hui : Esprit Saint, donnez-nous le don de science. Aidez-nous à user des biens de la terre avec sagesse et générosité, à prendre soin de la création et à ne jamais oublier que notre vrai trésor est Dieu."
+    },
+    {
+     "tema": "Le don de piété",
+     "texto": "Le don de piété éveille en nous la tendresse de fils envers Dieu. Par l’Esprit, nous pouvons appeler Dieu Père avec confiance. Saint Paul écrit : « Vous avez reçu un Esprit qui fait de vous des fils adoptifs, et par lequel nous crions : Abba ! Père ! » (Rm 8, 15). La piété, ce n’est pas seulement beaucoup prier, mais prier avec amour, comme un fils qui s’entretient avec son père. Elle nous fait aussi traiter les autres comme des frères, avec respect et tendresse, surtout les plus fragiles. Prions aujourd’hui : Esprit Saint, donnez-nous le don de piété. Que notre prière ne soit pas froide ou hâtive, mais pleine de confiance filiale. Aidez-nous à voir en chaque personne un frère, enfant du même Père, et à la traiter avec bonté."
+    },
+    {
+     "tema": "Le don de crainte de Dieu",
+     "texto": "La crainte de Dieu n’est pas la peur de Dieu. C’est le respect aimant de celui qui reconnaît la grandeur du Seigneur et ne veut pas l’offenser, comme un fils qui ne veut pas peiner le père qu’il aime. La Bible dit que « la crainte du Seigneur est le commencement de la sagesse » (Ps 110, 10). Ce don nous aide à nous garder du péché, à prendre Dieu au sérieux et à vivre dans l’humilité. Il nous délivre de l’arrogance de croire que nous n’avons besoin de personne. Qui craint Dieu ne craint plus rien. Prions aujourd’hui : Esprit Saint, donnez-nous le don de crainte de Dieu. Que nous vivions en votre présence avec respect et amour, en évitant tout ce qui vous offense, et en nous confiant toujours en votre miséricorde."
+    },
+    {
+     "tema": "Les fruits de l’Esprit",
+     "texto": "Quand l’Esprit Saint habite en nous, notre vie porte du fruit. Saint Paul les énumère : « amour, joie, paix, patience, bonté, bienveillance, fidélité, douceur et maîtrise de soi » (Ga 5, 22-23). C’est aux fruits qu’on reconnaît l’arbre. Il ne suffit pas de dire que nous avons la foi ; elle se voit dans la manière dont nous traitons les personnes, dans la paix que nous portons, dans la patience envers les limites des autres et les nôtres. En concluant cette neuvaine, nous demandons que l’Esprit fasse mûrir ces fruits en nous et dans notre famille. Prions aujourd’hui : Esprit Saint, renouvelez la face de la terre et renouvelez notre cœur. Faites croître en nous vos fruits et accueillez la demande que nous vous présentons, selon la volonté du Père."
+    }
+   ],
+   "oracaoFinal": "Esprit Saint, Amour du Père et du Fils, lumière des cœurs et consolateur des affligés, nous vous adorons et nous vous prions : venez habiter en nous. Éclairez notre intelligence, réchauffez notre cœur et fortifiez notre volonté. Répandez vos sept dons sur l’Église, sur le pape et les évêques, sur nos familles et sur chacun de nous. Consolez ceux qui pleurent et donnez la paix à ceux qui vivent en guerre. Accueillez notre demande, selon la volonté du Père. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Neuvaine à saint Michel Archange",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Dieu tout-puissant, qui avez créé les anges pour vous louer et pour servir le salut des hommes, nous vous remercions de la protection de saint Michel et des saints archanges. Dans cette neuvaine, nous voulons apprendre d’eux la fidélité, l’humilité et le courage. Défendez-nous de tout mal et conduisez-nous sur le chemin du bien. Accueillez notre prière. Amen.",
+   "dias": [
+    {
+     "tema": "Qui est comme Dieu ?",
+     "texto": "Le nom Michel, en hébreu, signifie « Qui est comme Dieu ? ». C’est une question et, en même temps, une profession de foi : nul n’est égal à Dieu. L’orgueil, c’est vouloir occuper la place de Dieu, décider seul de ce qui est bon et de ce qui est mauvais. Saint Michel nous rappelle que la vraie grandeur consiste à reconnaître que Dieu est Dieu et que nous sommes ses créatures, aimées de lui. Cette humilité ne nous diminue pas ; au contraire, elle nous donne la paix, parce que nous n’avons pas à porter le monde sur nos épaules. Prions aujourd’hui : Saint Michel Archange, délivrez-nous de l’orgueil et de la suffisance. Apprenez-nous à donner à Dieu la première place dans notre vie et à nous confier en lui plus qu’en nos propres forces."
+    },
+    {
+     "tema": "Le combat contre le mal",
+     "texto": "Le livre de l’Apocalypse décrit une bataille dans le ciel : « Michel et ses anges combattirent le Dragon » (Ap 12, 7). Le dragon représente le démon, l’ennemi de Dieu et de l’humanité. L’Église enseigne que le mal existe et qu’il y a un combat spirituel dans notre vie. Mais nous ne devons pas vivre dans la peur : le Christ a déjà vaincu le mal par sa croix et sa résurrection. Les armes du chrétien sont la prière, la Parole de Dieu, les sacrements et la charité. Saint Michel est le symbole de cette victoire de Dieu. Prions aujourd’hui : Saint Michel Archange, défendez-nous dans le combat contre le mal. Protégez-nous des tentations, des mensonges et des divisions, et fortifiez-nous dans la foi, afin que nous demeurions toujours du côté de Dieu."
+    },
+    {
+     "tema": "Protecteur du peuple de Dieu",
+     "texto": "Dans le livre de Daniel, saint Michel est appelé « le grand Prince, celui qui se tient auprès des fils de ton peuple » (Dn 12, 1). Dès l’Ancien Testament, il est vu comme le défenseur du peuple de Dieu aux heures d’angoisse. C’est pourquoi l’Église l’a toujours invoqué comme son protecteur. En temps de persécution, de crise et de confusion, les chrétiens ont eu recours à saint Michel. Aujourd’hui encore, l’Église affronte des difficultés au-dehors et des blessures au-dedans. Nous avons besoin de protection et de conversion. Prions aujourd’hui : Saint Michel Archange, protecteur du peuple de Dieu, défendez l’Église. Gardez le pape, les évêques, les prêtres et tous les fidèles. Protégez les chrétiens persécutés dans le monde et aidez-nous à être une Église sainte et unie."
+    },
+    {
+     "tema": "Fermeté sans haine",
+     "texto": "La lettre de saint Jude raconte que l’archange Michel, en affrontant le diable, n’employa pas de paroles d’injure, mais dit seulement : « Que le Seigneur te réprime ! » (Jude 9). Quelle leçon pour nous ! Même dans le combat contre le mal, saint Michel ne se laissa pas emporter par la colère. Il laissa le jugement à Dieu. Souvent, devant les injustices ou les personnes qui nous blessent, nous avons envie de répondre par des insultes et de la haine. Mais le mal ne se vainc pas par plus de mal. Nous pouvons être fermes dans la vérité sans perdre la douceur. Prions aujourd’hui : Saint Michel Archange, apprenez-nous à affronter les difficultés avec fermeté et sans haine. Gardez notre langue des offenses et remettez à Dieu le jugement de ce que nous ne pouvons résoudre."
+    },
+    {
+     "tema": "Serviteurs de Dieu",
+     "texto": "Les anges sont des créatures spirituelles, créées par Dieu. La lettre aux Hébreux dit qu’ils sont « des esprits chargés d’un ministère, envoyés pour servir ceux qui doivent hériter du salut » (He 1, 14). Ils adorent Dieu sans cesse et prennent soin de nous. Saint Michel, le premier d’entre eux dans la dévotion de l’Église, est un exemple de service fidèle. Les anges nous rappellent que le monde est plus grand que ce que nous voyons et que Dieu agit de bien des manières pour nous aider. Nous aussi, nous sommes appelés à servir, chacun avec les dons qu’il a reçus. Prions aujourd’hui : Saint Michel et tous les saints anges, apprenez-nous à adorer Dieu avec joie et à servir nos frères avec générosité. Que la disposition à faire le bien ne nous manque pas."
+    },
+    {
+     "tema": "Saint Gabriel, le messager",
+     "texto": "Le 29 septembre, l’Église célèbre aussi les archanges Gabriel et Raphaël. Gabriel est le messager des grandes nouvelles de Dieu. Il annonça à Zacharie la naissance de Jean Baptiste, en disant : « Moi, je suis Gabriel, je me tiens en présence de Dieu » (Lc 1, 19). Et il fut envoyé à Nazareth pour annoncer à Marie qu’elle serait la mère du Sauveur (Lc 1, 26-27). Gabriel nous rappelle que Dieu parle, qu’il a une parole pour nous, et que cette parole est une bonne nouvelle. Nous devons être attentifs pour l’entendre, dans la Bible, dans la prière, dans la voix de l’Église. Prions aujourd’hui : Saint Gabriel Archange, aidez-nous à écouter la Parole de Dieu et à l’accueillir comme Marie. Que nous soyons nous aussi messagers de bonnes nouvelles et d’espérance pour les autres."
+    },
+    {
+     "tema": "Saint Raphaël, le compagnon",
+     "texto": "Le livre de Tobie raconte comment l’archange Raphaël accompagna le jeune Tobie dans un long voyage, le protégeant, le conseillant et aidant à guérir la cécité de son père, Tobit. À la fin, il révéla : « Je suis Raphaël, l’un des sept anges qui se tiennent devant le Seigneur » (Tb 12, 15). Le nom Raphaël signifie « Dieu guérit ». C’est pourquoi on l’invoque pour les malades, les voyageurs et ceux qui cherchent un bon mariage. Raphaël marche avec nous discrètement, comme un ami. Prions aujourd’hui : Saint Raphaël Archange, accompagnez ceux qui voyagent et protégez-les sur les routes. Intercédez pour les malades, les médecins et les infirmiers. Bénissez les fiancés et les couples, et guérissez les blessures de notre corps et de notre cœur, si telle est la volonté de Dieu."
+    },
+    {
+     "tema": "Les anges gardiens",
+     "texto": "Jésus a dit, en parlant des petits : « Leurs anges, dans les cieux, voient sans cesse la face de mon Père » (Mt 18, 10). L’Église enseigne que chaque personne a un ange qui la protège et la conduit pendant sa vie. Beaucoup d’entre nous ont appris enfants à prier l’Ange de Dieu. Il est beau de reprendre cette prière à l’âge mûr et de lui confier nos journées. L’ange gardien ne supprime pas notre liberté, mais il nous inspire le bien, nous protège des dangers et nous accompagne jusqu’à la fin. Prions aujourd’hui : Saint Ange gardien, merci de veiller sur nous depuis notre naissance. Protégez-nous de jour et de nuit, gardez nos enfants et nos personnes âgées, et conduisez-nous toujours sur le chemin de Dieu."
+    },
+    {
+     "tema": "À l’heure de notre mort",
+     "texto": "La tradition de l’Église a toujours demandé à saint Michel d’accompagner les âmes à l’heure de la mort et de les présenter à Dieu. Dans l’ancienne liturgie pour les défunts, on demandait que saint Michel, le porte-étendard, les conduise à la lumière sainte. La mort est le moment le plus important de la vie, le passage vers la rencontre définitive avec le Seigneur. Nous n’avons pas à la craindre, si nous vivons dans la grâce de Dieu et nous confions en sa miséricorde. Les anges nous accompagnent aussi à cette heure. Prions aujourd’hui : Saint Michel Archange, assistez-nous à l’heure de notre mort. Accompagnez les agonisants de ce jour et ceux qui meurent seuls. Prions aussi pour nos défunts. En terminant cette neuvaine, présentez à Dieu notre demande, selon sa volonté."
+    }
+   ],
+   "oracaoFinal": "Saint Michel Archange, prince des armées célestes, défenseur du peuple de Dieu, nous recourons à votre protection. Défendez-nous dans le combat contre le mal, gardez nos familles et l’Église, et éloignez de nous tout ce qui nous sépare de Dieu. Saint Gabriel, aidez-nous à accueillir la Parole ; saint Raphaël, guérissez et accompagnez nos pas ; saint Ange gardien, protégez-nous jour et nuit. Présentez à Dieu la demande que nous portons et assistez-nous à l’heure de notre mort. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Neuvaine à sainte Thérèse de l’Enfant-Jésus",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Dieu, notre Père, qui révélez les secrets de votre Royaume aux petits, nous vous remercions pour sainte Thérèse de l’Enfant-Jésus, qui nous a enseigné le chemin de la confiance et de l’amour. Dans cette neuvaine, nous voulons apprendre d’elle à faire les petites choses avec un grand amour et à nous remettre à vous comme des enfants. Par son intercession, accueillez notre prière. Amen.",
+   "dias": [
+    {
+     "tema": "Une famille sainte",
+     "texto": "Thérèse Martin naquit le 2 janvier 1873 à Alençon, en France. Elle était la cadette de neuf enfants, dont cinq filles parvinrent à l’âge adulte. Ses parents, Louis et Zélie Martin, étaient des chrétiens fervents, travailleurs et charitables ; ils furent canonisés en 2015. À la maison, on priait ensemble, on allait à la messe et on aidait les pauvres. Thérèse grandit entourée d’affection et de foi. Sa sainteté a commencé au foyer, dans l’exemple de ses parents. Beaucoup d’entre nous doivent leur foi à une famille comme celle-là, simple et dévote. Prions aujourd’hui : Sainte Thérèse, bénissez nos familles. Aidez les parents et les grands-parents à vivre la foi avec joie, et faites de nos foyers des lieux de prière, de travail honnête et de charité."
+    },
+    {
+     "tema": "La douleur et le sourire",
+     "texto": "Quand Thérèse avait quatre ans, sa mère mourut d’un cancer. La famille s’installa à Lisieux, et la petite fille, auparavant joyeuse, devint très sensible et pleurnicheuse. À dix ans, elle tomba gravement malade. Elle raconta elle-même, plus tard, qu’elle fut guérie quand la statue de Notre-Dame, qui était dans sa chambre, lui parut sourire. Thérèse connut très tôt la douleur de la perte. Nous aussi, nous portons des deuils, parfois depuis l’enfance. Marie, avec son sourire de mère, nous console et nous rend l’espérance. Prions aujourd’hui : Sainte Thérèse, qui avez connu la douleur de perdre votre mère, consolez les orphelins et ceux qui sont en deuil. Aidez-nous à sentir la tendresse de Marie aux heures de tristesse et à retrouver la joie de vivre."
+    },
+    {
+     "tema": "La grâce de Noël",
+     "texto": "Thérèse raconta que, la nuit de Noël 1886, en rentrant de la messe, elle entendit son père faire une remarque fatiguée sur ses cadeaux. Auparavant, elle aurait pleuré. Mais cette nuit-là, elle retint ses larmes et reçut les cadeaux avec joie, en pensant à son père. Elle comprit que Jésus lui avait donné la force de se vaincre elle-même et de commencer à vivre pour les autres. Elle appela ce moment sa conversion. La sainteté commence ainsi, par de petites victoires sur notre égoïsme et sur notre sensibilité blessée. Prions aujourd’hui : Sainte Thérèse, obtenez-nous la grâce de vaincre notre amour-propre. Que nous ne nous laissions pas dominer par les petites blessures, et que nous sachions penser d’abord au bonheur des autres."
+    },
+    {
+     "tema": "Le Carmel à quinze ans",
+     "texto": "Thérèse désirait entrer au Carmel de Lisieux, où se trouvaient déjà deux de ses sœurs, mais elle était très jeune. Elle alla jusqu’à Rome avec son père et, lors d’une audience, demanda la permission au pape Léon XIII. Le pape répondit qu’elle entrerait si c’était la volonté de Dieu. Peu de temps après, à quinze ans, elle fut acceptée, en avril 1888, et reçut le nom de Thérèse de l’Enfant-Jésus et de la Sainte-Face. Thérèse montra de la persévérance, mais accepta aussi d’attendre. Parfois Dieu nous demande de l’insistance ; d’autres fois, de la patience. Prions aujourd’hui : Sainte Thérèse, aidez les jeunes qui ressentent l’appel de Dieu. Donnez-nous la persévérance dans nos bons désirs et la patience d’attendre le temps de Dieu, qui est toujours le meilleur."
+    },
+    {
+     "tema": "La petite voie",
+     "texto": "Thérèse se sentait trop petite pour être sainte comme les grands saints. Elle découvrit alors ce qu’elle appela la petite voie : la confiance d’un enfant dans les bras de son père. Elle n’avait pas besoin de gravir seule l’escalier de la sainteté ; Jésus la porterait dans ses bras. Elle trouva dans la Bible cette phrase : « Si quelqu’un est tout petit, qu’il vienne à moi » (Pr 9, 4). Et elle comprit que Dieu aime la faiblesse qui se remet à lui. Cette voie est pour tous, spécialement pour ceux qui se sentent faibles, malades ou incapables. Prions aujourd’hui : Sainte Thérèse, apprenez-nous votre petite voie. Que nous ne nous découragions pas devant nos limites, mais que nous nous remettions à Dieu avec la confiance d’un enfant qui sait qu’il est aimé."
+    },
+    {
+     "tema": "De petites choses avec amour",
+     "texto": "Au couvent, la vie de Thérèse était simple et cachée : prière, travail, vie avec ses sœurs. Elle chercha à transformer chaque petit geste en acte d’amour : sourire à une sœur qui l’irritait, accepter sans plainte un travail fatigant, ne pas s’excuser quand on l’accusait injustement. Elle disait que ce qui importe n’est pas la grandeur des œuvres, mais l’amour avec lequel elles sont faites. Notre vie aussi est faite de petites choses : faire la vaisselle, garder le petit-fils, prendre son médicament à l’heure, écouter quelqu’un avec patience. Tout peut être offert à Dieu. Prions aujourd’hui : Sainte Thérèse, apprenez-nous à faire les petites choses avec un grand amour. Aidez-nous à avoir de la patience avec les personnes difficiles et à sourire même quand cela coûte."
+    },
+    {
+     "tema": "Patronne des missions",
+     "texto": "Thérèse ne quitta jamais le couvent après y être entrée, mais elle avait un cœur missionnaire. Elle priait et offrait des sacrifices pour les missionnaires, et échangea des lettres avec deux prêtres qui travaillaient en terres lointaines, les soutenant comme une sœur spirituelle. Elle découvrit que sa vocation était l’amour, qui est le cœur de l’Église. C’est pourquoi, en 1927, le pape Pie XI la proclama patronne des missions, avec saint François Xavier. Cela nous montre que, même sans sortir de chez nous, nous pouvons être missionnaires par la prière et l’offrande. Prions aujourd’hui : Sainte Thérèse, patronne des missions, bénissez les missionnaires. Aidez-nous à prier pour eux et à offrir nos douleurs et nos limites pour l’évangélisation du monde."
+    },
+    {
+     "tema": "La nuit de la foi",
+     "texto": "Pendant la dernière année et demie de sa vie, Thérèse souffrit de la tuberculose, avec beaucoup de douleurs. De plus, elle traversa une grande épreuve intérieure : elle ressentait l’obscurité dans la foi, comme si le ciel était fermé. Pourtant, elle continua à faire des actes de foi et d’amour, même sans ressentir de consolation. Elle montre que la foi ne dépend pas des sentiments. Beaucoup de malades et de personnes âgées traversent des nuits obscures, où la prière paraît vide. Thérèse nous apprend à continuer à dire à Jésus que nous l’aimons, malgré tout. Elle mourut le 30 septembre 1897, à vingt-quatre ans. Ses dernières paroles furent : « Mon Dieu, je vous aime. » Prions aujourd’hui : Sainte Thérèse, soutenez ceux qui souffrent dans la foi. Donnez-leur persévérance et confiance, même dans l’obscurité."
+    },
+    {
+     "tema": "Faire du bien sur la terre",
+     "texto": "Peu avant de mourir, Thérèse dit qu’elle désirait passer son ciel à faire du bien sur la terre. C’est pourquoi le peuple l’imagine répandant sur le monde une pluie de roses, c’est-à-dire de grâces. Ses écrits, réunis dans le livre « Histoire d’une âme », se sont répandus dans le monde et ont touché des millions de personnes. Elle fut canonisée en 1925 et, en 1997, le pape Jean-Paul II la déclara docteur de l’Église. La rose est le signe de son amour et de son intercession, non une condition pour que Dieu nous exauce. En concluant cette neuvaine, nous lui confions notre demande. Prions aujourd’hui : Sainte Thérèse, présentez à Dieu ce que nous portons dans notre cœur. Obtenez-nous la grâce d’aimer Jésus avec confiance et d’accepter sa volonté dans la paix."
+    }
+   ],
+   "oracaoFinal": "Sainte Thérèse de l’Enfant-Jésus et de la Sainte-Face, qui avez vécu avec tant de confiance dans l’amour de Dieu, apprenez-nous votre petite voie. Aidez-nous à faire les choses simples de chaque jour avec un grand amour, à accepter nos faiblesses et à nous remettre à Dieu comme des enfants. Soutenez les malades, ceux qui souffrent dans la foi et les missionnaires. Vous qui avez promis de faire du bien sur la terre, présentez à Jésus la demande que nous vous confions, selon sa volonté. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Neuvaine à saint François d’Assise",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Seigneur Jésus, qui avez appelé saint François d’Assise à suivre votre Évangile avec simplicité et joie, nous vous remercions pour son exemple de pauvreté, de paix et d’amour envers toutes les créatures. Dans cette neuvaine, nous voulons apprendre de lui à nous dépouiller de ce qui nous pèse et à vivre en frères. Par son intercession, accueillez notre prière. Amen.",
+   "dias": [
+    {
+     "tema": "Le jeune homme qui rêvait de gloire",
+     "texto": "François naquit à Assise, en Italie, vers 1181, fils d’un riche marchand de tissus. Dans sa jeunesse, il aimait les fêtes, les beaux vêtements et les amis. Il rêvait d’être chevalier et de conquérir la renommée. Il participa à une guerre entre Assise et Pérouse, fut fait prisonnier et resta environ un an en prison. Puis il tomba malade. En ce temps de faiblesse, il commença à percevoir que la gloire du monde ne remplissait pas son cœur. Souvent, c’est dans les défaites et les maladies que Dieu nous parle le plus clairement. Prions aujourd’hui : Saint François, aidez-nous à découvrir ce qui donne vraiment sens à la vie. Que nos faiblesses et nos déceptions soient l’occasion de rencontrer Dieu, et que nous ne cherchions pas notre gloire, mais la sienne."
+    },
+    {
+     "tema": "Répare ma maison",
+     "texto": "Les premiers biographes de saint François racontent que, priant dans la petite église Saint-Damien, qui tombait en ruines, il entendit le crucifix lui dire : « François, va et répare ma maison. » Au début, il l’entendit à la lettre et se mit à reconstruire de ses propres mains cette église et d’autres chapelles. Ce n’est que plus tard qu’il comprit que Dieu l’appelait à renouveler toute l’Église par le témoignage de l’Évangile. Chacun de nous peut réparer la maison de Dieu : dans la famille, la paroisse, le quartier, par la prière, le pardon et le service. Prions aujourd’hui : Saint François, aidez-nous à aimer l’Église et à travailler pour elle. Que nous soyons des pierres vivantes, prêtes à reconstruire ce qui est blessé dans nos communautés."
+    },
+    {
+     "tema": "Dépouillé devant l’évêque",
+     "texto": "Le père de François fut furieux de le voir dépenser de l’argent pour les pauvres et pour les églises, et le conduisit devant l’évêque d’Assise. Devant tous, François rendit à son père l’argent et même les vêtements qu’il portait, en disant que désormais il n’appellerait Père que Dieu, qui est aux cieux. L’évêque le couvrit de son manteau. Ce fut un geste radical de confiance en Dieu. Tous ne sont pas appelés à tout quitter comme François, mais tous nous sommes appelés à ne pas être esclaves des biens. Jésus a dit : « Vous ne pouvez pas servir Dieu et l’argent » (Mt 6, 24). Prions aujourd’hui : Saint François, délivrez-nous de l’attachement à l’argent et aux choses. Apprenez-nous à nous confier à la providence du Père et à partager avec celui qui en a besoin."
+    },
+    {
+     "tema": "L’étreinte du lépreux",
+     "texto": "Dans son Testament, écrit à la fin de sa vie, François raconte qu’auparavant il lui semblait très amer de voir des lépreux, mais que le Seigneur le conduisit parmi eux, et qu’il usa de miséricorde envers eux ; et ce qui lui paraissait amer se changea pour lui en douceur de l’âme et du corps. Les lépreux étaient exclus de la société. François vainquit sa répugnance, les embrassa et prit soin d’eux. Il y rencontra le Christ. Nous avons tous nos lépreux : des personnes que nous évitons, qui nous mettent mal à l’aise, que nous préférons ne pas voir. Prions aujourd’hui : Saint François, aidez-nous à vaincre la répugnance et les préjugés. Donnez-nous le courage de nous approcher des malades, des sans-abri et des exclus, et de reconnaître en eux le visage de Jésus."
+    },
+    {
+     "tema": "Frères dans l’Évangile",
+     "texto": "D’autres jeunes commencèrent à suivre François. Il ne voulait pas fonder une grande institution, mais vivre l’Évangile à la lettre, avec simplicité. Vers 1209, il alla à Rome avec ses premiers compagnons, et le pape Innocent III approuva oralement leur manière de vivre. Ainsi naquirent les Frères mineurs. Peu après, sainte Claire quitta aussi tout pour suivre ce chemin, donnant naissance aux sœurs clarisses. François appelait tous les hommes frères et voulait qu’ils vivent dans la joie, sans chercher à commander les uns aux autres. Prions aujourd’hui : Saint François, bénissez les frères, les sœurs et tous ceux qui suivent votre chemin. Aidez-nous à vivre comme des frères dans nos familles et nos communautés, sans orgueil et avec joie."
+    },
+    {
+     "tema": "Messager de paix",
+     "texto": "François saluait les gens en leur souhaitant la paix du Seigneur. À une époque de guerres et de croisades, en 1219, il se rendit en Égypte et, sans armes, rencontra le sultan al-Kamil, chef musulman, pour lui parler du Christ. Il fut reçu avec respect et revint en paix. Cette rencontre montre son courage et son désir d’annoncer l’Évangile par le dialogue et le témoignage, non par la violence. Jésus a dit : « Heureux les artisans de paix » (Mt 5, 9). À notre époque, si pleine d’agressivité, jusque sur les réseaux et dans les conversations de famille, nous avons besoin de personnes de paix. Prions aujourd’hui : Saint François, faites de nous des messagers de paix. Aidez-nous à dialoguer avec respect, à éviter les disputes et à souhaiter du bien même à ceux qui pensent autrement."
+    },
+    {
+     "tema": "La crèche de Greccio",
+     "texto": "À Noël 1223, au village de Greccio, François voulut voir de ses yeux la pauvreté dans laquelle Jésus était né. Il prépara une mangeoire avec du foin, un bœuf et un âne, et là, dans une grotte, fut célébrée la messe de la nuit de Noël, avec le peuple rassemblé. François prêcha avec une grande tendresse sur l’Enfant de Bethléem. De là s’est répandue la coutume de faire la crèche. François aimait l’humilité de Dieu, qui s’est fait petit pour nous, et l’humilité de Jésus dans l’Eucharistie. Prions aujourd’hui : Saint François, apprenez-nous à contempler l’amour de Dieu fait enfant. Que la crèche dans nos maisons nous rappelle la simplicité, et que la messe soit toujours pour nous une rencontre avec Jésus humble."
+    },
+    {
+     "tema": "Les plaies du Christ",
+     "texto": "En 1224, François se retira pour prier sur le mont Alverne. Il y reçut dans son corps les plaies du Christ, aux mains, aux pieds et au côté, comme l’ont attesté ses compagnons. Ce fut la marque de son amour pour Jésus crucifié, à qui il voulut ressembler en tout. Dans ses dernières années, François souffrit beaucoup, de maladies des yeux et du corps. Malgré cela, il conserva la joie. Saint Paul écrit : « Je porte dans mon corps les marques de Jésus » (Ga 6, 17). Prions aujourd’hui : Saint François, aidez-nous à aimer Jésus crucifié. Que nos douleurs et nos maladies, unies à la croix du Christ, ne nous ôtent ni la joie ni la foi. Consolez les malades et ceux qui souffrent de douleurs constantes."
+    },
+    {
+     "tema": "Cantique des créatures et sœur la mort",
+     "texto": "Déjà malade et presque aveugle, François composa le Cantique de frère Soleil, une louange à Dieu pour toutes les créatures : le soleil, la lune, les étoiles, le vent, l’eau, le feu, la terre. Il les appelait toutes frères et sœurs. À la fin, il ajouta une louange pour sœur la mort corporelle. Il voyait la création comme un don de Dieu, à soigner avec respect. Il mourut le 3 octobre 1226, près de la chapelle de la Portioncule, couché sur le sol, dans la pauvreté. Il fut canonisé deux ans plus tard. Prions aujourd’hui : Saint François, apprenez-nous à louer Dieu pour la beauté de la création et à en prendre soin. Aidez-nous à accueillir sœur la mort avec sérénité, quand l’heure viendra. Présentez à Dieu la demande de cette neuvaine."
+    }
+   ],
+   "oracaoFinal": "Glorieux saint François d’Assise, pauvre et humble disciple de Jésus, qui avez aimé Dieu de tout votre cœur et vu en chaque créature un frère, intercédez pour nous. Aidez-nous à vivre avec simplicité, à partager avec les pauvres, à prendre soin de la création et à porter la paix partout où nous passerons. Délivrez-nous de l’attachement aux choses et de l’orgueil. Consolez les malades et ceux qui souffrent. Présentez à Jésus la demande que nous portons dans notre cœur, et obtenez-nous la grâce d’accepter la volonté du Père. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}
