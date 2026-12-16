@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Pagrindinės maldos"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Švenčiausioji Mergelė Marija"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Per dieną"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Šventoji Dvasia ir Eucharistija"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Šventieji ir angelai"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litanijos ir šlovinimai"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Atgaila ir pasitikėjimas"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Už kitus"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Kryžiaus ženklas",
+   "categoria": "essenciais",
+   "texto": "✠ Vardan Dievo – Tėvo ir Sūnaus, ir Šventosios Dvasios. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Tėve mūsų",
+   "categoria": "essenciais",
+   "texto": "Tėve mūsų, kuris esi danguje! Teesie šventas Tavo vardas, teateinie Tavo Karalystė, teesie Tavo valia, kaip danguje, taip ir žemėje. Kasdienės mūsų duonos duok mums šiandien ir atleisk mums mūsų kaltes, kaip ir mes atleidžiame savo kaltininkams. Ir neleisk mūsų gundyti, bet gelbėk mus nuo pikto. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Sveika, Marija",
+   "categoria": "essenciais",
+   "texto": "Sveika, Marija, malonės pilnoji! Viešpats su tavimi. Tu pagirta tarp moterų ir pagirtas tavo Sūnus Jėzus. Šventoji Marija, Dievo Motina, melsk už mus, nusidėjėlius, dabar ir mūsų mirties valandą. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Garbė Dievui",
+   "categoria": "essenciais",
+   "texto": "Garbė Dievui – Tėvui ir Sūnui, ir Šventajai Dvasiai. Kaip buvo pradžioje, dabar ir visados, ir per amžius. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Tikiu Dievą Tėvą (Apaštalų tikėjimo išpažinimas)",
+   "categoria": "essenciais",
+   "texto": "Tikiu Dievą Tėvą visagalį, dangaus ir žemės Sutvėrėją; ir į Jėzų Kristų, vienatinį jo Sūnų, mūsų Viešpatį, kuris prasidėjo iš Šventosios Dvasios, gimė iš Mergelės Marijos, kentėjo prie Poncijaus Piloto, buvo prikaltas prie kryžiaus, numiręs ir palaidotas; nužengė į pragarus; trečiąją dieną kėlėsi iš numirusių; įžengė į dangų, sėdi visagalio Dievo Tėvo dešinėje, iš ten ateis gyvųjų ir mirusiųjų teisti. Tikiu į Šventąją Dvasią, šventąją visuotinę Bažnyčią, šventųjų bendravimą, nuodėmių atleidimą, kūno iš numirusių prisikėlimą ir amžinąjį gyvenimą. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mano Jėzau (Fatimos malda)",
+   "categoria": "essenciais",
+   "texto": "O mano Jėzau, atleisk mums mūsų nuodėmes, apsaugok mus nuo pragaro ugnies, nuvesk į dangų visas sielas ir ypač tas, kurioms labiausiai reikia Tavo gailestingumo."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Tikėjimo aktas",
+   "categoria": "essenciais",
+   "texto": "Viešpatie Dieve, tvirtai tikiu ir išpažįstu visa, ką teikia šventoji Katalikų Bažnyčia ir ką apreiškei Tu, Dieve, būdamas amžinoji tiesa ir išmintis, kuri negali klysti nei klaidinti. Tuo tikėdamas esu pasiryžęs gyventi ir mirti. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Vilties aktas",
+   "categoria": "essenciais",
+   "texto": "Viešpatie Dieve, viliuosi per Tavo malonę gauti visų nuodėmių atleidimą ir amžinąją laimę po šio gyvenimo, nes Tu, būdamas be galo galingas, ištikimas, maloningas ir gailestingas, tai pažadėjai. To vildamasis esu pasiryžęs gyventi ir mirti. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Meilės aktas",
+   "categoria": "essenciais",
+   "texto": "Viešpatie Dieve, myliu Tave labiau už viską, o savo artimą – dėl Tavęs, nes Tu esi aukščiausias, begalinis ir tobuliausias gėris, vertas visokeriopos meilės. Taip mylėdamas esu pasiryžęs gyventi ir mirti. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Sveika, Karaliene",
+   "categoria": "nossa_senhora",
+   "texto": "Sveika, Karaliene, gailestingumo Motina, mūsų gyvybe, paguoda ir viltie, sveika! Tavęs šaukiamės, ištremtieji Ievos vaikai, tavęs ilgimės, verkdami ir vaitodami šiame ašarų klonyje. Todėl tu, mūsų Užtarėja, savo gailestingas akis į mus atkreipki ir Jėzų, garbingą mylimąjį Sūnų, mums po šios tremties parodyk. O geroji, o malonioji, o mieliausioji Mergele Marija!\nK. Melski už mus, šventoji Dievo Gimdytoja!\nA. Kad taptume verti Kristaus žadėjimų!"
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Tavo apgynimo šaukiamės",
+   "categoria": "nossa_senhora",
+   "texto": "Tavo apgynimo šaukiamės, šventoji Dievo Gimdytoja! Mūsų maldų neatmeski mūsų reikaluose, bet nuo visokių pavojų mus visados gelbėk. Mergele garbingoji ir palaimintoji! Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Atsimink, maloningoji Mergele",
+   "categoria": "nossa_senhora",
+   "texto": "Atsimink, maloningoji Mergele Marija, jog amžiais nėra girdėta, kad apleistum bent vieną, kas bėga prie tavęs, šaukiasi tavo pagalbos ir prašosi užtariamas. Šitokio pasitikėjimo kupini, ir mes skubame prie tavęs, Mergelių Mergele ir Motina! Mes einame pas tave ir būdami nusidėjėliai su gailesčiu puolame prie tavo kojų. Tu, įsikūnijusio Žodžio Motina, nepaniekink mūsų žodžių, bet maloningai išgirsk ir išklausyk. Amen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Pasiaukojimas Marijai",
+   "categoria": "nossa_senhora",
+   "texto": "O mano Valdove, o mano Motina, visą save paaukoju Tau ir, kaip savo pamaldumo Tau įrodymą, šiandien pašvenčiu Tau savo akis, ausis, burną, širdį ir visą savo esybę. O kadangi esu Tavo, nepalyginamoji Motina, saugok ir gink mane kaip savo daiktą ir nuosavybę. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Marijos giesmė, Lk 1, 46–55)",
+   "categoria": "nossa_senhora",
+   "texto": "Mano siela šlovina Viešpatį,\nmano dvasia džiaugiasi Dievu, savo Gelbėtoju,\nnes jis pažvelgė į nuolankią savo tarnaitę.\nŠtai nuo dabar palaiminta mane vadins visos kartos,\nnes didžių dalykų padarė man Viešpats,\nir šventas yra jo vardas!\nJis maloningas iš kartos į kartą tiems, kurie jo klauso.\nJis parodo savo rankos galybę\nir išsklaido išdidžios širdies žmones.\nJis numeta galiūnus nuo sostų ir išaukština mažuosius.\nAlkstančius gėrybėmis apdovanoja, turtuolius tuščiomis paleidžia.\nJis ištiesė pagalbos ranką savo tarnui Izraeliui,\nkad minėtų jo gailestingumą,\nkaip buvo žadėjęs mūsų protėviams –\nAbraomui ir jo palikuonims per amžius.\nGarbė Dievui – Tėvui ir Sūnui, ir Šventajai Dvasiai.\nKaip buvo pradžioje, dabar ir visados, ir per amžius. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "O Marija, be nuodėmės pradėtoji",
+   "categoria": "nossa_senhora",
+   "texto": "O Marija, be nuodėmės pradėtoji, melski už mus, kurie į Tave kreipiamės."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Rožinio aukojimas",
+   "categoria": "nossa_senhora",
+   "texto": "Dieviškasis Jėzau, aukojame Tau šį rožinį, kurį pradedame melsti, apmąstydami mūsų atpirkimo slėpinius. Suteik mums, užtariant Mergelei Marijai, Dievo Motinai ir mūsų Motinai, dorybių, reikalingų gerai jį sukalbėti, ir malonę pelnyti šios šventos pamaldos atlaidus."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Padėka po rožinio",
+   "categoria": "nossa_senhora",
+   "texto": "Be galo dėkojame Tau, valdingoji Karaliene, už gerus darbus, kuriuos kiekvieną dieną gauname iš Tavo dosnių rankų. Teiktis ir toliau, ir per amžius priimti mus į savo galingą globą, o kad dar labiau Tau įsipareigotume, pasveikiname Tave malda „Sveika, Karaliene“."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Aušros Vartų Marijai, Gailestingumo Motinai",
+   "categoria": "nossa_senhora",
+   "texto": "O mano Motina, Švenčiausioji Mergele Marija, aš visiškai atsiduodu tavo malonei ir neapsakomam gailestingumui šiandien ir visados, o labiausiai mirties valandą. Tau pavedu savo sielą ir kūną, visą viltį ir džiaugsmą, visas savo kančias ir nelaimes! Gyvenimą ir jo pabaigą į šventąsias tavo rankas atiduodu, kad per tavo nuopelnus visi mano darbai ir veiksmai būtų sutvarkyti ir sutaikyti pagal tavo šventą norą ir mieliausiojo tavo Sūnaus valią! Amen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Dienos aukojimas",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Dieviškoji Jėzaus Širdie, per Nekaltąją Marijos Širdį aukoju Tau šios dienos maldas, darbus ir kentėjimus, atlyginimui už Tau daromas skriaudas ir visomis intencijomis, kuriomis nuolat aukojiesi ant altoriaus. Ypač aukoju Tau Šventojo Tėvo intencijomis. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Pabudus",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Dieve mano, dėkoju Tau už šią naują dieną ir už nakties poilsį. Tebūna viskas, ką šiandien darysiu, Tau į garbę. Saugok mane nuo nuodėmės, suteik man kantrybės su visais ir išmokyk atpažinti Tavo buvimą kiekvieną akimirką. Mano Motina Marija, lydėk mane. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Prieš dienos darbus",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Viešpatie, palaimink darbą ir pareigas, kurias pradedu. Suteik man jėgų, dėmesingumo ir geros nuotaikos, kad viską daryčiau su meile ir sąžiningai, o mano pastangos tarnautų mano šeimos ir brolių gerovei. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Išeinant iš namų",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Viešpatie, saugok mano išėjimą ir sugrįžimą. Lydėk mane kelyje, gelbėk nuo kiekvieno pavojaus ir padaryk, kad kiekvienam sutiktajam nešiau Tavo ramybę. Dievo angele, mano sarge, saugok mane. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Prieš valgį",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Laimink, Viešpatie, mus ir šias dovanas, kurias iš Tavo gerumo gausime. Per Kristų, mūsų Viešpatį. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Po valgio",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Dėkojame Tau, visagali Dieve, už visas Tavo gerybes, Tu, kuris gyveni ir viešpatauji per amžių amžius. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Viešpaties angelas",
+   "categoria": "ao_longo_do_dia",
+   "texto": "K. Viešpaties angelas apreiškė Marijai:\nA. „Tu pradėsi iš Šventosios Dvasios“.\nSveika, Marija…\nK. „Štai aš Viešpaties tarnaitė,\nA. teesie man pagal Tavo žodį“.\nSveika, Marija…\nK. Ir Žodis tapo kūnu,\nA. ir gyveno tarp mūsų.\nSveika, Marija…\nK. Melski už mus, Šventoji Dievo Gimdytoja,\nA. kad taptume verti Kristaus žadėjimų.\nMelskimės. Meldžiame Tave, Viešpatie, įliek į mūsų širdis savo malonės, kad, Angelui apreiškus, pažinę Kristaus, Tavo Sūnaus, įsikūnijimą, būtume per Jo kančią ir kryžių nuvesti į prisikėlimo garbę. Per tąjį Kristų, mūsų Viešpatį. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Dangaus Karaliene (Regina caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "K. Dangaus Karaliene, džiūgauki, aleliuja,\nA. nes tas, kurį turėjai garbės nešioti, aleliuja,\nK. prisikėlė, kaip buvo sakęs, aleliuja.\nA. Melski už mus Dievą, aleliuja!\nK. Džiūgauk ir linksminkis, Mergele Marija, aleliuja!\nA. Nes Viešpats tikrai prisikėlė, aleliuja!\nMelskimės. Dieve, pradžiuginęs pasaulį savo Sūnaus, mūsų Viešpaties Jėzaus Kristaus prisikėlimu, leisk Mergelei Marijai, Jo Motinai, užtariant pasiekti amžinojo gyvenimo džiaugsmą. Per tąjį Kristų, mūsų Viešpatį. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Vakaro malda",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Dieve mano, baigdamas šią dieną dėkoju Tau už visas gėrybes, kurias gavau iš Tavo gerumo.\nPrašau atleisti už blogį, kurį padariau, ir už gėrį, kurio nepadariau. Iš visos širdies gailiuosi ir, padedamas Tavo malonės, ryžtuosi rytoj gyventi geriau.\nSaugok mane šią naktį, mane ir visus, kuriuos myliu. Suteik poilsį pavargusiems, palengvinimą ligoniams ir amžinąjį atilsį mirusiems.\nTavo rankose, Viešpatie, atiduodu savo dvasią. Švenčiausioji Mergelė ir mano Angelas Sargas tebudi prie manęs. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Ateik, Šventoji Dvasia",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Ateik, Šventoji Dvasia, pripildyk savo ištikimųjų širdis ir uždek jose savo meilės ugnį.\nK. Atsiųsk savo Dvasią, ir viskas bus sukurta.\nA. Ir atnaujinsi žemės veidą.\nMelskimės. Dieve, Šventosios Dvasios šviesa pamokęs savo ištikimųjų širdis, leisk mums toje pačioje Dvasioje pažinti, kas teisinga, ir visuomet džiaugtis jos paguoda. Per Kristų, mūsų Viešpatį. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Šventosios Dvasios dovanų prašymas",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Šventoji Dvasia, kuri kyli iš Tėvo ir Sūnaus, ateik gyventi manyje. Duok man išminties pasirinkti gėrį, supratimo suvokti Dievo žodį, patarimo abejonėse, tvirtumo išbandymuose, žinojimo matyti dalykus taip, kaip juos mato Dievas, maldingumo melstis su meile ir Dievo baimės, kad niekada nuo Jo nenutolčiau. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Kristaus siela",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Kristaus siela, pašvęsk mane!\nKristaus kūne, išgelbėk mane!\nKristaus kraujau, pagirdyk mane!\nVandenie iš Kristaus šono, nuplauk mane!\nKristaus kančia, pastiprink mane!\nO gerasis Jėzau, išklausyk mane!\nSavo žaizdose paslėpk mane!\nNeleisk man niekad nuo Tavęs atsiskirti!\nNuo sielų priešo apgink mane!\nMirties valandą pasišauk mane\nir liepk man ateiti pas Tave,\nkad su šventaisiais garbinčiau Tave per amžius. Amen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Dvasinė Komunija",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mano Jėzau, tikiu, kad esi Švenčiausiajame Sakramente. Myliu Tave labiau už viską ir trokštu Tavęs visa siela. Kadangi dabar negaliu priimti Tavęs sakramentiškai, į mano širdį ateik dvasiškai. Apkabinu Tave atėjusįjį, vienijuosi su Tavimi, neleisk man niekada nuo Tavęs atsiskirti."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Angelo malda (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Dieve mano, tikiu Tave, garbinu Tave, tikiuosi Tavimi ir myliu Tave. Prašau Tavęs atleidimo tiems, kurie netiki, negarbina, nesitiki ir nemyli Tavęs."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Padėka ir šlovinimas",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Tebūna kiekvieną akimirką šlovinamas ir garbinamas Švenčiausiasis ir Dieviškiausiasis Sakramentas."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Prieš Mišias",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Viešpatie Jėzau, einu dalyvauti šventosiose Mišiose, Tavo kančios, mirties ir prisikėlimo atminime. Atverk mano širdį, kad išgirsčiau Tavo Žodį, vienyčiausi su Tavo auka ir priimčiau Tave su tikėjimu ir meile. Pašalink iš manęs išsiblaškymą ir padaryk, kad vis labiau į Tave panėščiau. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Po Komunijos",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Viešpatie Jėzau, garbinu Tave, esantį manyje, ir dėkoju, kad atėjai į mano širdį. Pasilik su manimi, sustiprink mano tikėjimą ir padėk šiandien gyventi kaip Tavo mokiniui. Atiduodu Tau savo gyvenimą, savo šeimą ir visas savo intencijas. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Prieš Švenčiausiąjį Sakramentą",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Viešpatie Jėzau, tikrai esantis Eucharistijoje, garbinu Tave ir myliu. Štai aš prieš Tave, su tuo, kas esu, ir su tuo, ką nešu savo širdyje. Pažvelk į mane, paguosk mane ir išmokyk pasilikti su Tavimi. Tebūni pagarbintas per amžius. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Dievo angele, mano sarge",
+   "categoria": "santos_anjos",
+   "texto": "Dievo angele, mano sarge, teikis mane, tau maloningojo Dievo pavestąjį, apšviesti, sergėti, valdyti ir vesti. Amen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Šventajam arkangelui Mykolui",
+   "categoria": "santos_anjos",
+   "texto": "Šventasis arkangele Mykolai, gink mus kovoje ir saugok nuo velnio niekšybės ir žabangų. Nuolankiai meldžiame, kad Dievas jį sutramdytų, o Tu, dangaus galybių Kunigaikšti, šėtoną ir visas piktąsias dvasias, kurios pasaulyje tyko pražudyti sielas, Dievo galybe nugramzdink į pragarą. Amen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Šventajam Juozapui",
+   "categoria": "santos_anjos",
+   "texto": "Į Tave, palaimintasis Juozapai, kreipiamės vargų spaudžiami. Melsdami Tavo švenčiausią Sužadėtinę pagalbos, su pasitikėjimu prašome, kad ir Tu mus globotum. Dėl tos skaisčios meilės, kuri Tave jungė su nekaltąja Mergele, Dievo Gimdytoja, ir dėl to tėviško džiaugsmo, su kuriuo glaudei prie savęs Kūdikėlį Jėzų, maloningai pažvelk į visus, kuriuos Jėzus Kristus yra atpirkęs savo Krauju, ir mūsų reikaluose padėk mums savo galia ir užtarimu. Rūpestingasis Šventosios Šeimos Sarge, saugok Jėzaus Kristaus žmones. Mylimasis Tėve, padėk mums išvengti visokių klaidų ir nupuolimų. Galingasis Gelbėtojau, stiprink mus kovoje su tamsos galybėmis ir, kaip anuomet išgelbėjai Kūdikėlį Jėzų iš gresiančio jo gyvybei pavojaus, taip dabar gink šventąją Dievo Bažnyčią nuo priešo žabangų ir nuo visokių nelaimių, o kiekvieną mūsų nuolat globok, kad, stiprinami Tavo pavyzdžio ir pagalbos, galėtume šventai gyventi, Dievo malonėje numirti ir pasiekti amžinąją dangaus laimę. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Šventajam Antanui",
+   "categoria": "santos_anjos",
+   "texto": "Šlovingasis šventasis Antanai, vargšų ir kenčiančiųjų drauge, Tu, kuris taip mylėjai Dievo žodį, užtark mus pas Jėzų. Išprašyk mums malonės, kurios mums reikia, jei tai bus naudinga mūsų sielai, ir padėk atrasti tai, ką praradome, ypač tikėjimą, ramybę ir meilę. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Šventajam Judui Tadui",
+   "categoria": "santos_anjos",
+   "texto": "Šventasis Judo Tadai, Jėzaus apaštale, į Tave kreipiasi tie, kurie patiria didelį vargą. Pažvelk į mane šią sunkią valandą ir pateik Dievui mano prašymą. Padėk man su pasitikėjimu priimti Tėvo valią ir niekada neprarasti vilties. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Šventajam Benediktui",
+   "categoria": "santos_anjos",
+   "texto": "Šlovingasis šventasis Benediktai, vienuolių tėve ir maldos mokytojau, Tu, kuris mokei nieko nestatyti aukščiau už Kristaus meilę, saugok mus nuo priešo žabangų. Apsaugok mūsų namus nuo visokio pikto ir išmokyk mus vienyti maldą ir darbą ramybėje bei nuolankume. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Dienos šventajam",
+   "categoria": "santos_anjos",
+   "texto": "Geroji Dieve, kuris šventuosiuose duodi mums gyvenimo pavyzdžių ir draugų danguje, dėkoju Tau už šventąjį, kurį šiandien minime. Jo užtarimu leisk man mėgdžioti jo dorybes ir ištikimai sekti Jėzumi, kol pasieksiu Tavo namus, kur visi šventieji šlovina Tave per amžius. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Mergelės Marijos (Loreto) litanija",
+   "categoria": "ladainhas_louvores",
+   "texto": "Kýrie, eléison! Christe, eléison! Kýrie, eléison!\nKristau, išgirsk mus! Kristau, išklausyk mus!\nTėve, dangaus Dieve, pasigailėk mūsų!\nSūnau, pasaulio Atpirkėjau, Dieve, pasigailėk mūsų!\nŠventoji Dvasia, Dieve, pasigailėk mūsų!\nŠventoji Trejybe, vienas Dieve, pasigailėk mūsų!\nŠventoji Marija, melski už mus!\nŠventoji Dievo Gimdytoja,\nŠventoji Mergelių Mergele,\nMotina Kristaus,\nMotina Bažnyčios,\nMotina gailestingumo,\nMotina Dievo malonės,\nMotina vilties,\nMotina tyriausioji,\nMotina skaisčiausioji,\nMotina nepalytėtoji,\nMotina nesuteptoji,\nMotina meilingoji,\nMotina stebuklingoji,\nMotina geroji patarėja,\nMotina Sutvėrėjo,\nMotina Išganytojo,\nMergele išmintingoji,\nMergele garbingoji,\nMergele šlovingoji,\nMergele galingoji,\nMergele maloningoji,\nMergele ištikimoji,\nTeisybės paveiksle,\nIšminties soste,\nMūsų linksmybės priežastie,\nDvasios inde,\nGarbės inde,\nĮstabusis maldingumo inde,\nPaslaptingoji rože,\nDovydo bokšte,\nBalčiausiasis bokšte,\nAukso namai,\nSandoros skrynia,\nDangaus vartai,\nAušros žvaigžde,\nLigonių sveikata,\nNusidėjėlių gynėja,\nKeliaujančiųjų priebėga,\nNuliūdusiųjų paguoda,\nKrikščionių pagalba,\nKaraliene angelų,\nKaraliene patriarchų,\nKaraliene pranašų,\nKaraliene apaštalų,\nKaraliene kankinių,\nKaraliene išpažinėjų,\nKaraliene mergelių,\nKaraliene visų šventųjų,\nKaraliene be gimtosios nuodėmės pradėtoji,\nKaraliene į dangų paimtoji,\nKaraliene šventojo rožinio,\nKaraliene šeimos,\nKaraliene taikos,\nDievo Avinėli, kuris naikini pasaulio nuodėmes, atleisk mums, Viešpatie!\nDievo Avinėli, kuris naikini pasaulio nuodėmes, išklausyk mus, Viešpatie!\nDievo Avinėli, kuris naikini pasaulio nuodėmes, pasigailėk mūsų!\nK. Melski už mus, šventoji Dievo Gimdytoja!\nA. Kad taptume verti Kristaus žadėjimų!\nMelskimės. Meldžiame Tave, Viešpatie Dieve, Švenčiausiajai Mergelei Marijai užtariant, leisk mums, savo žmonėms, išsigelbėti iš dabartinių sielvartų, visados džiaugtis sielos bei kūno sveikata ir gėrėtis amžinąja linksmybe. Prašome per Kristų, mūsų Viešpatį. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Tave, Dieve, garbinam (Te Deum)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Tave, Dieve, garbinam,\nTave, Viešpatie, išpažįstam.\nTave, amžinąjį Tėvą,\nštai garbina visa žemė.\nTau visi angelai,\nTau dangūs ir visos galybės,\nTau cherubinai ir serafinai\nnepaliaujamu balsu gieda:\nŠventas, šventas, šventas\nViešpats Galybių Dievas!\nPilnas yra dangus ir žemė\nTavo garbės ir didybės.\nTave apaštalų choras garbingas,\nTave pranašų skaičius gausingas,\nTave spindinčios kankinių gretos šlovina.\nTave po visą pasaulį šventoji Bažnyčia išpažįsta:\nTėvą begalinės didybės,\ngarbingą ir tikrą vienatinį Tavo Sūnų,\nDvasią Šventąją, ramybės Davėją.\nGarbės Karalius Tu, Kristau.\nTu Tėvo Sūnus amžinasis.\nTu, ateidamas žmonių išvaduoti,\ngimei iš Mergelės Marijos.\nTu, mirties galybę sutrynęs,\ntikintiesiems dangaus karalystę atvėrei.\nTu sėdi Dievo dešinėje, Tėvo garbėje.\nTikime, kad Tu mūsų teisti ateisi.\nTodėl Tave meldžiam savo žmonėms padėti,\nkuriuos brangiu krauju esi atpirkęs.\nPakviesk mus į amžinąją garbę su šventaisiais."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Tebūna pagirtas ir šlovinamas",
+   "categoria": "ladainhas_louvores",
+   "texto": "Tebūna pagirtas ir šlovinamas Švenčiausiasis Eucharistijos Sakramentas, tyriausios Mergelės Marijos įsčių vaisius. Amen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Dievo šlovinimai",
+   "categoria": "ladainhas_louvores",
+   "texto": "Tebūna pagarbintas Dievas.\nTebūna pagarbintas jo šventas vardas.\nTebūna pagarbintas Jėzus Kristus, tikras Dievas ir tikras žmogus.\nTebūna pagarbintas Jėzaus vardas.\nTebūna pagarbinta jo švenčiausioji Širdis.\nTebūna pagarbintas jo brangiausiasis Kraujas.\nTebūna pagarbintas Jėzus Švenčiausiajame Altoriaus Sakramente.\nTebūna pagarbinta Šventoji Dvasia Paguodėja.\nTebūna pagarbinta didžioji Dievo Motina, Švenčiausioji Marija.\nTebūna pagarbintas jos šventas ir nekaltas Prasidėjimas.\nTebūna pagarbintas jos šlovingasis Paėmimas į dangų.\nTebūna pagarbintas Marijos, Mergelės ir Motinos, vardas.\nTebūna pagarbintas šventasis Juozapas, jos skaisčiausias sužadėtinis.\nTebūna pagarbintas Dievas savo angeluose ir savo šventuosiuose."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Gailesčio aktas",
+   "categoria": "arrependimento_confianca",
+   "texto": "Dieve mano, iš visos širdies gailiuosi dėl visų savo nuodėmių ir bjauriuosi jomis, nes nusidėdamas ne tik nusipelniau Tavo teisingų bausmių, bet ir įžeidžiau Tave, aukščiausiąjį gėrį, vertą mylėti labiau už viską. Todėl tvirtai ryžtuosi, padedamas Tavo malonės, daugiau nebenusidėti ir ateityje vengti progų nusidėti. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Šventojo Pranciškaus malda",
+   "categoria": "arrependimento_confianca",
+   "texto": "Viešpatie, padaryk mane savo taikos įrankiu.\nKur yra neapykanta, leisk man nešti meilę;\nkur yra įžeidimas – atleidimą;\nkur nesantaika – vienybę;\nkur abejonė – tikėjimą;\nkur klaida – tiesą;\nkur neviltis – viltį;\nkur liūdesys – džiaugsmą;\nkur tamsa – šviesą.\nO Mokytojau, padaryk, kad ieškočiau ne tiek paguodos, kiek pats guosčiau;\nne tiek būti suprastas, kiek suprasti;\nne tiek būti mylimas, kiek mylėti.\nNes duodant gaunama,\natleidžiant atleidžiama,\nir mirštant prisikeliama amžinajam gyvenimui."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Jėzau, romus ir nuolankus",
+   "categoria": "arrependimento_confianca",
+   "texto": "Jėzau, romus ir nuolankios širdies, padaryk mūsų širdis panašias į Tavąją."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Prieš išpažintį",
+   "categoria": "arrependimento_confianca",
+   "texto": "Viešpatie, Tu nenori nusidėjėlio mirties, bet kad jis atsiverstų ir gyventų, apšviesk mano sąžinę, kad pažinčiau savo nuodėmes. Suteik man tikrą gailestį, drąsos nuoširdžiai jas išpažinti ir tvirtą ryžtą daugiau nenusidėti. Pasitikiu Tavo gailestingumu, didesniu už visas mano klaidas. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Pasitikėjimo malda",
+   "categoria": "arrependimento_confianca",
+   "texto": "Viešpatie, atiduodu save į Tavo rankas. Tu žinai mano rūpesčius geriau už mane patį. Kai nesuprasiu Tavo kelių, suteik malonės pasitikėti; kai baimė spaus, priminki man, kad esi Tėvas ir niekada manęs neapleidi. Teesie Tavo valia šiandien ir visada. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "Sielvarto valandą",
+   "categoria": "arrependimento_confianca",
+   "texto": "Viešpatie, man sunku, mano širdis slegiama. Ateik man į pagalbą, skubėk manęs gelbėti. Nuramink mano sielą, suteik jėgų išgyventi šią valandą ir neleisk man prarasti tikėjimo. Dievo Motina Sopulingoji, pasilik šalia manęs. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Amžinąjį atilsį",
+   "categoria": "pelos_outros",
+   "texto": "K. Amžinąjį atilsį duok mirusiems, Viešpatie,\nA. ir amžinoji šviesa jiems tešviečia.\nK. Tegul ilsisi ramybėje.\nA. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Už mirusiuosius",
+   "categoria": "pelos_outros",
+   "texto": "Viešpatie, gyvųjų Dieve, pavedame Tau savo mirusiuosius, ypač tuos, kurie mums buvo brangiausi. Atleisk jiems kaltes, padarytas dėl žmogiško silpnumo, ir priimk juos į savo šviesą. Paguosk tuos, kurie verkia dėl jų išėjimo, ir išlaikyk mumyse prisikėlimo viltį, kai visi būsime susirinkę pas Tave. Per Kristų, mūsų Viešpatį. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Už šeimą",
+   "categoria": "pelos_outros",
+   "texto": "Viešpatie, palaimink mūsų šeimą. Padaryk mūsų namus ramybės, atleidimo ir maldos vieta. Saugok esančius arti ir esančius toli, gydyk tarp mūsų atsiradusias žaizdas ir duok mums kantrybės vieniems kitiems. Nazareto Šventoji Šeima, Jėzau, Marija ir Juozapai, būkite mūsų pavyzdys ir globa. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Už vaikus ir anūkus",
+   "categoria": "pelos_outros",
+   "texto": "Dangaus Tėve, pavedu Tau savo vaikus ir anūkus. Saugok juos nuo kiekvieno pikto, vesk juos gėrio keliu ir išlaikyk juose tikėjimą. Kur negaliu būti aš, būk Tu. Dievo Motina, apgaubk juos savo apsiaustu. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Už ligonius",
+   "categoria": "pelos_outros",
+   "texto": "Viešpatie Jėzau, Tu keliavai per pasaulį darydamas gera ir gydydamas ligonius, maloniai pažvelk į ligonius, ypač į tuos, kuriuos dabar Tau pristatau. Suteik jiems skausmo palengvėjimą, kantrybės kančioje ir, jei tokia Tavo valia, kūno sveikatą. Sustiprink tuos, kurie jais rūpinasi. Ligonių Sveikata, Marija, melski už juos. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Už pagyvenusius ir vienišus",
+   "categoria": "pelos_outros",
+   "texto": "Viešpatie, kuris niekada neapleidi savo vaikų, prisimink pagyvenusius žmones, gyvenančius vienus ir jaučiančius, kad yra užmiršti. Būk jų draugas, suteik jiems dvasios stiprybės ir ramybės, o mumyse pažadink rūpestį ir dėkingumą tiems, kurie mums tiek daug davė. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Už Popiežių ir Bažnyčią",
+   "categoria": "pelos_outros",
+   "texto": "Viešpatie, saugok savo Bažnyčią. Apšviesk ir sustiprink Popiežių, vyskupus, kunigus ir diakonus, kad būtų ganytojai pagal Tavo širdį. Pašauk daug jaunuolių į kunigystę ir pašvęstąjį gyvenimą ir padaryk mus visus ištikimais mokiniais ir Tavo meilės misionieriais. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Už taiką",
+   "categoria": "pelos_outros",
+   "texto": "Viešpatie, ramybės Dieve, pažvelk į smurto ir susiskaldymo sužeistą pasaulį. Atversk širdis, įkvėpk valdovus siekti teisingumo ir paguosk karų bei konfliktų aukas. Padaryk mane, savo namuose ir savo gatvėje, ramybės kūrėju. Amen."
+  }
+ ]
+}
