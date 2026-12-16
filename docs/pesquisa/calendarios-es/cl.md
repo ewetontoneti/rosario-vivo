@@ -17,6 +17,7 @@ Epifania no domingo; Ascensão e Corpus Christi no domingo; Nossa Senhora do Car
 
 - Lourdes 11/2 memória obrigatória (gcatholic).
 - São João Kety (23/12) cai em dias de lembrança (17 a 24/12): fora do JSON.
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

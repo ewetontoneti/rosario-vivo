@@ -11,13 +11,14 @@ Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de l
 
 ## Regras adotadas
 
-Calendário Romano Geral com Epifania em 6/1, Ascensão e Corpus Christi nos dias do Geral (regra não confirmada). Nossa Senhora dos Trinta e Três 8/11 solenidade (padroeira principal).
+Calendário Romano Geral com Epifania em 6/1, Ascensão no domingo e Corpus Christi no domingo (maioria regional; regra do país NÃO confirmada). Nossa Senhora dos Trinta e Três 8/11 solenidade (padroeira principal).
 
 ## Divergências e limites
 
 - O gcatholic.org não publica calendário nacional de Uruguai (a página /calendar/2026/<codigo>-es dá 404); a pesquisa abaixo é só por busca na web.
 - Uma fonte fala em 10/11 e a data de 19/4 é cívica; adotada a data da Liturgia das Horas (8/11).
 - Beato Jacinto Vera: sem data confirmada; fora do JSON.
+- Regras de transferência (Epifania, Ascensão, Corpus): ver Regras adotadas; nos países sem gcatholic estão listadas em README.md como não confirmadas.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Sem calendário nacional comparável: só as celebrações listadas têm fonte (ver Fontes).
 

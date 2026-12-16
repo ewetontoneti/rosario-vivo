@@ -15,8 +15,10 @@ Epifania no domingo; Ascensão e Corpus Christi no domingo; Santa Mariana de Jes
 
 ## Divergências e limites
 
+- Nossa Senhora da Apresentação de El Quinche (padroeira, 21/11): a data é confirmada por reportagens e devoção (https://www.aciprensa.com/recurso/2414/nuestra-senora-de-la-presentacion-del-quinche), mas o gcatholic EC mostra nesse dia só a memória da Apresentação de Maria e nenhuma fonte dá o grau litúrgico; fora do JSON por falta de grau.
 - O Imaculado Coração de Maria aparece no gcatholic como solenidade (13/6/2026, 5/6/2027), isto é, móvel (sábado depois do Sagrado Coração): não implementado; fora do JSON por dúvida e por ser móvel.
 - Beata Caridad Brader (27/2) cai na Quaresma como comemoração: fora do JSON.
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

@@ -325,6 +325,11 @@ void main() {
       ('NI', 2030, 12, 8, imm, s),
       ('PY', 2026, 12, 8, imm, s),
       ('GQ', 2027, 12, 8, imm, s),
+      ('HN', 2026, 5, 17, 'ascension_of_the_lord', s),
+      ('PY', 2026, 6, 7, 'corpus_christi', s),
+      ('DO', 2026, 6, 4, 'corpus_christi', s),
+      ('GQ', 2027, 5, 27, 'corpus_christi', s),
+      ('UY', 2026, 1, 6, 'epiphany', s),
     ];
     for (final (code, y, mo, dd, id, rank) in cases) {
       expectDay(rulesOf(code), y, mo, dd, id, rank);

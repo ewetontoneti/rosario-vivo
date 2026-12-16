@@ -1,7 +1,7 @@
 {
  "codigo": "DO",
  "epifania": "6ene",
- "ascension_domingo": false,
+ "ascension_domingo": true,
  "corpus_domingo": false,
  "al_domingo": [],
  "quitar": [],

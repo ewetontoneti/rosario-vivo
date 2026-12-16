@@ -12,12 +12,13 @@ Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de l
 
 ## Regras adotadas
 
-Calendário Romano Geral com Epifania em 6/1, Ascensão e Corpus Christi nos dias do Geral (regra não confirmada). Divino Salvador do Mundo 6/8 solenidade (substitui a festa da Transfiguração, mesmas leituras); Nossa Senhora da Paz 21/11 solenidade (padroeira).
+Calendário Romano Geral com Epifania em 6/1, Ascensão no domingo e Corpus Christi no domingo (maioria regional; regra do país NÃO confirmada). Divino Salvador do Mundo 6/8 solenidade (substitui a festa da Transfiguração, mesmas leituras); Nossa Senhora da Paz 21/11 solenidade (padroeira).
 
 ## Divergências e limites
 
 - O gcatholic.org não publica calendário nacional de El Salvador (a página /calendar/2026/<codigo>-es dá 404); a pesquisa abaixo é só por busca na web.
-- A solenidade do Divino Salvador (6/8) é dada por reportagens e pela CEDES, sem o ordo; Santo Óscar Romero (24/3, na Quaresma): fora do JSON por falta de fonte do grau.
+- A solenidade do Divino Salvador (6/8) é dada por reportagens e pela CEDES, sem o ordo; Santo Óscar Romero (24/3, na Quaresma): data certa, mas nenhuma fonte dá o grau no calendário salvadorenho; fora do JSON.
+- Regras de transferência (Epifania, Ascensão, Corpus): ver Regras adotadas; nos países sem gcatholic estão listadas em README.md como não confirmadas.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Sem calendário nacional comparável: só as celebrações listadas têm fonte (ver Fontes).
 

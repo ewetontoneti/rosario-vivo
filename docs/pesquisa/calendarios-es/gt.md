@@ -17,6 +17,7 @@ Epifania em 6/1; Ascensão e Corpus Christi no domingo; Santo Hermano Pedro 24/4
 
 - Cor do Cristo de Esquipulas: vermelha no gcatholic.
 - Padroeira: Nossa Senhora do Rosário (festa 7/10 conforme gcatholic); Hermano Pedro 24/4 é a festa nacional mais marcada.
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

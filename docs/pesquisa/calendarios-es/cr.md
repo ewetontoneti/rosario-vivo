@@ -16,6 +16,7 @@ Epifania no domingo; Ascensão e Corpus Christi no domingo; Nossa Senhora dos An
 ## Divergências e limites
 
 - 2/8/2026 é domingo e a solenidade prevalece sobre o 18º domingo do Tempo Comum (gcatholic).
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

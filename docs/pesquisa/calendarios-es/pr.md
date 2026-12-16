@@ -16,6 +16,7 @@ Epifania em 6/1; Ascensão e Corpus Christi no domingo; Nossa Senhora da Divina 
 ## Divergências e limites
 
 - Beatos locais (Rodríguez Sopeña, Carlos Manuel Rodríguez, Espínola e De Angelis) como memórias facultativas.
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

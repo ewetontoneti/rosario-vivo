@@ -1,8 +1,8 @@
 {
  "codigo": "NI",
  "epifania": "6ene",
- "ascension_domingo": false,
- "corpus_domingo": false,
+ "ascension_domingo": true,
+ "corpus_domingo": true,
  "al_domingo": [],
  "inmaculada_domingo_adviento": true,
  "quitar": [],

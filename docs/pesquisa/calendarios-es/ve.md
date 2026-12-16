@@ -15,9 +15,11 @@ Epifania em 6/1; Ascensão e Corpus Christi no domingo; Nossa Senhora de Coromot
 
 ## Divergências e limites
 
+- Santa Águeda 5/2: o gcatholic EC/VE a mostra como memória facultativa (Felipe de Jesús também facultativa), por isso o JSON a rebaixa; no Geral é memória.
 - A Medalha Milagrosa (27/11) e as memórias dos beatos/santos locais vêm só do gcatholic.
 - Carmen Rendiles e José Gregorio Hernández foram canonizados em 19/10/2025; o gcatholic 2026 ainda os chama de "Beato"; o app usa "San/Santa" e mantém o grau do gcatholic (memória facultativa).
 - Felipe e Tiago em 4/5 (gcatholic 2026): é a transferência do domingo 3/5, não próprio nacional; não implementada.
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

@@ -11,12 +11,13 @@ Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de l
 
 ## Regras adotadas
 
-Calendário Romano Geral com Epifania em 6/1, Ascensão e Corpus Christi nos dias do Geral (regra não confirmada). A Imaculada Conceição (padroeira, 8/12) fica no domingo do Advento quando cai nele: a Santa Sé concedeu essa licença à Nicarágua (reportagens, sem o decreto).
+Calendário Romano Geral com Epifania em 6/1, Ascensão no domingo e Corpus Christi no domingo (maioria regional; regra do país NÃO confirmada). A Imaculada Conceição (padroeira, 8/12) fica no domingo do Advento quando cai nele: a Santa Sé concedeu essa licença à Nicarágua (reportagens, sem o decreto).
 
 ## Divergências e limites
 
 - O gcatholic.org não publica calendário nacional de Nicarágua (a página /calendar/2026/<codigo>-es dá 404); a pesquisa abaixo é só por busca na web.
 - Virgem de Cuapa e Santo Cristo de Esquipulas: sem fonte litúrgica; fora do JSON.
+- Regras de transferência (Epifania, Ascensão, Corpus): ver Regras adotadas; nos países sem gcatholic estão listadas em README.md como não confirmadas.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Sem calendário nacional comparável: só as celebrações listadas têm fonte (ver Fontes).
 

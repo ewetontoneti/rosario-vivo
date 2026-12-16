@@ -11,12 +11,13 @@ Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de l
 
 ## Regras adotadas
 
-Calendário Romano Geral com Epifania em 6/1, Ascensão e Corpus Christi nos dias do Geral (regra de transferência não confirmada). Nossa Senhora de Suyapa 3/2 solenidade (padroeira).
+Calendário Romano Geral com Epifania em 6/1, Ascensão no domingo (maioria regional; regra do país NÃO confirmada) e Corpus Christi na quinta (feriado civil de 4/6/2026 e 27/5/2027 em quinta: https://acento.com.do/especiales/hoy-4-de-junio-de-2026-es-feriado-nacional-en-rd-dia-de-corpus-christi-y-todos-los-feriados-que-quedan-en-el-ano-9689822.html). Nossa Senhora de Suyapa 3/2 solenidade (padroeira).
 
 ## Divergências e limites
 
 - O gcatholic.org não publica calendário nacional de Honduras (a página /calendar/2026/<codigo>-es dá 404); a pesquisa abaixo é só por busca na web.
 - Leituras próprias de Suyapa (PDF das lecturas do santuário) deram 404; usa-se o común da Virgem.
+- Regras de transferência (Epifania, Ascensão, Corpus): ver Regras adotadas; nos países sem gcatholic estão listadas em README.md como não confirmadas.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Sem calendário nacional comparável: só as celebrações listadas têm fonte (ver Fontes).
 

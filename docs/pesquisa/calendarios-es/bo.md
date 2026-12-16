@@ -17,6 +17,7 @@ Epifania em 6/1; Ascensão no domingo; Corpus Christi na quinta (4/6/2026, 27/5/
 
 - Nossa Senhora de Copacabana (padroeira, 5/8 ou 2/2): não aparece no gcatholic; fora do JSON por falta de fonte.
 - Felipe de Jesús, Paulo Miki e companheiros 6/2 memória.
+- Regras de transferência conferidas no gcatholic 2026 e 2027.
 - Cores: o gcatholic dá a cor pelo estilo da linha; onde faltou, branco.
 - Conferência por amostragem de 2026 e 2027 (gcatholic) comparada com a saída do app; não é a conferência completa dos 6 países rigorosos.
 

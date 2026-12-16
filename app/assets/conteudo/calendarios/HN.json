@@ -1,8 +1,8 @@
 {
  "codigo": "HN",
  "epifania": "6ene",
- "ascension_domingo": false,
- "corpus_domingo": false,
+ "ascension_domingo": true,
+ "corpus_domingo": true,
  "al_domingo": [],
  "quitar": [],
  "propio": [
