@@ -1,0 +1,18 @@
+[
+ {
+  "id": "damien_de_veuster_priest",
+  "nombre": "Saint Damien de Veuster, Priest",
+  "mes": 5,
+  "dia": 10,
+  "grau": "facultativa",
+  "cor": "white"
+ },
+ {
+  "id": "elizabeth_of_portugal",
+  "nombre": "Saint Elizabeth of Portugal",
+  "mes": 7,
+  "dia": 5,
+  "grau": "facultativa",
+  "cor": "white"
+ }
+]

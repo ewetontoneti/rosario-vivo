@@ -9,6 +9,14 @@ class FakeBilling implements BillingPort {
     this.storeDown = false,
   }) : tipList = tipList ?? defaultTips;
 
+  /// Preços em dólar, como a loja mostra em espanhol e inglês.
+  static const dollarTips = [
+    TipOffer(amount: TipAmount.five, price: r'$0.99'),
+    TipOffer(amount: TipAmount.ten, price: r'$1.99'),
+    TipOffer(amount: TipAmount.twenty, price: r'$3.99'),
+    TipOffer(amount: TipAmount.fifty, price: r'$9.99'),
+  ];
+
   static const defaultTips = [
     TipOffer(amount: TipAmount.five, price: r'R$ 5,00'),
     TipOffer(amount: TipAmount.ten, price: r'R$ 10,00'),

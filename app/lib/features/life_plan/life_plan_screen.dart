@@ -36,7 +36,7 @@ class _LifePlanScreenState extends ConsumerState<LifePlanScreen> {
     final log = ref.watch(prayerLogProvider);
     final notifier = ref.read(prayerLogProvider.notifier);
     final title = DateFormat(
-      "MMMM 'de' y",
+      monthYearPattern(ref.watch(appLanguageProvider)),
       dateLocale(ref.watch(appLanguageProvider)),
     ).format(_month);
     final rosary = notifier.daysWith(

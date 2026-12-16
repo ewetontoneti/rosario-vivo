@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/locale_choice.dart';
 import '../../core/theme/rv_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../../core/link_port.dart';
@@ -96,6 +97,8 @@ class MeScreen extends ConsumerWidget {
             ],
           ),
           const Divider(height: 32),
+          const _LanguageTile(),
+          const _CalendarCountryTile(),
           ListTile(
             leading: const Icon(Icons.tune),
             title: Text(l.rosaryOptionsTitle),
@@ -222,6 +225,120 @@ class _AccentDot extends StatelessWidget {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Tira os acentos só para ordenar nomes.
+String _plain(String s) {
+  const from = 'áàâãäéèêíìóòôõöúùüçñ'; // l10n-ignore
+  const to = 'aaaaaeeeiioooooouuucn';
+  var r = s.toLowerCase();
+  for (var i = 0; i < from.length; i++) {
+    r = r.replaceAll(from[i], to[i]);
+  }
+  return r;
+}
+
+/// Abre uma lista de opções com uma marcada; devolve o valor escolhido.
+Future<void> _chooseOne<T>(
+  BuildContext context, {
+  required String title,
+  required T? current,
+  required List<(T?, String)> options,
+  required void Function(T?) onChosen,
+}) {
+  return showDialog<void>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      title: Text(title),
+      content: SizedBox(
+        width: double.maxFinite,
+        child: RadioGroup<T?>(
+          groupValue: current,
+          onChanged: (v) {
+            onChosen(v);
+            Navigator.of(ctx).pop();
+          },
+          child: ListView(
+            shrinkWrap: true,
+            children: [
+              for (final (v, label) in options)
+                RadioListTile<T?>(value: v, title: Text(label)),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+class _LanguageTile extends ConsumerWidget {
+  const _LanguageTile();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    ref.watch(appLanguageProvider); // refaz a tela quando a escolha muda
+    final choices = ref.read(localeChoicesProvider);
+    final current = choices.language;
+    final options = <(AppLanguage?, String)>[
+      (null, l.languageAuto),
+      (AppLanguage.pt, l.languagePt),
+      (AppLanguage.es, l.languageEs),
+      (AppLanguage.en, l.languageEn),
+    ];
+    return ListTile(
+      leading: const Icon(Icons.language),
+      title: Text(l.languageTitle),
+      subtitle: Text(options.firstWhere((o) => o.$1 == current).$2),
+      trailing: const Icon(Icons.chevron_right),
+      onTap: () => _chooseOne<AppLanguage>(
+        context,
+        title: l.languageTitle,
+        current: current,
+        options: options,
+        onChosen: choices.setLanguage,
+      ),
+    );
+  }
+}
+
+class _CalendarCountryTile extends ConsumerWidget {
+  const _CalendarCountryTile();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l = AppLocalizations.of(context);
+    ref.watch(calendarCountryProvider); // refaz a tela quando a escolha muda
+    final choices = ref.read(localeChoicesProvider);
+    final current = choices.calendar;
+    final countries = {...kSpanishCountries, ...kEnglishCountries}.toList()
+      ..sort(
+        (a, b) => _plain(
+          l.calendarCountryName(a),
+        ).compareTo(_plain(l.calendarCountryName(b))),
+      );
+    final options = <(String?, String)>[
+      (null, l.calendarAuto),
+      (kBrazilCalendar, l.calendarBrazil),
+      for (final c in countries) (c, l.calendarCountryName(c)),
+      (kRomanCalendar, l.calendarRoman),
+    ];
+    return ListTile(
+      leading: const Icon(Icons.public),
+      title: Text(l.calendarCountryTitle),
+      subtitle: Text(
+        options.firstWhere((o) => o.$1 == current, orElse: () => options[0]).$2,
+      ),
+      trailing: const Icon(Icons.chevron_right),
+      onTap: () => _chooseOne<String>(
+        context,
+        title: l.calendarCountryTitle,
+        current: current,
+        options: options,
+        onChosen: choices.setCalendar,
       ),
     );
   }

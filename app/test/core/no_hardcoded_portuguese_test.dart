@@ -5,9 +5,11 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// Arquivos que ainda têm português dentro do código.
 const _allowedFiles = {
-  // removido na Tarefa 2 (os nomes das celebrações vão para labels_pt.dart)
-  'lib/features/liturgy/calendar.dart',
   'lib/features/liturgy/labels_pt.dart',
+  'lib/features/liturgy/labels_es.dart',
+  'lib/features/liturgy/refs_es.dart',
+  'lib/features/liturgy/labels_en.dart',
+  'lib/features/liturgy/refs_en.dart',
 };
 
 /// Uma linha com este marcador não é texto da tela (por exemplo, uma tabela
@@ -49,15 +51,17 @@ void main() {
     );
   });
 
-  test('app_es.arb tem exatamente as mesmas chaves de app_pt.arb', () {
+  test('app_es.arb e app_en.arb têm exatamente as chaves de app_pt.arb', () {
     Set<String> keys(String name) =>
         (jsonDecode(File('lib/l10n/$name').readAsStringSync())
                 as Map<String, dynamic>)
             .keys
             .toSet();
     final pt = keys('app_pt.arb');
-    final es = keys('app_es.arb');
-    expect(pt.difference(es), isEmpty, reason: 'faltam no espanhol');
-    expect(es.difference(pt), isEmpty, reason: 'sobram no espanhol');
+    for (final other in ['es', 'en']) {
+      final k = keys('app_$other.arb');
+      expect(pt.difference(k), isEmpty, reason: 'faltam em $other');
+      expect(k.difference(pt), isEmpty, reason: 'sobram em $other');
+    }
   });
 }

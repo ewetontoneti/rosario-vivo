@@ -1,0 +1,59 @@
+{
+ "codigo": "EC",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "miguel_febres_cordero",
+   "nombre": "San Miguel Febres Cordero, religioso",
+   "mes": 2,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "virgin_dolorosa_del_colegio",
+   "nombre": "Santísima Virgen Dolorosa del Colegio",
+   "mes": 4,
+   "dia": 20,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "maria_bernarda_butler",
+   "nombre": "Santa María Bernarda Bütler, virgen",
+   "mes": 5,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "mariana_de_jesus_paredes",
+   "nombre": "Santa Mariana de Jesús de Paredes, virgen",
+   "mes": 5,
+   "dia": 26,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy",
+   "nombre": "Nuestra Señora de la Merced",
+   "mes": 9,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

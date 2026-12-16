@@ -1,0 +1,74 @@
+{
+ "codigo": "NZ",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "paul_miki_and_companions_martyrs",
+   "nombre": "Saint Paul Miki and Companions, Martyrs",
+   "mes": 2,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "patrick_of_ireland_bishop",
+   "nombre": "Saint Patrick, Bishop",
+   "mes": 3,
+   "dia": 17,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "louis_grignion_de_montfort_priest",
+   "nombre": "Saint Louis Grignion de Montfort, Priest",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_chanel_priest",
+   "nombre": "Saint Peter Chanel, Priest and Martyr",
+   "mes": 4,
+   "dia": 28,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_help_of_christians",
+   "nombre": "Our Lady Help of Christians",
+   "mes": 5,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "marcellin_champagnat_priest",
+   "nombre": "Saint Marcellin Champagnat, Priest",
+   "mes": 6,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "dominic_de_guzman_priest",
+   "nombre": "Saint Dominic, Priest",
+   "mes": 8,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "mary_of_the_cross_mackillop_religious",
+   "nombre": "Saint Mary of the Cross MacKillop, Religious",
+   "mes": 8,
+   "dia": 8,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
+}

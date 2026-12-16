@@ -1,6 +1,7 @@
 """Monta a imagem de destaque da Play (1024x500) e o ícone 512x512.
 
-Uso: python docs/loja/montar_destaque.py
+Uso: python docs/loja/montar_destaque.py [pt|es|en]
+Com "es": textos em espanhol, saída em docs/loja/saida-es/.
 """
 from pathlib import Path
 
@@ -43,7 +44,8 @@ def faixa(img, x, y, texto, f):
     d.text((x + pad_x, y + alt / 2), texto, font=f, fill=NOITE, anchor="lm")
 
 
-def destaque():
+def destaque(textos=None, saida=None):
+    nome, l1, l2, selo_txt = textos or ("Rosário Vivo", "Terço com voz, liturgia", "do dia e novenas", "Grátis · Sem anúncios · Sem cadastro")
     w, h = 1024, 500
     img = Image.new("RGB", (w, h), NOITE)
     d = ImageDraw.Draw(img)
@@ -62,11 +64,11 @@ def destaque():
     titulo = fonte("BricolageGrotesque.ttf", 84, 800)
     sub = fonte("AtkinsonHyperlegible-Bold.ttf", 36)
     selo = fonte("AtkinsonHyperlegible-Bold.ttf", 25)
-    d.text((452, 100), "Rosário Vivo", font=titulo, fill=CREME)
-    d.text((456, 222), "Terço com voz, liturgia", font=sub, fill=CREME)
-    d.text((456, 268), "do dia e novenas", font=sub, fill=CREME)
-    faixa(img, 456, 348, "Grátis · Sem anúncios · Sem cadastro", selo)
-    img.save(SAIDA / "destaque-1024x500.png")
+    d.text((452, 100), nome, font=titulo, fill=CREME)
+    d.text((456, 222), l1, font=sub, fill=CREME)
+    d.text((456, 268), l2, font=sub, fill=CREME)
+    faixa(img, 456, 348, selo_txt, selo)
+    img.save((saida or SAIDA) / "destaque-1024x500.png")
 
 
 def icone():
@@ -75,8 +77,22 @@ def icone():
     img.resize((512, 512), Image.LANCZOS).save(SAIDA / "icone-512.png")
 
 
+DESTAQUE_ES = ("Rosario Vivo", "Rosario con voz, liturgia", "del día y novenas", "Gratis · Sin anuncios · Sin registro")
+DESTAQUE_EN = ("Rosario Vivo", "Holy Rosary with voice, daily", "liturgy and novenas", "Free · No ads · No sign-up")
+
 if __name__ == "__main__":
-    SAIDA.mkdir(parents=True, exist_ok=True)
-    destaque()
-    icone()
+    import sys
+
+    if len(sys.argv) > 1 and sys.argv[1] == "es":
+        pasta = RAIZ / "docs/loja/saida-es"
+        pasta.mkdir(parents=True, exist_ok=True)
+        destaque(DESTAQUE_ES, pasta)
+    elif len(sys.argv) > 1 and sys.argv[1] == "en":
+        pasta = RAIZ / "docs/loja/saida-en"
+        pasta.mkdir(parents=True, exist_ok=True)
+        destaque(DESTAQUE_EN, pasta)
+    else:
+        SAIDA.mkdir(parents=True, exist_ok=True)
+        destaque()
+        icone()
     print("ok")

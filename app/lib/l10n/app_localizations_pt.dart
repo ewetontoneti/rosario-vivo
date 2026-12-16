@@ -154,7 +154,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get introLabel => 'Orações iniciais';
 
   @override
-  String mysteryOrdinal(int n, String set) {
+  String mysteryOrdinal(String n, String set) {
     String _temp0 = intl.Intl.selectLogic(set, {
       'gozosos': 'Gozoso',
       'luminosos': 'Luminoso',
@@ -227,6 +227,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get voicesGenerated => 'As vozes são geradas por computador.';
+
+  @override
+  String get widgetToday => 'Hoje';
 
   @override
   String get creditsVoices =>
@@ -702,4 +705,75 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get reportSubject => 'Rosário Vivo – erro';
+
+  @override
+  String get languageTitle => 'Idioma';
+
+  @override
+  String get languageAuto => 'Automático (idioma do celular)';
+
+  @override
+  String get languagePt => 'Português';
+
+  @override
+  String get languageEs => 'Español';
+
+  @override
+  String get languageEn => 'English';
+
+  @override
+  String get calendarCountryTitle => 'País do calendário';
+
+  @override
+  String get calendarAuto => 'Automático';
+
+  @override
+  String get calendarBrazil => 'Brasil';
+
+  @override
+  String get calendarRoman => 'Calendário Romano Geral';
+
+  @override
+  String calendarCountryName(String code) {
+    String _temp0 = intl.Intl.selectLogic(code, {
+      'MX': 'México',
+      'CO': 'Colômbia',
+      'AR': 'Argentina',
+      'ES': 'Espanha',
+      'PE': 'Peru',
+      'VE': 'Venezuela',
+      'EC': 'Equador',
+      'CL': 'Chile',
+      'GT': 'Guatemala',
+      'BO': 'Bolívia',
+      'PY': 'Paraguai',
+      'DO': 'República Dominicana',
+      'HN': 'Honduras',
+      'CR': 'Costa Rica',
+      'SV': 'El Salvador',
+      'NI': 'Nicarágua',
+      'PA': 'Panamá',
+      'UY': 'Uruguai',
+      'PR': 'Porto Rico',
+      'GQ': 'Guiné Equatorial',
+      'US': 'Estados Unidos',
+      'PH': 'Filipinas',
+      'NG': 'Nigéria',
+      'IN': 'Índia',
+      'UG': 'Uganda',
+      'TZ': 'Tanzânia',
+      'KE': 'Quênia',
+      'CA': 'Canadá',
+      'GB': 'Reino Unido',
+      'IE': 'Irlanda',
+      'AU': 'Austrália',
+      'NZ': 'Nova Zelândia',
+      'GH': 'Gana',
+      'ZM': 'Zâmbia',
+      'MW': 'Malawi',
+      'ZA': 'África do Sul',
+      'other': '$code',
+    });
+    return '$_temp0';
+  }
 }

@@ -18,12 +18,13 @@ import 'l10n/app_localizations.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
+  await migrateLegacyLocale(prefs, PlatformDispatcher.instance.locale);
   // Textos que nascem antes da primeira tela, no idioma do app.
   final strings = lookupAppLocalizations(
     Locale(
       resolveLanguage(
         device: PlatformDispatcher.instance.locale,
-        manual: manualLanguage(prefs.getString('pref.language')),
+        manual: manualLanguage(prefs.getString(kPrefLanguage)),
       ).name,
     ),
   );

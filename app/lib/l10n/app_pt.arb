@@ -52,7 +52,7 @@
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
-        "type": "int"
+        "type": "String"
       },
       "set": {
         "type": "String"
@@ -99,6 +99,7 @@
   "sleepTrack2": "Prelúdio em Dó maior — Bach",
   "sleepTrack3": "Noturno em Mi menor (póstumo) — Chopin",
   "voicesGenerated": "As vozes são geradas por computador.",
+  "widgetToday": "Hoje",
   "creditsVoices": "Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.",
   "modeMenu": "Modos do terço",
   "modeNormal": "Modo normal",
@@ -365,5 +366,16 @@
   "audioChannelName": "Terço em áudio",
   "remindersChannelName": "Lembretes de oração",
   "sleepMusicLicense": "Músicas para dormir",
-  "reportSubject": "Rosário Vivo – erro"
+  "reportSubject": "Rosário Vivo – erro",
+  "languageTitle": "Idioma",
+  "languageAuto": "Automático (idioma do celular)",
+  "languagePt": "Português",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "calendarCountryTitle": "País do calendário",
+  "calendarAuto": "Automático",
+  "calendarBrazil": "Brasil",
+  "calendarRoman": "Calendário Romano Geral",
+  "calendarCountryName": "{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul} other{{code}}}",
+  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

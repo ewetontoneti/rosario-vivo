@@ -1,0 +1,133 @@
+{
+ "codigo": "CO",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "maria_bernarda_butler",
+   "nombre": "Santa María Bernarda Bütler, virgen",
+   "mes": 5,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "mariana_de_jesus_paredes",
+   "nombre": "Santa Mariana de Jesús Paredes y Flórez, virgen",
+   "mes": 5,
+   "dia": 26,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "philip_neri_priest",
+   "nombre": "San Felipe Neri, presbítero",
+   "mes": 5,
+   "dia": 28,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "josemaria_escriva",
+   "nombre": "San Josemaría Escrivá de Balaguer, presbítero",
+   "mes": 6,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_rosary_of_chiquinquira",
+   "nombre": "Nuestra Señora del Rosario de Chiquinquirá, Patrona de Colombia",
+   "mes": 7,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "augustine_zhao_rong_priest_and_companions_martyrs",
+   "nombre": "San Agustín Zhao Rong, presbítero, y compañeros, mártires",
+   "mes": 7,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Monte Carmelo",
+   "mes": 7,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white",
+   "clave": "0716"
+  },
+  {
+   "id": "beatrice_of_silva",
+   "nombre": "Santa Beatriz de Silva, virgen",
+   "mes": 8,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "ezequiel_moreno_diaz",
+   "nombre": "San Ezequiel Moreno Díaz, obispo",
+   "mes": 8,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_de_jesus_jornet",
+   "nombre": "Santa Teresa de Jesús Jornet e Ibars, virgen",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "rose_of_lima_virgin",
+   "nombre": "Santa Rosa de Lima, virgen",
+   "mes": 8,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0823"
+  },
+  {
+   "id": "peter_claver_priest",
+   "nombre": "San Pedro Claver, presbítero",
+   "mes": 9,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "louis_bertrand",
+   "nombre": "San Luis Beltrán, presbítero",
+   "mes": 10,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "laura_montoya",
+   "nombre": "Santa Laura Montoya, virgen",
+   "mes": 10,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}
