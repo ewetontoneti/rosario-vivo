@@ -1,0 +1,27 @@
+{
+ "codigo": "SV",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "transfiguration_of_the_lord",
+   "nombre": "El Divino Salvador del Mundo (Transfiguración del Señor)",
+   "mes": 8,
+   "dia": 6,
+   "grau": "solenidade",
+   "cor": "white",
+   "clave": "0806"
+  },
+  {
+   "id": "our_lady_of_peace",
+   "nombre": "Nuestra Señora de la Paz",
+   "mes": 11,
+   "dia": 21,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "codigo": "PA",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_la_antigua",
+   "nombre": "Santa María la Antigua",
+   "mes": 9,
+   "dia": 9,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "thomas_of_villanova_bishop",
+   "nombre": "Santo Tomás de Villanueva, obispo",
+   "mes": 10,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_miraculous_medal",
+   "nombre": "Nuestra Señora de la Medalla Milagrosa",
+   "mes": 11,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

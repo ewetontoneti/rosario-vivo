@@ -338,5 +338,345 @@
     "ref": "Mt 25,1-13"
    }
   ]
+ },
+ "VE.our_lady_of_lourdes": {
+  "titulo": "Nuestra Señora de Lourdes",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "VE.our_lady_of_mount_carmel": {
+  "titulo": "Nuestra Señora del Carmen",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "VE.our_lady_of_coromoto": {
+  "titulo": "Nuestra Señora de Coromoto",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "EC.mariana_de_jesus_paredes": {
+  "titulo": "Santa Mariana de Jesús de Paredes, virgen",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. cf. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "EC.our_lady_of_mercy": {
+  "titulo": "Nuestra Señora de la Merced",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "CL.teresa_de_los_andes": {
+  "titulo": "Santa Teresa de Jesús de Los Andes, virgen",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. cf. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "CL.our_lady_of_mount_carmel": {
+  "titulo": "Nuestra Señora del Carmen, Madre y Reina de Chile",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "GT.hermano_pedro_de_san_jose_betancur": {
+  "titulo": "Santo Hermano Pedro de San José Betancur",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "GT.our_lady_of_the_rosary": {
+  "titulo": "Nuestra Señora del Rosario",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "BO.nazaria_ignacia_march_mesa": {
+  "titulo": "Santa Nazaria Ignacia March Mesa, religiosa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. cf. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "BO.our_lady_of_mount_carmel": {
+  "titulo": "Nuestra Señora del Carmen",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "CR.isidore_the_farmer": {
+  "titulo": "San Isidro Labrador",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "CR.our_lady_of_the_angels": {
+  "titulo": "Nuestra Señora de los Ángeles",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "PA.our_lady_of_la_antigua": {
+  "titulo": "Santa María la Antigua",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "PR.our_lady_of_mount_carmel": {
+  "titulo": "Nuestra Señora del Carmen",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "PR.our_lady_of_divine_providence": {
+  "titulo": "Nuestra Señora Madre de la Divina Providencia",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "DO.our_lady_of_altagracia": {
+  "titulo": "Nuestra Señora de la Altagracia",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "HN.our_lady_of_suyapa": {
+  "titulo": "Nuestra Señora de Suyapa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "SV.our_lady_of_peace": {
+  "titulo": "Nuestra Señora de la Paz",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "UY.our_lady_of_the_thirty_three": {
+  "titulo": "Nuestra Señora de los Treinta y Tres",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
  }
 }

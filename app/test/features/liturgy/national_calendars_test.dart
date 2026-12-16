@@ -67,7 +67,7 @@ void main() {
   test(
     'every_country_json_has_no_brazil_only',
     () {
-      for (final code in ['MX', 'CO', 'AR', 'ES', 'PE', 'US']) {
+      for (final code in kSpanishCountries) {
         final r = rulesOf(code);
         expect(r.removed.containsAll(brazilOnlyIds), isTrue, reason: code);
         for (
@@ -159,13 +159,16 @@ void main() {
       File('assets/conteudo/leituras_propias.json').readAsStringSync(),
     );
     final all = {...table, ...own};
-    for (final code in ['MX', 'CO', 'AR', 'ES', 'PE', 'US']) {
+    for (final code in kSpanishCountries) {
       final r = rulesOf(code);
       for (final e in r.proper) {
         if (e.grade != 'solenidade' && e.grade != 'festa') continue;
         final key = e.readingKey!;
-        expect(all[key], isNotNull, reason: '$code ${e.id} $key');
-        final kinds = all[key]!.map((l) => l.kind).toSet();
+        // A Transfiguração (SV: Divino Salvador) tem ciclo A/B/C: '0806.a'...
+        final cycled = !all.containsKey(key) && all.containsKey('$key.a');
+        final first = cycled ? '$key.a' : key;
+        expect(all[first], isNotNull, reason: '$code ${e.id} $key');
+        final kinds = all[first]!.map((l) => l.kind).toSet();
         expect(
           kinds,
           containsAll([
@@ -179,7 +182,12 @@ void main() {
         for (final y in [2026, 2027, 2028]) {
           final l = day(r, y, e.month, e.day);
           if (l.main.id == e.id) {
-            expect(readingsKeyFor(l, all), key, reason: '$code ${e.id} $y');
+            final used = readingsKeyFor(l, all)!;
+            expect(
+              cycled ? used.startsWith('$key.') : used == key,
+              isTrue,
+              reason: '$code ${e.id} $y $used',
+            );
           }
         }
       }
@@ -272,6 +280,68 @@ void main() {
       19,
       'john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs',
       Rank.memorial,
+    );
+  });
+
+  test('other_countries_known_days', () {
+    const s = Rank.solemnity, f = Rank.feast, m = Rank.memorial;
+    const imm = 'immaculate_conception_of_the_blessed_virgin_mary';
+    final cases = <(String, int, int, int, String, Rank)>[
+      ('VE', 2026, 9, 11, 'our_lady_of_coromoto', s),
+      ('VE', 2027, 9, 11, 'our_lady_of_coromoto', s),
+      ('VE', 2026, 1, 6, 'epiphany', s),
+      ('VE', 2026, 7, 16, 'our_lady_of_mount_carmel', f),
+      ('EC', 2026, 1, 4, 'epiphany', s),
+      ('EC', 2026, 5, 26, 'mariana_de_jesus_paredes', f),
+      ('EC', 2027, 9, 24, 'our_lady_of_mercy', f),
+      ('CL', 2026, 7, 16, 'our_lady_of_mount_carmel', s),
+      ('CL', 2027, 7, 16, 'our_lady_of_mount_carmel', s),
+      ('CL', 2026, 7, 13, 'teresa_de_los_andes', f),
+      ('CL', 2026, 8, 18, 'alberto_hurtado', m),
+      ('GT', 2026, 4, 24, 'hermano_pedro_de_san_jose_betancur', f),
+      ('GT', 2027, 10, 7, 'our_lady_of_the_rosary', f),
+      ('GT', 2026, 1, 15, 'cristo_de_esquipulas', m),
+      ('BO', 2026, 6, 4, 'corpus_christi', s),
+      ('BO', 2027, 5, 27, 'corpus_christi', s),
+      ('BO', 2026, 7, 16, 'our_lady_of_mount_carmel', s),
+      ('BO', 2026, 7, 6, 'nazaria_ignacia_march_mesa', f),
+      ('CR', 2026, 8, 2, 'our_lady_of_the_angels', s),
+      ('CR', 2027, 8, 2, 'our_lady_of_the_angels', s),
+      ('CR', 2026, 5, 15, 'isidore_the_farmer', f),
+      ('PA', 2026, 9, 9, 'our_lady_of_la_antigua', s),
+      ('PA', 2027, 9, 9, 'our_lady_of_la_antigua', s),
+      ('PR', 2026, 11, 19, 'our_lady_of_divine_providence', s),
+      ('PR', 2027, 11, 19, 'our_lady_of_divine_providence', s),
+      ('PR', 2026, 10, 20, 'junipero_serra', m),
+      ('DO', 2026, 1, 21, 'our_lady_of_altagracia', s),
+      ('DO', 2027, 1, 21, 'our_lady_of_altagracia', s),
+      ('HN', 2026, 2, 3, 'our_lady_of_suyapa', s),
+      ('HN', 2027, 2, 3, 'our_lady_of_suyapa', s),
+      ('SV', 2026, 8, 6, 'transfiguration_of_the_lord', s),
+      ('SV', 2026, 11, 21, 'our_lady_of_peace', s),
+      ('UY', 2026, 11, 8, 'our_lady_of_the_thirty_three', s),
+      ('UY', 2027, 11, 8, 'our_lady_of_the_thirty_three', s),
+      ('NI', 2026, 12, 8, imm, s),
+      ('NI', 2030, 12, 8, imm, s),
+      ('PY', 2026, 12, 8, imm, s),
+      ('GQ', 2027, 12, 8, imm, s),
+    ];
+    for (final (code, y, mo, dd, id, rank) in cases) {
+      expectDay(rulesOf(code), y, mo, dd, id, rank);
+    }
+  });
+
+  test('ni_keeps_immaculate_on_advent_sunday_others_move', () {
+    // 8/12/2030 é domingo: NI fica nele; PY (sem a licença) passa para 9/12.
+    final py = rulesOf('PY');
+    expect(day(py, 2030, 12, 8).main.rank, Rank.sunday);
+    expectDay(
+      py,
+      2030,
+      12,
+      9,
+      'immaculate_conception_of_the_blessed_virgin_mary',
+      Rank.solemnity,
     );
   });
 

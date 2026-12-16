@@ -1,0 +1,18 @@
+{
+ "codigo": "HN",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "our_lady_of_suyapa",
+   "nombre": "Nuestra Señora de Suyapa",
+   "mes": 2,
+   "dia": 3,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
+}

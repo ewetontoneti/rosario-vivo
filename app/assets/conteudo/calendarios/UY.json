@@ -1,0 +1,18 @@
+{
+ "codigo": "UY",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "our_lady_of_the_thirty_three",
+   "nombre": "Nuestra Señora de los Treinta y Tres",
+   "mes": 11,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "codigo": "DO",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "our_lady_of_altagracia",
+   "nombre": "Nuestra Señora de la Altagracia",
+   "mes": 1,
+   "dia": 21,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
+}

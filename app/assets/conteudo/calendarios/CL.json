@@ -1,0 +1,91 @@
+{
+ "codigo": "CL",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "laura_vicuna",
+   "nombre": "Beata Laura Vicuña, virgen",
+   "mes": 1,
+   "dia": 22,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "pius_ix_pope",
+   "nombre": "Beato Pío IX, papa",
+   "mes": 2,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_lourdes",
+   "nombre": "Nuestra Señora de Lourdes",
+   "mes": 2,
+   "dia": 11,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_de_los_andes",
+   "nombre": "Santa Teresa de Jesús de Los Andes, virgen",
+   "mes": 7,
+   "dia": 13,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "henry_ii_emperor",
+   "nombre": "San Enrique, emperador",
+   "mes": 7,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Carmen, Madre y Reina de Chile",
+   "mes": 7,
+   "dia": 16,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "alberto_hurtado",
+   "nombre": "San Alberto Hurtado Cruchaga, presbítero",
+   "mes": 8,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "ceferino_namuncura",
+   "nombre": "Beato Ceferino Namuncurá",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy",
+   "nombre": "Nuestra Señora de la Merced",
+   "mes": 9,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}
