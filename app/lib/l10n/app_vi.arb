@@ -1,0 +1,369 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Rosário Vivo",
+  "tabToday": "Hôm nay",
+  "tabRosary": "Kinh Mân Côi",
+  "tabPrayers": "Kinh nguyện",
+  "tabMe": "Tôi",
+  "tabOffering": "Dâng góp",
+  "displayTitle": "Cỡ chữ",
+  "displaySample": "Kính mừng Maria đầy ơn phúc, Đức Chúa Trời ở cùng Bà.",
+  "decreaseFont": "Giảm cỡ chữ",
+  "increaseFont": "Tăng cỡ chữ",
+  "themeTitle": "Giao diện",
+  "themeLight": "Sáng",
+  "themeDark": "Tối",
+  "themeSepia": "Màu giấy cũ",
+  "accentTitle": "Màu nhấn",
+  "accentManto": "Mặc định",
+  "accentRosa": "Hồng",
+  "accentVerde": "Xanh lá",
+  "accentDourado": "Vàng đồng",
+  "rosaryOptionsTitle": "Tùy chỉnh chuỗi Mân Côi",
+  "optOferecimento": "Lời dâng",
+  "optAbertura": "Kinh Tin Kính và các kinh mở đầu",
+  "optOMeuJesus": "Lạy Chúa Giêsu (sau kinh Sáng danh)",
+  "optAgradecimento": "Lời tạ ơn",
+  "optSalveRainha": "Kinh Lạy Nữ Vương",
+  "optAppliesNext": "Có hiệu lực từ chuỗi Mân Côi kế tiếp",
+  "rosaryToday": "Chuỗi Mân Côi hôm nay",
+  "rosaryPray": "Lần hạt",
+  "rosaryContinue": "Tiếp tục lần hạt",
+  "rosaryRestart": "Bắt đầu lại",
+  "rosaryOtherTitle": "Bắt đầu chuỗi khác?",
+  "rosaryOtherBody": "Bạn đang lần hạt dở dang. Nếu bắt đầu chuỗi khác, chỗ đã dừng sẽ mất.",
+  "rosaryOtherConfirm": "Bắt đầu chuỗi khác",
+  "rosaryRestartTitle": "Bắt đầu lại từ đầu?",
+  "rosaryRestartBody": "Chuỗi Mân Côi sẽ quay về Dấu Thánh Giá.",
+  "cancel": "Hủy",
+  "rosaryOthers": "Các chuỗi khác",
+  "rosaryFull": "Mân Côi trọn bộ",
+  "rosaryMercy": "Chuỗi Lòng Thương Xót",
+  "tapForNext": "Chạm để sang kinh kế tiếp",
+  "back": "Quay lại",
+  "backOnePrayer": "Lùi một kinh",
+  "close": "Đóng",
+  "rosaryDone": "Đã hoàn tất chuỗi Mân Côi",
+  "rosaryDoneText": "Xin Đức Mẹ cầu thay nguyện giúp bạn.",
+  "backHome": "Về trang đầu",
+  "prayAgain": "Lần hạt lại",
+  "introLabel": "Các kinh mở đầu",
+  "mysteryOrdinal": "Sự {set, select, gozosos{Vui} luminosos{Sáng} dolorosos{Thương} other{Mừng}} thứ {n}",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "Kinh Kính Mừng thứ {n}",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "Chục thứ {n}",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "Hạt thứ {n}",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Chế độ nhà thờ",
+  "audioPlay": "Đọc kinh bằng giọng nói",
+  "audioPause": "Tạm dừng",
+  "voiceSection": "Giọng đọc",
+  "audioEnabled": "Đọc kinh bằng giọng nói",
+  "voiceMale": "Giọng nam (Leo)",
+  "voiceFemale": "Giọng nữ (Elena)",
+  "voicePreview": "Nghe thử",
+  "speedTitle": "Tốc độ đọc kinh",
+  "speedHint": "Bên trái chậm hơn, bên phải nhanh hơn.",
+  "sleepMusicTitle": "Nhạc ru ngủ",
+  "sleepMusicHint": "Phát nhẹ phía dưới giọng đọc, chỉ ở chế độ ngủ.",
+  "sleepTrack1": "Gymnopédie số 1 — Satie",
+  "sleepTrack2": "Khúc dạo đầu Đô trưởng — Bach",
+  "sleepTrack3": "Nocturne Mi thứ (di cảo) — Chopin",
+  "voicesGenerated": "Các giọng đọc được tạo bằng máy tính.",
+  "creditsVoices": "Giọng đọc kinh: Leo Antonio và Elena Vinter, tạo bằng ElevenLabs.",
+  "modeMenu": "Các chế độ lần hạt",
+  "modeNormal": "Chế độ thường",
+  "modeCar": "Chế độ lái xe",
+  "modeSleep": "Chế độ ngủ",
+  "rankSolemnity": "Lễ trọng",
+  "rankFeast": "Lễ kính",
+  "rankMemorial": "Lễ nhớ",
+  "rankOptional": "Lễ nhớ tùy ý",
+  "seasonAdvent": "Mùa Vọng",
+  "seasonChristmas": "Mùa Giáng Sinh",
+  "seasonOrdinary": "Mùa Thường Niên",
+  "seasonLent": "Mùa Chay",
+  "seasonTriduum": "Tam Nhật Vượt Qua",
+  "seasonEaster": "Mùa Phục Sinh",
+  "seasonWeek": "Tuần {n}",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "Năm {c}",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "Năm {n, select, 1{I} other{II}}",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "Bài đọc 1",
+  "readingPsalm": "Thánh vịnh",
+  "readingSecond": "Bài đọc 2",
+  "readingGospel": "Tin Mừng",
+  "readingShort": "bản vắn: {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Lễ nhớ tùy ý: {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Màu phụng vụ: {color, select, green{xanh} red{đỏ} purple{tím} rose{hồng} other{trắng}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Đọc Tin Mừng hôm nay",
+  "linkFailed": "Không mở được trang web.",
+  "nextDays": "Những ngày tới",
+  "liturgyToday": "Phụng vụ hôm nay",
+  "creditsCalendar": "Lịch được tính dựa trên romcal (giấy phép MIT).",
+  "creditsReadings": "Các tham chiếu bài đọc được đối chiếu với malbq/lectionary và LiturgicalCalendarAPI.",
+  "searchPrayers": "Tìm kinh",
+  "noPrayerFound": "Không tìm thấy kinh nào.",
+  "favorites": "Yêu thích",
+  "prayerNotFound": "Không tìm thấy kinh.",
+  "addFavorite": "Đánh dấu {title} là yêu thích",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Bỏ {title} khỏi mục yêu thích",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Cửu nhật",
+  "novenaStart": "Bắt đầu cửu nhật",
+  "novenaDayOf": "Ngày {n} trên 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Tôi đã đọc ngày {n}",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Đã đọc hôm nay",
+  "novenaDone": "Đã hoàn tất cửu nhật. Tạ ơn Chúa!",
+  "novenaStartsOn": "Bắt đầu vào {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "Đang đọc · ngày {n} trên 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "Đang đọc · hôm nay là ngày {n} trên 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · ngày {n} trên 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Đọc kinh",
+  "novenaSwitchTitle": "Đổi cửu nhật?",
+  "novenaSwitchBody": "Bạn đang đọc {title}. Nếu đổi, cửu nhật này sẽ dừng ở ngày hiện tại.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Đổi",
+  "novenaOpening": "Để bắt đầu",
+  "novenaClosingPrayer": "Kinh kết thúc",
+  "novenaStop": "Dừng cửu nhật này",
+  "novenaStopTitle": "Dừng cửu nhật?",
+  "novenaStopBody": "Tiến độ các ngày đã đọc sẽ bị xóa.",
+  "novenaStopConfirm": "Dừng",
+  "novenaNotFound": "Không tìm thấy cửu nhật.",
+  "saintOfDay": "Thánh của ngày",
+  "readMore": "Đọc thêm",
+  "readLess": "Thu gọn",
+  "reminders": "Nhắc nhở",
+  "reminderRosary": "Nhắc lần hạt mỗi ngày",
+  "reminderTime": "Giờ: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Kinh Truyền Tin lúc giữa trưa",
+  "reminderAngelusHint": "Trong Mùa Phục Sinh là kinh Lạy Nữ Vương Thiên Đàng.",
+  "reminderNovena": "Nhắc cửu nhật đang đọc",
+  "reminderNovenaHint": "Mỗi ngày, cho đến khi kết thúc cửu nhật.",
+  "reminderNovenaStart": "Báo khi một cửu nhật bắt đầu",
+  "reminderNovenaStartHint": "Lúc 9 giờ sáng ngày đầu tiên của mỗi cửu nhật.",
+  "remindersOffInPhone": "Thông báo của Rosário Vivo đang bị tắt trên điện thoại, nên các lời nhắc sẽ không đến được.",
+  "remindersAllow": "Cho phép thông báo",
+  "remindersDenied": "Để nhận lời nhắc, hãy cho phép thông báo của Rosário Vivo trong phần cài đặt điện thoại.",
+  "reminderRosaryTitle": "Đến giờ lần hạt",
+  "reminderRosaryBody": "Mình cùng lần hạt hôm nay nhé?",
+  "reminderAngelusTitle": "Kinh Truyền Tin",
+  "reminderReginaTitle": "Lạy Nữ Vương Thiên Đàng",
+  "reminderAngelusBody": "Giữa trưa: một phút bên Đức Mẹ.",
+  "reminderNovenaBody": "Đến giờ đọc ngày cửu nhật của bạn.",
+  "reminderNovenaStartTitle": "Hôm nay bắt đầu một cửu nhật",
+  "notNow": "Để sau",
+  "tipTitle": "Dâng góp",
+  "tipIntro": "Rosário Vivo miễn phí, không quảng cáo và không cần đăng ký, dành cho mọi người. Nếu ứng dụng giúp bạn cầu nguyện, bạn có thể giúp bằng một khoản dâng góp, bao nhiêu lần tùy ý.",
+  "storeUnavailable": "Hiện chưa kết nối được với cửa hàng ứng dụng. Hãy kiểm tra mạng và thử lại.",
+  "offeringPending": "Giao dịch đang được xử lý. Xin cảm ơn!",
+  "offeringInviteTitle": "Rosário Vivo có giúp ích cho bạn hôm nay không?",
+  "offeringInviteBody": "Ứng dụng miễn phí và không quảng cáo. Một khoản dâng góp giúp giữ được điều đó.",
+  "offeringInviteOpen": "Dâng góp",
+  "offeringLink": "💛 Dâng góp",
+  "offeringInviteChristmas": "Chúc mừng Giáng Sinh bình an! Rosário Vivo có đồng hành với bạn trong năm qua không?",
+  "offeringInviteEaster": "Chúc mừng Phục Sinh! Rosário Vivo có giúp bạn trong Tuần Thánh này không?",
+  "offeringInviteAparecida": "Đức Mẹ La Vang, cầu cho chúng con! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteNewYear": "Chúc mừng năm mới bên Đức Mẹ! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteNovena": "Đã hoàn tất cửu nhật! Rosário Vivo có giúp bạn trong chín ngày qua không?",
+  "offeringInviteRosaryDay": "Hôm nay là lễ Đức Mẹ Mân Côi! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteRosaryMonth": "Tháng Mười, tháng Mân Côi! Rosário Vivo có giúp bạn cầu nguyện không?",
+  "offeringInviteFatima": "Đức Mẹ Fatima đã xin chúng ta lần hạt mỗi ngày. Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteMothersDay": "Chúc mừng Ngày của Mẹ, cùng với Mẹ Thiên Chúa! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteMaryMonth": "Tháng Năm, tháng kính Đức Mẹ! Rosário Vivo có giúp bạn cầu nguyện không?",
+  "offeringInviteImmaculate": "Đức Mẹ Vô Nhiễm Nguyên Tội, cầu cho chúng con! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInvitePentecost": "Lạy Chúa Thánh Thần, xin ngự đến! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteAnniversary": "Chúng ta đã cầu nguyện cùng nhau được một năm! Bạn có muốn giúp Rosário Vivo không?",
+  "offeringInviteFullRosary": "Trọn một chuỗi Mân Côi! Thật là phúc lành. Rosário Vivo có giúp bạn hôm nay không?",
+  "milestoneDays7": "Thật là phúc lành: 7 ngày lần hạt! 🙏",
+  "milestoneDays30": "Thật là phúc lành: 30 ngày lần hạt! 🙏",
+  "milestoneRosaries100": "Thật là phúc lành: đã lần hạt 100 chuỗi! 🙏",
+  "shareApp": "Chia sẻ Rosário Vivo",
+  "shareText": "Tôi đang lần hạt Mân Côi với Rosário Vivo: lần hạt có giọng đọc, phụng vụ hằng ngày và cửu nhật, miễn phí và không quảng cáo. Tải về: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Đánh giá ứng dụng",
+  "tipThanks": "Xin Chúa trả công bội hậu cho tấm lòng của bạn!",
+  "reportError": "Báo lỗi",
+  "monthCalendarOpen": "Xem cả tháng",
+  "monthPrevious": "Tháng trước",
+  "monthNext": "Tháng sau",
+  "lifePlanTitle": "Kế hoạch đời sống",
+  "lifePlanRosaryDays": "{n, plural, =1{Tháng này: 1 ngày lần hạt} other{Tháng này: {n} ngày lần hạt}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, =1{1 ngày cửu nhật} other{{n} ngày cửu nhật}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Khi bạn cầu nguyện, các ngày sẽ hiện ở đây.",
+  "lifePlanMarkRosary": "Mân Côi",
+  "lifePlanMarkNovena": "cửu nhật",
+  "tryAgain": "Thử lại",
+  "contentError": "Không mở được nội dung này. Hãy thử lại; nếu vẫn lỗi, hãy đóng và mở lại ứng dụng.",
+  "termsOfUse": "Điều khoản sử dụng",
+  "privacyPolicy": "Chính sách bảo mật",
+  "reportErrorFallback": "Hãy viết thư tới contato@tonetisistemas.com.br",
+  "publicDomain": "Phạm vi công cộng",
+  "sacredArtZoom": "Phóng to bức tranh",
+  "audioChannelName": "Lần hạt bằng âm thanh",
+  "remindersChannelName": "Nhắc nhở cầu nguyện",
+  "sleepMusicLicense": "Nhạc ru ngủ",
+  "reportSubject": "Rosário Vivo – lỗi"
+}
