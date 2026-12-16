@@ -64,12 +64,17 @@ class SantoralEntry {
     required this.day,
     required this.grade,
     required this.color,
+    this.readingKey,
   });
 
   final String id;
   final String name;
   final int month;
   final int day;
+
+  /// Chave das leituras próprias na tabela (ex.: 'MX.felipe_de_jesus' ou a
+  /// MMDD do geral, quando a data mudou). null = pela data (MMDD).
+  final String? readingKey;
 
   /// solenidade | festa_senhor | festa | memoria | facultativa
   final String grade;
@@ -439,14 +444,16 @@ Rank _rankOf(String grade) => switch (grade) {
 
 /// Leituras próprias pela data (MMDD). Memórias só as têm quando a tabela
 /// traz aquela data; senão ficam com o dia de semana (fallbackKey).
-String? _ownKey(SantoralEntry e) => switch (e.grade) {
-  'facultativa' => null,
-  _ => switch (e.id) {
-    'assumption_of_the_blessed_virgin_mary' => 'assumption.day',
-    'annunciation_of_the_lord' => 'annunciation',
-    _ => '${_two(e.month)}${_two(e.day)}',
-  },
-};
+String? _ownKey(SantoralEntry e) =>
+    e.readingKey ??
+    switch (e.grade) {
+      'facultativa' => null,
+      _ => switch (e.id) {
+        'assumption_of_the_blessed_virgin_mary' => 'assumption.day',
+        'annunciation_of_the_lord' => 'annunciation',
+        _ => '${_two(e.month)}${_two(e.day)}',
+      },
+    };
 
 /// Distribui o santoral no ano [y], com as transferências.
 Map<DateTime, List<_Cand>> _place(
@@ -613,6 +620,13 @@ LiturgicalDay dayOf(
     main: main.c,
     optional: optional,
     readingsKey: key,
-    fallbackKey: main.c.rank == Rank.memorial ? temp.key : null,
+    // Brasil: só memória cai no dia de semana (comportamento antigo). Nos
+    // outros calendários, qualquer celebração do santoral sem leituras
+    // próprias (festa nacional, p. ex.) também cai no dia de semana.
+    fallbackKey:
+        main.c.rank == Rank.memorial ||
+            (rules.code != 'BR' && !identical(main, temp))
+        ? temp.key
+        : null,
   );
 }

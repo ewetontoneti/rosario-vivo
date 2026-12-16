@@ -7,9 +7,11 @@ import '../../core/locale_choice.dart';
 import 'calendar.dart';
 import 'labels_es.dart';
 import 'readings.dart';
+import 'rules_loader.dart';
 
 export 'calendar.dart';
 export 'readings.dart';
+export 'rules_loader.dart';
 
 final santoralProvider = FutureProvider<Santoral>((ref) async {
   final text = await ref.read(assetTextLoaderProvider)(
@@ -24,14 +26,26 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
   final text = await ref.read(assetTextLoaderProvider)(
     'assets/conteudo/leituras.json',
   );
-  return parseReadings(text);
+  final table = parseReadings(text);
+  // Leituras próprias das festas nacionais (chave '<pais>.<id>').
+  try {
+    final own = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/leituras_propias.json',
+    );
+    table.addAll(parseReadings(own));
+  } catch (_) {}
+  return table;
 });
 
 /// Regras do calendário do país escolhido (BR, um país de língua espanhola ou
-/// ROMANO).
-final calendarRulesProvider = Provider<CalendarRules>(
-  (ref) => rulesForCode(ref.watch(calendarCountryProvider)),
-);
+/// ROMANO); null enquanto os arquivos dos países carregam.
+final calendarRulesProvider = Provider<CalendarRules?>((ref) {
+  final code = ref.watch(calendarCountryProvider);
+  if (code == kBrazilCalendar || code == kRomanCalendar) {
+    return rulesForCode(code);
+  }
+  return ref.watch(rulesByCodeProvider).value?[code];
+});
 
 /// Nomes dos santos em espanhol (id → nome).
 final santoralNamesEsProvider = FutureProvider<Map<String, String>>((
@@ -63,10 +77,12 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
       ref.watch(santoralNamesEsProvider).value == null) {
     return null;
   }
+  final rules = ref.watch(calendarRulesProvider);
+  if (rules == null) return null;
   return dayOf(
     DateTime.parse('${key}T00:00:00Z'),
     santoral,
-    rules: ref.watch(calendarRulesProvider),
+    rules: rules,
     labels: ref.watch(liturgyLabelsProvider),
   );
 });

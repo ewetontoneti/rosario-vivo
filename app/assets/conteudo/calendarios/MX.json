@@ -1,0 +1,191 @@
+{
+ "codigo": "MX",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [
+  "anthony_mary_claret_bishop"
+ ],
+ "propio": [
+  {
+   "id": "agatha_of_sicily_virgin",
+   "nombre": "Santa Águeda, virgen y mártir",
+   "mes": 2,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "felipe_de_jesus",
+   "nombre": "San Felipe de Jesús, mártir",
+   "mes": 2,
+   "dia": 5,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "jose_luis_sanchez_del_rio",
+   "nombre": "San José Luis Sánchez del Río, mártir",
+   "mes": 2,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "sebastian_de_aparicio",
+   "nombre": "Beato Sebastián de Aparicio, religioso",
+   "mes": 2,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maria_guadalupe_garcia_zavala",
+   "nombre": "Santa María Guadalupe García Zavala, virgen",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "john_nepomucene",
+   "nombre": "San Juan Nepomuceno, presbítero y mártir",
+   "mes": 5,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "christopher_magallanes_priest_and_companions_martyrs",
+   "nombre": "San Cristóbal Magallanes, presbítero, y compañeros, mártires",
+   "mes": 5,
+   "dia": 21,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_perpetual_help",
+   "nombre": "Nuestra Señora del Perpetuo Socorro",
+   "mes": 6,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_refuge",
+   "nombre": "Nuestra Señora del Refugio",
+   "mes": 7,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Monte Carmelo",
+   "mes": 7,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white",
+   "clave": "0716"
+  },
+  {
+   "id": "maria_de_jesus_sacramentado_venegas",
+   "nombre": "Santa María de Jesús Sacramentado Venegas, virgen",
+   "mes": 7,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "pedro_zuniga_and_luis_flores",
+   "nombre": "Beatos Pedro de Zúñiga y Luis Flores, mártires",
+   "mes": 8,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "junipero_serra",
+   "nombre": "San Junípero Serra, presbítero",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "bartolome_gutierrez",
+   "nombre": "Beato Bartolomé Gutiérrez, presbítero y mártir",
+   "mes": 9,
+   "dia": 2,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "jose_maria_yermo_y_parres",
+   "nombre": "San José María de Yermo y Parres, presbítero",
+   "mes": 9,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "martyrs_of_tlaxcala",
+   "nombre": "Santos Cristóbal, Antonio y Juan, mártires de Tlaxcala",
+   "mes": 9,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "rafael_guizar_y_valencia",
+   "nombre": "San Rafael Guízar y Valencia, obispo",
+   "mes": 10,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "miguel_agustin_pro",
+   "nombre": "Beato Miguel Agustín Pro, presbítero y mártir",
+   "mes": 11,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "juan_diego_cuauhtlatoatzin",
+   "nombre": "San Juan Diego Cuauhtlatoatzin",
+   "mes": 12,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "rose_of_lima_virgin",
+   "nombre": "Santa Rosa de Lima, virgen",
+   "mes": 8,
+   "dia": 30,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0823"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "solenidade",
+   "cor": "white",
+   "clave": "1212"
+  }
+ ]
+}

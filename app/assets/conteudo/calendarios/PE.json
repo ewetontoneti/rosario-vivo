@@ -1,0 +1,141 @@
+{
+ "codigo": "PE",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "ana_de_los_angeles_monteagudo",
+   "nombre": "Beata Ana de los Ángeles Monteagudo, virgen",
+   "mes": 1,
+   "dia": 10,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "turibius_of_mogrovejo_bishop",
+   "nombre": "Santo Toribio de Mogrovejo, obispo",
+   "mes": 4,
+   "dia": 27,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "mariana_de_jesus_paredes",
+   "nombre": "Santa Mariana de Jesús Paredes y Flórez, virgen",
+   "mes": 5,
+   "dia": 26,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "philip_neri_priest",
+   "nombre": "San Felipe Neri, presbítero",
+   "mes": 5,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "josemaria_escriva",
+   "nombre": "San Josemaría Escrivá de Balaguer, presbítero",
+   "mes": 6,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "francis_solanus",
+   "nombre": "San Francisco Solano, presbítero",
+   "mes": 7,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_queen_of_peace",
+   "nombre": "Nuestra Señora, Reina de la Paz",
+   "mes": 7,
+   "dia": 28,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "rose_of_lima_virgin",
+   "nombre": "Santa Rosa de Lima, virgen",
+   "mes": 8,
+   "dia": 30,
+   "grau": "solenidade",
+   "cor": "white",
+   "clave": "0823"
+  },
+  {
+   "id": "juan_macias",
+   "nombre": "San Juan Macías, religioso",
+   "mes": 9,
+   "dia": 18,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy",
+   "nombre": "Nuestra Señora de la Merced",
+   "mes": 9,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_pillar",
+   "nombre": "Nuestra Señora del Pilar",
+   "mes": 10,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "carlo_acutis",
+   "nombre": "Beato Carlos Acutis",
+   "mes": 10,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lord_of_miracles",
+   "nombre": "Señor de los Milagros",
+   "mes": 10,
+   "dia": 28,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "simon_and_jude_apostles",
+   "nombre": "San Simón y San Judas, apóstoles",
+   "mes": 10,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "red",
+   "clave": "1028"
+  },
+  {
+   "id": "martin_de_porres_religious",
+   "nombre": "San Martín de Porres, religioso",
+   "mes": 11,
+   "dia": 3,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "1212"
+  }
+ ]
+}
