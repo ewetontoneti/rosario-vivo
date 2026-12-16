@@ -3,14 +3,14 @@
 > Contagens conferidas com script. Mesmos fatos da ficha da Play (conferidos no código).
 
 ## Nome (até 30)
-Rosário Vivo: Sem Anúncios
+Rosário Vivo: Terço e Liturgia
 
-> 26 caracteres, igual ao da Play.
+> 30 caracteres, igual ao da Play (trocado em 16/12 a pedido do dono).
 
 ## Subtítulo (até 30)
-Terço e liturgia sem anúncios
+Terço com voz, sem anúncios
 
-> 29 caracteres. Sem "grátis": a regra 2.3.7 da Apple não aceita preço no nome e no subtítulo.
+> 27 caracteres. Sem "grátis": a regra 2.3.7 da Apple não aceita preço no nome e no subtítulo.
 
 ## Texto promocional (até 170)
 Reze o terço em paz: sem anúncio e sem cadastro. Voz masculina ou feminina, arte sacra em cada mistério, liturgia do dia e 15 novenas.
