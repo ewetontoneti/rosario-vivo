@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Modlitwy podstawowe"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Matka Boża"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "W ciągu dnia"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Duch Święty i Eucharystia"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Święci i aniołowie"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litanie i uwielbienia"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Skrucha i ufność"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Za innych"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Znak Krzyża",
+   "categoria": "essenciais",
+   "texto": "W imię Ojca i Syna, i Ducha Świętego. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Ojcze nasz",
+   "categoria": "essenciais",
+   "texto": "Ojcze nasz, któryś jest w niebie, święć się imię Twoje, przyjdź królestwo Twoje, bądź wola Twoja jako w niebie, tak i na ziemi. Chleba naszego powszedniego daj nam dzisiaj. I odpuść nam nasze winy, jako i my odpuszczamy naszym winowajcom. I nie wódź nas na pokuszenie, ale nas zbaw ode złego. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Zdrowaś Maryjo",
+   "categoria": "essenciais",
+   "texto": "Zdrowaś Maryjo, łaski pełna, Pan z Tobą. Błogosławionaś Ty między niewiastami i błogosławiony owoc żywota Twojego, Jezus. Święta Maryjo, Matko Boża, módl się za nami grzesznymi, teraz i w godzinę śmierci naszej. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Chwała Ojcu",
+   "categoria": "essenciais",
+   "texto": "Chwała Ojcu i Synowi, i Duchowi Świętemu. Jak była na początku, teraz i zawsze, i na wieki wieków. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Wierzę w Boga",
+   "categoria": "essenciais",
+   "texto": "Wierzę w Boga, Ojca Wszechmogącego, Stworzyciela nieba i ziemi, i w Jezusa Chrystusa, Syna Jego jedynego, Pana naszego, który się począł z Ducha Świętego, narodził się z Maryi Panny, umęczon pod Ponckim Piłatem, ukrzyżowan, umarł i pogrzebion. Zstąpił do piekieł, trzeciego dnia zmartwychwstał. Wstąpił na niebiosa, siedzi po prawicy Boga Ojca Wszechmogącego. Stamtąd przyjdzie sądzić żywych i umarłych. Wierzę w Ducha Świętego, Święty Kościół powszechny, Świętych obcowanie, grzechów odpuszczenie, ciała zmartwychwstanie, żywot wieczny. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mój Jezu",
+   "categoria": "essenciais",
+   "texto": "O mój Jezu, przebacz nam nasze grzechy, zachowaj nas od ognia piekielnego, zaprowadź wszystkie dusze do nieba i dopomóż szczególnie tym, którzy najbardziej potrzebują Twojego miłosierdzia."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Akt wiary",
+   "categoria": "essenciais",
+   "texto": "Wierzę mocno, że jest jeden Bóg w trzech Osobach rzeczywiście różnych: Ojciec, Syn i Duch Święty, który dobrym daje niebo, a złym piekło, na zawsze. Wierzę, że Syn Boży stał się człowiekiem, cierpiał i umarł na krzyżu, aby nas zbawić, i że trzeciego dnia zmartwychwstał. Wierzę we wszystko, w co wierzy i czego naucza święty Kościół katolicki, apostolski, rzymski, ponieważ Bóg, Prawda nieomylna, to objawił. W tej wierze chcę żyć i umrzeć. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Akt nadziei",
+   "categoria": "essenciais",
+   "texto": "Mam nadzieję, mój Boże, z mocną ufnością, że przez zasługi Pana mojego Jezusa Chrystusa dasz mi życie wieczne i łaski potrzebne, by je osiągnąć, ponieważ Ty, najwyższe Dobro i wszechmocny, obiecałeś je tym, którzy wiernie zachowują Twoje przykazania, jak postanawiam czynić z Twoją pomocą. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Akt miłości",
+   "categoria": "essenciais",
+   "texto": "Miłuję Cię, mój Boże, całym sercem i nade wszystko, bo jesteś nieskończenie dobry i godny miłości; i wolę wszystko utracić, niż Cię obrazić. Ze względu na Ciebie miłuję także bliźniego jak siebie samego. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Witaj, Królowo",
+   "categoria": "nossa_senhora",
+   "texto": "Witaj, Królowo, Matko miłosierdzia, życie, słodyczy i nadziejo nasza, witaj. Do Ciebie wołamy wygnańcy, synowie Ewy. Do Ciebie wzdychamy, jęcząc i płacząc na tym łez padole. Przeto, Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć. A Jezusa, błogosławiony owoc żywota Twojego, po tym wygnaniu nam okaż. O łaskawa, o litościwa, o słodka Panno Maryjo."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Pod Twoją obronę",
+   "categoria": "nossa_senhora",
+   "texto": "Pod Twoją obronę uciekamy się, Święta Boża Rodzicielko, naszymi prośbami racz nie gardzić w potrzebach naszych, ale od wszelakich złych przygód racz nas zawsze wybawiać, Panno chwalebna i błogosławiona. O Pani nasza, Orędowniczko nasza, Pośredniczko nasza, Pocieszycielko nasza. Z Synem swoim nas pojednaj, Synowi swojemu nas polecaj, swojemu Synowi nas oddawaj."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Pomnij, o Najświętsza Panno",
+   "categoria": "nossa_senhora",
+   "texto": "Pomnij, o Najświętsza Panno Maryjo, że nigdy nie słyszano, abyś opuściła tego, kto się do Ciebie ucieka, Twej pomocy wzywa, Ciebie o przyczynę prosi. Tą ufnością ożywiony, do Ciebie, o Panno nad pannami i Matko, biegnę, do Ciebie przychodzę, przed Tobą jako grzesznik płaczący staję. O, Matko Słowa, racz nie gardzić słowami moimi, ale usłysz je łaskawie i wysłuchaj. Amen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Poświęcenie się Matce Bożej",
+   "categoria": "nossa_senhora",
+   "texto": "O Pani moja, o Matko moja, cały się Tobie oddaję i na dowód mego nabożeństwa poświęcam Ci dzisiaj moje oczy, uszy, usta, serce i całą moją istotę. A ponieważ jestem cały Twój, o Matko niezrównana, strzeż mnie i broń jako rzecz i własność Twoją. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Pieśń Maryi, Łk 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Wielbi dusza moja Pana\ni raduje się duch mój w Bogu, Zbawicielu moim.\nBo wejrzał na uniżenie swojej Służebnicy.\nOto bowiem odtąd błogosławić mnie będą wszystkie pokolenia.\nGdyż wielkie rzeczy uczynił mi Wszechmocny,\na Jego imię jest święte.\nJego miłosierdzie z pokolenia na pokolenie\nnad tymi, którzy się Go boją.\nOkazał moc swego ramienia,\nrozproszył pyszniących się zamysłami serc swoich.\nStrącił władców z tronu,\na wywyższył pokornych.\nGłodnych nasycił dobrami,\na bogatych z niczym odprawił.\nUjął się za swoim sługą, Izraelem,\npomny na swe miłosierdzie,\nJak obiecał naszym ojcom,\nAbrahamowi i jego potomstwu na wieki.\nChwała Ojcu i Synowi, i Duchowi Świętemu. Jak była na początku, teraz i zawsze, i na wieki wieków. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "O Maryjo bez grzechu poczęta",
+   "categoria": "nossa_senhora",
+   "texto": "O Maryjo bez grzechu pierworodnego poczęta, módl się za nami, którzy się do Ciebie uciekamy."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Ofiarowanie",
+   "categoria": "nossa_senhora",
+   "texto": "Boski Jezu, ofiarujemy Ci ten różaniec, który zamierzamy odmówić, rozważając tajemnice naszego odkupienia. Racz nam udzielić, za wstawiennictwem Maryi Dziewicy, Matki Bożej i naszej Matki, cnót potrzebnych do dobrego jego odmówienia oraz łaski uzyskania odpustów związanych z tym świętym nabożeństwem."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Podziękowanie",
+   "categoria": "nossa_senhora",
+   "texto": "Składamy Ci nieskończone dzięki, najwyższa Królowo, za dobrodziejstwa, które codziennie otrzymujemy z Twoich hojnych rąk. Raczże nas teraz i na zawsze wziąć pod swoją potężną opiekę, a aby Cię jeszcze bardziej zobowiązać, pozdrawiamy Cię modlitwą „Witaj, Królowo”."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Do Matki Bożej z Aparecidy",
+   "categoria": "nossa_senhora",
+   "texto": "Matko Boża z Aparecidy, Matko Boża i nasza Matko, patronko Brazylii, spójrz z miłością na swoje dzieci. Przedstaw Jezusowi nasze potrzeby, nasze radości i nasze cierpienia. Strzeż nasze rodziny, pocieszaj cierpiących i naucz nas czynić wszystko, cokolwiek wam powie Twój Syn. Amen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Ofiarowanie dnia",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Boskie Serce Jezusa, ofiaruję Ci przez Niepokalane Serce Maryi modlitwy, prace i cierpienia tego dnia na wynagrodzenie za zniewagi, jakie Ci wyrządzono, i we wszystkich intencjach, w których nieustannie ofiarujesz się na ołtarzu. Ofiaruję Ci je w szczególności w intencjach Ojca Świętego. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Po przebudzeniu",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mój Boże, dziękuję Ci za ten nowy dzień i za nocny odpoczynek. Niech wszystko, co dziś uczynię, będzie na Twoją chwałę. Strzeż mnie od grzechu, daj mi cierpliwość wobec wszystkich i naucz mnie rozpoznawać Twoją obecność w każdej chwili. Matko Boża, Matko moja, bądź ze mną. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Przed zajęciami dnia",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Panie, błogosław pracy i zajęciom, które zaczynam. Daj mi chęć, uwagę i dobry nastrój, abym wszystko czynił z miłością i uczciwie, a mój wysiłek służył dobru mojej rodziny i moich braci. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Przy wychodzeniu z domu",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Panie, strzeż mojego wyjścia i powrotu. Bądź ze mną w drodze, wybaw mnie od wszelkiego niebezpieczeństwa i spraw, abym niósł Twój pokój każdemu, kogo spotkam. Aniele Stróżu, strzeż mnie. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Przed posiłkiem",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Błogosław nam, Panie, i tym darom, które z Twojej hojności spożywać będziemy. Przez Chrystusa, Pana naszego. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Po posiłku",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Dziękujemy Ci, Boże wszechmogący, za wszystkie Twoje dobrodziejstwa, który żyjesz i królujesz na wieki wieków. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Anioł Pański",
+   "categoria": "ao_longo_do_dia",
+   "texto": "P. Anioł Pański zwiastował Pannie Maryi.\nW. I poczęła z Ducha Świętego.\nZdrowaś Maryjo…\nP. Oto ja, służebnica Pańska.\nW. Niech mi się stanie według słowa Twego.\nZdrowaś Maryjo…\nP. A Słowo ciałem się stało.\nW. I zamieszkało między nami.\nZdrowaś Maryjo…\nP. Módl się za nami, Święta Boża Rodzicielko.\nW. Abyśmy się stali godnymi obietnic Chrystusowych.\nMódlmy się. Wszechmogący Boże, przez zwiastowanie anielskie poznaliśmy wcielenie Chrystusa, Twojego Syna, prosimy Cię, wlej w nasze serca swoją łaskę, abyśmy przez Jego mękę i krzyż zostali doprowadzeni do chwały zmartwychwstania. Przez Chrystusa, Pana naszego. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Królowo nieba (Regina caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Królowo nieba, wesel się, alleluja,\nbo Ten, któregoś nosiła, alleluja,\nzmartwychpowstał, jak powiedział, alleluja.\nMódl się za nami do Boga. Alleluja.\nP. Raduj się i wesel, Panno Maryjo, alleluja.\nW. Bo zmartwychwstał Pan prawdziwie, alleluja.\nMódlmy się. Boże, Ty przez zmartwychwstanie Twojego Syna, naszego Pana, Jezusa Chrystusa, przywróciłeś radość światu, spraw, abyśmy przez Jego Matkę, Dziewicę Maryję, osiągnęli szczęście życia wiecznego. Przez Chrystusa, Pana naszego. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Modlitwa wieczorna",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mój Boże, kończąc ten dzień, dziękuję Ci za wszystkie dobrodziejstwa, które otrzymałem z Twojej dobroci.\nProszę o przebaczenie za zło, które uczyniłem, i za dobro, którego zaniedbałem. Żałuję z całego serca i postanawiam, z Twoją łaską, być jutro lepszy.\nStrzeż mnie tej nocy, mnie i wszystkich, których kocham. Daj odpoczynek zmęczonym, ulgę chorym i wieczny odpoczynek tym, którzy odeszli.\nW Twoje ręce, Panie, powierzam ducha mojego. Matka Boża i mój Anioł Stróż niech nade mną czuwają. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Przybądź, Duchu Święty",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Przybądź, Duchu Święty, napełnij serca Twoich wiernych i zapal w nich ogień Twojej miłości.\nP. Ześlij Ducha Twego, a wszystko się stworzy.\nW. A odnowisz oblicze ziemi.\nMódlmy się. Boże, Ty światłem Ducha Świętego pouczyłeś serca wiernych, daj nam w tym samym Duchu poznawać, co jest słuszne, i zawsze cieszyć się Jego pociechą. Przez Chrystusa, Pana naszego. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Prośba o dary Ducha Świętego",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Duchu Święty, który pochodzisz od Ojca i Syna, przyjdź i zamieszkaj we mnie. Daj mi mądrość, abym wybierał dobro, rozum, abym pojmował Słowo Boże, radę w wątpliwościach, męstwo w próbach, umiejętność, abym widział rzeczy tak, jak widzi je Bóg, pobożność, abym modlił się z miłością, i bojaźń Bożą, abym nigdy się od Niego nie oddalił. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Duszo Chrystusowa",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Duszo Chrystusa, uświęć mnie.\nCiało Chrystusa, zbaw mnie.\nKrwi Chrystusa, napój mnie.\nWodo z boku Chrystusa, obmyj mnie.\nMęko Chrystusa, umocnij mnie.\nO dobry Jezu, wysłuchaj mnie.\nW ranach Twoich ukryj mnie.\nNie dozwól mi oddalić się od Ciebie.\nOd złego ducha obroń mnie.\nW godzinie śmierci wezwij mnie\ni każ mi przyjść do Siebie,\nabym z Twoimi świętymi chwalił Cię\nna wieki wieków. Amen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Komunia duchowa",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mój Jezu, wierzę, że jesteś obecny w Najświętszym Sakramencie ołtarza. Kocham Cię nade wszystko i pragnę przyjąć Cię do mojej duszy. Skoro teraz nie mogę przyjąć Cię sakramentalnie, przyjdź przynajmniej duchowo do mojego serca. Jakbym już Cię przyjął, ściskam Cię i cały jednoczę się z Tobą. Nie dozwól, abym kiedykolwiek się od Ciebie oddalił. Amen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Modlitwa Anioła (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "O Boże mój, wierzę w Ciebie, uwielbiam Ciebie, ufam Tobie i miłuję Ciebie. Proszę Cię o przebaczenie dla tych, którzy w Ciebie nie wierzą, Ciebie nie uwielbiają, Tobie nie ufają i Ciebie nie miłują."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Dzięki i uwielbienie",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Niech będą dzięki i uwielbienie w każdej chwili Najświętszemu i Boskiemu Sakramentowi."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Przed Mszą świętą",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Panie Jezu, idę uczestniczyć we Mszy świętej, pamiątce Twojej męki, śmierci i zmartwychwstania. Otwórz moje serce, abym słuchał Twojego Słowa, jednoczył się z Twoją ofiarą i przyjął Cię z wiarą i miłością. Oddal ode mnie rozproszenia i spraw, abym wyszedł z Twojego domu bardziej do Ciebie podobny. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Po Komunii świętej",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Panie Jezu, adoruję Cię obecnego we mnie i dziękuję, że przyszedłeś do mego serca. Zostań ze mną, umocnij moją wiarę i pomóż mi żyć dziś jako Twój uczeń. Powierzam Ci moje życie, moją rodzinę i wszystkie moje intencje. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Przed Najświętszym Sakramentem",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Panie Jezu, prawdziwie obecny w Eucharystii, adoruję Cię i kocham Cię. Oto jestem przed Tobą, z tym, kim jestem i co noszę w sercu. Spójrz na mnie, pociesz mnie i naucz mnie trwać przy Tobie. Bądź błogosławiony na wieki. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Aniele Boży",
+   "categoria": "santos_anjos",
+   "texto": "Aniele Boży, Stróżu mój, Ty zawsze przy mnie stój.\nRano, wieczór, we dnie, w nocy bądź mi zawsze ku pomocy.\nStrzeż duszy, ciała mego i zaprowadź mnie do żywota wiecznego. Amen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Do świętego Michała Archanioła",
+   "categoria": "santos_anjos",
+   "texto": "Święty Michale Archaniele, wspomagaj nas w walce, a przeciw niegodziwości i zasadzkom złego ducha bądź naszą ochroną. Oby go Bóg powstrzymał, pokornie o to prosimy, a Ty, wodzu niebieskich zastępów, szatana i inne duchy złe, które na zgubę dusz po tym świecie krążą, mocą Bożą strąć do piekła. Amen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Do świętego Józefa",
+   "categoria": "santos_anjos",
+   "texto": "Do Ciebie, święty Józefie, uciekamy się w naszym utrapieniu i po wezwaniu pomocy Twojej Najświętszej Oblubienicy ufnie prosimy także o Twoją opiekę. Przez ten święty węzeł miłości, który połączył Cię z Niepokalaną Dziewicą, Matką Bożą, i przez ojcowską miłość, jaką otaczałeś Dziecię Jezus, gorąco Cię błagamy, abyś łaskawie spojrzał na dziedzictwo, które Jezus Chrystus zdobył swoją krwią, i wspomagał nas w potrzebach swoją pomocą i mocą. Opiekuj się, o przezorny stróżu Boskiej Rodziny, wybranym rodem Jezusa Chrystusa. Oddal od nas, o najlepszy Ojcze, zarazę błędów i występku. Wspieraj nas z wysokości nieba, o nasza najmocniejsza podporo, w walce z mocą ciemności; i jak niegdyś ocaliłeś od śmierci zagrożone życie Dzieciątka Jezus, tak teraz broń świętego Kościoła Bożego przed zasadzkami jego wrogów i przed wszelkim przeciwieństwem. Osłaniaj każdego z nas swoją stałą opieką, abyśmy za Twoim przykładem i dzięki Twojej pomocy mogli żyć cnotliwie, pobożnie umierać i osiągnąć w niebie wieczne szczęście. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Do świętego Antoniego",
+   "categoria": "santos_anjos",
+   "texto": "Chwalebny święty Antoni, przyjacielu ubogich i strapionych, który tak umiłowałeś Słowo Boże, wstawiaj się za nami u Jezusa. Wyjednaj nam łaskę, której potrzebujemy, jeśli służy to dobru naszej duszy, i pomóż nam odnaleźć to, co utraciliśmy, zwłaszcza wiarę, pokój i miłość. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Do świętego Judy Tadeusza",
+   "categoria": "santos_anjos",
+   "texto": "Święty Judo Tadeuszu, apostole Jezusa, do Ciebie uciekają się ci, którzy są w wielkim utrapieniu. Wspomagaj mnie w tej trudnej chwili i przedstaw Bogu moją prośbę. Obym z ufnością przyjął wolę Ojca i nigdy nie utracił nadziei. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Do świętego Benedykta",
+   "categoria": "santos_anjos",
+   "texto": "Chwalebny święty Benedykcie, ojcze mnichów i mistrzu modlitwy, który nauczałeś, by niczego nie przedkładać nad miłość Chrystusa, strzeż nas przed zasadzkami nieprzyjaciela. Wybaw nasz dom od wszelkiego zła i naucz nas łączyć modlitwę z pracą, w pokoju i pokorze. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Do świętego dnia",
+   "categoria": "santos_anjos",
+   "texto": "Dobry Boże, który dajesz nam świętych jako przykłady życia i przyjaciół w niebie, dziękuję Ci za świętego, którego dziś wspominamy. Za jego wstawiennictwem spraw, abym naśladował jego cnoty i wiernie szedł za Jezusem, aż dojdę do Twojego domu, gdzie wszyscy święci wielbią Cię na wieki. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Litania loretańska",
+   "categoria": "ladainhas_louvores",
+   "texto": "Kyrie, eleison.\nChriste, eleison.\nKyrie, eleison.\nChryste, usłysz nas.\nChryste, wysłuchaj nas.\nOjcze z nieba, Boże, zmiłuj się nad nami.\nSynu, Odkupicielu świata, Boże, zmiłuj się nad nami.\nDuchu Święty, Boże, zmiłuj się nad nami.\nŚwięta Trójco, Jedyny Boże, zmiłuj się nad nami.\nŚwięta Maryjo, módl się za nami.\nŚwięta Boża Rodzicielko,\nŚwięta Panno nad pannami,\nMatko Chrystusowa,\nMatko Kościoła,\nMatko miłosierdzia,\nMatko łaski Bożej,\nMatko nadziei,\nMatko nieskalana,\nMatko najczystsza,\nMatko dziewicza,\nMatko nienaruszona,\nMatko najmilsza,\nMatko przedziwna,\nMatko dobrej rady,\nMatko Stworzyciela,\nMatko Zbawiciela,\nPanno roztropna,\nPanno czcigodna,\nPanno wsławiona,\nPanno można,\nPanno łaskawa,\nPanno wierna,\nZwierciadło sprawiedliwości,\nStolico mądrości,\nPrzyczyno naszej radości,\nPrzybytku Ducha Świętego,\nPrzybytku chwalebny,\nPrzybytku sławny pobożności,\nRóżo duchowna,\nWieżo Dawidowa,\nWieżo z kości słoniowej,\nDomie złoty,\nArko przymierza,\nBramo niebieska,\nGwiazdo zaranna,\nUzdrowienie chorych,\nUcieczko grzesznych,\nPociecho migrantów,\nPocieszycielko strapionych,\nWspomożenie wiernych,\nKrólowo Aniołów,\nKrólowo Patriarchów,\nKrólowo Proroków,\nKrólowo Apostołów,\nKrólowo Męczenników,\nKrólowo Wyznawców,\nKrólowo Dziewic,\nKrólowo wszystkich Świętych,\nKrólowo bez zmazy pierworodnej poczęta,\nKrólowo wniebowzięta,\nKrólowo różańca świętego,\nKrólowo rodzin,\nKrólowo pokoju,\nKrólowo Polski,\nBaranku Boży, który gładzisz grzechy świata, przepuść nam, Panie.\nBaranku Boży, który gładzisz grzechy świata, wysłuchaj nas, Panie.\nBaranku Boży, który gładzisz grzechy świata, zmiłuj się nad nami.\nP. Módl się za nami, Święta Boża Rodzicielko.\nW. Abyśmy się stali godnymi obietnic Chrystusowych.\nMódlmy się. Panie, nasz Boże, daj nam, sługom swoim, cieszyć się trwałym zdrowiem duszy i ciała, i za wstawiennictwem Najświętszej Maryi, zawsze Dziewicy, uwolnij nas od doczesnych utrapień i obdarz wieczną radością. Przez Chrystusa, Pana naszego. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (Ciebie, Boże, chwalimy)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Ciebie, Boże, chwalimy,\nCiebie, Panem wyznajemy.\nTobie, Ojcu Przedwieczny,\ncała ziemia cześć oddaje.\nTobie wszyscy Aniołowie,\nTobie niebiosa i wszystkie Moce,\nTobie Cherubini i Serafini\ngłosem nieustannym śpiewają:\nŚwięty, Święty, Święty\nPan Bóg Zastępów.\nPełne są niebiosa i ziemia\nmajestatu chwały Twojej.\nCiebie chór Apostołów,\nCiebie grono Proroków,\nCiebie Męczenników lśniące zastępy wysławiają.\nCiebie po wszystkich krańcach ziemi\nwyznaje Kościół święty:\nOjca niezmierzonego majestatu,\ngodnego uwielbienia, jedynego Syna Twojego\ni Świętego Ducha Pocieszyciela.\nTy, Chryste, Królem chwały,\nTy Ojca Syn Przedwieczny.\nTy, aby wybawić człowieka,\nnie wzgardziłeś łona Dziewicy.\nTy pokonałeś żądło śmierci\ni otworzyłeś wierzącym królestwo niebieskie.\nTy zasiadasz po prawicy Boga w chwale Ojca.\nSędzią będziesz, w to wierzymy.\nProsimy Cię więc, wspomóż sługi Twoje,\nktórych drogocenną krwią odkupiłeś.\nPoliczże ich między Świętych w wiecznej chwale."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Błogosławiony i uwielbiony niech będzie",
+   "categoria": "ladainhas_louvores",
+   "texto": "Błogosławiony i uwielbiony niech będzie Najświętszy Sakrament Eucharystii, owoc świętego łona czystej Dziewicy, Świętej Maryi. Amen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Uwielbienia Boga (Bóg niech będzie błogosławiony)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Bóg niech będzie błogosławiony.\nBłogosławione niech będzie Jego święte imię.\nBłogosławiony niech będzie Jezus Chrystus, prawdziwy Bóg i prawdziwy człowiek.\nBłogosławione niech będzie imię Jezus.\nBłogosławione niech będzie Jego Najświętsze Serce.\nBłogosławiona niech będzie Jego Najdroższa Krew.\nBłogosławiony niech będzie Jezus w Najświętszym Sakramencie ołtarza.\nBłogosławiony niech będzie Duch Święty, Pocieszyciel.\nBłogosławiona niech będzie wielka Matka Boża, Najświętsza Maryja.\nBłogosławione niech będzie Jej święte i niepokalane Poczęcie.\nBłogosławione niech będzie Jej chwalebne Wniebowzięcie.\nBłogosławione niech będzie imię Maryi, Dziewicy i Matki.\nBłogosławiony niech będzie święty Józef, Jej najczystszy Oblubieniec.\nBłogosławiony niech będzie Bóg w swoich Aniołach i w swoich Świętych."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Akt żalu",
+   "categoria": "arrependimento_confianca",
+   "texto": "Panie mój Jezu Chryste, prawdziwy Boże i człowieku, Stwórco i Odkupicielu mój, ponieważ jesteś tym, kim jesteś, najwyższym Dobrem i godnym miłości nade wszystko, i ponieważ Cię kocham i cenię, żałuję z całego serca, że Cię obraziłem; żałuję także, że straciłem niebo i zasłużyłem na piekło. Postanawiam mocno, z pomocą Twojej Boskiej łaski, poprawić się i nigdy więcej Cię nie obrażać, i mam nadzieję otrzymać przebaczenie moich win dzięki Twemu nieskończonemu miłosierdziu. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Modlitwa świętego Franciszka",
+   "categoria": "arrependimento_confianca",
+   "texto": "Panie, uczyń mnie narzędziem Twego pokoju:\nabym siał miłość, gdzie panuje nienawiść;\nwprowadzał przebaczenie, gdzie jest uraza;\njednał, tam gdzie jest zwada;\nprawdę głosił, tam gdzie jest błąd;\ndawał wiarę, tam gdzie panuje zwątpienie;\nukazywał nadzieję, tam gdzie panuje rozpacz;\nwnosił radość, tam gdzie jest smutek;\nświatło zapalał, tam gdzie panuje mrok.\nSpraw, abym mógł więcej pocieszać, niż szukać pociechy;\nrozumieć, niż szukać zrozumienia;\nkochać, niż szukać miłości.\nAlbowiem dając, otrzymujemy;\nwybaczając, zyskujemy przebaczenie;\na umierając, rodzimy się do wiecznego życia."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Jezu cichy i pokornego serca",
+   "categoria": "arrependimento_confianca",
+   "texto": "Jezu cichy i pokornego serca, uczyń serce nasze według Serca Twego."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Przed spowiedzią",
+   "categoria": "arrependimento_confianca",
+   "texto": "Panie, Ty nie pragniesz śmierci grzesznika, ale aby się nawrócił i żył, oświeć moje sumienie, abym rozpoznał swoje grzechy. Daj mi prawdziwy żal, odwagę, by wyznać je szczerze, i mocne postanowienie poprawy. Ufam Twojemu miłosierdziu, które jest większe niż wszystkie moje winy. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Modlitwa ufności",
+   "categoria": "arrependimento_confianca",
+   "texto": "Panie, oddaję się w Twoje ręce. Ty znasz moje troski lepiej niż ja. Gdy nie zrozumiem Twoich dróg, daj mi łaskę zaufania; gdy lęk mnie ściśnie, przypomnij mi, że jesteś Ojcem i nigdy mnie nie opuszczasz. Bądź wola Twoja, dziś i zawsze. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "W godzinie utrapienia",
+   "categoria": "arrependimento_confianca",
+   "texto": "Panie, jestem w utrapieniu, a serce moje jest ciężkie. Przyjdź mi z pomocą, pośpiesz ku ratunkowi memu. Uspokój moją duszę, daj mi siły przejść przez tę godzinę i nie pozwól, abym utracił wiarę. Matko Boża, Matko Bolesna, bądź przy mnie. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Wieczny odpoczynek",
+   "categoria": "pelos_outros",
+   "texto": "Wieczny odpoczynek racz im dać, Panie, a światłość wiekuista niechaj im świeci. Niech odpoczywają w pokoju wiecznym. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Za zmarłych",
+   "categoria": "pelos_outros",
+   "texto": "Panie, Boże żywych, polecamy Ci naszych zmarłych, zwłaszcza tych, którzy byli nam najdrożsi. Przebacz im winy, które popełnili ze słabości, i przyjmij ich do swojej światłości. Pociesz tych, którzy opłakują ich odejście, i zachowaj w nas nadzieję zmartwychwstania, gdy wszyscy będziemy zgromadzeni przy Tobie. Przez Chrystusa, Pana naszego. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Za rodzinę",
+   "categoria": "pelos_outros",
+   "texto": "Panie, błogosław naszej rodzinie. Spraw, aby nasz dom był miejscem pokoju, przebaczenia i modlitwy. Strzeż tych, którzy są blisko, i tych, którzy są daleko, lecz rany między nami i daj nam cierpliwość wobec siebie nawzajem. Święta Rodzino z Nazaretu, Jezu, Maryjo i Józefie, bądźcie naszym wzorem i oparciem. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Za dzieci i wnuki",
+   "categoria": "pelos_outros",
+   "texto": "Ojcze niebieski, powierzam Ci moje dzieci i wnuki. Strzeż ich od wszelkiego zła, prowadź ich drogą dobra i zachowaj w nich wiarę. Gdzie ja nie mogę być, bądź Ty. Matko Boża, okryj ich swoim płaszczem. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Za chorych",
+   "categoria": "pelos_outros",
+   "texto": "Panie Jezu, który chodziłeś po świecie, dobrze czyniąc i uzdrawiając chorych, spójrz łaskawie na chorych, zwłaszcza na tych, których Ci teraz polecam. Daj im ulgę w bólu, cierpliwość w cierpieniu i, jeśli taka jest Twoja wola, zdrowie ciała. Umocnij tych, którzy się nimi opiekują. Matko Boża, Uzdrowienie chorych, módl się za nimi. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Za osoby starsze i samotne",
+   "categoria": "pelos_outros",
+   "texto": "Panie, który nigdy nie opuszczasz swoich dzieci, pamiętaj o osobach starszych, o samotnych i o tych, którzy czują się zapomniani. Bądź ich towarzyszem, daj im otuchę i pokój, a w nas obudź troskę i wdzięczność wobec tych, którzy tak wiele nam dali. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Za Papieża i za Kościół",
+   "categoria": "pelos_outros",
+   "texto": "Panie, strzeż swojego Kościoła. Oświeć i umocnij Papieża, biskupów, kapłanów i diakonów, aby byli pasterzami według Twego Serca. Powołaj wielu młodych do kapłaństwa i życia konsekrowanego, a nas wszystkich uczyń wiernymi uczniami i misjonarzami Twojej miłości. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "O pokój",
+   "categoria": "pelos_outros",
+   "texto": "Panie, Boże pokoju, spójrz na świat zraniony przemocą i podziałami. Nawróć serca, natchnij rządzących, by szukali sprawiedliwości, i pociesz ofiary wojen i konfliktów. Spraw, abym w moim domu i na mojej ulicy był kimś, kto buduje pokój. Amen."
+  }
+ ]
+}
