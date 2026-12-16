@@ -636,12 +636,12 @@
   "texto": "Anna Garcia nacque in una famiglia di contadini vicino ad Ávila, in Spagna, nel 1549, e da giovane fu pastora. Nel 1572 entrò come suora conversa nel Carmelo di San Giuseppe, il primo monastero fondato da santa Teresa d'Avila. Divenne infermiera, segretaria e compagna inseparabile di Teresa nei suoi viaggi, e la santa morì tra le sue braccia nel 1582. In seguito Anna portò il Carmelo riformato in Francia e nelle Fiandre, dove fondò il monastero di Anversa. Morì lì nel 1626 e fu beatificata nel 1917. Serviamo oggi gli altri con semplicità."
  },
  "0608": {
-  "nome": "Sant'Efrem, diacono e dottore della Chiesa",
-  "texto": "Efrem nacque verso il 306 a Nisibi, nell'antica Mesopotamia, nell'attuale sud-est della Turchia. Fu diacono e maestro nella scuola della sua città. Quando Nisibi passò sotto il dominio persiano, si trasferì a Edessa. Scrisse in lingua siriaca molti inni e poemi per insegnare la fede al popolo, tanto da essere chiamato cetra dello Spirito Santo. Cantò in particolare la Vergine Maria e i misteri di Cristo. Poco prima di morire organizzò aiuti per gli affamati durante una grave carestia. Morì nel 373. Nel 1920 fu dichiarato dottore della Chiesa. Lodiamo oggi Dio con un canto."
+  "nome": "San Medardo, vescovo",
+  "texto": "Medardo visse nel VI secolo, nel nord della Francia. Fu vescovo di Noyon e, in seguito, anche della vicina città di Tournai, e si distinse per la bontà verso i poveri e per l'impegno nel guidare il suo popolo in tempi difficili. Morì verso il 560 e fu sepolto a Soissons, dove sorse un'importante abbazia in suo onore. La devozione popolare lo invoca come protettore dei campi e del tempo atmosferico. Oggi affidiamo a Dio il nostro lavoro e le stagioni della nostra vita."
  },
  "0609": {
-  "nome": "San Giuseppe de Anchieta, presbitero",
-  "texto": "Giuseppe de Anchieta nacque nel 1534 alle Isole Canarie, in Spagna, ed entrò nella Compagnia di Gesù in Portogallo. Giunse in Brasile nel 1553 e l'anno seguente partecipò alla fondazione del collegio da cui nacque la città di San Paolo. Imparò la lingua tupi e ne scrisse una grammatica, oltre a poemi, opere teatrali e catechismi per gli indigeni. Contribuì alle trattative di pace con i tamoios. La tradizione racconta che scrisse sulla sabbia della spiaggia un poema alla Vergine. Morì a Reritiba, nello stato di Espírito Santo, nel 1597. Fu canonizzato nel 2014. Ringraziamo oggi per la fede giunta fin nelle terre lontane."
+  "nome": "Sant'Efrem, diacono e dottore della Chiesa",
+  "texto": "Efrem nacque verso il 306 a Nisibi, nell'antica Mesopotamia, nell'attuale sud-est della Turchia. Fu diacono e maestro nella scuola della sua città. Quando Nisibi passò sotto il dominio persiano, si trasferì a Edessa. Scrisse in lingua siriaca molti inni e poemi per insegnare la fede al popolo, tanto da essere chiamato cetra dello Spirito Santo. Cantò in particolare la Vergine Maria e i misteri di Cristo. Poco prima di morire organizzò aiuti per gli affamati durante una grave carestia. Morì nel 373. Nel 1920 fu dichiarato dottore della Chiesa. Lodiamo oggi Dio con un canto."
  },
  "0610": {
   "nome": "Beata Diana degli Andalò, vergine",
@@ -1218,5 +1218,249 @@
  "1031": {
   "nome": "San Wolfgang, vescovo",
   "texto": "Wolfgang nacque in Svevia, nel sud dell'attuale Germania, verso l'anno 924. Studiò nell'abbazia di Reichenau e fu insegnante prima di diventare monaco benedettino a Einsiedeln, in Svizzera. Poi partì come missionario per l'Ungheria. Nel 972 fu nominato vescovo di Ratisbona, in Baviera, e anche da vescovo continuò a vivere con la semplicità di un monaco. Riformò i monasteri, si occupò della formazione del clero, predicava spesso e aiutava generosamente i poveri. Morì nel 994, durante un viaggio sul Danubio. Viviamo oggi con semplicità, qualunque sia la nostra posizione."
+ },
+ "1101": {
+  "nome": "Tutti i Santi",
+  "texto": "In questa solennità la Chiesa celebra tutti coloro che già vivono nella gloria di Dio: non solo i santi canonizzati, ma la moltitudine immensa di uomini e donne di tutti i popoli che l'Apocalisse descrive davanti al trono dell'Agnello (Ap 7,9). Tra loro ci sono certamente genitori, nonni, vicini e amici che hanno vissuto il Vangelo nel silenzio di ogni giorno. Il Vangelo di questa festa è quello delle beatitudini (Mt 5,1-12), ritratto di chi è santo. La festa ricorda che la santità è la chiamata di tutti, non di pochi. Ringraziamo oggi Dio per le persone sante che hanno attraversato la nostra vita."
+ },
+ "1102": {
+  "nome": "Commemorazione di tutti i fedeli defunti",
+  "texto": "Nella commemorazione dei defunti la Chiesa prega per tutti coloro che sono morti, specialmente per quelli che hanno ancora bisogno di essere purificati per entrare pienamente nella presenza di Dio. È un'usanza antica, che si diffuse a partire dai monasteri di Cluny, nell'XI secolo. Molte famiglie visitano i cimiteri, portano fiori e accendono lumini. Più che tristezza, questo è un giorno di speranza: Gesù ha detto «Io sono la risurrezione e la vita» (Gv 11,25). La preghiera unisce i vivi e i morti nella comunione dei santi. Preghiamo oggi per i nostri defunti, ciascuno per nome, e affidiamoli alla misericordia di Dio."
+ },
+ "1103": {
+  "nome": "San Martino de Porres, religioso",
+  "texto": "Martino nacque a Lima, in Perù, nel 1579, figlio di un nobile spagnolo e di una donna nera liberata. Soffrì il disprezzo perché meticcio e povero. Imparò il mestiere di barbiere e di infermiere ed entrò nel convento dei domenicani, prima come aiutante, poi come fratello religioso. Curava i malati del convento e della città, sfamava i poveri e aveva tenerezza anche per gli animali. Era molto umile e passava lunghe ore in preghiera. Morì nel 1639 e fu canonizzato nel 1962. È patrono della giustizia sociale. Oggi serviamo qualcuno senza aspettarci riconoscimento."
+ },
+ "1104": {
+  "nome": "San Carlo Borromeo, vescovo",
+  "texto": "Carlo Borromeo nacque nel 1538 da una famiglia nobile del nord dell'Italia. Era nipote di Papa Pio IV, che lo fece cardinale giovanissimo. Invece di approfittare dei privilegi, si dedicò a servire la Chiesa: contribuì a concludere il Concilio di Trento e fu arcivescovo di Milano. Lì riformò il clero, fondò seminari, insegnò il catechismo e visitò tutte le parrocchie della diocesi. Durante la peste del 1576 rimase in città a curare i malati e spese i suoi beni per i poveri. Morì nel 1584, a soli 46 anni. Mettiamo oggi i nostri doni al servizio degli altri."
+ },
+ "1105": {
+  "nome": "Santi Zaccaria ed Elisabetta, genitori di San Giovanni Battista",
+  "texto": "Il Martirologio Romano ricorda oggi Zaccaria ed Elisabetta, i genitori di Giovanni Battista. Il Vangelo di Luca racconta che erano giusti davanti a Dio, ma non avevano figli ed erano ormai anziani. Zaccaria era sacerdote e, mentre prestava servizio nel Tempio, ricevette dall'angelo l'annuncio della nascita del figlio. Elisabetta, in attesa, ricevette la visita di Maria e la salutò: «Benedetta tu fra le donne» (Lc 1,42). Quando nacque Giovanni, Zaccaria lodò Dio con il cantico «Benedetto il Signore», pregato ogni mattina dalla Chiesa. Per Dio non è mai troppo tardi."
+ },
+ "1106": {
+  "nome": "San Leonardo di Noblac, eremita",
+  "texto": "Leonardo visse in Gallia, l'attuale Francia, nel VI secolo. La tradizione racconta che era di famiglia nobile e legato alla corte del re dei franchi, ma preferì lasciare tutto per vivere da eremita nella foresta vicino a Limoges, dove in seguito sorse un monastero. Divenne noto per la sua carità verso i prigionieri, e molti accorrevano a lui chiedendo aiuto. Nel Medioevo la sua devozione si diffuse in tutta Europa ed egli fu invocato come protettore dei prigionieri e delle donne in travaglio. Preghiamo oggi per i carcerati e per le loro famiglie."
+ },
+ "1107": {
+  "nome": "San Villibrordo, vescovo",
+  "texto": "Villibrordo nacque in Northumbria, in Inghilterra, verso il 658. Educato nei monasteri, fu monaco in Irlanda e, nel 690, partì con alcuni compagni per evangelizzare i frisoni, popolo della regione dell'attuale Olanda. Il papa lo ordinò vescovo di Utrecht. Fondò chiese e il monastero di Echternach, nell'attuale Lussemburgo, dove è sepolto. Lavorò per circa cinquant'anni come missionario, affrontando guerre e resistenze, ed è chiamato apostolo dei Paesi Bassi. Morì nel 739. Perseveriamo oggi in ciò che Dio ci ha affidato, anche quando il risultato tarda."
+ },
+ "1108": {
+  "nome": "Beato Giovanni Duns Scoto, presbitero",
+  "texto": "Giovanni Duns Scoto nacque in Scozia verso il 1266 ed entrò tra i francescani. Studiò e insegnò nelle università di Oxford, Parigi e Colonia, diventando uno dei più grandi pensatori del Medioevo. Fu conosciuto come il «Dottor Sottile». Sostenne con argomenti che Maria era stata preservata dal peccato originale fin dal suo concepimento, verità che secoli dopo sarebbe stata proclamata dogma dell'Immacolata Concezione. Insegnò anche che Cristo è il centro di tutta la creazione. Morì a Colonia nel 1308 e fu beatificato nel 1993. Usiamo oggi l'intelligenza per amare di più Dio."
+ },
+ "1109": {
+  "nome": "Dedicazione della Basilica Lateranense",
+  "texto": "La Basilica di San Giovanni in Laterano è la cattedrale del Papa come vescovo di Roma. Fu costruita nel IV secolo, dopo che l'imperatore Costantino diede libertà ai cristiani, e per questo è chiamata «madre e capo di tutte le chiese della città e del mondo». Celebrare la sua dedicazione significa celebrare l'unità di tutti i cattolici con il successore di Pietro. La festa ricorda anche che il tempio di pietra rimanda a un altro tempio: «Voi siete tempio di Dio» (1Cor 3,16). Oggi abbiamo cura della nostra chiesa parrocchiale e, soprattutto, del tempio vivo che è la nostra vita."
+ },
+ "1110": {
+  "nome": "San Leone Magno, papa e dottore della Chiesa",
+  "texto": "Leone nacque probabilmente in Toscana e fu papa dal 440 al 461, in un tempo di crisi dell'Impero Romano. Inviò al Concilio di Calcedonia, nel 451, una lettera che spiegava con chiarezza che Gesù è vero Dio e vero uomo, e i vescovi l'accolsero dicendo: «Pietro ha parlato per bocca di Leone». Nel 452 andò incontro ad Attila, re degli unni, che rinunciò ad attaccare Roma. Più tardi trattò con i vandali per risparmiare la popolazione. Ci ha lasciato molti sermoni. Ricordiamo oggi le sue parole: «Riconosci, o cristiano, la tua dignità»."
+ },
+ "1111": {
+  "nome": "San Martino di Tours, vescovo",
+  "texto": "Martino nacque verso il 316 in Pannonia, l'attuale Ungheria, figlio di un ufficiale romano, e fu soldato ancora giovane. La tradizione racconta che, ad Amiens, in una giornata di freddo, tagliò a metà il suo mantello per coprire un mendicante, e la notte seguente vide Cristo vestito con quel mantello. Battezzato, lasciò l'esercito, visse da monaco e fondò monasteri in Gallia. Nel 371 fu scelto dal popolo come vescovo di Tours ed evangelizzò le campagne della regione. Morì nel 397 ed è stato uno dei primi santi venerati senza essere martire. Oggi condividiamo qualcosa di nostro con chi ne ha bisogno."
+ },
+ "1112": {
+  "nome": "San Giosafat, vescovo e martire",
+  "texto": "Giosafat nacque verso il 1580 in Volinia, regione dell'attuale Ucraina, da una famiglia ortodossa. Divenne monaco della Chiesa orientale unita a Roma, che conservava i riti bizantini in comunione con il Papa. Fu arcivescovo di Polock e lavorò con dedizione per l'unità dei cristiani, visitando le parrocchie, predicando e riformando il clero. Incontrò forte opposizione da parte di chi rifiutava questa unione. Nel 1623, a Vitebsk, fu assalito e ucciso da una folla. È patrono dell'unità tra le Chiese d'Oriente e d'Occidente. Preghiamo oggi per l'unità di tutti i cristiani."
+ },
+ "1113": {
+  "nome": "Sant'Omobono, laico",
+  "texto": "Omobono fu un commerciante di stoffe a Cremona, nel nord dell'Italia, nel XII secolo. Sposato e padre di famiglia, divenne noto per l'onestà negli affari, in un'epoca in cui molti si arricchivano con le frodi. Distribuiva ai poveri buona parte di ciò che guadagnava, partecipava ogni giorno alla messa e lavorava per la pace in città, allora divisa da conflitti. Morì nel 1197, durante la messa, e poco dopo, nel 1199, fu canonizzato da Papa Innocenzo III, uno dei primi laici sposati a ricevere questo onore. È patrono dei commercianti. Siamo oggi onesti in ogni affare."
+ },
+ "1114": {
+  "nome": "San Lorenzo O'Toole, vescovo",
+  "texto": "Lorenzo O'Toole nacque in Irlanda nel 1128, figlio di un capo locale. Ancora bambino fu consegnato come ostaggio a un re rivale e subì maltrattamenti. Liberato, entrò nel monastero di Glendalough, dove divenne abate. Nel 1162 fu arcivescovo di Dublino. Viveva con austerità, si prendeva cura dei poveri e dei bambini abbandonati e si adoperò molto per ottenere la pace durante l'invasione anglo-normanna dell'Irlanda. Morì nel 1180, in Normandia, durante un viaggio per negoziare la pace, e fu canonizzato nel 1225. Siamo oggi strumenti di pace in una situazione di conflitto."
+ },
+ "1115": {
+  "nome": "Sant'Alberto Magno, vescovo e dottore della Chiesa",
+  "texto": "Alberto nacque verso il 1200 in Svevia, nell'attuale Germania, ed entrò tra i domenicani. Fu professore a Parigi e a Colonia, dove ebbe come allievo San Tommaso d'Aquino, di cui capì subito il talento. Studiò di tutto: filosofia, teologia, astronomia, botanica, minerali e animali, mostrando che fede e scienza non si oppongono. Per questo ricevette il titolo di «Magno», il Grande. Fu anche, per breve tempo, vescovo di Ratisbona e poi tornò a insegnare. Morì a Colonia nel 1280. È patrono degli scienziati. Ammiriamo oggi il creato e lodiamo il Creatore."
+ },
+ "1116": {
+  "nome": "Santa Geltrude, vergine",
+  "texto": "Geltrude nacque nel 1256 e, a soli cinque anni, fu affidata alle cure del monastero di Helfta, nell'attuale Germania. Studiò il latino, le Scritture e i Padri della Chiesa. A venticinque anni visse una profonda conversione e iniziò a dedicarsi alla preghiera e alla contemplazione. I suoi scritti parlano con tenerezza dell'amore di Cristo e contribuirono a preparare la devozione al Sacro Cuore di Gesù. È chiamata «la Grande». Morì verso il 1302. Oggi si ricorda anche Santa Margherita di Scozia, regina e madre di famiglia. Parliamo oggi con Gesù con la fiducia di chi parla a un amico."
+ },
+ "1117": {
+  "nome": "Santa Elisabetta d'Ungheria, religiosa",
+  "texto": "Elisabetta nacque nel 1207, figlia del re d'Ungheria. Ancora bambina fu portata in Turingia, in Germania, e sposò il langravio Ludovico, con il quale ebbe tre figli e visse un matrimonio felice. Pur essendo principessa, si prendeva cura personalmente dei poveri e fece costruire un ospedale. Il marito morì nel 1227, in viaggio verso una crociata, e lei, vedova, lasciò la corte, entrò nel Terz'Ordine di San Francesco e fondò un ospedale a Marburgo, dove servì i malati. Morì nel 1231, a soli 24 anni, e fu canonizzata quattro anni dopo. Visitiamo o aiutiamo oggi qualcuno che è malato."
+ },
+ "1118": {
+  "nome": "Dedicazione delle Basiliche dei Santi Pietro e Paolo, apostoli",
+  "texto": "Oggi la Chiesa ricorda la dedicazione di due grandi basiliche di Roma: quella di San Pietro, in Vaticano, e quella di San Paolo fuori le Mura. Entrambe furono costruite sulle tombe degli apostoli, morti a Roma a causa della fede al tempo di Nerone. L'attuale basilica di San Pietro fu consacrata nel 1626, e quella di San Paolo, ricostruita dopo un incendio, nel 1854. Queste chiese ricordano che la nostra fede poggia sulla testimonianza degli apostoli, che hanno dato la vita per Cristo. Recitiamo oggi il Credo con attenzione, ringraziando per la fede che è arrivata fino a noi."
+ },
+ "1119": {
+  "nome": "Santa Matilde di Hackeborn, vergine",
+  "texto": "Matilde nacque verso il 1241 da una famiglia nobile della Turingia. Ancora bambina entrò nel monastero cistercense di Helfta, dove la sorella Geltrude di Hackeborn era badessa. Visse nella preghiera e nel canto liturgico, e fu maestra del coro e delle giovani monache; tra queste ci fu anche Santa Geltrude la Grande. Le sue esperienze spirituali, raccolte nel «Libro della grazia speciale», parlano con grande affetto dell'amore di Cristo. Morì nel 1298. Chiediamo oggi a Dio un cuore riconoscente per l'amore che riceviamo."
+ },
+ "1120": {
+  "nome": "Sant'Edmondo, re e martire",
+  "texto": "Edmondo fu re dell'Anglia orientale, in Inghilterra, nel IX secolo. Gli antichi racconti lo descrivono come un re giusto, un cristiano sincero e generoso con i poveri. Nell'869 l'esercito dei vichinghi invase il suo regno. Sconfitto, Edmondo fu catturato e, secondo la tradizione, rifiutò di rinnegare la fede e di governare come vassallo di capi pagani. Fu legato a un albero, trafitto dalle frecce e decapitato. La sua tomba diede origine alla città di Bury St Edmunds, che fu uno dei più grandi centri di pellegrinaggio dell'Inghilterra. Restiamo oggi fedeli ai nostri principi."
+ },
+ "1121": {
+  "nome": "Presentazione della Beata Vergine Maria",
+  "texto": "Questa memoria nasce da un'antica tradizione cristiana, riportata in uno scritto dei primi secoli, secondo la quale Maria, ancora bambina, fu condotta dai genitori, Gioacchino e Anna, al Tempio di Gerusalemme e consacrata a Dio. La festa è legata anche alla dedicazione di una chiesa in onore di Maria a Gerusalemme, nel VI secolo. Più che i dettagli, la Chiesa contempla qui la totale offerta di Maria a Dio fin dall'infanzia, che la preparò a dire il suo «sì» all'angelo. È anche il giorno della preghiera per le religiose di clausura. Rinnoviamo oggi l'offerta della nostra vita a Dio."
+ },
+ "1122": {
+  "nome": "Santa Cecilia, vergine e martire",
+  "texto": "Cecilia è una delle martiri più venerate di Roma, e il suo nome è nella Preghiera Eucaristica I, recitata nella messa. Visse probabilmente nel III secolo. La tradizione racconta che era di famiglia nobile, aveva consacrato a Dio la sua verginità e, costretta a sposarsi, portò alla fede il marito, Valeriano, e il cognato, che morirono anch'essi martiri. Durante la festa di nozze avrebbe cantato a Dio nel suo cuore, e per questo è diventata patrona dei musicisti. Una basilica di Roma ne custodisce la memoria. Oggi cantiamo o ascoltiamo una musica che elevi il nostro cuore a Dio."
+ },
+ "1123": {
+  "nome": "San Clemente I, papa e martire",
+  "texto": "Clemente fu vescovo di Roma alla fine del I secolo e, secondo le antiche liste, il terzo successore di San Pietro. Sant'Ireneo dice che conobbe gli apostoli. Verso l'anno 96 scrisse una lettera alla Chiesa di Corinto, divisa da contese, chiedendo umiltà, pace e rispetto per i pastori. È uno dei più antichi testi cristiani al di fuori della Bibbia e mostra la premura della Chiesa di Roma verso le altre. La tradizione racconta che morì martire. Oggi si ricorda anche San Colombano, abate e missionario irlandese. Cerchiamo oggi di fare pace con qualcuno."
+ },
+ "1124": {
+  "nome": "Santi Andrea Dũng-Lạc e compagni, martiri",
+  "texto": "Tra il XVII e il XIX secolo migliaia di cristiani furono uccisi in Vietnam a causa della fede. Oggi la Chiesa ne onora 117, canonizzati da San Giovanni Paolo II nel 1988: vescovi, sacerdoti, catechisti e laici, vietnamiti, spagnoli e francesi. Andrea Dũng-Lạc era un sacerdote vietnamita che lavorò instancabilmente per l'evangelizzazione, fu arrestato più volte e decapitato nel 1839. Molti di questi martiri furono torturati per costringerli a calpestare la croce e a rinnegare la fede, ma restarono fermi. Preghiamo oggi per i cristiani che ancora sono perseguitati in vari paesi."
+ },
+ "1125": {
+  "nome": "Santa Caterina d'Alessandria, vergine e martire",
+  "texto": "Caterina è ricordata come una giovane di Alessandria d'Egitto che sarebbe vissuta all'inizio del IV secolo. La tradizione racconta che era molto colta e che, davanti all'imperatore, discusse con filosofi pagani e ne condusse molti alla fede in Cristo. Condannata a morire su una ruota dentata, la ruota si sarebbe spezzata, e allora fu decapitata. Si sa con certezza poco della sua vita, ma la devozione verso di lei è molto antica, soprattutto nel monastero del Sinai che porta il suo nome. È patrona degli studenti e dei filosofi. Chiediamo oggi a Dio la sapienza per difendere la fede con mitezza."
+ },
+ "1126": {
+  "nome": "San Leonardo da Porto Maurizio, presbitero",
+  "texto": "Leonardo nacque nel 1676 a Porto Maurizio, in Liguria. Studiò a Roma ed entrò tra i francescani. Per più di quarant'anni fu predicatore di missioni popolari, percorrendo città e villaggi d'Italia e conducendo moltitudini alla conversione e alla confessione. Fu un grande diffusore della Via Crucis e fece erigere centinaia di stazioni in chiese e luoghi pubblici, anche nel Colosseo a Roma. Promosse inoltre la devozione all'Immacolata Concezione. Morì nel 1751 e fu canonizzato nel 1867. Oggi preghiamo la Via Crucis o meditiamo un passo della Passione."
+ },
+ "1127": {
+  "nome": "San Virgilio di Salisburgo, vescovo",
+  "texto": "Virgilio nacque in Irlanda all'inizio dell'VIII secolo e fu monaco e abate. Verso il 745 partì come pellegrino per il continente e giunse in Baviera, dove divenne abate del monastero di San Pietro a Salisburgo e poi vescovo della città. Era molto colto, interessato anche alla geografia e agli astri. Ricostruì la cattedrale, inviò missionari in Carinzia, nell'attuale Austria, e contribuì a evangelizzare i popoli slavi della regione. Morì nel 784 e fu canonizzato nel 1233. Chiediamo oggi a Dio che le nostre conoscenze servano al bene di tutti."
+ },
+ "1128": {
+  "nome": "San Giacomo della Marca, presbitero",
+  "texto": "Giacomo nacque verso il 1393 nelle Marche, da una famiglia povera. Studiò diritto ed entrò tra i francescani, discepolo di San Bernardino da Siena. Divenne un predicatore instancabile, percorrendo per decenni l'Italia e diversi paesi dell'Europa centrale. Combatté l'usura che rovinava i poveri e sostenne i «monti di pietà», istituzioni di prestito senza interessi abusivi. Lavorò anche per la pace tra città in guerra. Morì a Napoli nel 1476 e fu canonizzato nel 1726. Aiutiamo oggi qualcuno che si trova in difficoltà economica."
+ },
+ "1129": {
+  "nome": "San Saturnino di Tolosa, vescovo e martire",
+  "texto": "Saturnino fu il primo vescovo di Tolosa, nel sud della Francia, nel III secolo. Fu mandato da Roma ad annunciare il Vangelo in Gallia e vi raccolse una piccola comunità cristiana. Secondo un antico racconto del suo martirio, i sacerdoti pagani della città attribuirono la sua presenza al silenzio degli oracoli. Poiché si rifiutò di offrire sacrifici agli idoli, fu legato a un toro, che lo trascinò per le strade fino alla morte, verso l'anno 250. Sulla sua tomba fu costruita in seguito la grande basilica di Saint-Sernin. Chiediamo oggi il coraggio di dare testimonianza della nostra fede."
+ },
+ "1130": {
+  "nome": "Sant'Andrea, apostolo",
+  "texto": "Andrea era un pescatore di Betsaida, in Galilea, fratello di Simon Pietro. Fu prima discepolo di Giovanni Battista e, sentendolo indicare Gesù come l'Agnello di Dio, seguì il Signore e rimase con lui quel giorno. Subito andò a cercare il fratello, dicendogli: «Abbiamo trovato il Messia» (Gv 1,41). Per questo è chiamato «il primo chiamato». Fu lui a presentare a Gesù il ragazzo con i cinque pani e i due pesci. La tradizione racconta che annunciò il Vangelo in Grecia e morì crocifisso a Patrasso, su una croce a forma di X. Portiamo oggi qualcuno più vicino a Gesù, come Andrea portò Pietro."
+ },
+ "1201": {
+  "nome": "San Carlo de Foucauld, presbitero",
+  "texto": "Charles de Foucauld nacque a Strasburgo, in Francia, nel 1858. Rimasto orfano presto, fu ufficiale dell'esercito e visse anni lontano dalla fede. Un viaggio di esplorazione in Marocco e la testimonianza di preghiera dei musulmani lo spinsero a cercare Dio, e si convertì nel 1886. Fu trappista, visse come domestico delle clarisse a Nazaret e, ordinato sacerdote, andò a vivere nel deserto del Sahara, in Algeria, tra i tuareg, come «fratello universale», pregando e servendo senza fare propaganda. Fu assassinato a Tamanrasset nel 1916. Canonizzato nel 2022. Preghiamo oggi la sua preghiera: «Padre mio, mi abbandono a te»."
+ },
+ "1202": {
+  "nome": "Santa Bibiana, vergine e martire",
+  "texto": "Bibiana è una martire venerata a Roma fin dai primi secoli. La tradizione racconta che visse nel IV secolo, al tempo dell'imperatore Giuliano, che tentò di restaurare il culto pagano. I suoi genitori sarebbero stati uccisi a causa della fede, ed ella e la sorella spogliate dei loro beni. Bibiana, rifiutandosi di rinnegare Cristo, sarebbe stata flagellata fino alla morte. Sul luogo in cui fu sepolta sorse una chiesa in suo onore, ancora oggi esistente a Roma, ricostruita nel XVII secolo. Anche se pochi dettagli sono sicuri, la sua memoria attraversa i secoli. Restiamo saldi nella fede, anche quando costa."
+ },
+ "1203": {
+  "nome": "San Francesco Saverio, presbitero",
+  "texto": "Francesco Saverio nacque in Navarra, in Spagna, nel 1506. Studiando a Parigi conobbe Sant'Ignazio di Loyola e fu uno dei primi membri della Compagnia di Gesù. Su richiesta del re del Portogallo partì da Lisbona nel 1541 per le Indie. Evangelizzò Goa, il sud dell'India, le isole Molucche e il Giappone, battezzando migliaia di persone e prendendosi cura dei malati e dei poveri. Morì nel 1552, nell'isola di Sancian, alle porte della Cina, dove desiderava entrare. È patrono delle missioni, insieme a Santa Teresa di Gesù Bambino. Offriamo oggi una preghiera o un aiuto per le missioni."
+ },
+ "1204": {
+  "nome": "San Giovanni Damasceno, presbitero e dottore della Chiesa",
+  "texto": "Giovanni nacque a Damasco, in Siria, verso il 675, da una famiglia cristiana che serviva nell'amministrazione del califfo musulmano. Egli stesso lavorò in quel ruolo, ma poi lasciò tutto e divenne monaco nel monastero di San Saba, vicino a Gerusalemme, dove fu ordinato sacerdote. Quando un imperatore di Costantinopoli ordinò di distruggere le immagini sacre, Giovanni le difese con scritti chiari: onoriamo le immagini perché il Figlio di Dio si è fatto uomo e visibile. Scrisse anche inni e un'esposizione della fede. Morì verso il 749. Preghiamo oggi davanti a un'immagine di Cristo o di Maria."
+ },
+ "1205": {
+  "nome": "San Saba, abate",
+  "texto": "Saba nacque nel 439 in Cappadocia, nell'attuale Turchia. Entrò in un monastero ancora ragazzo e, a 18 anni, andò in Palestina in cerca di una vita di preghiera più intensa. Visse da eremita in una grotta nel deserto di Giuda e, con il tempo, riunì molti discepoli, fondando la grande laura che porta il suo nome, Mar Saba, ancora oggi abitata da monaci, vicino a Betlemme. Difese la fede dei concili e andò a Costantinopoli a chiedere aiuto agli imperatori per il popolo della Palestina. Morì nel 532, a più di novant'anni. Cerchiamo oggi qualche minuto di silenzio per stare con Dio."
+ },
+ "1206": {
+  "nome": "San Nicola, vescovo",
+  "texto": "Nicola fu vescovo di Mira, in Licia, nell'attuale Turchia, nel IV secolo. Si sa con certezza poco della sua vita, ma la sua devozione è molto antica in Oriente e in Occidente. La tradizione racconta che fosse molto generoso: avrebbe gettato di nascosto sacchi d'oro dalla finestra di un uomo povero, perché le sue tre figlie potessero sposarsi. Da qui nasce l'usanza di regalare doni ai bambini nel suo giorno, che ha dato origine alla figura di Babbo Natale. Nel 1087 le sue reliquie furono portate a Bari, in Italia. Facciamo oggi un gesto gentile in segreto, senza che nessuno sappia che siamo stati noi."
+ },
+ "1207": {
+  "nome": "Sant'Ambrogio, vescovo e dottore della Chiesa",
+  "texto": "Ambrogio nacque a Treviri verso il 340, figlio di un alto funzionario romano. Studiò diritto e divenne governatore della regione di Milano. Nel 374, mentre il popolo si era riunito per scegliere il nuovo vescovo, si levò il grido «Ambrogio vescovo!», ed egli, che non era nemmeno battezzato, fu eletto. Ricevette il battesimo, fu ordinato e diede i suoi beni ai poveri. Fu un grande predicatore, compose inni e difese la Chiesa davanti agli imperatori. Battezzò Sant'Agostino nel 387. Morì nel 397. Preghiamo oggi per qualcuno che è lontano dalla fede, come Ambrogio pregò e accolse Agostino."
+ },
+ "1208": {
+  "nome": "Immacolata Concezione della Beata Vergine Maria",
+  "texto": "In questa solennità la Chiesa celebra che Maria, fin dal primo istante del suo concepimento nel grembo di Sant'Anna, fu preservata da ogni macchia del peccato originale, in vista dei meriti di Gesù Cristo, suo Figlio. Fu Dio a preparare così una dimora degna del Salvatore. L'angelo la salutò come «piena di grazia» (Lc 1,28). Questa verità, creduta dal popolo cristiano per secoli, fu proclamata dogma da Papa Pio IX l'8 dicembre 1854. Preghiamo oggi: «O Maria, concepita senza peccato, prega per noi che ricorriamo a te»."
+ },
+ "1209": {
+  "nome": "San Juan Diego Cuauhtlatoatzin",
+  "texto": "Juan Diego nacque verso il 1474 in Messico, nel popolo indigeno chichimeca, con il nome di Cuauhtlatoatzin. Già adulto fu battezzato dai primi missionari francescani e viveva la fede con semplicità. Nel dicembre del 1531 fu a lui che la Madonna di Guadalupe apparve sul colle del Tepeyac, secondo il racconto conservato dalla Chiesa. In seguito visse in una piccola casa accanto alla cappella, prendendosi cura del luogo e accogliendo i pellegrini. Morì nel 1548 e fu canonizzato da San Giovanni Paolo II nel 2002. Ricordiamo oggi che Dio sceglie gli umili."
+ },
+ "1210": {
+  "nome": "Beata Vergine Maria di Loreto",
+  "texto": "A Loreto, in Italia, si trova un santuario che custodisce la Santa Casa, venerata come la casa di Nazaret in cui Maria ricevette l'annuncio dell'angelo e dove visse la Sacra Famiglia. La tradizione racconta che la casa fu portata dagli angeli dalla Terra Santa; gli studi indicano che le sue pietre furono trasportate da lì alla fine del XIII secolo. Da secoli pellegrini e santi visitano il santuario. La Madonna di Loreto è patrona degli aviatori, e la preghiera che recitiamo nel Rosario si chiama Litanie lauretane. Papa Francesco ha inserito questa memoria nel calendario nel 2019. Preghiamo oggi per la pace nella nostra casa."
+ },
+ "1211": {
+  "nome": "San Damaso I, papa",
+  "texto": "Damaso nacque a Roma verso il 305, figlio di un sacerdote di origine ispanica. Fu diacono e, nel 366, fu eletto vescovo di Roma, in un momento di grande divisione: un gruppo elesse un altro candidato e ci furono gravi conflitti. Durante il suo pontificato difese la fede di Nicea contro le eresie e incoraggiò il suo segretario, San Girolamo, a rivedere la traduzione latina della Bibbia, da cui ebbe origine la Vulgata. Restaurò le tombe dei martiri nelle catacombe e compose versi in loro onore, incisi nel marmo. Morì nel 384. Leggiamo oggi con affetto un brano della Sacra Scrittura."
+ },
+ "1212": {
+  "nome": "Beata Vergine Maria di Guadalupe",
+  "texto": "Nel dicembre del 1531, sul colle del Tepeyac, vicino a Città del Messico, la Vergine Maria apparve all'indigeno Juan Diego, parlando la sua lingua e con i tratti di una donna meticcia. Chiese che lì fosse costruita una chiesa. Come segno per il vescovo, Juan Diego portò nel mantello, la tilma, delle rose raccolte in pieno inverno, e su di esso apparve impressa l'immagine della Madonna, ancora oggi venerata nella basilica di Guadalupe, una delle più visitate del mondo. È venerata come patrona dell'America. Preghiamo oggi per tutti i popoli del nostro continente."
+ },
+ "1213": {
+  "nome": "Santa Lucia, vergine e martire",
+  "texto": "Lucia nacque a Siracusa, in Sicilia, e morì martire verso l'anno 304, durante la persecuzione dell'imperatore Diocleziano. La sua devozione è molto antica e il suo nome è nella Preghiera Eucaristica I. La tradizione racconta che consacrò a Dio la sua verginità, distribuì i beni ai poveri e, denunciata come cristiana da un pretendente rifiutato, fu condannata e uccisa. Il suo nome richiama la parola «luce», e per questo è invocata come protettrice degli occhi e della vista. Chiediamo oggi a Dio la luce per vedere la strada giusta."
+ },
+ "1214": {
+  "nome": "San Giovanni della Croce, presbitero e dottore della Chiesa",
+  "texto": "Giovanni de Yepes nacque a Fontiveros, in Spagna, nel 1542, da una famiglia molto povera. Entrò tra i carmelitani e, con Santa Teresa d'Avila, avviò la riforma dei frati del Carmelo. Per questo soffrì molto: nel 1577 fu imprigionato dai suoi stessi confratelli a Toledo, in una cella buia, per mesi. Lì compose poesie di grande bellezza. Scrisse opere come la «Notte oscura» e la «Salita del Monte Carmelo», che insegnano il cammino dell'anima verso l'unione con Dio. Morì nel 1591 e fu proclamato dottore della Chiesa. Ricordiamo oggi la sua frase: «Alla sera della vita saremo giudicati sull'amore»."
+ },
+ "1215": {
+  "nome": "Santa Maria Crocifissa Di Rosa, vergine",
+  "texto": "Paola Di Rosa nacque a Brescia nel 1813 da una famiglia ricca. Fin da giovane si dedicò agli altri: si prese cura delle operaie della fabbrica del padre e, durante un'epidemia di colera nel 1836, servì i malati in ospedale. Nel 1840 fondò le Ancelle della Carità, dedicate ai malati, ai feriti di guerra e ai poveri, prendendo il nome di Maria Crocifissa. Aveva una grande capacità organizzativa e una fede profonda. Morì il 15 dicembre 1855, a 42 anni, e fu canonizzata nel 1954. Oggi ci prendiamo cura di qualcuno che ha bisogno di noi."
+ },
+ "1216": {
+  "nome": "Santa Adelaide, imperatrice",
+  "texto": "Adelaide nacque verso il 931, figlia del re di Borgogna. Ancora giovanissima sposò il re d'Italia, che morì poco dopo. Fu quindi imprigionata da un rivale politico e riuscì a fuggire. Più tardi sposò Ottone I, re di Germania, e con lui fu incoronata imperatrice a Roma, nel 962. Rimasta di nuovo vedova, affrontò conflitti familiari e politici, ma usò sempre la sua influenza per aiutare i poveri, fondare e restaurare monasteri e promuovere la pace. Morì nel 999. La sua vita mostra una fede che resistette a molti rivolgimenti. Manteniamo oggi la fiducia in Dio nei cambiamenti della vita."
+ },
+ "1217": {
+  "nome": "San Giovanni di Matha, presbitero",
+  "texto": "Giovanni di Matha nacque in Provenza, nel sud della Francia, nel XII secolo. Studiò teologia a Parigi e fu ordinato sacerdote. Commosso dalla situazione dei cristiani imprigionati e ridotti in schiavitù durante le guerre del Mediterraneo, fondò l'Ordine della Santissima Trinità, i trinitari, approvato da Papa Innocenzo III nel 1198. I religiosi raccoglievano elemosine per pagare il riscatto dei prigionieri e, a volte, rischiavano la propria libertà per liberarli. Morì a Roma nel 1213. Il suo Ordine riscattò migliaia di persone. Preghiamo oggi per chi vive qualche forma di schiavitù o di dipendenza."
+ },
+ "1218": {
+  "nome": "San Graziano di Tours, vescovo",
+  "texto": "Graziano fu il primo vescovo di Tours, in Gallia, l'attuale Francia, nel III secolo. Secondo San Gregorio di Tours, storico del VI secolo, fu uno dei missionari inviati da Roma ad annunciare il Vangelo in Gallia, al tempo dell'imperatore Decio. Trovò un popolo ancora pagano e, per circa cinquant'anni, raccolse i pochi fedeli, spesso di nascosto, celebrando nelle case e nelle grotte per sfuggire alle persecuzioni. Fu l'inizio della Chiesa di Tours, che in seguito avrebbe avuto San Martino come vescovo. Ricordiamo oggi che ogni grande opera comincia in piccolo e con pazienza."
+ },
+ "1219": {
+  "nome": "Beato Urbano V, papa",
+  "texto": "Guglielmo di Grimoard nacque nel sud della Francia verso il 1310. Fu monaco benedettino, professore di diritto e abate. Nel 1362 fu eletto papa, in un tempo in cui i papi risiedevano ad Avignone, in Francia. Mantenne la vita semplice del monaco, sostenne le università e gli studenti poveri e lavorò per la riforma della Chiesa. Nel 1367 tornò a Roma con la corte papale, ma i conflitti politici lo costrinsero a ritornare ad Avignone, dove morì nel 1370. Fu beatificato nel 1870. Cerchiamo oggi di servire Dio con umiltà in qualunque ruolo ricopriamo."
+ },
+ "1220": {
+  "nome": "San Domenico di Silos, abate",
+  "texto": "Domenico nacque verso l'anno 1000 a Cañas, in Spagna, da una famiglia di contadini, e fu pastore di pecore da giovane. Divenne monaco benedettino e, per aver difeso i beni del monastero contro il re di Navarra, dovette lasciare la regione. Accolto dal re di Castiglia, fu nominato abate del monastero di Silos, allora in rovina, e lo restaurò spiritualmente e materialmente, facendone un centro di preghiera e di cultura. Era noto per il riscatto dei cristiani prigionieri. Morì nel 1073. Ricostruiamo oggi qualcosa con pazienza."
+ },
+ "1221": {
+  "nome": "San Pietro Canisio, presbitero e dottore della Chiesa",
+  "texto": "Pietro Canisio nacque a Nimega, nell'attuale Olanda, nel 1521. Studiando a Colonia conobbe la Compagnia di Gesù e fu il primo olandese a entrare tra i gesuiti. Lavorò per decenni in Germania, in Austria e in Svizzera, in un tempo di grande divisione religiosa. Fondò collegi, predicò senza sosta e scrisse catechismi chiari e semplici, usati per più di due secoli. Preferiva spiegare la fede con carità piuttosto che attaccare. Morì a Friburgo, in Svizzera, nel 1597 e fu proclamato dottore della Chiesa nel 1925. Spieghiamo oggi la fede con pazienza e bontà."
+ },
+ "1222": {
+  "nome": "Santa Francesca Saverio Cabrini, vergine",
+  "texto": "Francesca Cabrini nacque nel 1850 in Lombardia, ultima di molti fratelli. Aveva una salute fragile, ma sognava di essere missionaria. Nel 1880 fondò le Missionarie del Sacro Cuore di Gesù. Papa Leone XIII la orientò ad andare «non in Oriente, ma in Occidente», e partì per gli Stati Uniti, nel 1889, per prendersi cura degli immigrati italiani. Fondò scuole, orfanotrofi e ospedali in varie città delle Americhe. Morì a Chicago nel 1917 e fu la prima cittadina degli Stati Uniti canonizzata. È patrona dei migranti. Accogliamo oggi con affetto chi viene da fuori."
+ },
+ "1223": {
+  "nome": "San Giovanni da Kęty, presbitero",
+  "texto": "Giovanni nacque a Kęty, in Polonia, nel 1390. Studiò all'Università di Cracovia, dove poi fu professore per molti anni e contribuì a formare generazioni di sacerdoti. Fu per qualche tempo anche parroco ma, preoccupato per la responsabilità verso le anime, tornò all'insegnamento. Viveva con grande semplicità ed era molto generoso: dava ai poveri tutto ciò che poteva, perfino i propri abiti. La tradizione racconta che compì pellegrinaggi a piedi a Roma e a Gerusalemme. Morì nel 1473, a più di ottant'anni, e fu canonizzato nel 1767. Siamo oggi generosi con chi ci chiede aiuto."
+ },
+ "1224": {
+  "nome": "Santa Tarsilla, vergine",
+  "texto": "Tarsilla visse a Roma nel VI secolo ed era zia di Papa San Gregorio Magno, che ne parla con affetto nei suoi scritti. Insieme alle sorelle Emiliana e Gordiana si consacrò a Dio e visse in preghiera e penitenza nella casa di famiglia. Secondo San Gregorio, Tarsilla ed Emiliana perseverarono con fervore fino alla fine. Gregorio racconta che Tarsilla morì in pace, poco prima di Natale, come chi vede arrivare il Signore. In quest'ultimo giorno dell'Avvento prepariamo il cuore in silenzio ad accogliere Gesù che viene."
+ },
+ "1225": {
+  "nome": "Natale del Signore",
+  "texto": "A Natale la Chiesa celebra la nascita di Gesù Cristo, il Figlio di Dio che si è fatto uomo per salvarci. A Betlemme Maria diede alla luce il suo Figlio, lo avvolse in fasce e lo pose in una mangiatoia, perché per loro non c'era posto nell'alloggio (Lc 2,7). I primi a ricevere la notizia furono semplici pastori, che vegliavano nella campagna. Il Vangelo di Giovanni riassume il mistero: «E il Verbo si fece carne e venne ad abitare in mezzo a noi» (Gv 1,14). Dio non è rimasto lontano: è venuto ad abitare con noi. Facciamo oggi spazio nel nostro cuore e nella nostra casa al Bambino Gesù."
+ },
+ "1226": {
+  "nome": "Santo Stefano, primo martire",
+  "texto": "Stefano fu uno dei sette uomini scelti dagli apostoli, a Gerusalemme, per il servizio alle mense e la cura delle vedove, e per questo è considerato il primo diacono. Gli Atti degli Apostoli lo descrivono «pieno di grazia e di potenza» (At 6,8). Accusato davanti al Sinedrio, tenne un lungo discorso sulla storia della salvezza e fu lapidato fuori città. Morendo pregò: «Signore, non imputare loro questo peccato» (At 7,60). Tra coloro che approvavano la sua morte c'era Saulo, il futuro San Paolo. Perdoniamo oggi di cuore chi ci ha feriti."
+ },
+ "1227": {
+  "nome": "San Giovanni, apostolo ed evangelista",
+  "texto": "Giovanni era un pescatore della Galilea, figlio di Zebedeo e fratello di Giacomo. Fu chiamato da Gesù insieme al fratello e fu con lui nei momenti più importanti, come la Trasfigurazione e l'agonia nell'orto. La tradizione lo identifica con il «discepolo che Gesù amava», che rimase ai piedi della croce e ricevette Maria come madre (Gv 19,27). A lui sono attribuiti il quarto Vangelo e tre lettere, che insistono: «Dio è amore» (1Gv 4,8). La tradizione racconta che visse fino a tarda età a Efeso. Lasciamoci amare oggi da Dio e amiamo i fratelli."
+ },
+ "1228": {
+  "nome": "Santi Innocenti, martiri",
+  "texto": "Il Vangelo di Matteo racconta che il re Erode, sapendo dai magi che era nato il re dei giudei, si sentì minacciato e fece uccidere tutti i bambini di Betlemme e dei dintorni dai due anni in giù (Mt 2,16). Giuseppe, avvertito in sogno, fuggì con Maria e il Bambino in Egitto. La Chiesa venera questi bambini come martiri, perché morirono al posto di Cristo, prima ancora di saper parlare. La festa ci porta a pensare a tutti i bambini che soffrono violenza, abbandono e fame nel mondo di oggi. Preghiamo oggi per i bambini e facciamo qualcosa di concreto per uno di loro."
+ },
+ "1229": {
+  "nome": "San Tommaso Becket, vescovo e martire",
+  "texto": "Tommaso Becket nacque a Londra verso il 1118. Era amico stretto del re Enrico II, che lo fece cancelliere d'Inghilterra. Nel 1162 il re lo nominò arcivescovo di Canterbury, sperando di avere un alleato. Ma Tommaso cambiò vita, divenne un pastore dedito e iniziò a difendere la libertà della Chiesa dalle ingerenze del re. Dovette vivere sei anni in esilio in Francia. Poco dopo il ritorno, il 29 dicembre 1170, fu assassinato dai cavalieri del re all'interno della sua cattedrale. Fu canonizzato nel 1173. Siamo oggi fedeli alla nostra coscienza, anche di fronte alle pressioni."
+ },
+ "1230": {
+  "nome": "Sesto giorno dell'Ottava di Natale",
+  "texto": "La Chiesa continua a celebrare il Natale per otto giorni, come se fossero un unico grande giorno di festa. Il Vangelo di oggi presenta la profetessa Anna, vedova in età avanzata, che non si allontanava dal Tempio e serviva Dio notte e giorno con digiuni e preghiere. Vedendo il Bambino Gesù, lodava Dio e parlava di lui a quanti aspettavano la redenzione di Gerusalemme (Lc 2,36-38). Negli anni in cui il Natale cade di domenica, è oggi che si celebra la festa della Sacra Famiglia. Come Anna, parliamo oggi di Gesù a qualcuno."
+ },
+ "1231": {
+  "nome": "San Silvestro I, papa",
+  "texto": "Silvestro fu vescovo di Roma dal 314 al 335, subito dopo che l'imperatore Costantino concesse libertà di culto ai cristiani. Dopo secoli di persecuzioni, la Chiesa poté costruire le sue prime grandi basiliche, come quella del Laterano e la prima basilica di San Pietro. Durante il suo pontificato si tenne il Concilio di Nicea, nel 325, che proclamò la fede in Gesù vero Dio, e al quale il papa inviò dei rappresentanti. Morì nel 335 ed è stato uno dei primi santi venerati senza essere martire. Nell'ultimo giorno dell'anno ringraziamo Dio per tutto ciò che abbiamo vissuto."
  }
 }
