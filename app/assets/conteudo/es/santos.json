@@ -12,12 +12,12 @@
   "texto": "Hoy la Iglesia honra el Santísimo Nombre de Jesús. Es el nombre que el ángel anunció antes de su nacimiento y significa «Dios salva» (Mt 1,21). San Pablo escribe que ante este nombre toda rodilla se doble (Flp 2,10). En el siglo XV, san Bernardino de Siena difundió esta devoción por Italia, mostrando al pueblo el monograma IHS. San Juan Pablo II devolvió la celebración al calendario en el año 2002. Desde los primeros siglos, muchos cristianos han rezado sencillamente invocando este nombre, con fe y amor. A lo largo del día, repite con calma y confianza: Jesús."
  },
  "0104": {
-  "nome": "Santa Isabel Ana Seton, religiosa",
-  "texto": "Santa Isabel Ana Seton nació en Nueva York en 1774, en una familia episcopaliana. Se casó, tuvo cinco hijos y quedó viuda siendo aún joven, durante un viaje a Italia, donde llegó a conocer de cerca la fe católica. Se convirtió en 1805, a pesar del rechazo de muchos conocidos. En Maryland fundó las Hermanas de la Caridad de San José y abrió una escuela para niñas, semilla de las escuelas católicas de Estados Unidos. Murió en 1821 y fue canonizada en 1975, la primera santa nacida en ese país. Su vida muestra que Dios puede empezar de nuevo una historia incluso después de grandes pérdidas."
+  "nome": "Santa Ángela de Foligno, religiosa",
+  "texto": "Santa Ángela de Foligno nació en 1248 en Foligno (Italia). Casada y madre de familia, tras la muerte de su esposo y de sus hijos vendió sus bienes e ingresó en la Tercera Orden de San Francisco, en 1291. Vivió en oración y servicio a los pobres, y sus experiencias espirituales fueron recogidas en el Libro de la beata Ángela de Foligno. Murió el 4 de enero de 1309. En 2013 el papa Francisco extendió su culto a toda la Iglesia."
  },
  "0105": {
-  "nome": "San Juan Nepomuceno Neumann, obispo",
-  "texto": "San Juan Nepomuceno Neumann nació en 1811 en Bohemia, hoy República Checa. Como no pudo ser ordenado en su tierra, partió hacia Estados Unidos, donde fue ordenado sacerdote en 1836 y más tarde ingresó entre los redentoristas. Atendió a inmigrantes de muchos orígenes y aprendió varios idiomas para llegar a todos. En 1852 fue nombrado obispo de Filadelfia: organizó una red de escuelas católicas y levantó numerosas iglesias. Murió en 1860, desplomado en una calle de la ciudad, y fue canonizado en 1977. Que su ejemplo nos ayude a acoger bien a quienes llegan de lejos."
+  "nome": "San Telésforo, papa y mártir",
+  "texto": "San Telésforo fue el séptimo obispo de Roma después de los Apóstoles, durante la primera mitad del siglo II, hacia los años 125 a 136. San Ireneo de Lyon, que escribió a pocas décadas de su tiempo, atestigua que murió mártir. Es de los pocos papas del siglo II de los que se conoce con certeza ese testimonio. Que su fidelidad nos anime a mantener la fe en las pruebas."
  },
  "0106": {
   "nome": "San Andrés Bessette, religioso",
@@ -237,7 +237,7 @@
  },
  "0229": {
   "nome": "San Osvaldo de Worcester, obispo",
-  "texto": "Osvaldo nació en Inglaterra en el siglo X, en una familia de origen danés. Se hizo monje en el monasterio de Fleury, en Francia, y volvió a su patria para servir a la Iglesia. Fue nombrado obispo de Worcester en el 961 y, pocos años después, también arzobispo de York. Junto con san Dunstan renovó la vida de los monasterios ingleses y fundó la abadía de Ramsey. Tenía la costumbre de lavar los pies a los pobres durante la Cuaresma. Murió el 29 de febrero del 992, justo después de realizar ese gesto. Que hoy sirvamos a alguien con humildad."
+  "texto": "Osvaldo nació en Inglaterra en el siglo X, en una familia de origen danés. Se hizo monje en el monasterio de Fleury, en Francia, y volvió a su patria para servir a la Iglesia. Fue nombrado obispo de Worcester en el 961 y, unos diez años después, en el 972, también arzobispo de York. Junto con san Dunstan renovó la vida de los monasterios ingleses y fundó la abadía de Ramsey. Tenía la costumbre de lavar los pies a los pobres durante la Cuaresma. Murió el 29 de febrero del 992, justo después de realizar ese gesto. Que hoy sirvamos a alguien con humildad."
  },
  "0301": {
   "nome": "San David de Gales, obispo",
@@ -1468,7 +1468,7 @@
   "texto": "Laura Vicuña nació en Santiago de Chile en 1891 y creció en la Patagonia argentina, en Junín de los Andes. Fue alumna de las Hijas de María Auxiliadora, recibió la primera comunión con gran fervor y, siendo una niña, ofreció su vida por la conversión de su madre. Murió el 22 de enero de 1904, a los doce años. Fue beatificada por san Juan Pablo II en 1988. Su ejemplo recuerda a los jóvenes que la santidad también es para ellos."
  },
  "AR.ludovica_de_angelis": {
-  "nome": "Beata Luisa de Angelis, virgen",
+  "nome": "Beata María Ludovica De Angelis, virgen",
   "texto": "María Ludovica De Angelis nació en 1880 en San Gregorio, en los Abruzos (Italia). Ingresó en las Hijas de Nuestra Señora de la Misericordia y en 1907 fue enviada a la Argentina, donde sirvió durante décadas a los niños enfermos en el hospital de La Plata, del que llegó a ser administradora. Murió en La Plata el 25 de febrero de 1962. Fue beatificada por san Juan Pablo II en 2004. Su lema fue hacer el bien a todos, sin distinción."
  },
  "AR.maria_antonia_de_paz_y_figueroa": {
@@ -1661,7 +1661,7 @@
  },
  "EC.virgin_dolorosa_del_colegio": {
   "nome": "Santísima Virgen Dolorosa del Colegio",
-  "texto": "La Virgen Dolorosa del Colegio es una imagen venerada en el Colegio San Gabriel de Quito (Ecuador). El 20 de abril de 1906, varios estudiantes y profesores afirmaron haber visto que los ojos de la imagen se abrían y cerraban. Desde entonces es muy querida por el pueblo ecuatoriano, que se acerca a ella en su dolor. Recordamos con ella a María al pie de la cruz."
+  "texto": "La Virgen Dolorosa del Colegio es una imagen venerada en el Colegio San Gabriel de Quito (Ecuador). El 20 de abril de 1906, decenas de estudiantes internos afirmaron haber visto que los ojos de la imagen se abrían y cerraban. Desde entonces es muy querida por el pueblo ecuatoriano, que se acerca a ella en su dolor. Recordamos con ella a María al pie de la cruz."
  },
  "EC.maria_bernarda_butler": {
   "nome": "Santa María Bernarda Bütler, virgen",
@@ -1728,8 +1728,8 @@
   "texto": "Santa Ángela de la Cruz nació en Sevilla en 1846. Fue obrera de un taller de zapatos y, bajo la guía de un sacerdote, fundó en 1875 la Compañía de la Cruz, hermanas que viven pobres para atender a los pobres y enfermos. Murió el 2 de marzo de 1932. Fue canonizada por san Juan Pablo II en Madrid, en 2003."
  },
  "ES.pedro_poveda_and_companions": {
-  "nome": "San Pedro Poveda, Inocencio Canoura y compañeros, mártires",
-  "texto": "San Pedro Poveda nació en Linares (Jaén, España) en 1874. Sacerdote y educador, fundó la Institución Teresiana para promover la formación cristiana. Fue asesinado en Madrid el 28 de julio de 1936, al comienzo de la guerra civil, por ser sacerdote. Fue canonizado en 2003. La Iglesia recuerda hoy con él a los mártires españoles del siglo XX."
+  "nome": "San Pedro Poveda Castroverde, presbítero y mártir",
+  "texto": "San Pedro Poveda nació en Linares (Jaén, España) en 1874. Sacerdote y educador, fundó la Institución Teresiana para promover la formación cristiana. Fue asesinado en Madrid el 28 de julio de 1936, al comienzo de la guerra civil, por ser sacerdote. Fue canonizado en 2003 por san Juan Pablo II en Madrid."
  },
  "ES.leander_of_seville": {
   "nome": "San Leandro de Sevilla, obispo",
@@ -1757,7 +1757,7 @@
  },
  "MX.felipe_de_jesus": {
   "nome": "San Felipe de Jesús, mártir",
-  "texto": "San Felipe de Jesús nació en la Ciudad de México en 1572 y entró en los franciscanos en Manila. En el viaje de regreso a México naufragó en Japón, donde fue arrestado. Murió mártir en Nagasaki el 5 de febrero de 1597, con otros veintiséis cristianos. Fue canonizado por Pío IX en 1862 y es el primer santo mexicano."
+  "texto": "San Felipe de Jesús nació en la Ciudad de México en 1572 y entró en los franciscanos en Manila. En el viaje de regreso a México naufragó en Japón, donde fue arrestado. Murió mártir en Nagasaki el 5 de febrero de 1597, con otros veinticinco cristianos. Fue canonizado por Pío IX en 1862 y es el primer santo mexicano."
  },
  "MX.jose_luis_sanchez_del_rio": {
   "nome": "San José Luis Sánchez del Río, mártir",
@@ -1877,7 +1877,7 @@
  },
  "PR.our_lady_of_bethlehem": {
   "nome": "Nuestra Señora de Belén",
-  "texto": "El título de Nuestra Señora de Belén recuerda a María, que dio a luz al Salvador en Belén: «Dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre» (Lc 2,7). Su recuerdo, a comienzos de enero, nos mantiene en el ambiente de la Navidad. María nos entrega a Jesús y nos invita a recibirlo con sencillez."
+  "texto": "El título de Nuestra Señora de Belén recuerda a María, que dio a luz al Salvador en Belén: «Dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre» (Lc 2,7). En Puerto Rico su devoción se une a la Navidad y a la fiesta de Reyes, que en Juana Díaz, llamada «el Belén de Puerto Rico», se celebra cada 5 y 6 de enero. María nos entrega a Jesús y nos invita a recibirlo con sencillez."
  },
  "PR.maria_dolores_rodriguez_sopena": {
   "nome": "Beata María Dolores Rodríguez Sopeña, virgen",
@@ -1961,7 +1961,7 @@
  },
  "VE.felipe_de_jesus": {
   "nome": "San Felipe de Jesús, mártir",
-  "texto": "San Felipe de Jesús nació en la Ciudad de México en 1572 y entró en los franciscanos en Manila. En el viaje de regreso a México naufragó en Japón, donde fue arrestado. Murió mártir en Nagasaki el 5 de febrero de 1597, con otros veintiséis cristianos. Fue canonizado por Pío IX en 1862 y es el primer santo mexicano."
+  "texto": "San Felipe de Jesús nació en la Ciudad de México en 1572 y entró en los franciscanos en Manila. En el viaje de regreso a México naufragó en Japón, donde fue arrestado. Murió mártir en Nagasaki el 5 de febrero de 1597, con otros veinticinco cristianos. Fue canonizado por Pío IX en 1862 y es el primer santo mexicano."
  },
  "VE.turibius_of_mogrovejo_bishop": {
   "nome": "Santo Toribio de Mogrovejo, obispo",
@@ -2014,5 +2014,13 @@
  "VE.our_lady_of_the_miraculous_medal": {
   "nome": "Nuestra Señora de la Medalla Milagrosa",
   "texto": "En 1830, en París, santa Catalina Labouré, joven hermana de las Hijas de la Caridad, vio a la Virgen María, que le pidió acuñar una medalla. En ella aparece María con las manos extendidas y la oración «Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti». La medalla se hizo en 1832 y se difundió por el mundo; el pueblo empezó a llamarla «Medalla Milagrosa». Su fiesta es el 27 de noviembre."
+ },
+ "US.elizabeth_ann_seton": {
+  "nome": "Santa Isabel Ana Seton, religiosa",
+  "texto": "Santa Isabel Ana Seton nació en Nueva York en 1774, en una familia episcopaliana. Se casó, tuvo cinco hijos y quedó viuda siendo aún joven, durante un viaje a Italia, donde llegó a conocer de cerca la fe católica. Se convirtió en 1805, a pesar del rechazo de muchos conocidos. En Maryland fundó las Hermanas de la Caridad de San José y abrió una escuela para niñas, semilla de las escuelas católicas de Estados Unidos. Murió en 1821 y fue canonizada en 1975, la primera santa nacida en ese país. Su vida muestra que Dios puede empezar de nuevo una historia incluso después de grandes pérdidas."
+ },
+ "US.john_neumann": {
+  "nome": "San Juan Nepomuceno Neumann, obispo",
+  "texto": "San Juan Nepomuceno Neumann nació en 1811 en Bohemia, hoy República Checa. Como no pudo ser ordenado en su tierra, partió hacia Estados Unidos, donde fue ordenado sacerdote en 1836 y más tarde ingresó entre los redentoristas. Atendió a inmigrantes de muchos orígenes y aprendió varios idiomas para llegar a todos. En 1852 fue nombrado obispo de Filadelfia: organizó una red de escuelas católicas y levantó numerosas iglesias. Murió en 1860, desplomado en una calle de la ciudad, y fue canonizado en 1977. Que su ejemplo nos ayude a acoger bien a quienes llegan de lejos."
  }
 }
