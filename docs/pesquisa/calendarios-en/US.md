@@ -13,3 +13,9 @@ Doubts:
 - US.json id `john_neumann` etc. are US-specific ids; `isidore_the_farmer` appears in US and PH and others.
 - Raymond of Penyafort 07/01 is the General Calendar date, nothing to add.
 - Spanish name of Seelos: the US list says Blessed Francis Xavier Seelos.
+
+## Verification (conference round, 16/12/2026)
+
+- USCCB 2027 calendar (usccb.org/resources/2027cal.pdf) still returns 403; not read.
+- Diocese of San Diego 2027 calendar (https://sdcatholic.org/wp-content/uploads/2026/08/DiocesanLitCal27_ENES_Eng.pdf) lists Ascension Sun 9 May 2027 and Immaculate Conception Wed 8 Dec (holy day of obligation); Guadalupe Sun 12 Dec (feast not observed, Sunday of Advent). Supports Sunday Ascension for most provinces.
+- Ascension Thursday: search results (usccb.org 2027 calendar snippet, others) name Boston, Hartford, New York, Omaha, Philadelphia. Newark moved to Sunday in 2022 per Aleteia (not re-read; site unreachable in this round). The engine has one rule per country, so US stays on Sunday.

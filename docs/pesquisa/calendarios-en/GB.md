@@ -1,6 +1,6 @@
 # England and Wales (code GB) - liturgical calendar notes (English)
 
-Fonte oficial pendente: the official conference ordo was not read (only seen in search results or blocked). Names are in English. Access date 16/12/2026.
+Official source read (conference Liturgy Office, see Verification). Access date 16/12/2026.
 
 ## Sources
 
@@ -73,3 +73,11 @@ JSON: epifania=6ene, ascension_domingo=False, corpus_domingo=True, al_domingo=[]
 ## Readings
 
 Feasts and solemnities have keys in leituras_propias.en.json. Unless the entry reuses a key (clave), the references are a Missal Common (marked "common" in the title); proper national readings were not found.
+
+## Verification (conference round, 16/12/2026)
+
+Read: CBCEW Liturgy Office "Calendar Notes 2027" (issued 30/4/26) https://www.liturgyoffice.org.uk/Calendar/2026/Ordo-2027.pdf and the draft notes https://www.liturgyoffice.org.uk/Calendar/2027/Ordo-2027.pdf (issued 30/6/25).
+
+- Confirmed: Epiphany Wed 6 Jan 2027; Ascension Thu 6 May; Corpus Christi Sun 30 May; Peter and Paul Tue 29 Jun; Assumption Sun 15 Aug (a Sunday anyway); All Saints Sun 31 Oct (moved from Mon 1 Nov); Eternal High Priest Thu 20 May, Feast in England and Wales (engine has no rule); St George Fri 23 Apr; St David 1 Mar (Wales); Benedict 11 Jul, Bridget 23 Jul, Teresa Benedicta 9 Aug, Cyril and Methodius 14 Feb, Catherine of Siena 29 Apr (Europe patrons) and Fisher and More 22 Jun listed.
+- Fix: "Additions to Universal Calendar: 5 September St Teresa of Calcutta (optional memorial)" added to GB.json (id teresa_of_calcutta_religious, text in en/santos.json).
+- The notes list highlights only, not every propio rank; ranks of the remaining local saints still rest on gcatholic.

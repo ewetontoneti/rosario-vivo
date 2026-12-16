@@ -39,3 +39,13 @@ JSON: epifania=domingo, ascension_domingo=True, corpus_domingo=True, al_domingo=
 ## Readings
 
 Feasts and solemnities have keys in leituras_propias.en.json. Unless the entry reuses a key (clave), the references are a Missal Common (marked "common" in the title); proper national readings were not found.
+
+## Verification (conference round, 16/12/2026)
+
+Read: Dominus Est (Philippine liturgy site), 9 Sep 2024, reporting the 38th National Meeting of Diocesan Directors of Liturgy: https://www.dominusest.ph/post/updates-in-the-philippine-liturgical-calendar . CBCP itself still not read, so "Fonte oficial pendente" stays for the rest.
+
+- Pedro Calungsod: SETTLED. Moved from 2 Apr to 21 Oct (canonization anniversary), rank Feast, from Advent 2024 (Liturgical Year 2025). JSON already right.
+- Jesus Nazareno 9 Jan: Feast (Traslacion). Lorenzo Ruiz 28 Sep raised from memorial to Feast. JSON already right.
+- Santo Nino readings now proper: Is 9:1-6; Ps 97; Eph 1:3-6,15-18; Gospel by year (A Mt 18:1-5,10; B Mk 10:13-16; C Lk 2:41-52); seen at https://stignatius.jp/en/publications/readings/20250119-feast-of-the-santo-nino and https://www.sunstar.com.ph/cebu/daily-bible-reading-january-21-2024 . The key keeps Mt (Year A, 2027).
+- Pedro Calungsod readings: 2 Chr 24:18-22; Ps 31:3-4,6,8,16,17; Mt 10:17-22, from a Daily Tribune listing of 20 Oct 2025 https://tribune.net.ph/2025/10/20/st-pedro-calungsod-martyr (newspaper, not the lectionary; medium confidence).
+- Jesus Nazareno still uses the 0914 stand-in; no proper readings found.

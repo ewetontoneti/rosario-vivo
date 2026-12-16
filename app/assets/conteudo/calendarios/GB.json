@@ -215,6 +215,14 @@
    "cor": "white"
   },
   {
+   "id": "teresa_of_calcutta_religious",
+   "nombre": "Saint Teresa of Calcutta, Religious",
+   "mes": 9,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
    "id": "theodore_of_canterbury_bishop",
    "nombre": "Saint Theodore of Canterbury, Bishop",
    "mes": 9,

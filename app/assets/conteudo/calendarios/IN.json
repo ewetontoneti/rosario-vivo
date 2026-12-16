@@ -19,7 +19,7 @@
    "nombre": "Saint Joseph Vaz, Priest",
    "mes": 1,
    "dia": 16,
-   "grau": "facultativa",
+   "grau": "memoria",
    "cor": "white"
   },
   {
@@ -45,6 +45,14 @@
    "dia": 7,
    "grau": "memoria",
    "cor": "red"
+  },
+  {
+   "id": "kuriakose_elias_chavara_priest",
+   "nombre": "Saint Kuriakose Elias Chavara, Priest",
+   "mes": 2,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
   },
   {
    "id": "thresia_chiramel_virgin",
@@ -80,6 +88,14 @@
    "cor": "white"
   },
   {
+   "id": "teresa_of_calcutta_religious",
+   "nombre": "Saint Teresa of Calcutta, Religious",
+   "mes": 9,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
    "id": "therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin",
    "nombre": "Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church",
    "mes": 10,
@@ -100,7 +116,7 @@
    "nombre": "Saint Francis Xavier, Priest",
    "mes": 12,
    "dia": 3,
-   "grau": "solenidade",
+   "grau": "festa",
    "cor": "white"
   }
  ]

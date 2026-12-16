@@ -8,8 +8,8 @@ No bishops' conference ordo could be read. Rules come from gcatholic (2026-2028)
 
 - PH, CA, AU: Epiphany, Ascension and Corpus Christi on Sunday (both web sources agree).
 - IE: Epiphany 6/1, Ascension Sunday, Corpus Christi Sunday (both agree).
-- GB (England): Epiphany 6/1, Ascension Thursday, Corpus Christi Sunday (both agree; CNA 2017 confirms Epiphany and Ascension).
-- NZ and IN: Sunday for all three (gcatholic; a NZ diocesan page; a Mumbai liturgy centre). Universalis shows 6/1 and Thursday for both, probably the generic calendar. Not confirmed by the bishops.
+- GB (England): Epiphany 6/1, Ascension Thursday, Corpus Christi Sunday: CONFIRMED by the Liturgy Office Calendar Notes 2027 (conference round).
+- NZ and IN: RESOLVED in the conference round (16/12/2026). NZ National Calendar 2027 (NZCBC) has Ascension and Corpus Christi on Sunday; the Hyderabad ordo (CDWDS national calendar for India) has Epiphany, Ascension, Corpus Christi on Sunday. Universalis is the generic calendar.
 - US: US.json has Ascension on Sunday; six provinces keep Thursday.
 
 ## Engine limits found (cannot be written in the JSON)

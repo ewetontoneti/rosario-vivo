@@ -92,3 +92,9 @@ JSON: epifania=6ene, ascension_domingo=True, corpus_domingo=True, al_domingo=[].
 ## Readings
 
 Feasts and solemnities have keys in leituras_propias.en.json. Unless the entry reuses a key (clave), the references are a Missal Common (marked "common" in the title); proper national readings were not found.
+
+## Verification (conference round, 16/12/2026)
+
+- Still no Irish conference ordo read. Kerry diocese page https://www.dioceseofkerry.ie/?p=656 lists Epiphany 6 Jan as solemnity and Patrick (and Brigid, loosely) as solemnities, Columba and All Saints of Ireland as feasts; it gives no Ascension/Corpus Christi rule. The Catholic Truth Society 2026 calendar marks "Ascension of the Lord (Ireland), Mt 28:16-20" (the Sunday Gospel), consistent with Sunday. Transfers remain unconfirmed.
+- Open doubt: Brigid 1 Feb is rank Feast in JSON; Kerry's list calls it a solemnity.
+- St Patrick now has proper readings from Dublin diocese https://www.dublindiocese.ie/feast-of-saint-patrick/ (Year ABC: Sir 39:6-10; Ps 115:12-19; 2 Tim 4:1-8; Mt 13:24-32; ad libitum Year B Jer 1:4-9 / Mk 16:15-20, Year C Amos 7:12-15 / Lk 5:1-11, confirmed by https://newman.nd.edu/liturgy-planning/sunday-liturgies/feast-of-saint-patrick-irl-abc/ ). The Dublin page notes a Veritas National Proper for Ireland is forthcoming. The GB, AU and NZ Patrick keys remain commons (their propers not found).

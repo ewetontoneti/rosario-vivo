@@ -1,6 +1,6 @@
 # India (Latin rite) - liturgical calendar notes (English)
 
-Fonte oficial pendente: the official conference ordo was not read (only seen in search results or blocked). Names are in English. Access date 16/12/2026.
+Official diocesan ordo read (Archdiocese of Hyderabad, quoting the CDWDS-approved national calendar for India; see Verification). Access date 16/12/2026.
 
 ## Sources
 
@@ -41,3 +41,15 @@ JSON: epifania=domingo, ascension_domingo=True, corpus_domingo=True, al_domingo=
 ## Readings
 
 Feasts and solemnities have keys in leituras_propias.en.json. Unless the entry reuses a key (clave), the references are a Missal Common (marked "common" in the title); proper national readings were not found.
+
+## Verification (conference round, 16/12/2026)
+
+Read: Archdiocese of Hyderabad Ordo 2025-2026 https://www.archdioceseofhyderabad.org/downloads/ordo/Archdiocese-Hyderabad--ORDO-TCBC-2025-26.pdf, which reproduces "National Calendar for India, approved by CDWDS Prot. No. 255/14 of 2 March 2015" and the CCBI Liturgy Commission note on Chavara and Timothy and Titus.
+
+- Transfers confirmed for 2026: Epiphany Sun 4 Jan, Ascension Sun 17 May, Corpus Christi Sun 7 Jun. Settles the NZ/IN disagreement (Sunday).
+- St Thomas, Apostle of India, 3 Jul: Solemnity (red). Confirmed.
+- Fix: St Francis Xavier 3 Dec is a FEAST (Patron of India), not a solemnity. IN.json changed.
+- Fix: St Joseph Vaz 16 Jan is a memorial in the ordo (feast only for Mangalore). IN.json changed from optional to memorial.
+- Added: St Kuriakose Elias Chavara 18 Feb (memorial; CCBI Liturgy Commission moved it from 3 Jan; rank per gcatholic 2025) and St Teresa of Calcutta 5 Sep (optional memorial).
+- Already right: Devasahayam 14/1 memorial, Timothy and Titus 27/1, de Britto 4/2, Gonsalo Garcia 7/2, Mariam Thresia 8/6 optional, Alphonsa 28/7 memorial, Euphrasia 30/8, Therese 1/10 feast, Augustine Thevarparambil 16/10 optional, Assumption solemnity.
+- Francis Xavier proper readings (1 Cor 9,16-19.22-23; Mk 16,15-20) already in leituras_propias.en.json; St Thomas uses key 0703.

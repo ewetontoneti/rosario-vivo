@@ -1,6 +1,6 @@
 # New Zealand - liturgical calendar notes (English)
 
-Fonte oficial pendente: the official conference ordo was not read (only seen in search results or blocked). Names are in English. Access date 16/12/2026.
+Official source read (NZ Catholic Bishops Conference National Calendar 2027, see Verification). Access date 16/12/2026.
 
 ## Sources
 
@@ -37,3 +37,12 @@ JSON: epifania=domingo, ascension_domingo=True, corpus_domingo=True, al_domingo=
 ## Readings
 
 Feasts and solemnities have keys in leituras_propias.en.json. Unless the entry reuses a key (clave), the references are a Missal Common (marked "common" in the title); proper national readings were not found.
+
+## Verification (conference round, 16/12/2026)
+
+Read: https://www.catholic.org.nz/assets/FINAL-National-Calendar-2027.pdf (NZCBC).
+
+- Confirmed: Ascension Sunday 9 May 2027 (S); Body and Blood of Christ Sunday 30 May; Peter Chanel Wed 28 Apr (F, Patron of Oceania); Assumption Sun 15 Aug (S, patronal feast of Aotearoa NZ); Peter and Paul Tue 29 Jun; All Saints Mon 1 Nov. This settles the NZ/IN disagreement: Sunday for Ascension and Corpus Christi (Universalis shows the generic dates).
+- Epiphany is not listed in the national calendar; Sunday (3 Jan) kept from gcatholic and the Hamilton diocesan page.
+- Annunciation moved to Mon 5 Apr 2027 (Holy Week), a general rule the engine already applies.
+- Mary MacKillop 8 Aug and the other local ranks are not in this sheet; still gcatholic.
