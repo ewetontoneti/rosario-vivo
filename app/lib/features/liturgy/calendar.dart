@@ -6,9 +6,15 @@ library;
 
 import 'dart:convert';
 
+import 'calendar_rules.dart';
 import 'dates.dart';
+import 'labels.dart';
+import 'labels_pt.dart';
 
+export 'calendar_rules.dart';
 export 'dates.dart';
+export 'labels.dart';
+export 'labels_pt.dart';
 
 enum Rank { solemnity, feast, memorial, optionalMemorial, sunday, weekday }
 
@@ -58,12 +64,17 @@ class SantoralEntry {
     required this.day,
     required this.grade,
     required this.color,
+    this.readingKey,
   });
 
   final String id;
   final String name;
   final int month;
   final int day;
+
+  /// Chave das leituras próprias na tabela (ex.: 'MX.felipe_de_jesus' ou a
+  /// MMDD do geral, quando a data mudou). null = pela data (MMDD).
+  final String? readingKey;
 
   /// solenidade | festa_senhor | festa | memoria | facultativa
   final String grade;
@@ -87,10 +98,14 @@ class Santoral {
   ]);
 
   final List<SantoralEntry> entries;
-  final Map<int, Map<DateTime, List<_Cand>>> _years = {};
+  final Map<String, Map<DateTime, List<_Cand>>> _years = {};
 
-  List<_Cand> _on(DateTime day) =>
-      (_years[day.year] ??= _place(this, day.year))[day] ?? const [];
+  /// O que cai em [day] segundo as regras e o idioma; guardado por ano.
+  List<_Cand> _on(DateTime day, CalendarRules rules, LiturgyLabels labels) {
+    final key = '${rules.code}|${labels.cacheId}|${day.year}';
+    return (_years[key] ??= _place(this, day.year, rules, labels))[day] ??
+        const [];
+  }
 }
 
 LitColor _color(String c) => switch (c) {
@@ -117,16 +132,6 @@ DateTime _plus(DateTime d, int days) => _d(d.year, d.month, d.day + days);
 int _wd(DateTime d) => d.weekday % 7 + 1;
 String _two(int n) => n.toString().padLeft(2, '0');
 
-const _weekdays = [
-  'Domingo',
-  'Segunda-feira',
-  'Terça-feira',
-  'Quarta-feira',
-  'Quinta-feira',
-  'Sexta-feira',
-  'Sábado',
-];
-
 /// Primeiro domingo a partir de [from] (inclusive).
 DateTime _sundayFrom(DateTime from) => _plus(from, (8 - _wd(from)) % 7);
 
@@ -150,55 +155,37 @@ const _cycleWeekdays = [
   'ordinary.week18.3.',
 ];
 
-_Cand _temporal(DateTime day) {
-  final t = timeOf(day);
+_Cand _temporal(DateTime day, CalendarRules rules, LiturgyLabels labels) {
+  final t = timeOf(day, rules: rules);
   final y = day.year;
   final c = t.sundayCycle;
   final wd = t.weekday;
   final e = easter(y);
-  final name = _weekdays[wd - 1];
-  _Cand cand(String id, String n, Rank r, LitColor col, int prec, String key) =>
-      _Cand(
-        Celebration(id: id, name: n, rank: r, color: col),
-        prec,
-        _cycleWeekdays.any(key.startsWith) ? '$key.$c' : key,
-      );
+  _Cand cand(String id, Rank r, LitColor col, int prec, String key) => _Cand(
+    Celebration(id: id, name: labels.temporal(id, t, day), rank: r, color: col),
+    prec,
+    _cycleWeekdays.any(key.startsWith) ? '$key.$c' : key,
+  );
 
   // Solenidades e dias próprios do Tempo.
   if (day == _d(y, 12, 25)) {
-    return cand(
-      'christmas',
-      'Natal do Senhor',
-      Rank.solemnity,
-      LitColor.white,
-      2,
-      '1225.day',
-    );
+    return cand('christmas', Rank.solemnity, LitColor.white, 2, '1225.day');
   }
   if (day == _d(y, 1, 1)) {
     return cand(
       'mary_mother_of_god',
-      'Santa Maria, Mãe de Deus',
       Rank.solemnity,
       LitColor.white,
       3,
       '0101',
     );
   }
-  if (day == epiphanyBr(y)) {
-    return cand(
-      'epiphany',
-      'Epifania do Senhor',
-      Rank.solemnity,
-      LitColor.white,
-      2,
-      'epiphany',
-    );
+  if (day == epiphany(y, rules.epiphany)) {
+    return cand('epiphany', Rank.solemnity, LitColor.white, 2, 'epiphany');
   }
-  if (day == baptismBr(y)) {
+  if (day == baptism(y, rules.epiphany)) {
     return cand(
       'baptism_of_the_lord',
-      'Batismo do Senhor',
       Rank.feast,
       LitColor.white,
       5,
@@ -206,19 +193,11 @@ _Cand _temporal(DateTime day) {
     );
   }
   if (day == holyFamily(y)) {
-    return cand(
-      'holy_family',
-      'Sagrada Família de Jesus, Maria e José',
-      Rank.feast,
-      LitColor.white,
-      5,
-      'holyFamily.$c',
-    );
+    return cand('holy_family', Rank.feast, LitColor.white, 5, 'holyFamily.$c');
   }
   if (day == ashWednesday(y)) {
     return cand(
       'ash_wednesday',
-      'Quarta-feira de Cinzas',
       Rank.weekday,
       LitColor.purple,
       2,
@@ -226,11 +205,28 @@ _Cand _temporal(DateTime day) {
     );
   }
   final fromEaster = day.difference(e).inDays;
+  if (fromEaster == (rules.ascensionOnSunday ? 42 : 39)) {
+    return cand(
+      'ascension_of_the_lord',
+      Rank.solemnity,
+      LitColor.white,
+      2,
+      'ascension.$c',
+    );
+  }
+  if (fromEaster == (rules.corpusOnSunday ? 63 : 60)) {
+    return cand(
+      'corpus_christi',
+      Rank.solemnity,
+      LitColor.white,
+      3,
+      'corpusChristi.$c',
+    );
+  }
   switch (fromEaster) {
     case -7:
       return cand(
         'palm_sunday',
-        'Domingo de Ramos da Paixão do Senhor',
         Rank.sunday,
         LitColor.red,
         2,
@@ -239,7 +235,6 @@ _Cand _temporal(DateTime day) {
     case -6 || -5 || -4:
       return cand(
         'holy_week_$wd',
-        '$name da Semana Santa',
         Rank.weekday,
         LitColor.purple,
         2,
@@ -248,7 +243,6 @@ _Cand _temporal(DateTime day) {
     case -3:
       return cand(
         'holy_thursday',
-        'Quinta-feira Santa',
         Rank.weekday,
         LitColor.white,
         1,
@@ -257,7 +251,6 @@ _Cand _temporal(DateTime day) {
     case -2:
       return cand(
         'good_friday',
-        'Sexta-feira da Paixão do Senhor',
         Rank.weekday,
         LitColor.red,
         1,
@@ -266,7 +259,6 @@ _Cand _temporal(DateTime day) {
     case -1:
       return cand(
         'holy_saturday',
-        'Sábado Santo',
         Rank.weekday,
         LitColor.purple,
         1,
@@ -275,7 +267,6 @@ _Cand _temporal(DateTime day) {
     case 0:
       return cand(
         'easter_sunday',
-        'Domingo da Páscoa',
         Rank.solemnity,
         LitColor.white,
         1,
@@ -284,7 +275,6 @@ _Cand _temporal(DateTime day) {
     case >= 1 && <= 6:
       return cand(
         'easter_octave_$wd',
-        '$name da Oitava da Páscoa',
         Rank.weekday,
         LitColor.white,
         2,
@@ -293,25 +283,14 @@ _Cand _temporal(DateTime day) {
     case 7:
       return cand(
         'divine_mercy_sunday',
-        '2º Domingo da Páscoa ou da Divina Misericórdia',
         Rank.sunday,
         LitColor.white,
         2,
         'easter.week2.1.$c',
       );
-    case 42:
-      return cand(
-        'ascension_of_the_lord',
-        'Ascensão do Senhor',
-        Rank.solemnity,
-        LitColor.white,
-        2,
-        'ascension.$c',
-      );
     case 49:
       return cand(
         'pentecost_sunday',
-        'Domingo de Pentecostes',
         Rank.solemnity,
         LitColor.red,
         2,
@@ -320,25 +299,14 @@ _Cand _temporal(DateTime day) {
     case 56:
       return cand(
         'most_holy_trinity',
-        'Santíssima Trindade',
         Rank.solemnity,
         LitColor.white,
         3,
         'mostHolyTrinity.$c',
       );
-    case 60:
-      return cand(
-        'corpus_christi',
-        'Santíssimo Corpo e Sangue de Cristo',
-        Rank.solemnity,
-        LitColor.white,
-        3,
-        'corpusChristi.$c',
-      );
     case 68:
       return cand(
         'sacred_heart_of_jesus',
-        'Sagrado Coração de Jesus',
         Rank.solemnity,
         LitColor.white,
         3,
@@ -348,7 +316,6 @@ _Cand _temporal(DateTime day) {
   if (day == _plus(firstAdvent(y), -7)) {
     return cand(
       'christ_the_king',
-      'Nosso Senhor Jesus Cristo, Rei do Universo',
       Rank.solemnity,
       LitColor.white,
       3,
@@ -362,19 +329,15 @@ _Cand _temporal(DateTime day) {
       if (wd == 1) {
         return cand(
           'advent_${w}_sunday',
-          '$wº Domingo do Advento',
           Rank.sunday,
           w == 3 ? LitColor.rose : LitColor.purple,
           2,
           'advent.week$w.1.$c',
         );
       }
-      final late = day.day >= 17;
+      final late = day.month == 12 && day.day >= 17;
       return cand(
         'advent_${w}_$wd',
-        late
-            ? '$name, ${day.day} de dezembro'
-            : '$name da $wª Semana do Advento',
         Rank.weekday,
         LitColor.purple,
         late ? 9 : 13,
@@ -386,17 +349,15 @@ _Cand _temporal(DateTime day) {
       if (day.month == 12) {
         return cand(
           'christmas_octave_${day.day}',
-          '$name da Oitava do Natal',
           Rank.weekday,
           LitColor.white,
           9,
           '12${_two(day.day)}',
         );
       }
-      if (day.isBefore(epiphanyBr(y))) {
+      if (day.isBefore(epiphany(y, rules.epiphany))) {
         return cand(
           'before_epiphany_${day.day}',
-          '$name antes da Epifania',
           Rank.weekday,
           LitColor.white,
           13,
@@ -405,7 +366,6 @@ _Cand _temporal(DateTime day) {
       }
       return cand(
         'after_epiphany_$wd',
-        '$name depois da Epifania',
         Rank.weekday,
         LitColor.white,
         13,
@@ -415,7 +375,6 @@ _Cand _temporal(DateTime day) {
       if (wd == 1) {
         return cand(
           'lent_${w}_sunday',
-          '$wº Domingo da Quaresma',
           Rank.sunday,
           w == 4 ? LitColor.rose : LitColor.purple,
           2,
@@ -424,7 +383,6 @@ _Cand _temporal(DateTime day) {
       }
       return cand(
         'lent_${w}_$wd',
-        w == 0 ? '$name depois das Cinzas' : '$name da $wª Semana da Quaresma',
         Rank.weekday,
         LitColor.purple,
         9,
@@ -434,7 +392,6 @@ _Cand _temporal(DateTime day) {
       if (wd == 1) {
         return cand(
           'easter_${w}_sunday',
-          '$wº Domingo da Páscoa',
           Rank.sunday,
           LitColor.white,
           2,
@@ -443,7 +400,6 @@ _Cand _temporal(DateTime day) {
       }
       return cand(
         'easter_${w}_$wd',
-        '$name da $wª Semana da Páscoa',
         Rank.weekday,
         LitColor.white,
         13,
@@ -453,7 +409,6 @@ _Cand _temporal(DateTime day) {
       if (wd == 1) {
         return cand(
           'ordinary_${w}_sunday',
-          '$wº Domingo do Tempo Comum',
           Rank.sunday,
           LitColor.green,
           6,
@@ -462,14 +417,13 @@ _Cand _temporal(DateTime day) {
       }
       return cand(
         'ordinary_${w}_$wd',
-        '$name da $wª Semana do Tempo Comum',
         Rank.weekday,
         LitColor.green,
         13,
         'ordinary.week$w.$wd.${t.weekdayYear == 1 ? 'odd' : 'even'}',
       );
     case Season.triduum:
-      throw StateError('Tríduo já tratado: $day');
+      throw StateError('Triduum handled earlier: $day');
   }
 }
 
@@ -490,57 +444,82 @@ Rank _rankOf(String grade) => switch (grade) {
 
 /// Leituras próprias pela data (MMDD). Memórias só as têm quando a tabela
 /// traz aquela data; senão ficam com o dia de semana (fallbackKey).
-String? _ownKey(SantoralEntry e) => switch (e.grade) {
-  'facultativa' => null,
-  _ => switch (e.id) {
-    'assumption_of_the_blessed_virgin_mary' => 'assumption.day',
-    'annunciation_of_the_lord' => 'annunciation',
-    _ => '${_two(e.month)}${_two(e.day)}',
-  },
-};
+String? _ownKey(SantoralEntry e) =>
+    e.readingKey ??
+    switch (e.grade) {
+      'facultativa' => null,
+      _ => switch (e.id) {
+        'assumption_of_the_blessed_virgin_mary' => 'assumption.day',
+        'annunciation_of_the_lord' => 'annunciation',
+        _ => '${_two(e.month)}${_two(e.day)}',
+      },
+    };
 
 /// Distribui o santoral no ano [y], com as transferências.
-Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
+Map<DateTime, List<_Cand>> _place(
+  Santoral s,
+  int y,
+  CalendarRules rules,
+  LiturgyLabels labels,
+) {
   final out = <DateTime, List<_Cand>>{};
   final e = easter(y);
   final palm = _plus(e, -7);
   final mercy = _plus(e, 7);
   bool inHolyWeekOrOctave(DateTime d) => !d.isBefore(palm) && !d.isAfter(mercy);
   bool impeded(DateTime d) =>
-      _temporal(d).prec <= 2 ||
+      _temporal(d, rules, labels).prec <= 2 ||
       (out[d]?.any((c) => c.c.rank == Rank.solemnity) ?? false);
 
   void add(DateTime d, _Cand c) => (out[d] ??= []).add(c);
 
-  for (final x in s.entries) {
+  // Santoral do país: o geral sem o que ele não celebra, mais o próprio
+  // (que substitui o geral de mesmo id).
+  final properIds = {for (final p in rules.proper) p.id};
+  final entries = [
+    for (final x in s.entries)
+      if (!rules.removed.contains(x.id) && !properIds.contains(x.id)) x,
+    ...rules.proper,
+  ];
+
+  for (final x in entries) {
     var date = _d(y, x.month, x.day);
     final isSunday = _wd(date) == 1;
-    switch (x.id) {
-      // Brasil: Pedro e Paulo, Assunção e Todos os Santos vão para o domingo.
-      // Pedro e Paulo: o domingo de 28/6 a 4/7 (2024 → 30/6, 2026 → 28/6,
-      // 2027 → 4/7; liturgia diária da CNBB e gcatholic.org, Brasil).
-      case 'peter_and_paul_apostles' when !isSunday:
-        date = _sundayFrom(_d(y, 6, 28));
-      case 'assumption_of_the_blessed_virgin_mary' when !isSunday:
-        date = _sundayFrom(_d(y, 8, 15));
-      // Se 2/11 (Finados) é domingo, Todos os Santos fica no sábado, 1/11
-      // (gcatholic.org, Brasil 2025).
-      case 'all_saints' when !isSunday && _wd(_d(y, 11, 2)) != 1:
-        date = _sundayFrom(_d(y, 11, 1));
+    if (rules.toSunday.contains(x.id) && !isSunday) {
+      switch (x.id) {
+        // Brasil: Pedro e Paulo, Assunção e Todos os Santos vão para o
+        // domingo. Pedro e Paulo: o domingo de 28/6 a 4/7 (2024 → 30/6,
+        // 2026 → 28/6, 2027 → 4/7; liturgia diária da CNBB e gcatholic.org).
+        case 'peter_and_paul_apostles':
+          date = _sundayFrom(_d(y, 6, 28));
+        case 'assumption_of_the_blessed_virgin_mary':
+          date = _sundayFrom(_d(y, 8, 15));
+        // Se 2/11 (Finados) é domingo, Todos os Santos fica no sábado, 1/11
+        // (gcatholic.org, Brasil 2025).
+        case 'all_saints':
+          if (!(rules.allSaintsSaturdayWhenNov2Sunday &&
+              _wd(_d(y, 11, 2)) == 1)) {
+            date = _sundayFrom(_d(y, 11, 1));
+          }
+        default:
+          date = _sundayFrom(date);
+      }
     }
     // Solenidade no mesmo dia de uma solenidade do Tempo (ex.: São João
     // Batista e Sagrado Coração em 2022 e 2033): antecipada para a véspera,
     // como a Santa Sé decidiu em 2022.
-    if (x.grade == 'solenidade' && _temporal(date).prec == 3) {
+    if (x.grade == 'solenidade' && _temporal(date, rules, labels).prec == 3) {
       date = _plus(date, -1);
     }
     // Brasil: a Imaculada Conceição no domingo do Advento fica no domingo
     // (liturgia diária da CNBB 2024; gcatholic.org, Brasil 2024 e 2030).
     final immaculateOnSunday =
-        x.id == 'immaculate_conception_of_the_blessed_virgin_mary' && isSunday;
+        rules.immaculateKeepsAdventSunday &&
+        x.id == 'immaculate_conception_of_the_blessed_virgin_mary' &&
+        isSunday;
     if (x.grade == 'solenidade' &&
         !immaculateOnSunday &&
-        _temporal(date).prec <= 2) {
+        _temporal(date, rules, labels).prec <= 2) {
       if (x.id == 'joseph_spouse_of_mary' && inHolyWeekOrOctave(date)) {
         date = _plus(palm, -1);
       } else if (x.id == 'annunciation_of_the_lord' &&
@@ -557,7 +536,7 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
       _Cand(
         Celebration(
           id: x.id,
-          name: x.name,
+          name: labels.saint(x.id, x.name),
           rank: _rankOf(x.grade),
           color: x.color,
         ),
@@ -570,10 +549,10 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
   // Memórias móveis.
   add(
     _plus(pentecost(y), 1),
-    const _Cand(
+    _Cand(
       Celebration(
         id: 'mary_mother_of_the_church',
-        name: 'Bem-aventurada Virgem Maria, Mãe da Igreja',
+        name: labels.saint('mary_mother_of_the_church', ''),
         rank: Rank.memorial,
         color: LitColor.white,
       ),
@@ -583,10 +562,10 @@ Map<DateTime, List<_Cand>> _place(Santoral s, int y) {
   );
   add(
     _plus(e, 69),
-    const _Cand(
+    _Cand(
       Celebration(
         id: 'immaculate_heart_of_mary',
-        name: 'Imaculado Coração da Virgem Maria',
+        name: labels.saint('immaculate_heart_of_mary', ''),
         rank: Rank.memorial,
         color: LitColor.white,
       ),
@@ -602,13 +581,18 @@ const _movableMemorials = {
   'immaculate_heart_of_mary',
 };
 
-LiturgicalDay dayOf(DateTime date, Santoral santoral) {
+LiturgicalDay dayOf(
+  DateTime date,
+  Santoral santoral, {
+  CalendarRules rules = brazilRules,
+  LiturgyLabels labels = const PtLabels(),
+}) {
   final day = _d(date.year, date.month, date.day);
-  final temp = _temporal(day);
+  final temp = _temporal(day, rules, labels);
   // Empate de memórias: a memória móvel de Nossa Senhora (Mãe da Igreja,
   // Imaculado Coração) vence a memória fixa (gcatholic.org, Brasil 2025).
   int movable(_Cand c) => _movableMemorials.contains(c.c.id) ? 0 : 1;
-  final cands = [...santoral._on(day)]
+  final cands = [...santoral._on(day, rules, labels)]
     ..sort((a, b) {
       final p = a.prec.compareTo(b.prec);
       return p != 0 ? p : movable(a).compareTo(movable(b));
@@ -628,14 +612,21 @@ LiturgicalDay dayOf(DateTime date, Santoral santoral) {
   ];
   var key = main.key ?? temp.key!;
   if (main.c.id == 'transfiguration_of_the_lord') {
-    key = '$key.${timeOf(day).sundayCycle}';
+    key = '$key.${timeOf(day, rules: rules).sundayCycle}';
   }
   return LiturgicalDay(
     date: day,
-    time: timeOf(day),
+    time: timeOf(day, rules: rules),
     main: main.c,
     optional: optional,
     readingsKey: key,
-    fallbackKey: main.c.rank == Rank.memorial ? temp.key : null,
+    // Brasil: só memória cai no dia de semana (comportamento antigo). Nos
+    // outros calendários, qualquer celebração do santoral sem leituras
+    // próprias (festa nacional, p. ex.) também cai no dia de semana.
+    fallbackKey:
+        main.c.rank == Rank.memorial ||
+            (rules.code != 'BR' && !identical(main, temp))
+        ? temp.key
+        : null,
   );
 }

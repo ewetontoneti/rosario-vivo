@@ -5,6 +5,11 @@ name: Telas da loja
 # uma etiqueta "telas-..." (ex.: telas-1.0.0).
 on:
   workflow_dispatch:
+    inputs:
+      idioma:
+        description: 'Idioma das fotos: pt ou es'
+        required: false
+        default: 'pt'
   push:
     tags: ['telas-*']
 
@@ -46,7 +51,7 @@ jobs:
       - name: Montar o app das fotos
         working-directory: app
         run: |
-          flutter build apk --debug --target=integration_test/telas_test.dart
+          flutter build apk --debug --target=integration_test/telas_test.dart --dart-define=IDIOMA=${{ github.event.inputs.idioma || 'pt' }}
           (cd android && ./gradlew --stop) || true
       - timeout-minutes: 25
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0

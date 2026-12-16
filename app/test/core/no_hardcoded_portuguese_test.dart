@@ -5,9 +5,9 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// Arquivos que ainda têm português dentro do código.
 const _allowedFiles = {
-  // removido na Tarefa 2 (os nomes das celebrações vão para labels_pt.dart)
-  'lib/features/liturgy/calendar.dart',
   'lib/features/liturgy/labels_pt.dart',
+  'lib/features/liturgy/labels_es.dart',
+  'lib/features/liturgy/refs_es.dart',
 };
 
 /// Uma linha com este marcador não é texto da tela (por exemplo, uma tabela

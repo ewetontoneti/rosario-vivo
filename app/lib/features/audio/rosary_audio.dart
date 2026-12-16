@@ -4,6 +4,7 @@ import 'dart:ui' show Locale;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/audio_port.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../rosary/church_mode.dart';
 import '../rosary/rosary_content.dart';
@@ -86,7 +87,10 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
   void play() {
     if (state == AudioPlayback.playing) return;
     final s = ref.read(rosarySessionProvider);
-    if (!_port.available || !ref.read(audioPrefsProvider).enabled) return;
+    if (!ref.read(audioReadyProvider) ||
+        !ref.read(audioPrefsProvider).enabled) {
+      return;
+    }
     // Modo igreja é sem som, venha o pedido da tela, do fone ou do carro.
     if (ref.read(churchModeProvider)) return;
     if (s == null || s.finished) return;
@@ -152,7 +156,7 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
       final prefs = ref.read(audioPrefsProvider);
       _show(step, playing: true);
       final ended = await _port.playClip(
-        clipAsset(step, prefs.voice),
+        clipAsset(step, prefs.voice, ref.read(appLanguageProvider)),
         speed: prefs.speed,
       );
       if (!alive()) return;
@@ -174,7 +178,9 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
 
   void _show(RosaryStep step, {required bool playing}) {
     final content = ref.read(rosaryContentProvider).value;
-    final l = lookupAppLocalizations(const Locale('pt'));
+    final l = lookupAppLocalizations(
+      Locale(ref.read(appLanguageProvider).name),
+    );
     final title = content == null
         ? ''
         : step.announce

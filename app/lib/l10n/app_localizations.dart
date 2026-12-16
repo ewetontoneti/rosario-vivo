@@ -506,6 +506,12 @@ abstract class AppLocalizations {
   /// **'As vozes são geradas por computador.'**
   String get voicesGenerated;
 
+  /// No description provided for @widgetToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje'**
+  String get widgetToday;
+
   /// No description provided for @creditsVoices.
   ///
   /// In pt, this message translates to:
@@ -1291,6 +1297,60 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Rosário Vivo – erro'**
   String get reportSubject;
+
+  /// No description provided for @languageTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Idioma'**
+  String get languageTitle;
+
+  /// No description provided for @languageAuto.
+  ///
+  /// In pt, this message translates to:
+  /// **'Automático (idioma do celular)'**
+  String get languageAuto;
+
+  /// No description provided for @languagePt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Português'**
+  String get languagePt;
+
+  /// No description provided for @languageEs.
+  ///
+  /// In pt, this message translates to:
+  /// **'Español'**
+  String get languageEs;
+
+  /// No description provided for @calendarCountryTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'País do calendário'**
+  String get calendarCountryTitle;
+
+  /// No description provided for @calendarAuto.
+  ///
+  /// In pt, this message translates to:
+  /// **'Automático'**
+  String get calendarAuto;
+
+  /// No description provided for @calendarBrazil.
+  ///
+  /// In pt, this message translates to:
+  /// **'Brasil'**
+  String get calendarBrazil;
+
+  /// No description provided for @calendarRoman.
+  ///
+  /// In pt, this message translates to:
+  /// **'Calendário Romano Geral'**
+  String get calendarRoman;
+
+  /// No description provided for @calendarCountryName.
+  ///
+  /// In pt, this message translates to:
+  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos} other{{code}}}'**
+  String calendarCountryName(String code);
 }
 
 class _AppLocalizationsDelegate

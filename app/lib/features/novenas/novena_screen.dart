@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/content_error.dart';
 import '../../core/clock.dart';
 import '../../core/current_day.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../offering/offer_throttle.dart';
 import '../offering/offering_invite_card.dart';
@@ -117,6 +118,7 @@ class _NovenaScreenState extends ConsumerState<NovenaScreen> {
               now,
               l,
               firstSeen: ref.read(offerThrottleProvider).firstSeenAt,
+              country: ref.read(calendarCountryProvider),
               novenaEnd: l.offeringInviteNovena,
             ),
           ),

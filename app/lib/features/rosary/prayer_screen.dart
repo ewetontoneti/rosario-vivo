@@ -3,11 +3,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/content_error.dart';
-import '../../core/audio_port.dart';
 import '../../core/brightness_port.dart';
 import '../../core/screen_awake.dart';
 import '../../l10n/app_localizations.dart';
 import '../audio/audio_prefs.dart';
+import '../audio/clips.dart';
 import '../audio/rosary_audio.dart';
 import 'beads_view.dart';
 import 'church_mode.dart';
@@ -49,8 +49,7 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
   /// Igreja e dormir baixam o brilho; dormir deixa a tela apagar.
   /// Carro e dormir só valem quando há voz; sem voz, a tela é a normal.
   RosaryMode _mode() =>
-      ref.read(audioPortProvider).available &&
-          ref.read(audioPrefsProvider).enabled
+      ref.read(audioReadyProvider) && ref.read(audioPrefsProvider).enabled
       ? ref.read(rosaryModeProvider)
       : RosaryMode.normal;
 
@@ -90,12 +89,11 @@ class _PrayerScreenState extends ConsumerState<PrayerScreen> {
       _applyMode();
     });
     final voiceOk =
-        ref.watch(audioPortProvider).available &&
-        ref.watch(audioPrefsProvider).enabled;
+        ref.watch(audioReadyProvider) && ref.watch(audioPrefsProvider).enabled;
     final mode = voiceOk ? ref.watch(rosaryModeProvider) : RosaryMode.normal;
     final playback = ref.watch(rosaryAudioProvider);
     final showAudio =
-        ref.watch(audioPortProvider).available &&
+        ref.watch(audioReadyProvider) &&
         ref.watch(audioPrefsProvider).enabled &&
         !ref.watch(churchModeProvider);
     // Cores escuras no modo igreja e no modo dormir.

@@ -23,7 +23,7 @@ Future<void> main() async {
     Locale(
       resolveLanguage(
         device: PlatformDispatcher.instance.locale,
-        manual: manualLanguage(prefs.getString('pref.language')),
+        manual: manualLanguage(prefs.getString(kPrefLanguage)),
       ).name,
     ),
   );

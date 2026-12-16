@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../core/brightness_port.dart';
 import '../../core/clock.dart';
 import '../../core/current_day.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../life_plan/prayer_log.dart';
 import '../offering/milestones.dart';
@@ -146,6 +147,7 @@ class _RosaryDoneScreenState extends ConsumerState<RosaryDoneScreen> {
                         ref.read(clockProvider).now(),
                         l,
                         firstSeen: _firstSeen,
+                        country: ref.read(calendarCountryProvider),
                       ) ??
                       (_full ? l.offeringInviteFullRosary : null),
                 ),

@@ -2,6 +2,12 @@
 
 Uso (fora do app; precisa de Python 3 e de um ffmpeg):
     python tool/audio/gerar_voz.py <caminho-do-ffmpeg> [--so id1,id2] [--refazer]
+        [--idioma pt|es]
+    python tool/audio/gerar_voz.py --amostra <voz_id> <arquivo.mp3>
+        (só a Ave María em espanhol, para ouvir uma voz candidata)
+
+- --idioma es: lê app/assets/conteudo/es/terco.json e grava em
+  app/assets/audio/es_<voz>/ (vozes em VOZES_ES).
 
 - Lê os textos oficiais de app/assets/conteudo/terco.json (a voz fala
   exatamente o que a tela mostra).
@@ -20,7 +26,10 @@ import urllib.request
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
-CONTEUDO = RAIZ / "app" / "assets" / "conteudo" / "terco.json"
+CONTEUDO = {
+    "pt": RAIZ / "app" / "assets" / "conteudo" / "terco.json",
+    "es": RAIZ / "app" / "assets" / "conteudo" / "es" / "terco.json",
+}
 SAIDA = RAIZ / "app" / "assets" / "audio"
 BRUTO = RAIZ / "tool" / "audio" / "bruto"
 CHAVE = RAIZ / "chave" / "elevenlabs.txt"
@@ -29,6 +38,11 @@ VOZES = {
     "leo": "EbiSUflQjzm4g7S895SC",  # Leo Antonio (masculina)
     "elena": "S4M4JhZIzYGUlDsYIOow",  # Elena Vinter (feminina)
 }
+# Vozes em espanhol (escolhidas pelo dono).
+VOZES_ES = {
+    "leo": "Wl3O9lmFSMgGFTTwuS6f",  # Martin Alvarez (masculina)
+    "elena": "2rigMbVWLdqtBSCahJFX",  # Tatiana Martin (feminina)
+}
 MODELO = "eleven_multilingual_v2"
 AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
            "use_speaker_boost": True}
@@ -36,11 +50,14 @@ AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
 ORDINAIS = ["primeiro", "segundo", "terceiro", "quarto", "quinto"]
 ADJETIVO = {"gozosos": "Gozoso", "luminosos": "Luminoso",
             "dolorosos": "Doloroso", "gloriosos": "Glorioso"}
+ORDINAIS_ES = ["primer", "segundo", "tercer", "cuarto", "quinto"]
+ADJETIVO_ES = {"gozosos": "Gozoso", "luminosos": "Luminoso",
+               "dolorosos": "Doloroso", "gloriosos": "Glorioso"}
 
 
-def falas() -> dict[str, str]:
+def falas(idioma: str = "pt") -> dict[str, str]:
     """id do arquivo -> texto falado."""
-    d = json.loads(CONTEUDO.read_text(encoding="utf-8"))
+    d = json.loads(CONTEUDO[idioma].read_text(encoding="utf-8"))
     out = {}
     for o in d["oracoes"]:
         texto = o["texto"]
@@ -50,10 +67,13 @@ def falas() -> dict[str, str]:
     for conjunto, lista in d["misterios"].items():
         for i, m in enumerate(lista):
             titulo = m["titulo"][0].lower() + m["titulo"][1:]
-            out[f"misterio_{conjunto}_{i + 1}"] = (
-                f"No {ORDINAIS[i]} Mistério {ADJETIVO[conjunto]}, "
-                f"contemplamos {titulo}."
-            )
+            if idioma == "es":
+                frase = (f"En el {ORDINAIS_ES[i]} Misterio "
+                         f"{ADJETIVO_ES[conjunto]}, contemplamos {titulo}.")
+            else:
+                frase = (f"No {ORDINAIS[i]} Mistério {ADJETIVO[conjunto]}, "
+                         f"contemplamos {titulo}.")
+            out[f"misterio_{conjunto}_{i + 1}"] = frase
     return out
 
 
@@ -84,18 +104,36 @@ def finalizar(ffmpeg: str, bruto: Path, final: Path, pausa: float) -> None:
     )
 
 
+def amostra(voz_id: str, destino: Path) -> None:
+    """Só a Ave María (em espanhol) numa voz candidata; sem acabamento."""
+    texto = falas("es")["ave_maria"]
+    chave = CHAVE.read_text(encoding="utf-8").strip()
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_bytes(gerar(chave, voz_id, texto))
+    print(f"amostra {destino} ({len(texto)} letras)")
+
+
 def main() -> None:
     args = sys.argv[1:]
     if not args:
         sys.exit(__doc__)
+    if args[0] == "--amostra":
+        amostra(args[1], Path(args[2]))
+        return
     ffmpeg = args[0]
+    idioma = args[args.index("--idioma") + 1] if "--idioma" in args else "pt"
+    vozes = VOZES_ES if idioma == "es" else VOZES
+    prefixo = "es_" if idioma == "es" else ""
+    if not vozes:
+        sys.exit("nenhuma voz configurada para este idioma")
     so = None
     if "--so" in args:
         so = set(args[args.index("--so") + 1].split(","))
     refazer = "--refazer" in args
     chave = CHAVE.read_text(encoding="utf-8").strip()
-    textos = falas()
-    for voz, voz_id in VOZES.items():
+    textos = falas(idioma)
+    for voz, voz_id in vozes.items():
+        voz = prefixo + voz
         (BRUTO / voz).mkdir(parents=True, exist_ok=True)
         (SAIDA / voz).mkdir(parents=True, exist_ok=True)
         for fid, texto in textos.items():

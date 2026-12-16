@@ -1,0 +1,856 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Novena de Navidad",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Señor Dios, Padre bueno, en estos días preparamos el corazón para celebrar el nacimiento de tu Hijo Jesús. Como María y José, queremos esperar con fe y acoger con alegría. Aparta de nosotros la prisa, el ruido y el egoísmo que le quitan sentido a la Navidad. Que nuestra casa sea un pequeño Belén, donde Jesús encuentre lugar y nadie se sienta excluido. Amén.",
+   "dias": [
+    {
+     "tema": "La larga espera",
+     "texto": "Durante siglos el pueblo de Israel esperó al Salvador prometido. Los profetas mantuvieron viva esa esperanza, incluso en los tiempos del destierro y de la tristeza. Isaías anunció: «La virgen concebirá y dará a luz un hijo, y le pondrá por nombre Emmanuel» (Is 7,14). Dios no olvida sus promesas, aunque el tiempo parezca largo. Nosotros también conocemos la espera: la curación de una enfermedad, el regreso de un hijo, la paz en una familia herida. El Adviento nos enseña a esperar sin desanimarnos, como quien mantiene encendida la lámpara. Pidamos hoy: Señor, danos paciencia y esperanza en nuestras esperas."
+    },
+    {
+     "tema": "María dice sí",
+     "texto": "En Nazaret, una joven sencilla recibió la visita del ángel Gabriel. Dios le pedía algo que no podía comprender del todo: ser la madre del Salvador. María preguntó, reflexionó y respondió con plena confianza: «Aquí está la esclava del Señor; hágase en mí según tu palabra» (Lc 1,38). Su sí abrió la puerta de la historia a Jesús. También a nosotros Dios nos pide pequeños síes cada día: servir, perdonar, esperar, ayudar. Pidamos hoy a María un corazón disponible para acoger lo que Dios quiera de nosotros."
+    },
+    {
+     "tema": "José, el hombre justo",
+     "texto": "José era un carpintero de Nazaret, prometido de María. Cuando supo que ella esperaba un hijo, quedó perturbado y pensó en retirarse en secreto, para no exponerla a la vergüenza. Pero en sueños el ángel le dijo: «José, hijo de David, no temas recibir a María, tu esposa» (Mt 1,20). José confió y la acogió en su casa. Con su silencio y su trabajo, cuidó del Hijo de Dios y de su Madre. Hoy pedimos a san José que nos enseñe a confiar en Dios incluso cuando no entendemos todo, y a proteger con ternura a quienes nos han sido confiados."
+    },
+    {
+     "tema": "La visita a Isabel",
+     "texto": "Poco después del anuncio del ángel, María partió deprisa a la montaña de Judea para visitar a su pariente Isabel, que, ya anciana, esperaba un hijo. Al oír el saludo de María, el niño saltó de alegría en el seno de Isabel, y ella exclamó: «¡Bendita tú entre las mujeres!» (Lc 1,42). María respondió con el Magníficat, un canto de gratitud a Dios. La Navidad nos invita a salir de nosotros mismos, como María, para visitar, ayudar y alegrarnos con los demás. Pidamos hoy un corazón que sepa llevar a Jesús a quien nos necesita."
+    },
+    {
+     "tema": "El viaje a Belén",
+     "texto": "Por orden del emperador, todos debían empadronarse en su ciudad de origen. José, que era de la familia de David, subió de Nazaret a Belén con María, que estaba encinta (Lc 2,4-5). Fue un viaje largo y cansado, por caminos difíciles. Dios quiso que su Hijo naciera en medio de la vida real de un pueblo: con cansancio, incertidumbre y pobreza. Muchas familias de hoy también viajan en condiciones duras, buscando un lugar donde vivir. Pidamos hoy por los migrantes, por los que no tienen techo y por quienes caminan con miedo."
+    },
+    {
+     "tema": "No había lugar",
+     "texto": "En Belén llegó para María el tiempo de dar a luz. Dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, «porque no había sitio para ellos en la posada» (Lc 2,7). El Señor del universo nació entre los pobres, sin ningún lujo. Jesús sigue llamando a la puerta de nuestro corazón. Muchas veces está lleno de prisas, de ruidos y de cosas. Pidamos hoy que, en nuestra vida, siempre haya un lugar para Jesús y para los que más lo necesitan."
+    },
+    {
+     "tema": "Los pastores",
+     "texto": "Aquella noche, unos pastores velaban sus rebaños en los campos de Belén. Eran hombres sencillos, poco tenidos en cuenta en la sociedad. A ellos se les anunció primero: «Os traigo una buena noticia, una gran alegría para todo el pueblo: hoy os ha nacido un Salvador» (Lc 2,10-11). Fueron deprisa a Belén y encontraron a María, a José y al Niño en el pesebre. Dios se revela a los humildes. Pidamos hoy un corazón sencillo, capaz de maravillarse ante Jesús y de contar a otros la alegría que hemos recibido."
+    },
+    {
+     "tema": "El canto de los ángeles",
+     "texto": "Junto al ángel apareció una multitud del ejército celestial, que alababa a Dios: «Gloria a Dios en el cielo, y en la tierra paz a los hombres que él ama» (Lc 2,14). El nacimiento de Jesús une el cielo y la tierra. La gloria de Dios y la paz de los hombres van juntas. Nuestro mundo necesita mucho esa paz, en las familias, entre los pueblos y en el corazón de cada uno. Pidamos hoy que seamos constructores de paz, empezando por nuestra casa."
+    },
+    {
+     "tema": "Dios con nosotros",
+     "texto": "San Juan resume el misterio de la Navidad en una frase: «Y el Verbo se hizo carne y habitó entre nosotros» (Jn 1,14). Dios no se quedó lejos, mirando desde arriba. Se hizo pequeño, frágil, dependiente de los cuidados de una madre. Es el Emmanuel, el Dios con nosotros. En cada alegría y en cada dolor, Jesús está a nuestro lado. En esta última noche de la novena, demos gracias por el don de su presencia y preparemos el corazón para recibirlo con alegría en la Nochebuena."
+    }
+   ],
+   "oracaoFinal": "Niño Jesús, Hijo eterno del Padre, que quisiste nacer pobre en Belén para estar cerca de nosotros, ven a vivir en nuestro corazón y en nuestro hogar. Bendice a nuestras familias, en especial a los enfermos, a los ancianos, a los que están solos y a los que pasarán esta Navidad con nostalgia. Da pan a quien tiene hambre y paz a quien vive en medio de la guerra. Que María, tu Madre, y san José, tu custodio, nos enseñen a recibirte con sencillez. Acoge la súplica que hoy te presentamos, si es para nuestro bien. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Novena a Nuestra Señora Aparecida",
+   "festa": {
+    "mes": 10,
+    "dia": 12
+   },
+   "abertura": "Señora Aparecida, Madre de Dios y Madre nuestra, aquí estamos como hijos e hijas que confían en ti. Así como fuiste encontrada en las aguas del río por pescadores sencillos, sal al encuentro de nuestra vida, con sus luchas y esperanzas. Enséñanos a escuchar a Jesús, tu Hijo, y a hacer todo lo que él nos diga. Acoge esta novena y presenta a Dios nuestras súplicas. Amén.",
+   "dias": [
+    {
+     "tema": "Las redes vacías",
+     "texto": "En 1717, tres pescadores, Domingos Garcia, João Alves y Filipe Pedroso, recibieron el encargo de conseguir pescado para la visita de una autoridad a la región de Guaratinguetá. Echaron las redes en el río Paraíba do Sul, pero durante mucho tiempo no sacaron nada. Así sucede a veces en la vida: trabajamos mucho y parece que no hay fruto. Recordamos a Pedro, que dijo a Jesús: «Maestro, nos hemos pasado la noche bregando y no hemos pescado nada; pero, por tu palabra, echaré las redes» (Lc 5,5). Pidamos hoy confianza en las noches de cansancio."
+    },
+    {
+     "tema": "Encontrada en las aguas",
+     "texto": "Al echar la red una vez más, los pescadores sacaron del río el cuerpo de una pequeña imagen de barro, sin la cabeza. Echaron de nuevo la red y apareció la cabeza. Unieron las dos partes y reconocieron a Nuestra Señora. Era una imagen sencilla, de color oscuro, que Dios quiso poner en manos de los pobres. Dios elige lo pequeño y lo humilde para manifestar su amor. Pidamos hoy a María que nos ayude a descubrir la presencia de Dios en las cosas sencillas de cada día."
+    },
+    {
+     "tema": "La pesca abundante",
+     "texto": "Después de recoger la imagen, los pescadores echaron otra vez las redes y la pesca fue tan grande que apenas podían llevar los peces. El pueblo vio en ello una señal de la bondad de Dios por intercesión de María. Recordamos el Evangelio de la pesca milagrosa, en que Jesús llena las redes de quien confía en él. Dios es generoso. Hoy damos gracias por las bendiciones recibidas y pedimos fe para esperar en él cuando todo parezca vacío."
+    },
+    {
+     "tema": "Madre del pueblo sencillo",
+     "texto": "La imagen de Nuestra Señora Aparecida es pequeña y de color oscuro. No vino de un palacio, sino de las manos de pescadores pobres. Desde el principio, fue la gente humilde quien la acogió: labradores, esclavizados, arrieros, madres de familia. En ella encontraron consuelo y esperanza. María es la Madre que se pone al lado de los que más sufren. Pidamos hoy por los pobres, los olvidados y todos los que sienten que nadie los escucha."
+    },
+    {
+     "tema": "Una oración en familia",
+     "texto": "La imagen quedó en casa de uno de los pescadores. Los vecinos comenzaron a reunirse allí para rezar el rosario ante ella. Así, antes de cualquier gran iglesia, la devoción nació en una casa sencilla, en familia y entre vecinos. Esto nos recuerda que el hogar es una pequeña iglesia. Pidamos hoy que nuestras familias vuelvan a rezar juntas, aunque sea unos minutos al día, y que María las proteja de la división y la indiferencia."
+    },
+    {
+     "tema": "La Inmaculada Concepción",
+     "texto": "La pequeña imagen encontrada en el río representa a la Inmaculada Concepción, es decir, a María preservada del pecado original desde el primer instante de su existencia, por gracia de Dios y en previsión de los méritos de Jesús. El ángel la saludó: «Alégrate, llena de gracia, el Señor está contigo» (Lc 1,28). María nos muestra lo que la gracia de Dios puede hacer en una persona. Pidamos hoy un corazón limpio y la gracia de resistir al mal."
+    },
+    {
+     "tema": "Reina y Patrona del Brasil",
+     "texto": "Con los años, la devoción a Nuestra Señora Aparecida se extendió por todo el país. En 1904 la imagen fue coronada, y en 1930 el papa Pío XI la proclamó Patrona del Brasil. María no es reina a la manera de los poderosos de este mundo; reina sirviendo, como sirvió a Isabel y a los esposos de Caná. Pidamos hoy por nuestro país y por quienes lo gobiernan, para que busquen el bien común, la justicia y la paz."
+    },
+    {
+     "tema": "Los romeros",
+     "texto": "Cada año, millones de personas acuden al Santuario de Aparecida. Muchos viajan desde lejos, algunos a pie, otros en autobús o en coche, llevando agradecimientos, súplicas y lágrimas. La peregrinación es una imagen de nuestra vida: somos caminantes hacia la casa del Padre. En el camino no estamos solos; María nos acompaña. Pidamos hoy la gracia de caminar con fe, ayudándonos unos a otros, y de llegar un día a la casa definitiva."
+    },
+    {
+     "tema": "Haced lo que él os diga",
+     "texto": "En las bodas de Caná, cuando faltó el vino, María lo notó antes que nadie y habló con Jesús. Luego dijo a los que servían: «Haced lo que él os diga» (Jn 2,5). Son las últimas palabras de María que recogen los Evangelios, y resumen toda su misión: llevarnos a Jesús. En el último día de la novena, renovemos nuestro propósito de escuchar la Palabra de Dios y ponerla en práctica. Que María nos enseñe a decir sí a su Hijo."
+    }
+   ],
+   "oracaoFinal": "Oh María Santísima, Señora de la Concepción Aparecida, Madre de Dios y Patrona del Brasil, te damos gracias por tu presencia cariñosa en la historia de nuestro pueblo. Mira a nuestras familias, a nuestros enfermos, a nuestros jóvenes y a nuestros ancianos. Consuela a los que lloran, fortalece a los desanimados y trae de vuelta a los que se alejaron de la fe. Presenta a Jesús la súplica que hoy te confiamos y ayúdanos a aceptar con serenidad la respuesta de Dios. Guarda al Brasil en la paz y la justicia. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Novena de la Inmaculada Concepción",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Dios Padre de misericordia, que preparaste a tu Hijo una morada digna preservando a la Virgen María de toda mancha de pecado, te alabamos por esta obra de tu amor. Durante esta novena queremos contemplar la belleza de María Inmaculada y aprender de ella a vivir en tu gracia. Purifica nuestro corazón y acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "Elegida desde siempre",
+     "texto": "Antes de que el mundo existiera, Dios ya pensaba en cada uno de nosotros con amor. San Pablo escribe que el Padre «nos eligió en Cristo, antes de la fundación del mundo, para que fuésemos santos e irreprochables ante él por el amor» (Ef 1,4). De modo único, Dios pensó en María como la madre de su Hijo. Hoy damos gracias porque Dios nos ha amado primero, y pedimos la gracia de vivir como hijos suyos, conscientes de nuestra dignidad."
+    },
+    {
+     "tema": "Llena de gracia",
+     "texto": "Cuando el ángel Gabriel entró en casa de María, no la llamó por su nombre, sino que le dijo: «Alégrate, llena de gracia, el Señor está contigo» (Lc 1,28). Llena de gracia quiere decir llena del amor de Dios, sin ningún espacio ocupado por el pecado. Es un regalo de Dios, no un mérito de María. Pidamos hoy que la gracia de Dios llene también nuestro corazón y lo transforme poco a poco."
+    },
+    {
+     "tema": "La primera promesa",
+     "texto": "Después del primer pecado, cuando el ser humano se escondió de Dios, el Señor no lo abandonó. Anunció que habría enemistad entre la serpiente y la mujer, entre su descendencia y la descendencia de la serpiente (Gn 3,15). La Iglesia ve en esa mujer a María, madre del Salvador, que vence al mal con la fuerza de su Hijo. Dios siempre ofrece una salida. Pidamos hoy esperanza en los momentos en que el mal parece más fuerte."
+    },
+    {
+     "tema": "La fe de la Iglesia",
+     "texto": "Durante siglos, los cristianos creyeron que María fue preservada del pecado original. El 8 de diciembre de 1854, el papa Pío IX declaró solemnemente que esa es una verdad de fe: María, desde el primer instante de su concepción, fue preservada de toda mancha de pecado, por singular gracia de Dios y en previsión de los méritos de Cristo. Damos gracias por este don a María y a toda la Iglesia, y pedimos la gracia de amar la verdad de la fe."
+    },
+    {
+     "tema": "Un corazón puro",
+     "texto": "Jesús dijo: «Dichosos los limpios de corazón, porque ellos verán a Dios» (Mt 5,8). La pureza de corazón no es solo evitar lo impuro; es tener intenciones limpias, sin falsedad, sin segundas intenciones, sin rencor guardado. María vivió así: todo en ella era transparencia ante Dios. Pidamos hoy un corazón sencillo y limpio, que sepa mirar a los demás con respeto y amar con sinceridad."
+    },
+    {
+     "tema": "La humilde esclava",
+     "texto": "María, la criatura más santa, nunca se puso por encima de los demás. Ante el ángel se llamó a sí misma esclava: «Aquí está la esclava del Señor» (Lc 1,38). En su canto de alabanza reconoció: «El Señor ha mirado la humillación de su esclava» (Lc 1,48). La santidad y la humildad van de la mano. Pidamos hoy a María que nos enseñe a servir sin buscar aplausos y a reconocer que todo lo bueno viene de Dios."
+    },
+    {
+     "tema": "La nueva Eva",
+     "texto": "Los antiguos Padres de la Iglesia comparaban a María con Eva. Eva, al oír a la serpiente, desobedeció a Dios; María, al oír al ángel, obedeció con fe. Por eso se llama a María la nueva Eva, madre de los que viven según Dios. Donde hubo desconfianza, ella puso confianza. Pidamos hoy la gracia de confiar en Dios incluso cuando no entendemos sus caminos, como confió María."
+    },
+    {
+     "tema": "Madre de todos nosotros",
+     "texto": "Desde lo alto de la cruz, Jesús miró a su Madre y al discípulo amado y dijo: «Mujer, ahí tienes a tu hijo»; y al discípulo: «Ahí tienes a tu madre» (Jn 19,26-27). En ese momento, María recibió como hijos a todos los discípulos de Jesús, es decir, a nosotros. Ella nos cuida como Madre. Pidamos hoy que nunca nos sintamos huérfanos y que sepamos acudir a María en nuestras necesidades."
+    },
+    {
+     "tema": "Señal de esperanza",
+     "texto": "En el libro del Apocalipsis aparece «una gran señal en el cielo: una mujer vestida de sol, con la luna bajo sus pies y una corona de doce estrellas sobre su cabeza» (Ap 12,1). La Iglesia ve en esa mujer también la figura de María. Ella es señal de esperanza para el pueblo de Dios que camina. Al terminar la novena, damos gracias por María Inmaculada y pedimos que su ejemplo nos ayude a vivir en la gracia de Dios cada día."
+    }
+   ],
+   "oracaoFinal": "Virgen María, concebida sin pecado, toda hermosa y llena de gracia, te alabamos por la obra maravillosa que Dios realizó en ti. Mira con bondad a quienes tantas veces caemos y nos levantamos. Ayúdanos a amar la pureza, a huir del pecado y a confiar en la misericordia de tu Hijo. Protege a nuestras familias y a la Iglesia. Recibe la súplica que te confiamos en esta novena y preséntala a Dios, que todo lo dispone para nuestro bien. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Novena a San Antonio",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Dios de bondad, que diste a san Antonio un gran amor por tu Palabra y por los pobres, te damos gracias por este amigo que el pueblo tanto quiere. En esta novena queremos aprender de él a confiar en ti, a servir a los necesitados y a buscar, por encima de todo, tu Reino. Por su intercesión, acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "Fernando de Lisboa",
+     "texto": "San Antonio nació en Lisboa, en Portugal, hacia el año 1195, y recibió en el Bautismo el nombre de Fernando. Venía de una familia acomodada y estudió en la escuela de la catedral. Siendo aún joven, sintió que Dios lo llamaba a una vida de entrega, y entró en la vida religiosa. Dios llama a cada uno a su manera y en su momento. Pidamos hoy la gracia de escuchar su llamada y de responder con generosidad."
+    },
+    {
+     "tema": "El valor de los mártires",
+     "texto": "En Coímbra, Fernando conoció a algunos frailes franciscanos, hombres pobres y alegres. En 1220 llegaron a Coímbra los cuerpos de cinco de esos frailes, muertos en Marruecos por anunciar el Evangelio. Aquel acontecimiento lo impresionó hondamente: quiso ser franciscano y entregar la vida por Cristo. Tomó entonces el nombre de Antonio. Pidamos hoy valentía para seguir a Jesús sin medias tintas."
+    },
+    {
+     "tema": "Cuando los planes cambian",
+     "texto": "Fray Antonio partió a Marruecos como misionero, pero allí cayó gravemente enfermo y tuvo que regresar. En el viaje de vuelta, una tempestad desvió el barco, que fue a parar a Sicilia, en el sur de Italia. Nada salió como había planeado, pero Dios tenía otros planes. Cuántas veces nuestros proyectos cambian. Pidamos hoy confianza en que Dios escribe derecho con renglones torcidos y nos conduce por caminos que no imaginábamos."
+    },
+    {
+     "tema": "Escondido y humilde",
+     "texto": "En 1221, Antonio participó en una gran reunión de los frailes en Asís, donde estaba también san Francisco. Nadie sabía quién era ni conocía su formación. Fue enviado a una pequeña ermita en Montepaolo, donde vivía en oración y en trabajos sencillos. No buscó brillar ni dar a conocer sus conocimientos. Pidamos hoy la gracia de la humildad, que sabe esperar su hora y servir sin ser visto."
+    },
+    {
+     "tema": "La palabra que toca",
+     "texto": "Un día, durante una ordenación en Forlì, faltó quien hiciera la predicación, y los superiores pidieron a Antonio que hablara. Todos quedaron admirados de la sabiduría y el fuego de sus palabras. Desde entonces fue enviado a predicar por Italia y Francia. Sus palabras tocaban el corazón porque nacían de una vida coherente. Pidamos hoy que nuestras palabras y nuestros ejemplos lleven a otros hacia Jesús."
+    },
+    {
+     "tema": "Amigo de la Palabra de Dios",
+     "texto": "San Antonio conocía tan bien la Biblia que parecía tenerla toda en el corazón. El propio san Francisco le escribió una carta autorizándolo a enseñar teología a los frailes, con tal de que no apagara en ellos el espíritu de oración. En 1946, el papa Pío XII lo proclamó doctor de la Iglesia. Pidamos hoy amor por la Sagrada Escritura y el deseo de leerla y meditarla con frecuencia."
+    },
+    {
+     "tema": "Padre de los pobres",
+     "texto": "San Antonio tenía gran compasión por los pobres. En sus predicaciones defendía a los explotados por usureros y cobradores injustos, y pedía a los ricos que compartieran. Por eso, a lo largo de los siglos, nació la costumbre del pan de san Antonio, una ayuda para los necesitados. Pidamos hoy un corazón generoso, atento a quienes pasan necesidad a nuestro lado."
+    },
+    {
+     "tema": "Lo que se perdió",
+     "texto": "El pueblo invoca a san Antonio para encontrar objetos perdidos. Cuenta la tradición que un novicio se llevó sin permiso un libro de salmos del santo y que, después de su oración, se sintió movido a devolverlo. Pero hay pérdidas mayores que las de objetos: la paz, la fe, la esperanza, un familiar alejado. Pidamos hoy a san Antonio que nos ayude a encontrar lo que de verdad importa y a recuperar lo que hayamos perdido."
+    },
+    {
+     "tema": "Una muerte serena",
+     "texto": "Agotado por el trabajo y la enfermedad, san Antonio murió cerca de Padua, en Italia, el 13 de junio de 1231, a los 36 años aproximadamente. Cuenta la tradición que, cerca del final, dijo a los hermanos que veía a su Señor. Su santidad era tan evidente que fue canonizado en menos de un año. Al terminar la novena, damos gracias por su ejemplo y pedimos la gracia de vivir de tal modo que un día podamos morir en paz."
+    }
+   ],
+   "oracaoFinal": "Glorioso san Antonio, sacerdote y predicador del Evangelio, amigo de los pobres y de los afligidos, acudimos a tu intercesión con confianza. Tú que amaste tanto la Palabra de Dios, ayúdanos a vivirla cada día. Cuida de nuestras familias, de los que buscan trabajo, de los enfermos y de los que han perdido la esperanza. Presenta a Jesús la súplica que traemos en el corazón y alcánzanos la gracia de aceptar la voluntad de Dios. Que, a tu ejemplo, seamos generosos con los necesitados. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Novena a San José",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Glorioso san José, esposo de la Virgen María y custodio de Jesús, te elegimos como protector de nuestra familia. Tú que cuidaste con amor al Hijo de Dios y a su Madre, cuida también de nosotros. En esta novena queremos aprender de tu silencio, de tu trabajo y de tu fe. Acoge nuestras súplicas y preséntalas a Dios. Amén.",
+   "dias": [
+    {
+     "tema": "El hombre justo",
+     "texto": "El Evangelio presenta a san José con una sola palabra: «José, su esposo, era justo» (Mt 1,19). En la Biblia, justo es el que vive según la voluntad de Dios, con rectitud y bondad. Cuando José supo que María esperaba un hijo y quiso actuar sin dañarla, mostró esa justicia llena de misericordia. Pidamos hoy un corazón recto, que busque lo que es justo sin dejar de ser compasivo."
+    },
+    {
+     "tema": "Obediente al sueño de Dios",
+     "texto": "En sueños, el ángel del Señor reveló a José que el niño que María esperaba venía del Espíritu Santo. Y el Evangelio dice: «Cuando José se despertó, hizo lo que le había mandado el ángel del Señor» (Mt 1,24). No discutió, no aplazó, no puso condiciones. Pidamos hoy la gracia de la obediencia confiada a Dios, que sabe hacia dónde nos conduce."
+    },
+    {
+     "tema": "Esposo de María",
+     "texto": "José recibió a María en su casa y vivió con ella un amor puro, respetuoso y fiel. Fue el compañero de todas las horas: en la alegría del nacimiento de Jesús, en los viajes, en las dificultades y en el trabajo de cada día. Entre los dos había confianza y cuidado mutuo. Pidamos hoy por los matrimonios y las familias, para que se amen con fidelidad y se acompañen en las alegrías y en las pruebas."
+    },
+    {
+     "tema": "Padre que acoge en Belén",
+     "texto": "José llevó a María a Belén y buscó un lugar para el nacimiento de Jesús. No encontró posada y tuvo que contentarse con un refugio pobre. Aun así, hizo lo que pudo para proteger a la madre y al niño. José dio a Jesús un nombre, un hogar y una familia. Pidamos hoy por los padres y por todos los que cuidan de otros, para que ejerzan su misión con paciencia y ternura."
+    },
+    {
+     "tema": "Protector en la huida",
+     "texto": "Cuando el rey Herodes quiso matar al niño, el ángel avisó a José en sueños, y él «se levantó, tomó al niño y a su madre de noche y se fue a Egipto» (Mt 2,14). Fue una huida precipitada, hacia una tierra extraña, con otra lengua y otras costumbres. José protegió a la familia en el exilio. Pidamos hoy por los refugiados y los perseguidos, y por quienes tienen que dejar su tierra para salvar la vida."
+    },
+    {
+     "tema": "El trabajador de Nazaret",
+     "texto": "De vuelta en Nazaret, José sostuvo a la familia con su trabajo. La gente llamaba a Jesús «el hijo del carpintero» (Mt 13,55). Con sus manos callosas, José ganaba el pan de cada día y enseñó el oficio a Jesús. El trabajo honrado es un modo de colaborar con Dios. Pidamos hoy por los trabajadores, por los desempleados y por todos los que se esfuerzan por sacar adelante a su familia."
+    },
+    {
+     "tema": "La búsqueda en el Templo",
+     "texto": "Cuando Jesús tenía doce años, la familia fue a Jerusalén para la fiesta de la Pascua. A la vuelta, se dieron cuenta de que el niño no estaba con ellos. Durante tres días, José y María lo buscaron llenos de angustia. Al encontrarlo en el Templo, María le dijo: «Tu padre y yo te buscábamos angustiados» (Lc 2,48). Pidamos hoy por los padres que sufren por sus hijos y por los jóvenes que se han alejado de casa o de la fe."
+    },
+    {
+     "tema": "El silencio de José",
+     "texto": "Los Evangelios no recogen ninguna palabra de san José. Habló con su vida: con la obediencia, el trabajo, la protección, la fidelidad. Su silencio no era vacío; estaba lleno de escucha y de oración. Vivimos en un tiempo de mucho ruido, y necesitamos silencio para oír a Dios. Pidamos hoy la gracia de reservar momentos de silencio y de oración en nuestra jornada."
+    },
+    {
+     "tema": "Patrono de la Iglesia y de la buena muerte",
+     "texto": "En 1870, el papa Pío IX declaró a san José patrono de la Iglesia universal. Así como protegió a Jesús y a María en Nazaret, hoy protege el Cuerpo de Cristo, que es la Iglesia. El pueblo cristiano lo invoca también como patrono de la buena muerte, pues se cree que murió acompañado por Jesús y María. Al terminar la novena, le pedimos que nos acompañe en la vida y en la hora de nuestra muerte."
+    }
+   ],
+   "oracaoFinal": "San José, padre adoptivo de Jesús y esposo castísimo de María, te confiamos nuestra vida y nuestra familia. Tú que conociste el cansancio del trabajo, la angustia de la huida y la alegría de ver crecer a Jesús, comprendes nuestras luchas. Protege nuestros hogares, da trabajo a quien lo necesita, sostén a los enfermos y acompaña a los que están cerca de la muerte. Presenta a Jesús la súplica que te hacemos con confianza y ayúdanos a aceptar la voluntad del Padre, como tú la aceptaste siempre. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Novena a San Judas Tadeo",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Señor Jesús, que elegiste a san Judas Tadeo para ser uno de los doce Apóstoles, te damos gracias por el testimonio de fe que nos dejó. En esta novena queremos aprender de él a perseverar en la esperanza, incluso en las situaciones difíciles. Por su intercesión, mira nuestras necesidades y fortalece nuestra confianza en ti. Amén.",
+   "dias": [
+    {
+     "tema": "Llamado entre los Doce",
+     "texto": "Jesús pasó una noche entera en oración y, al amanecer, eligió a doce discípulos para que fueran sus apóstoles. Entre ellos estaba Judas, hijo de Santiago (Lc 6,16), a quien el Evangelio de Mateo llama Tadeo (Mt 10,3). No fue elegido por ser el más importante, sino porque Jesús lo llamó. Dios nos llama también a cada uno, con nuestras fragilidades. Pidamos hoy la gracia de responder a su llamada con sencillez."
+    },
+    {
+     "tema": "Un nombre que no brillaba",
+     "texto": "Durante mucho tiempo, san Judas Tadeo fue poco recordado, tal vez porque su nombre era igual al de Judas Iscariote, el que traicionó a Jesús. Los evangelistas cuidaron de distinguirlos. Aun así, Tadeo vivió a la sombra, sin buscar protagonismo, pero fiel a Jesús. Pidamos hoy por quienes se sienten olvidados o poco valorados: Dios los conoce por su nombre."
+    },
+    {
+     "tema": "La pregunta en la Cena",
+     "texto": "En la última Cena, Jesús dijo que se manifestaría a sus discípulos. Judas, no el Iscariote, le preguntó: «Señor, ¿qué ha pasado para que a nosotros te vayas a manifestar y no al mundo?» (Jn 14,22). Jesús respondió: «El que me ama guardará mi palabra, y mi Padre lo amará, y vendremos a él y haremos morada en él». Pidamos hoy amar a Jesús de verdad, guardando su palabra."
+    },
+    {
+     "tema": "Testigo de la Resurrección",
+     "texto": "Después de la muerte de Jesús, los apóstoles se llenaron de miedo y se encerraron. Pero el Señor resucitado se les apareció y les dio la paz. San Judas Tadeo estuvo entre los que vieron a Jesús vivo. Después, junto con María y los demás discípulos, esperó en oración al Espíritu Santo. Pidamos hoy que la alegría de la Resurrección venza nuestros miedos y nos dé valor para dar testimonio."
+    },
+    {
+     "tema": "Misionero del Evangelio",
+     "texto": "Después de Pentecostés, los apóstoles partieron a anunciar a Jesús en muchas tierras. Cuenta la tradición que san Judas Tadeo predicó el Evangelio en regiones de Oriente, muchas veces junto a san Simón, con quien la Iglesia lo celebra el mismo día, el 28 de octubre. Pidamos hoy por los misioneros y por todos los que anuncian el Evangelio con su palabra y con su vida."
+    },
+    {
+     "tema": "Manteneos en el amor de Dios",
+     "texto": "La tradición de la Iglesia atribuye a san Judas la breve carta que lleva su nombre en el Nuevo Testamento. En ella, el autor exhorta a los cristianos a permanecer firmes en la fe recibida y dice: «Manteneos en el amor de Dios, aguardando la misericordia de nuestro Señor Jesucristo» (Jds 21). Pidamos hoy perseverancia en la fe, sobre todo cuando es difícil."
+    },
+    {
+     "tema": "Fiel hasta el final",
+     "texto": "Cuenta la tradición que san Judas Tadeo dio la vida por Cristo y murió como mártir. Los detalles no se conocen con certeza, pero la Iglesia siempre lo ha venerado como apóstol fiel hasta el final. Siguió a Jesús no solo en los días hermosos, sino también en las pruebas. Pidamos hoy fidelidad en lo pequeño de cada día y fortaleza en las dificultades."
+    },
+    {
+     "tema": "Esperanza en las causas difíciles",
+     "texto": "Con el tiempo, el pueblo empezó a invocar a san Judas Tadeo en las causas difíciles y en las situaciones que parecen sin salida: enfermedades graves, deudas, problemas familiares, angustias que quitan el sueño. Esta devoción nace de la fe en que, para Dios, nada es imposible. Pidamos hoy esperanza, y la gracia de poner nuestras preocupaciones en las manos de Dios con confianza."
+    },
+    {
+     "tema": "Gratitud y confianza",
+     "texto": "Al final de esta novena, volvemos el corazón hacia la gratitud. ¡Cuántas veces nos ha socorrido Dios! Muchas gracias han pasado inadvertidas: un peligro evitado, una ayuda que llegó a tiempo, una persona que nos tendió la mano. La gratitud abre el corazón a la confianza. Demos gracias a Dios y a san Judas Tadeo, y sigamos adelante con esperanza, seguros de que el Señor nos acompaña."
+    }
+   ],
+   "oracaoFinal": "San Judas Tadeo, apóstol de Jesús y servidor fiel, te invocamos con confianza. Tú que conviviste con el Señor y diste testimonio de él hasta el final, mira nuestras aflicciones y dificultades. Intercede por nosotros ante Dios, para que, en las horas de angustia, no perdamos la fe ni la esperanza. Ayúdanos en las causas difíciles, pero sobre todo ayúdanos a amar a Jesús y a vivir su palabra. Presenta nuestra súplica y alcánzanos la gracia de aceptar su santa voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Novena a Santa Rita de Casia",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Señor Dios, que concediste a santa Rita la gracia de amarte como hija, esposa, madre, viuda y religiosa, te damos gracias por su ejemplo de paciencia y de perdón. En esta novena queremos aprender de ella a llevar la cruz con amor y a confiar en ti en las horas más difíciles. Por su intercesión, acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "Una infancia de oración",
+     "texto": "Santa Rita nació hacia 1381, en Roccaporena, un pequeño pueblo de montaña cerca de Casia, en Italia. Cuenta la tradición que sus padres ya eran mayores cuando nació y que la recibieron como un regalo de Dios. Creció en un hogar sencillo, donde se rezaba, y desde niña amó la oración. Pidamos hoy por las familias, para que sean escuela de fe y de oración para los más pequeños."
+    },
+    {
+     "tema": "Esposa paciente",
+     "texto": "Siendo aún joven, Rita se casó con Pablo Mancini, según la costumbre de la época, por voluntad de sus padres. Cuenta la tradición que el marido tenía mal carácter y a veces era violento. Rita respondió con paciencia, oración y bondad, y con el tiempo su esposo cambió. Hoy rezamos por los matrimonios que pasan dificultades y por las personas que sufren maltrato, para que encuentren ayuda, protección y paz."
+    },
+    {
+     "tema": "Madre dedicada",
+     "texto": "Rita y Pablo tuvieron dos hijos. Ella los educó con cariño y procuró enseñarles el temor de Dios. Como toda madre, sufrió por las preocupaciones y los peligros que rodeaban a sus hijos, sobre todo en una época de muchas disputas entre familias. Pidamos hoy por las madres y los padres, y por los hijos, para que se cuiden con amor y se encomienden siempre a Dios."
+    },
+    {
+     "tema": "El perdón que libera",
+     "texto": "Un día, Pablo fue asesinado, víctima de las rivalidades entre familias. Rita quedó viuda y sufrió un dolor inmenso. En aquel tiempo la costumbre era la venganza. Pero Rita perdonó a los asesinos de su marido y temía que sus hijos quisieran vengarse. El perdón no borra el dolor, pero libera el corazón del rencor. Pidamos hoy la gracia de perdonar a quien nos ha herido."
+    },
+    {
+     "tema": "Constructora de paz",
+     "texto": "Viuda y sin sus hijos, Rita deseó entrar en el monasterio de las agustinas de Santa María Magdalena, en Casia. Cuenta la tradición que al principio no fue aceptada, y que uno de los motivos era la enemistad entre su familia y la de los asesinos de su marido. Rita trabajó por la reconciliación, y al final fue recibida. Pidamos hoy ser constructores de paz allí donde vivimos."
+    },
+    {
+     "tema": "La vida en el monasterio",
+     "texto": "En el monasterio, Rita vivió unos cuarenta años de oración, trabajo y obediencia, siguiendo la regla de san Agustín. Cuenta la tradición que la superiora, para probar su obediencia, le mandó regar todos los días un tronco seco, y que con el tiempo el tronco echó brotes. Es un signo de que la obediencia humilde da fruto. Pidamos hoy constancia en el bien, aunque no veamos resultados."
+    },
+    {
+     "tema": "La espina de la cruz",
+     "texto": "Santa Rita tenía una profunda devoción a la Pasión de Jesús. Cuenta la tradición que, después de oír un sermón sobre los sufrimientos del Señor, mientras rezaba ante el crucifijo, recibió en la frente una herida, como una espina de la corona de Cristo, que llevó durante años. Al unirse así a Jesús, aprendió a ofrecer su dolor. Pidamos hoy la gracia de unir nuestros sufrimientos a los de Cristo."
+    },
+    {
+     "tema": "La rosa en invierno",
+     "texto": "Cuenta la tradición que, ya enferma en los últimos tiempos de su vida, santa Rita pidió a una pariente que le trajera una rosa del jardín de su antigua casa en Roccaporena. Era invierno, y aun así la pariente habría encontrado una rosa florecida. Por eso se bendicen rosas el día de santa Rita. Pidamos hoy que Dios haga florecer esperanza donde parece haber solo invierno."
+    },
+    {
+     "tema": "Santa de las causas imposibles",
+     "texto": "Santa Rita murió el 22 de mayo de 1457, en el monasterio de Casia. Desde entonces, multitudes visitan su sepulcro. Fue canonizada en 1900 por el papa León XIII. El pueblo la llama santa de las causas imposibles, porque ella misma vivió situaciones muy difíciles y no perdió la fe. Al terminar la novena, ponemos en sus manos nuestra súplica, confiando en que para Dios nada es imposible."
+    }
+   ],
+   "oracaoFinal": "Santa Rita de Casia, esposa, madre, viuda y religiosa, que conociste las alegrías y los dolores de la vida, acudimos a ti con confianza. Tú que perdonaste de corazón y trabajaste por la paz, ayúdanos a vencer el rencor y a construir la reconciliación en nuestras familias. Cuida de los que sufren enfermedad, violencia y duelo. Presenta a Jesús crucificado la súplica que traemos, aunque parezca difícil, y alcánzanos la gracia de confiar en su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Novena a Nuestra Señora de la Medalla Milagrosa",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "Oh María, concebida sin pecado, ruega por nosotros que recurrimos a ti. Madre de Dios y Madre nuestra, que quisiste recordar al mundo tu amor y tu intercesión, nos ponemos bajo tu mirada. En esta novena, ayúdanos a abrir el corazón a las gracias de Dios y a vivir como verdaderos hijos. Presenta a Jesús nuestras necesidades. Amén.",
+   "dias": [
+    {
+     "tema": "Una niña sin madre",
+     "texto": "Catalina Labouré nació en 1806, en una familia de agricultores de Francia. Cuando tenía nueve años murió su madre. Se cuenta que, en ese tiempo de dolor, la pequeña Catalina tomó una imagen de la Virgen y le pidió que fuera su madre. María no la defraudó. Pidamos hoy por los huérfanos y por todos los que han perdido a un ser querido, para que sientan el consuelo de Dios y la ternura de María."
+    },
+    {
+     "tema": "La Madre que sale al encuentro",
+     "texto": "En 1830, en París, en la capilla de las Hijas de la Caridad de la calle du Bac, la joven hermana Catalina vio a la Virgen. Según su relato, María le habló con bondad y le confió una misión. La Iglesia reconoció estas apariciones, y Catalina fue canonizada en 1947. María sale al encuentro de los sencillos. Pidamos hoy un corazón humilde, capaz de reconocer la presencia de Dios."
+    },
+    {
+     "tema": "Manos llenas de gracias",
+     "texto": "El 27 de noviembre de 1830, santa Catalina vio a la Virgen con las manos extendidas, de las que salían rayos de luz. Según su relato, María explicó que esos rayos eran las gracias que ella alcanza para las personas que se las piden. Muchas gracias quedan sin recibir porque no las pedimos. Pidamos hoy con confianza lo que necesitamos, sobre todo la gracia de amar más a Dios y al prójimo."
+    },
+    {
+     "tema": "Concebida sin pecado",
+     "texto": "Alrededor de la imagen que vio Catalina estaban escritas las palabras: «Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti». Veinticuatro años después, en 1854, la Iglesia proclamó el dogma de la Inmaculada Concepción. Esta oración sencilla se ha repetido durante generaciones. Pidamos hoy a María que nos ayude a vivir libres del pecado y que su ejemplo nos anime a la santidad."
+    },
+    {
+     "tema": "El mal vencido",
+     "texto": "En la imagen de la medalla, la Virgen aparece de pie sobre el globo, aplastando la cabeza de una serpiente. Es un recuerdo de la promesa de Dios al comienzo de la historia, cuando anunció la enemistad entre la serpiente y la mujer (Gn 3,15). La victoria es de Cristo, y María participa de ella. Pidamos hoy fortaleza contra las tentaciones y confianza en que el bien vence al mal."
+    },
+    {
+     "tema": "Al pie de la cruz",
+     "texto": "En el reverso de la medalla aparece la letra M, inicial de María, unida a una cruz. Esta señal recuerda que María estuvo siempre unida a Jesús, de modo especial en el Calvario. El Evangelio dice: «Junto a la cruz de Jesús estaba su madre» (Jn 19,25). Ella sabe lo que es sufrir. Pidamos hoy por los que viven momentos de dolor, para que sientan a María a su lado, como Madre."
+    },
+    {
+     "tema": "Los dos corazones",
+     "texto": "Debajo de la letra M, en la medalla, hay dos corazones: el Corazón de Jesús, rodeado de espinas, y el Corazón de María, atravesado por una espada. La espada recuerda la profecía del anciano Simeón: «A ti, una espada te traspasará el alma» (Lc 2,35). Los dos corazones hablan de un amor que se entrega hasta el final. Pidamos hoy un corazón semejante al de Jesús y María, capaz de amar y de sufrir por amor."
+    },
+    {
+     "tema": "Doce estrellas",
+     "texto": "Alrededor de la letra M y de los dos corazones hay doce estrellas. Recuerdan a los doce apóstoles, fundamento de la Iglesia, y a la mujer descrita en el Apocalipsis, con una corona de doce estrellas (Ap 12,1). María es Madre de la Iglesia. Estuvo con los apóstoles en el Cenáculo, en oración. Pidamos hoy por la Iglesia, por el papa y por los obispos, para que sean fieles al Evangelio."
+    },
+    {
+     "tema": "Un signo, no un amuleto",
+     "texto": "La medalla se acuñó en 1832 y pronto se difundió durante una grave epidemia en París. Tantas gracias se atribuyeron a la intercesión de María que el pueblo empezó a llamarla Medalla Milagrosa. Santa Catalina, por su parte, guardó silencio y siguió sirviendo a los enfermos y ancianos en su comunidad. La medalla no es un amuleto, sino un signo que nos invita a la oración y a la confianza en Dios. Al terminar la novena, pidamos vivir con fe sencilla y servicial, como ella."
+    }
+   ],
+   "oracaoFinal": "Virgen María, Nuestra Señora de la Medalla Milagrosa, Madre de Jesús y Madre nuestra, llenos de confianza nos ponemos ante ti. Extiende sobre nosotros tus manos, que interceden ante Dios por todos tus hijos. Alcánzanos las gracias que más necesitamos para el cuerpo y para el alma, sobre todo la fe firme, la esperanza viva y el amor sincero. Cuida de los enfermos, de los pecadores y de los que están lejos de Dios. Presenta nuestra súplica a tu Hijo, según su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Novena a Nuestra Señora del Carmen",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Virgen María, Señora del Monte Carmelo, Madre y hermana de todos los que desean vivir en la presencia de Dios, nos ponemos bajo tu protección. Revístenos con tu bondad y enséñanos el camino de la oración. En esta novena queremos aprender de ti a escuchar a Dios y a servir a los hermanos. Presenta a tu Hijo nuestras súplicas. Amén.",
+   "dias": [
+    {
+     "tema": "El monte Carmelo",
+     "texto": "El Carmelo es un monte de Tierra Santa, cerca del mar, conocido en la Biblia por su belleza y por haber sido lugar de oración. Allí el profeta Elías defendió la fe en el único Dios y rezó con confianza. Ese monte se convirtió en símbolo de la vida de oración y de la fidelidad al Señor. Pidamos hoy la gracia de buscar a Dios en el silencio de cada día y de escuchar su voz."
+    },
+    {
+     "tema": "La pequeña nube",
+     "texto": "Después de una larga sequía, Elías subió a lo alto del Carmelo y rezó con el rostro entre las rodillas. Mandó a su criado mirar hacia el mar siete veces. A la séptima, apareció una nubecilla, pequeña como la palma de una mano (1 Re 18,44), y luego llegó la lluvia. Los cristianos han visto en esa nubecilla una imagen de María, por quien nos llegó la gracia. Pidamos hoy perseverancia en la oración, aunque la respuesta tarde."
+    },
+    {
+     "tema": "Los ermitaños del Carmelo",
+     "texto": "A finales del siglo XII, algunos cristianos se establecieron en el monte Carmelo como ermitaños, inspirados en el ejemplo de Elías. Vivían en oración, meditando día y noche la Palabra de Dios, y levantaron una capilla dedicada a la Virgen María. Así nació la Orden del Carmen, que desde el principio tuvo a María como patrona. Pidamos hoy un corazón que se deje formar por la Palabra de Dios."
+    },
+    {
+     "tema": "María, maestra de oración",
+     "texto": "Los carmelitas siempre han visto en María el modelo de la vida de oración. El Evangelio dice que ella «conservaba todas estas cosas, meditándolas en su corazón» (Lc 2,19). María escucha, medita y responde con su vida. No hace falta hablar mucho para rezar: basta estar delante de Dios con amor. Pidamos hoy a María que nos enseñe a orar con sencillez y constancia."
+    },
+    {
+     "tema": "El vestido de María",
+     "texto": "El escapulario es una parte del hábito de los carmelitas, una especie de delantal sobre los hombros. Con el tiempo, la Iglesia permitió que también los fieles laicos lo usaran, como signo de pertenencia a María y de deseo de vivir como ella. La tradición lo recuerda como un signo de protección materna. Pidamos hoy que, al usarlo, recordemos que estamos llamados a imitar las virtudes de María."
+    },
+    {
+     "tema": "Un compromiso de vida",
+     "texto": "El escapulario es un sacramental, es decir, un signo sagrado aprobado por la Iglesia que nos dispone a recibir la gracia de Dios. No es un amuleto ni una garantía automática; es una invitación a vivir el Evangelio como María: con fe, humildad y servicio. Quien lo usa se compromete a una vida cristiana coherente. Pidamos hoy fidelidad en las pequeñas cosas de cada día."
+    },
+    {
+     "tema": "Los santos del Carmelo",
+     "texto": "La familia del Carmen ha dado grandes santos a la Iglesia. Santa Teresa de Ávila, en el siglo XVI, renovó la vida carmelita y enseñó que la oración es un trato de amistad con Dios. San Juan de la Cruz fue poeta y maestro espiritual. Santa Teresa del Niño Jesús mostró el camino de la confianza. Pidamos hoy que sus ejemplos nos animen a buscar la santidad en lo cotidiano."
+    },
+    {
+     "tema": "Flor del Carmelo",
+     "texto": "Los carmelitas llaman a María Flor del Carmelo y Estrella del Mar. Flor, porque es la más bella de las criaturas, toda pura y llena de gracia. Estrella, porque guía a los que navegan en medio de tormentas. En los momentos de dificultad, miramos a María y recobramos la esperanza. Pidamos hoy que ella ilumine nuestro camino y nos conduzca a Jesús."
+    },
+    {
+     "tema": "Hacia el encuentro con Dios",
+     "texto": "La tradición del Carmen siempre ha confiado a María la hora de la muerte y la purificación de las almas. Los fieles que usan el escapulario piden que ella los acompañe hasta el encuentro con Dios. Al terminar la novena, ofrecemos también nuestras oraciones por los difuntos y pedimos a la Virgen del Carmen que nos acompañe en el camino hacia la casa del Padre."
+    }
+   ],
+   "oracaoFinal": "Santísima Virgen del Carmen, Madre y Flor del Carmelo, confiamos en tu protección. Tú que guardabas todo en tu corazón, enséñanos a orar y a escuchar a Dios en el silencio. Cuida de nuestras familias, de los enfermos, de los que viven en soledad y de los que se acercan al final de su vida. Cúbrenos con tu manto de ternura y acompáñanos en el camino hacia el encuentro con Dios. Presenta a Jesús la súplica que hoy te confiamos, y alcánzanos la gracia de cumplir su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Novena a Nuestra Señora de Fátima",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Virgen María, Nuestra Señora de Fátima, Señora del Rosario, que visitaste a tres niños sencillos para llamar al mundo a la oración y a la conversión, nos ponemos ante ti con confianza. En esta novena, queremos escuchar tu mensaje y vivirlo. Enséñanos a rezar, a pedir perdón y a amar a Jesús. Presenta a Dios nuestras súplicas. Amén.",
+   "dias": [
+    {
+     "tema": "Tres pastorcitos",
+     "texto": "En 1917, en una aldea pobre de Portugal llamada Fátima, tres niños cuidaban ovejas: Lucía, de diez años, y sus primos Francisco, de nueve, y Jacinta, de siete. Eran niños sencillos, que rezaban el rosario y no sabían leer. Dios los eligió para llevar un mensaje al mundo. Dios se manifiesta a los pequeños. Pidamos hoy un corazón sencillo y abierto a su voluntad."
+    },
+    {
+     "tema": "No tengáis miedo",
+     "texto": "El 13 de mayo de 1917, en la Cova da Iria, los niños vieron a una Señora vestida de blanco, más brillante que el sol. Según el relato de Lucía, la Señora les dijo que no tuvieran miedo y les pidió que volvieran allí el día 13 de los meses siguientes. Cuando Dios se acerca, nos tranquiliza. Pidamos hoy valor para escuchar a Dios y superar nuestros miedos."
+    },
+    {
+     "tema": "El rosario de cada día",
+     "texto": "En todas las apariciones, Nuestra Señora pidió que se rezara el rosario todos los días, por la paz del mundo y el fin de la guerra. En octubre se presentó como la Señora del Rosario. El rosario es una oración sencilla que nos lleva a contemplar la vida de Jesús con los ojos de María. Pidamos hoy la gracia de rezarlo con fidelidad y de convertirlo en una costumbre familiar."
+    },
+    {
+     "tema": "Conversión y penitencia",
+     "texto": "El mensaje de Fátima repite la llamada del Evangelio: «Convertíos y creed en la Buena Noticia» (Mc 1,15). Nuestra Señora pidió oración y sacrificios por la conversión de los pecadores. Hacer penitencia es aceptar con amor las pequeñas cruces de cada día y ofrecerlas a Dios. Pidamos hoy un corazón dispuesto a cambiar y a ofrecer lo cotidiano por el bien de los demás."
+    },
+    {
+     "tema": "El Inmaculado Corazón",
+     "texto": "En Fátima, Nuestra Señora habló de su Inmaculado Corazón y pidió que los fieles se consagraran a él. El Corazón de María es su amor de madre, totalmente unido a Jesús. Quien se acerca a él, encuentra el camino hacia el Hijo. Pidamos hoy que María guarde nuestro corazón, lo libre del mal y lo llene de amor a Dios y al prójimo."
+    },
+    {
+     "tema": "San Francisco Marto",
+     "texto": "Francisco era un niño tranquilo, a quien le gustaba rezar solo. Después de las apariciones, deseaba sobre todo consolar a Nuestro Señor, a quien veía triste por los pecados de los hombres. Enfermó de gripe y murió en 1919, con apenas diez años. Fue canonizado en 2017. Pidamos hoy por los niños y por los que sufren enfermedades, para que vivan en paz y confianza."
+    },
+    {
+     "tema": "Santa Jacinta Marto",
+     "texto": "Jacinta era la más pequeña de los tres, alegre y llena de vida. Después de las apariciones, se volvió muy generosa. Tenía gran compasión por los pecadores y rezaba y se sacrificaba por ellos. Enfermó gravemente y murió en 1920, a los nueve años, en un hospital de Lisboa. Fue canonizada en 2017. Pidamos hoy un corazón compasivo, que sepa rezar por quienes más lo necesitan."
+    },
+    {
+     "tema": "Lucía, la larga fidelidad",
+     "texto": "Lucía vivió muchos años después de sus primos. Se hizo religiosa y, más tarde, monja carmelita en Coímbra, donde vivió en oración hasta su muerte, en 2005, a los 97 años. Durante toda su vida fue fiel al mensaje que recibió y lo transmitió con humildad. Pidamos hoy la gracia de la perseverancia en la fe y en la misión que Dios nos ha confiado."
+    },
+    {
+     "tema": "La señal y la paz",
+     "texto": "El 13 de octubre de 1917, una gran multitud se reunió en la Cova da Iria, bajo la lluvia. Muchos testigos relataron que el sol pareció girar y que la lluvia cesó, mientras los niños veían a la Virgen. La Iglesia reconoció después las apariciones como dignas de fe. Al terminar la novena, pedimos la paz del mundo y la gracia de vivir cada día con fe, oración y esperanza."
+    }
+   ],
+   "oracaoFinal": "Santísima Virgen, Madre de Dios y Madre nuestra, que en Fátima nos pediste oración, penitencia y conversión, te damos gracias por tu amor de Madre. Ayúdanos a rezar el rosario cada día, a ofrecer nuestros sacrificios por los pecadores y a vivir según el Evangelio. Pide por la paz del mundo, por las familias, por los enfermos y por los que están lejos de Dios. Presenta a tu Hijo la súplica que hoy te confiamos, y alcánzanos la gracia de cumplir su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Novena al Sagrado Corazón de Jesús",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Señor Jesús, que nos amaste hasta el extremo y nos mostraste tu Corazón abierto, aquí estamos ante ti. En esta novena queremos conocer mejor tu amor, agradecer tu misericordia y reparar nuestras faltas. Enséñanos a ser mansos y humildes como tú, y a confiar siempre en tu bondad. Acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "El costado abierto",
+     "texto": "Cuando Jesús ya había muerto en la cruz, «uno de los soldados le atravesó el costado con una lanza, y al punto salió sangre y agua» (Jn 19,34). Los santos de la Iglesia han visto en el costado abierto de Cristo la fuente de la que nace la vida: el Bautismo y la Eucaristía. Su Corazón está siempre abierto para acogernos. Pidamos hoy la gracia de acercarnos a él con confianza."
+    },
+    {
+     "tema": "Manso y humilde",
+     "texto": "Jesús dijo: «Venid a mí todos los que estáis cansados y agobiados, y yo os aliviaré. Aprended de mí, que soy manso y humilde de corazón, y encontraréis descanso para vuestras almas» (Mt 11,28-29). En su Corazón encontramos descanso. Pidamos hoy que nos enseñe a ser mansos, a no responder con violencia y a vivir con humildad."
+    },
+    {
+     "tema": "Compasión por las multitudes",
+     "texto": "El Evangelio cuenta que Jesús, al ver a las multitudes, «sintió compasión de ellas, porque estaban extenuadas y abatidas, como ovejas que no tienen pastor» (Mt 9,36). El Corazón de Jesús se conmueve ante el sufrimiento. Su compasión no es una emoción pasajera, sino un amor que actúa. Pidamos hoy un corazón sensible al dolor ajeno y dispuesto a ayudar."
+    },
+    {
+     "tema": "El Buen Pastor",
+     "texto": "Jesús se presentó como el Buen Pastor: «Yo soy el buen pastor. El buen pastor da la vida por las ovejas» (Jn 10,11). Conoce a cada oveja por su nombre y sale a buscar la que se ha perdido. Su Corazón no se cansa de buscarnos. Pidamos hoy la gracia de escuchar su voz y de dejarnos encontrar cuando nos hayamos alejado."
+    },
+    {
+     "tema": "El Padre que sale al encuentro",
+     "texto": "Para mostrar cómo es el corazón de Dios, Jesús contó la parábola del hijo que se marchó de casa y lo gastó todo. Cuando volvió, «cuando todavía estaba lejos, su padre lo vio y se conmovió; corrió, se le echó al cuello y lo cubrió de besos» (Lc 15,20). Así es el amor de Dios. Pidamos hoy la confianza de volver a él, sea cual sea nuestro pasado."
+    },
+    {
+     "tema": "El Corazón en la Eucaristía",
+     "texto": "La noche en que fue entregado, Jesús tomó el pan y dijo: «Esto es mi cuerpo, que se entrega por vosotros» (Lc 22,19). En la Eucaristía, el Corazón de Jesús sigue latiendo por nosotros. Allí se hace alimento, compañía y consuelo. Pidamos hoy un amor más grande por la Misa y por la adoración al Santísimo Sacramento."
+    },
+    {
+     "tema": "Santa Margarita María",
+     "texto": "En el siglo XVII, en Francia, santa Margarita María de Alacoque, religiosa de la Visitación, recibió revelaciones en las que Jesús le mostraba su Corazón lleno de amor por los hombres y poco correspondido. Así se difundió la devoción al Sagrado Corazón, con la comunión de los primeros viernes. Pidamos hoy que sepamos responder al amor de Jesús con nuestro amor."
+    },
+    {
+     "tema": "Consolar y reparar",
+     "texto": "Reparar quiere decir ofrecer amor donde hubo indiferencia, arreglar con el bien lo que el mal estropeó. Cuando vemos el mundo herido por tanta violencia, podemos ofrecer a Jesús nuestras oraciones, sacrificios y buenas obras, para consolar su Corazón y ayudar a nuestros hermanos. Pidamos hoy la gracia de ser instrumentos de reconciliación y de consuelo."
+    },
+    {
+     "tema": "Confianza y consagración",
+     "texto": "Muchas familias tienen en casa una imagen del Sagrado Corazón de Jesús y se han consagrado a él. Consagrarse es decir: Señor, esta casa es tuya, nuestra vida es tuya. Al terminar la novena, renovamos nuestra confianza en el Corazón de Jesús y le ofrecemos nuestras familias, nuestro trabajo y nuestras esperanzas. Que su amor nos acompañe todos los días."
+    }
+   ],
+   "oracaoFinal": "Sagrado Corazón de Jesús, fuente de vida y de santidad, en ti ponemos nuestra confianza. Tú que acoges a los cansados y agobiados, consuela a los que sufren y perdona a los que se arrepienten. Bendice a nuestras familias, a nuestros enfermos y a los que están solos. Haz nuestro corazón semejante al tuyo, manso y humilde, capaz de amar y de perdonar. Presenta al Padre la súplica que hoy te confiamos y concédenos la gracia de cumplir su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Novena al Espíritu Santo",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Ven, Espíritu Santo, llena el corazón de tus fieles y enciende en ellos el fuego de tu amor. Como los Apóstoles reunidos con María en el Cenáculo, queremos en estos nueve días esperar tu venida en oración. Ábrenos a tus dones, danos luz para conocer la voluntad de Dios y fuerza para cumplirla. Acoge nuestra súplica. Amén.",
+   "dias": [
+    {
+     "tema": "Con María en el Cenáculo",
+     "texto": "Después de que Jesús subió al cielo, los Apóstoles volvieron a Jerusalén y se reunieron en la sala de arriba. «Todos ellos perseveraban unánimes en la oración, junto con algunas mujeres, con María, la madre de Jesús, y con sus hermanos» (Hch 1,14). Así comenzó la espera del Espíritu Santo. Pidamos hoy la gracia de rezar en comunión con la Iglesia y con María, abiertos a lo que Dios quiera darnos."
+    },
+    {
+     "tema": "El don de sabiduría",
+     "texto": "El profeta Isaías anunció que sobre el Mesías reposaría el Espíritu del Señor: espíritu de sabiduría e inteligencia, de consejo y fortaleza, de ciencia y temor del Señor (Is 11,2). La sabiduría es el don de saborear las cosas de Dios y ver la vida como él la ve. No es solo saber mucho, sino saber lo que realmente importa. Pidamos hoy ese don."
+    },
+    {
+     "tema": "El don de entendimiento",
+     "texto": "El don de entendimiento nos ayuda a comprender por dentro las verdades de la fe. No se trata de explicarlo todo, sino de percibir el sentido profundo de la Palabra de Dios. Los discípulos de Emaús, cuando Jesús les explicó las Escrituras, sintieron que les ardía el corazón (Lc 24,32). Pidamos hoy que el Espíritu abra nuestra mente para comprender el Evangelio."
+    },
+    {
+     "tema": "El don de consejo",
+     "texto": "Todos los días tomamos decisiones, pequeñas y grandes: qué decir, cómo actuar, qué camino seguir. El don de consejo nos ayuda a elegir bien, de acuerdo con la voluntad de Dios. Es como una voz suave que nos orienta cuando dudamos. Pidamos hoy al Espíritu Santo luz para discernir y valor para decidir lo que es justo, aunque cueste."
+    },
+    {
+     "tema": "El don de fortaleza",
+     "texto": "Antes de Pentecostés, los Apóstoles tenían miedo. Después de recibir el Espíritu Santo, Pedro anunció a Jesús ante la multitud sin ningún temor (Hch 2,14). El don de fortaleza nos da valor para vivir la fe, resistir las dificultades y no abandonar el bien. Pidamos hoy fuerza para ser fieles en las pruebas y para dar testimonio de Cristo."
+    },
+    {
+     "tema": "El don de ciencia",
+     "texto": "El don de ciencia nos ayuda a ver las criaturas y los acontecimientos a la luz de Dios. Nos enseña a usar bien las cosas del mundo, sin apegarnos a ellas como si fueran lo último. Todo es don de Dios y nos conduce a él. Pidamos hoy un corazón agradecido y libre, que sepa usar los bienes con sencillez y compartirlos."
+    },
+    {
+     "tema": "El don de piedad",
+     "texto": "El don de piedad despierta en nosotros el cariño de hijos hacia Dios. Por el Espíritu podemos llamar a Dios Padre con confianza. San Pablo escribe: «Habéis recibido un espíritu de hijos adoptivos, en el que clamamos: ¡Abba, Padre!» (Rm 8,15). También nos hace tratar a los demás como hermanos. Pidamos hoy ese afecto filial y fraterno."
+    },
+    {
+     "tema": "El don de temor de Dios",
+     "texto": "El temor de Dios no es miedo a Dios. Es el respeto amoroso de quien reconoce la grandeza del Señor y no quiere ofenderlo, como un hijo que no quiere disgustar a su padre. Este don nos protege del orgullo y nos hace conscientes de nuestra dependencia de Dios. Pidamos hoy ese respeto filial que nos mantiene en el camino del bien."
+    },
+    {
+     "tema": "Los frutos del Espíritu",
+     "texto": "Cuando el Espíritu Santo habita en nosotros, nuestra vida da frutos. San Pablo los enumera: «amor, alegría, paz, paciencia, amabilidad, bondad, fidelidad, mansedumbre, dominio de sí» (Gal 5,22-23). Al terminar la novena, pedimos que estos frutos crezcan en nuestras familias y comunidades. Que el Espíritu Santo, que descendió sobre los Apóstoles, renueve también nuestro corazón."
+    }
+   ],
+   "oracaoFinal": "Espíritu Santo, Amor del Padre y del Hijo, ven a nuestro corazón. Danos tu sabiduría para ver como Dios ve, tu fortaleza en las pruebas, tu consuelo en las tristezas y tu luz en las decisiones. Renueva a la Iglesia, une a nuestras familias y haz de nosotros testigos de Jesús. Cuida de los enfermos, de los que no tienen esperanza y de los que buscan la verdad. Presenta al Padre la súplica que hoy te confiamos y concédenos la gracia de cumplir su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Novena a San Miguel Arcángel",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Dios todopoderoso, que creaste a los ángeles para alabarte y para servir a la salvación de los hombres, te damos gracias por la protección de san Miguel y de los santos arcángeles. En esta novena queremos aprender de ellos a servirte con fidelidad y a luchar contra el mal con la fuerza de tu gracia. Por su intercesión, acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "¿Quién como Dios?",
+     "texto": "El nombre Miguel, en hebreo, quiere decir «¿Quién como Dios?». Es una pregunta y, a la vez, una profesión de fe: nadie es igual a Dios. El orgullo del mal consiste en querer ocupar el lugar de Dios; la humildad de Miguel consiste en reconocer que solo Dios es Dios. Pidamos hoy la gracia de poner a Dios en el primer lugar de nuestra vida y de vencer el orgullo."
+    },
+    {
+     "tema": "El combate contra el mal",
+     "texto": "El libro del Apocalipsis describe una batalla en el cielo: «Miguel y sus ángeles combatieron contra el dragón» (Ap 12,7). El dragón representa al demonio, enemigo de Dios y de los hombres. La victoria pertenece a Dios. Los cristianos también luchamos contra el mal, pero no solos: contamos con la fuerza de Cristo. Pidamos hoy valentía para resistir las tentaciones y confianza en el poder de Dios."
+    },
+    {
+     "tema": "Protector del pueblo de Dios",
+     "texto": "En el libro de Daniel, san Miguel es llamado «el gran príncipe que se ocupa de tu pueblo» (Dn 12,1). Desde el Antiguo Testamento se lo ve como protector de Israel, y la Iglesia lo venera como protector del nuevo pueblo de Dios. Confiamos en su ayuda en los peligros del cuerpo y del alma. Pidamos hoy por la Iglesia y por todos los que sufren persecución."
+    },
+    {
+     "tema": "Firmeza sin odio",
+     "texto": "La carta de san Judas cuenta que el arcángel Miguel, al enfrentarse con el diablo, no usó palabras de insulto, sino que dijo solamente: «Que el Señor te reprenda» (Jds 9). Nos enseña que la fuerza contra el mal es la confianza en Dios, no la violencia ni el odio. Pidamos hoy firmeza para defender el bien y mansedumbre para tratar a las personas con respeto."
+    },
+    {
+     "tema": "Servidores de Dios",
+     "texto": "Los ángeles son criaturas espirituales, creadas por Dios. La carta a los Hebreos dice que son «espíritus servidores, enviados para ayudar a los que han de heredar la salvación» (Hb 1,14). Su alegría es cumplir la voluntad de Dios. Nos invitan a servir con la misma disposición. Pidamos hoy un corazón dispuesto a servir a Dios y a los hermanos, sin buscar reconocimiento."
+    },
+    {
+     "tema": "San Gabriel, el mensajero",
+     "texto": "El 29 de septiembre la Iglesia celebra también a los arcángeles Gabriel y Rafael. Gabriel es el mensajero de las grandes noticias de Dios. Anunció a Zacarías el nacimiento de Juan Bautista y a María el nacimiento de Jesús (Lc 1). Su mensaje trae alegría y esperanza. Pidamos hoy la gracia de acoger la Palabra de Dios y de ser mensajeros de buenas noticias para los demás."
+    },
+    {
+     "tema": "San Rafael, el compañero",
+     "texto": "El libro de Tobías cuenta cómo el arcángel Rafael acompañó al joven Tobías en un largo viaje, protegiéndolo, aconsejándolo y ayudando a curar la ceguera de su padre. Su nombre significa «Dios sana». Rafael nos recuerda que Dios nos acompaña en nuestros caminos. Pidamos hoy por los que viajan, por los enfermos y por quienes necesitan curación del cuerpo y del alma."
+    },
+    {
+     "tema": "Los ángeles de la guarda",
+     "texto": "Jesús dijo, hablando de los niños: «Sus ángeles en el cielo ven continuamente el rostro de mi Padre que está en los cielos» (Mt 18,10). La Iglesia enseña que cada persona tiene un ángel que la acompaña y la protege desde el comienzo de su vida. Demos gracias a Dios por este cuidado y pidamos al ángel de la guarda que nos guíe por el camino del bien."
+    },
+    {
+     "tema": "En la hora de nuestra muerte",
+     "texto": "La tradición de la Iglesia siempre ha pedido a san Miguel que acompañe a las almas en la hora de la muerte y las presente a Dios. En la antigua liturgia de difuntos se pedía que el abanderado san Miguel las introdujera en la luz santa. Al terminar la novena, ponemos nuestra vida y la de nuestros difuntos bajo su protección, confiando en la misericordia de Dios."
+    }
+   ],
+   "oracaoFinal": "San Miguel Arcángel, defiéndenos en la lucha, sé nuestro amparo contra la maldad y las asechanzas del demonio. Que Dios manifieste sobre él su poder, es nuestra humilde súplica. Y tú, príncipe de la milicia celestial, con el poder que Dios te ha conferido, aleja de nosotros al enemigo del alma. Cuida de nuestras familias, de la Iglesia y de los que están en peligro. Presenta a Dios la súplica que hoy te confiamos, y alcánzanos la gracia de cumplir su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Novena a Santa Teresita del Niño Jesús",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Dios, Padre nuestro, que revelas los secretos de tu Reino a los pequeños, te damos gracias por santa Teresita del Niño Jesús, que nos enseñó el camino de la confianza y del amor. En esta novena queremos aprender de ella a amar con sencillez y a ofrecer todo por amor. Por su intercesión, acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "Una familia santa",
+     "texto": "Teresa Martin nació el 2 de enero de 1873, en Alençon, Francia. Era la menor de nueve hijos, de los cuales cinco niñas llegaron a la edad adulta. Sus padres, Luis y Celia Martin, fueron canonizados en 2015. Teresa creció en un hogar lleno de fe y de cariño. Pidamos hoy por nuestras familias, para que sean lugar de amor y de oración."
+    },
+    {
+     "tema": "El dolor y la sonrisa",
+     "texto": "Cuando Teresa tenía cuatro años, su madre murió de cáncer. La familia se trasladó a Lisieux, y la niña, antes alegre, se volvió muy sensible y llorona. Más tarde sufrió una enfermedad que atribuyó a la intercesión de la Virgen, que le sonrió y la curó, en 1883. Pidamos hoy por los que han perdido a un ser querido y por los que sufren enfermedades, para que reciban consuelo y esperanza."
+    },
+    {
+     "tema": "La gracia de Navidad",
+     "texto": "Teresa contó que, en la noche de Navidad de 1886, al volver de la Misa, oyó a su padre hacer un comentario cansado sobre sus regalos. Antes habría llorado, pero esa vez venció las lágrimas y mostró alegría. Ella llamó a ese momento su conversión: Jesús la hizo fuerte y generosa. Pidamos hoy la gracia de vencer la susceptibilidad y de pensar más en los demás."
+    },
+    {
+     "tema": "El Carmelo a los quince años",
+     "texto": "Teresa deseaba entrar en el Carmelo de Lisieux, donde ya estaban dos hermanas suyas, pero era muy joven. Fue hasta Roma con su padre y, en una audiencia, pidió al papa León XIII que le permitiera entrar. Al final, ingresó en el Carmelo el 9 de abril de 1888, a los quince años. Pidamos hoy perseverancia en los deseos buenos y confianza en la voluntad de Dios."
+    },
+    {
+     "tema": "El caminito",
+     "texto": "Teresa se sentía demasiado pequeña para ser santa como los grandes santos. Entonces descubrió lo que llamó su caminito: la confianza de un niño en los brazos de su padre. Si no podía subir la escalera de la perfección, Jesús la llevaría en brazos, como un ascensor. Pidamos hoy la gracia de dejarnos llevar por Dios, con la confianza de los pequeños."
+    },
+    {
+     "tema": "Pequeñas cosas con amor",
+     "texto": "En el convento, la vida de Teresa era sencilla y escondida: oración, trabajo, convivencia con las hermanas. Ella procuró convertir cada pequeño gesto en un acto de amor: una sonrisa, una paciencia, un servicio escondido. Descubrió que el amor da valor a las cosas pequeñas. Pidamos hoy que sepamos hacer con amor las tareas de cada día, aunque nadie las vea."
+    },
+    {
+     "tema": "Patrona de las misiones",
+     "texto": "Teresa nunca salió del convento después de entrar, pero tenía corazón misionero. Rezaba y ofrecía sacrificios por los misioneros, y mantuvo correspondencia con dos de ellos. Por eso, en 1927, el papa Pío XI la proclamó patrona de las misiones, junto a san Francisco Javier. Pidamos hoy por los misioneros, y por todos los que anuncian a Jesús en tierras lejanas."
+    },
+    {
+     "tema": "La noche de la fe",
+     "texto": "En el último año y medio de su vida, Teresa sufrió tuberculosis, con muchos dolores. Además, pasó por una gran prueba interior: sentía oscuridad en la fe y tentaciones contra la esperanza. Aun así, siguió diciendo que amaba a Jesús. Pidamos hoy por quienes atraviesan dudas y noches espirituales, para que no pierdan la esperanza ni la confianza en Dios."
+    },
+    {
+     "tema": "Hacer el bien en la tierra",
+     "texto": "Poco antes de morir, Teresa dijo que deseaba pasar su cielo haciendo el bien en la tierra. Por eso el pueblo la imagina derramando sobre el mundo una lluvia de rosas. Murió el 30 de septiembre de 1897, a los 24 años. Fue canonizada en 1925 y declarada doctora de la Iglesia por san Juan Pablo II en 1997. Al terminar la novena, le confiamos nuestras súplicas y pedimos vivir como ella, en el amor."
+    }
+   ],
+   "oracaoFinal": "Santa Teresita del Niño Jesús, que te hiciste pequeña para entrar en el Reino de los cielos, acudimos a ti con confianza. Tú que descubriste que el amor lo es todo, enséñanos a hacer las cosas pequeñas con gran amor. Cuida de nuestras familias, de los enfermos, de los que viven en la oscuridad de la fe y de los misioneros. Prometiste pasar tu cielo haciendo el bien en la tierra: haz caer sobre nosotros una lluvia de rosas. Presenta a Jesús la súplica que hoy te confiamos. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Novena a San Francisco de Asís",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Señor Jesús, que llamaste a san Francisco de Asís a seguir tu Evangelio con sencillez y alegría, te damos gracias por su ejemplo de pobreza, de paz y de amor a todas las criaturas. En esta novena queremos aprender de él a vivir con menos apego y más ternura. Por su intercesión, acoge nuestra oración. Amén.",
+   "dias": [
+    {
+     "tema": "El joven que soñaba con la gloria",
+     "texto": "Francisco nació en Asís, en Italia, hacia 1181, hijo de un rico comerciante de telas. En la juventud le gustaban las fiestas, la ropa elegante y soñaba con ser caballero y alcanzar la gloria. Pero Dios tenía otros planes para él. Una enfermedad y la experiencia de la guerra empezaron a cambiarle el corazón. Pidamos hoy la gracia de abrirnos a lo que Dios quiera de nosotros, aunque cambie nuestros planes."
+    },
+    {
+     "tema": "Repara mi casa",
+     "texto": "Cuentan los primeros biógrafos de san Francisco que, rezando en la pequeña iglesia de San Damián, que estaba en ruinas, oyó que el crucifijo le decía: «Francisco, ve y repara mi casa». Al principio lo entendió al pie de la letra y se puso a reparar la iglesia con sus manos. Después comprendió que se trataba de la Iglesia entera. Pidamos hoy ser instrumentos de renovación en la Iglesia."
+    },
+    {
+     "tema": "Despojado ante el obispo",
+     "texto": "El padre de Francisco se enfureció al verlo gastar dinero con los pobres y con las iglesias, y lo llevó ante el obispo de Asís. Ante todos, Francisco le devolvió incluso la ropa y dijo que, de ahora en adelante, solo diría «Padre nuestro, que estás en el cielo». Fue un gesto radical de confianza en Dios. Pidamos hoy la libertad de corazón para no apegarnos a las cosas."
+    },
+    {
+     "tema": "El abrazo al leproso",
+     "texto": "En su Testamento, escrito al final de la vida, Francisco cuenta que antes le parecía muy amargo ver a los leprosos, pero que el Señor lo condujo hacia ellos, y lo que le parecía amargo se le convirtió en dulzura del alma y del cuerpo. Aprendió a ver a Cristo en los que sufren. Pidamos hoy la gracia de acercarnos con ternura a quienes sufren o son rechazados."
+    },
+    {
+     "tema": "Hermanos en el Evangelio",
+     "texto": "Otros jóvenes empezaron a seguir a Francisco. Él no quería fundar una gran institución, sino vivir el Evangelio al pie de la letra, con sencillez. Por eso se llamaron hermanos menores. En 1209, el papa Inocencio III aprobó oralmente su forma de vida. Pidamos hoy que vivamos como hermanos, sin querer ser más que los demás y compartiendo lo que tenemos."
+    },
+    {
+     "tema": "Mensajero de paz",
+     "texto": "Francisco saludaba a las personas deseándoles la paz del Señor. En una época de guerras y cruzadas, en 1219, fue a Egipto y, desarmado, se encontró con el sultán Al-Kamil. Quería hablar de Jesús con respeto y sin violencia. Pidamos hoy por la paz entre los pueblos y por la reconciliación en nuestras familias y comunidades."
+    },
+    {
+     "tema": "El belén de Greccio",
+     "texto": "En la Navidad de 1223, en la aldea de Greccio, Francisco quiso ver con los ojos la pobreza en que nació Jesús. Preparó un pesebre con heno, un buey y un asno, y se celebró allí la Misa. Se considera el origen de la costumbre de hacer belenes. Pidamos hoy la gracia de contemplar con ternura el misterio de Dios hecho niño y pobre."
+    },
+    {
+     "tema": "Las llagas de Cristo",
+     "texto": "En 1224, Francisco se retiró a rezar al monte Alverna. Allí recibió en el cuerpo las llagas de Cristo, en las manos, los pies y el costado, como testificaron sus compañeros. Fue la señal de su unión con Jesús crucificado. Las llevó con humildad hasta el final de su vida. Pidamos hoy la gracia de unir nuestros sufrimientos a los de Cristo y de amar la cruz."
+    },
+    {
+     "tema": "Cántico de las criaturas y hermana muerte",
+     "texto": "Ya enfermo y casi ciego, Francisco compuso el Cántico del Hermano Sol, una alabanza a Dios por todas las criaturas: el sol, la luna, las estrellas, el viento, el agua, el fuego, la tierra. Al final añadió una estrofa por la hermana muerte corporal. Murió el 3 de octubre de 1226, cantando. Al terminar la novena, demos gracias a Dios por la creación y por la vida, y pidamos cuidar nuestra casa común."
+    }
+   ],
+   "oracaoFinal": "Señor, haz de mí un instrumento de tu paz: donde haya odio, ponga yo amor; donde haya ofensa, ponga perdón; donde haya duda, fe; donde haya desesperación, esperanza; donde haya tinieblas, luz; donde haya tristeza, alegría. San Francisco de Asís, ruega por nosotros. Ayúdanos a amar a los pobres, a cuidar de la creación y a vivir el Evangelio con sencillez. Presenta a Jesús la súplica que hoy te confiamos, y alcánzanos la gracia de cumplir su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "guadalupe",
+   "titulo": "Novena a Nuestra Señora de Guadalupe",
+   "festa": {
+    "mes": 12,
+    "dia": 12
+   },
+   "abertura": "Santa María de Guadalupe, Madre de Dios y Madre nuestra, que quisiste quedarte en el Tepeyac para mostrar tu ternura a los pueblos de América, aquí estamos como hijos que confían en ti. En estos nueve días queremos recordar tus apariciones, escuchar tu mensaje y aprender a hacer lo que tu Hijo nos diga. Acoge esta novena y presenta a Jesús nuestras súplicas. Amén.",
+   "dias": [
+    {
+     "tema": "El cerro del Tepeyac",
+     "texto": "En diciembre de 1531, apenas diez años después de la caída de Tenochtitlan, la Virgen María se apareció en el cerro del Tepeyac, cerca de la actual Ciudad de México. Era un tiempo de grandes dolores y cambios para los pueblos originarios. Dios quiso acercarse a ellos con ternura, por medio de su Madre. Pidamos hoy la gracia de reconocer a Dios que sale a nuestro encuentro, sobre todo en los momentos de dolor."
+    },
+    {
+     "tema": "Juan Diego, el elegido",
+     "texto": "Juan Diego Cuauhtlatoatzin era un indígena macehual, bautizado hacia 1524, que vivía cerca de Tolpetlac. El sábado 9 de diciembre de 1531 caminaba hacia Tlatelolco para asistir a la Misa. Dios no eligió a un poderoso, sino a un hombre sencillo. San Juan Pablo II lo canonizó en 2002. Pidamos hoy que Dios nos conceda un corazón humilde y disponible, como el de Juan Diego."
+    },
+    {
+     "tema": "La voz en el cerro",
+     "texto": "Según la tradición del relato antiguo conocido como Nican Mopohua, Juan Diego oyó cantos de aves y una voz que lo llamaba con cariño. Al subir al cerro vio a una Señora, cuyo vestido resplandecía. Ella le habló en su lengua, el náhuatl, y se presentó como la siempre Virgen Santa María, Madre del verdadero Dios. Pidamos hoy la gracia de escuchar con atención la voz de Dios, que nos llama por nuestro nombre."
+    },
+    {
+     "tema": "Una casita sagrada",
+     "texto": "La Señora pidió a Juan Diego que se levantara allí un templo, para mostrar su amor, su compasión, su auxilio y su amparo a todos los que la invocaran. Quería quedarse con su pueblo. Dios no quiere ser solo un recuerdo lejano; quiere vivir entre nosotros. Pidamos hoy que nuestras comunidades y nuestros hogares sean casas abiertas, donde María y Jesús siempre sean bienvenidos."
+    },
+    {
+     "tema": "Ante el obispo",
+     "texto": "Juan Diego fue a ver al obispo, fray Juan de Zumárraga, y le transmitió el mensaje. El obispo lo escuchó con respeto, pero le pidió una señal. Juan Diego volvió al cerro y María le prometió dársela. Tuvo que insistir con paciencia ante quienes dudaban. Pidamos hoy perseverancia al dar testimonio y respeto por quienes tienen dudas, escuchando siempre a los pequeños."
+    },
+    {
+     "tema": "«¿No estoy yo aquí que soy tu madre?»",
+     "texto": "Juan Diego se retrasó, porque su tío, Juan Bernardino, estaba gravemente enfermo. Quiso evitar a la Señora, pero ella le salió al paso y le dijo, según la tradición: «¿No estoy yo aquí, que soy tu madre? ¿No estás bajo mi sombra y mi resguardo?». Le aseguró que su tío sanaría. Pidamos hoy confianza total en el cuidado de María, sobre todo cuando nos agobian la enfermedad y la preocupación."
+    },
+    {
+     "tema": "Las rosas y la tilma",
+     "texto": "El 12 de diciembre de 1531, la Virgen le dijo a Juan Diego que subiera a la cima del cerro y recogiera flores. Aunque era invierno, encontró rosas. María las acomodó en su tilma, el manto de Juan Diego, para llevarlas como señal al obispo. Cuando Juan Diego abrió la tilma ante Zumárraga, las flores cayeron y en el manto quedó impresa la imagen de la Virgen. Pidamos hoy ojos para ver la belleza que Dios hace florecer en medio de las pruebas."
+    },
+    {
+     "tema": "La imagen que habla",
+     "texto": "La imagen de la Virgen de Guadalupe se venera hoy en la Basílica del Tepeyac, en la Ciudad de México, una de las iglesias más visitadas del mundo. Muestra a una mujer mestiza, con las manos juntas en oración y la cabeza inclinada, vestida con un manto estrellado. Quienes la han contemplado han visto en ella un mensaje de respeto por todos los pueblos. Pidamos hoy que sepamos reconocer la dignidad de cada persona."
+    },
+    {
+     "tema": "Madre de América",
+     "texto": "El papa Pío XII la llamó Emperatriz de América en 1945, y san Juan Pablo II la proclamó Patrona de América en 1999. Su mensaje sigue vivo en todo el continente: nos recuerda que somos hermanos y que tenemos una Madre común. Al terminar la novena, ponemos en sus manos a nuestras familias, nuestros países y a toda América. Que ella nos lleve siempre a Jesús, su Hijo, y nos enseñe a amar a todos como hermanos."
+    }
+   ],
+   "oracaoFinal": "Santa María de Guadalupe, Madre del verdadero Dios por quien se vive, te damos gracias porque nos has dicho que estás aquí como Madre. Mira a nuestras familias, a los enfermos, a los pobres, a los migrantes, a los que sufren injusticia y a los que se sienten solos. Consuela a los que lloran, fortalece a los que están cansados y haz crecer en nuestros pueblos la fe, la paz y la fraternidad. Presenta a tu Hijo Jesús la súplica que hoy te confiamos y alcánzanos la gracia de aceptar su voluntad. Amén.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  }
+ ]
+}

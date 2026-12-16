@@ -1,11 +1,14 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:home_widget/home_widget.dart';
 
 import '../../core/current_day.dart';
 import '../../core/day_key.dart';
+import '../../core/locale_choice.dart';
+import '../../l10n/app_localizations.dart';
 import '../liturgy/liturgy_providers.dart';
 import '../rosary/rosary_content.dart';
 import '../rosary/rosary_script.dart';
@@ -60,6 +63,13 @@ List<WidgetDay> widgetDays(
       );
     }(),
 ];
+
+/// Textos fixos do atalho no idioma do app: o rótulo "Hoje" e os títulos dos
+/// quatro mistérios (usados quando ainda não há dados dos dias).
+Map<String, String> widgetTexts(RosaryContent c, String today) => {
+  'hoje': today,
+  for (final m in MysterySet.values) m.name: c.setTitle(m),
+};
 
 /// A ponte com o atalho da tela inicial. Nos testes entra uma versão falsa.
 abstract class HomeWidgetPort {
@@ -128,7 +138,14 @@ class WidgetSync {
         content,
         (d) => _ref.read(liturgicalDayProvider(dayKey(d)))?.main.color,
       );
+      final l = lookupAppLocalizations(
+        Locale(_ref.read(appLanguageProvider).name),
+      );
       await port.save('dias', jsonEncode([for (final d in days) d.toJson()]));
+      await port.save(
+        'textos',
+        jsonEncode(widgetTexts(content, l.widgetToday)),
+      );
       await port.update();
     } catch (e) {
       // O atalho é só um extra: nunca deve atrapalhar o app.

@@ -229,6 +229,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get voicesGenerated => 'As vozes são geradas por computador.';
 
   @override
+  String get widgetToday => 'Hoje';
+
+  @override
   String get creditsVoices =>
       'Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.';
 
@@ -702,4 +705,57 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get reportSubject => 'Rosário Vivo – erro';
+
+  @override
+  String get languageTitle => 'Idioma';
+
+  @override
+  String get languageAuto => 'Automático (idioma do celular)';
+
+  @override
+  String get languagePt => 'Português';
+
+  @override
+  String get languageEs => 'Español';
+
+  @override
+  String get calendarCountryTitle => 'País do calendário';
+
+  @override
+  String get calendarAuto => 'Automático';
+
+  @override
+  String get calendarBrazil => 'Brasil';
+
+  @override
+  String get calendarRoman => 'Calendário Romano Geral';
+
+  @override
+  String calendarCountryName(String code) {
+    String _temp0 = intl.Intl.selectLogic(code, {
+      'MX': 'México',
+      'CO': 'Colômbia',
+      'AR': 'Argentina',
+      'ES': 'Espanha',
+      'PE': 'Peru',
+      'VE': 'Venezuela',
+      'EC': 'Equador',
+      'CL': 'Chile',
+      'GT': 'Guatemala',
+      'BO': 'Bolívia',
+      'PY': 'Paraguai',
+      'DO': 'República Dominicana',
+      'HN': 'Honduras',
+      'CR': 'Costa Rica',
+      'SV': 'El Salvador',
+      'NI': 'Nicarágua',
+      'PA': 'Panamá',
+      'UY': 'Uruguai',
+      'PR': 'Porto Rico',
+      'GQ': 'Guiné Equatorial',
+      'US': 'Estados Unidos',
+      'other': '$code',
+    });
+    return '$_temp0';
+  }
 }

@@ -1,0 +1,52 @@
+{
+ "codigo": "CR",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "cristo_de_esquipulas",
+   "nombre": "Santo Cristo de Esquipulas",
+   "mes": 1,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Carmen",
+   "mes": 7,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white",
+   "clave": "0716"
+  },
+  {
+   "id": "our_lady_of_the_angels",
+   "nombre": "Nuestra Señora de los Ángeles",
+   "mes": 8,
+   "dia": 2,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

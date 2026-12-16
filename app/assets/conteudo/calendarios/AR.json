@@ -1,0 +1,221 @@
+{
+ "codigo": "AR",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "laura_vicuna",
+   "nombre": "Beata Laura Vicuña, virgen",
+   "mes": 1,
+   "dia": 22,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ludovica_de_angelis",
+   "nombre": "Beata María Ludovica De Angelis, virgen",
+   "mes": 2,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maria_antonia_de_paz_y_figueroa",
+   "nombre": "Santa María Antonia de Paz y Figueroa, virgen",
+   "mes": 3,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "jose_gabriel_brochero",
+   "nombre": "San José Gabriel del Rosario Brochero, presbítero",
+   "mes": 3,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "turibius_of_mogrovejo_bishop",
+   "nombre": "Santo Toribio de Mogrovejo, obispo",
+   "mes": 4,
+   "dia": 27,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_lujan",
+   "nombre": "Nuestra Señora de Luján, Patrona de la República Argentina",
+   "mes": 5,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "luigi_orione",
+   "nombre": "San Luis Orione, presbítero",
+   "mes": 5,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "crescencia_perez",
+   "nombre": "Beata Crescencia Pérez, virgen",
+   "mes": 5,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "nazaria_ignacia_march_mesa",
+   "nombre": "Santa Nazaria Ignacia March Mesa, virgen",
+   "mes": 7,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "rose_of_lima_virgin",
+   "nombre": "Santa Rosa de Lima, virgen",
+   "mes": 8,
+   "dia": 30,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0823"
+  },
+  {
+   "id": "our_lady_of_itati",
+   "nombre": "Nuestra Señora de Itatí",
+   "mes": 7,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "augustine_zhao_rong_priest_and_companions_martyrs",
+   "nombre": "San Agustín Zhao Rong, presbítero, y compañeros, mártires",
+   "mes": 7,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Monte Carmelo",
+   "mes": 7,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white",
+   "clave": "0716"
+  },
+  {
+   "id": "sharbel_makhluf_priest",
+   "nombre": "San Charbel Makhlouf, presbítero",
+   "mes": 7,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "francis_solanus",
+   "nombre": "San Francisco Solano, presbítero",
+   "mes": 7,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "maria_del_transito_cabanillas",
+   "nombre": "Beata María del Tránsito Cabanillas, virgen",
+   "mes": 8,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ceferino_namuncura",
+   "nombre": "Beato Ceferino Namuncurá",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy",
+   "nombre": "Nuestra Señora de la Merced",
+   "mes": 9,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "hector_valdivielso",
+   "nombre": "San Héctor Valdivielso Sáez, mártir",
+   "mes": 10,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_the_pillar",
+   "nombre": "Nuestra Señora del Pilar",
+   "mes": 10,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "mary_mediatrix_of_grace",
+   "nombre": "Bienaventurada Virgen María, Madre y Medianera de la gracia",
+   "mes": 11,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "artemides_zatti",
+   "nombre": "San Artémides Zatti, religioso",
+   "mes": 11,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "roch_gonzalez_alphonsus_rodriguez_and_john_del_castillo_priests",
+   "nombre": "San Roque González, San Alfonso Rodríguez y San Juan del Castillo, presbíteros y mártires",
+   "mes": 11,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "elizabeth_of_hungary_religious",
+   "nombre": "Santa Isabel de Hungría, religiosa",
+   "mes": 11,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Señal de la Cruz",
+   "texto": "Por la señal de la santa cruz, de nuestros enemigos, líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Ofrecimiento",
+   "texto": "Divino Jesús, te ofrecemos este Rosario que vamos a rezar, meditando los misterios de nuestra redención. Concédenos, por intercesión de la Virgen María, Madre de Dios y Madre nuestra, las virtudes que necesitamos para rezarlo bien y la gracia de ganar las indulgencias de esta santa devoción."
+  },
+  {
+   "id": "creio",
+   "titulo": "Credo",
+   "texto": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Padre Nuestro",
+   "texto": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu Reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Ave María",
+   "texto": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Gloria",
+   "texto": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Oh Jesús mío",
+   "texto": "Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Agradecimiento",
+   "texto": "Infinitas gracias te damos, soberana Señora, por los beneficios que recibimos cada día de tus manos generosas. Dígnate, ahora y siempre, tomarnos bajo tu poderoso amparo y, para obligarte aún más, te saludamos con una Salve."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve",
+   "texto": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!\nV. Ruega por nosotros, santa Madre de Dios.\nR. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo. Amén."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Padre Eterno",
+   "texto": "Padre Eterno, te ofrezco el Cuerpo y la Sangre, el Alma y la Divinidad de tu amadísimo Hijo, Nuestro Señor Jesucristo, en expiación de nuestros pecados y los del mundo entero."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Por su dolorosa Pasión",
+   "texto": "Por su dolorosa Pasión, ten misericordia de nosotros y del mundo entero."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Santo Dios",
+   "texto": "Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad de nosotros y del mundo entero."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "La anunciación del ángel Gabriel a María",
+    "referencia": "Lc 1,26-38"
+   },
+   {
+    "titulo": "La visita de María a su prima Isabel",
+    "referencia": "Lc 1,39-56"
+   },
+   {
+    "titulo": "El nacimiento de Jesús en Belén",
+    "referencia": "Lc 2,1-20"
+   },
+   {
+    "titulo": "La presentación del Niño Jesús en el Templo",
+    "referencia": "Lc 2,22-38"
+   },
+   {
+    "titulo": "El Niño Jesús perdido y hallado en el Templo",
+    "referencia": "Lc 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "El bautismo de Jesús en el Jordán",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "La manifestación de Jesús en las bodas de Caná",
+    "referencia": "Jn 2,1-12"
+   },
+   {
+    "titulo": "El anuncio del Reino de Dios y la llamada a la conversión",
+    "referencia": "Mc 1,14-15"
+   },
+   {
+    "titulo": "La transfiguración de Jesús",
+    "referencia": "Lc 9,28-36"
+   },
+   {
+    "titulo": "La institución de la Eucaristía",
+    "referencia": "Lc 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "La oración de Jesús en el Huerto de los Olivos",
+    "referencia": "Lc 22,39-46"
+   },
+   {
+    "titulo": "La flagelación de Jesús",
+    "referencia": "Jn 19,1"
+   },
+   {
+    "titulo": "La coronación de espinas",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Jesús con la cruz a cuestas camino del Calvario",
+    "referencia": "Jn 19,16-17"
+   },
+   {
+    "titulo": "La crucifixión y muerte de Jesús",
+    "referencia": "Lc 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "La resurrección de Jesús",
+    "referencia": "Mc 16,1-8"
+   },
+   {
+    "titulo": "La ascensión de Jesús al cielo",
+    "referencia": "Hch 1,6-11"
+   },
+   {
+    "titulo": "La venida del Espíritu Santo sobre María y los Apóstoles",
+    "referencia": "Hch 2,1-4"
+   },
+   {
+    "titulo": "La asunción de la Virgen María al cielo",
+    "referencia": "Ap 12,1"
+   },
+   {
+    "titulo": "La coronación de María como Reina del cielo y de la tierra",
+    "referencia": "Ap 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Misterios Gozosos",
+  "luminosos": "Misterios Luminosos",
+  "dolorosos": "Misterios Dolorosos",
+  "gloriosos": "Misterios Gloriosos"
+ }
+}
