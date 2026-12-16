@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Tanda Salib",
+   "texto": "Dalam nama Bapa dan Putra dan Roh Kudus. Amin."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Doa Persembahan",
+   "texto": "Ya Yesus ilahi, kami mempersembahkan kepada-Mu rosario yang akan kami doakan ini, sambil merenungkan misteri penebusan kami. Berkat perantaraan Perawan Maria, Bunda Allah dan bunda kami, anugerahkanlah kepada kami keutamaan-keutamaan yang kami perlukan untuk mendoakannya dengan baik, dan rahmat untuk memperoleh indulgensi devosi suci ini."
+  },
+  {
+   "id": "creio",
+   "titulo": "Aku Percaya",
+   "texto": "Aku percaya akan Allah, Bapa yang mahakuasa, pencipta langit dan bumi; dan akan Yesus Kristus, Putra-Nya yang tunggal, Tuhan kita, yang dikandung dari Roh Kudus, dilahirkan oleh Perawan Maria, yang menderita sengsara dalam pemerintahan Pontius Pilatus, disalibkan, wafat, dan dimakamkan; yang turun ke tempat penantian, pada hari ketiga bangkit dari antara orang mati; yang naik ke surga, duduk di sebelah kanan Allah Bapa yang mahakuasa; dari situ Ia akan datang mengadili orang yang hidup dan yang mati. Aku percaya akan Roh Kudus, Gereja Katolik yang kudus, persekutuan para kudus, pengampunan dosa, kebangkitan badan, kehidupan kekal. Amin."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Bapa Kami",
+   "texto": "Bapa kami yang ada di surga, dimuliakanlah nama-Mu, datanglah kerajaan-Mu, jadilah kehendak-Mu di atas bumi seperti di dalam surga. Berilah kami rezeki pada hari ini, dan ampunilah kesalahan kami, seperti kami pun mengampuni yang bersalah kepada kami; dan janganlah masukkan kami ke dalam pencobaan, tetapi bebaskanlah kami dari yang jahat. Amin."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Salam Maria",
+   "texto": "Salam Maria, penuh rahmat, Tuhan sertamu, terpujilah engkau di antara wanita, dan terpujilah buah tubuhmu, Yesus. Santa Maria, Bunda Allah, doakanlah kami yang berdosa ini, sekarang dan waktu kami mati. Amin."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Kemuliaan",
+   "texto": "Kemuliaan kepada Bapa dan Putra dan Roh Kudus, seperti pada permulaan, sekarang, selalu, dan sepanjang segala abad. Amin."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ya Yesusku",
+   "texto": "Ya Yesusku, ampunilah dosa-dosa kami, selamatkanlah kami dari api neraka, bawalah jiwa-jiwa semua ke surga, terutama mereka yang paling membutuhkan belas kasih-Mu."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Doa Syukur",
+   "texto": "Terima kasih tak terhingga kami haturkan kepadamu, ya Ratu agung, atas segala kebaikan yang setiap hari kami terima dari tanganmu yang murah hati. Berkenanlah, sekarang dan selamanya, menaungi kami di bawah perlindunganmu yang perkasa, dan sebagai tanda syukur kami, kami menyapamu dengan Salam Ya Ratu."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salam Ya Ratu",
+   "texto": "Salam, ya Ratu, bunda yang berbelas kasih, hidup, hiburan, dan harapan kami. Kami semua memanjatkan permohonan, kami amat susah, mengeluh, mengesah dalam lembah duka ini. Ya ibunda, ya pelindung kami, limpahkanlah kasih sayang-Mu yang besar kepada kami. Dan Yesus, Putra-Mu yang terpuji itu, semoga Kau tunjukkan kepada kami. O Ratu, o ibu, o Maria, Bunda Kristus.\nV. Doakanlah kami, ya Santa Bunda Allah,\nR. supaya kami dapat menikmati janji Kristus. Amin."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Bapa yang Kekal",
+   "texto": "Bapa yang kekal, aku persembahkan kepada-Mu Tubuh dan Darah, Jiwa dan Ketuhanan Putra-Mu yang terkasih, Tuhan kami Yesus Kristus, sebagai silih atas dosa-dosa kami dan dosa seluruh dunia."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Demi Sengsara-Nya yang Pedih",
+   "texto": "Demi sengsara-Nya yang pedih, kasihanilah kami dan seluruh dunia."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Allah yang Kudus",
+   "texto": "Allah yang Kudus, Allah yang Kuat, Allah yang Abadi, kasihanilah kami dan seluruh dunia."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Malaikat Gabriel menyampaikan kabar kepada Bunda Maria",
+    "referencia": "Luk 1:26-38"
+   },
+   {
+    "titulo": "Bunda Maria mengunjungi Elisabet, saudaranya",
+    "referencia": "Luk 1:39-56"
+   },
+   {
+    "titulo": "Yesus dilahirkan di Betlehem",
+    "referencia": "Luk 2:1-20"
+   },
+   {
+    "titulo": "Yesus dipersembahkan di Bait Allah",
+    "referencia": "Luk 2:22-38"
+   },
+   {
+    "titulo": "Yesus hilang dan ditemukan kembali di Bait Allah",
+    "referencia": "Luk 2:41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Yesus dibaptis di Sungai Yordan",
+    "referencia": "Mat 3:13-17"
+   },
+   {
+    "titulo": "Yesus menyatakan diri-Nya dalam perkawinan di Kana",
+    "referencia": "Yoh 2:1-12"
+   },
+   {
+    "titulo": "Yesus mewartakan Kerajaan Allah dan menyerukan pertobatan",
+    "referencia": "Mrk 1:14-15"
+   },
+   {
+    "titulo": "Yesus dimuliakan di atas gunung",
+    "referencia": "Luk 9:28-36"
+   },
+   {
+    "titulo": "Yesus menetapkan Ekaristi",
+    "referencia": "Luk 22:14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Yesus berdoa dalam sakratulmaut di Taman Zaitun",
+    "referencia": "Luk 22:39-46"
+   },
+   {
+    "titulo": "Yesus didera",
+    "referencia": "Yoh 19:1"
+   },
+   {
+    "titulo": "Yesus dimahkotai duri",
+    "referencia": "Mat 27:27-31"
+   },
+   {
+    "titulo": "Yesus memanggul salib menuju Kalvari",
+    "referencia": "Yoh 19:16-17"
+   },
+   {
+    "titulo": "Yesus disalibkan dan wafat",
+    "referencia": "Luk 23:33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Yesus bangkit dari antara orang mati",
+    "referencia": "Mrk 16:1-8"
+   },
+   {
+    "titulo": "Yesus naik ke surga",
+    "referencia": "Kis 1:6-11"
+   },
+   {
+    "titulo": "Roh Kudus turun atas Bunda Maria dan para rasul",
+    "referencia": "Kis 2:1-4"
+   },
+   {
+    "titulo": "Bunda Maria diangkat ke surga",
+    "referencia": "Why 12:1"
+   },
+   {
+    "titulo": "Bunda Maria dimahkotai sebagai Ratu surga dan bumi",
+    "referencia": "Why 12:1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Peristiwa Gembira",
+  "luminosos": "Peristiwa Terang",
+  "dolorosos": "Peristiwa Sedih",
+  "gloriosos": "Peristiwa Mulia"
+ }
+}

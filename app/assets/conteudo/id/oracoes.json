@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Doa-doa pokok"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Bunda Maria"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Sepanjang hari"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Roh Kudus dan Ekaristi"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Para kudus dan malaikat"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litani dan puji-pujian"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Tobat dan kepercayaan"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Untuk sesama"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Tanda Salib",
+   "categoria": "essenciais",
+   "texto": "Dalam nama Bapa dan Putra dan Roh Kudus. Amin."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Bapa Kami",
+   "categoria": "essenciais",
+   "texto": "Bapa kami yang ada di surga, dimuliakanlah nama-Mu, datanglah kerajaan-Mu, jadilah kehendak-Mu di atas bumi seperti di dalam surga. Berilah kami rezeki pada hari ini, dan ampunilah kesalahan kami, seperti kami pun mengampuni yang bersalah kepada kami; dan janganlah masukkan kami ke dalam pencobaan, tetapi bebaskanlah kami dari yang jahat. Amin."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Salam Maria",
+   "categoria": "essenciais",
+   "texto": "Salam Maria, penuh rahmat, Tuhan sertamu, terpujilah engkau di antara wanita, dan terpujilah buah tubuhmu, Yesus. Santa Maria, Bunda Allah, doakanlah kami yang berdosa ini, sekarang dan waktu kami mati. Amin."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Kemuliaan",
+   "categoria": "essenciais",
+   "texto": "Kemuliaan kepada Bapa dan Putra dan Roh Kudus, seperti pada permulaan, sekarang, selalu, dan sepanjang segala abad. Amin."
+  },
+  {
+   "id": "creio",
+   "titulo": "Aku Percaya",
+   "categoria": "essenciais",
+   "texto": "Aku percaya akan Allah, Bapa yang mahakuasa, pencipta langit dan bumi; dan akan Yesus Kristus, Putra-Nya yang tunggal, Tuhan kita, yang dikandung dari Roh Kudus, dilahirkan oleh Perawan Maria, yang menderita sengsara dalam pemerintahan Pontius Pilatus, disalibkan, wafat, dan dimakamkan; yang turun ke tempat penantian, pada hari ketiga bangkit dari antara orang mati; yang naik ke surga, duduk di sebelah kanan Allah Bapa yang mahakuasa; dari situ Ia akan datang mengadili orang yang hidup dan yang mati. Aku percaya akan Roh Kudus, Gereja Katolik yang kudus, persekutuan para kudus, pengampunan dosa, kebangkitan badan, kehidupan kekal. Amin."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ya Yesusku",
+   "categoria": "essenciais",
+   "texto": "Ya Yesusku, ampunilah dosa-dosa kami, selamatkanlah kami dari api neraka, bawalah jiwa-jiwa semua ke surga, terutama mereka yang paling membutuhkan belas kasih-Mu."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Doa Iman",
+   "categoria": "essenciais",
+   "texto": "Ya Allah, aku percaya bahwa Engkau satu-satunya Allah dalam tiga pribadi yang sungguh berbeda: Bapa, Putra, dan Roh Kudus. Aku percaya bahwa Putra-Mu menjadi manusia, menderita sengsara dan wafat di salib untuk menyelamatkan kami, dan bahwa pada hari ketiga Ia bangkit. Aku percaya segala sesuatu yang diimani dan diajarkan oleh Gereja Katolik yang kudus, sebab Engkau, kebenaran yang tak dapat keliru, telah mewahyukannya. Dalam iman ini aku mau hidup dan mati. Amin."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Doa Harapan",
+   "categoria": "essenciais",
+   "texto": "Ya Allah, aku berharap dengan teguh bahwa berkat jasa Tuhan kami Yesus Kristus, Engkau akan menganugerahkan kepadaku keselamatan kekal dan rahmat yang kuperlukan untuk mencapainya, sebab Engkau yang mahabaik dan mahakuasa telah menjanjikannya kepada mereka yang setia menaati perintah-perintah-Mu, seperti yang berniat kulakukan dengan pertolongan-Mu. Amin."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Doa Kasih",
+   "categoria": "essenciais",
+   "texto": "Ya Allah, aku mengasihi Engkau dengan segenap hatiku dan melebihi segala sesuatu, sebab Engkau mahabaik dan layak dikasihi tanpa batas; aku lebih rela kehilangan segalanya daripada menyakiti hati-Mu. Demi cinta kepada-Mu, aku juga mengasihi sesamaku seperti diriku sendiri. Amin."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salam Ya Ratu",
+   "categoria": "nossa_senhora",
+   "texto": "Salam, ya Ratu, bunda yang berbelas kasih, hidup, hiburan, dan harapan kami. Kami semua memanjatkan permohonan, kami amat susah, mengeluh, mengesah dalam lembah duka ini. Ya ibunda, ya pelindung kami, limpahkanlah kasih sayang-Mu yang besar kepada kami. Dan Yesus, Putra-Mu yang terpuji itu, semoga Kau tunjukkan kepada kami. O Ratu, o ibu, o Maria, Bunda Kristus.\nV. Doakanlah kami, ya Santa Bunda Allah,\nR. supaya kami dapat menikmati janji Kristus. Amin."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Di Bawah Naungan Perlindunganmu",
+   "categoria": "nossa_senhora",
+   "texto": "Kami berlindung di bawah naungan kasihmu, ya Santa Bunda Allah; janganlah menolak permohonan kami dalam kesesakan kami, tetapi bebaskanlah kami senantiasa dari segala bahaya, ya Perawan yang mulia dan terberkati. Amin."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Ingatlah, Perawan Maria",
+   "categoria": "nossa_senhora",
+   "texto": "Ingatlah, ya Perawan Maria yang penuh kasih, bahwa sepanjang masa tak pernah terdengar seorang pun yang berlindung kepadamu, memohon bantuanmu, dan mengharapkan pertolonganmu, lalu kautinggalkan. Dengan keyakinan yang sama, aku datang kepadamu, ya Perawan di atas segala perawan, sebagai kepada seorang bunda; kepadamu aku berlindung, dan di bawah beban dosaku aku bersujud di kakimu. Ya Bunda Sabda yang menjadi manusia, janganlah menolak permohonanku, tetapi sudilah mendengarkannya dengan murah hati dan mengabulkannya. Amin."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Penyerahan Diri kepada Bunda Maria",
+   "categoria": "nossa_senhora",
+   "texto": "Ya Bundaku, ya Ratuku, aku menyerahkan diriku seutuhnya kepadamu. Sebagai tanda baktiku kepadamu, hari ini kupersembahkan mataku, telingaku, mulutku, hatiku, dan seluruh diriku. Karena aku milikmu, ya Bunda yang tiada tara, jagalah dan lindungilah aku sebagai milikmu sendiri. Amin."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Kidung Maria, Luk 1:46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Jiwaku memuliakan Tuhan,\ndan hatiku bergembira karena Allah, Penyelamatku,\nsebab Ia memandang kerendahan hamba-Nya.\nMulai sekarang semua generasi akan menyebut aku berbahagia,\nsebab Yang Mahakuasa telah melakukan hal-hal besar bagiku,\ndan kudus nama-Nya.\nDari generasi ke generasi kasih-Nya\nmenyertai mereka yang takut akan Dia.\nIa menunjukkan kekuatan lengan-Nya,\nmencerai-beraikan orang-orang yang congkak hatinya.\nIa menurunkan para penguasa dari takhta mereka\ndan meninggikan orang-orang yang rendah.\nOrang lapar dikenyangkan-Nya dengan segala yang baik,\ndan orang kaya disuruh-Nya pergi dengan tangan hampa.\nIa menolong Israel, hamba-Nya,\nkarena setia pada kasih-Nya,\nseperti yang dijanjikan-Nya kepada nenek moyang kita,\nkepada Abraham dan keturunannya untuk selama-lamanya.\nKemuliaan kepada Bapa dan Putra dan Roh Kudus, seperti pada permulaan, sekarang, selalu, dan sepanjang segala abad. Amin."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "Ya Maria yang Dikandung Tanpa Noda",
+   "categoria": "nossa_senhora",
+   "texto": "Ya Maria yang dikandung tanpa noda dosa, doakanlah kami yang berlindung kepadamu."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Doa Persembahan Rosario",
+   "categoria": "nossa_senhora",
+   "texto": "Ya Yesus ilahi, kami mempersembahkan kepada-Mu rosario yang akan kami doakan ini, sambil merenungkan misteri penebusan kami. Berkat perantaraan Perawan Maria, Bunda Allah dan bunda kami, anugerahkanlah kepada kami keutamaan-keutamaan yang kami perlukan untuk mendoakannya dengan baik, dan rahmat untuk memperoleh indulgensi devosi suci ini."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Doa Syukur",
+   "categoria": "nossa_senhora",
+   "texto": "Terima kasih tak terhingga kami haturkan kepadamu, ya Ratu agung, atas segala kebaikan yang setiap hari kami terima dari tanganmu yang murah hati. Berkenanlah, sekarang dan selamanya, menaungi kami di bawah perlindunganmu yang perkasa, dan sebagai tanda syukur kami, kami menyapamu dengan Salam Ya Ratu."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Kepada Bunda Maria Diangkat ke Surga",
+   "categoria": "nossa_senhora",
+   "texto": "Santa Perawan Maria, Bunda Allah dan bunda kami, yang diangkat ke surga dengan jiwa dan badan, pandanglah anak-anakmu dengan kasih. Bawalah kepada Yesus kebutuhan, sukacita, dan penderitaan kami. Lindungilah keluarga-keluarga kami, hiburlah mereka yang menderita, dan ajarlah kami melakukan segala yang dikatakan Putramu kepada kami. Amin."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Persembahan Harian",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Hati Yesus yang ilahi, melalui Hati Maria yang tak bernoda, aku mempersembahkan kepada-Mu doa, karya, dan penderitaanku hari ini, sebagai silih atas segala penghinaan terhadap-Mu dan bagi semua intensi yang untuknya Engkau terus-menerus dikurbankan di altar. Secara khusus aku mempersembahkannya bagi intensi Bapa Suci. Amin."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Saat Bangun Tidur",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Allahku, terima kasih atas hari yang baru ini dan atas istirahat malam tadi. Biarlah segala yang kulakukan hari ini demi kemuliaan-Mu. Jauhkanlah aku dari dosa, berilah aku kesabaran terhadap semua orang, dan ajarlah aku mengenali kehadiran-Mu pada setiap saat. Bunda Maria, bundaku, temanilah aku. Amin."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Sebelum Mulai Bekerja",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Tuhan, berkatilah pekerjaan dan tugas yang akan kumulai. Berilah aku semangat, perhatian, dan hati yang riang, supaya aku melakukan segalanya dengan kasih dan kejujuran, dan jerih payahku berguna bagi keluargaku dan saudara-saudaraku. Amin."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Saat Meninggalkan Rumah",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Tuhan, lindungilah kepergian dan kepulanganku. Temanilah aku di jalan, bebaskanlah aku dari segala bahaya, dan buatlah aku membawa damai-Mu kepada setiap orang yang kujumpai. Malaikat Pelindungku, lindungilah aku. Amin."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Sebelum Makan",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Berkatilah kami, ya Tuhan, dan berkatilah santapan ini yang akan kami santap sebagai anugerah dari kebaikan-Mu. Dengan pengantaraan Kristus, Tuhan kami. Amin."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Sesudah Makan",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Kami bersyukur kepada-Mu, ya Allah yang mahakuasa, atas segala kebaikan-Mu, Engkau yang hidup dan berkuasa sepanjang segala abad. Amin."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Malaikat Tuhan (Angelus)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Maria diberi kabar oleh malaikat Tuhan,\nbahwa ia akan mengandung dari Roh Kudus.\nSalam Maria…\nAku ini hamba Tuhan,\nterjadilah padaku menurut perkataan-Mu.\nSalam Maria…\nSabda sudah menjadi daging,\ndan tinggal di antara kita.\nSalam Maria…\nV. Doakanlah kami, ya Santa Bunda Allah,\nR. supaya kami dapat menikmati janji Kristus.\nMarilah berdoa. Ya Allah, karena kabar malaikat kami mengetahui bahwa Yesus Kristus, Putra-Mu, menjadi manusia; curahkanlah rahmat-Mu ke dalam hati kami, supaya karena sengsara dan salib-Nya, kami dibawa kepada kebangkitan yang mulia. Sebab Dialah Tuhan, pengantara kami. Amin."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Ratu Surga (Regina Caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Ratu surga, bersukacitalah, alleluya,\nsebab Ia yang sudi kaukandung, alleluya,\ntelah bangkit seperti yang disabdakan-Nya, alleluya.\nDoakanlah kami pada Allah, alleluya.\nV. Bersukacitalah dan bergembiralah, Perawan Maria, alleluya,\nR. sebab Tuhan sungguh telah bangkit, alleluya.\nMarilah berdoa. Ya Allah, Engkau telah menggembirakan dunia dengan kebangkitan Putra-Mu, Tuhan kami Yesus Kristus. Kami mohon, perkenankanlah kami bersukacita dalam kehidupan kekal bersama Bunda-Nya, Perawan Maria. Demi Kristus, pengantara kami. Amin."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Doa Malam",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Allahku, di akhir hari ini aku bersyukur kepada-Mu atas segala kebaikan yang kuterima dari-Mu.\nAku mohon ampun atas kejahatan yang kulakukan dan kebaikan yang kulalaikan. Aku menyesal dengan segenap hati dan berniat, dengan rahmat-Mu, menjadi lebih baik esok hari.\nJagalah aku malam ini, aku dan semua orang yang kukasihi. Berilah istirahat kepada yang letih, kelegaan kepada yang sakit, dan istirahat abadi kepada yang telah meninggal.\nKe dalam tangan-Mu, ya Tuhan, kuserahkan jiwaku. Bunda Maria dan Malaikat Pelindungku menjagaku. Amin."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Datanglah, Roh Kudus",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Datanglah, ya Roh Kudus, penuhilah hati umat beriman-Mu dan nyalakanlah di dalamnya api cinta-Mu.\nV. Utuslah Roh-Mu, maka semuanya akan tercipta.\nR. Dan Engkau akan membaharui muka bumi.\nMarilah berdoa. Ya Allah, Engkau telah menerangi hati umat beriman-Mu dengan cahaya Roh Kudus. Anugerahkanlah kepada kami, supaya dalam Roh yang sama kami mengerti apa yang benar dan selalu bersukacita dalam penghiburan-Nya. Dengan pengantaraan Kristus, Tuhan kami. Amin."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Memohon Karunia Roh Kudus",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Roh Kudus, yang berasal dari Bapa dan Putra, datanglah dan tinggallah dalam diriku. Berilah aku kebijaksanaan untuk memilih yang baik, pengertian untuk memahami Sabda Allah, nasihat dalam keraguan, keberanian dalam cobaan, pengetahuan untuk melihat segala sesuatu seperti Allah melihatnya, kesalehan untuk berdoa dengan cinta, dan takut akan Allah supaya aku tak pernah menjauh dari-Nya. Amin."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Jiwa Kristus",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Jiwa Kristus, sucikanlah aku.\nTubuh Kristus, selamatkanlah aku.\nDarah Kristus, mabukkanlah aku.\nAir lambung Kristus, basuhlah aku.\nSengsara Kristus, kuatkanlah aku.\nYa Yesus yang baik, dengarkanlah aku.\nDalam luka-luka-Mu sembunyikanlah aku.\nJangan biarkan aku terpisah dari-Mu.\nDari musuh yang jahat, lindungilah aku.\nPada saat kematianku, panggillah aku,\ndan suruhlah aku datang kepada-Mu,\nsupaya bersama para kudus-Mu aku memuji Dikau\nsepanjang segala abad. Amin."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Komuni Batin",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Yesusku, aku percaya Engkau hadir dalam Sakramen Mahakudus di altar. Aku mengasihi Engkau lebih dari segalanya dan merindukan Engkau datang ke dalam jiwaku. Karena sekarang aku tidak dapat menyambut-Mu secara sakramental, datanglah sekurang-kurangnya secara batin ke dalam hatiku. Seakan-akan Engkau sudah datang, aku memeluk-Mu dan menyatukan diriku seluruhnya dengan-Mu. Jangan biarkan aku terpisah dari-Mu. Amin."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Doa Malaikat (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Allahku, aku percaya, menyembah, berharap, dan mengasihi Engkau. Aku mohon ampun bagi mereka yang tidak percaya, tidak menyembah, tidak berharap, dan tidak mengasihi Engkau."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Syukur dan Puji",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Syukur dan puji dihaturkan setiap saat kepada Sakramen Mahakudus dan Mahailahi."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Sebelum Misa",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Tuhan Yesus, aku akan mengikuti Misa kudus, kenangan akan sengsara, wafat, dan kebangkitan-Mu. Bukalah hatiku untuk mendengarkan Sabda-Mu, untuk menyatukan diri dengan kurban-Mu, dan untuk menyambut-Mu dengan iman dan kasih. Jauhkanlah dariku segala gangguan dan buatlah aku keluar dari rumah-Mu lebih serupa dengan-Mu. Amin."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Sesudah Komuni",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Tuhan Yesus, aku menyembah Engkau yang hadir dalam diriku dan bersyukur karena Engkau datang ke dalam hatiku. Tinggallah bersamaku, teguhkanlah imanku, dan bantulah aku hidup hari ini sebagai murid-Mu. Kuserahkan kepada-Mu hidupku, keluargaku, dan segala intensiku. Amin."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Di Hadapan Sakramen Mahakudus",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Tuhan Yesus, yang sungguh hadir dalam Ekaristi, aku menyembah dan mengasihi Engkau. Aku di sini di hadapan-Mu, dengan segala keadaanku dan dengan apa yang kubawa dalam hatiku. Pandanglah aku, hiburlah aku, dan ajarlah aku tinggal bersama-Mu. Terpujilah Engkau selama-lamanya. Amin."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Malaikat Pelindung",
+   "categoria": "santos_anjos",
+   "texto": "Malaikat suci dari Tuhan, penjagaku yang setia, kepadamu aku dipercayakan oleh kasih ilahi. Hari ini dan selalu, bimbinglah, jagalah, pimpinlah, dan terangilah aku. Amin."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Kepada Santo Mikael Malaikat Agung",
+   "categoria": "santos_anjos",
+   "texto": "Santo Mikael Malaikat Agung, lindungilah kami dalam pertempuran; jadilah perlindungan kami terhadap kejahatan dan tipu daya iblis. Kami mohon dengan rendah hati, semoga Allah menghardiknya; dan engkau, pemimpin bala tentara surgawi, dengan kuasa ilahi campakkanlah ke dalam neraka Setan dan roh-roh jahat lain yang berkeliaran di dunia untuk membinasakan jiwa-jiwa. Amin."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Kepada Santo Yosef",
+   "categoria": "santos_anjos",
+   "texto": "Kepadamu, ya Santo Yosef, kami berlindung dalam kesesakan kami, dan setelah memohon pertolongan Mempelaimu yang mahakudus, dengan penuh kepercayaan kami memohon pula perlindunganmu. Demi ikatan kasih suci yang mempersatukanmu dengan Perawan yang tak bernoda, Bunda Allah, dan demi cinta kebapaan yang kaucurahkan kepada Kanak-kanak Yesus, kami memohon dengan sangat, pandanglah dengan penuh belas kasih warisan yang telah diperoleh Yesus Kristus dengan darah-Nya, dan bantulah kami dalam kebutuhan kami dengan pertolongan dan kuasamu. Lindungilah, ya penjaga Keluarga Ilahi yang penuh perhatian, umat pilihan Yesus Kristus. Jauhkanlah dari kami, ya bapa yang penuh kasih, segala kesesatan dan kejahatan. Dari surga, ya penopang kami yang perkasa, bantulah kami dalam perjuangan melawan kuasa kegelapan; dan seperti dahulu engkau menyelamatkan Kanak-kanak Yesus dari ancaman maut, demikian pula sekarang lindungilah Gereja Allah yang kudus dari tipu daya musuh-musuhnya dan dari segala malapetaka. Naungilah kami masing-masing dengan perlindunganmu yang tetap, supaya dengan teladan dan pertolonganmu kami dapat hidup saleh, meninggal dengan suci, dan memperoleh kebahagiaan kekal di surga. Amin."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Kepada Santo Antonius",
+   "categoria": "santos_anjos",
+   "texto": "Santo Antonius yang mulia, sahabat orang miskin dan orang yang menderita, engkau yang begitu mencintai Sabda Allah, doakanlah kami kepada Yesus. Mohonkanlah bagi kami rahmat yang kami perlukan, bila itu baik bagi jiwa kami, dan bantulah kami menemukan kembali apa yang telah hilang, terutama iman, damai, dan kasih. Amin."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Kepada Santo Yudas Tadeus",
+   "categoria": "santos_anjos",
+   "texto": "Santo Yudas Tadeus, rasul Yesus, kepadamu datang mereka yang berada dalam kesusahan besar. Pandanglah aku pada saat yang sulit ini dan sampaikanlah permohonanku kepada Allah. Semoga aku menerima dengan percaya kehendak Bapa dan tak pernah kehilangan harapan. Amin."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Kepada Santo Benediktus",
+   "categoria": "santos_anjos",
+   "texto": "Santo Benediktus yang mulia, bapa para rahib dan guru doa, engkau yang mengajarkan agar tak ada yang didahulukan di atas kasih kepada Kristus, lindungilah kami dari tipu daya musuh. Bebaskanlah rumah kami dari segala kejahatan dan ajarlah kami menyatukan doa dan kerja dalam damai dan kerendahan hati. Amin."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Kepada Santo/Santa Hari Ini",
+   "categoria": "santos_anjos",
+   "texto": "Allah yang baik, Engkau memberi kami teladan hidup dan sahabat di surga dalam diri para kudus; aku bersyukur kepada-Mu atas santo/santa yang kami kenang hari ini. Berkat doanya, anugerahkanlah agar aku meneladan keutamaannya dan mengikuti Yesus dengan setia, sampai tiba di rumah-Mu, tempat semua orang kudus memuji Engkau selama-lamanya. Amin."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Litani Santa Perawan Maria",
+   "categoria": "ladainhas_louvores",
+   "texto": "Tuhan, kasihanilah kami.\nKristus, kasihanilah kami.\nTuhan, kasihanilah kami.\nKristus, dengarkanlah kami.\nKristus, kabulkanlah doa kami.\nAllah Bapa di surga, kasihanilah kami.\nAllah Putra, Penebus dunia, kasihanilah kami.\nAllah Roh Kudus, kasihanilah kami.\nTritunggal Mahakudus, Allah yang esa, kasihanilah kami.\nSanta Maria, doakanlah kami.\nSanta Bunda Allah,\nSanta Perawan segala perawan,\nBunda Kristus,\nBunda Gereja,\nBunda belas kasih,\nBunda rahmat ilahi,\nBunda pengharapan,\nBunda yang tersuci,\nBunda yang murni,\nBunda yang tak bernoda,\nBunda yang tak tercela,\nBunda yang terkasih,\nBunda yang mengagumkan,\nBunda nasihat baik,\nBunda Sang Pencipta,\nBunda Sang Penyelamat,\nPerawan yang bijaksana,\nPerawan yang terhormat,\nPerawan yang terpuji,\nPerawan yang perkasa,\nPerawan yang pemurah,\nPerawan yang setia,\nCermin keadilan,\nTakhta kebijaksanaan,\nSebab sukacita kami,\nBejana rohani,\nBejana kehormatan,\nBejana kebaktian yang mulia,\nMawar mistik,\nMenara Daud,\nMenara gading,\nRumah emas,\nTabut perjanjian,\nPintu surga,\nBintang timur,\nKesehatan orang sakit,\nPerlindungan para pendosa,\nPenghibur orang yang terasing dan merantau,\nPenghibur orang yang menderita,\nPenolong umat Kristen,\nRatu para malaikat,\nRatu para bapa bangsa,\nRatu para nabi,\nRatu para rasul,\nRatu para martir,\nRatu para pengaku iman,\nRatu para perawan,\nRatu semua orang kudus,\nRatu yang dikandung tanpa noda dosa asal,\nRatu yang diangkat ke surga,\nRatu Rosario suci,\nRatu keluarga,\nRatu perdamaian,\nAnak Domba Allah, yang menghapus dosa dunia, ampunilah kami, ya Tuhan.\nAnak Domba Allah, yang menghapus dosa dunia, dengarkanlah kami, ya Tuhan.\nAnak Domba Allah, yang menghapus dosa dunia, kasihanilah kami.\nV. Doakanlah kami, ya Santa Bunda Allah.\nR. Supaya kami layak menerima janji Kristus.\nMarilah berdoa. Ya Tuhan Allah, kami mohon, anugerahkanlah kepada hamba-hamba-Mu kesehatan jiwa dan badan yang abadi; dan berkat pengantaraan Santa Perawan Maria yang mulia dan terberkati, bebaskanlah kami dari kesedihan sekarang ini dan biarkanlah kami menikmati sukacita yang kekal. Dengan pengantaraan Kristus, Tuhan kami. Amin."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (Ya Allah, Kami Memuji Dikau)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Ya Allah, kami memuji Dikau,\nya Tuhan, kami mengakui Dikau.\nSegenap bumi menyembah Dikau,\nya Bapa yang kekal.\nSemua malaikat, surga dan segala kuasa\nmenyanyikan bagi-Mu:\nKudus, kudus, kuduslah Tuhan,\nAllah semesta alam!\nSurga dan bumi penuh dengan kemuliaan-Mu.\nPara rasul yang mulia memuji Dikau,\ndan jumlah besar para nabi\nserta barisan gemilang para martir\nmemuji Dikau.\nDi seluruh dunia Gereja yang kudus\nmengakui Dikau,\nya Bapa yang mahaagung,\ndan menyembah pula Putra-Mu yang tunggal,\nAllah yang hidup dan benar,\nserta Roh Kudus,\nPembela dan Penghibur.\nYa Kristus, Raja kemuliaan,\nPutra Bapa yang kekal,\nEngkau lahir dari seorang perawan\nuntuk menyelamatkan kami.\nDengan wafat-Mu Engkau mengalahkan maut\ndan membuka kerajaan surga\nbagi mereka yang beriman.\nEngkau duduk di sisi kanan Allah\ndalam kemuliaan Bapa.\nKami percaya bahwa Engkau akan datang kembali\nsebagai hakim.\nMaka kami mohon:\nselamatkanlah hamba-hamba-Mu,\nyang telah Kautebus dengan darah-Mu yang mulia.\nSudilah menghitung kami\nbersama para kudus-Mu\ndalam kemuliaan abadi."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Terpujilah dan Dimuliakanlah",
+   "categoria": "ladainhas_louvores",
+   "texto": "Terpujilah dan dimuliakanlah Sakramen Mahakudus Ekaristi, buah rahim suci Perawan yang tersuci, Santa Maria. Amin."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Puji-pujian kepada Allah (Terpujilah Allah)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Terpujilah Allah.\nTerpujilah nama-Nya yang kudus.\nTerpujilah Yesus Kristus, sungguh Allah dan sungguh manusia.\nTerpujilah nama Yesus.\nTerpujilah Hati-Nya yang mahakudus.\nTerpujilah Darah-Nya yang mahamulia.\nTerpujilah Yesus dalam Sakramen Mahakudus di altar.\nTerpujilah Roh Kudus Penghibur.\nTerpujilah Bunda Allah yang agung, Maria yang mahakudus.\nTerpujilah Dikandung-Nya yang suci dan tanpa noda.\nTerpujilah Pengangkatan-Nya yang mulia ke surga.\nTerpujilah nama Maria, Perawan dan Bunda.\nTerpujilah Santo Yosef, mempelainya yang tersuci.\nTerpujilah Allah dalam para malaikat dan para kudus-Nya."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Doa Tobat",
+   "categoria": "arrependimento_confianca",
+   "texto": "Allah yang maharahim, aku menyesal atas dosa-dosaku. Aku sungguh patut Engkau hukum, terutama karena aku telah tidak setia kepada Engkau yang mahapengasih dan mahabaik bagiku. Aku benci akan segala dosaku, dan berjanji dengan pertolongan rahmat-Mu hendak memperbaiki hidupku dan tidak akan berbuat dosa lagi. Allah yang mahamurah, ampunilah aku, orang berdosa. Amin."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Doa Santo Fransiskus",
+   "categoria": "arrependimento_confianca",
+   "texto": "Tuhan, jadikanlah aku pembawa damai.\nBila terjadi kebencian, jadikanlah aku pembawa cinta kasih.\nBila terjadi penghinaan, jadikanlah aku pembawa pengampunan.\nBila terjadi perselisihan, jadikanlah aku pembawa kerukunan.\nBila terjadi kebimbangan, jadikanlah aku pembawa kepastian.\nBila terjadi kesesatan, jadikanlah aku pembawa kebenaran.\nBila terjadi kecemasan, jadikanlah aku pembawa harapan.\nBila terjadi kesedihan, jadikanlah aku sumber kegembiraan.\nBila terjadi kegelapan, jadikanlah aku pembawa terang.\nTuhan, semoga aku lebih ingin menghibur daripada dihibur,\nmemahami daripada dipahami,\nmencintai daripada dicintai.\nSebab dengan memberi, aku menerima;\ndengan mengampuni, aku diampuni;\ndan dengan mati suci, aku dilahirkan lagi ke dalam hidup kekal."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Yesus yang Lemah Lembut",
+   "categoria": "arrependimento_confianca",
+   "texto": "Yesus yang lemah lembut dan rendah hati, buatlah hati kami serupa dengan hati-Mu."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Sebelum Pengakuan Dosa",
+   "categoria": "arrependimento_confianca",
+   "texto": "Tuhan, Engkau tidak menghendaki kematian orang berdosa, tetapi supaya ia bertobat dan hidup. Terangilah hati nuraniku agar aku mengenali dosa-dosaku. Berilah aku penyesalan yang sejati, keberanian untuk mengakuinya dengan jujur, dan niat teguh untuk tidak berbuat dosa lagi. Aku percaya pada belas kasih-Mu, yang lebih besar daripada segala kesalahanku. Amin."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Doa Percaya",
+   "categoria": "arrependimento_confianca",
+   "texto": "Tuhan, aku menyerahkan diriku ke dalam tangan-Mu. Engkau mengenal kecemasanku lebih baik daripada aku sendiri. Bila aku tak mengerti jalan-Mu, berilah aku rahmat untuk percaya; bila ketakutan menghimpit, ingatkanlah aku bahwa Engkau Bapa yang tak pernah meninggalkanku. Jadilah kehendak-Mu, sekarang dan selamanya. Amin."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "Dalam Kesusahan",
+   "categoria": "arrependimento_confianca",
+   "texto": "Tuhan, aku sedang susah dan hatiku berat. Datanglah menolong aku, segeralah membantu aku. Tenangkanlah jiwaku, berilah aku kekuatan melewati saat ini, dan jangan biarkan aku kehilangan iman. Bunda Maria, Bunda Dukacita, tinggallah di sampingku. Amin."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Istirahat Abadi",
+   "categoria": "pelos_outros",
+   "texto": "V. Berilah mereka, ya Tuhan, istirahat abadi.\nR. Dan sinarilah mereka dengan cahaya abadi.\nV. Semoga mereka beristirahat dalam damai.\nR. Amin."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Untuk Orang yang Meninggal",
+   "categoria": "pelos_outros",
+   "texto": "Tuhan, Allah orang hidup, kami mempercayakan kepada-Mu saudara-saudari kami yang telah meninggal, terutama mereka yang paling kami kasihi. Ampunilah kesalahan yang mereka perbuat karena kelemahan manusiawi dan terimalah mereka dalam terang-Mu. Hiburlah mereka yang berduka karena kepergiannya dan peliharalah dalam diri kami harapan akan kebangkitan, ketika kami semua berkumpul bersama-Mu. Dengan pengantaraan Kristus, Tuhan kami. Amin."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Untuk Keluarga",
+   "categoria": "pelos_outros",
+   "texto": "Tuhan, berkatilah keluarga kami. Jadikanlah rumah kami tempat damai, pengampunan, dan doa. Lindungilah mereka yang dekat dan yang jauh, sembuhkanlah luka-luka di antara kami, dan berilah kami kesabaran satu sama lain. Keluarga Kudus dari Nazaret, Yesus, Maria, dan Yosef, jadilah teladan dan perlindungan kami. Amin."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Untuk Anak dan Cucu",
+   "categoria": "pelos_outros",
+   "texto": "Bapa di surga, kuserahkan anak-anak dan cucu-cucuku kepada-Mu. Jagalah mereka dari segala yang jahat, tuntunlah mereka di jalan yang baik, dan peliharalah iman mereka. Di mana aku tak dapat hadir, hadirlah Engkau. Bunda Maria, selimutilah mereka dengan jubahmu. Amin."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Untuk Orang Sakit",
+   "categoria": "pelos_outros",
+   "texto": "Tuhan Yesus, Engkau berkeliling sambil berbuat baik dan menyembuhkan orang sakit; pandanglah dengan kasih orang-orang sakit, terutama mereka yang kupercayakan kepada-Mu sekarang. Berilah mereka kelegaan dalam rasa sakit, kesabaran dalam penderitaan, dan, bila itu kehendak-Mu, kesehatan badan. Kuatkanlah mereka yang merawatnya. Bunda Maria, kesehatan orang sakit, doakanlah mereka. Amin."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Untuk Para Lansia dan Mereka yang Hidup Sendirian",
+   "categoria": "pelos_outros",
+   "texto": "Tuhan, Engkau tak pernah meninggalkan anak-anak-Mu; ingatlah para lansia, mereka yang hidup sendirian, dan mereka yang merasa dilupakan. Jadilah teman mereka, berilah mereka semangat dan damai, dan bangkitkanlah dalam diri kami kepedulian dan rasa syukur kepada mereka yang telah memberi begitu banyak kepada kami. Amin."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Untuk Paus dan Gereja",
+   "categoria": "pelos_outros",
+   "texto": "Tuhan, lindungilah Gereja-Mu. Terangilah dan kuatkanlah Paus, para uskup, para imam, dan para diakon, agar mereka menjadi gembala menurut hati-Mu. Panggillah banyak kaum muda kepada imamat dan hidup bakti, dan jadikanlah kami semua murid yang setia dan pewarta kasih-Mu. Amin."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Untuk Perdamaian",
+   "categoria": "pelos_outros",
+   "texto": "Tuhan, Allah damai, pandanglah dunia yang terluka oleh kekerasan dan perpecahan. Bertobatkanlah hati manusia, ilhamilah para pemimpin untuk mengusahakan keadilan, dan hiburlah para korban perang dan konflik. Jadikanlah aku, di rumahku dan di lingkunganku, pembangun damai. Amin."
+  }
+ ]
+}
