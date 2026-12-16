@@ -53,7 +53,7 @@ Statuses: **CONFIRMADA** = identical text (ignoring case and punctuation) in 2 i
 | oferecimento, agradecimento, consagracao_a_nossa_senhora, nossa_senhora_aparecida, oferecimento_do_dia, gracas_e_louvores, bendito | TRADUÇÃO NOSSA | Brazilian devotion or Brazilian wording; translated faithfully |
 | oracao_ao_acordar, oracao_antes_do_trabalho, oracao_ao_sair_de_casa, oracao_da_noite, pedido_dos_dons, antes_da_missa, depois_da_comunhao, diante_do_santissimo, santo_antonio, sao_judas_tadeu, sao_bento, ao_santo_do_dia, antes_da_confissao, oracao_de_confianca, na_aflicao, pelos_falecidos, pela_familia, pelos_filhos_e_netos, pelos_doentes, pelos_idosos, pelo_papa_e_pela_igreja, pela_paz | TRADUÇÃO NOSSA | Original app texts (not fixed traditional prayers) |
 
-Counts (traditional fixed prayers): CONFIRMADA 31 ids, UMA FONTE 6 ids, TRADUÇÃO NOSSA 7 Brazilian prayers plus 22 original app prayers.
+Counts (traditional fixed prayers): CONFIRMADA 29 ids, UMA FONTE 6 ids, TRADUÇÃO NOSSA 7 Brazilian prayers plus 22 original app prayers.
 
 Terço mysteries (titles) follow the Compendium names (V, VN: "The Annunciation", ... "The Coronation of Mary Queen of Heaven and Earth"), expanded descriptively like the Portuguese. Bible references use English style ("Lk 1:26-38").
 
