@@ -47,6 +47,15 @@
    "cor": "white"
   },
   {
+   "id": "florian_martyr",
+   "nombre": "Św. Florian, męczennik",
+   "mes": 5,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red",
+   "clave": "0504"
+  },
+  {
    "id": "stanislaw_kazimierczyk",
    "nombre": "Św. Stanisław Kazimierczyk, prezbiter",
    "mes": 5,
@@ -196,7 +205,7 @@
    "nombre": "Św. Melchior Grodziecki, prezbiter i męczennik",
    "mes": 9,
    "dia": 7,
-   "grau": "memoria",
+   "grau": "facultativa",
    "cor": "red"
   },
   {

@@ -46,7 +46,7 @@
    },
    {
     "tipo": "evangelho",
-    "ref": "Jo 15,1-8"
+    "ref": "Jo 15,9-17"
    }
   ]
  },
@@ -55,11 +55,15 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "1Pd 5,1-4"
+    "ref": "At 1,3-8"
    },
    {
     "tipo": "salmo",
     "ref": "Sl 88(89),2-3.21-22.25.27 (R. 2a)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Fl 1,20c-30"
    },
    {
     "tipo": "evangelho",
@@ -72,11 +76,15 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Gn 3,9-15.20"
+    "ref": "Ap 11,19a;12,1-6a.10ab"
    },
    {
     "tipo": "salmo",
     "ref": "Jt 13,18bcde.19 (R. cf. 15,9d)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Cl 1,12-16"
    },
    {
     "tipo": "evangelho",
@@ -89,15 +97,19 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "1Pd 5,1-4"
+    "ref": "At 20,17-18a.28-32.36"
    },
    {
     "tipo": "salmo",
     "ref": "Sl 88(89),2-3.21-22.25.27 (R. 2a)"
    },
    {
+    "tipo": "2a",
+    "ref": "Rm 8,31b-39"
+   },
+   {
     "tipo": "evangelho",
-    "ref": "Jo 12,24-26"
+    "ref": "Jo 10,11-16"
    }
   ]
  },
@@ -106,7 +118,7 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Sb 3,1-9"
+    "ref": "Ap 12,10-12a"
    },
    {
     "tipo": "salmo",
@@ -114,7 +126,7 @@
    },
    {
     "tipo": "evangelho",
-    "ref": "Lc 9,23-26"
+    "ref": "Jo 17,20-26"
    }
   ]
  },
@@ -259,15 +271,19 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Gn 3,9-15.20"
+    "ref": "Pr 8,22-35"
    },
    {
     "tipo": "salmo",
     "ref": "Jt 13,18bcde.19 (R. cf. 15,9d)"
    },
    {
+    "tipo": "2a",
+    "ref": "Gl 4,4-7"
+   },
+   {
     "tipo": "evangelho",
-    "ref": "Jo 19,25-27"
+    "ref": "Jo 2,1-11"
    }
   ]
  },
@@ -293,7 +309,7 @@
   "leituras": [
    {
     "tipo": "1a",
-    "ref": "Fl 3,8-14"
+    "ref": "Sb 4,7-15"
    },
    {
     "tipo": "salmo",
@@ -301,7 +317,7 @@
    },
    {
     "tipo": "evangelho",
-    "ref": "Jo 15,1-8"
+    "ref": "Lc 2,41-52"
    }
   ]
  },
@@ -438,6 +454,23 @@
    {
     "tipo": "evangelho",
     "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.florian_martyr": {
+  "titulo": "Św. Florian, męczennik",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 124(123),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
    }
   ]
  }
