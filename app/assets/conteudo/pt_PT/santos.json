@@ -161,7 +161,7 @@
  },
  "0210": {
   "nome": "Santa Escolástica, virgem",
-  "texto": "Santa Escolástica era irmã de São Bento e viveu na Itália no século VI. Consagrou-se a Deus e viveu com outras monjas perto do mosteiro do irmão, em Montecassino. Os dois encontravam-se uma vez por ano para conversar sobre as coisas de Deus. Conta a tradição, registada por São Gregório Magno, que no último encontro ela pediu que Bento ficasse e, ao rezar, caiu uma forte chuva que o impediu de partir. Poucos dias depois ela morreu, por volta de 547. Que as nossas conversas também nos aproximem de Deus."
+  "texto": "Santa Escolástica era irmã de São Bento e viveu na Itália no século VI. Consagrou-se a Deus e viveu com outras monjas perto do mosteiro do irmão, em Montecassino. Os dois encontravam-se uma vez por ano para conversar sobre as coisas de Deus. Conta a tradição, registada por São Gregório Magno, que no último encontro ela pediu que Bento ficasse e, ao rezar, caiu uma forte chuva que o impediu de partir. Poucos dias depois ela morreu, por volta de 543. Que as nossas conversas também nos aproximem de Deus."
  },
  "0211": {
   "nome": "Nossa Senhora de Lourdes",
@@ -257,7 +257,7 @@
  },
  "0305": {
   "nome": "São João José da Cruz",
-  "texto": "São João José da Cruz nasceu em 1654 na ilha de Ísquia, perto de Nápoles, na Itália. Aos dezesseis anos entrou para os franciscanos da reforma de São Pedro de Alcântara. Viveu com grande pobreza e penitência, mas era muito bondoso com os outros. Foi superior e mestre de noviços, sempre com humildade, e trabalhou para firmar o ramo da sua ordem na Itália. Passou a maior parte da vida em Nápoles, onde o povo o procurava em busca de conselho e conforto. Morreu em 1734. Que a exigência connosco nunca nos torne duros com os outros."
+  "texto": "São João José da Cruz nasceu em 1654 na ilha de Ísquia, perto de Nápoles, na Itália. Aos dezasseis anos entrou para os franciscanos da reforma de São Pedro de Alcântara. Viveu com grande pobreza e penitência, mas era muito bondoso com os outros. Foi superior e mestre de noviços, sempre com humildade, e trabalhou para firmar o ramo da sua ordem na Itália. Passou a maior parte da vida em Nápoles, onde o povo o procurava em busca de conselho e conforto. Morreu em 1734. Que a exigência connosco nunca nos torne duros com os outros."
  },
  "0306": {
   "nome": "Santa Coleta",
@@ -305,7 +305,7 @@
  },
  "0317": {
   "nome": "São Patrício, bispo",
-  "texto": "São Patrício nasceu na Britânia, no século V. Aos dezesseis anos, foi raptado por piratas e levado como escravo para a Irlanda, onde pastoreou rebanhos e aprendeu a rezar muito. Fugiu e voltou para casa, mas sentiu-se chamado a retornar à Irlanda como missionário. Ordenado bispo, percorreu a ilha anunciando o Evangelho e organizando a Igreja. Deixou uma Confissão, escrita com humildade. Conta a tradição que usava o trevo para explicar a Santíssima Trindade. É padroeiro da Irlanda. Que hoje sejamos gratos por quem nos trouxe a fé."
+  "texto": "São Patrício nasceu na Britânia, no século V. Aos dezasseis anos, foi raptado por piratas e levado como escravo para a Irlanda, onde pastoreou rebanhos e aprendeu a rezar muito. Fugiu e voltou para casa, mas sentiu-se chamado a retornar à Irlanda como missionário. Ordenado bispo, percorreu a ilha anunciando o Evangelho e organizando a Igreja. Deixou uma Confissão, escrita com humildade. Conta a tradição que usava o trevo para explicar a Santíssima Trindade. É padroeiro da Irlanda. Que hoje sejamos gratos por quem nos trouxe a fé."
  },
  "0318": {
   "nome": "São Cirilo de Jerusalém",
@@ -388,8 +388,8 @@
   "texto": "Marcelino foi um alto funcionário do Império Romano no norte da África, no início do século V. Cristão fervoroso e amigo de Santo Agostinho, foi encarregado pelo imperador de presidir, em 411, a conferência de Cartago entre católicos e donatistas, que buscava pôr fim a uma longa divisão entre os cristãos da região. Agostinho dedicou a ele a obra A Cidade de Deus. Envolvido depois em intrigas políticas, foi preso e executado injustamente em 413. Agostinho o considerava um homem justo e de fé sincera. Pede hoje a graça de ser honesto no teu trabalho, mesmo quando isso custar."
  },
  "0407": {
-  "nome": "São João Batista de La Salle, presbítero",
-  "texto": "João Batista de La Salle nasceu em Reims, na França, em 1651, numa família rica. Ordenado padre, percebeu que muitas crianças pobres cresciam sem escola e sem fé. Deixou os seus bens, reuniu professores, viveu com eles e fundou os Irmãos das Escolas Cristãs, os lassalistas. Criou escolas gratuitas, ensinou na língua do povo e não em latim, e se preocupou com a formação dos mestres. Enfrentou muitas oposições, mas não desistiu. Morreu em Rouen em 1719. Em 1950 foi proclamado padroeiro dos educadores. Hoje, agradece a um professor que marcou a tua vida."
+  "nome": "São João Baptista de La Salle, presbítero",
+  "texto": "João Baptista de La Salle nasceu em Reims, na França, em 1651, numa família rica. Ordenado padre, percebeu que muitas crianças pobres cresciam sem escola e sem fé. Deixou os seus bens, reuniu professores, viveu com eles e fundou os Irmãos das Escolas Cristãs, os lassalistas. Criou escolas gratuitas, ensinou na língua do povo e não em latim, e se preocupou com a formação dos mestres. Enfrentou muitas oposições, mas não desistiu. Morreu em Rouen em 1719. Em 1950 foi proclamado padroeiro dos educadores. Hoje, agradece a um professor que marcou a tua vida."
  },
  "0408": {
   "nome": "Santa Júlia Billiart, virgem",
@@ -441,7 +441,7 @@
  },
  "0420": {
   "nome": "Santa Inês de Montepulciano, virgem",
-  "texto": "Inês nasceu na Toscana, na Itália, por volta de 1268. Ainda menina entrou num mosteiro de religiosas em Montepulciano, onde se destacou pela oração e pela bondade. Muito jovem foi chamada a dirigir um novo mosteiro em Proceno. Mais tarde voltou a Montepulciano e fundou ali um mosteiro que adotou a regra dominicana, do qual foi superiora até à morte, em 1317. Santa Catarina de Siena visitou o seu túmulo e tinha grande devoção a ela. Foi canonizada em 1726. Que hoje encontres um tempo de silêncio para rezar."
+  "texto": "Inês nasceu na Toscana, na Itália, por volta de 1268. Ainda menina entrou num mosteiro de religiosas em Montepulciano, onde se destacou pela oração e pela bondade. Muito jovem foi chamada a dirigir um novo mosteiro em Proceno. Mais tarde voltou a Montepulciano e fundou ali um mosteiro que seguia a Regra de Santo Agostinho, sob a orientação dos dominicanos, do qual foi superiora até à morte, em 1317. Santa Catarina de Siena tinha grande devoção a ela. Foi canonizada em 1726. Que hoje encontres um tempo de silêncio para rezar."
  },
  "0421": {
   "nome": "Santo Anselmo de Cantuária, bispo e doutor da Igreja",
@@ -501,7 +501,7 @@
  },
  "0505": {
   "nome": "Santo Hilário de Arles, bispo",
-  "texto": "Hilário nasceu por volta de 401, no sul da Gália, atual França, numa família nobre. Por influência do seu parente Santo Honorato, deixou a carreira e se tornou monge no mosteiro da ilha de Lérins. Quando Honorato foi feito bispo de Arles, Hilário o acompanhou e, após a morte dele, foi escolhido para sucedê-lo, com cerca de trinta anos. Viveu como monge mesmo sendo bispo: trabalhava com as mãos, pregava muito e chegou a vender objetos da igreja para resgatar prisioneiros. Morreu em 449. Hoje, faz algo concreto por alguém que está preso a uma dificuldade."
+  "texto": "Hilário nasceu por volta de 403, no sul da Gália, atual França, numa família nobre. Por influência do seu parente Santo Honorato, deixou a carreira e se tornou monge no mosteiro da ilha de Lérins. Quando Honorato foi feito bispo de Arles, Hilário o acompanhou e, após a morte dele, foi escolhido para sucedê-lo, ainda muito jovem. Viveu como monge mesmo sendo bispo: trabalhava com as mãos, pregava muito e chegou a vender objetos da igreja para resgatar prisioneiros. Morreu em 449. Hoje, faz algo concreto por alguém que está preso a uma dificuldade."
  },
  "0506": {
   "nome": "São Francisco de Laval, bispo",
@@ -572,8 +572,8 @@
   "texto": "Rita nasceu em Roccaporena, perto de Cássia, na Itália, por volta de 1381. Casou-se jovem com um homem de temperamento violento e, com paciência e oração, ajudou-o a mudar. Ele foi assassinado, e Rita perdoou os assassinos. Pouco depois perdeu também os dois filhos. Viúva, entrou para o mosteiro das agostinianas de Cássia, onde viveu cerca de quarenta anos em oração e penitência. Conta a tradição que recebeu na testa a marca de um espinho da coroa de Cristo. Morreu em 1457 e foi canonizada em 1900. É invocada nas causas impossíveis. Entrega hoje a Deus o que parece sem saída."
  },
  "0523": {
-  "nome": "São João Batista de Rossi, presbítero",
-  "texto": "João Batista nasceu em Voltaggio, perto de Génova, na Itália, em 1698, e foi para Roma estudar ainda menino. Ordenado padre, mesmo sofrendo de epilepsia, dedicou-se aos mais esquecidos da cidade: mendigos, doentes dos hospitais, presos, trabalhadores do campo que dormiam ao relento e jovens mulheres em perigo. Abriu uma casa para acolher moças sem abrigo. Passava horas no confessionário, onde era muito procurado pela sua bondade. Morreu em Roma em 1764 e foi canonizado em 1881. Hoje, dedica um tempo para escutar alguém com paciência."
+  "nome": "São João Baptista de Rossi, presbítero",
+  "texto": "João Baptista nasceu em Voltaggio, perto de Génova, na Itália, em 1698, e foi para Roma estudar ainda menino. Ordenado padre, mesmo sofrendo de epilepsia, dedicou-se aos mais esquecidos da cidade: mendigos, doentes dos hospitais, presos, trabalhadores do campo que dormiam ao relento e jovens mulheres em perigo. Abriu uma casa para acolher moças sem abrigo. Passava horas no confessionário, onde era muito procurado pela sua bondade. Morreu em Roma em 1764 e foi canonizado em 1881. Hoje, dedica um tempo para escutar alguém com paciência."
  },
  "0524": {
   "nome": "São Vicente de Lérins, presbítero",
@@ -601,7 +601,7 @@
  },
  "0530": {
   "nome": "Santa Joana d'Arc, virgem",
-  "texto": "Joana nasceu em Domrémy, na França, por volta de 1412, numa família de camponeses. Durante a Guerra dos Cem Anos, ainda adolescente, disse ouvir vozes que a chamavam a ajudar a libertar a França. Em 1429 liderou as tropas que libertaram Orleans e acompanhou a coroação do rei Carlos VII em Reims. Capturada no ano seguinte, foi entregue aos ingleses, julgada num processo injusto e queimada viva em Rouen, em 30 de maio de 1431, com cerca de dezenove anos. Foi reabilitada em 1456 e canonizada em 1920. Pede hoje coragem para seguir a tua consciência."
+  "texto": "Joana nasceu em Domrémy, na França, por volta de 1412, numa família de camponeses. Durante a Guerra dos Cem Anos, ainda adolescente, disse ouvir vozes que a chamavam a ajudar a libertar a França. Em 1429 liderou as tropas que libertaram Orleans e acompanhou a coroação do rei Carlos VII em Reims. Capturada no ano seguinte, foi entregue aos ingleses, julgada num processo injusto e queimada viva em Rouen, em 30 de maio de 1431, com cerca de dezanove anos. Foi reabilitada em 1456 e canonizada em 1920. Pede hoje coragem para seguir a tua consciência."
  },
  "0531": {
   "nome": "Visitação de Nossa Senhora",
@@ -700,8 +700,8 @@
   "texto": "José nasceu em Castelnuovo d'Asti, na Itália, em 1811, a mesma cidade de São João Bosco. Ordenado padre, foi professor e depois reitor do Colégio Eclesiástico de Turim, onde formou muitos sacerdotes. Foi diretor espiritual e grande apoio de Dom Bosco nos seus primeiros anos. Dedicou-se de modo especial aos presos: visitava as prisões, consolava os detentos e acompanhava os condenados à morte até o fim, por isso foi chamado padre da forca. Morreu em 1860 e foi canonizado em 1947. Reza hoje pelos presos e pelas famílias deles."
  },
  "0624": {
-  "nome": "Nascimento de São João Batista",
-  "texto": "A Igreja celebra o nascimento de poucos santos; João Batista é um deles, porque foi santificado antes de nascer. Filho de Zacarias e Isabel, já idosos, nasceu como sinal da fidelidade de Deus. Na hora de dar o nome, Zacarias, que estava mudo, escreveu: João é o seu nome, e voltou a falar, louvando a Deus com o cântico do Benedictus (Lc 1,57-80). João prepararia o caminho do Senhor. Jesus disse que, entre os nascidos de mulher, ninguém é maior que ele (Lc 7,28). Em Portugal, a data é marcada pelas festas populares, sobretudo no Porto. Hoje, prepara no teu coração o caminho para Jesus."
+  "nome": "Nascimento de São João Baptista",
+  "texto": "A Igreja celebra o nascimento de poucos santos; João Baptista é um deles, porque foi santificado antes de nascer. Filho de Zacarias e Isabel, já idosos, nasceu como sinal da fidelidade de Deus. Na hora de dar o nome, Zacarias, que estava mudo, escreveu: João é o seu nome, e voltou a falar, louvando a Deus com o cântico do Benedictus (Lc 1,57-80). João prepararia o caminho do Senhor. Jesus disse que, entre os nascidos de mulher, ninguém é maior que ele (Lc 7,28). Em Portugal, a data é marcada pelas festas populares, sobretudo no Porto. Hoje, prepara no teu coração o caminho para Jesus."
  },
  "0625": {
   "nome": "São Guilherme de Vercelli, abade",
@@ -865,7 +865,7 @@
  },
  "0804": {
   "nome": "São João Maria Vianney, presbítero",
-  "texto": "Nasceu em 1786, perto de Lião, na França. Teve muita dificuldade nos estudos e quase não foi ordenado padre. Em 1818, foi enviado à pequena aldeia de Ars, onde ficou até morrer. Rezava muito, vivia na pobreza e passava até dezesseis horas por dia no confessionário, atendendo pessoas que vinham de toda a França. Transformou a vida da paróquia com bondade e paciência. Morreu em 1859, foi canonizado em 1925 e é o padroeiro dos párocos. Rezemos hoje pelos sacerdotes que nos servem."
+  "texto": "Nasceu em 1786, perto de Lião, na França. Teve muita dificuldade nos estudos e quase não foi ordenado padre. Em 1818, foi enviado à pequena aldeia de Ars, onde ficou até morrer. Rezava muito, vivia na pobreza e passava até dezasseis horas por dia no confessionário, atendendo pessoas que vinham de toda a França. Transformou a vida da paróquia com bondade e paciência. Morreu em 1859, foi canonizado em 1925 e é o padroeiro dos párocos. Rezemos hoje pelos sacerdotes que nos servem."
  },
  "0805": {
   "nome": "Dedicação da basílica de Santa Maria Maior",
@@ -964,8 +964,8 @@
   "texto": "Nasceu em 354, em Tagaste, no norte da África. Inteligente e inquieto, foi professor de retórica e viveu anos longe da fé, procurando a verdade em várias filosofias. Em Milão, tocado pelas pregações de Santo Ambrósio e pelas orações da sua mãe, Santa Mónica, converteu-se e foi batizado em 387. Tornou-se bispo de Hipona e escreveu obras que marcaram a Igreja, como as \"Confissões\" e \"A Cidade de Deus\". Morreu em 430. Dele é a frase: \"Fizeste-nos para ti, Senhor, e inquieto está o nosso coração enquanto não repousa em ti.\" Que hoje nosso coração descanse em Deus."
  },
  "0829": {
-  "nome": "Martírio de São João Batista",
-  "texto": "Hoje a Igreja recorda a morte de João Batista, o precursor de Jesus. Ele denunciou o rei Herodes Antipas, que vivia com Herodíades, mulher do seu irmão, e por isso foi preso. Durante uma festa, a filha de Herodíades dançou para o rei, que lhe prometeu o que pedisse; instruída pela mãe, ela pediu a cabeça de João, e Herodes mandou decapitá-lo (Mc 6,17-29). João morreu fiel à verdade, como tinha vivido. Ele mesmo disse de Jesus: \"É preciso que ele cresça e eu diminua\" (Jo 3,30). Que hoje tenhamos coragem de ser fiéis à verdade, mesmo quando custa."
+  "nome": "Martírio de São João Baptista",
+  "texto": "Hoje a Igreja recorda a morte de João Baptista, o precursor de Jesus. Ele denunciou o rei Herodes Antipas, que vivia com Herodíades, mulher do seu irmão, e por isso foi preso. Durante uma festa, a filha de Herodíades dançou para o rei, que lhe prometeu o que pedisse; instruída pela mãe, ela pediu a cabeça de João, e Herodes mandou decapitá-lo (Mc 6,17-29). João morreu fiel à verdade, como tinha vivido. Ele mesmo disse de Jesus: \"É preciso que ele cresça e eu diminua\" (Jo 3,30). Que hoje tenhamos coragem de ser fiéis à verdade, mesmo quando custa."
  },
  "0830": {
   "nome": "Santos Félix e Adauto, mártires",
@@ -1236,8 +1236,8 @@
   "texto": "Carlos Borromeu nasceu em 1538, numa família nobre do norte da Itália. Era sobrinho do Papa Pio IV, que o fez cardeal muito jovem. Em vez de aproveitar os privilégios, dedicou-se a servir a Igreja: ajudou a concluir o Concílio de Trento e foi arcebispo de Milão. Ali reformou o clero, fundou seminários, ensinou o catecismo e visitou todas as paróquias da diocese. Durante a peste de 1576, ficou na cidade cuidando dos doentes e gastou os seus bens com os pobres. Morreu em 1584, com apenas 46 anos. Hoje, coloca os teus dons ao serviço dos outros."
  },
  "1105": {
-  "nome": "São Zacarias e Santa Isabel, pais de São João Batista",
-  "texto": "O Martirológio Romano lembra hoje Zacarias e Isabel, os pais de João Batista. O Evangelho de Lucas conta que eram justos diante de Deus, mas não tinham filhos e já eram idosos. Zacarias era sacerdote e, enquanto servia no Templo, recebeu do anjo o anúncio do nascimento do filho. Isabel, grávida, recebeu a visita de Maria e a saudou: \"Bendita és tu entre as mulheres\" (Lc 1,42). Quando João nasceu, Zacarias louvou a Deus com o cântico \"Bendito seja o Senhor\", rezado todas as manhãs pela Igreja. Hoje, lembra que para Deus nunca é tarde."
+  "nome": "São Zacarias e Santa Isabel, pais de São João Baptista",
+  "texto": "O Martirológio Romano lembra hoje Zacarias e Isabel, os pais de João Baptista. O Evangelho de Lucas conta que eram justos diante de Deus, mas não tinham filhos e já eram idosos. Zacarias era sacerdote e, enquanto servia no Templo, recebeu do anjo o anúncio do nascimento do filho. Isabel, grávida, recebeu a visita de Maria e a saudou: \"Bendita és tu entre as mulheres\" (Lc 1,42). Quando João nasceu, Zacarias louvou a Deus com o cântico \"Bendito seja o Senhor\", rezado todas as manhãs pela Igreja. Hoje, lembra que para Deus nunca é tarde."
  },
  "1106": {
   "nome": "São Nuno de Santa Maria, religioso",
@@ -1337,7 +1337,7 @@
  },
  "1130": {
   "nome": "Santo André, apóstolo",
-  "texto": "André era pescador de Betsaida, na Galileia, irmão de Simão Pedro. Primeiro foi discípulo de João Batista e, ao ouvi-lo apontar Jesus como o Cordeiro de Deus, seguiu o Senhor e passou o dia com Ele. Logo foi buscar o irmão, dizendo: \"Encontramos o Messias\" (Jo 1,41). Por isso é chamado de \"o primeiro chamado\". Foi ele quem apresentou a Jesus o menino dos cinco pães e dois peixes. Conta a tradição que anunciou o Evangelho na Grécia e morreu crucificado em Patras, numa cruz em forma de X. Hoje, leva alguém para mais perto de Jesus, como André levou Pedro."
+  "texto": "André era pescador de Betsaida, na Galileia, irmão de Simão Pedro. Primeiro foi discípulo de João Baptista e, ao ouvi-lo apontar Jesus como o Cordeiro de Deus, seguiu o Senhor e passou o dia com Ele. Logo foi buscar o irmão, dizendo: \"Encontramos o Messias\" (Jo 1,41). Por isso é chamado de \"o primeiro chamado\". Foi ele quem apresentou a Jesus o menino dos cinco pães e dois peixes. Conta a tradição que anunciou o Evangelho na Grécia e morreu crucificado em Patras, numa cruz em forma de X. Hoje, leva alguém para mais perto de Jesus, como André levou Pedro."
  },
  "1201": {
   "nome": "Beata Maria Clara do Menino Jesus, religiosa",
