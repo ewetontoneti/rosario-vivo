@@ -93,3 +93,9 @@ Regra: cada MMDD traz o santo do Calendário Romano Geral (CRG) ou, onde o CRG n
 ## Outras correções
 - Maiúsculas/minúsculas em texto corrido: san/santa/santi/papa em minúscula no meio de frase (111 casos); nomes de lugares e basílicas mantidos (San Pietro, San Diego, San Giovanni Rotondo...).
 - 20 dias dos 366 sem santo no CRG usam o Martirologio e foram mantidos como no it original (0701 Serra, 0702, 0707, 0728, 1013, 1021, 1029 não são exclusivos do Brasil).
+
+## santoral_names.json (check 5)
+Fonte oficial usada: calendário italiano e Romano Geral em italiano (gcatholic.org/calendar/2026-2027, IT e General, texto do Messale CEI) comparado com os 231 nomes. Todos os nomes comuns com o calendário conferem, exceto os corrigidos abaixo. Nomes só do Brasil (Anchieta, Paulina, Dulce, Azevedo, Soveral e Ferro, Aparecida, Galvão, Pedro d'Alcântara, Roque González) não existem no calendário italiano e ficam apenas para o calendário do Brasil.
+- Corrigidos: Santa Geltrude -> Santa Gertrude; San Fedele da Sigmaringen -> San Fedele di Sigmaringa; Makhlūf -> Makhlouf; San Giuseppe lavoratore -> San Giuseppe, artigiano; "Santo Stanislao" (Santo antes de s+consoante); Santa+vogal passou a Sant' (Sant'Elisabetta, Sant'Ildegarda, Sant'Alfonsa, Sant'Eulalia, Sant'Adelaide...).
+- santos.json e santoral_names.json agora trazem o mesmo nome nas datas que os dois cobrem (0102, 0107, 0113, 0411, 1124 ajustados). As datas 0608, 0609, 0708, 0709, 0717, 0813, 1003, 1005, 1012, 1025, 1119 diferem de propósito: o santoral.json atual é do Brasil (os calendários por país ainda serão definidos).
+- Não confirmados por falta do dia na lista consultada (semana santa/páscoa): Isidoro (4/4), Stanislao (11/4), Francesco di Paola (2/4).
