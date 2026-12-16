@@ -1,271 +1,802 @@
 {
- "novenas": [
-  {
-   "id": "natal",
-   "titulo": "Novena di Natale",
-   "festa": {
-    "mes": 12,
-    "dia": 25
-   },
-   "abertura": "Signore Dio, Padre di bontà, in questi giorni prepariamo il cuore a celebrare la nascita del tuo Figlio Gesù. Come Maria e Giuseppe, vogliamo attendere con fede e accogliere con gioia. Allontana da noi la fretta, il rumore e l'egoismo che rubano il senso del Natale. Fa' che la nostra casa diventi una piccola Betlemme, dove Gesù trovi posto e dove nessuno si senta escluso. Amen.",
-   "dias": [
+  "novenas": [
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "natal",
+      "titulo": "Christmas Novena",
+      "festa": {
+        "mes": 12,
+        "dia": 25
+      },
+      "abertura": "Lord God, Father of goodness, in these days we prepare our hearts to celebrate the birth of your Son, Jesus. Like Mary and Joseph, we want to wait in faith and welcome him with joy. Take from us the rush, the noise and the selfishness that steal the meaning of Christmas. Make our home a little Bethlehem, where Jesus finds room and no one feels left out. Amen.",
+      "dias": [
+        {
+          "tema": "The long wait",
+          "texto": "For centuries the people of Israel waited for the promised Savior. The prophets kept that hope alive, even in times of exile and sorrow. Isaiah announced: \"Behold, the virgin shall conceive and bear a son, and shall name him Immanuel\" (Is 7:14). God does not forget his promises, even when the time seems long. We know what waiting is, too: waiting for healing from an illness, for a child to come home, for peace in a wounded family. Advent teaches us to wait without losing heart, like someone who keeps the lamp burning. Whoever waits on God does not wait in vain. Let us pray today: Lord, give us patience and hope in our waiting. May the delay not put out our faith, and may we recognize your coming in the small signs of each day."
+        },
+        {
+          "tema": "Mary says yes",
+          "texto": "In Nazareth, a simple young woman was visited by the angel Gabriel. God was asking her for something she could not fully understand: to be the mother of the Savior. Mary asked, she pondered, and she answered with complete trust: \"Behold, I am the handmaid of the Lord; be it done to me according to your word\" (Lk 1:38). That yes opened the world's door to Jesus. God often asks us for things we do not understand, too: to accept a change, to care for someone, to begin again after a loss. Mary shows us that trusting is not knowing everything, but giving ourselves to the one who loves us. Let us pray today: Virgin Mary, teach us to say yes to God in the situations of every day, even when the way is unclear, and to keep his word in our hearts."
+        },
+        {
+          "tema": "Joseph, the righteous man",
+          "texto": "Joseph was a carpenter from Nazareth, engaged to Mary. When he learned that she was expecting a child, he was troubled and decided to quietly step aside, so as not to expose her to shame. But in a dream the angel said to him: \"Joseph, son of David, do not be afraid to take Mary your wife into your home\" (Mt 1:20). Joseph woke up and did what God asked. He left no written words, but he left an example: to protect, to care, to take responsibility. He is a model for fathers, grandfathers, and all who support a family through quiet work. Let us pray today: Saint Joseph, teach us to listen to the voice of God and to do our duty with courage. Protect our families and strengthen all who care for others without expecting recognition."
+        },
+        {
+          "tema": "The visit to Elizabeth",
+          "texto": "Right after the angel's announcement, Mary set out in haste for the hill country of Judea to visit her relative Elizabeth, who, though elderly, was expecting a child. When Elizabeth heard Mary's greeting, the child leaped for joy in her womb, and she exclaimed: \"Blessed are you among women, and blessed is the fruit of your womb\" (Lk 1:42). Mary brought Jesus into a home and filled it with joy. Christmas invites us to visit as well: to phone someone who is alone, to see someone who is sick, to make peace with a relative. Sometimes a visit is worth more than many gifts. Let us pray today: Lord, make us bearers of your joy. In these days, may we step out of ourselves and bring affection to those who need company."
+        },
+        {
+          "tema": "The journey to Bethlehem",
+          "texto": "By order of the emperor, everyone had to register in their hometown. Joseph, who was of the house of David, went up from Nazareth to Bethlehem with Mary, who was with child (Lk 2:4-5). It was a long and tiring journey over difficult roads. The Son of God chose to come into the world amid the decisions of the powerful and the hardships of ordinary people. He knows our journeys: moving to a new city, waiting in lines, hospitals, comings and goings that wear us out. None of this is outside his gaze. God walks with us even when the road is hard. Let us pray today: Lord, accompany all who are on the way: migrants, those traveling to be with family again, and those walking toward the end of life. Give them strength and a peaceful arrival."
+        },
+        {
+          "tema": "There was no room",
+          "texto": "In Bethlehem, the time came for Mary to give birth. She gave birth to her firstborn son, wrapped him in swaddling clothes and laid him in a manger, \"because there was no room for them in the inn\" (Lk 2:7). The Lord of the universe was born among animals, far from comfort. From the very beginning, Jesus took his place beside the poor and those who find no room. It is a question for us: is there room for Jesus in our life? Is there room for a brother or sister in need at our table and in our time? Sometimes the house is full of things and the heart full of worries. Let us pray today: Child Jesus, we open the door of our home to you. Teach us to welcome the poor, the forgotten and those who feel rejected, because you are present in each of them."
+        },
+        {
+          "tema": "The shepherds",
+          "texto": "That night, shepherds were keeping watch over their flocks in the fields near Bethlehem. They were simple men, of little standing in society. It was to them that the angel first announced: \"I proclaim to you good news of great joy that will be for all the people: today in the city of David a Savior has been born for you\" (Lk 2:10-11). The shepherds did not stay where they were; they went in haste and found Mary, Joseph and the infant lying in the manger. Then they returned, glorifying God. God likes to reveal himself to the humble, to those who work at night, to those without titles. A willing heart is enough. Let us pray today: Lord, give us the simplicity of the shepherds. May we not put off meeting you, and like them may we tell others the joy of having found the Savior."
+        },
+        {
+          "tema": "The song of the angels",
+          "texto": "Suddenly there appeared with the angel a multitude of the heavenly host, praising God: \"Glory to God in the highest, and on earth peace to those on whom his favor rests\" (Lk 2:14). The birth of Jesus joins heaven and earth. The glory of God and peace among people go together. This song is repeated at every Mass, to remind us that true peace is born of God. So many families keep Christmas with old hurts, and so many countries suffer from war! Peace begins small: a gentle word, a pardon offered, a silence that avoids a quarrel. Let us pray today: Prince of Peace, pour out your peace on the world, on nations at war and on our homes. Make us instruments of reconciliation this Christmas."
+        },
+        {
+          "tema": "God with us",
+          "texto": "Saint John sums up the mystery of Christmas in a single sentence: \"And the Word became flesh and made his dwelling among us\" (Jn 1:14). God did not remain far away, watching from a distance. He made himself small, fragile, dependent on a mother's care. He is Emmanuel, God with us, who knows from the inside hunger, cold, weariness, and human joy and pain. That is why no situation of ours is strange to him. At the manger, we learn that God's greatness is a love that comes close. On the eve of Christmas, let us set aside what is only decoration and keep what is essential: Jesus is with us. Let us pray today: Lord Jesus, who became one of us, renew our faith. May this Christmas be a true encounter with you for our family, one that lasts long after the feast is over."
+        }
+      ],
+      "oracaoFinal": "Child Jesus, eternal Son of the Father, who chose to be born poor in Bethlehem so as to be near us, come and dwell in our hearts and in our home. Bless our families, especially the sick, the elderly, those who are alone and those who will spend this Christmas with sorrow in their hearts. Give bread to those who are hungry and peace to those who live amid war. May Mary, your Mother, and Saint Joseph, your guardian, teach us to welcome you with simplicity. Receive the petition we bring you today, if it is for our good. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "nossa_senhora_aparecida",
+      "titulo": "Novena to Our Lady of Aparecida",
+      "festa": {
+        "mes": 10,
+        "dia": 12
+      },
+      "abertura": "Our Lady of Aparecida, Mother of God and our Mother, here we are as sons and daughters who trust in you. As you were found in the waters of the river by simple fishermen, come to meet us in our lives, with their struggles and hopes. Teach us to listen to Jesus, your Son, and to do whatever he tells us. Receive this novena and present our petitions to God. Amen.",
+      "dias": [
+        {
+          "tema": "The empty nets",
+          "texto": "In the year 1717, three fishermen, Domingos Garcia, João Alves and Filipe Pedroso, were asked to catch fish for the visit of an official to the region of Guaratinguetá. They cast their nets into the Paraíba do Sul River, but for a long time they caught nothing. They knew well the weariness of working and seeing no result. How often we too cast our nets and come back empty-handed: at work, in the family, in our health, in our worries over our children. The fishermen did not give up, and it was right in the middle of that difficulty that Our Lady appeared. Let us pray today: Mother of Aparecida, look upon those who are weary and discouraged, the unemployed and those who work hard and earn little. Do not let us give up, and show us that God is present even in the hours of empty nets."
+        },
+        {
+          "tema": "Found in the waters",
+          "texto": "When they cast the net once more, the fishermen drew up from the river the body of a small clay statue, without its head. They cast again and the head came up. They joined the two pieces and recognized Our Lady. It was a simple, broken image that had spent a long time at the bottom of the river. God likes to gather up what is broken and give it back its dignity. Our lives also have broken parts: hurts, losses, mistakes, ruptured relationships. None of this is a reason to draw away from God; on the contrary, that is where he wants to act. Mary, with a mother's love, helps gather the pieces. Let us pray today: Our Lady of Aparecida, you who came whole out of the waters, help us to rebuild what is broken in us and in our families, with patience and forgiveness."
+        },
+        {
+          "tema": "The abundant catch",
+          "texto": "After the image was gathered up, the fishermen cast their nets again and the catch was so great that they could hardly bring in the fish. The people saw in this a sign of God's goodness through Mary's intercession. We recall the Gospel, when Jesus said to Peter: \"Put out into deep water and let down your nets for a catch\" (Lk 5:4). With Jesus, work that seemed useless bears fruit. God does not forget the material needs of his children: bread, a home, work. But the greatest abundance he gives us is his presence. Let us pray today: Mother of Aparecida, present to Jesus the needs of our homes. May no table lack bread, and may we know how to share generously what we receive."
+        },
+        {
+          "tema": "Mother of the simple people",
+          "texto": "The image of Our Lady of Aparecida is small and dark in color. She did not come from a palace, but from the hands of poor fishermen. From the beginning, it was humble people who welcomed her: farmers, enslaved people, muleteers, mothers of families. In her, all felt like children, without distinction of color, condition or place. Mary does not choose her children by appearance; she loves them all with the same heart. She herself sang: \"He has cast down the mighty from their thrones and lifted up the lowly\" (Lk 1:52). Let us pray today: Mother of Aparecida, who welcome everyone, free our hearts from all prejudice and indifference. Protect the poor, the forgotten, and those who suffer because of the color of their skin or their origin, and make Brazil a home of brothers and sisters."
+        },
+        {
+          "tema": "A prayer in the family",
+          "texto": "The image stayed with the family of one of the fishermen. Neighbors began to gather there to pray the rosary before it. So, before any great church, the devotion was born in a simple home, among family and neighbors. This reminds us that the home is the first place of faith. It is at home that we learn to pray, to forgive, to share. Many of us learned the rosary from a mother or a grandmother. Today, when the rush of life separates families, praying together can bring them back together. Let us pray today: Our Lady of Aparecida, visit our homes. Help us to pray together, to speak with affection and to hand on the faith to our children and grandchildren. Protect couples in crisis and divided families."
+        },
+        {
+          "tema": "The Immaculate Conception",
+          "texto": "The little image found in the river represents the Immaculate Conception, that is, Mary preserved from original sin from the first instant of her existence, by God's grace and in view of the merits of Jesus. The angel greeted her: \"Hail, full of grace, the Lord is with you\" (Lk 1:28). Mary belongs wholly to God. Contemplating her purity does not set us apart from her; on the contrary, it shows what God wishes to do in us: cleanse our hearts and fill them with grace. Through Baptism and Confession, he continues this work in each of us. Let us pray today: Immaculate Virgin, help us to struggle against sin and to seek confession with confidence. Give us a clean heart, able to see God in people and in simple things."
+        },
+        {
+          "tema": "Queen and Patroness of Brazil",
+          "texto": "With the passing years, devotion to Our Lady of Aparecida spread throughout the country. In 1904 the image was crowned, and in 1930 Pope Pius XI proclaimed her Patroness of Brazil. Mary is not a queen in the manner of the powerful of this world; she reigns by serving, like her Son. To be a patroness means to protect, to intercede, to care. Brazil has many riches, but also many wounds: violence, hunger, corruption, inequality. Mary invites us to be honest citizens and caring brothers and sisters. Let us pray today: Our Lady of Aparecida, Patroness of Brazil, intercede for our nation. Enlighten those who govern, protect children and the elderly, console the victims of violence and help us build a more just and fraternal country."
+        },
+        {
+          "tema": "The pilgrims",
+          "texto": "Every year, millions of people go to the Shrine of Aparecida. Many travel from far away, some on foot, others by bus or car, bringing thanksgiving, petitions and tears. The pilgrimage is an image of our life: we are pilgrims on the way to the Father's house. On the road there is weariness, but also sharing, songs and solidarity among strangers. Even those who cannot travel can be pilgrims in heart, joining in prayer with those who are there. What matters is to walk with Mary toward Jesus. Let us pray today: Mother of Aparecida, accompany all pilgrims and protect them on the roads. Remember also those who, because of age or illness, can no longer travel. May we all arrive one day, with joy, at the Father's house."
+        },
+        {
+          "tema": "Do whatever he tells you",
+          "texto": "At the wedding at Cana, when the wine ran out, Mary noticed before anyone else and spoke to Jesus. Then she said to the servers: \"Do whatever he tells you\" (Jn 2:5). These are the last words of Mary recorded in the Gospels, and they sum up her whole mission: to lead us to Jesus. True devotion to Our Lady does not end in her; it passes through her and reaches her Son. As this novena closes, Mary asks us to listen to the Gospel, to take part in Mass, to live charity. Let us pray today: Mother of Aparecida, you who noticed the lack of wine at Cana, notice also what is lacking in our lives and present it to Jesus. We thank you for all the graces received and entrust our petition to you, open to the will of God."
+        }
+      ],
+      "oracaoFinal": "O most holy Mary, Our Lady of the Immaculate Conception of Aparecida, Mother of God and Patroness of Brazil, we thank you for your loving presence in the history of our people. Look upon our families, our sick, our young and our elderly. Console those who weep, strengthen those who are discouraged and bring back those who have drifted from the faith. Present to Jesus the petition we entrust to you today and help us to accept, with serenity, God's answer. Keep Brazil in peace and justice. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria",
+        "salve_rainha"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "imaculada_conceicao",
+      "titulo": "Novena to the Immaculate Conception",
+      "festa": {
+        "mes": 12,
+        "dia": 8
+      },
+      "abertura": "God our Father of mercy, who prepared a worthy dwelling for your Son by preserving the Virgin Mary from every stain of sin, we praise you for this work of your love. During this novena we want to contemplate the beauty of Mary Immaculate and learn from her to live in your grace. Purify our hearts and receive our prayer. Amen.",
+      "dias": [
+        {
+          "tema": "Chosen from the beginning",
+          "texto": "Before the world existed, God was already thinking of each one of us with love. Saint Paul writes that the Father \"chose us in Christ before the foundation of the world, to be holy and without blemish before him\" (Eph 1:4). In a unique way, God chose Mary to be the mother of his Son and prepared her for this mission from the very first instant of her life. The Immaculate Conception reminds us that no one is in the world by chance. Every person has a place in God's heart and a mission to fulfill, even in old age or illness. Let us pray today: Lord, who chose Mary with such love, help us to recognize that we too are loved and called by you. In every stage of life, may we discover what you hope for from us."
+        },
+        {
+          "tema": "Full of grace",
+          "texto": "When the angel Gabriel entered Mary's house, he did not call her by name, but said: \"Hail, full of grace, the Lord is with you\" (Lk 1:28). Full of grace means filled with God's love, with no empty space taken up by sin. Mary received everything as a gift; it was not her merit but the Lord's present, and she knew how to keep it faithfully. We too receive grace at Baptism. It grows when we pray, when we receive Communion, when we practice charity, and it is lost when we turn away from God. Let us pray today: Mary, full of grace, teach us to value the life of God within us. Help us to care for it through prayer and the sacraments, and to return quickly to God whenever we fall."
+        },
+        {
+          "tema": "The first promise",
+          "texto": "Right after the first sin, when human beings hid from God, the Lord did not abandon them. He announced that there would be enmity between the serpent and the woman, between her offspring and its offspring (Gen 3:15). The Church sees in this passage the first announcement of Christ's victory over evil, a victory in which Mary has a special share. From the beginning, God had a plan of salvation. Even when we fail, he does not give up on us. The Immaculate One is a sign that evil does not have the last word. Let us pray today: Lord, who did not abandon humanity after sin, give us confidence in your mercy. Through Mary's intercession, free us from temptations and strengthen those who struggle with addictions and bad habits."
+        },
+        {
+          "tema": "The faith of the Church",
+          "texto": "For centuries, Christians believed that Mary had been preserved from original sin. On December 8, 1854, Pope Pius IX solemnly declared that this is a truth of faith: Mary, from the first instant of her conception, by a singular grace of God and in view of the merits of Jesus Christ, was preserved free from all stain of original sin. Four years later, at Lourdes, Saint Bernadette heard the Lady introduce herself as the Immaculate Conception. It is important to remember that Mary too was saved by Jesus, in an anticipated and perfect way. All her greatness comes from her Son. Let us pray today: Lord, increase our faith and our love for the Church. May we humbly welcome what she teaches us, and may Mary always lead us closer to Jesus."
+        },
+        {
+          "tema": "A pure heart",
+          "texto": "Jesus said: \"Blessed are the clean of heart, for they will see God\" (Mt 5:8). Purity of heart is not only avoiding impure things; it is having clean intentions, without falseness, without hidden motives, without grudges held on to. Mary lived this way: everything she did was for God and for others. Today's world fills our eyes and ears with many things, not always good. Sometimes the heart grows heavy with judgments, envy and hurts. The Immaculate One invites us to an inner cleansing, done through prayer, confession and forgiveness. Let us pray today: Most pure Virgin, purify our eyes, our words and our thoughts. Protect children and young people from everything that can wound their innocence, and give us a sincere heart."
+        },
+        {
+          "tema": "The humble servant",
+          "texto": "Mary, the holiest of creatures, never placed herself above others. Before the angel, she called herself a servant: \"Behold, I am the handmaid of the Lord\" (Lk 1:38). In her song of praise she acknowledged: \"He has looked upon his handmaid's lowliness\" (Lk 1:48). The fuller of grace, the more humble. True holiness does not make a person proud, but makes them simple and available. Mary spent most of her life hidden in Nazareth, in household tasks, without applause. Our ordinary life, made up of small tasks, can also be holy. Let us pray today: Mary, humble servant of the Lord, free us from pride and vanity. Teach us to serve without expecting praise, and to see the worth of small things done with love."
+        },
+        {
+          "tema": "The new Eve",
+          "texto": "The early Fathers of the Church compared Mary to Eve. Eve, listening to the serpent, disobeyed God; Mary, listening to the angel, obeyed in faith. That is why Mary is called the new Eve, mother of those who live according to God. Where there was mistrust, she put trust; where there was a no, she said yes. Mary's obedience was not sad submission, but the freedom of one who trusts in God's love. We too, every day, choose between hearing the voice of God and the voice of selfishness. Every yes to God repairs the world a little. Let us pray today: Virgin Mary, new Eve, help us always to choose the good. When temptation seems strong, remind us that God's will is a path of life and true joy."
+        },
+        {
+          "tema": "Mother of us all",
+          "texto": "From the height of the cross, Jesus looked at his Mother and the beloved disciple and said: \"Woman, behold, your son,\" and to the disciple: \"Behold, your mother\" (Jn 19:26-27). In that moment Mary received as her children all the disciples of Jesus, ourselves included. The Immaculate One is not a distant figure set on a high altar; she is a mother who knows her children's sorrows, because she stood by the cross. She knows what it is to lose, to wait, to suffer in silence. We can entrust our afflictions to her as a child trusts a mother. Let us pray today: Immaculate Mother, welcome us as your children. Care for the sick, for those in mourning, for those who feel alone, and do not let any of us be lost from the way of Jesus."
+        },
+        {
+          "tema": "Sign of hope",
+          "texto": "In the Book of Revelation there appears \"a great sign in the heavens: a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars\" (Rev 12:1). The Church sees in this woman also a figure of Mary. She is a sign of hope: what God did in her, he wants to complete in us. Mary Immaculate is the beginning of the new creation, the proof that God's love is stronger than sin. As this novena ends, let us look to her as one looks to the harbor at the end of a voyage. Let us pray today: Immaculate Virgin, sign of hope, accompany us to the end of our lives. Help us to live in God's grace, and receive the petition we carry in our hearts, according to the Father's will."
+        }
+      ],
+      "oracaoFinal": "Virgin Mary, conceived without sin, all beautiful and full of grace, we praise you for the wonderful work God accomplished in you. Look kindly on us, who so often fall and rise again. Help us to love purity, to flee from sin and to trust in the mercy of your Son. Protect our families and the Church. Receive the petition we entrust to you in this novena and present it to God, who works all things for our good. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria",
+        "salve_rainha"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "santo_antonio",
+      "titulo": "Novena to Saint Anthony",
+      "festa": {
+        "mes": 6,
+        "dia": 13
+      },
+      "abertura": "God of goodness, who gave Saint Anthony a great love for your Word and for the poor, we thank you for this friend whom people love so much. In this novena we want to learn from him to trust in you, to serve those in need, and to seek your Kingdom above all else. Through his intercession, receive our prayer. Amen.",
+      "dias": [
+        {
+          "tema": "Fernando of Lisbon",
+          "texto": "Saint Anthony was born in Lisbon, Portugal, around the year 1195, and was given the name Fernando at Baptism. He came from a well-off family and studied at the cathedral school. While still young, he felt that God was calling him to a life wholly given to him, and he entered the Canons Regular of Saint Augustine, first in Lisbon and then in Coimbra. There he spent years studying Sacred Scripture and praying. That hidden time prepared the great preacher he would later become. God never wastes the years of preparation. Let us pray today: Saint Anthony, help us hear God's call at every stage of life. Bless young people who are looking for their path and give them the generosity to answer the Lord."
+        },
+        {
+          "tema": "The courage of the martyrs",
+          "texto": "In Coimbra, Fernando met some Franciscan friars, poor and joyful men. In 1220 the bodies of five of these friars, killed in Morocco for proclaiming the Gospel, were brought to Coimbra. This event deeply moved the young canon. He, too, wanted to give his life for Christ. He asked to enter the Order of Saint Francis and received the name Anthony. He left behind his security to embrace a simple, missionary life. Sometimes an example of faith awakens us and makes us rethink our priorities. Let us pray today: Saint Anthony, give us courage to live our faith without fear. Strengthen persecuted Christians throughout the world and help us set aside whatever keeps us from following Jesus wholeheartedly."
+        },
+        {
+          "tema": "When plans change",
+          "texto": "Brother Anthony set out for Morocco as a missionary, but there he fell gravely ill and had to return. On the voyage home, a storm drove the ship off course and it ended up in Sicily, in southern Italy. Nothing went as he had planned. But it was precisely along this unexpected path that God led him close to Saint Francis and to the mission he had in store for him. How often our plans fall apart: an illness, a move, a loss. It seems everything has gone wrong. Saint Anthony teaches us to trust that God knows how to write straight even on paths we did not choose. Let us pray today: Saint Anthony, help us accept with peace the changes we did not expect. Give us trust that God guides our lives, even when the wind blows against us."
+        },
+        {
+          "tema": "Hidden and humble",
+          "texto": "In 1221, Anthony took part in a large gathering of the friars in Assisi, where Saint Francis was also present. No one knew who he was or what his education was. He was sent to a small hermitage at Montepaolo, where he lived in prayer and did simple chores, telling no one how much he had studied. There he spent about a year in silence. Anthony did not seek to stand out; he preferred to serve wherever he was placed. Humility is the foundation of all the virtues, because it leaves room for God to act. Let us pray today: Saint Anthony, free us from the need to be noticed and praised. Teach us to do small tasks well, with joy, and to let God reveal, in his own time, the gifts he has given us."
+        },
+        {
+          "tema": "The word that touches",
+          "texto": "One day, at an ordination in Forlì, no one was ready to preach, and the superiors asked Anthony to speak. Everyone was amazed at the wisdom and fire of his words. From then on he was sent to preach throughout Italy and southern France. Crowds came to hear him; many were converted, returned what they had stolen and were reconciled with their enemies. Anthony preached with his life before he preached with his mouth. He said in his sermons that words have power when deeds speak too. Let us pray today: Saint Anthony, may our words be true and our actions consistent with our faith. Bless priests, catechists and all who proclaim the Gospel, that they may touch hearts."
+        },
+        {
+          "tema": "Friend of the Word of God",
+          "texto": "Saint Anthony knew the Bible so well that he seemed to carry all of it in his heart. Saint Francis himself wrote him a letter allowing him to teach theology to the friars, provided he did not extinguish the spirit of prayer in them. In 1946 Pope Pius XII declared him a Doctor of the Church, with the title Evangelical Doctor. His great love was the Word of God, read, meditated on and lived. The psalmist prays: \"Your word is a lamp for my feet, a light for my path\" (Ps 119:105). Let us pray today: Saint Anthony, awaken in us a love for Sacred Scripture. Help us read a little of the Gospel each day, let it light our decisions, and keep it in our hearts like a treasure."
+        },
+        {
+          "tema": "Father of the poor",
+          "texto": "Saint Anthony had great compassion for the poor. In his preaching he defended those exploited by moneylenders and unjust collectors, and he asked the rich to share. For this reason, over the centuries, the custom of Saint Anthony's Bread arose: offering food to those in need in thanksgiving for a grace received. It is a beautiful devotion, because it turns gratitude into charity. Jesus said: \"Whatever you did for one of these least brothers of mine, you did for me\" (Mt 25:40). Let us pray today: Saint Anthony, friend of the poor, open our hearts to those who go hungry. Do not let bread be lacking in our homes, and teach us to share what we have with those who have less."
+        },
+        {
+          "tema": "What was lost",
+          "texto": "People call on Saint Anthony to find lost objects. Tradition tells that a novice took the saint's psalter without permission and, after the saint's prayer, felt moved to return it. But there are losses greater than objects: faith that has grown cold, peace that has vanished, a child who has drifted away, hope that has gone. Saint Anthony, who worked so hard for people's conversion, is also an intercessor for finding again what matters most. People also remember him as a protector of engaged couples and of families. Let us pray today: Saint Anthony, help us find again what we have lost, above all faith, peace and love. Protect couples, engaged couples and families, and bring back to God those who have strayed."
+        },
+        {
+          "tema": "A peaceful death",
+          "texto": "Worn out by work and illness, Saint Anthony died near Padua, Italy, on June 13, 1231, at about 36 years of age. Tradition says that near the end he told his brothers he saw his Lord. His holiness was so well known that he was canonized less than a year later, in 1232. He lived briefly, but he lived intensely for God. Life is measured not only by years but by the love we put into them. As we end this novena, we ask for the grace to live well each day God gives us and to prepare with serenity for the meeting with him. Let us pray today: Saint Anthony, obtain for us the grace of a faithful life and a peaceful death. Present to God the petition we entrust to you."
+        }
+      ],
+      "oracaoFinal": "Glorious Saint Anthony, priest and preacher of the Gospel, friend of the poor and the afflicted, we turn to your intercession with confidence. You who loved the Word of God so much, help us to live it day by day. Watch over our families, those seeking work, the sick, and those who have lost hope. Present to Jesus the petition we carry in our hearts and obtain for us the grace to accept the will of God. Following your example, may we be generous to those in need. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "sao_jose",
+      "titulo": "Novena to Saint Joseph",
+      "festa": {
+        "mes": 3,
+        "dia": 19
+      },
+      "abertura": "Glorious Saint Joseph, spouse of the Virgin Mary and guardian of Jesus, we choose you as protector of our family. You who lovingly cared for the Son of God and his Mother, care for us too. In this novena we want to learn from your silence, your work and your faith. Receive our petitions and present them to God. Amen.",
+      "dias": [
+        {
+          "tema": "The just man",
+          "texto": "The Gospel describes Saint Joseph with a single word: \"Joseph, her husband, was a righteous man\" (Mt 1:19). In the Bible, a righteous person is one who lives according to God's will, with uprightness and kindness. When Joseph learned that Mary was expecting a child and did not yet understand the mystery, he did not want to expose her to shame. His righteousness was full of mercy. He did not act out of anger or out of what others would say, but sought Mary's good. What a lesson for us, who so often judge quickly. To be righteous is not to be harsh; it is to be faithful to God and kind to our neighbor. Let us pray today: Saint Joseph, just man, teach us to act with honesty and mercy. Free us from hasty judgments and give us an upright heart."
+        },
+        {
+          "tema": "Obedient to God's dream",
+          "texto": "In a dream, the angel of the Lord revealed to Joseph that the child Mary was expecting was from the Holy Spirit. And the Gospel says: \"When Joseph awoke, he did as the angel of the Lord had commanded him\" (Mt 1:24). Joseph did not argue, did not delay, did not ask for more proof. He believed and acted. Often we know what God asks of us but put it off: the forgiveness we need to give, the confession we postpone, the visit we have not made. Joseph teaches us prompt obedience, born of trust. Whoever obeys God does not lose freedom; they find the right path. Let us pray today: Saint Joseph, help us hear the voice of God in our conscience and put into practice, without delay, what he asks of us."
+        },
+        {
+          "tema": "Husband of Mary",
+          "texto": "Joseph took Mary into his home and lived with her a love that was pure, respectful and faithful. He was her companion at every hour: in the joy of Jesus' birth, on journeys, in difficulties and in the work of each day. Between the two there was trust, conversation and the same love for God. The Holy Family is a model for couples today. Marriage is not made only of great moments, but of small attentions, patience and renewed forgiveness. Many couples have been together for decades and know the value of that fidelity. Let us pray today: Saint Joseph, faithful husband, bless married couples. Give them patience in hard times, renew the love of those who are weary, and console widows and widowers who miss the one who has gone."
+        },
+        {
+          "tema": "A father who welcomes at Bethlehem",
+          "texto": "It was Joseph who led Mary to Bethlehem and looked for a place for Jesus to be born. He found no room at the inn, and had to settle for a poor shelter. Even so, he did what he could to protect the mother and the child. Joseph gave Jesus his name, as the angel had asked, and took on the mission of a father. He was not the biological father, but he was truly a father in love, care and responsibility. He reminds us of all who raise children they did not father: stepfathers, grandparents, uncles, adoptive parents. Let us pray today: Saint Joseph, protector of Jesus' childhood, bless fathers and all who care for children. Help them do their best with what they have, without losing heart before poverty or closed doors."
+        },
+        {
+          "tema": "Protector in the flight",
+          "texto": "When King Herod wanted to kill the child, the angel warned Joseph in a dream, and he \"rose, took the child and his mother by night, and departed for Egypt\" (Mt 2:14). It was a hurried flight to a foreign land, with a different language and customs. Joseph became a migrant to save the life of the Son of God. He knows the anguish of those who must leave everything behind. Today there are so many families fleeing war, violence and hunger. Joseph is the protector of them all. Let us pray today: Saint Joseph, protect families who must flee, refugees and migrants. Protect our own family too from dangers of body and soul, and give us courage to make the decisions we must."
+        },
+        {
+          "tema": "The worker of Nazareth",
+          "texto": "Back in Nazareth, Joseph supported the family with his work. People called Jesus \"the carpenter's son\" (Mt 13:55). With calloused hands, Joseph earned the daily bread and taught the trade to Jesus. Honest work has great dignity, because it shares in God's work and sustains life. Saint Joseph is the patron of workers, and the Church also celebrates him on May 1. He reminds us of those who worked all their lives, of retirees who gave their best, and of those who are looking for a job today. Let us pray today: Saint Joseph the Worker, bless the work of our hands. Give employment to those who need it, a just wage to those who work, and well-earned rest to those who have worked long."
+        },
+        {
+          "tema": "The search in the Temple",
+          "texto": "When Jesus was twelve, the family went to Jerusalem for the feast of Passover. On the way home they realized the boy was not with them. For three days Joseph and Mary searched for him in distress. When they found him in the Temple, Mary said: \"Your father and I have been looking for you with great anxiety\" (Lk 2:48). Joseph knew the anguish of not knowing where a child is. How many parents and grandparents live that pain today, with children who have drifted away, lost in addictions or far from the faith. Let us pray today: Saint Joseph, who searched for Jesus with such anxiety, console parents and grandparents who suffer for their children and grandchildren. Help us never give up searching for them with love and prayer, and lead them back to God's path."
+        },
+        {
+          "tema": "Joseph's silence",
+          "texto": "The Gospels record no word of Saint Joseph. He spoke with his life: with obedience, work, protection, fidelity. His silence was not empty; it was full of listening and prayer. We live in a time of much noise, many opinions, television and phones on all day. We lack silence to hear God and to hear people. Sometimes one less word avoids a quarrel, and a moment of silence before God brings more peace than long conversations. Let us pray today: Saint Joseph, man of silence, teach us to listen. Give us moments of quiet for prayer, and help us speak less about others and more with God."
+        },
+        {
+          "tema": "Patron of the Church and of a happy death",
+          "texto": "In 1870, Pope Pius IX declared Saint Joseph patron of the universal Church. Just as he protected Jesus and Mary in Nazareth, he now protects the Body of Christ, which is the Church. Christian people also invoke him as patron of a happy death, since, according to tradition, he died with Jesus and Mary at his side. There is no better company for the last hour. As we conclude this novena, we ask Saint Joseph to care for the Church, the Pope, the bishops and all of us, until the end of our journey. Let us pray today: Saint Joseph, protector of the Church, keep us in the faith. When our hour comes, obtain for us the grace to depart in peace, with Jesus and Mary at our side. Present our petition to God."
+        }
+      ],
+      "oracaoFinal": "Saint Joseph, foster father of Jesus and most chaste spouse of Mary, to you we entrust our lives and our family. You who knew the weariness of work, the anguish of flight and the joy of watching Jesus grow, understand our struggles. Protect our homes, give work to those who need it, sustain the sick and accompany those who are near death. Present to Jesus the petition we make with confidence, and help us to accept the Father's will, as you always accepted it. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "sao_judas_tadeu",
+      "titulo": "Novena to Saint Jude Thaddeus",
+      "festa": {
+        "mes": 10,
+        "dia": 28
+      },
+      "abertura": "Lord Jesus, who chose Saint Jude Thaddeus to be one of the twelve Apostles, we thank you for the witness of faith he left us. In this novena we want to learn from him to persevere in hope, even in difficult situations. Through his intercession, look upon our needs and strengthen our trust in you. Amen.",
+      "dias": [
+        {
+          "tema": "Called among the Twelve",
+          "texto": "Jesus spent a whole night in prayer and, when day came, chose twelve disciples to be his apostles. Among them was Judas, son of James (Lk 6:16), whom the Gospel of Matthew calls Thaddeus (Mt 10:3). He was not chosen for being important or educated, but because Jesus wanted him. He lived with the Master, heard his words, saw his miracles and learned to love as he did. We too were called by Baptism to be disciples. It does not matter what our age or condition is: Jesus keeps calling each one by name. Let us pray today: Saint Jude Thaddeus, help us to recognize that Jesus chose us and loves us. May we be faithful disciples, who listen to the Master and follow him every day."
+        },
+        {
+          "tema": "A name that did not shine",
+          "texto": "For a long time, Saint Jude Thaddeus was little remembered, perhaps because his name was the same as that of Judas Iscariot, who betrayed Jesus. The evangelists took care to tell them apart. Even so, Thaddeus lived in the shadows, without great fame. But his faithfulness did not depend on being recognized. There are many good people who are mistaken for others, misunderstood or forgotten. There are also those who carry the bad name of others, through no fault of their own. God, however, sees every heart and is never mistaken. What counts is being faithful before him. Let us pray today: Saint Jude Thaddeus, console those who are wronged, slandered or forgotten. Help us not to live in search of applause, but to be faithful to God where we are."
+        },
+        {
+          "tema": "The question at the Supper",
+          "texto": "At the Last Supper, Jesus said he would reveal himself to his disciples. Judas, not the Iscariot, asked: \"Master, then what happened that you will reveal yourself to us and not to the world?\" (Jn 14:22). Jesus answered: \"Whoever loves me will keep my word, and my Father will love him, and we will come to him and make our dwelling with him\" (Jn 14:23). Saint Jude's question left us a precious answer: God wants to dwell in us. There is no need to fear asking God questions; sincere prayer is also made of doubts. Let us pray today: Saint Jude Thaddeus, teach us to speak with Jesus sincerely. Help us to keep his word, so that the Father and the Son may make their home in our hearts and in our homes."
+        },
+        {
+          "tema": "Witness of the Resurrection",
+          "texto": "After Jesus died, the apostles were afraid and locked themselves in. But the risen Lord appeared to them and gave them peace. Saint Jude Thaddeus was among those who saw Jesus alive. Afterward, together with Mary and the other disciples, he devoted himself to prayer in the upper room (Acts 1:13-14) and received the Holy Spirit at Pentecost. Fear gave way to courage. We too go through times when we lock ourselves in out of fear: of illness, of the future, of loneliness. The risen Jesus enters through closed doors and brings us peace. Let us pray today: Saint Jude Thaddeus, witness of the Resurrection, help us to overcome fear. May the Holy Spirit give us courage and joy to live and proclaim that Jesus is alive."
+        },
+        {
+          "tema": "Missionary of the Gospel",
+          "texto": "After Pentecost, the apostles set out to proclaim Jesus in many lands. Tradition says that Saint Jude Thaddeus preached the Gospel in regions of the East, often together with Saint Simon, with whom the Church celebrates him on the same day. We do not have many details, but we know he left his homeland to bring others the good news he had received. Faith is not meant to be kept for ourselves alone; it grows when it is shared. Each of us can be a missionary at home, in the neighborhood, at work, with a word of hope or a gesture of charity. Let us pray today: Saint Jude Thaddeus, awaken in us the desire to proclaim Jesus. Bless missionaries and give us the courage to speak of God with simplicity."
+        },
+        {
+          "tema": "Keep yourselves in the love of God",
+          "texto": "Church tradition attributes to Saint Jude the short letter that bears his name in the New Testament. In it, the author urges Christians to stand firm in the faith they received and says: \"Keep yourselves in the love of God and wait for the mercy of our Lord Jesus Christ that leads to eternal life\" (Jude 21). He also asks them to have mercy on those who doubt (Jude 22). This is very timely advice. In times of confusion and so many opinions, we need firmness in faith, but without harshness toward those who have doubts. Let us pray today: Saint Jude Thaddeus, help us to remain in God's love. Strengthen our faith when it wavers, and give us patience and kindness toward those who are confused or distant."
+        },
+        {
+          "tema": "Faithful to the end",
+          "texto": "Tradition says that Saint Jude Thaddeus gave his life for Christ, dying as a martyr. The details are not known with certainty, but the Church has always venerated him as an apostle faithful to the end. He followed Jesus not only on the bright days, but also at the cross. Faithfulness is a virtue built day after day, in small things, until it reaches the great trials. Many of us know this faithfulness: years of marriage, of work, of prayer, of caring for a sick person. Let us pray today: Saint Jude Thaddeus, obtain for us the grace of perseverance. May we not lose heart on the path of goodness, even when it costs us, and may we remain faithful to Jesus until the last day of our lives."
+        },
+        {
+          "tema": "Hope in difficult causes",
+          "texto": "Over time, the faithful began to invoke Saint Jude Thaddeus in difficult causes and in situations that seem to have no way out: serious illness, debts, family problems, anxieties that will not let us sleep. This devotion is born of the faith that for God nothing is impossible (Lk 1:37). This does not mean that everything will happen as we wish, but that God never abandons us and can always open a path, sometimes different from the one we imagined. Christian hope is not naive optimism; it is trust in the one who loves us. Let us pray today: Saint Jude Thaddeus, intercessor in hard times, look upon the situations that afflict us. Present our anxieties to God and obtain for us strength, peace and the grace we need most."
+        },
+        {
+          "tema": "Gratitude and trust",
+          "texto": "At the end of this novena, we turn our hearts to gratitude. How many times God has already come to our aid! Many graces went unnoticed: a danger avoided, help that arrived at just the right moment, a person who held out a hand. Gratitude increases our trust, because it reminds us that the Lord was faithful in the past and will go on being so. Saint Paul advises: \"In all circumstances give thanks\" (1 Thes 5:18). Even while we still await an answer, we can give thanks for what we have already received. Let us pray today: Saint Jude Thaddeus, teach us to be grateful. Receive the petition we have entrusted to you during these days and present it to Jesus. May we welcome God's will with peace in our hearts."
+        }
+      ],
+      "oracaoFinal": "Saint Jude Thaddeus, apostle of Jesus and faithful servant, we call upon you with trust. You who lived with the Lord and bore witness to him to the end, look upon our troubles and difficulties. Intercede for us with God, that in hours of anguish we may not lose faith or hope. Help us in difficult causes, but above all help us to love Jesus and to live his word. Present our petition to him, and obtain for us the grace to accept his holy will. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "santa_rita",
+      "titulo": "Novena to Saint Rita of Cascia",
+      "festa": {
+        "mes": 5,
+        "dia": 22
+      },
+      "abertura": "Lord God, who gave Saint Rita the grace to love you as a daughter, wife, mother, widow and religious, we thank you for her example of patience and forgiveness. In this novena we want to learn from her to carry the cross with love and to trust in you in the hardest hours. Through her intercession, receive our prayer. Amen.",
+      "dias": [
+        {
+          "tema": "A childhood of prayer",
+          "texto": "Saint Rita was born around 1381 in Roccaporena, a small village in the mountains near Cascia, Italy. Tradition says her parents were already advanced in years when she was born and received her as a gift from God. They were people of faith, known for helping to settle quarrels among neighbors. Rita grew up in a simple home, where she learned to pray and to love Jesus crucified. The faith we receive in childhood is a seed that can bear fruit all our lives. Let us pray today: Saint Rita, bless children and families. Help parents and grandparents to pass on the faith by their example, and make grow in us the seed of prayer we received when we were small."
+        },
+        {
+          "tema": "A patient wife",
+          "texto": "While still young, Rita married Paolo Mancini, as was the custom of the time, at her parents' wish. Tradition says her husband had a difficult temper and was at times violent. Rita responded with patience, prayer and kindness, and in time he changed his life. This does not mean that violence should be silently accepted; today we know that people suffering abuse must be protected. But Rita's example shows the power of prayer and gentleness to transform hearts. Let us pray today: Saint Rita, intercede for couples in difficulty. Protect women and all who suffer violence in their own homes, give them courage to seek help, and convert hearts hardened by anger."
+        },
+        {
+          "tema": "A devoted mother",
+          "texto": "Rita and Paolo had two sons. She raised them with tenderness and sought to teach them the fear of God. Like every mother, she suffered over the worries and dangers surrounding her sons, especially in an age of many feuds between families. Rita knew she could not control everything, and so she prayed much for them. The prayer of a mother and a grandmother has great value before God. Saint Monica, also linked to the Augustinian family, prayed for years for her son Augustine. Let us pray today: Saint Rita, watch over mothers and grandmothers who weep for their children and grandchildren. Give them perseverance in prayer and hope in their hearts, and protect young people from addictions, violence and every evil."
+        },
+        {
+          "tema": "The forgiveness that sets us free",
+          "texto": "One day Paolo was murdered, a victim of the rivalries between families. Rita was left a widow and suffered immense pain. In those days, the custom was revenge. But Rita forgave her husband's killers and feared that her sons would want to avenge their father. Soon afterward, both sons also died, still young. Rita knew the deepest grief. Even so, she did not let hatred master her. Forgiveness does not erase the pain, but it keeps it from turning into poison. Jesus taught us to pray: \"Forgive us our trespasses, as we forgive those who trespass against us.\" Let us pray today: Saint Rita, console those who have lost loved ones to violence. Help us to forgive, even when it costs us dearly, and free us from resentment."
+        },
+        {
+          "tema": "Peacemaker",
+          "texto": "A widow, and now without her sons, Rita longed to enter the monastery of the Augustinian sisters of Saint Mary Magdalene in Cascia. Tradition says that at first she was not accepted, and that one reason was the enmity between her family and the family of those who killed Paolo. Rita worked for reconciliation between the families, and only then was she received into the monastery. Before seeking peace for herself, she sought peace among others. Jesus said: \"Blessed are the peacemakers, for they will be called children of God\" (Mt 5:9). Let us pray today: Saint Rita, make us builders of peace. Help us to reconcile brothers and sisters who do not speak to one another, families divided by inheritances and old quarrels, and neighbors who live in discord."
+        },
+        {
+          "tema": "Life in the monastery",
+          "texto": "In the monastery, Rita lived about forty years in prayer, work and obedience, following the Rule of Saint Augustine. Tradition says that the superior, to test her obedience, ordered her to water a dry stick every day, and that she did so with simplicity. More important than this account is what it teaches: faithfulness in the tasks of each day, even when we do not see the result. Rita was humble, served her sisters and cared for the sick. The consecrated life reminds us that God deserves our time and our whole heart. Let us pray today: Saint Rita, bless women and men religious. Teach us to persevere in prayer and service, even on days when it seems that nothing is blossoming."
+        },
+        {
+          "tema": "The thorn of the cross",
+          "texto": "Saint Rita had a deep devotion to the Passion of Jesus. Tradition says that, after hearing a sermon on the sufferings of the Lord, while she was praying before the crucifix, she received on her forehead a wound, as if from a thorn of Christ's crown. She bore that wound for about fifteen years, with patience. Rita united her pains to the pains of Jesus. We too carry thorns: illness, chronic pain, sorrows that do not pass. When offered to God with love, they are not useless; they unite us to Christ, who suffered for us. Saint Paul writes: \"In my flesh I fill up what is lacking in the afflictions of Christ on behalf of his body, which is the Church\" (Col 1:24). Let us pray today: Saint Rita, help the sick and all who suffer to unite their pains to those of Jesus, with patience and hope."
+        },
+        {
+          "tema": "The rose in winter",
+          "texto": "Tradition says that, ill in her last days, Saint Rita asked a relative to bring her a rose from the garden of her old home in Roccaporena. It was winter, and yet the relative is said to have found a rose in bloom. This is why the rose became a symbol of Saint Rita, and in many churches roses are blessed on her feast. The rose in winter speaks of hope: God can make life blossom even in the coldest seasons of our story. Old age, illness or mourning are not the end of beauty. Let us pray today: Saint Rita, make hope blossom in our winters. Console the elderly who feel forgotten and show us that God still has flowers kept in store for us."
+        },
+        {
+          "tema": "Saint of impossible causes",
+          "texto": "Saint Rita died on May 22, 1457, in the monastery of Cascia. Since then, crowds have visited her tomb. She was canonized in 1900 by Pope Leo XIII. The faithful call her the saint of impossible causes, because she herself lived through situations that seemed to have no way out: a difficult marriage, violence, mourning, the closed door of the monastery. In all of them, she trusted in God. We recall the angel's words to Mary: \"Nothing will be impossible for God\" (Lk 1:37). This is not a promise that everything will turn out our way, but a certainty that God never abandons us. Let us pray today: Saint Rita, present to God the petition we entrust to you in this novena. Obtain for us the faith, patience and peace to accept his will."
+        }
+      ],
+      "oracaoFinal": "Saint Rita of Cascia, wife, mother, widow and religious, who knew the joys and sorrows of life, we turn to you with trust. You who forgave from the heart and worked for peace, help us to overcome resentment and to build reconciliation in our families. Watch over those who suffer illness, violence and grief. Present to Jesus crucified the petition we bring, even if it seems difficult, and obtain for us the grace to trust in his will. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "nossa_senhora_das_gracas",
+      "titulo": "Novena to Our Lady of Graces (Miraculous Medal)",
+      "festa": {
+        "mes": 11,
+        "dia": 27
+      },
+      "abertura": "O Mary, conceived without sin, pray for us who have recourse to thee. Mother of God and our Mother, who wished to remind the world of your love and your intercession, we place ourselves under your gaze. In this novena, help us to open our hearts to the graces of God and to live as true children. Present our needs to Jesus. Amen.",
+      "dias": [
+        {
+          "tema": "A girl without a mother",
+          "texto": "Catherine Labouré was born in 1806 into a farming family in France. When she was nine years old, her mother died. It is told that, in that time of grief, little Catherine took a statue of Our Lady and asked her to be her mother. She grew up caring for the house and her brothers and sisters, working hard and praying in silence. Later she entered the Daughters of Charity, the congregation founded by Saint Vincent de Paul. Mary never leaves unanswered the trust of a simple heart. Let us pray today: Our Lady of Graces, be a mother to orphans, to abandoned children and to all who miss the mother who has departed. Welcome us as your children and care for us with your tenderness."
+        },
+        {
+          "tema": "The Mother who comes to meet us",
+          "texto": "In 1830, in Paris, in the chapel of the Daughters of Charity on the Rue du Bac, young Sister Catherine saw Our Lady. According to her account, Mary spoke to her with kindness and entrusted her with a mission. The Church recognized these apparitions, and Catherine was declared a saint in 1947. Mary did not come to bring a new Gospel, but to remind us of what Jesus has already given us and to show her motherly care. As at Cana, she draws near to our needs. In times of confusion and crisis, she invites us to return to the altar, to prayer and to the sacraments. Let us pray today: Virgin Mary, who came to meet a humble young woman, come also to meet us. Help us to return to Jesus with an open heart."
+        },
+        {
+          "tema": "Hands full of graces",
+          "texto": "On November 27, 1830, Saint Catherine saw Our Lady with outstretched hands, from which rays of light streamed. According to her account, Mary explained that those rays were the graces she obtains for people who ask for them. Catherine noticed that some of the gems on Mary's rings did not shine; these were, according to the account, the graces that no one asked for. This teaches us to pray with confidence and humility. God wants to give us far more than we imagine, but he respects our freedom and waits for us to ask. Jesus said: \"Ask and it will be given to you\" (Mt 7:7). Let us pray today: Our Lady of Graces, teach us to ask for the graces we truly need: faith, patience, forgiveness, conversion. Do not let them stay dark for lack of prayer."
+        },
+        {
+          "tema": "Conceived without sin",
+          "texto": "Around the image Catherine saw were written the words: \"O Mary, conceived without sin, pray for us who have recourse to thee.\" Twenty-four years later, in 1854, the Church proclaimed the dogma of the Immaculate Conception. This short prayer spread throughout the world and helped many Christians grow in love for Mary Immaculate. She was preserved from original sin by God's grace, in view of the merits of Jesus. That is why she is wholly pure and wholly God's. And that is also why she is a powerful intercessor: nothing in her opposes the love of God. Let us pray today: Virgin conceived without sin, pray for us. Help us to overcome sin, to seek confession and to live in God's grace, with a clean and sincere heart."
+        },
+        {
+          "tema": "Evil conquered",
+          "texto": "In the image on the medal, Our Lady stands on the globe, crushing the head of a serpent. It is a reminder of God's promise at the beginning of history, when he announced enmity between the serpent and the woman (Gen 3:15). Victory over evil belongs to Christ, and Mary shares in it as the first redeemed. The globe reminds us that Mary intercedes for the whole world and for each person in particular. We do not need to live in fear of evil; we need to fight it with the weapons of faith: prayer, the sacraments, charity. Let us pray today: Our Lady of Graces, protect the world from the evils that threaten it: war, violence, lies, addictions. Strengthen us in temptation and guard our families."
+        },
+        {
+          "tema": "At the foot of the cross",
+          "texto": "On the reverse of the medal appears the letter M, the initial of Mary, joined to a cross. This sign recalls that Mary was always united to Jesus, in a special way on Calvary. The Gospel says: \"Standing by the cross of Jesus were his mother\" (Jn 19:25). She did not flee from her Son's pain; she stayed at his side. We too have our crosses, and Mary stays at our side in them. The cross and the letter M remind us that there is no salvation without the cross, and that on the cross we are not alone. Let us pray today: Sorrowful Mother, who stood by the cross, stay with us in hours of suffering. Support the sick, those in hospitals, and those who keep watch at night over their loved ones."
+        },
+        {
+          "tema": "The two hearts",
+          "texto": "Below the letter M, on the medal, are two hearts: the Heart of Jesus, encircled with thorns, and the Heart of Mary, pierced by a sword. The sword recalls the prophecy of old Simeon: \"And you yourself a sword will pierce\" (Lk 2:35). The two hearts beat to the same rhythm of love for us. The Heart of Jesus loves us to the end, and the Heart of Mary leads us to him. Contemplating these hearts teaches us to love with tenderness and courage, even to the point of suffering for others. Let us pray today: Sacred Heart of Jesus and Immaculate Heart of Mary, make our hearts like yours. Free us from hardness and indifference, and teach us to love those who suffer."
+        },
+        {
+          "tema": "Twelve stars",
+          "texto": "Around the letter M and the two hearts there are twelve stars. They recall the twelve apostles, the foundation of the Church, and the woman described in the Book of Revelation, with a crown of twelve stars (Rev 12:1). Mary is Mother of the Church. She was with the apostles in prayer in the upper room, awaiting the Holy Spirit. Today she continues to accompany the pilgrim Church, with its joys and its wounds. To love Mary is also to love the Church, to pray for the Pope, the bishops, the priests and the communities. Let us pray today: Our Lady of Graces, Mother of the Church, protect the Pope, the bishops and the priests. Give vocations for the service of God and unity to our parishes. May we be a Church of brothers and sisters."
+        },
+        {
+          "tema": "A sign, not a charm",
+          "texto": "The medal was struck in 1832 and soon spread during a severe epidemic in Paris. So many graces were attributed to Mary's intercession that people began to call it the Miraculous Medal. Saint Catherine, for her part, kept the secret and lived for decades serving the elderly in a home for the aged, in a hidden way. The medal is not a charm or a magic object. It is a sign that recalls Mary's love and invites us to pray and to trust. What counts is the faith and Christian life of the one who wears it. Let us pray today: Our Lady of Graces, as this novena ends, present to God the petition we entrust to you. Help us to live with faith, humility and charity, like Saint Catherine."
+        }
+      ],
+      "oracaoFinal": "Virgin Mary, Our Lady of Graces, Mother of Jesus and our Mother, full of trust we stand before you. Stretch out over us your hands, which intercede with God for all your children. Obtain for us the graces we need most for body and soul, above all firm faith, living hope and sincere love. Watch over the sick, over sinners and over those who are far from God. Present our petition to your Son, according to his will. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria",
+        "salve_rainha"
+      ]
     },
     {
-     "tema": "tema",
-     "texto": "texto"
+      "id": "nossa_senhora_do_carmo",
+      "titulo": "Novena to Our Lady of Mount Carmel",
+      "festa": {
+        "mes": 7,
+        "dia": 16
+      },
+      "abertura": "Virgin Mary, Lady of Mount Carmel, Mother and sister of all who wish to live in the presence of God, we place ourselves under your protection. Clothe us with your goodness and teach us the way of prayer and silence. In this novena, present our petitions to Jesus and help us to follow your Son faithfully. Amen.",
+      "dias": [
+        {
+          "tema": "Mount Carmel",
+          "texto": "Carmel is a mountain in the Holy Land, near the sea, known in the Bible for its beauty and as a place of prayer. There the prophet Elijah defended faith in the one true God, when the people wavered between the Lord and false gods. Elijah asked: \"How long will you straddle the issue? If the Lord is God, follow him\" (1 Kgs 18:21). We too can live divided, with one foot in faith and the other in the things that draw us away from God. Carmel calls us to a clear decision: the Lord is our God. Let us pray today: Our Lady of Mount Carmel, help us to choose God with all our hearts. Free us from today's idols, such as money, power and vanity, and strengthen our faith in the one Lord."
+        },
+        {
+          "tema": "The little cloud",
+          "texto": "After a long drought, Elijah climbed to the top of Carmel and prayed, with his face between his knees. He told his servant to look toward the sea seven times. The seventh time, the servant saw \"a cloud as small as a man's hand rising from the sea\" (1 Kgs 18:44). Soon came the rain that gave life back to the land. Early Christian writers saw in that little cloud a figure of Mary, humble and hidden, through whom Jesus, the rain of grace, came into the world. Elijah's prayer also teaches us to persevere. Let us pray today: Lady of Carmel, when our life is dry and without hope, teach us to pray with perseverance. May we know how to see the small signs of God that announce the rain of his grace."
+        },
+        {
+          "tema": "The hermits of Carmel",
+          "texto": "At the end of the twelfth century, some Christians went to live on Mount Carmel as hermits, inspired by the example of Elijah. They lived in prayer, meditating day and night on the law of the Lord. There they built a small chapel dedicated to Our Lady. From this group the Order of Carmel was born, the Carmelites, which spread through Europe and then throughout the world. They called themselves the brothers of the Blessed Virgin Mary of Mount Carmel. Their life was simple: prayer, work, fraternal life. Let us pray today: Our Lady of Mount Carmel, bless the Carmelites and all consecrated persons. Teach us to set aside, even amid the tasks of the day, a time to be alone with God."
+        },
+        {
+          "tema": "Mary, teacher of prayer",
+          "texto": "The Carmelites have always seen in Mary the model of the life of prayer. The Gospel says that she \"kept all these things, reflecting on them in her heart\" (Lk 2:19). Mary did not understand everything at once, but she kept, thought, prayed. Prayer is just that: being with God, letting his word sink deeper into us. We do not need difficult words. A sincere heart and a little silence are enough. Many of us no longer have the same rush as before; that time can be a gift for praying more. Let us pray today: Virgin of Carmel, teach us to pray. Help us to keep the Word of God in our hearts and to talk with him simply, like children speaking to their Father."
+        },
+        {
+          "tema": "Mary's garment",
+          "texto": "The scapular is part of the habit of the Carmelites, a kind of apron worn over the shoulders. In time, the Church allowed lay faithful to wear it too, in small size, as a sign of belonging to the family of Carmel. Tradition says that in the thirteenth century Our Lady appeared to Saint Simon Stock, superior of the Carmelites, and gave him the scapular as a sign of her protection. The scapular is like a garment Mary gives us, reminding us that we are her children and that she cares for us. Let us pray today: Our Lady of Mount Carmel, clothe us with your protection. May the scapular remind us each day that we belong to you and that we are called to live as true children of God."
+        },
+        {
+          "tema": "A commitment for life",
+          "texto": "The scapular is a sacramental, that is, a sacred sign approved by the Church that disposes us to receive God's grace. It is not a charm nor an automatic guarantee of salvation. Whoever wears it takes on the commitment to live as a Christian: to pray, to take part in Mass, to practice charity, to keep the commandments, to imitate the virtues of Mary. The power of the scapular lies in the faith and life of the one who wears it, and in Mary's motherly intercession. Jesus said: \"Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of heaven, but only the one who does the will of my Father\" (Mt 7:21). Let us pray today: Virgin of Carmel, help us to live according to what we profess. May our devotion be sincere and become works of love."
+        },
+        {
+          "tema": "The saints of Carmel",
+          "texto": "The Carmelite family has given the Church great saints. Saint Teresa of Avila, in the sixteenth century, renewed Carmelite life and taught that prayer is a conversation of friendship with the one we know loves us. Saint John of the Cross spoke of the dark night, when it seems that God is far away, but in truth he is purifying and leading us. Both are Doctors of the Church. They remind us that holiness passes through difficulties, dryness in prayer and trials, but ends in union with God. Let us pray today: Our Lady of Mount Carmel, Mother of the Carmelite saints, give us the perseverance of Saint Teresa and the faith of Saint John of the Cross. In the dark nights of our lives, sustain us in the confidence that God is present."
+        },
+        {
+          "tema": "Flower of Carmel",
+          "texto": "The Carmelites call Mary Flower of Carmel and Star of the Sea. Flower, because she is the most beautiful of all creatures, wholly pure and full of grace. Star of the Sea, because she guides sailors in the night and helps them reach port. Mount Carmel stands at the edge of the sea, and those in boats saw the mountain as a landmark. So it is with Mary for us: a point of light in the storms of life. When the sea of life is rough, with illness, worries and losses, we look to the star and call upon Mary. Let us pray today: Star of the Sea, guide us in the storms. Do not let discouragement sink us, and lead us safely to the harbor of your Son Jesus."
+        },
+        {
+          "tema": "Toward the meeting with God",
+          "texto": "The Carmelite tradition has always entrusted to Mary the hour of death and the purification of souls. The faithful who wear the scapular ask her to accompany them to the end and present them to her Son. The Church teaches us to pray for the departed and to prepare for death with serenity and hope, trusting in God's mercy. For one who has lived in faith, death is not the end, but the passage to the Father's house. Let us pray today: Our Lady of Mount Carmel, as this novena ends, we remember our departed and entrust them to you. Pray for us now and at the hour of our death. Present our petition to God and welcome us one day into heaven."
+        }
+      ],
+      "oracaoFinal": "O Virgin of Mount Carmel, Flower of beauty and Star of the Sea, Mother and protector of those who consecrate themselves to you, we ask you: clothe us with the mantle of your protection. Teach us to pray from the heart, to seek God in silence and to live his commandments. Help us in the dangers of body and soul, console the afflicted and accompany those who are near death. Present to Jesus the petition we entrust to you and help us to accept the will of God. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria",
+        "salve_rainha"
+      ]
+    },
+    {
+      "id": "nossa_senhora_de_fatima",
+      "titulo": "Novena to Our Lady of Fatima",
+      "festa": {
+        "mes": 5,
+        "dia": 13
+      },
+      "abertura": "Virgin Mary, Our Lady of Fatima, Lady of the Rosary, who visited three simple children to call the world to prayer and conversion, we place ourselves before you with trust. In this novena, teach us to pray the rosary with love, to do penance for our sins and to ask for peace in the world. Present our petitions to Jesus. Amen.",
+      "dias": [
+        {
+          "tema": "Three little shepherds",
+          "texto": "In 1917, in a poor village of Portugal called Fatima, three children were tending sheep: Lucia, ten years old, and her cousins Francisco, nine, and Jacinta, seven. They could not read, they had no schooling, they came from simple farming families. It was to these children that Our Lady chose to appear. Jesus said: \"I give praise to you, Father, Lord of heaven and earth, for although you have hidden these things from the wise and the learned you have revealed them to the childlike\" (Mt 11:25). God does not look for important people; he looks for willing hearts. Let us pray today: Our Lady of Fatima, give us a simple heart like that of the little shepherds. Bless children, the grandparents who care for them and rural families. Teach us to welcome God with the trust of the little ones."
+        },
+        {
+          "tema": "Do not be afraid",
+          "texto": "On May 13, 1917, at the Cova da Iria, the children saw a Lady dressed in white, brighter than the sun. According to Lucia's account, her first words were reassuring: that they should not be afraid, for she would do them no harm. This is how many encounters with God begin in the Bible. The angel said to Mary: \"Do not be afraid\" (Lk 1:30). It was a time of war, hunger and uncertainty in Europe. Our Lady came to bring hope. Today too we have many fears: of illness, of violence, of the future, of loneliness. Mary invites us to trust. Let us pray today: Our Lady of Fatima, take from our hearts the fear that paralyzes. Give us the peace that comes from God and the courage to face each day with faith."
+        },
+        {
+          "tema": "The rosary every day",
+          "texto": "In all the apparitions, Our Lady asked that the rosary be prayed every day, for peace in the world and the end of the war. In October, she presented herself as the Lady of the Rosary. The rosary is a simple prayer that everyone can pray: at home, on the bus, in the hospital, in bed before sleep. By repeating the Hail Mary, we contemplate the mysteries of Jesus' life through the eyes of his Mother. Many elderly people have prayed the rosary for decades and know how much peace it brings. It is a prayer that unites families and sustains faith. Let us pray today: Lady of the Rosary, help us to pray the rosary faithfully and attentively. May it be for us an encounter with Jesus and a prayer for peace in the whole world."
+        },
+        {
+          "tema": "Conversion and penance",
+          "texto": "The message of Fatima repeats the call of the Gospel: \"Repent, and believe in the Gospel\" (Mk 1:15). Our Lady asked for prayer and sacrifices for the conversion of sinners, and that God no longer be offended. Penance is not sadness or punishment; it is changing our lives, turning to God, accepting difficulties with love and offering small acts of self-denial for the good of others. The little shepherds offered simple things: a lunch given to a poor person, a thirst endured without complaint. Confession is a great sign of conversion. Let us pray today: Our Lady of Fatima, help us to recognize our sins and to seek God's mercy. Teach us to offer the small crosses of the day for the conversion of those who are far from God."
+        },
+        {
+          "tema": "The Immaculate Heart",
+          "texto": "At Fatima, Our Lady spoke of her Immaculate Heart and asked the faithful to consecrate themselves to it. Mary's Heart is her motherly love, wholly given to God and full of tenderness for her children. To consecrate oneself to the Immaculate Heart is to entrust oneself to Mary so that she may lead us to Jesus. Several Popes have consecrated the world to the Heart of Mary, asking for peace. Lucia related that Our Lady announced: \"In the end, my Immaculate Heart will triumph.\" This fills us with hope: love is stronger than evil. Let us pray today: Immaculate Heart of Mary, to you we entrust our life and our family. Be our refuge in affliction and the way that leads us to God."
+        },
+        {
+          "tema": "Saint Francisco Marto",
+          "texto": "Francisco was a quiet boy who liked to pray alone. After the apparitions, he wished above all to console Our Lord, whom he saw sad because of the sins of the world. He spent hours before the Blessed Sacrament in the village church, keeping company with the hidden Jesus, as he said. He fell ill during a flu epidemic and died in 1919, only ten years old, serene and trusting. He was canonized in 2017 by Pope Francis. Francisco teaches us to love Jesus for himself, not only for what he gives us. Let us pray today: Saint Francisco Marto, teach us to keep Jesus company in the Eucharist. May we visit him, adore him and console him with our love, and may our visits to church be meetings of friendship."
+        },
+        {
+          "tema": "Saint Jacinta Marto",
+          "texto": "Jacinta was the youngest of the three, cheerful and full of life. After the apparitions, she became very generous. She had great compassion for sinners and prayed and offered sacrifices so that they might be saved. She also prayed much for the Holy Father, the Pope. She became gravely ill, suffered greatly and died in 1920, in a hospital in Lisbon, far from her family, at the age of nine. She was canonized together with her brother. Jacinta teaches us that no suffering is useless when offered with love, and that we can help others by our prayer, even from a hospital bed. Let us pray today: Saint Jacinta, intercede for sick children and for those who suffer alone in hospitals. Help us to pray for sinners and for the Pope with generosity."
+        },
+        {
+          "tema": "Lucia, long faithfulness",
+          "texto": "Lucia lived many years after her cousins. She became a religious sister and, later, a Carmelite nun in Coimbra, where she lived in prayer until she died in 2005, at almost ninety-eight years old. Out of obedience, she wrote her memoirs, in which she tells what she saw and heard at Fatima. Her life was long and hidden, marked by faithfulness day by day. Lucia reminds all who grow old that the mission does not end with age: the prayer of the elderly sustains the Church and the world. A long life, lived in faith, is a great witness. Let us pray today: Our Lady of Fatima, bless the elderly. Give them health, patience and joy, and help them discover the value of their prayer. May we live each year God gives us with faithfulness."
+        },
+        {
+          "tema": "The sign and peace",
+          "texto": "On October 13, 1917, a great crowd gathered at the Cova da Iria, in the rain. Many witnesses reported that the sun seemed to spin and move in the sky, a phenomenon that impressed believers and unbelievers alike. In 1930, the Bishop of Leiria recognized the apparitions as worthy of belief. More important than the signs, however, is the message: prayer, conversion, peace. Since then, millions of pilgrims have gone to Fatima to pray. Saint John Paul II, after the attempt on his life that took place on a May 13, went there to give thanks for Mary's protection. Let us pray today: Our Lady of Fatima, Queen of Peace, obtain peace for the world and for our families. Present to God the petition of this novena, according to his will."
+        }
+      ],
+      "oracaoFinal": "Our Lady of Fatima, Lady of the Rosary, who asked the little shepherds for prayer and penance, we entrust our lives to you. Teach us to pray the rosary with love and to change our lives each day. Convert sinners, console those who suffer, protect children and the elderly, and give the world the peace that only God can give. Immaculate Heart of Mary, be our refuge and the way that leads us to Jesus. Present to him our petition, if it is for the glory of God and our good. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria",
+        "salve_rainha"
+      ]
+    },
+    {
+      "id": "sagrado_coracao",
+      "titulo": "Novena to the Sacred Heart of Jesus",
+      "festa": {
+        "movel": "sagradoCoracao"
+      },
+      "abertura": "Lord Jesus, who loved us to the end and showed us your open Heart, here we are before you. In this novena, we want to know your love better, give thanks for your mercy and make reparation for our failures to love. Make our hearts like yours, meek and humble. Receive our petitions and our families. Amen.",
+      "dias": [
+        {
+          "tema": "The opened side",
+          "texto": "When Jesus had already died on the cross, \"one soldier thrust his lance into his side, and immediately blood and water flowed out\" (Jn 19:34). The saints of the Church saw in this opened side the source of the sacraments: the water of Baptism and the blood of the Eucharist. The Heart of Jesus, opened by the lance, is the proof that he loved us to the end, holding nothing back for himself. Devotion to the Sacred Heart is not sentimentality; it is contemplating God's love made flesh, which suffered for us. Let us pray today: Heart of Jesus, opened on the cross, wash us with the water of your love and nourish us with your blood. Help us to understand how much you love us."
+        },
+        {
+          "tema": "Meek and humble",
+          "texto": "Jesus said: \"Come to me, all you who labor and are burdened, and I will give you rest. Learn from me, for I am meek and humble of heart\" (Mt 11:28-29). It is the only place in the Gospels where Jesus speaks of his own heart. And what he wants us to learn is meekness and humility. Meekness is not answering with violence, having patience, speaking calmly. Humility is recognizing that everything comes from God and not placing ourselves above others. In a world of so much irritation, these virtues are medicine. Let us pray today: Jesus, meek and humble of heart, make our hearts like yours. Give rest to the weary and help us to treat others with patience and kindness."
+        },
+        {
+          "tema": "Compassion for the crowds",
+          "texto": "The Gospel tells that Jesus, seeing the crowds, \"was moved with pity for them because they were troubled and abandoned, like sheep without a shepherd\" (Mt 9:36). The Heart of Jesus is moved before human suffering. He healed the sick, fed the hungry, wept at the tomb of his friend Lazarus, welcomed children and sinners. Nothing that happens to us is indifferent to him. He sees our tears, knows our sorrows and has compassion. And he asks us also to have compassion for one another. Let us pray today: Compassionate Heart of Jesus, look upon those who suffer: the sick, the hungry, the homeless, the discouraged. Give us a heart sensitive to our neighbor's pain and hands ready to help."
+        },
+        {
+          "tema": "The Good Shepherd",
+          "texto": "Jesus presented himself as the Good Shepherd: \"I am the good shepherd. A good shepherd lays down his life for the sheep\" (Jn 10:11). He knows each sheep by name, searches for the one that is lost and carries it on his shoulders. The Heart of Jesus never tires of seeking those who have strayed. We think of our children, grandchildren and friends who have left the faith or are lost in addictions and sorrows. Jesus loves them more than we do and searches for them without rest. Our prayer can accompany that search. Let us pray today: Good Shepherd, Sacred Heart of Jesus, seek out those who are lost from your flock. Bring our loved ones back to the faith and keep us always close to you."
+        },
+        {
+          "tema": "The Father who runs to meet us",
+          "texto": "To show what God's heart is like, Jesus told the parable of the son who left home and squandered everything. When he returned, \"while he was still a long way off, his father caught sight of him, and was filled with compassion. He ran to his son, embraced him and kissed him\" (Lk 15:20). The father demanded no explanations; he threw a feast. This is the Heart of God revealed by Jesus. There is no sin greater than his mercy. We are often ashamed to return, we think we do not deserve forgiveness. But God is waiting for us. Let us pray today: Merciful Heart of Jesus, give us the courage to return to you through confession. Help us also to forgive and welcome those who have offended us, as the Father welcomed his son."
+        },
+        {
+          "tema": "The Heart in the Eucharist",
+          "texto": "On the night he was handed over, Jesus took bread and said: \"This is my body, which will be given for you\" (Lk 22:19). In the Eucharist, the Heart of Jesus goes on giving itself every day. He is truly present in the Blessed Sacrament, on the altar and in the tabernacle. Every Mass is an encounter with his love. Those who cannot go to church because of age or illness can receive Communion at home, through ministers, and can also make a spiritual communion, desiring to receive Jesus in the heart. Let us pray today: Jesus, present in the Eucharist, increase our faith in your love hidden in bread. Bless the sick who cannot go to Mass and the ministers who bring them Communion."
+        },
+        {
+          "tema": "Saint Margaret Mary",
+          "texto": "In the seventeenth century, in France, Saint Margaret Mary Alacoque, a religious of the Order of the Visitation, received revelations in which Jesus showed her his Heart burning with love for people and so little loved in return. The Church recognized the authenticity of this experience and canonized her in 1920. From these revelations came the custom of the First Fridays of the month, with Communion and prayer of reparation, and the feast of the Sacred Heart spread, extended to the whole Church in 1856. Margaret Mary suffered misunderstanding, but remained humble and faithful. Let us pray today: Saint Margaret Mary, teach us to respond to the love of Jesus. May our devotion not be only in words but in life, and may we know how to love the one who has loved us so much."
+        },
+        {
+          "tema": "Consoling and making reparation",
+          "texto": "To make reparation means to offer love where there was indifference, to mend with good what evil has damaged. When we see the world wounded by so much violence, contempt for life and forgetting of God, we can respond with prayers, acts of kindness and fidelity. A Communion well made, a rosary prayed for sinners, a visit to a sick person, a forgiveness granted: all of this consoles the Heart of Jesus. Sufferings accepted with patience can also be offered in reparation. No one is too small to take part. Let us pray today: Sacred Heart of Jesus, accept our poor offering of love. Forgive our faults and those of the whole world, and make us signs of your goodness in a time that needs tenderness so much."
+        },
+        {
+          "tema": "Trust and consecration",
+          "texto": "Many families have at home a picture of the Sacred Heart of Jesus and have consecrated themselves to him. To consecrate oneself is to say: Lord, this house is yours, we are yours. It is not a magic gesture, but a decision to live with Jesus at the center of the home, praying together, forgiving one another and sharing. In 1899, Pope Leo XIII consecrated all humanity to the Sacred Heart. As this novena ends, we can renew that entrusting with a simple and confident prayer: Sacred Heart of Jesus, I trust in you. Let us pray today: Heart of Jesus, reign in our family. Bless each person who lives in our home and those who are far away. Receive the petition we entrust to you and help us to accept your will with peace."
+        }
+      ],
+      "oracaoFinal": "Sacred Heart of Jesus, source of life and holiness, we adore you and thank you for the boundless love with which you have loved us. Forgive our ingratitude and our failures to love. Receive into your Heart our families, the sick, those who suffer, those who have turned away from you and those who will die today. Give us a heart meek and humble like yours, able to forgive and to serve. Receive the petition we present to you, for we trust in you. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
+    },
+    {
+      "id": "espirito_santo",
+      "titulo": "Novena to the Holy Spirit",
+      "festa": {
+        "movel": "pentecostes"
+      },
+      "abertura": "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love. Like the Apostles gathered with Mary in the upper room, in these nine days we want to await your coming in prayer. Renew our faith, enlighten our minds and strengthen our wills. Pour out your gifts upon us and upon the Church. Amen.",
+      "dias": [
+        {
+          "tema": "With Mary in the upper room",
+          "texto": "After Jesus ascended into heaven, the Apostles returned to Jerusalem and gathered in the upper room. \"All these devoted themselves with one accord to prayer, together with some women, and Mary the mother of Jesus\" (Acts 1:14). They waited together, in prayer, for the Father's promise. It was the first novena of the Church: the days between the Ascension and Pentecost. Mary was there, as a mother, helping them wait in faith. We too prepare for Pentecost by praying together, united with the Church. Let us pray today: Holy Spirit, who came down upon the Apostles gathered with Mary, come also upon us. Unite our family and our community in prayer, and prepare our hearts to receive your gifts."
+        },
+        {
+          "tema": "The gift of wisdom",
+          "texto": "The prophet Isaiah announced that upon the Messiah would rest the Spirit of the Lord, a spirit of wisdom and understanding, of counsel and strength, of knowledge and fear of the Lord (Is 11:2). The tradition of the Church sees in this passage the seven gifts of the Holy Spirit. The first is wisdom. It is not having a lot of schooling, but savoring the things of God, seeing life through his eyes, valuing what truly matters. Many grandmothers with little schooling are wise, because they live close to God. Let us pray today: Holy Spirit, give us the gift of wisdom. Teach us to put God first and to judge the things of life according to his love, not according to appearances."
+        },
+        {
+          "tema": "The gift of understanding",
+          "texto": "The gift of understanding helps us grasp the truths of faith from within. It is not a matter of explaining everything, but of perceiving the deep meaning of the Word of God, of the sacraments and of events. The disciples on the road to Emmaus walked with Jesus without recognizing him, until he explained the Scriptures to them and broke the bread. Then they said: \"Were not our hearts burning within us while he spoke to us on the way?\" (Lk 24:32). The Spirit opens our minds and warms our hearts. Let us pray today: Holy Spirit, give us the gift of understanding. When we read the Bible or hear the homily, enlighten our minds, so that the Word of God may set our hearts burning and transform our lives."
+        },
+        {
+          "tema": "The gift of counsel",
+          "texto": "Every day we make decisions, small and large: what to say, how to act, which path to follow. The gift of counsel helps us choose well, according to the will of God. It is like an inner voice that guides us. It also makes us able to advise others with prudence and kindness. Many of us, with the experience of life, are sought out by children, grandchildren and friends asking for guidance. It is a beautiful mission, and it needs the light of the Holy Spirit. Let us pray today: Holy Spirit, give us the gift of counsel. In hard decisions, show us the right way. And when someone asks us for guidance, put on our lips words of truth, peace and hope."
+        },
+        {
+          "tema": "The gift of fortitude",
+          "texto": "Before Pentecost, the Apostles were afraid. After receiving the Holy Spirit, Peter proclaimed Jesus before the crowd without any fear (Acts 2:14). The gift of fortitude gives us courage to do good and to endure difficulties without losing heart. It is not physical strength, but inner strength. It sustains the sick person in a long illness, the mother caring for a disabled child, the widower learning to live alone, the elderly person facing limitations with serenity. Let us pray today: Holy Spirit, give us the gift of fortitude. Sustain those who are tired of struggling, the sick and those who care for them. Give us courage to bear witness to the faith and to persevere in good to the end."
+        },
+        {
+          "tema": "The gift of knowledge",
+          "texto": "The gift of knowledge helps us see creatures and events in the light of God. It teaches us to use the things of the world well, without clinging to them as if they were everything. Nature, money, work, health, everything is God's gift, but none of it can take his place. Whoever has this gift admires the beauty of creation and praises the Creator, but also knows that all things pass. Jesus said: \"Where your treasure is, there also will your heart be\" (Mt 6:21). Let us pray today: Holy Spirit, give us the gift of knowledge. Help us to use the goods of the earth with wisdom and generosity, to care for creation and never to forget that our true treasure is God."
+        },
+        {
+          "tema": "The gift of piety",
+          "texto": "The gift of piety awakens in us a child's affection toward God. Through the Spirit, we can call God Father with confidence. Saint Paul writes: \"You received a spirit of adoption, through which we cry, 'Abba, Father!'\" (Rom 8:15). Piety is not only praying a lot, but praying with love, like a child talking with a father. It also makes us treat others as brothers and sisters, with respect and tenderness, especially the most fragile. Let us pray today: Holy Spirit, give us the gift of piety. May our prayer not be cold or hurried, but full of filial trust. Help us to see in each person a brother or sister, a child of the same Father, and to treat them with kindness."
+        },
+        {
+          "tema": "The gift of fear of the Lord",
+          "texto": "Fear of the Lord is not being afraid of God. It is the loving reverence of one who recognizes the greatness of the Lord and does not want to offend him, like a child who does not want to hurt the father he loves. The Bible says that \"the fear of the Lord is the beginning of wisdom\" (Ps 111:10). This gift helps us be careful about sin, take God seriously and live in humility. It frees us from the arrogance of thinking we need no one. Whoever fears God fears nothing else. Let us pray today: Holy Spirit, give us the gift of fear of the Lord. May we live in your presence with respect and love, avoiding everything that offends you, and always trusting in your mercy."
+        },
+        {
+          "tema": "The fruits of the Spirit",
+          "texto": "When the Holy Spirit dwells in us, our life bears fruit. Saint Paul lists them: \"love, joy, peace, patience, kindness, generosity, faithfulness, gentleness, self-control\" (Gal 5:22-23). A tree is known by its fruit. It is not enough to say that we have faith; it shows in the way we treat people, in the peace we bring, in patience with the limits of others and with our own. As we conclude this novena, we ask that the Spirit ripen these fruits in us and in our family. Let us pray today: Holy Spirit, renew the face of the earth and renew our hearts. Make your fruits grow in us and receive the petition we present to you, according to the Father's will."
+        }
+      ],
+      "oracaoFinal": "Holy Spirit, Love of the Father and the Son, light of hearts and consoler of the afflicted, we adore you and ask you: come and dwell in us. Enlighten our minds, warm our hearts and strengthen our wills. Pour out your seven gifts upon the Church, upon the Pope and the bishops, upon our families and upon each one of us. Console those who weep and give peace to those who live in war. Receive our petition, according to the Father's will. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
+    },
+    {
+      "id": "sao_miguel",
+      "titulo": "Novena to Saint Michael the Archangel",
+      "festa": {
+        "mes": 9,
+        "dia": 29
+      },
+      "abertura": "Almighty God, who created the angels to praise you and to serve the salvation of mankind, we thank you for the protection of Saint Michael and the holy archangels. In this novena we want to learn from them faithfulness, humility and courage. Defend us from all evil and lead us along the path of good. Receive our prayer. Amen.",
+      "dias": [
+        {
+          "tema": "Who is like God?",
+          "texto": "The name Michael, in Hebrew, means \"Who is like God?\" It is a question and, at the same time, a profession of faith: no one is equal to God. Pride is wanting to take God's place, deciding on our own what is good and what is evil. Saint Michael reminds us that true greatness lies in recognizing that God is God and that we are his creatures, loved by him. This humility does not diminish us; on the contrary, it gives us peace, because we do not have to carry the world on our shoulders. Let us pray today: Saint Michael the Archangel, free us from pride and self-sufficiency. Teach us to give God first place in our lives and to trust in him more than in our own strength."
+        },
+        {
+          "tema": "The battle against evil",
+          "texto": "The Book of Revelation describes a battle in heaven: \"Michael and his angels battled against the dragon\" (Rev 12:7). The dragon represents the devil, the enemy of God and of humanity. The Church teaches that evil exists and that there is a spiritual combat in our lives. But we must not live in fear: Christ has already conquered evil by his cross and resurrection. The weapons of the Christian are prayer, the Word of God, the sacraments and charity. Saint Michael is the symbol of this victory of God. Let us pray today: Saint Michael the Archangel, defend us in the battle against evil. Protect us from temptations, lies and divisions, and strengthen us in faith, that we may always remain on God's side."
+        },
+        {
+          "tema": "Protector of the people of God",
+          "texto": "In the Book of Daniel, Saint Michael is called \"the great prince, guardian of your people\" (Dan 12:1). Since the Old Testament, he has been seen as defender of the people of God in times of distress. That is why the Church has always invoked him as her protector. In times of persecution, crisis and confusion, Christians have turned to Saint Michael. Today too the Church faces difficulties from without and wounds from within. We need protection and conversion. Let us pray today: Saint Michael the Archangel, protector of the people of God, defend the Church. Guard the Pope, the bishops, the priests and all the faithful. Protect persecuted Christians throughout the world and help us to be a holy and united Church."
+        },
+        {
+          "tema": "Firmness without hatred",
+          "texto": "The Letter of Jude tells that the archangel Michael, when contending with the devil, did not use insulting words, but said only: \"May the Lord rebuke you!\" (Jude 9). What a lesson for us! Even in the fight against evil, Saint Michael did not let himself be carried away by anger. He left judgment to God. Often, faced with injustices or with people who hurt us, we feel like answering with insults and hatred. But evil is not overcome with more evil. We can be firm in the truth without losing gentleness. Let us pray today: Saint Michael the Archangel, teach us to face difficulties with firmness and without hatred. Guard our tongues from offenses and entrust to God the judgment of what we cannot resolve."
+        },
+        {
+          "tema": "Servants of God",
+          "texto": "The angels are spiritual creatures, created by God. The Letter to the Hebrews says they are \"ministering spirits sent to serve those who are to inherit salvation\" (Heb 1:14). They adore God without ceasing and care for us. Saint Michael, first among them in the Church's devotion, is an example of faithful service. The angels remind us that the world is greater than what we see and that God acts in many ways to help us. We too are called to serve, each with the gifts received. Let us pray today: Saint Michael and all the holy angels, teach us to adore God with joy and to serve our brothers and sisters generously. May we never lack the willingness to do good."
+        },
+        {
+          "tema": "Saint Gabriel, the messenger",
+          "texto": "On September 29, the Church also celebrates the archangels Gabriel and Raphael. Gabriel is the messenger of God's great news. He announced to Zechariah the birth of John the Baptist, saying: \"I am Gabriel, who stand before God\" (Lk 1:19). And he was sent to Nazareth to announce to Mary that she would be the mother of the Savior (Lk 1:26-27). Gabriel reminds us that God speaks, that he has a word for us, and that this word is good news. We need to be attentive to hear it, in the Bible, in prayer, in the voice of the Church. Let us pray today: Saint Gabriel the Archangel, help us to listen to the Word of God and to welcome it as Mary did. May we also be messengers of good news and hope for others."
+        },
+        {
+          "tema": "Saint Raphael, the companion",
+          "texto": "The Book of Tobit tells how the archangel Raphael accompanied young Tobiah on a long journey, protecting him, advising him and helping to cure the blindness of his father, Tobit. In the end he revealed: \"I am Raphael, one of the seven angels who stand ready and enter before the glory of the Lord\" (Tb 12:15). The name Raphael means \"God heals.\" That is why he is invoked by the sick, by travelers and by those seeking a good marriage. Raphael walks with us quietly, like a friend. Let us pray today: Saint Raphael the Archangel, accompany those who travel and protect them on the roads. Intercede for the sick, for doctors and nurses. Bless engaged couples and married couples, and heal the wounds of our body and heart, if it is God's will."
+        },
+        {
+          "tema": "The guardian angels",
+          "texto": "Jesus said, speaking of children: \"their angels in heaven always look upon the face of my heavenly Father\" (Mt 18:10). The Church teaches that each person has an angel who protects and guides them through life. Many of us learned in childhood to pray to the Guardian Angel. It is beautiful to take up that prayer again in maturity and to entrust our days to him. The guardian angel does not take away our freedom, but inspires us to good, protects us from dangers and accompanies us to the end. Let us pray today: Holy Guardian Angel, thank you for caring for us since our birth. Protect us by day and by night, guard our children and our elderly, and always lead us along God's path."
+        },
+        {
+          "tema": "At the hour of our death",
+          "texto": "The tradition of the Church has always asked Saint Michael to accompany souls at the hour of death and present them to God. In the ancient liturgy for the departed, it was asked that Saint Michael the standard-bearer lead the souls into the holy light. Death is the most important moment of life, the passage to the definitive encounter with the Lord. We need not fear it, if we live in God's grace and trust in his mercy. The angels accompany us at that hour too. Let us pray today: Saint Michael the Archangel, assist us at the hour of our death. Accompany the dying of this day and those who die alone. We pray also for our departed. As this novena ends, present our petition to God, according to his will."
+        }
+      ],
+      "oracaoFinal": "Saint Michael the Archangel, prince of the heavenly hosts, defender of the people of God, we turn to your protection. Defend us in the battle against evil, guard our families and the Church, and keep far from us everything that separates us from God. Saint Gabriel, help us to welcome the Word; Saint Raphael, heal and accompany our steps; Holy Guardian Angel, protect us day and night. Present to God the petition we bring and assist us at the hour of our death. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
+    },
+    {
+      "id": "santa_teresinha",
+      "titulo": "Novena to Saint Therese of the Child Jesus",
+      "festa": {
+        "mes": 10,
+        "dia": 1
+      },
+      "abertura": "God our Father, who reveal the secrets of your Kingdom to the little ones, we thank you for Saint Therese of the Child Jesus, who taught us the way of trust and love. In this novena we want to learn from her to do small things with great love and to give ourselves to you as children. Through her intercession, receive our prayer. Amen.",
+      "dias": [
+        {
+          "tema": "A holy family",
+          "texto": "Therese Martin was born on January 2, 1873, in Alencon, France. She was the youngest of nine children, of whom five girls reached adulthood. Her parents, Louis and Zelie Martin, were fervent Christians, hardworking and charitable; they were canonized in 2015. At home, they prayed together, went to Mass and helped the poor. Therese grew up surrounded by affection and faith. Her holiness began at home, in her parents' example. Many of us owe our faith to a family like that, simple and devout. Let us pray today: Saint Therese, bless our families. Help parents and grandparents to live the faith with joy, and make our homes places of prayer, honest work and charity."
+        },
+        {
+          "tema": "Sorrow and a smile",
+          "texto": "When Therese was four years old, her mother died of cancer. The family moved to Lisieux, and the girl, once cheerful, became very sensitive and tearful. At ten she fell gravely ill. She herself told later that she was cured when the statue of Our Lady in her room seemed to smile at her. Therese knew the pain of loss from an early age. We too carry griefs, sometimes since childhood. Mary, with her mother's smile, consoles us and gives us hope again. Let us pray today: Saint Therese, who knew the pain of losing your mother, console orphans and those in mourning. Help us to feel Mary's tenderness in hours of sadness and to rediscover the joy of living."
+        },
+        {
+          "tema": "The grace of Christmas",
+          "texto": "Therese told that, on Christmas night in 1886, on returning from Mass, she overheard her father make a weary remark about her presents. Before, she would have cried. But that night, she held back her tears and received the presents with joy, thinking of her father. She understood that Jesus had given her the strength to overcome herself and begin to live for others. She called this moment her conversion. Holiness begins like this, with small victories over our selfishness and our wounded sensitivity. Let us pray today: Saint Therese, obtain for us the grace to overcome our self-love. May we not be ruled by small hurts, and may we know how to think first of the happiness of others."
+        },
+        {
+          "tema": "Carmel at fifteen",
+          "texto": "Therese wanted to enter the Carmel of Lisieux, where two of her sisters already were, but she was very young. She went to Rome with her father and, at an audience, asked Pope Leo XIII for permission. The Pope answered that she would enter if it was God's will. Not long afterward, at fifteen, she was accepted, in April 1888, and received the name Therese of the Child Jesus and of the Holy Face. Therese showed perseverance, but she also accepted waiting. Sometimes God asks us for persistence; at other times, for patience. Let us pray today: Saint Therese, help young people who feel God's call. Give us perseverance in our good desires and patience to wait for God's time, which is always the best."
+        },
+        {
+          "tema": "The little way",
+          "texto": "Therese felt too small to be holy like the great saints. Then she discovered what she called the little way: the trust of a child in her father's arms. She did not need to climb the stairway of holiness on her own; Jesus would carry her. She found in the Bible the words: \"Whoever is a little one, let him come to me\" (Prov 9:4). And she understood that God loves the weakness that surrenders to him. This way is for everyone, especially for those who feel weak, sick or incapable. Let us pray today: Saint Therese, teach us your little way. May we not be discouraged by our limitations, but give ourselves to God with the trust of a child who knows she is loved."
+        },
+        {
+          "tema": "Small things with love",
+          "texto": "In the convent, Therese's life was simple and hidden: prayer, work, life with the sisters. She sought to turn every small gesture into an act of love: smiling at a sister who irritated her, accepting a tiring task without complaint, not making excuses when accused unjustly. She said that what matters is not the greatness of the works but the love with which they are done. Our life too is made of small things: washing the dishes, caring for a grandchild, taking medicine on time, listening to someone patiently. Everything can be offered to God. Let us pray today: Saint Therese, teach us to do small things with great love. Help us to be patient with difficult people and to smile even when it costs us."
+        },
+        {
+          "tema": "Patroness of the missions",
+          "texto": "Therese never left the convent after entering, but she had a missionary heart. She prayed and offered sacrifices for missionaries, and exchanged letters with two priests working in distant lands, supporting them as a spiritual sister. She discovered that her vocation was love, which is the heart of the Church. That is why, in 1927, Pope Pius XI proclaimed her patroness of the missions, together with Saint Francis Xavier. This shows us that, even without leaving home, we can be missionaries through prayer and offering. Let us pray today: Saint Therese, patroness of the missions, bless missionaries. Help us to pray for them and to offer our pains and limitations for the evangelization of the world."
+        },
+        {
+          "tema": "The night of faith",
+          "texto": "In the last year and a half of her life, Therese suffered from tuberculosis, with much pain. In addition, she went through a great interior trial: she felt darkness in her faith, as if heaven were closed. Even so, she kept making acts of faith and love, even without feeling consolation. She shows that faith does not depend on feelings. Many sick and elderly people go through dark nights, when prayer seems empty. Therese teaches us to keep telling Jesus that we love him, nonetheless. She died on September 30, 1897, at the age of twenty-four. Her last words were: \"My God, I love you.\" Let us pray today: Saint Therese, sustain those who suffer in their faith. Give them perseverance and trust, even in the darkness."
+        },
+        {
+          "tema": "Doing good on earth",
+          "texto": "Shortly before she died, Therese said that she wished to spend her heaven doing good on earth. That is why people imagine her showering the world with a rain of roses, that is, of graces. Her writings, gathered in the book Story of a Soul, spread throughout the world and touched millions of people. She was canonized in 1925 and, in 1997, Pope John Paul II declared her a Doctor of the Church. The rose is a sign of her love and intercession, not a condition for God to hear us. As we conclude this novena, we entrust our petition to her. Let us pray today: Saint Therese, present to God what we carry in our hearts. Obtain for us the grace to love Jesus with trust and to accept his will with peace."
+        }
+      ],
+      "oracaoFinal": "Saint Therese of the Child Jesus and of the Holy Face, who lived with such trust in God's love, teach us your little way. Help us to do the simple things of each day with great love, to accept our weaknesses and to give ourselves to God as children. Sustain the sick, those who suffer in their faith and missionaries. You who promised to do good on earth, present to Jesus the petition we entrust to you, according to his will. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
+    },
+    {
+      "id": "sao_francisco",
+      "titulo": "Novena to Saint Francis of Assisi",
+      "festa": {
+        "mes": 10,
+        "dia": 4
+      },
+      "abertura": "Lord Jesus, who called Saint Francis of Assisi to follow your Gospel with simplicity and joy, we thank you for his example of poverty, peace and love for all creatures. In this novena we want to learn from him to let go of what weighs us down and to live as brothers and sisters. Through his intercession, receive our prayer. Amen.",
+      "dias": [
+        {
+          "tema": "The young man who dreamed of glory",
+          "texto": "Francis was born in Assisi, Italy, around 1181, the son of a wealthy cloth merchant. In his youth, he liked parties, fine clothes and friends. He dreamed of becoming a knight and winning fame. He took part in a war between Assisi and Perugia, was taken prisoner and spent about a year in prison. Afterward he fell ill. In that time of weakness, he began to realize that the glory of the world did not fill his heart. Often it is in defeats and illnesses that God speaks to us most clearly. Let us pray today: Saint Francis, help us to discover what truly gives meaning to life. May our weaknesses and disappointments be occasions to find God, and may we seek not our own glory, but his."
+        },
+        {
+          "tema": "Rebuild my house",
+          "texto": "The first biographers of Saint Francis tell that, while praying in the little church of San Damiano, which was in ruins, he heard the crucifix say to him: \"Francis, go and repair my house.\" At first he understood this literally and set about rebuilding that church and other chapels with his own hands. Only later did he understand that God was calling him to renew the whole Church by the witness of the Gospel. Each of us can repair the house of God: in the family, the parish, the neighborhood, with prayer, forgiveness and service. Let us pray today: Saint Francis, help us to love the Church and to work for her. May we be living stones, ready to rebuild what is wounded in our communities."
+        },
+        {
+          "tema": "Stripped before the bishop",
+          "texto": "Francis' father was furious to see him spending money on the poor and on churches, and took him to the bishop of Assisi. Before everyone, Francis returned to his father the money and even the clothes he was wearing, saying that from then on he would call only God, who is in heaven, his Father. The bishop covered him with his cloak. It was a radical gesture of trust in God. Not everyone is called to leave everything as Francis did, but all of us are called not to be slaves of possessions. Jesus said: \"You cannot serve God and mammon\" (Mt 6:24). Let us pray today: Saint Francis, free us from attachment to money and things. Teach us to trust in the providence of the Father and to share with those in need."
+        },
+        {
+          "tema": "The embrace of the leper",
+          "texto": "In his Testament, written at the end of his life, Francis tells that before, it seemed too bitter to him to see lepers, but the Lord led him among them, and he showed them mercy; and what had seemed bitter was turned into sweetness of soul and body. Lepers were excluded from society. Francis overcame his revulsion, embraced them and cared for them. There he found Christ. We all have our lepers: people we avoid, who make us uncomfortable, whom we prefer not to see. Let us pray today: Saint Francis, help us to overcome revulsion and prejudice. Give us courage to approach the sick, the homeless and the excluded, and to recognize in them the face of Jesus."
+        },
+        {
+          "tema": "Brothers in the Gospel",
+          "texto": "Other young men began to follow Francis. He did not want to found a great institution, but to live the Gospel to the letter, with simplicity. Around 1209, he went to Rome with his first companions, and Pope Innocent III approved their way of life orally. Thus the Friars Minor were born. Soon afterward, Saint Clare also left everything to follow this path, giving rise to the Poor Clares. Francis called everyone brother and sister and wanted them to live with joy, without lording it over one another. Let us pray today: Saint Francis, bless the friars, the sisters and all who follow your way. Help us to live as brothers and sisters in our families and communities, without pride and with joy."
+        },
+        {
+          "tema": "Messenger of peace",
+          "texto": "Francis greeted people by wishing them the peace of the Lord. In an age of wars and crusades, in 1219, he went to Egypt and, unarmed, met with Sultan al-Kamil, a Muslim leader, to speak of Christ. He was received with respect and returned in peace. This encounter shows his courage and his desire to proclaim the Gospel through dialogue and witness, not through violence. Jesus said: \"Blessed are the peacemakers\" (Mt 5:9). In our days, so full of aggression, even online and in family conversations, we need people of peace. Let us pray today: Saint Francis, make us messengers of peace. Help us to dialogue with respect, to avoid quarrels and to wish well even to those who think differently."
+        },
+        {
+          "tema": "The Greccio crib",
+          "texto": "At Christmas in 1223, in the village of Greccio, Francis wanted to see with his own eyes the poverty in which Jesus was born. He prepared a manger with hay, an ox and a donkey, and there, in a cave, the Christmas night Mass was celebrated, with the people gathered. Francis preached with great tenderness about the Child of Bethlehem. From this the custom of setting up the nativity scene spread. Francis loved the humility of God, who made himself small for us, and the humility of Jesus in the Eucharist. Let us pray today: Saint Francis, teach us to contemplate the love of God made a child. May the nativity scene in our homes remind us of simplicity, and may Mass always be for us an encounter with the humble Jesus."
+        },
+        {
+          "tema": "The wounds of Christ",
+          "texto": "In 1224, Francis withdrew to pray on Mount La Verna. There he received in his body the wounds of Christ, in his hands, feet and side, as his companions testified. It was the mark of his love for Jesus crucified, whom he wished to resemble in everything. In his last years, Francis suffered greatly, with illnesses of the eyes and body. Even so, he kept his joy. Saint Paul writes: \"I bear on my body the marks of Jesus\" (Gal 6:17). Let us pray today: Saint Francis, help us to love Jesus crucified. May our pains and illnesses, united to the cross of Christ, not take away our joy or our faith. Console the sick and those who suffer constant pain."
+        },
+        {
+          "tema": "Canticle of the Creatures and Sister Death",
+          "texto": "Already ill and nearly blind, Francis composed the Canticle of Brother Sun, a praise of God for all creatures: the sun, the moon, the stars, the wind, water, fire, the earth. He called them all brothers and sisters. At the end, he added a praise for Sister Bodily Death. He saw creation as a gift of God, to be cared for with respect. He died on October 3, 1226, beside the chapel of the Porziuncola, lying on the ground, in poverty. He was canonized two years later. Let us pray today: Saint Francis, teach us to praise God for the beauty of creation and to care for it. Help us to welcome Sister Death with serenity when the hour comes. Present to God the petition of this novena."
+        }
+      ],
+      "oracaoFinal": "Glorious Saint Francis of Assisi, poor and humble follower of Jesus, who loved God with all your heart and saw a brother in every creature, intercede for us. Help us to live with simplicity, to share with the poor, to care for creation and to bring peace wherever we go. Free us from attachment to things and from pride. Console the sick and those who suffer. Present to Jesus the petition we carry in our hearts, and obtain for us the grace to accept the will of the Father. Amen.",
+      "encerramento": [
+        "pai_nosso",
+        "ave_maria",
+        "gloria"
+      ]
     }
-   ],
-   "oracaoFinal": "Gesù Bambino, Figlio eterno del Padre, che hai voluto nascere povero a Betlemme per esserci vicino, vieni ad abitare nel nostro cuore e nella nostra casa. Benedici le nostre famiglie, in particolare i malati, gli anziani, chi è solo e chi passerà questo Natale con la nostalgia nel cuore. Dona pane a chi ha fame e pace a chi vive in mezzo alla guerra. Maria, tua Madre, e san Giuseppe, tuo custode, ci insegnino ad accoglierti con semplicità. Accogli la richiesta che oggi ti presentiamo, se è per il nostro bene. Amen.",
-   "encerramento": [
-    "pai_nosso",
-    "ave_maria",
-    "gloria"
-   ]
-  },
-  {
-   "id": "nossa_senhora_aparecida",
-   "titulo": "Novena a Nostra Signora Aparecida",
-   "festa": {
-    "mes": 10,
-    "dia": 12
-   },
-   "abertura": "Madonna Aparecida, Madre di Dio e Madre nostra, eccoci qui come figli e figlie che confidano in te. Come fosti trovata nelle acque del fiume da semplici pescatori, vieni incontro alla nostra vita, con le sue lotte e le sue speranze. Insegnaci ad ascoltare Gesù, tuo Figlio, e a fare tutto ciò che ci dirà. Accogli questa novena e presenta a Dio le nostre richieste. Amen.",
-   "dias": [
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    }
-   ],
-   "oracaoFinal": "O Maria santissima, Madonna della Concezione Aparecida, Madre di Dio e Patrona del Brasile, ti ringraziamo per la tua presenza amorevole nella storia del nostro popolo. Guarda le nostre famiglie, i nostri malati, i nostri giovani e i nostri anziani. Consola chi piange, rafforza chi è scoraggiato e riporta chi si è allontanato dalla fede. Presenta a Gesù la richiesta che oggi ti affidiamo e aiutaci ad accogliere con serenità la risposta di Dio. Custodisci il Brasile nella pace e nella giustizia. Amen.",
-   "encerramento": [
-    "pai_nosso",
-    "ave_maria",
-    "gloria",
-    "salve_rainha"
-   ]
-  },
-  {
-   "id": "imaculada_conceicao",
-   "titulo": "Novena dell'Immacolata Concezione",
-   "festa": {
-    "mes": 12,
-    "dia": 8
-   },
-   "abertura": "Dio Padre di misericordia, che hai preparato per il tuo Figlio una degna dimora preservando la Vergine Maria da ogni macchia di peccato, ti lodiamo per quest'opera del tuo amore. Durante questa novena vogliamo contemplare la bellezza di Maria Immacolata e imparare da lei a vivere nella tua grazia. Purifica il nostro cuore e accogli la nostra preghiera. Amen.",
-   "dias": [
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    },
-    {
-     "tema": "tema",
-     "texto": "texto"
-    }
-   ],
-   "oracaoFinal": "Vergine Maria, concepita senza peccato, tutta bella e piena di grazia, ti lodiamo per l'opera meravigliosa che Dio ha compiuto in te. Guarda con bontà noi, che tante volte cadiamo e ci rialziamo. Aiutaci ad amare la purezza, a fuggire il peccato e a confidare nella misericordia di tuo Figlio. Proteggi le nostre famiglie e la Chiesa. Accogli la richiesta che ti affidiamo in questa novena e presentala a Dio, che dispone ogni cosa per il nostro bene. Amen.",
-   "encerramento": [
-    "pai_nosso",
-    "ave_maria",
-    "gloria",
-    "salve_rainha"
-   ]
-  },
-  {
-   "id": "santo_antonio",
-   "titulo": "Novena to Saint Anthony",
-   "festa": {
-    "mes": 6,
-    "dia": 13
-   },
-   "abertura": "God of goodness, who gave Saint Anthony a great love for your Word and for the poor, we thank you for this friend whom people love so much. In this novena we want to learn from him to trust in you, to serve those in need, and to seek your Kingdom above all else. Through his intercession, receive our prayer. Amen.",
-   "dias": [
-    {
-     "tema": "Fernando of Lisbon",
-     "texto": "Saint Anthony was born in Lisbon, Portugal, around the year 1195, and was given the name Fernando at Baptism. He came from a well-off family and studied at the cathedral school. While still young, he felt that God was calling him to a life wholly given to him, and he entered the Canons Regular of Saint Augustine, first in Lisbon and then in Coimbra. There he spent years studying Sacred Scripture and praying. That hidden time prepared the great preacher he would later become. God never wastes the years of preparation. Let us pray today: Saint Anthony, help us hear God's call at every stage of life. Bless young people who are looking for their path and give them the generosity to answer the Lord."
-    },
-    {
-     "tema": "The courage of the martyrs",
-     "texto": "In Coimbra, Fernando met some Franciscan friars, poor and joyful men. In 1220 the bodies of five of these friars, killed in Morocco for proclaiming the Gospel, were brought to Coimbra. This event deeply moved the young canon. He, too, wanted to give his life for Christ. He asked to enter the Order of Saint Francis and received the name Anthony. He left behind his security to embrace a simple, missionary life. Sometimes an example of faith awakens us and makes us rethink our priorities. Let us pray today: Saint Anthony, give us courage to live our faith without fear. Strengthen persecuted Christians throughout the world and help us set aside whatever keeps us from following Jesus wholeheartedly."
-    },
-    {
-     "tema": "When plans change",
-     "texto": "Brother Anthony set out for Morocco as a missionary, but there he fell gravely ill and had to return. On the voyage home, a storm drove the ship off course and it ended up in Sicily, in southern Italy. Nothing went as he had planned. But it was precisely along this unexpected path that God led him close to Saint Francis and to the mission he had in store for him. How often our plans fall apart: an illness, a move, a loss. It seems everything has gone wrong. Saint Anthony teaches us to trust that God knows how to write straight even on paths we did not choose. Let us pray today: Saint Anthony, help us accept with peace the changes we did not expect. Give us trust that God guides our lives, even when the wind blows against us."
-    },
-    {
-     "tema": "Hidden and humble",
-     "texto": "In 1221, Anthony took part in a large gathering of the friars in Assisi, where Saint Francis was also present. No one knew who he was or what his education was. He was sent to a small hermitage at Montepaolo, where he lived in prayer and did simple chores, telling no one how much he had studied. There he spent about a year in silence. Anthony did not seek to stand out; he preferred to serve wherever he was placed. Humility is the foundation of all the virtues, because it leaves room for God to act. Let us pray today: Saint Anthony, free us from the need to be noticed and praised. Teach us to do small tasks well, with joy, and to let God reveal, in his own time, the gifts he has given us."
-    },
-    {
-     "tema": "The word that touches",
-     "texto": "One day, at an ordination in Forlì, no one was ready to preach, and the superiors asked Anthony to speak. Everyone was amazed at the wisdom and fire of his words. From then on he was sent to preach throughout Italy and southern France. Crowds came to hear him; many were converted, returned what they had stolen and were reconciled with their enemies. Anthony preached with his life before he preached with his mouth. He said in his sermons that words have power when deeds speak too. Let us pray today: Saint Anthony, may our words be true and our actions consistent with our faith. Bless priests, catechists and all who proclaim the Gospel, that they may touch hearts."
-    },
-    {
-     "tema": "Friend of the Word of God",
-     "texto": "Saint Anthony knew the Bible so well that he seemed to carry all of it in his heart. Saint Francis himself wrote him a letter allowing him to teach theology to the friars, provided he did not extinguish the spirit of prayer in them. In 1946 Pope Pius XII declared him a Doctor of the Church, with the title Evangelical Doctor. His great love was the Word of God, read, meditated on and lived. The psalmist prays: \"Your word is a lamp for my feet, a light for my path\" (Ps 119:105). Let us pray today: Saint Anthony, awaken in us a love for Sacred Scripture. Help us read a little of the Gospel each day, let it light our decisions, and keep it in our hearts like a treasure."
-    },
-    {
-     "tema": "Father of the poor",
-     "texto": "Saint Anthony had great compassion for the poor. In his preaching he defended those exploited by moneylenders and unjust collectors, and he asked the rich to share. For this reason, over the centuries, the custom of Saint Anthony's Bread arose: offering food to those in need in thanksgiving for a grace received. It is a beautiful devotion, because it turns gratitude into charity. Jesus said: \"Whatever you did for one of these least brothers of mine, you did for me\" (Mt 25:40). Let us pray today: Saint Anthony, friend of the poor, open our hearts to those who go hungry. Do not let bread be lacking in our homes, and teach us to share what we have with those who have less."
-    },
-    {
-     "tema": "What was lost",
-     "texto": "People call on Saint Anthony to find lost objects. Tradition tells that a novice took the saint's psalter without permission and, after the saint's prayer, felt moved to return it. But there are losses greater than objects: faith that has grown cold, peace that has vanished, a child who has drifted away, hope that has gone. Saint Anthony, who worked so hard for people's conversion, is also an intercessor for finding again what matters most. People also remember him as a protector of engaged couples and of families. Let us pray today: Saint Anthony, help us find again what we have lost, above all faith, peace and love. Protect couples, engaged couples and families, and bring back to God those who have strayed."
-    },
-    {
-     "tema": "A peaceful death",
-     "texto": "Worn out by work and illness, Saint Anthony died near Padua, Italy, on June 13, 1231, at about 36 years of age. Tradition says that near the end he told his brothers he saw his Lord. His holiness was so well known that he was canonized less than a year later, in 1232. He lived briefly, but he lived intensely for God. Life is measured not only by years but by the love we put into them. As we end this novena, we ask for the grace to live well each day God gives us and to prepare with serenity for the meeting with him. Let us pray today: Saint Anthony, obtain for us the grace of a faithful life and a peaceful death. Present to God the petition we entrust to you."
-    }
-   ],
-   "oracaoFinal": "Glorious Saint Anthony, priest and preacher of the Gospel, friend of the poor and the afflicted, we turn to your intercession with confidence. You who loved the Word of God so much, help us to live it day by day. Watch over our families, those seeking work, the sick, and those who have lost hope. Present to Jesus the petition we carry in our hearts and obtain for us the grace to accept the will of God. Following your example, may we be generous to those in need. Amen.",
-   "encerramento": [
-    "pai_nosso",
-    "ave_maria",
-    "gloria"
-   ]
-  },
-  {
-   "id": "sao_jose",
-   "titulo": "Novena to Saint Joseph",
-   "festa": {
-    "mes": 3,
-    "dia": 19
-   },
-   "abertura": "Glorious Saint Joseph, spouse of the Virgin Mary and guardian of Jesus, we choose you as protector of our family. You who lovingly cared for the Son of God and his Mother, care for us too. In this novena we want to learn from your silence, your work and your faith. Receive our petitions and present them to God. Amen.",
-   "dias": [
-    {
-     "tema": "The just man",
-     "texto": "The Gospel describes Saint Joseph with a single word: \"Joseph, her husband, was a righteous man\" (Mt 1:19). In the Bible, a righteous person is one who lives according to God's will, with uprightness and kindness. When Joseph learned that Mary was expecting a child and did not yet understand the mystery, he did not want to expose her to shame. His righteousness was full of mercy. He did not act out of anger or out of what others would say, but sought Mary's good. What a lesson for us, who so often judge quickly. To be righteous is not to be harsh; it is to be faithful to God and kind to our neighbor. Let us pray today: Saint Joseph, just man, teach us to act with honesty and mercy. Free us from hasty judgments and give us an upright heart."
-    },
-    {
-     "tema": "Obedient to God's dream",
-     "texto": "In a dream, the angel of the Lord revealed to Joseph that the child Mary was expecting was from the Holy Spirit. And the Gospel says: \"When Joseph awoke, he did as the angel of the Lord had commanded him\" (Mt 1:24). Joseph did not argue, did not delay, did not ask for more proof. He believed and acted. Often we know what God asks of us but put it off: the forgiveness we need to give, the confession we postpone, the visit we have not made. Joseph teaches us prompt obedience, born of trust. Whoever obeys God does not lose freedom; they find the right path. Let us pray today: Saint Joseph, help us hear the voice of God in our conscience and put into practice, without delay, what he asks of us."
-    },
-    {
-     "tema": "Husband of Mary",
-     "texto": "Joseph took Mary into his home and lived with her a love that was pure, respectful and faithful. He was her companion at every hour: in the joy of Jesus' birth, on journeys, in difficulties and in the work of each day. Between the two there was trust, conversation and the same love for God. The Holy Family is a model for couples today. Marriage is not made only of great moments, but of small attentions, patience and renewed forgiveness. Many couples have been together for decades and know the value of that fidelity. Let us pray today: Saint Joseph, faithful husband, bless married couples. Give them patience in hard times, renew the love of those who are weary, and console widows and widowers who miss the one who has gone."
-    },
-    {
-     "tema": "A father who welcomes at Bethlehem",
-     "texto": "It was Joseph who led Mary to Bethlehem and looked for a place for Jesus to be born. He found no room at the inn, and had to settle for a poor shelter. Even so, he did what he could to protect the mother and the child. Joseph gave Jesus his name, as the angel had asked, and took on the mission of a father. He was not the biological father, but he was truly a father in love, care and responsibility. He reminds us of all who raise children they did not father: stepfathers, grandparents, uncles, adoptive parents. Let us pray today: Saint Joseph, protector of Jesus' childhood, bless fathers and all who care for children. Help them do their best with what they have, without losing heart before poverty or closed doors."
-    },
-    {
-     "tema": "Protector in the flight",
-     "texto": "When King Herod wanted to kill the child, the angel warned Joseph in a dream, and he \"rose, took the child and his mother by night, and departed for Egypt\" (Mt 2:14). It was a hurried flight to a foreign land, with a different language and customs. Joseph became a migrant to save the life of the Son of God. He knows the anguish of those who must leave everything behind. Today there are so many families fleeing war, violence and hunger. Joseph is the protector of them all. Let us pray today: Saint Joseph, protect families who must flee, refugees and migrants. Protect our own family too from dangers of body and soul, and give us courage to make the decisions we must."
-    },
-    {
-     "tema": "The worker of Nazareth",
-     "texto": "Back in Nazareth, Joseph supported the family with his work. People called Jesus \"the carpenter's son\" (Mt 13:55). With calloused hands, Joseph earned the daily bread and taught the trade to Jesus. Honest work has great dignity, because it shares in God's work and sustains life. Saint Joseph is the patron of workers, and the Church also celebrates him on May 1. He reminds us of those who worked all their lives, of retirees who gave their best, and of those who are looking for a job today. Let us pray today: Saint Joseph the Worker, bless the work of our hands. Give employment to those who need it, a just wage to those who work, and well-earned rest to those who have worked long."
-    },
-    {
-     "tema": "The search in the Temple",
-     "texto": "When Jesus was twelve, the family went to Jerusalem for the feast of Passover. On the way home they realized the boy was not with them. For three days Joseph and Mary searched for him in distress. When they found him in the Temple, Mary said: \"Your father and I have been looking for you with great anxiety\" (Lk 2:48). Joseph knew the anguish of not knowing where a child is. How many parents and grandparents live that pain today, with children who have drifted away, lost in addictions or far from the faith. Let us pray today: Saint Joseph, who searched for Jesus with such anxiety, console parents and grandparents who suffer for their children and grandchildren. Help us never give up searching for them with love and prayer, and lead them back to God's path."
-    },
-    {
-     "tema": "Joseph's silence",
-     "texto": "The Gospels record no word of Saint Joseph. He spoke with his life: with obedience, work, protection, fidelity. His silence was not empty; it was full of listening and prayer. We live in a time of much noise, many opinions, television and phones on all day. We lack silence to hear God and to hear people. Sometimes one less word avoids a quarrel, and a moment of silence before God brings more peace than long conversations. Let us pray today: Saint Joseph, man of silence, teach us to listen. Give us moments of quiet for prayer, and help us speak less about others and more with God."
-    },
-    {
-     "tema": "Patron of the Church and of a happy death",
-     "texto": "In 1870, Pope Pius IX declared Saint Joseph patron of the universal Church. Just as he protected Jesus and Mary in Nazareth, he now protects the Body of Christ, which is the Church. Christian people also invoke him as patron of a happy death, since, according to tradition, he died with Jesus and Mary at his side. There is no better company for the last hour. As we conclude this novena, we ask Saint Joseph to care for the Church, the Pope, the bishops and all of us, until the end of our journey. Let us pray today: Saint Joseph, protector of the Church, keep us in the faith. When our hour comes, obtain for us the grace to depart in peace, with Jesus and Mary at our side. Present our petition to God."
-    }
-   ],
-   "oracaoFinal": "Saint Joseph, foster father of Jesus and most chaste spouse of Mary, to you we entrust our lives and our family. You who knew the weariness of work, the anguish of flight and the joy of watching Jesus grow, understand our struggles. Protect our homes, give work to those who need it, sustain the sick and accompany those who are near death. Present to Jesus the petition we make with confidence, and help us to accept the Father's will, as you always accepted it. Amen.",
-   "encerramento": [
-    "pai_nosso",
-    "ave_maria",
-    "gloria"
-   ]
-  }
- ]
+  ]
 }
