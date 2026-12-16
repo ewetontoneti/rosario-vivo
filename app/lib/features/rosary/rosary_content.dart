@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/assets.dart';
+import '../../core/locale_choice.dart';
 
 enum MysterySet { gozosos, luminosos, dolorosos, gloriosos }
 
@@ -74,7 +75,7 @@ class RosaryContent {
 
 final rosaryContentProvider = FutureProvider<RosaryContent>((ref) async {
   final text = await ref.read(assetTextLoaderProvider)(
-    'assets/conteudo/terco.json',
+    contentPath('terco.json', ref.watch(appLanguageProvider)),
   );
   return RosaryContent.fromJson(jsonDecode(text) as Map<String, dynamic>);
 });

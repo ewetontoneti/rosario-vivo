@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/assets.dart';
+import '../../core/locale_choice.dart';
 import '../liturgy/dates.dart';
 
 class PrayerCategory {
@@ -164,8 +165,11 @@ Future<String> Function(String) _load(Ref ref) =>
     ref.read(assetTextLoaderProvider);
 
 final prayerBookProvider = FutureProvider<PrayerBook>(
-  (ref) async =>
-      parsePrayerBook(await _load(ref)('assets/conteudo/oracoes.json')),
+  (ref) async => parsePrayerBook(
+    await _load(ref)(
+      contentPath('oracoes.json', ref.watch(appLanguageProvider)),
+    ),
+  ),
 );
 
 final novenasProvider = FutureProvider<List<Novena>>(

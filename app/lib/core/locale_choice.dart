@@ -57,6 +57,10 @@ String resolveCalendarCountry({
 /// Nome do idioma para o `DateFormat`.
 String dateLocale(AppLanguage l) => l == AppLanguage.es ? 'es' : 'pt_BR';
 
+/// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/`.
+String contentPath(String file, AppLanguage l) =>
+    l == AppLanguage.es ? 'assets/conteudo/es/$file' : 'assets/conteudo/$file';
+
 /// Idioma do celular (nos testes é sobrescrito).
 final deviceLocaleProvider = Provider<Locale>(
   (ref) => PlatformDispatcher.instance.locale,
