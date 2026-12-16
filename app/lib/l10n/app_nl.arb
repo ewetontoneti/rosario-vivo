@@ -48,7 +48,7 @@
   "backHome": "Terug naar het begin",
   "prayAgain": "Opnieuw bidden",
   "introLabel": "Openingsgebeden",
-  "mysteryOrdinal": "{n}e {set, select, gozosos{Vreugdevol} luminosos{Licht} dolorosos{Droevig} other{Glorievol}} geheim",
+  "mysteryOrdinal": "{n}e {set, select, gozosos{Vreugdevol} luminosos{Lichtend} dolorosos{Droevig} other{Glorievol}} geheim",
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
