@@ -26,7 +26,7 @@ import '../test/helpers/fake_home_widget.dart';
 import '../test/helpers/fake_notifier.dart';
 import '../test/helpers/fixed_clock.dart';
 
-/// Idioma das fotos: `pt` (padrão) ou `es`. Vem de --dart-define=IDIOMA=es.
+/// Idioma das fotos: `pt` (padrão), `es` ou `en`. Vem de --dart-define=IDIOMA=es.
 const idioma = String.fromEnvironment('IDIOMA', defaultValue: 'pt');
 
 late final IntegrationTestWidgetsFlutterBinding binding;
@@ -59,6 +59,10 @@ void main() {
       // App em espanhol, com o calendário do México (as fotos usam o Natal).
       await prefs.setString('pref.language', 'es');
       await prefs.setString('pref.calendarCountry', 'MX');
+    } else if (idioma == 'en') {
+      // App em inglês, com o calendário dos EUA (as fotos usam o Natal).
+      await prefs.setString('pref.language', 'en');
+      await prefs.setString('pref.calendarCountry', 'US');
     }
     // Plano de Vida: terço em quase todos os dias de dezembro e a novena
     // desde o dia 16.

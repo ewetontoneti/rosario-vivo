@@ -1,6 +1,6 @@
 """Monta a imagem de destaque da Play (1024x500) e o ícone 512x512.
 
-Uso: python docs/loja/montar_destaque.py [pt|es]
+Uso: python docs/loja/montar_destaque.py [pt|es|en]
 Com "es": textos em espanhol, saída em docs/loja/saida-es/.
 """
 from pathlib import Path
@@ -78,6 +78,7 @@ def icone():
 
 
 DESTAQUE_ES = ("Rosario Vivo", "Rosario con voz, liturgia", "del día y novenas", "Gratis · Sin anuncios · Sin registro")
+DESTAQUE_EN = ("Rosario Vivo", "Holy Rosary with voice, daily", "liturgy and novenas", "Free · No ads · No sign-up")
 
 if __name__ == "__main__":
     import sys
@@ -86,6 +87,10 @@ if __name__ == "__main__":
         pasta = RAIZ / "docs/loja/saida-es"
         pasta.mkdir(parents=True, exist_ok=True)
         destaque(DESTAQUE_ES, pasta)
+    elif len(sys.argv) > 1 and sys.argv[1] == "en":
+        pasta = RAIZ / "docs/loja/saida-en"
+        pasta.mkdir(parents=True, exist_ok=True)
+        destaque(DESTAQUE_EN, pasta)
     else:
         SAIDA.mkdir(parents=True, exist_ok=True)
         destaque()

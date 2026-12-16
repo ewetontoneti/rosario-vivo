@@ -1,6 +1,6 @@
 """Imagens da App Store (iPhone 6,7": 1290x2796), mesmo estilo das da Play.
 
-Uso: python docs/loja/montar_imagens_iphone.py PASTA_DAS_FOTOS [pt|es]
+Uso: python docs/loja/montar_imagens_iphone.py PASTA_DAS_FOTOS [pt|es|en]
 Com "es": textos em espanhol, saída em docs/loja/saida-iphone-es/.
 As fotos vêm do workflow "Telas da loja" (01-hoje.png...). Saída em
 docs/loja/saida-iphone/. Reaproveita textos e cores de montar_imagens.py;
