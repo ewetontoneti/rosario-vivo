@@ -170,7 +170,7 @@
    "id": "antes_da_refeicao",
    "titulo": "Prima del pasto",
    "categoria": "ao_longo_do_dia",
-   "texto": "Benedici, Signore, noi e questo cibo che per tua bontà stiamo per prendere. Per Cristo nostro Signore. Amen."
+   "texto": "Benedici, Signore, noi e questi tuoi doni, che stiamo per ricevere dalla tua generosità. Per Cristo nostro Signore. Amen."
   },
   {
    "id": "depois_da_refeicao",
@@ -200,7 +200,7 @@
    "id": "vinde_espirito_santo",
    "titulo": "Vieni, Santo Spirito",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Vieni, Santo Spirito, riempi i cuori dei tuoi fedeli e accendi in essi il fuoco del tuo amore.\nV. Manda il tuo Spirito e tutto sarà creato.\nR. E rinnoverai la faccia della terra.\nPreghiamo. O Dio, che hai istruito i cuori dei tuoi fedeli con la luce dello Spirito Santo, concedi a noi, nello stesso Spirito, di gustare ciò che è retto e di godere sempre della sua consolazione. Per Cristo nostro Signore. Amen."
+   "texto": "Vieni, Santo Spirito, riempi i cuori dei tuoi fedeli e accendi in essi il fuoco del tuo amore.\nV. Manda il tuo Spirito per una nuova creazione.\nR. E rinnoverai la faccia della terra.\nPreghiamo. O Dio, che hai illuminato la mente dei tuoi fedeli con la grazia dello Spirito Santo, concedi a noi di godere sempre la luce della sua verità e di essere consolati dai frutti della sua gioiosa presenza. Per Cristo nostro Signore. Amen."
   },
   {
    "id": "pedido_dos_dons",
@@ -218,7 +218,7 @@
    "id": "comunhao_espiritual",
    "titulo": "Comunione spirituale",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Gesù mio, credo che sei nel Santissimo Sacramento. Ti amo sopra ogni cosa e ti desidero nell'anima mia. Poiché ora non posso riceverti sacramentalmente, vieni almeno spiritualmente nel mio cuore. Come già venuto, io ti abbraccio e tutto mi unisco a te; non permettere che io mi abbia mai a separare da te. Amen."
+   "texto": "Gesù mio, credo che tu sei nel Santissimo Sacramento. Ti amo sopra ogni cosa e ti desidero nell'anima mia. Poiché ora non posso riceverti sacramentalmente, vieni almeno spiritualmente nel mio cuore. Come già venuto, io ti abbraccio e tutto mi unisco a te; non permettere che io mi abbia mai a separare da te. Amen."
   },
   {
    "id": "oracao_do_anjo_de_fatima",
@@ -324,7 +324,7 @@
   },
   {
    "id": "oracao_de_sao_francisco",
-   "titulo": "Preghiera di san Francesco",
+   "titulo": "Preghiera semplice (attribuita a san Francesco)",
    "categoria": "arrependimento_confianca",
    "texto": "Signore, fa' di me uno strumento della tua pace:\ndove è odio, fa' ch'io porti l'amore;\ndove è offesa, ch'io porti il perdono;\ndove è discordia, ch'io porti l'unione;\ndove è dubbio, ch'io porti la fede;\ndove è errore, ch'io porti la verità;\ndove è disperazione, ch'io porti la speranza;\ndove è tristezza, ch'io porti la gioia;\ndove sono le tenebre, ch'io porti la luce.\nMaestro, fa' che io non cerchi tanto\nd'essere consolato, quanto di consolare;\nd'essere compreso, quanto di comprendere;\nd'essere amato, quanto di amare.\nPerché è donando che si riceve;\nperdonando che si è perdonati;\nmorendo che si risuscita a vita eterna."
   },

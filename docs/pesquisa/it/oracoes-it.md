@@ -29,16 +29,26 @@ Já confirmadas antes: Padre Nostro (CEI 2020), Ave Maria, Gloria, Salve Regina 
 - O Gesù mio e Preghiera dell'Angelo (Fátima): TV2000/Rosario per l'Italia usa "perdona le nostre colpe, preservaci dal fuoco dell'inferno"; o santuário usa "Vi" (forma de respeito) e "perdonateci, liberateci". Mantida a forma com "tu", coerente com o app.
 - Eterno riposo para os defuntos, Salve Regina: ver acima.
 
-### Confirmadas em 1 fonte oficial (texto ajustado a ela; segunda fonte ainda pendente)
-- Litanie lauretane (VL): lista atual com as 3 invocações acrescentadas em 2020 ("Madre di misericordia", "Madre della speranza", "Conforto dei migranti") e os nomes "Torre della santa città di Davide / Fortezza inespugnabile / Santuario della divina presenza" (a lista antiga "Torre di Davide, Torre d'avorio, Casa d'oro" de opusdei.org difere; seguida a da vatican.va). Resposta final "E saremo degni delle promesse di Cristo".
-- Te Deum (VN): versão completa, "re della gloria", com os versos finais.
-- San Michele Arcangelo (VN): existem variantes (FP traz outra); seguida VN.
-- A te, o beato Giuseppe (VQ): texto oficial da Quamquam pluries; o anterior era uma variante.
-- Comunione spirituale (VN, Sant'Alfonso).
-- Coroncina: Eterno Padre, Per la sua dolorosa Passione, Santo Dio, Santo Forte (VN).
+### Segunda leitura (conferência, 16/12/2026): fontes adicionais
+- PEL = Opera Romana Pellegrinaggi, Litanie Lauretane: https://www.pellegrinaggio.org/sites/default/files/attachments/Litanie%20Lauretane.pdf
+- CI = Quamquam pluries (vatican.va, ver VQ) e diocese de Trieste, Preghiere a san Giuseppe: https://www.diocesi.trieste.it/wp-content/uploads/2021/10/PREGHIERE-A-SAN-GIUSEPPE.pdf
+- TD = Te Deum: Vatican News https://www.vaticannews.va/it/preghiere/te-deum.html ; Wikisource https://it.wikisource.org/wiki/Te_Deum ; Sololibri https://www.sololibri.net/Te-Deum-testo-significato-inno-ringraziamento-31-Dicembre.html
+- CS = Comunione spirituale: Vatican News https://vaticannews.va/it/preghiere/comunione-spirituale0.html ; Avvenire https://www.avvenire.it/chiesa/chiesa-italiana/con-la-comunione-spirituale-leucaristia-entra-nel-cuore_44305
+- COR = Coroncina: Vatican News (ver VN) + parrocchia (sussidio PDF) https://parrocchiaseliapianisi.altervista.org/wp-content/uploads/2024/04/CORONCINA-ALLA-DIVINA-MISERICORDIA.pdf
+- VS = Vieni Santo Spirito: Opus Dei Italia https://multimedia.opusdei.org/doc/pdf/PDF%20Preghiere%20allo%20Spirito%20Santo20240508123020777065.pdf ; Libro Blu https://www.documentacatholicaomnia.eu/03d/sine-data,_Absens,_Libro_Blu,_IT.pdf ; antífona em libretti vatican.va (Pentecoste 2022/2023)
+- SL = Sia lodato: Santuario S. Michele (adorazione 07/01/2025) https://santuariosanmichele.it/wp-content/uploads/2025/01/ad-euc-07.01.25.pdf ; Opus Dei, Visita al Santissimo (mesma fórmula V/R)
 
-### Não encontrada segunda fonte (texto tradicional, mantido; verificar antes de publicar)
-Vieni, Santo Spirito (antífona + colecta), Preghiera di san Francesco, O Maria concepita senza peccato (forma "tu"), Sia lodato e ringraziato (gracas_e_louvores), Consacrazione alla Madonna, Prima/Dopo il pasto, Benedetto e lodato sia (bendito).
+## Status final por oração
+
+CONFIRMADA (2 ou mais fontes): sinal da cruz, Padre nostro, Ave Maria, Gloria, Credo, Atti de fé/esperança/caridade, Atto di dolore, Angelo di Dio, Eterno riposo, Salve Regina, Sotto la tua protezione, Memorare, Magnificat, Angelus, Regina Caeli, Anima di Cristo, Gesù mite e umile, Lodi divine, Preghiera dell'Angelo/O Gesù mio, Litanie lauretane (vatican.va + PEL), Te Deum (VN + Wikisource + Sololibri), A san Giuseppe (VQ + Trieste), Comunione spirituale (VN + Avvenire; corrigido "credo che tu sei"), Coroncina (VN + sussidio parrocchiale), Vieni Santo Spirito (Opus Dei + Libro Blu; texto corrigido para a versão atual do Messale: "Manda il tuo Spirito per una nuova creazione", colecta "hai illuminato la mente dei tuoi fedeli"), Sia lodato e ringraziato (Santuario + Opus Dei).
+
+UMA FONTE:
+- San Michele Arcangelo (VN, forma breve): existem várias variantes italianas ("sii nostro presidio / riparo", "battaglia"); sem 2ª fonte idêntica.
+- O Maria concepita senza peccato (infovaticana, Medaglia miracolosa): outras fontes usam "pregate per noi che ricorriamo a voi".
+- Preghiera semplice (atribuída a san Francesco; título corrigido, pois não é de Francisco): texto "dove è odio..." tem variantes ("dove c'è", Sololibri); diocese de Cuneo-Fossano traz o mesmo canto "dov'è odio".
+- Prima del pasto (Libro Blu: "Benedici, Signore, noi e questi tuoi doni..." texto trocado para ele) e Dopo il pasto (Libro Blu + Famiglia Paolina com pequenas variantes).
+
+TRADUÇÃO NOSSA / sem texto italiano estabelecido: Consacrazione alla Madonna (equivale à "Ofrecimiento a la Santísima Virgen" tradicional; nenhuma fonte italiana localizada), Benedetto e lodato sia (devoção brasileira), orações brasileiras e de intenções listadas abaixo.
 
 ## Divergências e escolhas
 
