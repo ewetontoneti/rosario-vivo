@@ -99,3 +99,6 @@ Fonte oficial usada: calendário italiano e Romano Geral em italiano (gcatholic.
 - Corrigidos: Santa Geltrude -> Santa Gertrude; San Fedele da Sigmaringen -> San Fedele di Sigmaringa; Makhlūf -> Makhlouf; San Giuseppe lavoratore -> San Giuseppe, artigiano; "Santo Stanislao" (Santo antes de s+consoante); Santa+vogal passou a Sant' (Sant'Elisabetta, Sant'Ildegarda, Sant'Alfonsa, Sant'Eulalia, Sant'Adelaide...).
 - santos.json e santoral_names.json agora trazem o mesmo nome nas datas que os dois cobrem (0102, 0107, 0113, 0411, 1124 ajustados). As datas 0608, 0609, 0708, 0709, 0717, 0813, 1003, 1005, 1012, 1025, 1119 diferem de propósito: o santoral.json atual é do Brasil (os calendários por país ainda serão definidos).
 - Não confirmados por falta do dia na lista consultada (semana santa/páscoa): Isidoro (4/4), Stanislao (11/4), Francesco di Paola (2/4).
+
+## Naturalidade (check 6)
+Lidos 40 textos de santos ao acaso (seed 7) e as novenas de sant'Antonio, santa Rita e dello Spirito Santo de ponta a ponta. Ajustes: "delle comunità" -> "alcune comunità" (6/2), "stramazzato" -> "colto da un malore" (5/1), "Papa/Dottore" em maiúscula no meio da frase passaram a minúscula. Texto em geral natural; falta revisão de falante nativo.
