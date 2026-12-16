@@ -1,0 +1,220 @@
+{
+ "codigo": "CA",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "andre_bessette",
+   "nombre": "Saint André Bessette, Religious",
+   "mes": 1,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "raymond_of_penyafort_priest",
+   "nombre": "Saint Raymond of Penyafort, Priest",
+   "mes": 1,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "marguerite_bourgeoys_virgin",
+   "nombre": "Saint Marguerite Bourgeoys, Virgin",
+   "mes": 1,
+   "dia": 12,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "kateri_tekakwitha",
+   "nombre": "Saint Kateri Tekakwitha, Virgin",
+   "mes": 4,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "marie_anne_blondin_religious",
+   "nombre": "Blessed Marie-Anne Blondin, Religious",
+   "mes": 4,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_good_counsel",
+   "nombre": "Our Lady of Good Counsel",
+   "mes": 4,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "marie_of_the_incarnation_religious",
+   "nombre": "Saint Marie of the Incarnation, Religious",
+   "mes": 4,
+   "dia": 30,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "pius_v_pope",
+   "nombre": "Saint Pius V, Pope",
+   "mes": 5,
+   "dia": 1,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "marie_leonie_paradis_religious",
+   "nombre": "Saint Marie-Léonie Paradis, Religious",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "francois_de_laval_bishop",
+   "nombre": "Saint François de Montmorency Laval, Bishop",
+   "mes": 5,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "catherine_of_saint_augustine_religious",
+   "nombre": "Blessed Catherine of Saint Augustine, Religious",
+   "mes": 5,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "eugene_de_mazenod_bishop",
+   "nombre": "Saint Eugène de Mazenod, Bishop",
+   "mes": 5,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "louis_zephirin_moreau_bishop",
+   "nombre": "Blessed Louis-Zéphirin Moreau, Bishop",
+   "mes": 5,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "nykyta_budka_and_vasyl_velychkovsky_bishops_martyrs",
+   "nombre": "Blessed Nykyta Budka and Blessed Vasyl Velychkovsky, Bishops and Martyrs",
+   "mes": 6,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "joachim_and_anne_parents_of_mary",
+   "nombre": "Saint Anne and Saint Joachim, Parents of the Blessed Virgin Mary",
+   "mes": 7,
+   "dia": 26,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0726"
+  },
+  {
+   "id": "frederic_janssoone_priest",
+   "nombre": "Blessed Frédéric Janssoone, Priest",
+   "mes": 8,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "andre_grasset_priest_martyr",
+   "nombre": "Blessed André Grasset, Priest and Martyr",
+   "mes": 9,
+   "dia": 2,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "dina_belanger_religious",
+   "nombre": "Blessed Dina Bélanger, Religious",
+   "mes": 9,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "emilie_tavernier_gamelin_religious",
+   "nombre": "Blessed Émilie Tavernier-Gamelin, Religious",
+   "mes": 9,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "cosmas_of_cilicia_and_damian_of_cilicia_martyrs",
+   "nombre": "Saint Cosmas and Saint Damian, Martyrs",
+   "mes": 9,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs",
+   "nombre": "Saint John de Brébeuf, Saint Isaac Jogues, Priests, and Companions, Martyrs",
+   "mes": 9,
+   "dia": 26,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "marie_rose_durocher",
+   "nombre": "Blessed Marie-Rose Durocher, Religious",
+   "mes": 10,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "marguerite_dyouville_religious",
+   "nombre": "Saint Marguerite d’Youville, Religious",
+   "mes": 10,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "hedwig_of_silesia_religious",
+   "nombre": "Saint Hedwig, Religious",
+   "mes": 10,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "margaret_mary_alacoque_virgin",
+   "nombre": "Saint Margaret Mary Alacoque, Virgin",
+   "mes": 10,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Our Lady of Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

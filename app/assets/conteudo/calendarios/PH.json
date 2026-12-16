@@ -1,0 +1,85 @@
+{
+ "codigo": "PH",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [
+  "santo_nino"
+ ],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "jesus_nazareno",
+   "nombre": "Our Lord Jesus Christ, Señor Jesús Nazareno",
+   "mes": 1,
+   "dia": 9,
+   "grau": "festa_senhor",
+   "cor": "white",
+   "clave": "0914"
+  },
+  {
+   "id": "santo_nino",
+   "nombre": "Santo Niño (Holy Child Jesus)",
+   "mes": 1,
+   "dia": 15,
+   "grau": "festa_senhor",
+   "cor": "white"
+  },
+  {
+   "id": "paul_miki_and_companions_martyrs",
+   "nombre": "Saints Pedro Bautista, Paul Miki and Companions, Martyrs",
+   "mes": 2,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "Saint Isidore the Farmer",
+   "mes": 5,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "roch_of_montpellier",
+   "nombre": "Saint Roch",
+   "mes": 8,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ezequiel_moreno_diaz_bishop",
+   "nombre": "Saint Ezequiel Moreno Díaz, Bishop",
+   "mes": 8,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "lawrence_ruiz_and_companions_martyrs",
+   "nombre": "Saint Lorenzo Ruiz and Companions, Martyrs",
+   "mes": 9,
+   "dia": 28,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "pedro_calungsod_martyr",
+   "nombre": "Saint Pedro Calungsod, Martyr",
+   "mes": 10,
+   "dia": 21,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Our Lady of Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
+}

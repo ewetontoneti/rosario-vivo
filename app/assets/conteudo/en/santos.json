@@ -1462,5 +1462,621 @@
   "1231": {
     "nome": "Saint Sylvester I, Pope",
     "texto": "Sylvester was bishop of Rome from 314 to 335, right after Emperor Constantine granted freedom of worship to Christians. After centuries of persecution, the Church was able to build its first great basilicas, such as the Lateran and the first basilica of Saint Peter. During his pontificate the Council of Nicaea took place, in 325, which proclaimed faith in Jesus as true God, and to which the pope sent representatives. He died in 335 and was one of the first saints venerated without being a martyr. On this last day of the year, thank God for all you have lived."
+  },
+  "US.elizabeth_ann_seton": {
+    "nome": "Saint Elizabeth Ann Seton, Religious",
+    "texto": "Elizabeth Ann Seton (1774-1821) was born in New York and raised in the Episcopal Church. Widowed with five children, she became Catholic in 1805. She founded the Sisters of Charity in Emmitsburg, Maryland, and opened a school that became a model for Catholic parish schools. In 1975 she became the first native-born citizen of the United States to be canonized."
+  },
+  "US.john_neumann": {
+    "nome": "Saint John Neumann, Bishop",
+    "texto": "John Neumann was born in Bohemia in 1811 and came to the United States in 1836. He was ordained in New York, joined the Redemptorists, and in 1852 became Bishop of Philadelphia. He organized the first diocesan system of Catholic schools in the country. He died in 1860 and was canonized in 1977."
+  },
+  "US.andre_bessette": {
+    "nome": "Saint André Bessette, Religious",
+    "texto": "Brother Andre (1845-1937) was born near Montreal and joined the Congregation of Holy Cross as a brother. For decades he was the doorkeeper of a college in Montreal and was known for his devotion to Saint Joseph. He began the chapel that grew into Saint Joseph's Oratory. He was canonized in 2010."
+  },
+  "US.vincent_of_saragossa_deacon": {
+    "nome": "Saint Vincent, Deacon and Martyr",
+    "texto": "Saint Vincent was a deacon in Saragossa, Spain, and helped Bishop Valerius in preaching. In the persecution of Emperor Diocletian, at the beginning of the fourth century, the two were arrested and taken to Valencia. The bishop was exiled, and Vincent, subjected to harsh torture, died around 304 without denying the faith. Saint Augustine preached sermons in his honor, and his cult spread throughout the Church. In Portugal, he is patron of Lisbon, and Cape Saint Vincent bears his name. May his firmness help us to be faithful also in difficulties."
+  },
+  "US.marianne_cope": {
+    "nome": "Saint Marianne Cope, Virgin",
+    "texto": "Marianne Cope was born in Germany in 1838 and grew up in Utica, New York. She became a Franciscan sister and led her congregation in Syracuse. In 1883 she went to Hawaii and later served in the settlement for people with leprosy on Molokai, where she cared for Saint Damien in his last illness. She died in 1918 and was canonized in 2012."
+  },
+  "US.katharine_drexel": {
+    "nome": "Saint Katharine Drexel, Virgin",
+    "texto": "Katharine Drexel (1858-1955) was born into a wealthy family in Philadelphia. She used her inheritance to serve Native Americans and African Americans, founding the Sisters of the Blessed Sacrament in 1891 and later Xavier University of Louisiana. She was canonized in 2000."
+  },
+  "US.isidore_the_farmer": {
+    "nome": "Saint Isidore the Farmer",
+    "texto": "Isidore was a farm laborer who lived near Madrid in the late eleventh and early twelfth centuries. He was known for his daily prayer and his generosity to the poor. He is the patron of farmers and of Madrid. He was canonized in 1622."
+  },
+  "US.junipero_serra": {
+    "nome": "Saint Junípero Serra, Priest",
+    "texto": "Junipero Serra was born on the island of Majorca in 1713 and became a Franciscan. From 1769 he founded missions in California, beginning at San Diego. He died in 1784 at Mission San Carlos Borromeo in Carmel. He was canonized in 2015."
+  },
+  "US.kateri_tekakwitha": {
+    "nome": "Saint Kateri Tekakwitha, Virgin",
+    "texto": "Kateri Tekakwitha was born around 1656 in a Mohawk village in what is now New York State, to a Mohawk father and an Algonquin Christian mother. She was baptized in 1676 and lived her faith near Montreal. She died in 1680 and was canonized in 2012, the first Native American saint."
+  },
+  "US.camillus_de_lellis_priest": {
+    "nome": "Saint Camillus de Lellis, Priest",
+    "texto": "Born in 1550 in Bucchianico, Italy. He was a soldier of strong temper and lost everything to gambling. He converted at twenty-five and, while having a sore on his leg treated in a hospital in Rome, discovered his vocation: to care for the sick as if caring for Christ himself. He became a priest and founded the Ministers of the Sick, the Camillians, who wear a red cross on their habit. He died in Rome in 1614. He is the patron of the sick, of hospitals, and of health workers. Let us pray today for those who care for the ill."
+  },
+  "US.francis_xavier_seelos": {
+    "nome": "Blessed Francis Xavier Seelos, Priest",
+    "texto": "Francis Xavier Seelos was born in Bavaria in 1819 and became a Redemptorist priest. He served in the United States, preaching parish missions and caring for the poor and immigrants. He died of yellow fever in New Orleans in 1867. He was beatified in 2000."
+  },
+  "US.marie_rose_durocher": {
+    "nome": "Blessed Marie-Rose Durocher, Religious",
+    "texto": "Eulalie Durocher was born in Quebec in 1811. As Mother Marie-Rose she founded the Sisters of the Holy Names of Jesus and Mary in 1843 to educate girls. She died in 1849 and was beatified in 1982."
+  },
+  "US.paul_of_the_cross_priest": {
+    "nome": "Saint Paul of the Cross, Priest",
+    "texto": "Paul of the Cross was born in Italy in 1694 and founded the Passionists, who preach the Passion of Christ. He died in Rome in 1775 and was canonized in 1867."
+  },
+  "US.frances_xavier_cabrini": {
+    "nome": "Saint Frances Xavier Cabrini, Virgin",
+    "texto": "Frances Cabrini was born in Italy in 1850 and founded the Missionary Sisters of the Sacred Heart. In 1889 she was sent to New York to serve Italian immigrants and founded schools, hospitals and orphanages in the Americas and Europe. She died in Chicago in 1917 and was canonized in 1946."
+  },
+  "US.rose_philippine_duchesne": {
+    "nome": "Saint Rose Philippine Duchesne, Virgin",
+    "texto": "Rose Philippine Duchesne was born in Grenoble in 1769 and joined the Society of the Sacred Heart. In 1818 she came to the United States and founded schools in Missouri. In her seventies she worked among the Potawatomi people. She died in 1852 and was canonized in 1988."
+  },
+  "US.miguel_agustin_pro": {
+    "nome": "Blessed Miguel Agustín Pro, Priest and Martyr",
+    "texto": "Miguel Pro was born in Mexico in 1891 and became a Jesuit priest. During the religious persecution he served the people in secret. He was falsely accused and shot on 23 November 1927, forgiving his executioners and crying out 'Viva Cristo Rey'. He was beatified in 1988."
+  },
+  "US.damien_de_veuster_priest": {
+    "nome": "Saint Damien de Veuster, Priest",
+    "texto": "Damien de Veuster was born in Belgium in 1840 and joined the Sacred Hearts Fathers. He went to Hawaii in 1864 and in 1873 volunteered for the settlement of people with leprosy on Molokai. He contracted the disease and died there in 1889. He was canonized in 2009."
+  },
+  "US.elizabeth_of_portugal": {
+    "nome": "Saint Elizabeth of Portugal",
+    "texto": "A princess of Aragon, born around 1271, she married young King Denis and became queen of Portugal. She lived through a difficult marriage but kept patience and prayer. She became known as a peacemaker: more than once she stepped between her husband and her son, the future Afonso IV, to prevent war. She cared for the poor and the sick and, as a widow, lived near the Poor Clares of Coimbra. Tradition tells of the miracle of the roses, in which bread she was carrying to the poor turned into flowers. She died in 1336, in Estremoz, on one last mission of peace. May we be instruments of peace in our families today."
+  },
+  "PH.jesus_nazareno": {
+    "nome": "Our Lord Jesus Christ, Señor Jesús Nazareno",
+    "texto": "The Black Nazarene is a statue of Jesus carrying the cross, brought from Mexico to Manila in 1606 and kept in Quiapo Church. Each year on 9 January millions of the faithful join a procession in its honour."
+  },
+  "PH.santo_nino": {
+    "nome": "Santo Niño (Holy Child Jesus)",
+    "texto": "The Santo Nino de Cebu is an image of the Child Jesus given by Ferdinand Magellan's expedition to the queen of Cebu at her baptism in 1521. It is the oldest Christian image in the Philippines. In the Philippines the feast is kept on the third Sunday of January."
+  },
+  "PH.isidore_the_farmer": {
+    "nome": "Saint Isidore the Farmer",
+    "texto": "Isidore was a farm laborer who lived near Madrid in the late eleventh and early twelfth centuries. He was known for his daily prayer and his generosity to the poor. He is the patron of farmers and of Madrid. He was canonized in 1622."
+  },
+  "PH.roch_of_montpellier": {
+    "nome": "Saint Roch",
+    "texto": "Roch was born in Montpellier in the fourteenth century. He traveled as a pilgrim to Italy and cared for plague victims there, and he fell ill himself. He is invoked against the plague and is a patron of the sick."
+  },
+  "PH.ezequiel_moreno_diaz_bishop": {
+    "nome": "Saint Ezequiel Moreno Díaz, Bishop",
+    "texto": "Ezequiel Moreno was born in Spain in 1848 and became an Augustinian Recollect. He worked as a missionary in the Philippines and later served as Bishop of Pasto in Colombia. He died in 1906 and was canonized in 1992."
+  },
+  "PH.pedro_calungsod_martyr": {
+    "nome": "Saint Pedro Calungsod, Martyr",
+    "texto": "Pedro Calungsod was a young Filipino catechist born in the Visayas. In 1668 he went with the Jesuit missionaries to the Mariana Islands. In 1672 he was killed in Guam while defending Father Diego Luis de San Vitores. He was canonized in 2012."
+  },
+  "GB.aelred_of_rievaulx_abbot": {
+    "nome": "Saint Aelred of Rievaulx, Abbot",
+    "texto": "Aelred was born around 1110 in Hexham. He became a Cistercian monk and from 1147 was abbot of Rievaulx in Yorkshire. He wrote on friendship and the monastic life. He died in 1167."
+  },
+  "GB.wulstan_of_worcester_bishop": {
+    "nome": "Saint Wulstan of Worcester, Bishop",
+    "texto": "Wulstan was Bishop of Worcester from 1062 until his death in 1095. He was the last of the Anglo-Saxon bishops to keep his see after the Norman Conquest. He was canonized in 1203."
+  },
+  "GB.david_of_wales_bishop": {
+    "nome": "Saint David of Mynyw, Bishop",
+    "texto": "David (Dewi) was a sixth-century monk and bishop who founded a monastery at Mynyw, now St Davids in Wales. He is the patron of Wales. He is traditionally said to have died on 1 March around the year 589."
+  },
+  "GB.adalbert_of_prague_bishop": {
+    "nome": "Saint Adalbert, Bishop and Martyr",
+    "texto": "Adalbert was born in Bohemia around 956 and became Bishop of Prague. He worked as a missionary in Hungary and Poland and was killed in Prussia in 997."
+  },
+  "GB.english_martyrs": {
+    "nome": "The English Martyrs",
+    "texto": "This feast honours the men and women of England and Wales who died for the Catholic faith from the sixteenth century onward, among them the forty martyrs canonized in 1970."
+  },
+  "GB.dunstan_of_canterbury_bishop": {
+    "nome": "Saint Dunstan, Bishop",
+    "texto": "Dunstan was born around 909. He was abbot of Glastonbury and from 959 Archbishop of Canterbury. He helped to renew monastic life in England. He died in 988."
+  },
+  "GB.columba_of_iona_abbot": {
+    "nome": "Saint Columba, Abbot",
+    "texto": "Columba (Colum Cille) was born in Ireland around 521 and founded monasteries including Derry and Durrow. Around 563 he sailed to the island of Iona with companions and helped to spread the faith among the Picts. He died on 9 June 597."
+  },
+  "GB.richard_of_chichester_bishop": {
+    "nome": "Saint Richard of Chichester, Bishop",
+    "texto": "Richard was born around 1197 and served as chancellor to Archbishop Edmund of Canterbury. From 1245 he was Bishop of Chichester, known for his care of the poor and his discipline of the clergy. He died at Dover in 1253."
+  },
+  "GB.alban_of_verulamium_martyr": {
+    "nome": "Saint Alban, Martyr",
+    "texto": "Alban is the first known martyr of Britain. According to tradition he lived at Verulamium, now St Albans, and was killed for sheltering a priest and embracing his faith. The date is traditionally placed in the third or fourth century."
+  },
+  "GB.etheldreda_of_ely_abbess": {
+    "nome": "Saint Etheldreda, Abbess",
+    "texto": "Etheldreda was born around 636, a princess of East Anglia. After two marriages she became a nun and founded a double monastery at Ely, where she was abbess. She died in 679."
+  },
+  "GB.oliver_plunkett_bishop": {
+    "nome": "Saint Oliver Plunkett, Bishop and Martyr",
+    "texto": "Oliver Plunkett was born in Ireland in 1625 and became Archbishop of Armagh in 1669. He was falsely accused of treason and executed at Tyburn in London on 1 July 1681. He was canonized in 1975."
+  },
+  "GB.dominic_of_the_mother_of_god_priest": {
+    "nome": "Blessed Dominic of the Mother of God, Priest",
+    "texto": "Dominic Barberi was an Italian Passionist, born in 1792, who came to England in 1841. On 9 October 1845 he received John Henry Newman into the Catholic Church. He died in 1849 and was beatified in 1963."
+  },
+  "GB.margaret_clitherow_anne_line_and_margaret_ward_martyrs": {
+    "nome": "Saint Margaret Clitherow, Saint Anne Line and Saint Margaret Ward, Martyrs",
+    "texto": "Three women martyrs of England. Margaret Clitherow of York was pressed to death in 1586. Margaret Ward was hanged at Tyburn in 1588 and Anne Line in 1601, both for helping priests. They were canonized in 1970."
+  },
+  "GB.aidan_of_lindisfarne_and_the_saints_of_lindisfarne": {
+    "nome": "Saint Aidan, Bishop, and the Saints of Lindisfarne",
+    "texto": "Aidan was an Irish monk of Iona who became bishop in 635 at the invitation of King Oswald of Northumbria. He founded the monastery of Lindisfarne and died in 651. The feast also honours the other saints of Lindisfarne."
+  },
+  "GB.cuthbert_of_lindisfarne_bishop": {
+    "nome": "Saint Cuthbert, Bishop",
+    "texto": "Cuthbert was born around 634, became a monk at Melrose and later prior of Lindisfarne. He lived as a hermit on Farne Island and was bishop of Lindisfarne from 685. He died in 687 and his remains rest in Durham Cathedral."
+  },
+  "GB.theodore_of_canterbury_bishop": {
+    "nome": "Saint Theodore of Canterbury, Bishop",
+    "texto": "Theodore was born in Tarsus around 602 and was sent to England as Archbishop of Canterbury in 668. He organized the Church in England and founded a school at Canterbury. He died in 690."
+  },
+  "GB.our_lady_of_walsingham": {
+    "nome": "Our Lady of Walsingham",
+    "texto": "In 1061, according to tradition, Lady Richeldis in Walsingham, Norfolk, was shown the house of the Holy Family at Nazareth and built a replica of it. The shrine became one of the great places of pilgrimage in medieval England. It was destroyed in 1538 and pilgrimage was restored in the twentieth century."
+  },
+  "GB.denis_of_paris_bishop_and_companions_martyrs": {
+    "nome": "Saint Denis, Bishop, and Companions, Martyrs",
+    "texto": "Denis was the first bishop of Paris. He was martyred with two companions around the year 258 on the hill of Montmartre."
+  },
+  "GB.john_leonardi_priest": {
+    "nome": "Saint John Leonardi, Priest",
+    "texto": "John Leonardi was born near Lucca in 1541. He founded the Clerks Regular of the Mother of God and helped to found the college that became Propaganda Fide. He died in Rome in 1609."
+  },
+  "GB.paulinus_of_york_bishop": {
+    "nome": "Saint Paulinus of York, Bishop",
+    "texto": "Paulinus was a Roman monk who came to England in 601 to help Saint Augustine of Canterbury. In 627 he baptized King Edwin of Northumbria and became the first bishop of York. He died in 644."
+  },
+  "GB.wilfrid_of_york_bishop": {
+    "nome": "Saint Wilfrid, Bishop",
+    "texto": "Wilfrid was born around 634 in Northumbria and became Bishop of York. He defended the Roman customs at the Synod of Whitby in 664 and evangelized the South Saxons. He died in 709."
+  },
+  "GB.edward_the_confessor_king": {
+    "nome": "Saint Edward the Confessor, King",
+    "texto": "Edward was born around 1003 and was king of England from 1042 to 1066. He rebuilt Westminster Abbey and was known for his piety. He was canonized in 1161."
+  },
+  "GB.chad_and_cedd_bishops": {
+    "nome": "Saint Chad and Saint Cedd, Bishops",
+    "texto": "Chad and Cedd were brothers from Northumbria, trained at Lindisfarne. Cedd became bishop of the East Saxons and died in 664. Chad became bishop of York and then of Lichfield, and died in 672."
+  },
+  "GB.winifride_of_wales_abbess": {
+    "nome": "Saint Winifride, Abbess and Martyr",
+    "texto": "Winifride was a Welsh woman of the seventh century. Tradition says she was attacked and killed for refusing a suitor and was restored to life by Saint Beuno. The spring at Holywell in Flintshire has been a place of pilgrimage since the Middle Ages."
+  },
+  "GB.willibrord_of_utrecht_bishop": {
+    "nome": "Saint Willibrord, Bishop",
+    "texto": "Willibrord was born in Northumbria around 658 and became a monk. He went as a missionary to Frisia, was made bishop of Utrecht and founded the abbey of Echternach. He died in 739."
+  },
+  "GB.edmund_of_abingdon_bishop": {
+    "nome": "Saint Edmund of Abingdon, Bishop",
+    "texto": "Edmund of Abingdon was born around 1175 and taught at Oxford. He was Archbishop of Canterbury from 1233 and died in France in 1240."
+  },
+  "GB.hilda_of_whitby_abbess": {
+    "nome": "Saint Hilda of Whitby, Abbess",
+    "texto": "Hilda (614-680) was abbess of Whitby, a monastery of both men and women. The Synod of Whitby met there in 664. She encouraged the poet Caedmon."
+  },
+  "GB.hugh_of_lincoln_bishop": {
+    "nome": "Saint Hugh of Lincoln, Bishop",
+    "texto": "Hugh was born in Burgundy around 1140 and became a Carthusian monk. King Henry II called him to England and from 1186 he was Bishop of Lincoln. He was known for his care of the poor and the sick. He died in 1200."
+  },
+  "IE.munchin_of_limerick_bishop": {
+    "nome": "Saint Munchin of Limerick, Bishop",
+    "texto": "Munchin is honoured as the first bishop of Limerick and patron of that city. He lived in the sixth or seventh century."
+  },
+  "IE.ita_of_killeedy_virgin": {
+    "nome": "Saint Ita of Limerick, Virgin",
+    "texto": "Ita lived in the fifth and sixth centuries and founded a community of women at Killeedy in County Limerick. She is known as the foster-mother of the saints of Ireland because she taught many, among them Saint Brendan."
+  },
+  "IE.fursa_abbot": {
+    "nome": "Saint Fursa, Abbot",
+    "texto": "Fursa was an Irish monk of the seventh century. He founded a monastery in East Anglia and later worked in Gaul, where he died around 650."
+  },
+  "IE.aidan_of_ferns_bishop": {
+    "nome": "Saint Aidan of Ferns, Bishop",
+    "texto": "Aidan, also called Maedoc, was an Irish monk of the sixth and seventh centuries who founded the monastery of Ferns and became its bishop."
+  },
+  "IE.brigid_of_kildare_abbess": {
+    "nome": "Saint Brigid of Kildare, Abbess",
+    "texto": "Brigid was born around 451 and founded a monastery at Kildare, becoming its abbess. She is one of the patrons of Ireland. She died around 525."
+  },
+  "IE.mel_of_ardagh_bishop": {
+    "nome": "Saint Mel of Ardagh, Bishop",
+    "texto": "Mel was a disciple of Saint Patrick in the fifth century and first bishop of Ardagh in County Longford."
+  },
+  "IE.gobnait_virgin": {
+    "nome": "Saint Gobnait, Virgin",
+    "texto": "Gobnait was an Irish abbess of the sixth century who founded a community at Ballyvourney in County Cork. She is invoked as patron of bee-keepers."
+  },
+  "IE.fintan_of_clonenagh_abbot": {
+    "nome": "Saint Fintan of Clonenagh, Abbot",
+    "texto": "Fintan founded the monastery of Clonenagh in County Laois and was known for his austere life. He died around 603."
+  },
+  "IE.laserian_of_leighlin_bishop": {
+    "nome": "Saint Laserian of Leighlin, Bishop",
+    "texto": "Laserian (Molaise) was abbot and bishop of Leighlin in County Carlow. He supported the adoption of the Roman date for Easter in Ireland. He died in 639."
+  },
+  "IE.asicus_of_elphin_bishop": {
+    "nome": "Saint Asicus, Bishop",
+    "texto": "Asicus was a disciple of Saint Patrick and the first bishop of Elphin. Tradition says he made altar vessels and books for the new churches."
+  },
+  "IE.conleth_of_kildare_bishop": {
+    "nome": "Saint Conleth, Bishop",
+    "texto": "Conleth was a hermit who became the first bishop of Kildare and worked alongside Saint Brigid. He died in 519."
+  },
+  "IE.edmund_rice_religious": {
+    "nome": "Blessed Edmund Rice, Religious",
+    "texto": "Edmund Rice was born in 1762 in County Kilkenny and became a successful merchant in Waterford. He dedicated himself to educating poor boys and founded the Christian Brothers. He died in 1844 and was beatified in 1996."
+  },
+  "IE.comgall_of_bangor_abbot": {
+    "nome": "Saint Comgall, Abbot",
+    "texto": "Comgall founded the monastery of Bangor in County Down around 559. Many monks trained there, among them Saint Columbanus. He died around 602."
+  },
+  "IE.carthage_of_lismore_bishop": {
+    "nome": "Saint Carthage, Bishop",
+    "texto": "Carthage, also called Mochuda, founded the monastery of Lismore in County Waterford after being expelled from Rahan. He died in 637."
+  },
+  "IE.brendan_of_clonfert_abbot": {
+    "nome": "Saint Brendan of Clonfert, Abbot",
+    "texto": "Brendan was born around 484 in Kerry and founded the monastery of Clonfert. He is known as 'the Navigator' because of the medieval story of his sea voyage. He died around 577."
+  },
+  "IE.kevin_of_glendalough_abbot": {
+    "nome": "Saint Kevin, Abbot",
+    "texto": "Kevin founded the monastery of Glendalough in County Wicklow, which became a great centre of learning. He died around 618."
+  },
+  "IE.charles_lwanga_and_companions_martyrs": {
+    "nome": "Saint Charles Lwanga and Companions, Martyrs",
+    "texto": "In the kingdom of Buganda, in present-day Uganda, the Christian faith arrived with missionaries in the late nineteenth century. King Mwanga began to persecute the Christians, especially the young pages of the court who refused his immoral demands. Charles Lwanga, head of the pages, protected and instructed the younger ones and baptized some of them. On June 3, 1886, he was burned alive at Namugongo with many companions. Between 1885 and 1887, both Catholic and Anglican Christians died. The 22 Catholic martyrs were canonized by Saint Paul VI in 1964. Today, ask for purity of heart and firmness in faith."
+  },
+  "IE.jarlath_of_tuam_bishop": {
+    "nome": "Saint Jarlath, Bishop",
+    "texto": "Jarlath founded a monastery school at Cluain Fois and became the first bishop of Tuam. He is the patron of the archdiocese of Tuam."
+  },
+  "IE.colman_of_dromore_bishop": {
+    "nome": "Saint Colman of Dromore, Bishop",
+    "texto": "Colman was a sixth-century monk who founded a monastery at Dromore in County Down and became its first bishop."
+  },
+  "IE.columba_of_iona_abbot": {
+    "nome": "Saint Columba, Abbot",
+    "texto": "Columba (Colum Cille) was born in Ireland around 521 and founded monasteries including Derry and Durrow. Around 563 he sailed to the island of Iona with companions and helped to spread the faith among the Picts. He died on 9 June 597."
+  },
+  "IE.ephrem_the_syrian_deacon": {
+    "nome": "Saint Ephrem, Deacon and Doctor of the Church",
+    "texto": "Ephrem was born around 306 in Nisibis, in ancient Mesopotamia, in present-day southeastern Turkey. He was a deacon and a teacher in the school of his city. When Nisibis came under Persian rule, he moved to Edessa. He wrote many hymns and poems in the Syriac language to teach the faith to the people, so much so that he was called the harp of the Holy Spirit. He sang especially of the Virgin Mary and the mysteries of Christ. Shortly before his death, he organized help for the hungry during a severe famine. He died in 373. In 1920 he was declared a Doctor of the Church. Today, praise God with a song."
+  },
+  "IE.davnet_of_sliabh_beagh_virgin": {
+    "nome": "Saint Davnet, Virgin",
+    "texto": "Davnet (Damhnat) was a woman of the sixth or seventh century who lived as a hermit near Sliabh Beagh in County Monaghan. She is the patron of the diocese of Clogher."
+  },
+  "IE.blessed_irish_martyrs": {
+    "nome": "The Blessed Irish Martyrs",
+    "texto": "Seventeen Irish men and women, among them Archbishop Dermot O'Hurley, were put to death for the faith between 1579 and 1654. They were beatified in 1992."
+  },
+  "IE.oliver_plunkett_bishop": {
+    "nome": "Saint Oliver Plunkett, Bishop and Martyr",
+    "texto": "Oliver Plunkett was born in Ireland in 1625 and became Archbishop of Armagh in 1669. He was falsely accused of treason and executed at Tyburn in London on 1 July 1681. He was canonized in 1975."
+  },
+  "IE.monnine_of_killeevy_virgin": {
+    "nome": "Saint Monnine, Virgin",
+    "texto": "Monnine (Moninne) was born in the fifth century and founded the convent of Killeevy in County Armagh. She died around 517."
+  },
+  "IE.maelruain_of_tallaght_bishop": {
+    "nome": "Saint Maelruain, Bishop and Abbot",
+    "texto": "Maelruain founded the monastery of Tallaght near Dublin and led a reform of monastic life in Ireland. He died in 792."
+  },
+  "IE.kilian_of_wurzburg_bishop": {
+    "nome": "Saint Kilian, Bishop and Martyr",
+    "texto": "Kilian was an Irish bishop born around 640 who went as a missionary to Franconia. He was killed at Wurzburg around 689 together with his companions Colman and Totnan."
+  },
+  "IE.declan_of_ardmore_bishop": {
+    "nome": "Saint Declan, Bishop",
+    "texto": "Declan was an early missionary in the south of Ireland who founded the monastery of Ardmore in County Waterford. Tradition places him in the fifth century."
+  },
+  "IE.attracta_of_killaraght_virgin": {
+    "nome": "Saint Attracta of Killaraght, Virgin",
+    "texto": "Attracta (Araght) lived in the fifth and sixth centuries and is honoured at Killaraght in County Sligo, remembered for her hospitality to travelers."
+  },
+  "IE.lelia_of_killeely_virgin": {
+    "nome": "Saint Lelia of Killeely, Virgin",
+    "texto": "A virgin honoured at Killeely in County Limerick, whose feast is kept in Ireland on 12 August."
+  },
+  "IE.muredach_of_killala_bishop": {
+    "nome": "Saint Muredach of Killala, Bishop",
+    "texto": "Muredach is honoured as the first bishop of Killala in County Mayo, consecrated by Saint Patrick according to tradition."
+  },
+  "IE.fachtna_of_ross_bishop": {
+    "nome": "Saint Fachtna, Bishop",
+    "texto": "Fachtna founded a monastery school at Rosscarbery in County Cork in the sixth century and became first bishop of Ross."
+  },
+  "IE.our_lady_of_knock": {
+    "nome": "Our Lady of Knock",
+    "texto": "On the evening of 21 August 1879, fifteen villagers saw an apparition of Our Lady, Saint Joseph, Saint John and a lamb on an altar at the gable of the parish church in Knock, County Mayo. Knock became the national shrine of Ireland. Pope John Paul II visited it in 1979."
+  },
+  "IE.eugene_of_ardstraw_bishop": {
+    "nome": "Saint Eugene of Ardstraw, Bishop",
+    "texto": "Eugene (Eoghan) was a bishop and founder of the monastery of Ardstraw in County Tyrone. He died around 618 and is honoured in the diocese of Derry."
+  },
+  "IE.fiacre_of_breuil_monk": {
+    "nome": "Saint Fiacre, Monk",
+    "texto": "Fiacre was an Irish monk of the seventh century who settled near Meaux in France and lived as a hermit at Breuil. He is the patron of gardeners."
+  },
+  "IE.aidan_of_lindisfarne_bishop": {
+    "nome": "Saint Aidan of Lindisfarne, Bishop",
+    "texto": "Aidan was an Irish monk of Iona who became bishop in 635 at the invitation of King Oswald of Northumbria. He founded the monastery of Lindisfarne and died in 651."
+  },
+  "IE.mac_nissi_of_connor_bishop": {
+    "nome": "Saint Mac Nissi, Bishop",
+    "texto": "Mac Nissi was the first bishop of Connor in County Antrim and is its patron. He died around 514."
+  },
+  "IE.ciaran_of_clonmacnoise_abbot": {
+    "nome": "Saint Ciaran of Clonmacnoise, Abbot",
+    "texto": "Ciaran was born around 516 and in 544 founded the monastery of Clonmacnoise on the River Shannon. He died the following year, about the age of thirty-three."
+  },
+  "IE.peter_claver_priest": {
+    "nome": "Saint Peter Claver, Priest",
+    "texto": "He was born in 1580 in Catalonia, Spain, and entered the Society of Jesus. In 1610 he arrived in Cartagena de Indias, in present-day Colombia, then one of the largest slave-trading ports in the Americas. For about forty years he met the slave ships, bringing food, water and medicine to the chained Africans, caring for the sick, teaching the faith and baptizing. He signed himself \"the slave of the Black people forever.\" He died in 1654 and was canonized in 1888. Today, let us recognize the dignity of every person, without distinction."
+  },
+  "IE.ailbe_of_emly_bishop": {
+    "nome": "Saint Ailbe, Bishop",
+    "texto": "Ailbe was a bishop in the sixth century with his see at Emly in County Tipperary. He is honoured as patron of Munster."
+  },
+  "IE.finbarr_of_cork_bishop": {
+    "nome": "Saint Finbarr, Bishop",
+    "texto": "Finbarr founded a monastery at Gougane Barra and later the settlement that became the city of Cork. He is its patron. He died around 623."
+  },
+  "IE.columba_marmion_priest": {
+    "nome": "Blessed Columba Marmion, Priest",
+    "texto": "Columba Marmion was born in Dublin in 1858. He became a Benedictine monk and abbot of Maredsous in Belgium, and wrote spiritual works such as Christ, the Life of the Soul. He died in 1923 and was beatified in 2000."
+  },
+  "IE.canice_of_kilkenny_abbot": {
+    "nome": "Saint Canice, Abbot",
+    "texto": "Canice (Cainnech) was a sixth-century abbot who founded the monastery of Aghaboe and is the patron of Kilkenny. He died around 600."
+  },
+  "IE.gall_abbot": {
+    "nome": "Saint Gall, Abbot",
+    "texto": "Gall was an Irish monk and companion of Saint Columbanus. He remained as a hermit near Lake Constance, where the abbey of Saint Gall later arose. He died around 646."
+  },
+  "IE.otteran_of_iona_monk": {
+    "nome": "Saint Otteran, Monk",
+    "texto": "An early Irish monk venerated in Ireland, whose feast is kept on 27 October in the Irish calendar."
+  },
+  "IE.colman_of_kilmacduagh_bishop": {
+    "nome": "Saint Colman of Kilmacduagh, Bishop",
+    "texto": "Colman lived as a hermit in the Burren and founded the monastery of Kilmacduagh in County Galway. He died around 632."
+  },
+  "IE.malachy_of_armagh_bishop": {
+    "nome": "Saint Malachy, Bishop",
+    "texto": "Malachy was born in 1094 and became Archbishop of Armagh. He reformed the Church in Ireland and was a friend of Saint Bernard of Clairvaux. He died at Clairvaux in 1148 and was canonized in 1190."
+  },
+  "IE.martin_de_porres_religious": {
+    "nome": "Saint Martin de Porres, Religious",
+    "texto": "Martin was born in Lima, Peru, in 1579, the son of a Spanish nobleman and a freed Black woman. He suffered contempt for being of mixed race and poor. He learned the trades of barber and caring for the sick and entered the Dominican convent, first as a helper and later as a lay brother. He cared for the sick of the convent and of the city, fed the poor and had tenderness even for animals. He was very humble and spent long hours in prayer. He died in 1639 and was canonized in 1962. He is the patron of social justice. Today, serve someone without expecting recognition."
+  },
+  "IE.all_saints_of_ireland": {
+    "nome": "All Saints of Ireland",
+    "texto": "On 6 November the Church in Ireland honours all the saints of Ireland, known and unknown, who handed on the faith in this land."
+  },
+  "IE.willibrord_of_utrecht_bishop": {
+    "nome": "Saint Willibrord, Bishop",
+    "texto": "Willibrord was born in Northumbria around 658 and became a monk. He went as a missionary to Frisia, was made bishop of Utrecht and founded the abbey of Echternach. He died in 739."
+  },
+  "IE.laurence_otoole_bishop": {
+    "nome": "Saint Laurence O’Toole, Bishop",
+    "texto": "Laurence O'Toole was born around 1128 and became abbot of Glendalough and then Archbishop of Dublin. He died at Eu in Normandy in 1180."
+  },
+  "IE.clement_i_pope": {
+    "nome": "Saint Clement I, Pope and Martyr",
+    "texto": "Clement was bishop of Rome at the end of the first century and, according to the ancient lists, the third successor of Saint Peter. Saint Irenaeus says he knew the apostles. Around the year 96, he wrote a letter to the Church of Corinth, divided by quarrels, asking for humility, peace and respect for the pastors. It is one of the oldest Christian texts outside the Bible and shows the concern of the Church of Rome for the others. Tradition says he died a martyr. On this day the Church also remembers Saint Columban, Irish abbot and missionary. Today, try to make peace with someone."
+  },
+  "IE.colman_of_cloyne_bishop": {
+    "nome": "Saint Colman of Cloyne, Bishop",
+    "texto": "Colman was born in 530 and was a poet before becoming a bishop at Cloyne in County Cork, of which he is patron. He died in 606."
+  },
+  "IE.vergilius_of_salzburg_bishop": {
+    "nome": "Saint Vergilius of Salzburg, Bishop",
+    "texto": "Vergilius (Fergal) was an Irish monk who went to the Continent, became abbot and from 767 bishop of Salzburg. He supported the mission to Carantania. He died in 784."
+  },
+  "IE.finnian_of_clonard_bishop": {
+    "nome": "Saint Finnian, Bishop",
+    "texto": "Finnian founded the monastery school of Clonard in County Meath and taught many of the saints of Ireland. He died in 549."
+  },
+  "CA.andre_bessette": {
+    "nome": "Saint André Bessette, Religious",
+    "texto": "Brother Andre (1845-1937) was born near Montreal and joined the Congregation of Holy Cross as a brother. For decades he was the doorkeeper of a college in Montreal and was known for his devotion to Saint Joseph. He began the chapel that grew into Saint Joseph's Oratory. He was canonized in 2010."
+  },
+  "CA.raymond_of_penyafort_priest": {
+    "nome": "Saint Raymond of Penyafort, Priest",
+    "texto": "Saint Raymond of Penyafort was born near Barcelona, Spain, around 1175. A professor of law, he entered the Dominican Order as an adult. At the request of Pope Gregory IX, he gathered the decretals, a collection of Church laws used for centuries. He wrote a manual to help confessors and was master general of the order, a post he resigned after two years. He encouraged the study of languages for dialogue with Jews and Muslims. He died in Barcelona in 1275, at a very advanced age. May we use our gifts today to serve, and not to command."
+  },
+  "CA.marguerite_bourgeoys_virgin": {
+    "nome": "Saint Marguerite Bourgeoys, Virgin",
+    "texto": "Marguerite Bourgeoys was born in Troyes in 1620. She came to Ville-Marie (Montreal) in 1653, opened a school and founded the Congregation of Notre Dame. She died in 1700 and was canonized in 1982."
+  },
+  "CA.kateri_tekakwitha": {
+    "nome": "Saint Kateri Tekakwitha, Virgin",
+    "texto": "Kateri Tekakwitha was born around 1656 in a Mohawk village in what is now New York State, to a Mohawk father and an Algonquin Christian mother. She was baptized in 1676 and lived her faith near Montreal. She died in 1680 and was canonized in 2012, the first Native American saint."
+  },
+  "CA.marie_anne_blondin_religious": {
+    "nome": "Blessed Marie-Anne Blondin, Religious",
+    "texto": "Marie-Anne Blondin was born in Quebec in 1809 and founded the Sisters of Saint Anne in 1850 to teach children. She died in 1890 and was beatified in 2001."
+  },
+  "CA.our_lady_of_good_counsel": {
+    "nome": "Our Lady of Good Counsel",
+    "texto": "Our Lady of Good Counsel is the title of a Marian image venerated at Genazzano in Italy since the fifteenth century."
+  },
+  "CA.marie_of_the_incarnation_religious": {
+    "nome": "Saint Marie of the Incarnation, Religious",
+    "texto": "Marie Guyart was born in Tours in 1599. After being widowed she became an Ursuline and in 1639 went to Quebec, where she taught French and Indigenous girls. She died in 1672 and was canonized in 2014."
+  },
+  "CA.pius_v_pope": {
+    "nome": "Saint Pius V, Pope",
+    "texto": "Antonio Ghislieri was born in northern Italy in 1504 and entered the Dominican Order. Elected pope in 1566, with the name Pius V, he devoted himself to putting into practice the decisions of the Council of Trent: he published the Roman Catechism, the Breviary and the Roman Missal, which guided the liturgy for centuries. He lived austerely, even as pope. In 1571 he asked the faithful to pray the rosary when the Christian fleet faced the Ottoman fleet at Lepanto, and later he established the feast we now call Our Lady of the Rosary. He died in 1572. Pray a rosary today for peace."
+  },
+  "CA.marie_leonie_paradis_religious": {
+    "nome": "Saint Marie-Léonie Paradis, Religious",
+    "texto": "Marie-Leonie Paradis was born in Quebec in 1840 and founded the Little Sisters of the Holy Family, who care for priests and their households. She died in 1912."
+  },
+  "CA.francois_de_laval_bishop": {
+    "nome": "Saint François de Montmorency Laval, Bishop",
+    "texto": "Francois de Laval was born in 1623 and in 1658 came to New France as vicar apostolic. He became the first bishop of Quebec in 1674 and founded the seminary there. He died in 1708 and was canonized in 2014."
+  },
+  "CA.catherine_of_saint_augustine_religious": {
+    "nome": "Blessed Catherine of Saint Augustine, Religious",
+    "texto": "Catherine de Simon de Longpre was born in Normandy in 1632 and became an Augustinian hospital sister. She served at the Hotel-Dieu of Quebec and died in 1668. She was beatified in 1989."
+  },
+  "CA.eugene_de_mazenod_bishop": {
+    "nome": "Saint Eugène de Mazenod, Bishop",
+    "texto": "Eugene de Mazenod was born in Aix in 1782 and founded the Missionary Oblates of Mary Immaculate in 1816. He became Bishop of Marseille and sent missionaries to Canada from 1841. He died in 1861 and was canonized in 1995."
+  },
+  "CA.louis_zephirin_moreau_bishop": {
+    "nome": "Blessed Louis-Zéphirin Moreau, Bishop",
+    "texto": "Louis-Zephirin Moreau was born in Quebec in 1824 and became Bishop of Saint-Hyacinthe in 1875. He died in 1901 and was beatified in 1987."
+  },
+  "CA.nykyta_budka_and_vasyl_velychkovsky_bishops_martyrs": {
+    "nome": "Blessed Nykyta Budka and Blessed Vasyl Velychkovsky, Bishops and Martyrs",
+    "texto": "Nykyta Budka was the first Ukrainian Catholic bishop in Canada and died in a Soviet camp in 1949. Vasyl Velychkovsky was imprisoned for his faith in Ukraine and later died in Winnipeg in 1973. They were beatified in 2001."
+  },
+  "CA.frederic_janssoone_priest": {
+    "nome": "Blessed Frédéric Janssoone, Priest",
+    "texto": "Frederic Janssoone was born in France in 1838 and became a Franciscan. He served in the Holy Land and later in Quebec, where he promoted the shrine of Cap-de-la-Madeleine. He died in 1916 and was beatified in 1988."
+  },
+  "CA.andre_grasset_priest_martyr": {
+    "nome": "Blessed André Grasset, Priest and Martyr",
+    "texto": "Andre Grasset was born in Montreal in 1758 and became a priest in Paris. He was killed on 2 September 1792 during the massacres of the French Revolution. He was beatified in 1926."
+  },
+  "CA.dina_belanger_religious": {
+    "nome": "Blessed Dina Bélanger, Religious",
+    "texto": "Dina Belanger was born in Quebec in 1897, a gifted musician, and joined the Sisters of Jesus and Mary. She died in 1929 and was beatified in 1993."
+  },
+  "CA.emilie_tavernier_gamelin_religious": {
+    "nome": "Blessed Émilie Tavernier-Gamelin, Religious",
+    "texto": "Emilie Tavernier was born in Montreal in 1800. After being widowed she served the poor and founded the Sisters of Providence in 1843. She died in 1851 and was beatified in 2001."
+  },
+  "CA.cosmas_of_cilicia_and_damian_of_cilicia_martyrs": {
+    "nome": "Saint Cosmas and Saint Damian, Martyrs",
+    "texto": "Cosmas and Damian were brothers and, according to tradition, twins. They were physicians and treated the sick without charging anything, which is why they were called the \"moneyless ones.\" They used their care for the sick to proclaim faith in Christ. They were martyred in Syria around the year 300, during the persecution of Diocletian. Their veneration spread very early, and in the sixth century they were given a basilica in Rome. They are the patrons of physicians. Today, let us serve generously, without thinking of what we get in return."
+  },
+  "CA.john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs": {
+    "nome": "Saint John de Brébeuf, Saint Isaac Jogues, Priests, and Companions, Martyrs",
+    "texto": "John de Brébeuf and Isaac Jogues were Jesuit missionaries who carried the Gospel to the native peoples of North America in the seventeenth century. Brébeuf worked among the Huron and was killed in 1649. Isaac Jogues was captured and tortured by the Mohawk in 1642, escaped, and returned to the mission, where he was killed in 1646. With six companions, priests and laymen, they are known as the North American Martyrs and were canonized in 1930. On this day the Church also remembers Saint Paul of the Cross, founder of the Passionists. Today, let us ask God for courage to share our faith with gentleness and perseverance."
+  },
+  "CA.marie_rose_durocher": {
+    "nome": "Blessed Marie-Rose Durocher, Religious",
+    "texto": "Eulalie Durocher was born in Quebec in 1811. As Mother Marie-Rose she founded the Sisters of the Holy Names of Jesus and Mary in 1843 to educate girls. She died in 1849 and was beatified in 1982."
+  },
+  "CA.marguerite_dyouville_religious": {
+    "nome": "Saint Marguerite d’Youville, Religious",
+    "texto": "Marguerite d'Youville was born in Varennes, Quebec, in 1701. After being widowed she founded the Sisters of Charity of Montreal, known as the Grey Nuns, and cared for the sick and poor. She died in 1771 and was canonized in 1990."
+  },
+  "CA.hedwig_of_silesia_religious": {
+    "nome": "Saint Hedwig, Religious",
+    "texto": "Hedwig was born in Bavaria around 1174 and, quite young, married Henry, duke of Silesia, a region of present-day Poland. She had several children and suffered the death of almost all of them. She used her position to help the poor, the sick and prisoners, and founded hospitals and the monastery of Trzebnica. After she was widowed, she lived in that monastery in great simplicity, without taking vows, so that she could continue to help those in need. She died in 1243. On this day the Church also remembers Saint Margaret Mary Alacoque. Entrust to God today your worries about money."
+  },
+  "CA.margaret_mary_alacoque_virgin": {
+    "nome": "Saint Margaret Mary Alacoque, Virgin",
+    "texto": "Margaret Mary Alacoque was born in Burgundy in 1647 and became a Visitation nun at Paray-le-Monial. Between 1673 and 1675 she received visions of the Sacred Heart of Jesus. She died in 1690 and was canonized in 1920."
+  },
+  "AU.timothy_of_ephesus_and_titus_of_crete_bishops": {
+    "nome": "Saint Timothy and Saint Titus, Bishops",
+    "texto": "Saint Timothy and Saint Titus were disciples and traveling companions of the apostle Paul in the first century. Timothy, son of a Jewish mother and a Greek father, learned the faith from his grandmother Lois and his mother Eunice (2 Tim 1:5). Paul left him in charge of the Church of Ephesus. Titus, of pagan origin, received the mission of organizing the communities of the island of Crete. The letters the apostle wrote to them are in the Bible and guide pastors to this day. Let us remember today with gratitude those who taught us the faith, as Lois and Eunice did for Timothy."
+  },
+  "AU.bernadette_soubirous_virgin": {
+    "nome": "Saint Bernadette Soubirous, Virgin",
+    "texto": "Bernadette Soubirous was born in Lourdes in 1844. In 1858 she saw the Virgin Mary eighteen times in the grotto of Massabielle. She later joined the Sisters of Nevers and died there in 1879. She was canonized in 1933."
+  },
+  "AU.louis_grignion_de_montfort_priest": {
+    "nome": "Saint Louis Grignion de Montfort, Priest",
+    "texto": "Louis Marie was born in Montfort, in Brittany, France, in 1673. Ordained a priest, he devoted himself to popular missions in western France, preaching in villages, restoring churches and teaching the rosary. He wrote the Treatise on True Devotion to the Blessed Virgin, which proposes giving oneself to Jesus through Mary. Saint John Paul II took from it his motto, Totus tuus. He founded the Daughters of Wisdom and the Company of Mary. He died in 1716 and was canonized in 1947. On this day the Church also remembers Saint Peter Chanel, the first martyr of Oceania. Give your day to Jesus through the hands of Mary."
+  },
+  "AU.our_lady_help_of_christians": {
+    "nome": "Our Lady Help of Christians",
+    "texto": "Our Lady Help of Christians is a title of Mary. Pope Pius VII established the feast on 24 May after his return to Rome in 1814. Mary under this title is patron of Australia."
+  },
+  "AU.paulinus_of_nola_bishop": {
+    "nome": "Saint Paulinus of Nola, Bishop",
+    "texto": "Paulinus was born in Bordeaux around 354 and became a Roman senator. He gave away his possessions, became a priest and then Bishop of Nola, where he wrote poems. He died in 431."
+  },
+  "AU.peter_to_rot_martyr": {
+    "nome": "Saint Peter To Rot, Martyr",
+    "texto": "Peter To Rot was a catechist of Papua New Guinea, born in 1912. During the Japanese occupation he continued to teach the faith and was killed in 1945. He was beatified in 1995 and canonized in 2025."
+  },
+  "AU.dominic_de_guzman_priest": {
+    "nome": "Saint Dominic, Priest",
+    "texto": "Dominic de Guzmán was born around 1170 in Caleruega, Spain. A priest, while passing through the south of France, he saw that many had abandoned the faith for lack of good preachers. He decided to proclaim the Gospel by living in poverty and studying the Word of God deeply. He founded the Order of Preachers, the Dominicans, approved in 1216, and a monastery of nuns. He died in Bologna in 1221. Tradition says he spread the prayer of the Rosary, which the Dominicans have always promoted. May we speak of God today with word and with example."
+  },
+  "AU.mary_of_the_cross_mackillop_religious": {
+    "nome": "Saint Mary of the Cross MacKillop, Religious",
+    "texto": "Mary MacKillop was born in Melbourne in 1842. She co-founded the Sisters of Saint Joseph of the Sacred Heart in 1866 to educate poor children. She died in 1909 and was canonized in 2010, the first Australian saint."
+  },
+  "NZ.paul_miki_and_companions_martyrs": {
+    "nome": "Saint Paul Miki and Companions, Martyrs",
+    "texto": "Saint Paul Miki was Japanese, of a noble family, a Jesuit religious and known as a good preacher. In 1597, when Christians began to be persecuted in Japan, he was arrested with other religious and laypeople, among them children. They were forced to walk to Nagasaki, where twenty-six were crucified. From the cross, Paul Miki still preached and forgave those who were killing him. Their blood was a seed: communities kept the faith in secret for more than two centuries, without priests. May we know today how to forgive, as they forgave."
+  },
+  "NZ.louis_grignion_de_montfort_priest": {
+    "nome": "Saint Louis Grignion de Montfort, Priest",
+    "texto": "Louis Marie was born in Montfort, in Brittany, France, in 1673. Ordained a priest, he devoted himself to popular missions in western France, preaching in villages, restoring churches and teaching the rosary. He wrote the Treatise on True Devotion to the Blessed Virgin, which proposes giving oneself to Jesus through Mary. Saint John Paul II took from it his motto, Totus tuus. He founded the Daughters of Wisdom and the Company of Mary. He died in 1716 and was canonized in 1947. On this day the Church also remembers Saint Peter Chanel, the first martyr of Oceania. Give your day to Jesus through the hands of Mary."
+  },
+  "NZ.our_lady_help_of_christians": {
+    "nome": "Our Lady Help of Christians",
+    "texto": "Our Lady Help of Christians is a title of Mary. Pope Pius VII established the feast on 24 May after his return to Rome in 1814. Mary under this title is patron of Australia."
+  },
+  "NZ.marcellin_champagnat_priest": {
+    "nome": "Saint Marcellin Champagnat, Priest",
+    "texto": "Marcellin Champagnat was born in France in 1789 and became a priest. In 1817 he founded the Marist Brothers to educate young people. He died in 1840 and was canonized in 1999."
+  },
+  "NZ.dominic_de_guzman_priest": {
+    "nome": "Saint Dominic, Priest",
+    "texto": "Dominic de Guzmán was born around 1170 in Caleruega, Spain. A priest, while passing through the south of France, he saw that many had abandoned the faith for lack of good preachers. He decided to proclaim the Gospel by living in poverty and studying the Word of God deeply. He founded the Order of Preachers, the Dominicans, approved in 1216, and a monastery of nuns. He died in Bologna in 1221. Tradition says he spread the prayer of the Rosary, which the Dominicans have always promoted. May we speak of God today with word and with example."
+  },
+  "NZ.mary_of_the_cross_mackillop_religious": {
+    "nome": "Saint Mary of the Cross MacKillop, Religious",
+    "texto": "Mary MacKillop was born in Melbourne in 1842. She co-founded the Sisters of Saint Joseph of the Sacred Heart in 1866 to educate poor children. She died in 1909 and was canonized in 2010, the first Australian saint."
+  },
+  "IN.devasahayam_pillai_martyr": {
+    "nome": "Saint Devasahayam, Martyr",
+    "texto": "Devasahayam (Lazarus) Pillai was born in 1712 in Travancore. He became Christian in 1745 and was killed for his faith on 14 January 1752. He was canonized in 2022, the first Indian layman to be declared a saint."
+  },
+  "IN.joseph_vaz_priest": {
+    "nome": "Saint Joseph Vaz, Priest",
+    "texto": "Joseph Vaz was born in Goa in 1651 and became a priest. He worked in secret as a missionary in Sri Lanka, where Catholics were persecuted. He died in 1711 and was canonized in 2015."
+  },
+  "IN.timothy_of_ephesus_and_titus_of_crete_bishops": {
+    "nome": "Saint Timothy and Saint Titus, Bishops",
+    "texto": "Saint Timothy and Saint Titus were disciples and traveling companions of the apostle Paul in the first century. Timothy, son of a Jewish mother and a Greek father, learned the faith from his grandmother Lois and his mother Eunice (2 Tim 1:5). Paul left him in charge of the Church of Ephesus. Titus, of pagan origin, received the mission of organizing the communities of the island of Crete. The letters the apostle wrote to them are in the Bible and guide pastors to this day. Let us remember today with gratitude those who taught us the faith, as Lois and Eunice did for Timothy."
+  },
+  "IN.john_de_britto_priest_martyr": {
+    "nome": "Saint John de Britto, Priest and Martyr",
+    "texto": "John de Britto was born in Lisbon in 1647 and became a Jesuit. He worked as a missionary in Tamil Nadu and was killed at Oriyur on 4 February 1693. He was canonized in 1947."
+  },
+  "IN.gonsalo_garcia_martyr": {
+    "nome": "Saint Gonsalo Garcia, Religious and Martyr",
+    "texto": "Gonsalo Garcia was born around 1556 near Bassein (Vasai) in India and became a Franciscan lay brother. He died as one of the martyrs of Nagasaki on 5 February 1597 and was canonized in 1862."
+  },
+  "IN.thresia_chiramel_virgin": {
+    "nome": "Saint Thresia Chiramel Mankidiyan, Virgin",
+    "texto": "Thresia Chiramel was born in Kerala in 1876 and founded the Congregation of the Holy Family in 1914. She died in 1926 and was canonized in 2019."
+  },
+  "IN.alphonsa_of_the_immaculate_conception_virgin": {
+    "nome": "Saint Alphonsa Muttathupadathu, Virgin",
+    "texto": "Alphonsa was born in Kerala in 1910 and joined the Franciscan Clarist Congregation. She endured long illness and died in 1946. In 2008 she became the first woman of Indian origin to be canonized."
+  },
+  "IN.euphrasia_eluvathingal_virgin": {
+    "nome": "Saint Euphrasia, Virgin",
+    "texto": "Euphrasia was born in Kerala in 1877 and joined the Carmelite Congregation of Mary Immaculate. She was known for her prayer. She died in 1952 and was canonized in 2014."
+  },
+  "IN.augustine_thevarparambil_priest": {
+    "nome": "Blessed Augustine Thevarparambil, Priest",
+    "texto": "Augustine Thevarparambil, called Kunjachan, was born in Kerala in 1891. He was a parish priest who served the poor and the outcast. He died in 1973 and was beatified in 2024."
   }
 }

@@ -1,0 +1,346 @@
+{
+ "codigo": "GB",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "aelred_of_rievaulx_abbot",
+   "nombre": "Saint Aelred of Rievaulx, Abbot",
+   "mes": 1,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "wulstan_of_worcester_bishop",
+   "nombre": "Saint Wulstan of Worcester, Bishop",
+   "mes": 1,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Saint Cyril, Monk, and Saint Methodius, Bishop",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "david_of_wales_bishop",
+   "nombre": "Saint David of Mynyw, Bishop",
+   "mes": 3,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "patrick_of_ireland_bishop",
+   "nombre": "Saint Patrick, Bishop",
+   "mes": 3,
+   "dia": 17,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "george_of_lydda_martyr",
+   "nombre": "Saint George, Martyr",
+   "mes": 4,
+   "dia": 23,
+   "grau": "solenidade",
+   "cor": "red"
+  },
+  {
+   "id": "adalbert_of_prague_bishop",
+   "nombre": "Saint Adalbert, Bishop and Martyr",
+   "mes": 4,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Saint Catherine of Siena, Virgin and Doctor of the Church",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "english_martyrs",
+   "nombre": "The English Martyrs",
+   "mes": 5,
+   "dia": 4,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "dunstan_of_canterbury_bishop",
+   "nombre": "Saint Dunstan, Bishop",
+   "mes": 5,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "bede_the_venerable_priest",
+   "nombre": "Saint Bede the Venerable, Priest and Doctor of the Church",
+   "mes": 5,
+   "dia": 25,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "augustine_of_canterbury_bishop",
+   "nombre": "Saint Augustine of Canterbury, Bishop",
+   "mes": 5,
+   "dia": 27,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "columba_of_iona_abbot",
+   "nombre": "Saint Columba, Abbot",
+   "mes": 6,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "richard_of_chichester_bishop",
+   "nombre": "Saint Richard of Chichester, Bishop",
+   "mes": 6,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "alban_of_verulamium_martyr",
+   "nombre": "Saint Alban, Martyr",
+   "mes": 6,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_fisher_bishop_and_thomas_more_martyrs",
+   "nombre": "Saint John Fisher, Bishop, and Saint Thomas More, Martyrs",
+   "mes": 6,
+   "dia": 22,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "etheldreda_of_ely_abbess",
+   "nombre": "Saint Etheldreda, Abbess",
+   "mes": 6,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "oliver_plunkett_bishop",
+   "nombre": "Saint Oliver Plunkett, Bishop and Martyr",
+   "mes": 7,
+   "dia": 1,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Saint Benedict, Abbot",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Saint Bridget, Religious",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Saint Teresa Benedicta of the Cross, Virgin and Martyr",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "dominic_of_the_mother_of_god_priest",
+   "nombre": "Blessed Dominic of the Mother of God, Priest",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "margaret_clitherow_anne_line_and_margaret_ward_martyrs",
+   "nombre": "Saint Margaret Clitherow, Saint Anne Line and Saint Margaret Ward, Martyrs",
+   "mes": 8,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "aidan_of_lindisfarne_and_the_saints_of_lindisfarne",
+   "nombre": "Saint Aidan, Bishop, and the Saints of Lindisfarne",
+   "mes": 8,
+   "dia": 31,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gregory_i_the_great_pope",
+   "nombre": "Saint Gregory the Great, Pope and Doctor of the Church",
+   "mes": 9,
+   "dia": 3,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "cuthbert_of_lindisfarne_bishop",
+   "nombre": "Saint Cuthbert, Bishop",
+   "mes": 9,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "theodore_of_canterbury_bishop",
+   "nombre": "Saint Theodore of Canterbury, Bishop",
+   "mes": 9,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_walsingham",
+   "nombre": "Our Lady of Walsingham",
+   "mes": 9,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "john_henry_newman_priest",
+   "nombre": "Saint John Henry Newman, Priest and Doctor of the Church",
+   "mes": 10,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "denis_of_paris_bishop_and_companions_martyrs",
+   "nombre": "Saint Denis, Bishop, and Companions, Martyrs",
+   "mes": 10,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_leonardi_priest",
+   "nombre": "Saint John Leonardi, Priest",
+   "mes": 10,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "paulinus_of_york_bishop",
+   "nombre": "Saint Paulinus of York, Bishop",
+   "mes": 10,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "wilfrid_of_york_bishop",
+   "nombre": "Saint Wilfrid, Bishop",
+   "mes": 10,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "edward_the_confessor_king",
+   "nombre": "Saint Edward the Confessor, King",
+   "mes": 10,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "chad_and_cedd_bishops",
+   "nombre": "Saint Chad and Saint Cedd, Bishops",
+   "mes": 10,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "winifride_of_wales_abbess",
+   "nombre": "Saint Winifride, Abbess and Martyr",
+   "mes": 11,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "willibrord_of_utrecht_bishop",
+   "nombre": "Saint Willibrord, Bishop",
+   "mes": 11,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "edmund_of_abingdon_bishop",
+   "nombre": "Saint Edmund of Abingdon, Bishop",
+   "mes": 11,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "elizabeth_of_hungary_religious",
+   "nombre": "Saint Elizabeth of Hungary, Religious",
+   "mes": 11,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "hilda_of_whitby_abbess",
+   "nombre": "Saint Hilda of Whitby, Abbess",
+   "mes": 11,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "hugh_of_lincoln_bishop",
+   "nombre": "Saint Hugh of Lincoln, Bishop",
+   "mes": 11,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "thomas_becket_bishop",
+   "nombre": "Saint Thomas Becket, Bishop and Martyr",
+   "mes": 12,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "red"
+  }
+ ]
+}
