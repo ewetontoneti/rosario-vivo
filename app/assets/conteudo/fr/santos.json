@@ -1495,10 +1495,6 @@
   "nome": "Saint Césaire d’Arles, évêque",
   "texto": "Césaire (vers 470 - 542), moine de Lérins, fut évêque d’Arles à partir de 502. Pasteur et prédicateur, il laissa des sermons et des règles pour les moines et les moniales."
  },
- "FR.jeanne_jugan_virgin": {
-  "nome": "Sainte Jeanne Jugan, vierge",
-  "texto": "Jeanne Jugan (1792-1879), bretonne, accueillit des personnes âgées pauvres et fonda les Petites Sœurs des Pauvres. Elle a été canonisée en 2009."
- },
  "FR.our_lady_of_la_salette": {
   "nome": "Notre-Dame de La Salette",
   "texto": "Le 19 septembre 1846, dans les Alpes, deux enfants, Mélanie Calvat et Maximin Giraud, déclarèrent avoir vu la Vierge Marie en pleurs sur la montagne de La Salette. Elle appelle à la conversion et à la prière."
@@ -1910,5 +1906,13 @@
  "RW.charles_de_foucauld_priest": {
   "nome": "Saint Charles de Foucauld, prêtre",
   "texto": "Charles de Foucauld (1858-1916), prêtre français, vécut en ermite au Sahara parmi les Touaregs. Il fut tué le 1er décembre 1916 à Tamanrasset. Canonisé en 2022."
+ },
+ "FR.louise_de_marillac_religious": {
+  "nome": "Sainte Louise de Marillac, religieuse",
+  "texto": "Louise de Marillac (1591-1660) fonda avec saint Vincent de Paul la Compagnie des Filles de la Charité, au service des pauvres et des malades. Canonisée en 1934."
+ },
+ "BE.lambert_of_maastricht_bishop": {
+  "nome": "Saint Lambert de Maastricht, évêque et martyr",
+  "texto": "Lambert (vers 636-vers 705), évêque de Maastricht, fut tué à Liège ; sa tombe est à l’origine de la ville de Liège."
  }
 }

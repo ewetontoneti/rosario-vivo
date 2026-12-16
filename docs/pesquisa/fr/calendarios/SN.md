@@ -27,3 +27,7 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; m
 - Nenhuma fonte encontrada: o gcatholic não tem página para Senegal; a busca na internet não achou o calendário/ordo da conferência episcopal. O JSON repete o Calendário Romano Geral (propio vazio). Quando houver o ordo, preencher.
 - Conjunto pan-africano (Nossa Senhora Mãe da África, Mártires de Uganda, Tansi, Anuarite, Bakhita) não aplicado: nenhuma fonte o mostra para este país.
 - Notre-Dame de la Délivrande de Popenguine: peregrinação na Pentecostes (2026: 23 a 25/5, missa solene na segunda-feira de Pentecostes). Não achei grau litúrgico próprio; a segunda-feira de Pentecostes já é a memória de Maria, Mãe da Igreja no Geral. Data móvel; omitida.
+
+## Conferência (16/12/2026)
+
+Pesquisa de ordo da conferência episcopal/dioceses: nada oficial acessível (cenco.org e cecc.ca fora do ar/403; buscas só devolvem gcatholic). O ordo francófono (liturgie.catholique.fr) não traz propriedades africanas subsaarianas. Mantém «Fonte oficial pendente». Nossa Senhora de Guadalupe passa a facultativa (Geral).

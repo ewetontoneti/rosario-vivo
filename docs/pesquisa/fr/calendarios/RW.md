@@ -35,3 +35,7 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; m
 - Kibeho: em 2027 o gcatholic desloca para 29/11 (28/11 é 1º domingo do Advento); regra não codificada.
 - Santa Ângela Mérici (27/1) continua como facultativa no mesmo dia de Muzeyi.
 - Santo Agostinho de Cantuária (27/5, facultativa) coexiste com Filipe Néri.
+
+## Conferência (16/12/2026)
+
+Pesquisa de ordo da conferência episcopal/dioceses: nada oficial acessível (cenco.org e cecc.ca fora do ar/403; buscas só devolvem gcatholic). O ordo francófono (liturgie.catholique.fr) não traz propriedades africanas subsaarianas. Mantém «Fonte oficial pendente». Nossa Senhora de Guadalupe passa a facultativa (Geral).

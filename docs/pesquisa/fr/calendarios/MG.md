@@ -33,3 +33,8 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; m
 - Berthieu: 8/6 é a data da morte e a festa da província jesuíta da França (outros jesuítas: 4/2); grau em Madagascar não confirmado.
 - Nenhum ordo da conferência episcopal (CEM) foi achado.
 - Conjunto pan-africano não aplicado (sem fonte).
+
+## Conferência (16/12/2026)
+
+Pesquisa de ordo da conferência episcopal/dioceses: nada oficial acessível (cenco.org e cecc.ca fora do ar/403; buscas só devolvem gcatholic). O ordo francófono (liturgie.catholique.fr) não traz propriedades africanas subsaarianas. Mantém «Fonte oficial pendente». Nossa Senhora de Guadalupe passa a facultativa (Geral).
+- Epifania: matéria da imprensa (allAfrica, jan/2026) diz 6/1 em Madagascar (terça-feira); JSON MG já usa 6/1: coerente (imprensa, não oficial).

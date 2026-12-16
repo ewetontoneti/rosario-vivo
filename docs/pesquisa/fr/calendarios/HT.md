@@ -33,3 +33,7 @@ Retirados do Geral (`quitar`): agnes_of_rome_virgin, cyril_of_alexandria_bishop
 - Nossa Senhora do Perpétuo Socorro (27/6) como solenidade (gcatholic S). Nossa Senhora de Altagrâce (21/1) como memória; Santa Inês e São Cirilo de Alexandria saem para dar lugar às celebrações do país (o gcatholic os omite).
 - Omitidos por dúvida: São Turíbio de Mogrovejo como festa (23/3) e «Todos os Santos Pontífices» (4/7); aparecem só no gcatholic e parecem erro de transcrição.
 - Santa Rosa de Lima como festa (23/8) e São Martinho de Porres como memória (3/11), como em outros países da região.
+
+## Conferência (16/12/2026)
+
+Pesquisa de ordo da conferência episcopal/dioceses: nada oficial acessível (cenco.org e cecc.ca fora do ar/403; buscas só devolvem gcatholic). O ordo francófono (liturgie.catholique.fr) não traz propriedades africanas subsaarianas. Mantém «Fonte oficial pendente». Nossa Senhora de Guadalupe passa a facultativa (Geral).

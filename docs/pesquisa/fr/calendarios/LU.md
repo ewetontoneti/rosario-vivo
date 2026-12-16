@@ -1,6 +1,6 @@
 # Calendário litúrgico: Luxemburgo (LU)
 
-**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
+Fonte oficial lida: Ordo das conferências francófonas (ver «Conferência» abaixo).
 
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
@@ -77,3 +77,9 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; o
 - Omitidos por serem móveis ou diocesanos: Notre-Dame Consolatrice des Affligés (solenidade, Octave; 5º domingo depois da Páscoa, a data exata não confirmada), Jesus Cristo Sumo e Eterno Sacerdote (quinta depois de Pentecostes), Dedicação da catedral (29/8).
 - Omitida a mudança de grau de Santa Inês, Santa Clara e Santa Luzia (memória obrigatória no Geral, facultativa em Luxemburgo): o gcatholic as mostra como facultativas, mas é provável rebaixamento local e não foi confirmado.
 - Santo Henrique e Santa Cunegundes (13/7) substituem Santo Henrique do Geral.
+
+## Conferência (16/12/2026)
+
+**Fonte oficial lida**: «Ordo 2025/2026» e «Ordo 2026/2027», «Calendrier romain général et calendriers nationaux des pays francophones» (liturgie.catholique.fr, Commission liturgique francophone): https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/33-ORDO-2025-2026-ANNEE-A.pdf e https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/34-ORDO-2026-2027-ANNEE-B.pdf (acesso 16/12/2026). Nota do ordo: Epifania no domingo e Santíssimo Sacramento no 2º domingo depois de Pentecostes «na França e na maioria dos países francófonos»; santos sem leituras próprias usam o Comum (o ordo não lista leituras próprias de santos).
+- Ordo: São Henrique e Santa Cunegunda 13/7 sem «ou bien»: memória obrigatória (corrigido). Willibrord 7/11 (patrono secundário), Hubert 3/11 e Lambert 18/9 (facultativas), Irmine 3/1 conferidos. Dedicação da catedral: último sábado de agosto (28/8/2027, 29/8/2026); martírio de São João Batista passa ao domingo seguinte quando coincide: móvel, não codificado. Sábado depois do 4º domingo da Páscoa (Consoladora) e quinta depois de Pentecostes (Sumo Sacerdote): conferidos, não codificados.
+- Santos alemães de textos curtos (LU): facts conferidos nas fontes gerais; nenhum listado pelo ordo além dos acima.

@@ -1,6 +1,6 @@
 # Calendário litúrgico: Canadá (francófono, Québec) (CA)
 
-**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
+Fonte oficial lida: Ordo das conferências francófonas (ver «Conferência» abaixo).
 
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
@@ -53,3 +53,9 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; o
 - Mártires canadenses (Brébeuf, Jogues e companheiros): festa em 26/9 no Canadá (no Geral, 19/10, facultativa).
 - Santos Joaquim e Ana: festa no Canadá (memória no Geral). 24/6, São João Batista, já é solenidade do Geral (padroeiro do Québec); 19/3 São José, também Geral.
 - Santa Kateri Tekakwitha: 17/4 no Canadá (14/7 nos EUA).
+
+## Conferência (16/12/2026)
+
+**Fonte oficial lida**: «Ordo 2025/2026» e «Ordo 2026/2027», «Calendrier romain général et calendriers nationaux des pays francophones» (liturgie.catholique.fr, Commission liturgique francophone): https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/33-ORDO-2025-2026-ANNEE-A.pdf e https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/34-ORDO-2026-2027-ANNEE-B.pdf (acesso 16/12/2026). Nota do ordo: Epifania no domingo e Santíssimo Sacramento no 2º domingo depois de Pentecostes «na França e na maioria dos países francófonos»; santos sem leituras próprias usam o Comum (o ordo não lista leituras próprias de santos).
+- Ordo confirma: Bessette 7/1, Bourgeoys 12/1, Kateri 17/4, Marie de l'Incarnation 30/4, Laval 6/5, d'Youville 16/10 (obrigatórias); Raymond, Pio V/São José Operário 1/5, Mazenod 21/5, Côme e Damien 25/9, Edwige/Marguerite-Marie 20/10 (facultativas); Brébeuf e Jogues 26/9 e Santa Ana e São Joaquim 26/7 (Fête); Notre-Dame de Guadalupe, Padroeira das Américas, 12/12 (Fête, conforme santoral-base). São José (19/3) padroeiro principal do Canadá: solenidade. Ascensão no domingo mantida (nota do ordo diz só «suivant les pays»). Beatos Blondin, Paradis, Catherine de St-Augustin, Moreau, Budka, Janssoone, Grasset, Bélanger, Tavernier-Gamelin, Durocher, Notre-Dame du Bon Conseil: não constam do ordo francófono; mantidos (gcatholic), a conferir no ordo da CCCB.
+- Leituras próprias: o ordo não as lista; Comum mantido.

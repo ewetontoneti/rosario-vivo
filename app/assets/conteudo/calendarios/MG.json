@@ -29,6 +29,14 @@
    "dia": 21,
    "grau": "facultativa",
    "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Notre-Dame de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
   }
  ]
 }

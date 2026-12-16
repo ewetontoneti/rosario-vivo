@@ -45,3 +45,8 @@ Retirados do Geral (`quitar`): jane_frances_de_chantal_religious
 - Mudanças de grau: Lourdes (11/2) e São José Operário (1/5) viram memória; Lwanga (3/6), Santa Teresinha (1/10) e São Francisco Xavier (3/12) viram festa. Santa Joana de Chantal (12/8) cede lugar ao Beato Isidoro Bakanja.
 - Possível regra de transferir Assunção, Todos os Santos e Sagrado Coração para o domingo: o gcatholic mostra datas irregulares (9/8/2026, 13/8/2028; Todos os Santos em 7/11/2027). Não aplicada: marcada como não confirmada.
 - São Josemaría Escrivá (26/6): o gcatholic o dá como memória obrigatória; omitido por dúvida (no Geral é facultativa).
+
+## Conferência (16/12/2026)
+
+Pesquisa de ordo da conferência episcopal/dioceses: nada oficial acessível (cenco.org e cecc.ca fora do ar/403; buscas só devolvem gcatholic). O ordo francófono (liturgie.catholique.fr) não traz propriedades africanas subsaarianas. Mantém «Fonte oficial pendente». Nossa Senhora de Guadalupe passa a facultativa (Geral).
+- Anuarite 1/12: data confirmada por Vatican News/Dehonianos; grau (festa/facultativa) sem fonte oficial. Bakanja 12/8: comunicado do CALCC (conselho de leigos) o chama «solennité»; sem confirmação do ordo da CENCO. Mantidos os graus do gcatholic.

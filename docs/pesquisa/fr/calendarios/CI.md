@@ -25,3 +25,7 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; o
 
 - Nenhuma fonte encontrada: o gcatholic não tem página para a Costa do Marfim e a busca na internet não achou o calendário da CECCI.
 - O JSON só repete o Calendário Romano Geral (propio vazio). Quando houver o ordo da CECCI, preencher.
+
+## Conferência (16/12/2026)
+
+Pesquisa de ordo da conferência episcopal/dioceses: nada oficial acessível (cenco.org e cecc.ca fora do ar/403; buscas só devolvem gcatholic). O ordo francófono (liturgie.catholique.fr) não traz propriedades africanas subsaarianas. Mantém «Fonte oficial pendente». Nossa Senhora de Guadalupe passa a facultativa (Geral).

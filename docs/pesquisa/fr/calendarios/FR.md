@@ -1,6 +1,6 @@
 # Calendário litúrgico: França (FR)
 
-**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
+Fonte oficial lida: Ordo das conferências francófonas (ver «Conferência» abaixo).
 
 Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
@@ -38,3 +38,10 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; o
 - Joana d'Arc (30/5): o gcatholic dá memória obrigatória; a ficha provisória anterior dizia facultativa. Manter obrigatória até conferir com o diretório da CEF.
 - Bernadette (18/2): o gcatholic a mostra como comemoração facultativa; tratada como memória facultativa.
 - Omitido: Santa Teresinha (1/10), São Martinho (11/11) e São Dionísio (9/10): já estão no Calendário Geral com o mesmo grau.
+
+## Conferência (16/12/2026)
+
+**Fonte oficial lida**: «Ordo 2025/2026» e «Ordo 2026/2027», «Calendrier romain général et calendriers nationaux des pays francophones» (liturgie.catholique.fr, Commission liturgique francophone): https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/33-ORDO-2025-2026-ANNEE-A.pdf e https://liturgie.catholique.fr/wp-content/uploads/sites/11/2026/02/34-ORDO-2026-2027-ANNEE-B.pdf (acesso 16/12/2026). Nota do ordo: Epifania no domingo e Santíssimo Sacramento no 2º domingo depois de Pentecostes «na França e na maioria dos países francófonos»; santos sem leituras próprias usam o Comum (o ordo não lista leituras próprias de santos).
+- API AELF (zona france, informations/messes), 16/12/2026: Jeanne d'Arc 30/5 = Mémoire (obrigatória); São Luís 25/8 = Mémoire (obrigatória); Genoveva, Remi, Yves, Pothin, Clotilde, Césaire, La Salette, Louise de Marillac 9/5 = facultativas. AELF não lista Jeanne Jugan (30/8): removida.
+- Corrigido: São Luís virou memória obrigatória; incluída Santa Louise de Marillac (9/5, facultativa); removida Jeanne Jugan; Nossa Senhora de Guadalupe passa a facultativa (no Geral é facultativa; o santoral-base a traz como festa).
+- Jeanne d'Arc: dúvida resolvida, memória obrigatória (ordo + AELF). AELF só devolve a leitura do dia (férial); sem leituras próprias, mantém-se o Comum.

@@ -205,7 +205,7 @@
    "nombre": "Saint Henri et Sainte Cunégonde",
    "mes": 7,
    "dia": 13,
-   "grau": "facultativa",
+   "grau": "memoria",
    "cor": "white"
   },
   {
@@ -405,6 +405,14 @@
    "nombre": "Sainte Odile de Hohenbourg, abbesse",
    "mes": 12,
    "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Notre-Dame de Guadalupe",
+   "mes": 12,
+   "dia": 12,
    "grau": "facultativa",
    "cor": "white"
   }

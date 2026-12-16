@@ -71,18 +71,34 @@
    "cor": "white"
   },
   {
-   "id": "jeanne_jugan_virgin",
-   "nombre": "Sainte Jeanne Jugan, vierge",
-   "mes": 8,
-   "dia": 30,
-   "grau": "facultativa",
-   "cor": "white"
-  },
-  {
    "id": "our_lady_of_la_salette",
    "nombre": "Notre-Dame de La Salette",
    "mes": 9,
    "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "louis_ix_of_france",
+   "nombre": "Saint Louis",
+   "mes": 8,
+   "dia": 25,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "louise_de_marillac_religious",
+   "nombre": "Sainte Louise de Marillac, religieuse",
+   "mes": 5,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Notre-Dame de Guadalupe",
+   "mes": 12,
+   "dia": 12,
    "grau": "facultativa",
    "cor": "white"
   }
