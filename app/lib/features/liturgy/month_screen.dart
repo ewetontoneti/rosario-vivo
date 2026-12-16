@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import 'liturgy_card.dart';
 import 'liturgy_providers.dart';
@@ -30,7 +31,10 @@ class MonthScreen extends ConsumerWidget {
     final year = int.tryParse(parts.first) ?? DateTime.now().year;
     final mon = (parts.length > 1 ? int.tryParse(parts[1]) : null) ?? 1;
     final first = DateTime(year, mon);
-    final title = DateFormat("MMMM 'de' y", 'pt_BR').format(first);
+    final title = DateFormat(
+      "MMMM 'de' y",
+      dateLocale(ref.watch(appLanguageProvider)),
+    ).format(first);
     String route(DateTime d) => '/hoje/mes/${DateFormat('yyyy-MM').format(d)}';
     final keys = monthDayKeys(first.year, first.month);
     return Scaffold(
@@ -71,7 +75,7 @@ class _MonthDay extends ConsumerWidget {
     final lit = ref.watch(liturgicalDayProvider(dayKey));
     final label = DateFormat(
       "EEE, d/M",
-      'pt_BR',
+      dateLocale(ref.watch(appLanguageProvider)),
     ).format(DateTime.parse(dayKey));
     return ListTile(
       key: Key('month-day-$dayKey'),

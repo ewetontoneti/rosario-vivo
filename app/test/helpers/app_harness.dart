@@ -8,6 +8,7 @@ import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/assets.dart';
 import 'package:rosario_vivo/core/brightness_port.dart';
 import 'package:rosario_vivo/core/clock.dart';
+import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:rosario_vivo/core/review_port.dart';
 import 'package:rosario_vivo/core/share_port.dart';
@@ -46,6 +47,8 @@ Future<List<Override>> testOverrides({
   final sp = await SharedPreferences.getInstance();
   return [
     sharedPreferencesProvider.overrideWithValue(sp),
+    // O celular dos testes fala português do Brasil.
+    deviceLocaleProvider.overrideWithValue(const Locale('pt', 'BR')),
     clockProvider.overrideWithValue(clock ?? FixedClock(kTestNow)),
     screenAwakeProvider.overrideWithValue(awake ?? FakeScreenAwake()),
     brightnessProvider.overrideWithValue(brightness ?? FakeBrightness()),

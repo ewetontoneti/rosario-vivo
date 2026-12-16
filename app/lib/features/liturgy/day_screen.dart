@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/clock.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../offering/special_days.dart';
 import '../rosary/church_mode.dart';
@@ -24,7 +25,7 @@ class DayScreen extends ConsumerWidget {
         !isSilentDay(ref.read(clockProvider).now());
     final date = DateFormat(
       "EEEE, d 'de' MMMM",
-      'pt_BR',
+      dateLocale(ref.watch(appLanguageProvider)),
     ).format(DateTime.parse(dayKey));
     return Scaffold(
       appBar: AppBar(title: Text(date[0].toUpperCase() + date.substring(1))),

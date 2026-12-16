@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -8,11 +10,23 @@ import 'package:timezone/data/latest.dart' as tzdata;
 import 'app.dart';
 import 'core/audio_port.dart';
 import 'core/audio_port_real.dart';
+import 'core/locale_choice.dart';
 import 'core/prefs.dart';
 import 'features/reminders/reminder_sync.dart';
+import 'l10n/app_localizations.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  final prefs = await SharedPreferences.getInstance();
+  // Textos que nascem antes da primeira tela, no idioma do app.
+  final strings = lookupAppLocalizations(
+    Locale(
+      resolveLanguage(
+        device: PlatformDispatcher.instance.locale,
+        manual: manualLanguage(prefs.getString('pref.language')),
+      ).name,
+    ),
+  );
   LicenseRegistry.addLicense(() async* {
     for (final (name, file) in [
       ('Atkinson Hyperlegible', 'OFL-Atkinson.txt'),
@@ -22,14 +36,15 @@ Future<void> main() async {
       yield LicenseEntryWithLineBreaks([name], text);
     }
     yield LicenseEntryWithLineBreaks([
-      'Músicas para dormir',
+      strings.sleepMusicLicense,
     ], await rootBundle.loadString('assets/musica/CREDITOS.md'));
   });
-  final prefs = await SharedPreferences.getInstance();
   // Se o áudio não iniciar, o terço segue só com o texto.
   RosaryAudioPort audio = const NoAudioPort();
   try {
-    audio = await RealAudioPort.create().timeout(const Duration(seconds: 5));
+    audio = await RealAudioPort.create(
+      channelName: strings.audioChannelName,
+    ).timeout(const Duration(seconds: 5));
   } catch (e) {
     debugPrint('Áudio indisponível: $e');
   }

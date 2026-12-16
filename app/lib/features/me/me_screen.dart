@@ -139,8 +139,7 @@ class MeScreen extends ConsumerWidget {
                     Uri(
                       scheme: 'mailto',
                       path: 'contato@tonetisistemas.com.br',
-                      query:
-                          'subject=${Uri.encodeComponent('Rosário Vivo – erro')}',
+                      query: 'subject=${Uri.encodeComponent(l.reportSubject)}',
                     ),
                   );
               if (!opened && context.mounted) {

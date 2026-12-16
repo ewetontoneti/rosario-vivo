@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_es.dart';
 import 'app_localizations_pt.dart';
 
 // ignore_for_file: type=lint
@@ -92,7 +93,10 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('pt')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('es'),
+    Locale('pt'),
+  ];
 
   /// No description provided for @appTitle.
   ///
@@ -1263,6 +1267,30 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ampliar a pintura'**
   String get sacredArtZoom;
+
+  /// No description provided for @audioChannelName.
+  ///
+  /// In pt, this message translates to:
+  /// **'Terço em áudio'**
+  String get audioChannelName;
+
+  /// No description provided for @remindersChannelName.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lembretes de oração'**
+  String get remindersChannelName;
+
+  /// No description provided for @sleepMusicLicense.
+  ///
+  /// In pt, this message translates to:
+  /// **'Músicas para dormir'**
+  String get sleepMusicLicense;
+
+  /// No description provided for @reportSubject.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rosário Vivo – erro'**
+  String get reportSubject;
 }
 
 class _AppLocalizationsDelegate
@@ -1276,7 +1304,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['pt'].contains(locale.languageCode);
+      <String>['es', 'pt'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1285,6 +1313,8 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'es':
+      return AppLocalizationsEs();
     case 'pt':
       return AppLocalizationsPt();
   }

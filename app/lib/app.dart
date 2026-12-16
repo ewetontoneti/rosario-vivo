@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/current_day.dart';
+import 'core/locale_choice.dart';
 import 'core/router.dart';
 import 'core/theme/rv_theme.dart';
 import 'features/home_widget/widget_sync.dart';
@@ -104,7 +105,7 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     return MaterialApp.router(
       onGenerateTitle: (c) => AppLocalizations.of(c).appTitle,
       debugShowCheckedModeBanner: false,
-      locale: const Locale('pt'),
+      locale: Locale(ref.watch(appLanguageProvider).name),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       theme: rvTheme(display.theme, accent: display.accent),

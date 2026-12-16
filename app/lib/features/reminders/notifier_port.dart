@@ -1,8 +1,13 @@
 import 'dart:async';
 
+import 'dart:ui';
+
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:timezone/timezone.dart' as tz;
+
+import '../../core/locale_choice.dart';
+import '../../l10n/app_localizations.dart';
 
 /// Os avisos do aparelho. Nos testes entra uma versão falsa.
 abstract class NotifierPort {
@@ -25,11 +30,15 @@ abstract class NotifierPort {
 }
 
 const _channel = 'lembretes';
-const _channelName = 'Lembretes de oração';
 
 /// Avisos locais: silenciosos, de importância padrão e com alarme inexato.
 /// No iPhone a permissão só é pedida quando a pessoa liga um lembrete.
 class FlutterLocalNotifier implements NotifierPort {
+  FlutterLocalNotifier({required this.channelName});
+
+  /// Nome do canal de avisos, no idioma do app.
+  final String channelName;
+
   final _plugin = FlutterLocalNotificationsPlugin();
   final _taps = StreamController<String>.broadcast();
   Future<void>? _ready;
@@ -66,9 +75,9 @@ class FlutterLocalNotifier implements NotifierPort {
       },
     );
     await _android?.createNotificationChannel(
-      const AndroidNotificationChannel(
+      AndroidNotificationChannel(
         _channel,
-        _channelName,
+        channelName,
         importance: Importance.defaultImportance,
         playSound: false,
         enableVibration: false,
@@ -121,7 +130,7 @@ class FlutterLocalNotifier implements NotifierPort {
       notificationDetails: NotificationDetails(
         android: AndroidNotificationDetails(
           _channel,
-          _channelName,
+          channelName,
           importance: Importance.defaultImportance,
           priority: Priority.defaultPriority,
           playSound: false,
@@ -152,5 +161,9 @@ class FlutterLocalNotifier implements NotifierPort {
 }
 
 final notifierProvider = Provider<NotifierPort>(
-  (ref) => FlutterLocalNotifier(),
+  (ref) => FlutterLocalNotifier(
+    channelName: lookupAppLocalizations(
+      Locale(ref.read(appLanguageProvider).name),
+    ).remindersChannelName,
+  ),
 );

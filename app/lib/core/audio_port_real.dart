@@ -13,7 +13,7 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
   RealAudioPort._();
 
   /// Pode lançar erro: quem chama cai para [NoAudioPort].
-  static Future<RosaryAudioPort> create() async {
+  static Future<RosaryAudioPort> create({required String channelName}) async {
     final session = await AudioSession.instance;
     // Como .speech(), mas o Android abaixa o volume (em vez de pausar) para
     // avisos curtos, como o GPS ou uma notificação.
@@ -31,9 +31,9 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
     );
     final port = await AudioService.init(
       builder: RealAudioPort._,
-      config: const AudioServiceConfig(
+      config: AudioServiceConfig(
         androidNotificationChannelId: 'app.rosariovivo.audio',
-        androidNotificationChannelName: 'Terço em áudio',
+        androidNotificationChannelName: channelName,
         // Continua em primeiro plano na pausa (ligação): voltar a tocar com
         // a tela apagada não é bloqueado pelo Android 12+.
         androidStopForegroundOnPause: false,

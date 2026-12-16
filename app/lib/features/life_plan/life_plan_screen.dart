@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/current_day.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../liturgy/month_screen.dart' show monthDayKeys;
 import 'prayer_log.dart';
@@ -34,7 +35,10 @@ class _LifePlanScreenState extends ConsumerState<LifePlanScreen> {
     final l = AppLocalizations.of(context);
     final log = ref.watch(prayerLogProvider);
     final notifier = ref.read(prayerLogProvider.notifier);
-    final title = DateFormat("MMMM 'de' y", 'pt_BR').format(_month);
+    final title = DateFormat(
+      "MMMM 'de' y",
+      dateLocale(ref.watch(appLanguageProvider)),
+    ).format(_month);
     final rosary = notifier.daysWith(
       _month.year,
       _month.month,
@@ -56,7 +60,10 @@ class _LifePlanScreenState extends ConsumerState<LifePlanScreen> {
     // para o leitor de tela, o nome inteiro.
     final weekdays = [
       for (var i = 0; i < 7; i++)
-        DateFormat('EEEE', 'pt_BR').format(DateTime(2026, 12, 7 + i)),
+        DateFormat(
+          'EEEE',
+          dateLocale(ref.watch(appLanguageProvider)),
+        ).format(DateTime(2026, 12, 7 + i)),
     ];
     return Scaffold(
       appBar: AppBar(

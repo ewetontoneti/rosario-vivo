@@ -1,0 +1,89 @@
+import 'dart:ui';
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import 'prefs.dart';
+
+/// Países de língua espanhola que o app atende (Cuba fica de fora).
+const kSpanishCountries = {
+  'MX', 'CO', 'AR', 'ES', 'PE', 'VE', 'EC', 'CL', 'GT', 'BO', 'PY', //
+  'DO', 'HN', 'CR', 'SV', 'NI', 'PA', 'UY', 'PR', 'GQ', 'US',
+};
+
+/// Calendário geral, para quem usa o app em espanhol fora da lista.
+const kRomanCalendar = 'ROMANO';
+
+const kBrazilCalendar = 'BR';
+
+enum AppLanguage { pt, es }
+
+const _prefLanguage = 'pref.language';
+const _prefCalendarCountry = 'pref.calendarCountry';
+
+/// Idioma do app. Ordem: escolha manual; celular em `es`; celular em `pt`;
+/// outro idioma num país de língua espanhola; senão português.
+AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
+  if (manual != null) return manual;
+  switch (device.languageCode) {
+    case 'es':
+      return AppLanguage.es;
+    case 'pt':
+      return AppLanguage.pt;
+  }
+  if (kSpanishCountries.contains(device.countryCode)) return AppLanguage.es;
+  return AppLanguage.pt;
+}
+
+/// País do calendário: `BR`, um código de [kSpanishCountries] ou `ROMANO`.
+/// Ordem: escolha manual; app em português → `BR`; app em espanhol com país
+/// do celular na lista → o país; senão `ROMANO`.
+String resolveCalendarCountry({
+  required AppLanguage lang,
+  required Locale device,
+  String? manual,
+}) {
+  if (manual != null &&
+      (manual == kBrazilCalendar ||
+          manual == kRomanCalendar ||
+          kSpanishCountries.contains(manual))) {
+    return manual;
+  }
+  if (lang == AppLanguage.pt) return kBrazilCalendar;
+  final country = device.countryCode;
+  if (country != null && kSpanishCountries.contains(country)) return country;
+  return kRomanCalendar;
+}
+
+/// Nome do idioma para o `DateFormat`.
+String dateLocale(AppLanguage l) => l == AppLanguage.es ? 'es' : 'pt_BR';
+
+/// Idioma do celular (nos testes é sobrescrito).
+final deviceLocaleProvider = Provider<Locale>(
+  (ref) => PlatformDispatcher.instance.locale,
+);
+
+/// Escolha do idioma gravada nos ajustes; `null` é automático.
+AppLanguage? manualLanguage(String? stored) => switch (stored) {
+  'pt' => AppLanguage.pt,
+  'es' => AppLanguage.es,
+  _ => null,
+};
+
+/// Idioma do app: a escolha manual ou, sem ela, o do celular.
+final appLanguageProvider = Provider<AppLanguage>((ref) {
+  final prefs = ref.watch(sharedPreferencesProvider);
+  return resolveLanguage(
+    device: ref.watch(deviceLocaleProvider),
+    manual: manualLanguage(prefs.getString(_prefLanguage)),
+  );
+});
+
+/// País do calendário: a escolha manual ou, sem ela, o automático.
+final calendarCountryProvider = Provider<String>((ref) {
+  final prefs = ref.watch(sharedPreferencesProvider);
+  return resolveCalendarCountry(
+    lang: ref.watch(appLanguageProvider),
+    device: ref.watch(deviceLocaleProvider),
+    manual: prefs.getString(_prefCalendarCountry),
+  );
+});

@@ -337,9 +337,21 @@
   "monthNext": "Próximo mês",
   "lifePlanTitle": "Plano de Vida",
   "lifePlanRosaryDays": "{n, plural, =1{Neste mês: 1 dia com terço} other{Neste mês: {n} dias com terço}}",
-  "@lifePlanRosaryDays": {"placeholders": {"n": {"type": "int"}}},
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "lifePlanNovenaDays": "{n, plural, =1{1 dia de novena} other{{n} dias de novena}}",
-  "@lifePlanNovenaDays": {"placeholders": {"n": {"type": "int"}}},
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "lifePlanEmpty": "Quando você rezar, os dias aparecem aqui.",
   "lifePlanMarkRosary": "terço",
   "lifePlanMarkNovena": "novena",
@@ -349,5 +361,9 @@
   "privacyPolicy": "Política de privacidade",
   "reportErrorFallback": "Escreva para contato@tonetisistemas.com.br",
   "publicDomain": "Domínio público",
-  "sacredArtZoom": "Ampliar a pintura"
+  "sacredArtZoom": "Ampliar a pintura",
+  "audioChannelName": "Terço em áudio",
+  "remindersChannelName": "Lembretes de oração",
+  "sleepMusicLicense": "Músicas para dormir",
+  "reportSubject": "Rosário Vivo – erro"
 }

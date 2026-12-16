@@ -6,6 +6,7 @@ import '../../core/content_error.dart';
 import '../../core/current_day.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../liturgy/liturgy_card.dart';
 import '../liturgy/saint_card.dart';
@@ -30,7 +31,10 @@ class TodayScreen extends ConsumerWidget {
     final content = contentAsync.value;
     final session = ref.watch(rosarySessionProvider);
     final text = Theme.of(context).textTheme;
-    final date = DateFormat("EEEE, d 'de' MMMM", 'pt_BR').format(day);
+    final date = DateFormat(
+      "EEEE, d 'de' MMMM",
+      dateLocale(ref.watch(appLanguageProvider)),
+    ).format(day);
     return Scaffold(
       appBar: AppBar(title: Text(l.tabToday)),
       body: ListView(
@@ -103,7 +107,10 @@ class _NextDay extends ConsumerWidget {
     final date = DateTime(from.year, from.month, from.day + offset);
     final key = DateFormat('yyyy-MM-dd').format(date);
     final lit = ref.watch(liturgicalDayProvider(key));
-    final label = DateFormat("EEEE, d/M", 'pt_BR').format(date);
+    final label = DateFormat(
+      "EEEE, d/M",
+      dateLocale(ref.watch(appLanguageProvider)),
+    ).format(date);
     return ListTile(
       key: Key('next-day-$key'),
       contentPadding: EdgeInsets.zero,

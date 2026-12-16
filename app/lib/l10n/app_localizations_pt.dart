@@ -690,4 +690,16 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get sacredArtZoom => 'Ampliar a pintura';
+
+  @override
+  String get audioChannelName => 'Terço em áudio';
+
+  @override
+  String get remindersChannelName => 'Lembretes de oração';
+
+  @override
+  String get sleepMusicLicense => 'Músicas para dormir';
+
+  @override
+  String get reportSubject => 'Rosário Vivo – erro';
 }
