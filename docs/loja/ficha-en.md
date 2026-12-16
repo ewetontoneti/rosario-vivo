@@ -40,12 +40,12 @@ Free, ad-free and no sign-up. Rosario Vivo is made for praying in peace: the Hol
 🎧 PRAY WITH VOICE
 • Male or female voice (computer-generated voices), with speed control.
 • Keeps going with the screen off and on headphones.
-• Auto mode: it prays by itself, with huge text and the screen kept on.
+• Car mode: it prays by itself, with huge text and the screen kept on.
 • Sleep mode: dims the screen, can play soft background music (Satie, Bach or Chopin) and stops by itself at the end.
 • Church mode: dark screen, no sound, to follow along at Mass or in a prayer group.
 
 ⛪ THE DAY'S LITURGY, WITHOUT INTERNET
-• Liturgical season, color, celebration and the own calendar of your country (United States, Philippines, Nigeria, India, Uganda, Tanzania, Kenya, Canada, United Kingdom, Ireland, Australia, New Zealand, Ghana, Zambia, Malawi and South Africa), or the General Roman Calendar.
+• Liturgical season, color, celebration and your country's own liturgical calendar (United States, Philippines, Nigeria, India, Uganda, Tanzania, Kenya, Canada, United Kingdom, Ireland, Australia, New Zealand, Ghana, Zambia, Malawi and South Africa), or the General Roman Calendar.
 • References for each day's Mass readings, with a button to read the day's readings online (USCCB in the United States, Vatican News elsewhere).
 • Saint of the day, with a short text about their life.
 • Upcoming days and the calendar for the whole month.
@@ -59,7 +59,7 @@ Free, ad-free and no sign-up. Rosario Vivo is made for praying in peace: the Hol
 • Rosary time, Angelus at noon, novena day and a notice when a novena begins.
 
 🔎 MADE FOR EASY READING
-• Text that truly grows, type designed for people who see little.
+• Text that really gets bigger, in a typeface designed for low vision.
 • Light, dark or sepia theme.
 • Shortcut to the rosary on your phone's home screen.
 
@@ -73,7 +73,7 @@ Everything in the app is free for everyone, and no prayer is locked. Whoever wis
 No account, no login and no ads. The app uses no trackers and does not sell your data.
 
 ✉️ FOUND A BUG?
-Tap "Report a bug" in the app or write to contato@tonetisistemas.com.br.
+Tap "Report a problem" in the app or write to contato@tonetisistemas.com.br.
 
 Rosario Vivo is made in Brazil by Toneti Sistemas & Soluções Digitais.
 Privacy: https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
@@ -156,12 +156,12 @@ THE ROSARY FOR EVERY DAY
 PRAY WITH VOICE
 • Male or female voice (computer-generated voices), with speed control.
 • Keeps going with the screen off and on headphones.
-• Auto mode: it prays by itself, with huge text and the screen kept on.
+• Car mode: it prays by itself, with huge text and the screen kept on.
 • Sleep mode: dims the screen, can play soft background music (Satie, Bach or Chopin) and stops by itself at the end.
 • Church mode: dark screen, no sound, to follow along at Mass or in a prayer group.
 
 THE DAY'S LITURGY, WITHOUT INTERNET
-• Liturgical season, color, celebration and the own calendar of your country (United States, Philippines, Nigeria, India, Uganda, Tanzania, Kenya, Canada, United Kingdom, Ireland, Australia, New Zealand, Ghana, Zambia, Malawi and South Africa), or the General Roman Calendar.
+• Liturgical season, color, celebration and your country's own liturgical calendar (United States, Philippines, Nigeria, India, Uganda, Tanzania, Kenya, Canada, United Kingdom, Ireland, Australia, New Zealand, Ghana, Zambia, Malawi and South Africa), or the General Roman Calendar.
 • References for each day's Mass readings, with a button to read the day's readings online (USCCB in the United States, Vatican News elsewhere).
 • Saint of the day, with a short text about their life.
 • Upcoming days and the calendar for the whole month.
@@ -175,7 +175,7 @@ REMINDERS (ONLY IF YOU TURN THEM ON)
 • Rosary time, Angelus at noon, novena day and a notice when a novena begins.
 
 MADE FOR EASY READING
-• Text that truly grows, type designed for people who see little.
+• Text that really gets bigger, in a typeface designed for low vision.
 • Light, dark or sepia theme.
 
 LIFE PLAN
@@ -188,7 +188,7 @@ YOUR DATA STAYS ON YOUR PHONE
 No account, no login and no ads. The app uses no trackers and does not sell your data.
 
 FOUND A BUG?
-Tap "Report a bug" in the app or write to contato@tonetisistemas.com.br.
+Tap "Report a problem" in the app or write to contato@tonetisistemas.com.br.
 
 Rosario Vivo is made in Brazil by Toneti Sistemas & Soluções Digitais.
 Terms of Use: https://rosariovivo-site.gqkqsd.easypanel.host/terms.html

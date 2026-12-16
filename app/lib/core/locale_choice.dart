@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'prefs.dart';
 
@@ -92,6 +93,31 @@ String contentPath(String file, AppLanguage l) => switch (l) {
   AppLanguage.es => 'assets/conteudo/es/$file',
   AppLanguage.en => 'assets/conteudo/en/$file',
 };
+
+const kPrefLocaleMigrated = 'migracao.idioma120';
+
+/// Primeira abertura da 1.2.0: quem já usava o app e nunca escolheu o idioma
+/// fica como estava na 1.1.0. Se a regra antiga dava português, grava `pt` (e
+/// o calendário `BR`); se dava espanhol, deixa a regra nova decidir. Roda uma
+/// vez só; instalação nova não é afetada.
+Future<void> migrateLegacyLocale(SharedPreferences prefs, Locale device) async {
+  if (prefs.getBool(kPrefLocaleMigrated) ?? false) return;
+  final usedBefore = prefs.getKeys().isNotEmpty;
+  if (usedBefore && prefs.getString(kPrefLanguage) == null) {
+    final code = device.languageCode;
+    final oldIsEs =
+        code == 'es' ||
+        (code != 'pt' && kSpanishCountries.contains(device.countryCode));
+    if (!oldIsEs) {
+      await prefs.setString(kPrefLanguage, AppLanguage.pt.name);
+      final cal = prefs.getString(kPrefCalendarCountry);
+      if (cal == null || cal.isEmpty) {
+        await prefs.setString(kPrefCalendarCountry, kBrazilCalendar);
+      }
+    }
+  }
+  await prefs.setBool(kPrefLocaleMigrated, true);
+}
 
 /// Idioma do celular (nos testes é sobrescrito).
 final deviceLocaleProvider = Provider<Locale>(

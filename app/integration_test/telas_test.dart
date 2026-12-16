@@ -78,7 +78,9 @@ void main() {
         sharedPreferencesProvider.overrideWithValue(prefs),
         clockProvider.overrideWithValue(FixedClock(hoje)),
         notifierProvider.overrideWithValue(FakeNotifier(granted: true)),
-        billingProvider.overrideWithValue(FakeBilling()),
+        billingProvider.overrideWithValue(
+          FakeBilling(tipList: idioma == 'pt' ? null : FakeBilling.dollarTips),
+        ),
         homeWidgetPortProvider.overrideWithValue(FakeHomeWidget()),
         brightnessProvider.overrideWithValue(FakeBrightness()),
       ],

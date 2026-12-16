@@ -16,6 +16,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 }
 
 void main() {
+  group('migração da 1.2.0', migrationTests);
   test('es_MX vira espanhol e México', () {
     expect(choose(const Locale('es', 'MX')), (AppLanguage.es, 'MX'));
   });
@@ -128,5 +129,72 @@ void main() {
       expect(pt.read(appLanguageProvider), AppLanguage.pt);
       expect(pt.read(calendarCountryProvider), 'BR');
     });
+  });
+}
+
+/// Abre o app como a main faz: migra e depois resolve idioma e calendário.
+Future<(AppLanguage, String)> openApp(
+  Locale device,
+  Map<String, Object> stored,
+) async {
+  SharedPreferences.setMockInitialValues(stored);
+  final prefs = await SharedPreferences.getInstance();
+  await migrateLegacyLocale(prefs, device);
+  final c = ProviderContainer(
+    overrides: [
+      sharedPreferencesProvider.overrideWithValue(prefs),
+      deviceLocaleProvider.overrideWithValue(device),
+    ],
+  );
+  addTearDown(c.dispose);
+  return (c.read(appLanguageProvider), c.read(calendarCountryProvider));
+}
+
+void migrationTests() {
+  const old = {'terco.hora': '07:00'};
+  test('usuário antigo en_BR sem escolha continua pt/BR', () async {
+    expect(await openApp(const Locale('en', 'BR'), old), (
+      AppLanguage.pt,
+      'BR',
+    ));
+  });
+  test('usuário antigo de_DE continua pt/BR', () async {
+    expect(await openApp(const Locale('de', 'DE'), old), (
+      AppLanguage.pt,
+      'BR',
+    ));
+  });
+  test('usuário antigo en_US passa a en/US', () async {
+    expect(await openApp(const Locale('en', 'US'), old), (
+      AppLanguage.en,
+      'US',
+    ));
+  });
+  test('usuário antigo es_MX continua es/MX', () async {
+    expect(await openApp(const Locale('es', 'MX'), old), (
+      AppLanguage.es,
+      'MX',
+    ));
+  });
+  test('instalação nova en_BR segue a regra nova: en/ROMANO', () async {
+    expect(await openApp(const Locale('en', 'BR'), {}), (
+      AppLanguage.en,
+      'ROMANO',
+    ));
+  });
+  test('roda uma vez só', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    await migrateLegacyLocale(prefs, const Locale('en', 'BR'));
+    await prefs.setString('terco.hora', '07:00');
+    await migrateLegacyLocale(prefs, const Locale('en', 'BR'));
+    expect(prefs.getString(kPrefLanguage), isNull);
+  });
+  test('quem já escolheu o idioma não é mexido', () async {
+    final r = await openApp(const Locale('en', 'BR'), {
+      ...old,
+      kPrefLanguage: 'en',
+    });
+    expect(r.$1, AppLanguage.en);
   });
 }
