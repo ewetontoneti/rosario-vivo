@@ -55,7 +55,7 @@ IMAGENS_ES = [
      ["Toca para avanzar", "Guarda tu lugar"], (18, 30, 54), (40, 66, 108)),
     ("02-terco", "Todos los rosarios", "en un toque", "El del día, el completo y el de la Misericordia.",
      ["Con voz", "Guarda tu lugar"], (12, 24, 44), (34, 56, 96)),
-    ("04-novenas", "16 novenas", "con recordatorio", "La app guarda en qué día vas.",
+    ("04-novenas", "15 novenas", "con recordatorio", "La app guarda en qué día vas.",
      ["Guadalupe", "San Judas", "Navidad"], (16, 28, 50), (44, 62, 104)),
     ("06-oracoes", "Más de 60", "oraciones", "Las de siempre, con búsqueda.",
      ["Favoritas", "Letra grande"], (14, 26, 46), (36, 60, 100)),

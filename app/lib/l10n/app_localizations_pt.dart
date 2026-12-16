@@ -229,6 +229,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get voicesGenerated => 'As vozes são geradas por computador.';
 
   @override
+  String get widgetToday => 'Hoje';
+
+  @override
   String get creditsVoices =>
       'Vozes do terço: Leo Antonio e Elena Vinter, geradas com ElevenLabs.';
 

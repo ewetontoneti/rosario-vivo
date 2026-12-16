@@ -1,0 +1,40 @@
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:rosario_vivo/l10n/app_localizations.dart';
+import 'package:flutter/widgets.dart';
+
+void main() {
+  test('creditos_das_vozes_por_idioma', () {
+    final es = lookupAppLocalizations(const Locale('es')).creditsVoices;
+    expect(es, contains('Martin Alvarez'));
+    expect(es, contains('Tatiana Martin'));
+    expect(es, isNot(contains('Leo Antonio')));
+    final pt = lookupAppLocalizations(const Locale('pt')).creditsVoices;
+    expect(pt, contains('Leo Antonio'));
+  });
+
+  test('ios_declara_idiomas', () {
+    final s = File('ios/Runner/Info.plist').readAsStringSync();
+    expect(s, contains('<key>CFBundleLocalizations</key>'));
+    expect(
+      RegExp(
+        r'CFBundleLocalizations</key>\s*<array>\s*<string>pt</string>\s*<string>es</string>',
+      ).hasMatch(s),
+      isTrue,
+    );
+  });
+
+  test('android_widget_tem_textos_em_espanhol', () {
+    final s = File(
+      'android/app/src/main/res/values-es/strings.xml',
+    ).readAsStringSync();
+    for (final k in [
+      'terco_widget_hoje',
+      'terco_widget_gozosos',
+      'terco_widget_desc',
+    ]) {
+      expect(s, contains(k));
+    }
+  });
+}

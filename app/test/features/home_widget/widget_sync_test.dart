@@ -61,6 +61,27 @@ void main() {
     expect((list.first as Map)['date'], '2026-12-09');
   });
 
+  testWidgets('textos_do_atalho_em_portugues', (t) async {
+    final fake = FakeHomeWidget();
+    await pumpApp(t, homeWidget: fake);
+    final m = jsonDecode(fake.saved['textos']!) as Map;
+    expect(m['hoje'], 'Hoje');
+    expect(m['gozosos'], contains('Gozosos'));
+  });
+
+  testWidgets('textos_do_atalho_em_espanhol', (t) async {
+    final fake = FakeHomeWidget();
+    await pumpApp(t, homeWidget: fake, prefs: {'pref.language': 'es'});
+    final m = jsonDecode(fake.saved['textos']!) as Map;
+    expect(m['hoje'], 'Hoy');
+    expect(m['gozosos'], contains('Gozosos'));
+    expect(m['gozosos'], isNot(contains('Mistérios')));
+    expect(
+      m.keys,
+      containsAll(['gozosos', 'luminosos', 'dolorosos', 'gloriosos']),
+    );
+  });
+
   testWidgets('sincroniza_quando_muda_o_dia', (t) async {
     final fake = FakeHomeWidget();
     final clock = FixedClock(kTestNow);

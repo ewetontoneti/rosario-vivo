@@ -97,7 +97,9 @@ void main() {
   test('todo santo próprio de todos os países tem texto', () {
     var n = 0;
     for (final f in Directory('assets/conteudo/calendarios').listSync()) {
-      if (f is! File || !f.path.endsWith('.json') || f.path.contains('nomes_')) {
+      if (f is! File ||
+          !f.path.endsWith('.json') ||
+          f.uri.pathSegments.last.startsWith('nomes_')) {
         continue;
       }
       final j = read(f.path);

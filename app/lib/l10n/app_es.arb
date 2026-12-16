@@ -99,7 +99,8 @@
   "sleepTrack2": "Preludio en Do mayor — Bach",
   "sleepTrack3": "Nocturno en Mi menor (póstumo) — Chopin",
   "voicesGenerated": "Las voces son generadas por computadora.",
-  "creditsVoices": "Voces del rosario: Leo Antonio y Elena Vinter, generadas con ElevenLabs.",
+  "widgetToday": "Hoy",
+  "creditsVoices": "Voces del rosario: Martin Alvarez y Tatiana Martin, generadas con ElevenLabs.",
   "modeMenu": "Modos del rosario",
   "modeNormal": "Modo normal",
   "modeCar": "Modo auto",
@@ -249,7 +250,7 @@
   },
   "novenaPray": "Rezar",
   "novenaSwitchTitle": "¿Cambiar de novena?",
-  "novenaSwitchBody": "Estás rezando la {title}. Si cambias, se detiene en el día en que va.",
+  "novenaSwitchBody": "Estás rezando la {title}. Si cambias, la novena queda guardada en el día en que ibas.",
   "@novenaSwitchBody": {
     "placeholders": {
       "title": {
@@ -284,9 +285,9 @@
   "reminderNovenaHint": "Todos los días, hasta terminar la novena.",
   "reminderNovenaStart": "Avisar cuando empiece una novena",
   "reminderNovenaStartHint": "A las 9 h del primer día de cada novena.",
-  "remindersOffInPhone": "Los avisos de Rosario Vivo están desactivados en el celular, así que los recordatorios no van a llegar.",
+  "remindersOffInPhone": "Los avisos de Rosario Vivo están desactivados en el teléfono, así que los recordatorios no van a llegar.",
   "remindersAllow": "Permitir avisos",
-  "remindersDenied": "Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del celular.",
+  "remindersDenied": "Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del teléfono.",
   "reminderRosaryTitle": "Hora del rosario",
   "reminderRosaryBody": "¿Rezamos el rosario de hoy?",
   "reminderAngelusTitle": "Ángelus",

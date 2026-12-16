@@ -1,7 +1,7 @@
 # Ficha de la tienda — Rosario Vivo en español (1.1.0)
 
 > Traducción fiel de `ficha.md` (Play) y `ficha-apple.md` (App Store), adaptada al español.
-> Hechos conferidos en el código (ramo plano-7-espanhol): 61 oraciones, 16 novenas, calendario
+> Hechos conferidos en el código (ramo plano-7-espanhol): 61 oraciones, 15 novenas, calendario
 > propio de 21 países de habla hispana (más el Calendario Romano General), 4 productos de ofrenda
 > (`oferta_5/10/20/50`). La app es gratis, sin anuncios y sin suscripción.
 > Conteos de caracteres conferidos con script.
@@ -51,7 +51,7 @@ Gratis, sin anuncios y sin registro. Rosario Vivo es para rezar en paz: el santo
 
 🙏 ORACIONES Y NOVENAS
 • Más de 60 oraciones tradicionales, en español, con búsqueda y favoritas.
-• 16 novenas: Nuestra Señora de Guadalupe, San Antonio, San José, San Judas Tadeo, Santa Rita, Navidad y otras.
+• 15 novenas: Nuestra Señora de Guadalupe, San Antonio, San José, San Judas Tadeo, Santa Rita, Navidad y otras.
 • La app guarda en qué día de la novena vas y puede recordártelo todos los días.
 
 🔔 RECORDATORIOS (SOLO SI LOS ACTIVAS)
@@ -80,6 +80,9 @@ Privacidad: https://rosariovivo-site.gqkqsd.easypanel.host/privacidad.html
 ## Novedades de esta versión (1.1.0)
 ¡Rosario Vivo ahora en español! Rosario con voz, liturgia del día con el calendario de tu país, oraciones y novenas. Gratis, sin anuncios y sin registro.
 
+## Novedades 1.1.0 en portugués (pt-BR, para los usuarios actuales)
+Agora também em espanhol; correções no calendário do Advento.
+
 ## Categoría y contacto (igual que en portugués)
 - App · Categoría: Estilo de vida · Etiquetas: Religión, Oración, Espiritualidad
 - Correo: contato@tonetisistemas.com.br
@@ -103,7 +106,7 @@ Los ids no cambian. Los precios se fijan por país en la tienda (ver nota al fin
 
 ## Imágenes (carpeta docs/loja/saida-es/)
 - `icone-512.png` (el mismo) y `destaque-1024x500.png` (ya generado en español, banda "Gratis · Sin anuncios · Sin registro").
-- Capturas 1080×1920, en este orden: 1 "Reza en paz *cada día*", 2 "El rosario con *arte sacro*", 3 "Todos los rosarios *en un toque*", 4 "16 novenas *con recordatorio*", 5 "Más de 60 *oraciones*", 6 "La liturgia *del mes entero*", 7 "Tus días *de oración*", 8 "Gratis *para todos*". Se generan con el flujo "Telas da loja" (idioma `es`) y `montar_imagens.py FOTOS es`.
+- Capturas 1080×1920, en este orden: 1 "Reza en paz *cada día*", 2 "El rosario con *arte sacro*", 3 "Todos los rosarios *en un toque*", 4 "15 novenas *con recordatorio*", 5 "Más de 60 *oraciones*", 6 "La liturgia *del mes entero*", 7 "Tus días *de oración*", 8 "Gratis *para todos*". Se generan con el flujo "Telas da loja" (idioma `es`) y `montar_imagens.py FOTOS es`.
 
 ---
 # APP STORE (es-MX y es-ES)
@@ -117,7 +120,7 @@ Liturgia diaria y novenas
 > 25 caracteres. Sin "gratis" (regla 2.3.7). Repite "rosario" solo del nombre (ya cuenta).
 
 ## Texto promocional (hasta 170)
-Reza el rosario en paz: sin anuncios y sin registro. Voz masculina o femenina, arte sacro en cada misterio, liturgia del día y 16 novenas.
+Reza el rosario en paz: sin anuncios y sin registro. Voz masculina o femenina, arte sacro en cada misterio, liturgia del día y 15 novenas.
 
 > 138 caracteres. (Mismo texto en es-MX y es-ES.)
 
@@ -160,7 +163,7 @@ LITURGIA DEL DÍA, SIN INTERNET
 
 ORACIONES Y NOVENAS
 • Más de 60 oraciones tradicionales, en español, con búsqueda y favoritas.
-• 16 novenas: Nuestra Señora de Guadalupe, San Antonio, San José, San Judas Tadeo, Santa Rita, Navidad y otras.
+• 15 novenas: Nuestra Señora de Guadalupe, San Antonio, San José, San Judas Tadeo, Santa Rita, Navidad y otras.
 • La app guarda en qué día de la novena vas y puede recordártelo todos los días.
 
 RECORDATORIOS (SOLO SI LOS ACTIVAS)

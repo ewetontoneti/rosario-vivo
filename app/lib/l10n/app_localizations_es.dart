@@ -231,8 +231,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get voicesGenerated => 'Las voces son generadas por computadora.';
 
   @override
+  String get widgetToday => 'Hoy';
+
+  @override
   String get creditsVoices =>
-      'Voces del rosario: Leo Antonio y Elena Vinter, generadas con ElevenLabs.';
+      'Voces del rosario: Martin Alvarez y Tatiana Martin, generadas con ElevenLabs.';
 
   @override
   String get modeMenu => 'Modos del rosario';
@@ -418,7 +421,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String novenaSwitchBody(String title) {
-    return 'Estás rezando la $title. Si cambias, se detiene en el día en que va.';
+    return 'Estás rezando la $title. Si cambias, la novena queda guardada en el día en que ibas.';
   }
 
   @override
@@ -486,14 +489,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get remindersOffInPhone =>
-      'Los avisos de Rosario Vivo están desactivados en el celular, así que los recordatorios no van a llegar.';
+      'Los avisos de Rosario Vivo están desactivados en el teléfono, así que los recordatorios no van a llegar.';
 
   @override
   String get remindersAllow => 'Permitir avisos';
 
   @override
   String get remindersDenied =>
-      'Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del celular.';
+      'Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del teléfono.';
 
   @override
   String get reminderRosaryTitle => 'Hora del rosario';

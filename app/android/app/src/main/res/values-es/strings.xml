@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terco_widget_desc">Misterio del día</string>
+    <string name="terco_widget_hoje">Hoy</string>
+    <string name="terco_widget_gozosos">Misterios Gozosos</string>
+    <string name="terco_widget_luminosos">Misterios Luminosos</string>
+    <string name="terco_widget_dolorosos">Misterios Dolorosos</string>
+    <string name="terco_widget_gloriosos">Misterios Gloriosos</string>
+</resources>

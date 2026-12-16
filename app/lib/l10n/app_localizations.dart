@@ -506,6 +506,12 @@ abstract class AppLocalizations {
   /// **'As vozes são geradas por computador.'**
   String get voicesGenerated;
 
+  /// No description provided for @widgetToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje'**
+  String get widgetToday;
+
   /// No description provided for @creditsVoices.
   ///
   /// In pt, this message translates to:

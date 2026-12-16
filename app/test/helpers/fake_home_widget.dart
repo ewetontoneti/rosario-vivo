@@ -14,7 +14,7 @@ class FakeHomeWidget implements HomeWidgetPort {
   @override
   Future<void> save(String key, String value) async {
     saved[key] = value;
-    saves.add(value);
+    if (key == 'dias') saves.add(value);
   }
 
   @override
