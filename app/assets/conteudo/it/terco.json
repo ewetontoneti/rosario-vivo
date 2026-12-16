@@ -13,7 +13,7 @@
   {
    "id": "creio",
    "titulo": "Credo",
-   "texto": "Credo in Dio, Padre onnipotente, creatore del cielo e della terra; e in Gesù Cristo, suo unico Figlio, nostro Signore, il quale fu concepito di Spirito Santo, nacque da Maria Vergine, patì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto; discese agli inferi; il terzo giorno risuscitò da morte; salì al cielo, siede alla destra di Dio Padre onnipotente: di là verrà a giudicare i vivi e i morti. Credo nello Spirito Santo, la santa Chiesa cattolica, la comunione dei santi, la remissione dei peccati, la risurrezione della carne, la vita eterna. Amen."
+   "texto": "Io credo in Dio, Padre onnipotente, creatore del cielo e della terra; e in Gesù Cristo, suo unico Figlio, nostro Signore, il quale fu concepito di Spirito Santo, nacque da Maria Vergine, patì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto; discese agli inferi; il terzo giorno risuscitò da morte; salì al cielo, siede alla destra di Dio Padre onnipotente: di là verrà a giudicare i vivi e i morti. Credo nello Spirito Santo, la santa Chiesa cattolica, la comunione dei santi, la remissione dei peccati, la risurrezione della carne, la vita eterna. Amen."
   },
   {
    "id": "pai_nosso",
@@ -48,7 +48,7 @@
   {
    "id": "eterno_pai",
    "titulo": "Eterno Padre",
-   "texto": "Eterno Padre, ti offro il Corpo e il Sangue, l'Anima e la Divinità del tuo dilettissimo Figlio, nostro Signore Gesù Cristo, in espiazione dei nostri peccati e di quelli del mondo intero."
+   "texto": "Eterno Padre, ti offro il Corpo e il Sangue, l'anima e la Divinità del tuo dilettissimo Figlio e Signore nostro Gesù Cristo, in espiazione dei nostri peccati e di quelli del mondo intero."
   },
   {
    "id": "pela_sua_dolorosa",
@@ -58,7 +58,7 @@
   {
    "id": "deus_santo",
    "titulo": "Santo Dio",
-   "texto": "Santo Dio, Santo forte, Santo immortale, abbi pietà di noi e del mondo intero."
+   "texto": "Santo Dio, Santo Forte, Santo Immortale, abbi pietà di noi e del mondo intero."
   }
  ],
  "misterios": {
