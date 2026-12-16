@@ -56,7 +56,7 @@
    "id": "gloria",
    "titulo": "Gloire au Père",
    "categoria": "essenciais",
-   "texto": "Gloire au Père, au Fils et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen."
+   "texto": "Gloire au Père, au Fils et au Saint-Esprit, comme il était au commencement, maintenant et toujours, dans les siècles des siècles. Amen."
   },
   {
    "id": "creio",
@@ -92,7 +92,7 @@
    "id": "salve_rainha",
    "titulo": "Salut, ô Reine (Salve Regina)",
    "categoria": "nossa_senhora",
-   "texto": "Salut, ô Reine, Mère de miséricorde, notre vie, notre consolation, notre espoir, salut ! Enfants d’Ève, de cette terre d’exil nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre Avocate, tournez vers nous vos regards compatissants. Et, après cet exil, obtenez-nous de contempler Jésus, le fruit béni de votre sein, ô clémente, ô miséricordieuse, ô douce Vierge Marie.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ. Amen."
+   "texto": "Salut, ô Reine, Mère de miséricorde, notre vie, notre consolation, notre espoir, salut ! Enfants d’Ève, de cette terre d’exil nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre Avocate, tournez vers nous vos regards compatissants. Et, après cet exil, obtenez-nous de contempler Jésus, le fruit béni de vos entrailles, ô clémente, ô miséricordieuse, ô douce Vierge Marie.\nV. Priez pour nous, sainte Mère de Dieu.\nR. Afin que nous soyons rendus dignes des promesses du Christ. Amen."
   },
   {
    "id": "sob_a_vossa_protecao",
@@ -110,7 +110,7 @@
    "id": "consagracao_a_nossa_senhora",
    "titulo": "Consécration à Notre-Dame",
    "categoria": "nossa_senhora",
-   "texto": "Ô ma Souveraine, ô ma Mère, je m’offre tout entier à vous et, en témoignage de ma dévotion envers vous, je vous consacre en ce jour mes yeux, mes oreilles, ma bouche, mon cœur et tout mon être. Puisque je suis ainsi à vous, ô incomparable Mère, gardez-moi et défendez-moi comme votre bien et votre propriété. Amen."
+   "texto": "Ô ma Souveraine, ô ma Mère, je m’offre à vous tout entier ; et, pour vous donner une preuve de mon dévouement, je vous consacre aujourd’hui mes yeux, mes oreilles, ma bouche, mon cœur, tout moi-même. Puisque je vous appartiens, ô ma bonne Mère, gardez-moi, défendez-moi comme votre bien et votre propriété. Amen."
   },
   {
    "id": "magnificat",
