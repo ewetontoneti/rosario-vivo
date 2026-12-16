@@ -71,6 +71,22 @@ void main() {
     );
   });
 
+  test('saints_cover_every_day_including_feb_29', () {
+    final saints = parseSaints(read('santos.json'));
+    // 2028 é bissexto: percorre os 366 dias, inclusive 29/02.
+    var day = DateTime.utc(2028, 1, 1);
+    var count = 0;
+    while (day.year == 2028) {
+      final s = saints.forDate(day);
+      expect(s, isNotNull, reason: 'sem santo em ${day.month}/${day.day}');
+      expect(s!.name.trim(), isNotEmpty);
+      expect(s.text.trim(), isNotEmpty);
+      count++;
+      day = day.add(const Duration(days: 1));
+    }
+    expect(count, 366);
+  });
+
   test('saints_cover_santoral', () {
     final raw = jsonDecode(read('santos.json')) as Map<String, dynamic>;
     final santoral = jsonDecode(read('santoral.json')) as List;
