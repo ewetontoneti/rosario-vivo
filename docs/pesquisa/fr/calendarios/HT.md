@@ -1,24 +1,35 @@
-# Calendrier liturgique : Haïti (HT)
+# Calendário litúrgico: Haiti (HT)
 
-Statut : **conférence standard**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- https://gcatholic.org/calendar/2027/HT-fr (e 2026, 2028)
 
-- **Épiphanie** : Dimanche.
-- **Ascension** : Jeudi (à confirmer).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (à confirmer).
-- **Autres solennités** : À confirmer auprès de la Conférence épiscopale d’Haïti (CEH).
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Epifania no domingo; Ascensão na quinta; Corpus Christi na quinta-feira.
 
-- 27 juin : Notre-Dame du Perpétuel Secours, patronne principale d’Haïti (fête/solennité propre à confirmer)
-- Autre patronne : Notre-Dame de l’Assomption (15 août)
-- Couleur : blanc pour toutes (rouge pour martyrs : Anuarite, Jean de Brébeuf et compagnons, Charles Lwanga, Denis, Isidore Bakanja).
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; onde não achei lecionário nacional foi usado o Comum do Missal (marcado «commune»). Memórias usam a leitura do dia.
 
-- https://www.aelf.org/calendrier/romain (général)
+- HT.our_lady_of_perpetual_help: commune (Vierge Marie)
+
+## Próprio nacional no JSON (4 entradas)
+
+- 21/01 our_lady_of_altagracia: Notre-Dame d’Altagrâce (memória, white)
+- 23/08 rose_of_lima_virgin: Sainte Rose de Lima, vierge (festa, white) clave 0823
+- 27/06 our_lady_of_perpetual_help: Notre-Dame du Perpétuel Secours (solenidade, white)
+- 03/11 martin_de_porres_religious: Saint Martin de Porrès, religieux (memória, white)
+
+Retirados do Geral (`quitar`): agnes_of_rome_virgin, cyril_of_alexandria_bishop
+
+## Omissões, divergências e dúvidas
+
+- Calendário haitiano lido só no gcatholic (Haiti, FR); a conferência episcopal (CEH) não tem calendário público.
+- Nossa Senhora do Perpétuo Socorro (27/6) como solenidade (gcatholic S). Nossa Senhora de Altagrâce (21/1) como memória; Santa Inês e São Cirilo de Alexandria saem para dar lugar às celebrações do país (o gcatholic os omite).
+- Omitidos por dúvida: São Turíbio de Mogrovejo como festa (23/3) e «Todos os Santos Pontífices» (4/7); aparecem só no gcatholic e parecem erro de transcrição.
+- Santa Rosa de Lima como festa (23/8) e São Martinho de Porres como memória (3/11), como em outros países da região.

@@ -1,0 +1,77 @@
+{
+ "codigo": "BE",
+ "epifania": "domingo",
+ "ascension_domingo": false,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [
+  "john_of_avila_priest",
+  "martin_de_porres_religious"
+ ],
+ "propio": [
+  {
+   "id": "amand_of_maastricht_bishop",
+   "nombre": "Saint Amand de Maastricht, évêque",
+   "mes": 2,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "paul_miki_and_companions_martyrs",
+   "nombre": "Saint Paul Miki et ses compagnons, martyrs",
+   "mes": 2,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "damien_de_veuster_priest",
+   "nombre": "Saint Damien de Veuster, prêtre",
+   "mes": 5,
+   "dia": 10,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "edward_poppe_priest",
+   "nombre": "Bienheureux Edouard Poppe, prêtre",
+   "mes": 6,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "juliana_of_mont_cornillon_virgin",
+   "nombre": "Sainte Julienne du Mont-Cornillon, vierge",
+   "mes": 8,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "mary_mediatrix_of_all_graces",
+   "nombre": "La Vierge Marie, Médiatrice de toutes grâces",
+   "mes": 8,
+   "dia": 31,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "hubert_of_liege_bishop",
+   "nombre": "Saint Hubert de Liège, évêque",
+   "mes": 11,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_berchmans_religious",
+   "nombre": "Saint Jean Berchmans, religieux",
+   "mes": 11,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  }
+ ]
+}

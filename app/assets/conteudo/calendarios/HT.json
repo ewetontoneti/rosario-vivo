@@ -1,0 +1,46 @@
+{
+ "codigo": "HT",
+ "epifania": "domingo",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [
+  "agnes_of_rome_virgin",
+  "cyril_of_alexandria_bishop"
+ ],
+ "propio": [
+  {
+   "id": "our_lady_of_altagracia",
+   "nombre": "Notre-Dame d’Altagrâce",
+   "mes": 1,
+   "dia": 21,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "rose_of_lima_virgin",
+   "nombre": "Sainte Rose de Lima, vierge",
+   "mes": 8,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0823"
+  },
+  {
+   "id": "our_lady_of_perpetual_help",
+   "nombre": "Notre-Dame du Perpétuel Secours",
+   "mes": 6,
+   "dia": 27,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "martin_de_porres_religious",
+   "nombre": "Saint Martin de Porrès, religieux",
+   "mes": 11,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
+}

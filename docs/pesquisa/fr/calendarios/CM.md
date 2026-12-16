@@ -1,29 +1,27 @@
-# Calendrier liturgique : Cameroun (CM)
+# Calendário litúrgico: Camarões (CM)
 
-Statut : **conférence rigoureuse (2 sources exigées)**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- (nenhuma; gcatholic sem página, busca web sem resultado)
 
-- **Épiphanie** : Dimanche (2–8 janvier).
-- **Ascension** : Jeudi, (à confirmer si transférée au dimanche).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité — à confirmer.
-- **Autres solennités** : Obligation à confirmer auprès de la Conférence épiscopale nationale du Cameroun (CENC).
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Sem regra confirmada: usado o Calendário Romano Geral (Epifania 6/1, Ascensão e Corpus Christi na quinta).
 
-- 3 juin : Saint Charles Lwanga et ses compagnons (mémoire générale ; martyrs africains très fêtés)
-- Couleur : blanc pour toutes (rouge pour martyrs : Anuarite, Jean de Brébeuf et compagnons, Charles Lwanga, Denis, Isidore Bakanja).
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; onde não achei lecionário nacional foi usado o Comum do Missal (marcado «commune»). Memórias usam a leitura do dia.
 
-- https://cenc-cameroun.org (si disponible)
-- https://www.aelf.org/calendrier/romain (général)
-- Deuxième source indépendante exigée pour ce pays : [À OBTENIR] — liturgie.catholique.fr (FR), CENCO (CD), egliseinfo.be (BE), CCCB (CA), CENC (CM), CECCI (CI) ; comparer le directoire annuel de la conférence épiscopale avec le calendrier AELF.
+- (nenhuma)
 
-## Remarques
+## Próprio nacional no JSON (0 entradas)
 
-Aucun propre national confirmé dans cette passe.
+
+## Omissões, divergências e dúvidas
+
+- Nenhuma fonte encontrada: o gcatholic não tem página para Camarões e a busca na internet não achou o calendário da CENC.
+- O JSON só repete o Calendário Romano Geral (propio vazio) para não quebrar a ligação do país. Quando houver o ordo da CENC, preencher.

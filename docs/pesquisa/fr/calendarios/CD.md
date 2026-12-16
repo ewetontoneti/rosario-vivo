@@ -1,30 +1,47 @@
-# Calendrier liturgique : République démocratique du Congo (CD)
+# Calendário litúrgico: República Democrática do Congo (CD)
 
-Statut : **conférence rigoureuse (2 sources exigées)**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- https://gcatholic.org/calendar/2027/CD-fr (e 2026, 2028)
 
-- **Épiphanie** : Dimanche (2–8 janvier).
-- **Ascension** : Jeudi, sauf transfert au dimanche suivant par la conférence épiscopale (à confirmer auprès de la CENCO).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (transféré) — à confirmer.
-- **Autres solennités** : Obligation : Noël, 1er janvier, Assomption (15 août), Toussaint — à confirmer auprès de la CENCO.
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Epifania no domingo; Ascensão no domingo; Corpus Christi no domingo.
 
-- 1er déc. : Bienheureuse Marie-Clémentine Anuarite Nengapeta, vierge et martyre (rang à confirmer ; béatifiée en 1985)
-- 15 août : Assomption, avec Bienheureux Isidore Bakanja (mémoire propre, 15 août) — à confirmer
-- Couleur : blanc pour toutes (rouge pour martyrs : Anuarite, Jean de Brébeuf et compagnons, Charles Lwanga, Denis, Isidore Bakanja).
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; onde não achei lecionário nacional foi usado o Comum do Missal (marcado «commune»). Memórias usam a leitura do dia.
 
-- https://www.cenco.cd (Conférence épiscopale nationale du Congo)
-- https://www.aelf.org/calendrier/romain (général)
-- Deuxième source indépendante exigée pour ce pays : [À OBTENIR] — liturgie.catholique.fr (FR), CENCO (CD), egliseinfo.be (BE), CCCB (CA), CENC (CM), CECCI (CI) ; comparer le directoire annuel de la conférence épiscopale avec le calendrier AELF.
+- CD.charles_lwanga_and_companions_martyrs: commune (martyrs)
+- CD.isidore_bakanja_martyr: commune (martyrs)
+- CD.marie_clementine_anuarite_nengapeta_virgin_martyr: commune (martyrs)
+- CD.therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin: propre du Missel (à vérifier)
+- CD.francis_xavier_priest: propre du Missel (à vérifier)
 
-## Remarques
+## Próprio nacional no JSON (12 entradas)
 
-Peu de documents publics en ligne. Pas confirmé dans cette passe ; à valider avec la CENCO.
+- 15/01 arnold_janssen_priest: Saint Arnold Janssen, prêtre (facultativa, white)
+- 18/02 bernadette_soubirous_virgin: Sainte Bernadette Soubirous, vierge (facultativa, white)
+- 11/02 our_lady_of_lourdes: Notre-Dame de Lourdes (memória, white)
+- 01/05 joseph_the_worker: Saint Joseph travailleur (memória, white)
+- 10/05 damien_de_veuster_priest: Saint Damien de Veuster, prêtre (facultativa, white)
+- 30/05 joan_of_arc_virgin: Sainte Jeanne d’Arc, vierge (facultativa, white)
+- 03/06 charles_lwanga_and_companions_martyrs: Saint Charles Lwanga et ses compagnons, martyrs (festa, red)
+- 09/07 our_lady_of_peace: Notre-Dame de Paix (facultativa, white)
+- 12/08 isidore_bakanja_martyr: Bienheureux Isidore Bakanja, martyr (festa, red)
+- 01/10 therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin: Sainte Thérèse de l’Enfant-Jésus, vierge et docteur de l’Église (festa, white)
+- 01/12 marie_clementine_anuarite_nengapeta_virgin_martyr: Bienheureuse Marie-Clémentine Anuarite Nengapeta, vierge et martyre (festa, red)
+- 03/12 francis_xavier_priest: Saint François Xavier, prêtre (festa, white)
+
+Retirados do Geral (`quitar`): jane_frances_de_chantal_religious
+
+## Omissões, divergências e dúvidas
+
+- Dados só do gcatholic (RDC, FR); site da CENCO sem calendário legível.
+- Mudanças de grau: Lourdes (11/2) e São José Operário (1/5) viram memória; Lwanga (3/6), Santa Teresinha (1/10) e São Francisco Xavier (3/12) viram festa. Santa Joana de Chantal (12/8) cede lugar ao Beato Isidoro Bakanja.
+- Possível regra de transferir Assunção, Todos os Santos e Sagrado Coração para o domingo: o gcatholic mostra datas irregulares (9/8/2026, 13/8/2028; Todos os Santos em 7/11/2027). Não aplicada: marcada como não confirmada.
+- São Josemaría Escrivá (26/6): o gcatholic o dá como memória obrigatória; omitido por dúvida (no Geral é facultativa).

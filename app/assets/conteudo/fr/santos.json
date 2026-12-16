@@ -1462,5 +1462,417 @@
  "1231": {
   "nome": "Saint Sylvestre Ier, pape",
   "texto": "Sylvestre fut évêque de Rome de 314 à 335, peu après que l’empereur Constantin eut accordé la liberté de culte aux chrétiens. Après des siècles de persécutions, l’Église put bâtir ses premières grandes basiliques, comme celle du Latran et la première basilique Saint-Pierre. Pendant son pontificat se tint le concile de Nicée, en 325, qui proclama la foi en Jésus vrai Dieu, et auquel le pape envoya des représentants. Il mourut en 335 et fut l’un des premiers saints vénérés sans avoir été martyr. En ce dernier jour de l’année, remercions Dieu pour tout ce que nous avons vécu."
+ },
+ "FR.genevieve_virgin": {
+  "nome": "Sainte Geneviève, vierge",
+  "texto": "Geneviève (vers 420 - vers 502), vierge consacrée à Dieu, vécut à Paris. La tradition retient son courage auprès des Parisiens menacés au milieu du Ve siècle et son soutien aux pauvres. Elle est la patronne de Paris."
+ },
+ "FR.remigius_of_reims_bishop": {
+  "nome": "Saint Remi de Reims, évêque",
+  "texto": "Remi (vers 437 - vers 533), évêque de Reims, baptisa Clovis, roi des Francs, à la fin du Ve siècle ou au début du VIe. Ce baptême est à l’origine de l’entrée du peuple franc dans l’Église catholique."
+ },
+ "FR.bernadette_soubirous_virgin": {
+  "nome": "Sainte Bernadette Soubirous, vierge",
+  "texto": "Bernadette Soubirous (1844-1879), jeune fille de Lourdes, vit dix-huit fois la Vierge Marie dans la grotte de Massabielle en 1858. Entrée chez les Sœurs de la Charité de Nevers, elle y mourut. Canonisée en 1933."
+ },
+ "FR.yves_of_kermartin_priest": {
+  "nome": "Saint Yves de Kermartin, prêtre",
+  "texto": "Yves Hélory de Kermartin (1253-1303), prêtre breton et juge d’Église, défendit les pauvres devant les tribunaux. Il est le patron des gens de justice et un des saints les plus populaires de Bretagne."
+ },
+ "FR.joan_of_arc_virgin": {
+  "nome": "Sainte Jeanne d’Arc, vierge",
+  "texto": "Jeanne d’Arc (vers 1412-1431), jeune paysanne de Domrémy, conduisit les armées du roi pendant la guerre de Cent Ans. Condamnée par un tribunal d’Église, elle fut brûlée à Rouen le 30 mai 1431. Canonisée en 1920, patronne secondaire de la France."
+ },
+ "FR.pothinus_blandina_and_companions_martyrs": {
+  "nome": "Saint Pothin, évêque, Sainte Blandine, vierge, et leurs compagnons, martyrs",
+  "texto": "En 177, à Lyon, l’évêque Pothin et un groupe de chrétiens, dont l’esclave Blandine, furent martyrisés sous Marc Aurèle. Leur récit nous est parvenu par la lettre des Églises de Lyon et de Vienne."
+ },
+ "FR.clotilde_queen": {
+  "nome": "Sainte Clotilde",
+  "texto": "Clotilde (vers 474 - 545), princesse burgonde, épousa Clovis, roi des Francs, et contribua à sa conversion. Veuve, elle se retira à Tours près du tombeau de saint Martin, où elle vécut de prière et d’aumônes."
+ },
+ "FR.caesarius_of_arles_bishop": {
+  "nome": "Saint Césaire d’Arles, évêque",
+  "texto": "Césaire (vers 470 - 542), moine de Lérins, fut évêque d’Arles à partir de 502. Pasteur et prédicateur, il laissa des sermons et des règles pour les moines et les moniales."
+ },
+ "FR.jeanne_jugan_virgin": {
+  "nome": "Sainte Jeanne Jugan, vierge",
+  "texto": "Jeanne Jugan (1792-1879), bretonne, accueillit des personnes âgées pauvres et fonda les Petites Sœurs des Pauvres. Elle a été canonisée en 2009."
+ },
+ "FR.our_lady_of_la_salette": {
+  "nome": "Notre-Dame de La Salette",
+  "texto": "Le 19 septembre 1846, dans les Alpes, deux enfants, Mélanie Calvat et Maximin Giraud, déclarèrent avoir vu la Vierge Marie en pleurs sur la montagne de La Salette. Elle appelle à la conversion et à la prière."
+ },
+ "BE.amand_of_maastricht_bishop": {
+  "nome": "Saint Amand de Maastricht, évêque",
+  "texto": "Amand (vers 584 - vers 675), évêque missionnaire, évangélisa la Flandre et fonda plusieurs abbayes, dont celles de Gand et d’Elnone."
+ },
+ "BE.paul_miki_and_companions_martyrs": {
+  "nome": "Saint Paul Miki et ses compagnons, martyrs",
+  "texto": "Le 5 février 1597, à Nagasaki, Paul Miki, jésuite japonais, et vingt-cinq compagnons furent crucifiés pour leur foi. Les Églises de Belgique les fêtent le 7 février."
+ },
+ "BE.damien_de_veuster_priest": {
+  "nome": "Saint Damien de Veuster, prêtre",
+  "texto": "Damien de Veuster (1840-1889), prêtre belge de la Congrégation des Sacrés-Cœurs, se consacra aux lépreux de l’île de Molokai (Hawaï) et mourut de la lèpre. Canonisé en 2009."
+ },
+ "BE.edward_poppe_priest": {
+  "nome": "Bienheureux Edouard Poppe, prêtre",
+  "texto": "Edouard Poppe (1890-1924), prêtre flamand, fut aumônier et apôtre de l’Eucharistie et de la formation des prêtres. Béatifié en 1999."
+ },
+ "BE.juliana_of_mont_cornillon_virgin": {
+  "nome": "Sainte Julienne du Mont-Cornillon, vierge",
+  "texto": "Julienne (vers 1192-1258), religieuse près de Liège, eut des visions à l’origine de la fête du Saint-Sacrement, étendue à toute l’Église en 1264."
+ },
+ "BE.mary_mediatrix_of_all_graces": {
+  "nome": "La Vierge Marie, Médiatrice de toutes grâces",
+  "texto": "Mémoire mariale accordée à la Belgique au début du XXe siècle à la demande du cardinal Mercier, archevêque de Malines."
+ },
+ "BE.hubert_of_liege_bishop": {
+  "nome": "Saint Hubert de Liège, évêque",
+  "texto": "Hubert (vers 655-727), évêque de Maastricht puis premier évêque de Liège, évangélisa les Ardennes. Il est invoqué comme patron des chasseurs."
+ },
+ "BE.john_berchmans_religious": {
+  "nome": "Saint Jean Berchmans, religieux",
+  "texto": "Jean Berchmans (1599-1621), né à Diest, entra chez les jésuites et mourut à Rome à vingt-deux ans. Il est le patron des jeunes et des servants de messe."
+ },
+ "CH.peter_canisius_priest": {
+  "nome": "Saint Pierre Canisius, prêtre et docteur de l’Église",
+  "texto": "Pierre Canisius (1521-1597), jésuite néerlandais, enseigna la foi catholique en Allemagne et en Suisse et mourut à Fribourg. Docteur de l’Église depuis 1925."
+ },
+ "CH.maurice_and_companions_martyrs": {
+  "nome": "Saint Maurice et ses compagnons, martyrs",
+  "texto": "Maurice, chef d’une légion, et ses compagnons furent mis à mort vers 300 à Agaune (aujourd’hui Saint-Maurice, en Valais) pour avoir refusé de sacrifier aux idoles."
+ },
+ "CH.nicholas_of_flue_hermit": {
+  "nome": "Saint Nicolas de Flüe, ermite",
+  "texto": "Nicolas de Flüe (1417-1487), paysan, magistrat et père de famille du canton d’Unterwald, se retira ensuite comme ermite au Ranft. Sa médiation sauva la Confédération à la Diète de Stans en 1481. Patron de la Suisse, canonisé en 1947."
+ },
+ "LU.irmina_of_trier_abbess": {
+  "nome": "Sainte Irmine de Trèves, religieuse",
+  "texto": "Irmine (VIIe siècle), fille d’un maire du palais, fonda avec saint Willibrord l’abbaye d’Echternach."
+ },
+ "LU.valentine_of_raetia_bishop": {
+  "nome": "Saint Valentin de Rhétie, évêque",
+  "texto": "Valentin (Ve siècle), évêque missionnaire dans les Alpes (Rhétie), mort à Mais près de Merano."
+ },
+ "LU.meinrad_of_einsiedeln_hermit_martyr": {
+  "nome": "Saint Meinrad, ermite et martyr",
+  "texto": "Meinrad (IXe siècle), moine de Reichenau, vécut en ermite près d’Einsiedeln (Suisse), où il fut tué par des voleurs. L’abbaye d’Einsiedeln est née de son ermitage."
+ },
+ "LU.henry_suso_priest": {
+  "nome": "Bienheureux Henri Suso, prêtre",
+  "texto": "Henri Suso (vers 1295-1366), dominicain et mystique allemand, disciple de maître Eckhart, prêcha en Allemagne et en Suisse."
+ },
+ "LU.rabanus_maurus_bishop": {
+  "nome": "Saint Raban Maur, évêque",
+  "texto": "Raban Maur (vers 780-856), moine et savant, abbé de Fulda puis archevêque de Mayence, enseigna dans l’empire carolingien."
+ },
+ "LU.matthias_apostle": {
+  "nome": "Saint Matthias, apôtre",
+  "texto": "Après l’Ascension de Jésus, les apôtres réunis avec Marie décidèrent de compléter le groupe des Douze, à la place de Judas. Pierre expliqua qu’il fallait quelqu’un qui eût accompagné Jésus depuis le baptême de Jean jusqu’à l’Ascension. Deux noms furent proposés, Joseph, appelé Barsabbas, et Matthias. Ils prièrent et tirèrent au sort, qui tomba sur Matthias (Ac 1,15-26). Il devint ainsi témoin de la Résurrection. Les Actes n’en disent pas plus, et le reste de son histoire vient de la tradition. Aujourd’hui, souvenez-vous que Dieu compte aussi sur vous."
+ },
+ "LU.walburga_abbess": {
+  "nome": "Sainte Walburge, abbesse",
+  "texto": "Walburge (vers 710-779), Anglaise venue en Germanie avec ses frères, fut abbesse du monastère double de Heidenheim."
+ },
+ "LU.leo_ix_pope": {
+  "nome": "Saint Léon IX, pape",
+  "texto": "Léon IX (1002-1054), originaire de Lorraine, évêque de Toul puis pape de 1049 à 1054, mena une réforme de l’Église."
+ },
+ "LU.conrad_of_parzham_religious": {
+  "nome": "Saint Conrad de Parzham, religieux",
+  "texto": "Conrad de Parzham (1818-1894), frère capucin, fut durant plus de quarante ans portier du sanctuaire d’Altötting, en Bavière."
+ },
+ "LU.peter_canisius_priest": {
+  "nome": "Saint Pierre Canisius, prêtre et docteur de l’Église",
+  "texto": "Pierre Canisius (1521-1597), jésuite né à Nimègue, enseigna la foi catholique en Allemagne et en Suisse. Docteur de l’Église depuis 1925."
+ },
+ "LU.florian_and_companions_martyrs": {
+  "nome": "Saint Florian et ses compagnons, martyrs",
+  "texto": "Florian, officier romain, fut martyrisé vers 304 dans le Norique, au temps de la persécution de Dioclétien. Il est invoqué contre les incendies."
+ },
+ "LU.godehard_of_hildesheim_bishop": {
+  "nome": "Saint Godehard de Hildesheim, évêque",
+  "texto": "Godehard (960-1038), moine bénédictin, fut abbé puis évêque de Hildesheim et soutint la réforme monastique."
+ },
+ "LU.john_nepomucene_priest_martyr": {
+  "nome": "Saint Jean Népomucène, prêtre et martyr",
+  "texto": "Jean de Népomuk (vers 1345-1393), prêtre à Prague, fut jeté dans la Vltava sur ordre du roi de Bohême. Il est le patron des confesseurs et des ponts."
+ },
+ "LU.hermann_joseph_priest": {
+  "nome": "Saint Hermann Joseph, prêtre",
+  "texto": "Hermann Joseph (vers 1150-1241), prémontré de Steinfeld, est connu pour sa dévotion à la Vierge Marie."
+ },
+ "LU.vitus_martyr": {
+  "nome": "Saint Vitus, martyr",
+  "texto": "Vitus (Guy), jeune martyr de la persécution de Dioclétien en Sicile ou en Lucanie vers 304. Son culte est répandu en Europe centrale."
+ },
+ "LU.benno_of_meissen_bishop": {
+  "nome": "Saint Benno, évêque",
+  "texto": "Benno (vers 1010-1106), évêque de Meissen, évangélisa les Slaves du pays et soutint l’Église en Saxe."
+ },
+ "LU.emma_of_gurk": {
+  "nome": "Sainte Emma",
+  "texto": "Emma de Gurk (vers 980-1045), comtesse de Carinthie, fonda des monastères et aida les pauvres."
+ },
+ "LU.otto_of_bamberg_bishop": {
+  "nome": "Saint Othon de Bamberg, évêque",
+  "texto": "Othon (vers 1060-1139), évêque de Bamberg, évangélisa la Poméranie, ce qui lui valut le titre d’apôtre des Poméraniens."
+ },
+ "LU.visitation_of_mary": {
+  "nome": "La Visitation de la Vierge Marie",
+  "texto": "Après avoir reçu l’annonce de l’ange, Marie partit en hâte vers une ville de la montagne de Judée pour rendre visite à sa cousine Élisabeth, qui attendait un enfant dans sa vieillesse. Quand Marie la salua, l’enfant tressaillit dans le sein d’Élisabeth, et celle-ci, remplie de l’Esprit Saint, s’écria : « Bénie es-tu entre toutes les femmes. » Marie répondit par le Magnificat, chant de louange au Dieu qui regarde les humbles. Elle resta environ trois mois auprès d’Élisabeth (Lc 1,39-56). Cette fête clôt le mois de mai. Aujourd’hui, rendez visite ou téléphonez à quelqu’un qui a besoin de compagnie."
+ },
+ "LU.ulrich_of_augsburg_bishop": {
+  "nome": "Saint Ulrich d’Augsbourg, évêque",
+  "texto": "Ulrich (890-973), évêque d’Augsbourg, défendit sa ville lors de l’invasion hongroise de 955 (bataille du Lechfeld)."
+ },
+ "LU.willibald_of_eichstatt_bishop": {
+  "nome": "Saint Willibald, évêque",
+  "texto": "Willibald (vers 700-787), Anglo-Saxon, pèlerin en Terre sainte, devint le premier évêque d’Eichstätt."
+ },
+ "LU.kilian_and_companions_martyrs": {
+  "nome": "Saint Kilian, évêque, et ses compagnons, martyrs",
+  "texto": "Kilian, missionnaire d’origine irlandaise, fut tué avec deux compagnons vers 689 à Wurtzbourg, où il prêchait l’Évangile."
+ },
+ "LU.canute_eric_olaf_martyrs": {
+  "nome": "Saint Knud IV, Saint Éric IX et Saint Olaf II, martyrs",
+  "texto": "Olaf II de Norvège (mort en 1030), Knud IV du Danemark (mort en 1086) et Éric IX de Suède (mort en 1160) sont des rois morts violemment et honorés comme saints dans le Nord de l’Europe."
+ },
+ "LU.henry_ii_emperor": {
+  "nome": "Saint Henri et Sainte Cunégonde",
+  "texto": "Henri II (973-1024), empereur germanique, et son épouse Cunégonde († 1033) soutinrent la réforme de l’Église et fondèrent l’évêché de Bamberg."
+ },
+ "LU.margaret_of_antioch_martyr": {
+  "nome": "Sainte Marguerite d’Antioche, martyre",
+  "texto": "Marguerite, martyre à Antioche de Pisidie vers 304, est vénérée en Orient et en Occident depuis l’Antiquité tardive."
+ },
+ "LU.christopher_martyr": {
+  "nome": "Saint Christophe, martyr",
+  "texto": "Christophe, martyr du IIIe siècle en Asie Mineure, est invoqué comme protecteur des voyageurs."
+ },
+ "LU.schetzelo_of_echternach_hermit": {
+  "nome": "Bienheureux Schetzel, ermite",
+  "texto": "Schetzel (mort vers 1100), ermite lié à l’abbaye d’Echternach, est un bienheureux vénéré au Luxembourg."
+ },
+ "LU.paulinus_of_trier_bishop_martyr": {
+  "nome": "Saint Paulin de Trèves, évêque et martyr",
+  "texto": "Paulin (mort en 358), évêque de Trèves, soutint saint Athanase contre l’arianisme et mourut en exil en Phrygie."
+ },
+ "LU.lambert_of_maastricht_bishop": {
+  "nome": "Saint Lambert de Maastricht, évêque et martyr",
+  "texto": "Lambert (vers 636-vers 705), évêque de Maastricht, fut tué à Liège ; sa tombe est à l’origine de la ville de Liège."
+ },
+ "LU.maurice_and_companions_martyrs": {
+  "nome": "Saint Maurice d’Agaune et ses compagnons, martyrs",
+  "texto": "Maurice, chef d’une légion, et ses compagnons furent mis à mort vers 300 à Agaune (Valais) pour avoir refusé de sacrifier aux idoles."
+ },
+ "LU.rupert_and_virgil_bishops": {
+  "nome": "Saint Rupert et Saint Virgile, évêques",
+  "texto": "Rupert (vers 650-718), évêque de Worms puis de Salzbourg, et Virgile (vers 700-784), évêque de Salzbourg, évangélisèrent la région alpine."
+ },
+ "LU.nicholas_of_flue_hermit": {
+  "nome": "Saint Nicolas de Flüe, ermite",
+  "texto": "Nicolas de Flüe (1417-1487), paysan et père de famille de Suisse centrale, devint ermite au Ranft. Canonisé en 1947."
+ },
+ "LU.lioba_abbess": {
+  "nome": "Sainte Lioba, abbesse",
+  "texto": "Lioba (vers 710-782), religieuse anglo-saxonne, collaboratrice de saint Boniface, fut abbesse de Tauberbischofsheim."
+ },
+ "LU.gall_abbot": {
+  "nome": "Saint Gall, abbé",
+  "texto": "Gall (vers 550-vers 645), moine irlandais compagnon de Colomban, vécut en ermite près du lac de Constance ; l’abbaye de Saint-Gall est née de son ermitage."
+ },
+ "LU.wendelin_hermit": {
+  "nome": "Saint Wendelin, ermite",
+  "texto": "Wendelin (VIe ou VIIe siècle), ermite et berger de la région de la Sarre, est vénéré à Sankt Wendel."
+ },
+ "LU.ursula_and_companions_virgins_martyrs": {
+  "nome": "Sainte Ursule et ses compagnes, vierges et martyres",
+  "texto": "Ursule et ses compagnes, martyres à Cologne selon une tradition ancienne dont les détails sont légendaires, sont honorées depuis le haut Moyen Âge."
+ },
+ "LU.wolfgang_of_regensburg_bishop": {
+  "nome": "Saint Wolfgang, évêque",
+  "texto": "Wolfgang (vers 924-994), moine, évêque de Ratisbonne, réforma le clergé et éduqua les fils du duc de Bavière."
+ },
+ "LU.hubert_of_liege_bishop": {
+  "nome": "Saint Hubert de Liège, évêque",
+  "texto": "Hubert (vers 655-727), premier évêque de Liège, évangélisa les Ardennes. Patron des chasseurs."
+ },
+ "LU.pirmin_abbot_bishop": {
+  "nome": "Saint Pirmin, abbé et évêque",
+  "texto": "Pirmin (mort en 753), moine missionnaire, fonda l’abbaye de Reichenau et d’autres monastères en Alsace et en Germanie."
+ },
+ "LU.leonard_of_noblac_hermit": {
+  "nome": "Saint Léonard de Noblat, ermite",
+  "texto": "Léonard (VIe siècle), ermite près de Limoges, est invoqué pour les prisonniers ; son culte est répandu en Europe."
+ },
+ "LU.willibrord_of_utrecht_bishop": {
+  "nome": "Saint Willibrord, évêque",
+  "texto": "Willibrord (658-739), moine anglo-saxon, devint évêque des Frisons à Utrecht et fonda l’abbaye d’Echternach, au Luxembourg, où il est enterré. Il est le patron du Luxembourg."
+ },
+ "LU.leopold_of_austria": {
+  "nome": "Saint Léopold, margrave d’Autriche",
+  "texto": "Léopold III (vers 1073-1136), margrave d’Autriche, fonda l’abbaye de Klosterneuburg ; patron de l’Autriche."
+ },
+ "LU.gertrude_the_great_virgin": {
+  "nome": "Sainte Gertrude, vierge",
+  "texto": "Gertrude la Grande (1256-vers 1302), moniale cistercienne de Helfta, laissa des écrits spirituels, dont le « Héraut de l’amour divin »."
+ },
+ "LU.elizabeth_of_hungary_religious": {
+  "nome": "Sainte Élisabeth de Hongrie, religieuse",
+  "texto": "Élisabeth (1207-1231), princesse de Hongrie et landgravine de Thuringe, consacra sa vie aux pauvres et aux malades après la mort de son mari."
+ },
+ "LU.conrad_and_gebhard_bishops": {
+  "nome": "Saint Conrad et Saint Gebhard, évêques",
+  "texto": "Conrad (mort en 975) et Gebhard (mort en 995), évêques de Constance, furent des pasteurs soucieux des pauvres."
+ },
+ "LU.lucius_of_chur_bishop_martyr": {
+  "nome": "Saint Lucius de Coire, évêque et martyr",
+  "texto": "Lucius est honoré comme premier évêque de Coire (Suisse) et apôtre de la Rhétie ; sa vie est connue surtout par la tradition locale."
+ },
+ "LU.barbara_virgin_martyr": {
+  "nome": "Sainte Barbe, vierge et martyre",
+  "texto": "Barbe, martyre des premiers siècles dont la vie est connue par la tradition, est vénérée depuis l’Antiquité tardive, notamment comme patronne des mineurs."
+ },
+ "LU.anno_of_cologne_bishop": {
+  "nome": "Saint Anno de Cologne, évêque",
+  "texto": "Anno (vers 1010-1075), archevêque de Cologne, fonda des monastères et soutint la réforme de l’Église."
+ },
+ "LU.odilia_of_hohenburg_abbess": {
+  "nome": "Sainte Odile de Hohenbourg, abbesse",
+  "texto": "Odile (vers 660-720), fondatrice et abbesse du monastère de Hohenbourg, en Alsace, est la patronne de l’Alsace."
+ },
+ "CA.andre_bessette_religious": {
+  "nome": "Saint André Bessette, religieux",
+  "texto": "Alfred Bessette (1845-1937), frère de la Congrégation de Sainte-Croix, fut portier du collège Notre-Dame de Montréal et promoteur de la dévotion à saint Joseph. Il est à l’origine de l’oratoire Saint-Joseph. Canonisé en 2010."
+ },
+ "CA.raymond_of_penyafort_priest": {
+  "nome": "Saint Raymond de Peñafort, prêtre",
+  "texto": "Saint Raymond de Peñafort naquit près de Barcelone, en Espagne, vers 1175. Professeur de droit, il entra tard chez les dominicains. À la demande du pape Grégoire IX, il rassembla les décrétales, recueil de lois de l’Église utilisé pendant des siècles. Il écrivit un manuel pour aider les confesseurs et fut maître général de son ordre. Il mourut vers 1275."
+ },
+ "CA.marguerite_bourgeoys_virgin": {
+  "nome": "Sainte Marguerite Bourgeoys, vierge",
+  "texto": "Marguerite Bourgeoys (1620-1700), née à Troyes, vint à Ville-Marie (Montréal) en 1653, y ouvrit une école et fonda la Congrégation de Notre-Dame. Canonisée en 2012."
+ },
+ "CA.kateri_tekakwitha_virgin": {
+  "nome": "Sainte Kateri Tekakwitha, vierge",
+  "texto": "Kateri Tekakwitha (1656-1680), jeune Mohawk née près de l’actuelle ville d’Auriesville, fut baptisée en 1676 et vécut près de Montréal. Canonisée en 2012."
+ },
+ "CA.marie_anne_blondin_virgin": {
+  "nome": "Bienheureuse Marie-Anne Blondin, religieuse",
+  "texto": "Marie-Anne Blondin (1809-1890), institutrice au Québec, fonda les Sœurs de Sainte-Anne. Béatifiée en 2012."
+ },
+ "CA.our_lady_of_good_counsel": {
+  "nome": "Notre-Dame du Bon Conseil",
+  "texto": "Titre marial lié au sanctuaire de Genazzano (Italie), très répandu au Canada français."
+ },
+ "CA.marie_of_the_incarnation_religious": {
+  "nome": "Sainte Marie de l’Incarnation, religieuse",
+  "texto": "Marie Guyart (1599-1672), veuve devenue ursuline, arriva à Québec en 1639, y fonda l’Ursuline et apprit les langues amérindiennes. Canonisée en 2014."
+ },
+ "CA.pius_v_pope": {
+  "nome": "Saint Pie V, pape",
+  "texto": "Antonio Ghislieri naquit dans le nord de l’Italie en 1504 et entra dans l’ordre des Dominicains. Élu pape en 1566 sous le nom de Pie V, il se consacra à mettre en pratique les décisions du concile de Trente : il publia le Catéchisme romain, le Bréviaire et le Missel romain, qui guida la liturgie pendant des siècles. Il vécut avec austérité, même comme pape. En 1571, il demanda aux fidèles de prier le rosaire lorsque la flotte chrétienne affronta la flotte ottomane à Lépante, et il institua ensuite la fête que nous appelons aujourd’hui Notre-Dame du Rosaire. Il mourut en 1572. Priez aujourd’hui un chapelet pour la paix."
+ },
+ "CA.marie_leonie_paradis_virgin": {
+  "nome": "Bienheureuse Marie-Léonie Paradis, religieuse",
+  "texto": "Marie-Léonie Paradis (1840-1912), fondatrice des Petites Sœurs de la Sainte-Famille, se consacra au service domestique dans les séminaires. Béatifiée en 2000."
+ },
+ "CA.francois_de_laval_bishop": {
+  "nome": "Saint François de Laval, évêque",
+  "texto": "François de Laval (1623-1708), premier évêque de Québec, structura l’Église en Nouvelle-France et fonda le séminaire de Québec. Canonisé en 2014."
+ },
+ "CA.catherine_of_saint_augustine_religious": {
+  "nome": "Bienheureuse Catherine de Saint-Augustin, religieuse",
+  "texto": "Catherine de Saint-Augustin (1632-1668), religieuse hospitalière arrivée à Québec en 1648, soigna malades et colons. Béatifiée en 1989."
+ },
+ "CA.eugene_de_mazenod_bishop": {
+  "nome": "Saint Eugène de Mazenod, évêque",
+  "texto": "Eugène de Mazenod (1782-1861), évêque de Marseille, fonda les Missionnaires Oblats de Marie-Immaculée, qui évangélisèrent aussi l’Ouest canadien. Canonisé en 1995."
+ },
+ "CA.louis_zephirin_moreau_bishop": {
+  "nome": "Bienheureux Louis-Zéphirin Moreau, évêque",
+  "texto": "Louis-Zéphirin Moreau (1824-1901), évêque de Saint-Hyacinthe (Québec), fonda des communautés religieuses. Béatifié en 1987."
+ },
+ "CA.nicetas_budka_and_basil_velychkovsky_martyrs": {
+  "nome": "Bienheureux Nicétas Budka et Vasyl Velychkovsky, évêques et martyrs",
+  "texto": "Nicétas Budka (1877-1949), premier évêque ukrainien-catholique du Canada, et Vasyl Velychkovsky (1903-1973), tous deux morts dans les persécutions soviétiques. Béatifiés en 2001."
+ },
+ "CA.frederic_janssoone_priest": {
+  "nome": "Bienheureux Frédéric Janssoone, prêtre",
+  "texto": "Frédéric Janssoone (1838-1916), franciscain français, promoteur de pèlerinages en Terre sainte et à Cap-de-la-Madeleine (Québec). Béatifié en 1988."
+ },
+ "CA.andre_grasset_priest_martyr": {
+  "nome": "Bienheureux André Grasset, prêtre et martyr",
+  "texto": "André Grasset (1759-1792), prêtre de Montréal, fut tué à Paris pendant les massacres de septembre 1792. Béatifié en 1926."
+ },
+ "CA.dina_belanger_virgin": {
+  "nome": "Bienheureuse Dina Bélanger, religieuse",
+  "texto": "Dina Bélanger (1897-1929), religieuse de Jésus-Marie à Sillery (Québec), laissa une autobiographie spirituelle. Béatifiée en 1993."
+ },
+ "CA.emilie_tavernier_gamelin_religious": {
+  "nome": "Bienheureuse Émilie Tavernier-Gamelin, religieuse",
+  "texto": "Émilie Tavernier-Gamelin (1800-1851), veuve montréalaise, fonda les Sœurs de la Providence pour les pauvres. Béatifiée en 2001."
+ },
+ "CA.cosmas_of_cilicia_and_damian_of_cilicia_martyrs": {
+  "nome": "Saint Côme et Saint Damien, martyrs",
+  "texto": "Côme et Damien étaient frères et, selon la tradition, jumeaux. Ils étaient médecins et soignaient les malades sans rien demander, ce qui leur valut le nom d’« anargyres », ceux qui ne prennent pas d’argent. Ils profitaient de leurs soins pour annoncer la foi au Christ. Ils furent martyrisés en Syrie, vers l’an 300, lors de la persécution de Dioclétien. Leur culte se répandit très tôt, et au VIe siècle une basilique leur fut dédiée à Rome. Ils sont les patrons des médecins. Aujourd’hui, servons avec générosité, sans penser à ce que nous recevrons en retour."
+ },
+ "CA.john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs": {
+  "nome": "Saint Jean de Brébeuf, Saint Isaac Jogues, prêtres, et leurs compagnons, martyrs",
+  "texto": "Entre 1642 et 1649, huit missionnaires jésuites et laïcs (dont Jean de Brébeuf, Isaac Jogues et René Goupil) furent tués en Nouvelle-France. Canonisés en 1930, ils sont les patrons secondaires du Canada."
+ },
+ "CA.marie_rose_durocher_virgin": {
+  "nome": "Bienheureuse Marie-Rose Durocher, religieuse",
+  "texto": "Marie-Rose Durocher (1811-1849), religieuse du Québec, fonda les Sœurs des Saints Noms de Jésus et de Marie pour l’éducation des jeunes. Béatifiée en 1982."
+ },
+ "CA.marguerite_d_youville_religious": {
+  "nome": "Sainte Marie-Marguerite d’Youville, religieuse",
+  "texto": "Marguerite d’Youville (1701-1771), veuve montréalaise, fonda les Sœurs de la Charité (Sœurs Grises) pour les pauvres et les malades. Canonisée en 1990."
+ },
+ "CA.hedwig_of_silesia_religious": {
+  "nome": "Sainte Edwige, religieuse",
+  "texto": "Edwige naquit en Bavière vers 1174 et, très jeune, épousa Henri, duc de Silésie, région de l’actuelle Pologne. Elle eut plusieurs enfants et vit mourir presque tous. Elle utilisa sa position pour aider les pauvres, les malades et les prisonniers, fonda des hôpitaux et le monastère de Trebnitz. Devenue veuve, elle vécut dans ce monastère avec une grande simplicité, sans faire de vœux, afin de pouvoir continuer à secourir les nécessiteux. Elle mourut en 1243. L’Église fait aussi mémoire aujourd’hui de sainte Marguerite-Marie Alacoque. Confions aujourd’hui à Dieu nos soucis d’argent."
+ },
+ "CA.margaret_mary_alacoque_virgin": {
+  "nome": "Sainte Marguerite-Marie Alacoque, vierge",
+  "texto": "Marguerite-Marie Alacoque (1647-1690), visitandine de Paray-le-Monial, reçut des visions du Cœur de Jésus qui répandirent la dévotion au Sacré-Cœur. Canonisée en 1920."
+ },
+ "HT.our_lady_of_altagracia": {
+  "nome": "Notre-Dame d’Altagrâce",
+  "texto": "Titre marial très honoré en Haïti et en République dominicaine, rattaché à une image de la Nativité de Jésus, présente à Higüey depuis le XVIe siècle."
+ },
+ "HT.our_lady_of_perpetual_help": {
+  "nome": "Notre-Dame du Perpétuel Secours",
+  "texto": "L’icône de Notre-Dame du Perpétuel Secours, venue de Crète puis conservée à Rome, est honorée dans le monde entier. Elle est la patronne principale d’Haïti."
+ },
+ "CD.arnold_janssen_priest": {
+  "nome": "Saint Arnold Janssen, prêtre",
+  "texto": "Arnold Janssen (1837-1909), prêtre allemand, fonda la Société du Verbe Divin (Steyler Missionare). Canonisé en 2003."
+ },
+ "CD.bernadette_soubirous_virgin": {
+  "nome": "Sainte Bernadette Soubirous, vierge",
+  "texto": "Bernadette Soubirous (1844-1879), jeune fille de Lourdes, vit dix-huit fois la Vierge Marie en 1858. Canonisée en 1933."
+ },
+ "CD.damien_de_veuster_priest": {
+  "nome": "Saint Damien de Veuster, prêtre",
+  "texto": "Damien de Veuster (1840-1889), prêtre belge, se consacra aux lépreux de Molokai (Hawaï). Canonisé en 2009."
+ },
+ "CD.joan_of_arc_virgin": {
+  "nome": "Sainte Jeanne d’Arc, vierge",
+  "texto": "Jeanne d’Arc (vers 1412-1431), jeune paysanne lorraine, conduisit les armées du roi de France ; brûlée à Rouen, canonisée en 1920."
+ },
+ "CD.our_lady_of_peace": {
+  "nome": "Notre-Dame de Paix",
+  "texto": "Titre marial invoqué pour la paix ; en République démocratique du Congo, la prière pour la paix est une intention de l’Église depuis des décennies."
+ },
+ "CD.isidore_bakanja_martyr": {
+  "nome": "Bienheureux Isidore Bakanja, martyr",
+  "texto": "Isidore Bakanja (vers 1885-1909), laïc de l’Équateur (Congo belge), fut battu à mort pour avoir refusé d’enlever son scapulaire. Béatifié en 1994."
+ },
+ "CD.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+  "nome": "Bienheureuse Marie-Clémentine Anuarite Nengapeta, vierge et martyre",
+  "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964), religieuse congolaise, fut tuée en 1964 pour avoir refusé de renoncer à sa foi et à sa consécration, en pardonnant à son meurtrier. Béatifiée en 1985."
  }
 }

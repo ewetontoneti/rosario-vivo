@@ -1,0 +1,108 @@
+{
+ "codigo": "CD",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [
+  "jane_frances_de_chantal_religious"
+ ],
+ "propio": [
+  {
+   "id": "arnold_janssen_priest",
+   "nombre": "Saint Arnold Janssen, prêtre",
+   "mes": 1,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "bernadette_soubirous_virgin",
+   "nombre": "Sainte Bernadette Soubirous, vierge",
+   "mes": 2,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_lourdes",
+   "nombre": "Notre-Dame de Lourdes",
+   "mes": 2,
+   "dia": 11,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "joseph_the_worker",
+   "nombre": "Saint Joseph travailleur",
+   "mes": 5,
+   "dia": 1,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "damien_de_veuster_priest",
+   "nombre": "Saint Damien de Veuster, prêtre",
+   "mes": 5,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "joan_of_arc_virgin",
+   "nombre": "Sainte Jeanne d’Arc, vierge",
+   "mes": 5,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "charles_lwanga_and_companions_martyrs",
+   "nombre": "Saint Charles Lwanga et ses compagnons, martyrs",
+   "mes": 6,
+   "dia": 3,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_peace",
+   "nombre": "Notre-Dame de Paix",
+   "mes": 7,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_bakanja_martyr",
+   "nombre": "Bienheureux Isidore Bakanja, martyr",
+   "mes": 8,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin",
+   "nombre": "Sainte Thérèse de l’Enfant-Jésus, vierge et docteur de l’Église",
+   "mes": 10,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "marie_clementine_anuarite_nengapeta_virgin_martyr",
+   "nombre": "Bienheureuse Marie-Clémentine Anuarite Nengapeta, vierge et martyre",
+   "mes": 12,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "francis_xavier_priest",
+   "nombre": "Saint François Xavier, prêtre",
+   "mes": 12,
+   "dia": 3,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
+}

@@ -1,30 +1,33 @@
-# Calendrier liturgique : Suisse (région francophone) (CH)
+# Calendário litúrgico: Suíça (dioceses de língua francesa) (CH)
 
-Statut : **conférence standard**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- https://gcatholic.org/calendar/2027/CH-fr (e 2026, 2028)
+- https://api.aelf.org/v1/informations/2027-09-25/suisse (AELF, zona suisse)
 
-- **Épiphanie** : Dimanche (2–8 janvier).
-- **Ascension** : Jeudi (jour férié dans la plupart des cantons).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Jeudi (dans plusieurs cantons catholiques, la Fête-Dieu est célébrée le jeudi ; le dimanche suivant dans d’autres) — à confirmer.
-- **Autres solennités** : Obligation : Noël, Ascension, Assomption, Toussaint ; 1er août : fête nationale (non liturgique) ; 25 sept. Saint Nicolas de Flüe (fête, patron de la Suisse) — vérifier.
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Epifania em 6/1; Ascensão na quinta; Corpus Christi na quinta-feira (27/5/2027 no gcatholic e no AELF-Suíça).
 
-- 25 sept. : Saint Nicolas de Flüe, ermite (fête nationale propre)
-- 16 oct. : Saint Gall, abbé (propre suisse, mémoire) — à confirmer
-- Saint Maurice et ses compagnons (22 sept.)
-- Couleur : blanc pour toutes (rouge pour martyrs : Anuarite, Jean de Brébeuf et compagnons, Charles Lwanga, Denis, Isidore Bakanja).
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; onde não achei lecionário nacional foi usado o Comum do Missal (marcado «commune»). Memórias usam a leitura do dia.
 
-- https://www.liturgie.ch / https://www.cath.ch
-- https://www.aelf.org/calendrier/romain (général)
+- CH.nicholas_of_flue_hermit: commune (saints et saintes)
 
-## Remarques
+## Próprio nacional no JSON (3 entradas)
 
-Propre suisse varie selon le diocèse.
+- 27/04 peter_canisius_priest: Saint Pierre Canisius, prêtre et docteur de l’Église (facultativa, white)
+- 22/09 maurice_and_companions_martyrs: Saint Maurice et ses compagnons, martyrs (facultativa, red)
+- 25/09 nicholas_of_flue_hermit: Saint Nicolas de Flüe, ermite (solenidade, white)
+
+## Omissões, divergências e dúvidas
+
+- Aviso: a conferência episcopal (CES) publica calendário comum para a Suíça inteira em vários idiomas; só foi usada a versão em francês, dioceses de Lausanne-Genève-Fribourg, Sion e Bâle (francófonos).
+- Epifania 6/1 e Corpus Christi na quinta vêm do gcatholic. A zona «suisse» do AELF discorda (mostra Epifania no domingo), por isso é só uma conferência parcial; marcar como pendente.
+- São Nicolau de Flüe (25/9) é solenidade na Suíça (AELF-Suíça e gcatholic). São Maurício (22/9, AELF-Suíça) e São Pedro Canísio (27/4, AELF-Suíça) como facultativos.
+- O arquivo CH.json pode ser reaproveitado por outros idiomas (alemão, italiano) com os mesmos ids; só muda o campo «nombre».

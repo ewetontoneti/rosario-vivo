@@ -1,0 +1,34 @@
+{
+ "codigo": "CH",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "peter_canisius_priest",
+   "nombre": "Saint Pierre Canisius, prêtre et docteur de l’Église",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maurice_and_companions_martyrs",
+   "nombre": "Saint Maurice et ses compagnons, martyrs",
+   "mes": 9,
+   "dia": 22,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "nicholas_of_flue_hermit",
+   "nombre": "Saint Nicolas de Flüe, ermite",
+   "mes": 9,
+   "dia": 25,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
+}

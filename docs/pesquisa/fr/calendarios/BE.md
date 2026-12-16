@@ -1,30 +1,39 @@
-# Calendrier liturgique : Belgique (BE)
+# Calendário litúrgico: Bélgica (BE)
 
-Statut : **conférence rigoureuse (2 sources exigées)**. Fait liturgique seulement (dates, noms, rangs) ; aucun texte de lectionnaire.
+**Fonte oficial pendente** (nenhuma conferência de bispos ou diretório oficial foi lido; só fontes secundárias).
 
-> ATTENTION : cette fiche est une première passe écrite avec les outils disponibles (sans accès au texte complet des calendriers nationaux). Les lignes marquées « à confirmer » ne doivent pas être mises en production avant validation avec la source nationale ci-dessous.
+Data de acesso: 16/12/2026. Só fatos (data, grau, cor, nome); nenhum texto de lecionário. Nomes no JSON em francês (campo `nombre`).
 
-Base : Calendrier romain général (Missel romain, 3e éd. ; Normes universelles de l’année liturgique et du calendrier, art. 59 et 60).
+## Fontes
 
-## Règles
+- https://gcatholic.org/calendar/2027/BE-fr (e 2026, 2028)
 
-- **Épiphanie** : Dimanche (2–8 janvier).
-- **Ascension** : Jeudi (jour férié civil).
-- **Fête-Dieu / Corpus Christi (Saint-Sacrement)** : Dimanche après la Trinité (Fête-Dieu transférée au dimanche).
-- **Autres solennités** : Obligation : Noël, Ascension, Assomption, Toussaint ; la Pentecôte lundi est férié civil. À confirmer sur egliseinfo.be.
+## Regras adotadas
 
-## Propre national (date, rang, couleur, nom français)
+Igual à França: Epifania no domingo; Ascensão na quinta; Corpus Christi no domingo.
 
-- 31 janv. : Saint Jean Bosco (général)
-- 10 mai : Saint Damien de Veuster (Père Damien), prêtre (10 mai, mémoire propre à la Belgique) — à confirmer
-- Couleur : blanc pour toutes (rouge pour martyrs : Anuarite, Jean de Brébeuf et compagnons, Charles Lwanga, Denis, Isidore Bakanja).
+## Leituras próprias
 
-## Sources
+Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; onde não achei lecionário nacional foi usado o Comum do Missal (marcado «commune»). Memórias usam a leitura do dia.
 
-- https://www.egliseinfo.be (Conférence épiscopale de Belgique)
-- https://www.aelf.org/calendrier/romain (général)
-- Deuxième source indépendante exigée pour ce pays : [À OBTENIR] — liturgie.catholique.fr (FR), CENCO (CD), egliseinfo.be (BE), CCCB (CA), CENC (CM), CECCI (CI) ; comparer le directoire annuel de la conférence épiscopale avec le calendrier AELF.
+- (nenhuma)
 
-## Remarques
+## Próprio nacional no JSON (8 entradas)
 
-Le propre belge (diocèses flamands/wallons) varie ; à valider.
+- 06/02 amand_of_maastricht_bishop: Saint Amand de Maastricht, évêque (memória, white)
+- 07/02 paul_miki_and_companions_martyrs: Saint Paul Miki et ses compagnons, martyrs (memória, red)
+- 10/05 damien_de_veuster_priest: Saint Damien de Veuster, prêtre (memória, white)
+- 10/06 edward_poppe_priest: Bienheureux Edouard Poppe, prêtre (facultativa, white)
+- 07/08 juliana_of_mont_cornillon_virgin: Sainte Julienne du Mont-Cornillon, vierge (facultativa, white)
+- 31/08 mary_mediatrix_of_all_graces: La Vierge Marie, Médiatrice de toutes grâces (facultativa, white)
+- 03/11 hubert_of_liege_bishop: Saint Hubert de Liège, évêque (memória, white)
+- 26/11 john_berchmans_religious: Saint Jean Berchmans, religieux (facultativa, white)
+
+Retirados do Geral (`quitar`): john_of_avila_priest, martin_de_porres_religious
+
+## Omissões, divergências e dúvidas
+
+- Propre belga lido no gcatholic (calendário da Bélgica, FR). Os calendários diocesanos (Malines-Bruxelles, Namur, Tournai, Liège) variam; só entrou o que aparece no calendário nacional.
+- Paulo Miki passa de 6/2 para 7/2 (Santo Amando ocupa 6/2). São João de Ávila (10/5) e São Martinho de Porres (3/11) saem do calendário (cedem lugar a Damião e Humberto).
+- Beato Edouard Poppe: o gcatholic escreve «abade»; ele foi sacerdote; ficou «prêtre». Conferir.
+- São Willibrord (7/11) aparece em fontes secundárias como memória facultativa na Bélgica; não está no calendário nacional do gcatholic, ficou de fora.

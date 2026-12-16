@@ -1,0 +1,155 @@
+{
+ "CH.nicholas_of_flue_hermit": {
+  "titulo": "Saint Nicolas de Flüe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1 Jo 4,7-16"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9 (R. 9a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,31-40"
+   }
+  ]
+ },
+ "CA.john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs": {
+  "titulo": "Saints Jean de Brébeuf, Isaac Jogues et leurs compagnons",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2 Tm 2,8-13;3,10-12"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "CD.charles_lwanga_and_companions_martyrs": {
+  "titulo": "Saint Charles Lwanga et ses compagnons",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2 Tm 2,8-13;3,10-12"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "CD.isidore_bakanja_martyr": {
+  "titulo": "Bienheureux Isidore Bakanja",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2 Tm 2,8-13;3,10-12"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "CD.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+  "titulo": "Bienheureuse Marie-Clémentine Anuarite",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2 Tm 2,8-13;3,10-12"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "CD.therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin": {
+  "titulo": "Sainte Thérèse de l’Enfant-Jésus",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 66,10-14c"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 130(131),1.2.3 (R. cf. 2b)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 18,1-5"
+   }
+  ]
+ },
+ "CD.francis_xavier_priest": {
+  "titulo": "Saint François Xavier",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1 Co 9,16-19.22-23"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 16,15-20"
+   }
+  ]
+ },
+ "HT.our_lady_of_perpetual_help": {
+  "titulo": "Notre-Dame du Perpétuel Secours",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "LU.willibrord_of_utrecht_bishop": {
+  "titulo": "Saint Willibrord",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 52,7-10"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 95(96),1-2a.2b-3.7-8a.10 (R. 3)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ }
+}
