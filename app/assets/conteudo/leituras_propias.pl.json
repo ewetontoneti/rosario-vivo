@@ -1,0 +1,444 @@
+{
+ "PL.jozef_sebastian_pelczar": {
+  "titulo": "Św. Józef Sebastian Pelczar, biskup",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ez 34,11-16"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 22(23),1-3a.3b-4.5.6 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-16"
+   }
+  ]
+ },
+ "PL.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Święci Cyryl, mnich, i Metody, biskup, patroni Europy",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "PL.casimir_of_poland": {
+  "titulo": "Św. Kazimierz Jagiellończyk",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.adalbert_of_prague_bishop": {
+  "titulo": "Św. Wojciech, biskup i męczennik, główny patron Polski",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Pd 5,1-4"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 88(89),2-3.21-22.25.27 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "PL.our_lady_queen_of_poland": {
+  "titulo": "Najświętsza Maryja Panna, Królowa Polski, główna patronka Polski",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Jt 13,18bcde.19 (R. cf. 15,9d)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 19,25-27"
+   }
+  ]
+ },
+ "PL.stanislaus_of_szczepanow_bishop_martyr": {
+  "titulo": "Św. Stanisław, biskup i męczennik, główny patron Polski",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Pd 5,1-4"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 88(89),2-3.21-22.25.27 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "PL.andrew_bobola_priest_martyr": {
+  "titulo": "Św. Andrzej Bobola, prezbiter i męczennik",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 124(123),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ },
+ "PL.urszula_ledochowska": {
+  "titulo": "Św. Urszula Ledóchowska, dziewica",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "PL.hedwig_queen_of_poland": {
+  "titulo": "Św. Jadwiga Królowa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 31,10-13.19-20.30-31"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 112(113),1-2.3-4.5a.6-7 (R. cf. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,14-30"
+   }
+  ]
+ },
+ "PL.albert_chmielowski": {
+  "titulo": "Św. Albert Chmielowski, zakonnik",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.maria_teresa_ledochowska": {
+  "titulo": "Bł. Maria Teresa Ledóchowska, dziewica",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "PL.jan_z_dukli": {
+  "titulo": "Św. Jan z Dukli, prezbiter",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.andrzej_swierad_and_benedykt": {
+  "titulo": "Święci pustelnicy Andrzej Świerad i Benedykt",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.kinga_of_poland": {
+  "titulo": "Św. Kinga, dziewica",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "PL.hyacinth_odrowaz_priest": {
+  "titulo": "Św. Jacek Odrowąż, prezbiter",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.our_lady_of_czestochowa": {
+  "titulo": "Najświętsza Maryja Panna Częstochowska",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Jt 13,18bcde.19 (R. cf. 15,9d)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 19,25-27"
+   }
+  ]
+ },
+ "PL.melchior_grodziecki": {
+  "titulo": "Św. Melchior Grodziecki, prezbiter i męczennik",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 124(123),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ },
+ "PL.stanislaus_kostka": {
+  "titulo": "Św. Stanisław Kostka, zakonnik",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.faustina_kowalska_virgin": {
+  "titulo": "Św. Faustyna Kowalska, dziewica",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "PL.honorat_kozminski": {
+  "titulo": "Bł. Honorat Koźmiński, prezbiter",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.hedwig_of_silesia_religious": {
+  "titulo": "Św. Jadwiga Śląska, zakonnica",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 31,10-13.19-20.30-31"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 112(113),1-2.3-4.5a.6-7 (R. cf. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,14-30"
+   }
+  ]
+ },
+ "PL.john_cantius_priest": {
+  "titulo": "Św. Jan Kanty, prezbiter",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "PL.john_paul_ii_pope": {
+  "titulo": "Św. Jan Paweł II, papież",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ez 34,11-16"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 22(23),1-3a.3b-4.5.6 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-16"
+   }
+  ]
+ },
+ "PL.first_martyrs_of_poland": {
+  "titulo": "Święci Benedykt, Jan, Mateusz, Izaak i Krystyn, pierwsi męczennicy Polski",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 124(123),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ },
+ "PL.karolina_kozkowna": {
+  "titulo": "Bł. Karolina Kózkówna, dziewica i męczennica",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 124(123),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ },
+ "PL.rafal_kalinowski": {
+  "titulo": "Św. Rafał Kalinowski, prezbiter",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.9-10.11 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ }
+}
