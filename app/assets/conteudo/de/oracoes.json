@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Grundgebete"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Maria"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Im Lauf des Tages"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Heiliger Geist und Eucharistie"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Heilige und Engel"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litaneien und Lobpreis"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Reue und Vertrauen"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Für andere"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Kreuzzeichen",
+   "categoria": "essenciais",
+   "texto": "Im Namen des Vaters und des Sohnes und des Heiligen Geistes. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Vaterunser",
+   "categoria": "essenciais",
+   "texto": "Vater unser im Himmel, geheiligt werde dein Name. Dein Reich komme. Dein Wille geschehe, wie im Himmel so auf Erden. Unser tägliches Brot gib uns heute. Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern. Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Gegrüßet seist du, Maria",
+   "categoria": "essenciais",
+   "texto": "Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir. Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes, Jesus. Heilige Maria, Mutter Gottes, bitte für uns Sünder, jetzt und in der Stunde unseres Todes. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Ehre sei dem Vater",
+   "categoria": "essenciais",
+   "texto": "Ehre sei dem Vater und dem Sohn und dem Heiligen Geist. Wie im Anfang, so auch jetzt und alle Zeit und in Ewigkeit. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Glaubensbekenntnis",
+   "categoria": "essenciais",
+   "texto": "Ich glaube an Gott, den Vater, den Allmächtigen, den Schöpfer des Himmels und der Erde, und an Jesus Christus, seinen eingeborenen Sohn, unsern Herrn, empfangen durch den Heiligen Geist, geboren von der Jungfrau Maria, gelitten unter Pontius Pilatus, gekreuzigt, gestorben und begraben, hinabgestiegen in das Reich des Todes, am dritten Tage auferstanden von den Toten, aufgefahren in den Himmel; er sitzt zur Rechten Gottes, des allmächtigen Vaters; von dort wird er kommen, zu richten die Lebenden und die Toten. Ich glaube an den Heiligen Geist, die heilige katholische Kirche, Gemeinschaft der Heiligen, Vergebung der Sünden, Auferstehung der Toten und das ewige Leben. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mein Jesus",
+   "categoria": "essenciais",
+   "texto": "O mein Jesus, verzeih uns unsere Sünden, bewahre uns vor dem Feuer der Hölle und führe alle Seelen in den Himmel, besonders jene, die am meisten deiner Barmherzigkeit bedürfen."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Akt des Glaubens",
+   "categoria": "essenciais",
+   "texto": "Herr und Gott, ich glaube fest und bekenne alles und jedes, was die heilige katholische Kirche zu glauben lehrt. Denn du, o Gott, hast das alles geoffenbart, der du die ewige Wahrheit und Weisheit bist, die weder täuschen noch getäuscht werden kann. In diesem Glauben will ich leben und sterben. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Akt der Hoffnung",
+   "categoria": "essenciais",
+   "texto": "Herr und Gott, ich hoffe, dass ich durch deine Gnade die Vergebung aller Sünden und nach diesem Leben die ewige Seligkeit erlange. Denn du hast das versprochen, der du unendlich mächtig, treu, gütig und barmherzig bist. In dieser Hoffnung will ich leben und sterben. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Akt der Liebe",
+   "categoria": "essenciais",
+   "texto": "Herr und Gott, ich liebe dich über alles und meinen Nächsten um deinetwillen. Denn du bist das höchste, unendliche und vollkommenste Gut, das aller Liebe würdig ist. In dieser Liebe will ich leben und sterben. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve Regina",
+   "categoria": "nossa_senhora",
+   "texto": "Sei gegrüßt, o Königin, Mutter der Barmherzigkeit, unser Leben, unsre Wonne und unsre Hoffnung, sei gegrüßt! Zu dir rufen wir verbannte Kinder Evas. Zu dir seufzen wir trauernd und weinend in diesem Tal der Tränen. Wohlan denn, unsre Fürsprecherin, wende deine barmherzigen Augen uns zu, und nach diesem Elend zeige uns Jesus, die gebenedeite Frucht deines Leibes! O gütige, o milde, o süße Jungfrau Maria!\nV. Bitte für uns, heilige Gottesmutter.\nR. Dass wir würdig werden der Verheißungen Christi. Amen."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Unter deinen Schutz und Schirm",
+   "categoria": "nossa_senhora",
+   "texto": "Unter deinen Schutz und Schirm fliehen wir, o heilige Gottesgebärerin; verschmähe nicht unser Gebet in unseren Nöten, sondern errette uns jederzeit von allen Gefahren, o du glorreiche und gebenedeite Jungfrau. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Gedenke, o gütigste Jungfrau",
+   "categoria": "nossa_senhora",
+   "texto": "Gedenke, o gütigste Jungfrau Maria, es ist noch nie gehört worden, dass jemand, der zu dir seine Zuflucht nahm, deinen Beistand anrief und um deine Fürbitte flehte, von dir verlassen worden ist. Von diesem Vertrauen beseelt, nehme ich meine Zuflucht zu dir, o Jungfrau der Jungfrauen, meine Mutter, zu dir komme ich, vor dir stehe ich als ein sündiger Mensch. O Mutter des ewigen Wortes, verschmähe nicht meine Worte, sondern höre sie gnädig an und erhöre mich! Amen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Weihe an Maria",
+   "categoria": "nossa_senhora",
+   "texto": "O meine Herrin, o meine Mutter, ich schenke mich dir ganz, und zum Zeichen meiner Hingabe an dich weihe ich dir heute meine Augen, meine Ohren, meinen Mund, mein Herz und mein ganzes Wesen. Und weil ich so ganz dir gehöre, o unvergleichliche Mutter, bewahre und beschütze mich als dein Gut und Eigentum. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Lobgesang Marias, Lk 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Meine Seele preist die Größe des Herrn, und mein Geist jubelt über Gott, meinen Retter.\nDenn auf die Niedrigkeit seiner Magd hat er geschaut.\nSiehe, von nun an preisen mich selig alle Geschlechter!\nDenn der Mächtige hat Großes an mir getan, und sein Name ist heilig.\nEr erbarmt sich von Geschlecht zu Geschlecht über alle, die ihn fürchten.\nEr vollbringt mit seinem Arm machtvolle Taten: Er zerstreut, die im Herzen voll Hochmut sind;\ner stürzt die Mächtigen vom Thron und erhöht die Niedrigen.\nDie Hungernden beschenkt er mit seinen Gaben und lässt die Reichen leer ausgehn.\nEr nimmt sich seines Knechtes Israel an und denkt an sein Erbarmen,\ndas er unsern Vätern verheißen hat, Abraham und seinen Nachkommen auf ewig.\nEhre sei dem Vater und dem Sohn und dem Heiligen Geist. Wie im Anfang, so auch jetzt und alle Zeit und in Ewigkeit. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "O Maria, ohne Sünde empfangen",
+   "categoria": "nossa_senhora",
+   "texto": "O Maria, ohne Sünde empfangen, bitte für uns, die wir zu dir unsere Zuflucht nehmen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Aufopferung des Rosenkranzes",
+   "categoria": "nossa_senhora",
+   "texto": "Göttlicher Jesus, wir opfern dir diesen Rosenkranz auf, den wir beten wollen, und betrachten dabei die Geheimnisse unserer Erlösung. Gewähre uns durch die Fürsprache der Jungfrau Maria, der Mutter Gottes und unserer Mutter, die Tugenden, die wir brauchen, um ihn gut zu beten, und die Gnade, die Ablässe dieser heiligen Andacht zu gewinnen."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Danksagung",
+   "categoria": "nossa_senhora",
+   "texto": "Unendlichen Dank sagen wir dir, erhabene Königin, für die Wohltaten, die wir jeden Tag aus deinen freigebigen Händen empfangen. Nimm uns, jetzt und für immer, unter deinen mächtigen Schutz auf, und um dir noch mehr zu danken, grüßen wir dich mit einem Salve Regina."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "An die Muttergottes von Altötting",
+   "categoria": "nossa_senhora",
+   "texto": "Sei gegrüßt, Mutter der Gnaden von Altötting! Dir, Mutter, vertraue ich die Zukunft des Glaubens in diesem alten christlichen Land an; und eingedenk der Bedrängnisse des letzten furchtbaren Krieges, der besonders den Völkern Europas so tiefe Wunden zugefügt hat, vertraue ich Dir den Frieden in der Welt an. Unter diesen Völkern möge eine neue Ordnung entstehen, die sich auf die volle Achtung der Rechte einer jeden Nation und eines jeden Menschen in seiner Nation gründet, eine wahrhaft sittliche Ordnung, in der die Völker zusammenleben können wie in einer Familie durch den gebührenden Ausgleich von Gerechtigkeit und Freiheit. Dieses Gebet richte ich an Dich, Königin des Friedens und Spiegel der Gerechtigkeit. Amen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Aufopferung des Tages",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Göttliches Herz Jesu, ich opfere dir durch das unbefleckte Herz Mariens die Gebete, Werke und Leiden dieses Tages auf, zur Sühne für die Beleidigungen, die dir zugefügt werden, und für alle Anliegen, für die du dich auf dem Altar unaufhörlich hingibst. Besonders opfere ich sie dir auf in den Anliegen des Heiligen Vaters. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Beim Aufwachen",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mein Gott, ich danke dir für diesen neuen Tag und für die Ruhe der Nacht. Alles, was ich heute tue, geschehe zu deiner Ehre. Bewahre mich vor der Sünde, schenke mir Geduld mit allen Menschen und lehre mich, deine Gegenwart in jedem Augenblick zu erkennen. Maria, meine Mutter, begleite mich. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Vor den Aufgaben des Tages",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Herr, segne die Arbeit und die Aufgaben, die ich jetzt beginne. Schenke mir Schwung, Aufmerksamkeit und gute Laune, damit ich alles mit Liebe und Ehrlichkeit tue und meine Mühe dem Wohl meiner Familie und meiner Mitmenschen dient. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Beim Verlassen des Hauses",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Herr, behüte mein Gehen und mein Kommen. Begleite mich auf dem Weg, bewahre mich vor aller Gefahr und lass mich deinen Frieden zu denen tragen, denen ich begegne. Heiliger Schutzengel, beschütze mich. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Vor dem Essen",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Herr, segne uns und diese Gaben, die wir von deiner Güte nun empfangen, durch Christus, unsern Herrn. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Nach dem Essen",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Herr und Vater, wir danken dir für dieses Mahl. Du hast uns heute neu gestärkt. Hilf uns in deiner Kraft, dir und unseren Mitmenschen zu dienen. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Engel des Herrn (Angelus)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Der Engel des Herrn brachte Maria die Botschaft.\nR. Und sie empfing vom Heiligen Geist.\nGegrüßet seist du, Maria …\nV. Maria sprach: Siehe, ich bin die Magd des Herrn.\nR. Mir geschehe nach deinem Wort.\nGegrüßet seist du, Maria …\nV. Und das Wort ist Fleisch geworden.\nR. Und hat unter uns gewohnt.\nGegrüßet seist du, Maria …\nV. Bitte für uns, heilige Gottesmutter.\nR. Dass wir würdig werden der Verheißungen Christi.\nLasset uns beten. Allmächtiger Gott, gieße deine Gnade in unsere Herzen ein. Durch die Botschaft des Engels haben wir die Menschwerdung Christi, deines Sohnes, erkannt. Führe uns durch sein Leiden und Kreuz zur Herrlichkeit der Auferstehung. Darum bitten wir durch Christus, unsern Herrn. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Freu dich, du Himmelskönigin (Regina caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Freu dich, du Himmelskönigin, Halleluja!\nDen du zu tragen würdig warst, Halleluja,\ner ist auferstanden, wie er gesagt hat, Halleluja.\nBitt Gott für uns, Halleluja.\nV. Freu dich und frohlocke, Jungfrau Maria, Halleluja,\nR. denn der Herr ist wahrhaft auferstanden, Halleluja.\nLasset uns beten. Allmächtiger Gott, durch die Auferstehung deines Sohnes, unseres Herrn Jesus Christus, hast du die Welt mit Jubel erfüllt. Lass uns durch seine jungfräuliche Mutter Maria zur unvergänglichen Osterfreude gelangen. Darum bitten wir durch Christus, unsern Herrn. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Abendgebet",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mein Gott, am Ende dieses Tages danke ich dir für alle Wohltaten, die ich von deiner Güte empfangen habe.\nIch bitte um Verzeihung für das Böse, das ich getan habe, und für das Gute, das ich unterlassen habe. Es tut mir von Herzen leid, und ich nehme mir vor, mit deiner Gnade morgen besser zu sein.\nBehüte mich in dieser Nacht, mich und alle, die ich liebe. Schenke den Müden Ruhe, den Kranken Linderung und den Verstorbenen den ewigen Frieden.\nIn deine Hände, Herr, befehle ich meinen Geist. Unsere liebe Frau und mein Schutzengel mögen über mich wachen. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Komm, Heiliger Geist",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Komm, Heiliger Geist, erfülle die Herzen deiner Gläubigen und entzünde in ihnen das Feuer deiner Liebe.\nV. Sende aus deinen Geist, und alles wird neu geschaffen werden.\nR. Und du wirst das Angesicht der Erde erneuern.\nLasset uns beten. Gott, du hast die Herzen deiner Gläubigen durch die Erleuchtung des Heiligen Geistes gelehrt. Gib, dass wir in diesem Geist erkennen, was recht ist, und allezeit seinen Trost und seine Hilfe erfahren. Darum bitten wir durch Christus, unsern Herrn. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Um die Gaben des Heiligen Geistes",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Heiliger Geist, der du vom Vater und vom Sohn ausgehst, komm und wohne in mir. Schenke mir Weisheit, das Gute zu wählen, Einsicht, das Wort Gottes zu verstehen, Rat in Zweifeln, Stärke in Prüfungen, Erkenntnis, die Dinge so zu sehen, wie Gott sie sieht, Frömmigkeit, um mit Liebe zu beten, und Gottesfurcht, damit ich mich nie von ihm entferne. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Seele Christi",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Seele Christi, heilige mich!\nLeib Christi, rette mich!\nBlut Christi, tränke mich!\nWasser der Seite Christi, wasche mich!\nLeiden Christi, stärke mich!\nO guter Jesus, erhöre mich!\nBirg in deinen Wunden mich!\nVon dir lass nimmer scheiden mich!\nVor dem bösen Feind beschütze mich!\nIn meiner Todesstunde rufe mich!\nZu dir zu kommen, heiße mich,\nmit deinen Heiligen zu loben dich\nin deinem Reiche ewiglich! Amen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Geistliche Kommunion",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mein Jesus, ich glaube, dass du im Allerheiligsten Sakrament des Altares gegenwärtig bist. Ich liebe dich über alles und verlange danach, dich in meiner Seele zu empfangen. Weil ich dich jetzt nicht sakramental empfangen kann, komm wenigstens geistlich in mein Herz. Wie wenn ich dich schon empfangen hätte, umarme ich dich und vereine mich ganz mit dir. Lass nicht zu, dass ich mich jemals von dir trenne. Amen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Gebet des Engels (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mein Gott, ich glaube an Dich, ich bete Dich an, ich hoffe auf Dich und ich liebe Dich. Ich bitte Dich um Verzeihung für jene, die an Dich nicht glauben, Dich nicht anbeten, auf Dich nicht hoffen und Dich nicht lieben."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Dank und Lobpreis",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Dank und Lobpreis sei allezeit dem allerheiligsten und göttlichsten Sakrament."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Vor der Messe",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Herr Jesus, ich darf an der heiligen Messe teilnehmen, dem Gedächtnis deines Leidens, deines Todes und deiner Auferstehung. Öffne mein Herz, damit ich dein Wort höre, mich mit deinem Opfer vereine und dich mit Glauben und Liebe empfange. Nimm die Zerstreuungen von mir und lass mich dir ähnlicher aus deinem Haus gehen. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Nach der Kommunion",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Herr Jesus, ich bete dich an, der du in mir gegenwärtig bist, und danke dir, dass du in mein Herz gekommen bist. Bleibe bei mir, stärke meinen Glauben und hilf mir, heute als dein Jünger zu leben. Ich vertraue dir mein Leben, meine Familie und alle meine Anliegen an. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Vor dem Allerheiligsten",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Herr Jesus, in der Eucharistie wahrhaft gegenwärtig, ich bete dich an und liebe dich. Hier bin ich vor dir, mit allem, was ich bin und was ich im Herzen trage. Sieh auf mich, tröste mich und lehre mich, bei dir zu bleiben. Gepriesen seist du in Ewigkeit. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Schutzengel",
+   "categoria": "santos_anjos",
+   "texto": "Engel Gottes, mein Beschützer, Gott hat dich gesandt, mich zu begleiten. Erleuchte, beschütze, leite und führe mich. Amen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "An den heiligen Erzengel Michael",
+   "categoria": "santos_anjos",
+   "texto": "Heiliger Erzengel Michael, verteidige uns im Kampf. Gegen die Bosheit und die Nachstellungen des Teufels sei unser Schutz. „Gott gebiete ihm“, so bitten wir flehentlich. Du aber, Fürst der himmlischen Heerscharen, stoße den Satan und die anderen bösen Geister, die in der Welt umherschleichen, um die Seelen zu verderben, durch die Kraft Gottes in die Hölle. Amen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "An den heiligen Josef",
+   "categoria": "santos_anjos",
+   "texto": "Zu dir, heiliger Josef, nehmen wir in unserer Not unsere Zuflucht, und nachdem wir den Beistand deiner heiligsten Braut erfleht haben, bitten wir voll Vertrauen auch um deinen Schutz. Um des heiligen Bandes der Liebe willen, das dich mit der unbefleckten Jungfrau und Gottesmutter verbunden hat, und um der väterlichen Liebe willen, die du zum Jesuskind hattest, flehen wir dich an: Blicke gnädig auf das Erbe, das Jesus Christus mit seinem Blut erworben hat, und hilf uns in unseren Nöten mit deiner Macht und Stärke. Beschütze, du fürsorglicher Hüter der Heiligen Familie, das auserwählte Geschlecht Jesu Christi. Halte fern von uns, liebender Vater, die Pest des Irrtums und des Lasters. Steh uns vom Himmel aus bei, du unser starker Beschützer, im Kampf gegen die Macht der Finsternis. Und wie du einst das bedrohte Leben des Jesuskindes vor dem Tod gerettet hast, so verteidige jetzt die heilige Kirche Gottes gegen die Nachstellungen ihrer Feinde und gegen alle Widrigkeit. Nimm jeden von uns unter deinen beständigen Schutz, damit wir nach deinem Beispiel und mit deiner Hilfe tugendhaft leben, fromm sterben und im Himmel die ewige Seligkeit erlangen. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "An den heiligen Antonius",
+   "categoria": "santos_anjos",
+   "texto": "Ruhmreicher heiliger Antonius, Freund der Armen und der Bedrängten, du hast das Wort Gottes so sehr geliebt, tritt für uns bei Jesus ein. Erwirke uns die Gnade, die wir brauchen, wenn sie dem Heil unserer Seele dient, und hilf uns, wiederzufinden, was wir verloren haben, vor allem den Glauben, den Frieden und die Liebe. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "An den heiligen Judas Thaddäus",
+   "categoria": "santos_anjos",
+   "texto": "Heiliger Judas Thaddäus, Apostel Jesu, zu dir kommen die, die in großer Not sind. Sieh auf mich in dieser schweren Stunde und trage Gott meine Bitte vor. Lass mich den Willen des Vaters voll Vertrauen annehmen und nie die Hoffnung verlieren. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "An den heiligen Benedikt",
+   "categoria": "santos_anjos",
+   "texto": "Ruhmreicher heiliger Benedikt, Vater der Mönche und Meister des Gebets, du hast gelehrt, der Liebe zu Christus nichts vorzuziehen. Beschütze uns vor den Nachstellungen des Feindes. Bewahre unser Haus vor allem Bösen und lehre uns, Gebet und Arbeit in Frieden und Demut zu verbinden. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "An den Heiligen des Tages",
+   "categoria": "santos_anjos",
+   "texto": "Gütiger Gott, du schenkst uns die Heiligen als Beispiel im Leben und als Freunde im Himmel. Ich danke dir für den Heiligen, dessen wir heute gedenken. Gib mir auf seine Fürsprache, seine Tugenden nachzuahmen und Jesus treu zu folgen, bis ich in dein Haus gelange, wo alle Heiligen dich in Ewigkeit loben. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Lauretanische Litanei",
+   "categoria": "ladainhas_louvores",
+   "texto": "Herr, erbarme dich.\nChristus, erbarme dich.\nHerr, erbarme dich.\nChristus, höre uns.\nChristus, erhöre uns.\nGott Vater im Himmel, erbarme dich unser.\nGott Sohn, Erlöser der Welt, erbarme dich unser.\nGott Heiliger Geist, erbarme dich unser.\nHeilige Dreifaltigkeit, ein einiger Gott, erbarme dich unser.\nHeilige Maria, bitte für uns.\nHeilige Mutter Gottes,\nHeilige Jungfrau der Jungfrauen,\nMutter Christi,\nMutter der Kirche,\nMutter der göttlichen Gnade,\nMutter der Hoffnung,\nReine Mutter,\nKeusche Mutter,\nUnversehrte Mutter,\nUnbefleckte Mutter,\nLiebenswürdige Mutter,\nWunderbare Mutter,\nMutter des guten Rates,\nMutter des Schöpfers,\nMutter des Erlösers,\nMutter der Barmherzigkeit,\nWeise Jungfrau,\nEhrwürdige Jungfrau,\nLobwürdige Jungfrau,\nMächtige Jungfrau,\nGütige Jungfrau,\nGetreue Jungfrau,\nSpiegel der göttlichen Heiligkeit,\nSitz der Weisheit,\nUrsache unserer Freude,\nTempel des Heiligen Geistes,\nTabernakel der ewigen Herrlichkeit,\nWohnung, ganz Gott geweiht,\nGeheimnisvolle Rose,\nTurm Davids,\nElfenbeinerner Turm,\nGoldenes Haus,\nArche des Bundes,\nPforte des Himmels,\nMorgenstern,\nHeil der Kranken,\nZuflucht der Sünder,\nHilfe der Migranten,\nTrösterin der Betrübten,\nHilfe der Christen,\nKönigin der Engel,\nKönigin der Patriarchen,\nKönigin der Propheten,\nKönigin der Apostel,\nKönigin der Märtyrer,\nKönigin der Bekenner,\nKönigin der Jungfrauen,\nKönigin aller Heiligen,\nKönigin, ohne Makel der Erbsünde empfangen,\nKönigin, in den Himmel aufgenommen,\nKönigin des heiligen Rosenkranzes,\nKönigin der Familien,\nKönigin des Friedens,\nLamm Gottes, du nimmst hinweg die Sünden der Welt, verschone uns, o Herr.\nLamm Gottes, du nimmst hinweg die Sünden der Welt, erhöre uns, o Herr.\nLamm Gottes, du nimmst hinweg die Sünden der Welt, erbarme dich unser, o Herr.\nV. Bitte für uns, o heilige Gottesmutter.\nR. Auf dass wir würdig werden der Verheißungen Christi.\nGütiger Gott, du hast allen Menschen Maria zur Mutter gegeben; höre auf ihre Fürsprache; nimm von uns die Traurigkeit dieser Zeit, dereinst aber gib uns die ewige Freude. Durch Christus, unsern Herrn. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (Dich, Gott, loben wir)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Dich, Gott, loben wir, dich, Herr, preisen wir.\nDir, dem ewigen Vater, huldigt das Erdenrund.\nDir rufen die Engel alle, dir Himmel und Mächte insgesamt,\ndie Kerubim dir und die Serafim, mit niemals endender Stimme zu:\nHeilig, heilig, heilig der Herr, der Gott der Scharen!\nVoll sind Himmel und Erde von deiner hohen Herrlichkeit.\nDich preist der glorreiche Chor der Apostel;\ndich der Propheten lobwürdige Zahl;\ndich der Märtyrer leuchtendes Heer;\ndich preist über das Erdenrund die heilige Kirche:\ndich, den Vater unermessbarer Majestät;\ndeinen wahren und einzigen Sohn;\nund den Heiligen Fürsprecher Geist.\nDu König der Herrlichkeit, Christus.\nDu bist des Vaters allewiger Sohn.\nDu hast der Jungfrau Schoß nicht verschmäht,\nbist Mensch geworden, den Menschen zu befreien.\nDu hast bezwungen des Todes Stachel\nund denen, die glauben, die Reiche der Himmel aufgetan.\nDu sitzest zur Rechten Gottes in deines Vaters Herrlichkeit.\nAls Richter, so glauben wir, kehrst du einst wieder.\nDich bitten wir denn, komm deinen Dienern zu Hilfe,\ndie du erlöst mit kostbarem Blut.\nIn der ewigen Herrlichkeit zähle uns deinen Heiligen zu."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Gepriesen sei das Allerheiligste",
+   "categoria": "ladainhas_louvores",
+   "texto": "Gepriesen und gelobt sei das Allerheiligste Sakrament der Eucharistie, Frucht des heiligen Leibes der reinsten Jungfrau Maria. Amen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Gotteslob (Gepriesen sei Gott)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Gepriesen sei Gott.\nGepriesen sei sein heiliger Name.\nGepriesen sei Jesus Christus, wahrer Gott und wahrer Mensch.\nGepriesen sei der Name Jesu.\nGepriesen sei sein heiligstes Herz.\nGepriesen sei sein kostbarstes Blut.\nGepriesen sei Jesus im Allerheiligsten Sakrament des Altares.\nGepriesen sei der Heilige Geist, der Beistand.\nGepriesen sei die große Mutter Gottes, Maria, die Allerheiligste.\nGepriesen sei ihre heilige und unbefleckte Empfängnis.\nGepriesen sei ihre glorreiche Aufnahme in den Himmel.\nGepriesen sei der Name Mariens, der Jungfrau und Mutter.\nGepriesen sei der heilige Josef, ihr keuschester Bräutigam.\nGepriesen sei Gott in seinen Engeln und in seinen Heiligen."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Akt der Reue",
+   "categoria": "arrependimento_confianca",
+   "texto": "Mein Gott, aus ganzem Herzen bereue ich alle meine Sünden, nicht nur wegen der gerechten Strafen, die ich dafür verdient habe, sondern vor allem, weil ich dich beleidigt habe, das höchste Gut, das würdig ist, über alles geliebt zu werden. Darum nehme ich mir fest vor, mit Hilfe deiner Gnade nicht mehr zu sündigen und die Gelegenheiten zur Sünde zu meiden. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Friedensgebet (zugeschrieben dem heiligen Franziskus)",
+   "categoria": "arrependimento_confianca",
+   "texto": "Herr, mach mich zu einem Werkzeug deines Friedens,\ndass ich liebe, wo man hasst;\ndass ich verzeihe, wo man beleidigt;\ndass ich verbinde, wo Streit ist;\ndass ich die Wahrheit sage, wo Irrtum ist;\ndass ich Glauben bringe, wo Zweifel droht;\ndass ich Hoffnung wecke, wo Verzweiflung quält;\ndass ich Licht entzünde, wo Finsternis regiert;\ndass ich Freude bringe, wo der Kummer wohnt.\nHerr, lass mich trachten,\nnicht, dass ich getröstet werde, sondern dass ich tröste;\nnicht, dass ich verstanden werde, sondern dass ich verstehe;\nnicht, dass ich geliebt werde, sondern dass ich liebe.\nDenn wer sich hingibt, der empfängt;\nwer sich selbst vergisst, der findet;\nwer verzeiht, dem wird verziehen;\nund wer stirbt, der erwacht zum ewigen Leben."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Jesus, sanft und demütig",
+   "categoria": "arrependimento_confianca",
+   "texto": "Jesus, sanft und demütig von Herzen, bilde unser Herz nach deinem Herzen."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Vor der Beichte",
+   "categoria": "arrependimento_confianca",
+   "texto": "Herr, du willst nicht den Tod des Sünders, sondern dass er umkehrt und lebt. Erleuchte mein Gewissen, damit ich meine Sünden erkenne. Schenke mir echte Reue, den Mut, sie aufrichtig zu bekennen, und den festen Vorsatz, nicht mehr zu sündigen. Ich vertraue auf dein Erbarmen, das größer ist als alle meine Fehler. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Gebet des Vertrauens",
+   "categoria": "arrependimento_confianca",
+   "texto": "Herr, ich lege mich in deine Hände. Du kennst meine Sorgen besser als ich. Wenn ich deine Wege nicht verstehe, schenke mir die Gnade zu vertrauen; wenn die Angst mich bedrängt, erinnere mich daran, dass du Vater bist und mich nie verlässt. Dein Wille geschehe, heute und allezeit. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "In der Stunde der Not",
+   "categoria": "arrependimento_confianca",
+   "texto": "Herr, ich bin in Not, und mein Herz ist schwer. Komm mir zu Hilfe, eile, mir beizustehen. Beruhige meine Seele, gib mir Kraft, diese Stunde zu bestehen, und lass nicht zu, dass ich den Glauben verliere. Mutter der Schmerzen, bleibe bei mir. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Ewige Ruhe",
+   "categoria": "pelos_outros",
+   "texto": "Herr, gib ihnen die ewige Ruhe, und das ewige Licht leuchte ihnen.\nLass sie ruhen in Frieden. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Für die Verstorbenen",
+   "categoria": "pelos_outros",
+   "texto": "Herr, Gott der Lebenden, wir empfehlen dir unsere Verstorbenen, besonders die, die uns am liebsten waren. Vergib ihnen die Fehler, die sie aus menschlicher Schwäche begangen haben, und nimm sie auf in dein Licht. Tröste die, die um sie weinen, und bewahre in uns die Hoffnung auf die Auferstehung, wenn wir alle bei dir vereint sein werden. Durch Christus, unsern Herrn. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Für die Familie",
+   "categoria": "pelos_outros",
+   "texto": "Herr, segne unsere Familie. Mache unser Haus zu einem Ort des Friedens, der Vergebung und des Gebets. Beschütze die, die nah sind, und die, die fern sind, heile die Wunden zwischen uns und schenke uns Geduld miteinander. Heilige Familie von Nazaret, Jesus, Maria und Josef, seid unser Vorbild und unser Halt. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Für Kinder und Enkel",
+   "categoria": "pelos_outros",
+   "texto": "Vater im Himmel, ich vertraue dir meine Kinder und Enkel an. Bewahre sie vor allem Bösen, führe sie auf dem Weg des Guten und erhalte ihnen den Glauben. Wo ich nicht sein kann, sei du da. Maria, hülle sie in deinen Mantel. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Für die Kranken",
+   "categoria": "pelos_outros",
+   "texto": "Herr Jesus, du bist durch die Welt gegangen, hast Gutes getan und die Kranken geheilt. Sieh gütig auf die Kranken, besonders auf die, die ich dir jetzt anvertraue. Schenke ihnen Linderung im Schmerz, Geduld im Leiden und, wenn es dein Wille ist, die Gesundheit des Leibes. Stärke die, die für sie sorgen. Maria, Heil der Kranken, bitte für sie. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Für alte Menschen und für die, die allein leben",
+   "categoria": "pelos_outros",
+   "texto": "Herr, du verlässt deine Kinder nie. Denke an die alten Menschen, an die, die allein leben, und an die, die sich vergessen fühlen. Sei du ihre Gesellschaft, schenke ihnen Mut und Frieden und wecke in uns Fürsorge und Dankbarkeit für die, die uns so viel gegeben haben. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Für den Papst und für die Kirche",
+   "categoria": "pelos_outros",
+   "texto": "Herr, beschütze deine Kirche. Erleuchte und stärke den Papst, die Bischöfe, die Priester und die Diakone, damit sie Hirten nach deinem Herzen sind. Rufe viele junge Menschen zum Priestertum und zum geweihten Leben, und mache uns alle zu treuen Jüngern und Boten deiner Liebe. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Für den Frieden",
+   "categoria": "pelos_outros",
+   "texto": "Herr, Gott des Friedens, sieh auf die Welt, die von Gewalt und Spaltung verwundet ist. Bekehre die Herzen, gib den Regierenden ein, Gerechtigkeit zu suchen, und tröste die Opfer von Kriegen und Konflikten. Mache mich in meinem Haus und in meiner Straße zu einem Menschen, der Frieden stiftet. Amen."
+  }
+ ]
+}
