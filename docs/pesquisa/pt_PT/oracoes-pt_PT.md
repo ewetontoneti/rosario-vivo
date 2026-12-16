@@ -64,3 +64,10 @@ Todas as outras orações (Oferecimento, Agradecimento, Ato de fé/esperança/ca
 - **Rainha do Céu:** D1 "Porque Aquele que merecestes trazer em Vosso ventre" e "Alegrai-vos e exultai, ó Virgem Maria".
 - Letras maiúsculas de reverência ("Vós", "Vosso") variam entre fontes; só foram usadas onde as duas fontes coincidem.
 - Tratamento: textos de oração já usam "vós" (igual em Portugal). Nos textos dos santos, a 2.ª pessoa passou de "você" para "tu".
+
+## Oração a Nossa Senhora de Fátima (`nossa_senhora_aparecida`) — conferência 16/12
+- Texto NOSSO anterior substituído pela oração do Papa Francisco na Capelinha das Aparições (12/05/2017), parte final ("Salve, Mãe do Senhor… a Ti me entrego… Amen").
+- Estado: **UMA FONTE** (vatican.va): https://www.vatican.va/content/francesco/pt/prayers/documents/papa-francesco_preghiere_20170512_fatima.html (o PDF de press.vatican.va é a mesma origem). Segunda fonte independente (rr.pt, opusdei.org) devolveu 403 ou sem texto; pendente.
+- Novena (mesmo id): retiradas estimativas de multidão, nº de peregrinos, idade/dia de morte da Lúcia, detalhes da prisão em Ourém.
+- fatima.pt "Orações de Fátima": só o PDF binário abriu, sem texto; sem Consagração do Santuário.
+- Cinco Chagas: sem fonte para leituras próprias (opusdei.org dá Jo 19,28-37, diferente da nossa Jo 19,31-37); entrada própria retirada, usa "común".
