@@ -4,6 +4,7 @@ import 'dart:ui' show Locale;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/audio_port.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../rosary/church_mode.dart';
 import '../rosary/rosary_content.dart';
@@ -174,7 +175,9 @@ class RosaryAudioController extends Notifier<AudioPlayback> {
 
   void _show(RosaryStep step, {required bool playing}) {
     final content = ref.read(rosaryContentProvider).value;
-    final l = lookupAppLocalizations(const Locale('pt'));
+    final l = lookupAppLocalizations(
+      Locale(ref.read(appLanguageProvider).name),
+    );
     final title = content == null
         ? ''
         : step.announce

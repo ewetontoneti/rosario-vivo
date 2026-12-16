@@ -102,15 +102,15 @@
   },
   {
    "id": "lembrai_vos",
-   "titulo": "Acordaos",
+   "titulo": "Acuérdate",
    "categoria": "nossa_senhora",
-   "texto": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a tu protección, implorando tu asistencia y reclamando tu socorro, haya sido abandonado de ti. Animado con esta confianza, a ti también acudo, oh Madre, Virgen de las vírgenes, y aunque gimiendo bajo el peso de mis pecados, me atrevo a comparecer ante tu presencia soberana. No deseches mis humildes súplicas, oh Madre del Verbo divino, antes bien, escúchalas y acógelas benignamente. Amén."
+   "texto": "Acuérdate, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a tu protección, implorando tu asistencia y reclamando tu socorro, haya sido abandonado de ti. Animado con esta confianza, a ti también acudo, oh Madre, Virgen de las vírgenes, y aunque gimiendo bajo el peso de mis pecados, me atrevo a comparecer ante tu presencia soberana. No deseches mis humildes súplicas, oh Madre del Verbo divino, antes bien, escúchalas y acógelas benignamente. Amén."
   },
   {
    "id": "consagracao_a_nossa_senhora",
    "titulo": "Consagración a Nuestra Señora",
    "categoria": "nossa_senhora",
-   "texto": "Oh Señora mía, oh Madre mía, yo me ofrezco enteramente a ti y, en prueba de mi filial afecto, te consagro en este día mis ojos, mis oídos, mi lengua, mi corazón y, en una palabra, todo mi ser. Ya que soy todo tuyo, oh Madre de bondad, guárdame y defiéndeme como cosa y posesión tuya. Amén."
+   "texto": "Oh Señora mía, oh Madre mía, yo me entrego del todo a ti y, en prueba de mi filial afecto, te consagro en este día mis ojos, mis oídos, mi lengua y mi corazón, en una palabra, todo mi ser. Ya que soy todo tuyo, oh Madre de bondad, guárdame y protégeme como hijo tuyo. Amén."
   },
   {
    "id": "magnificat",
@@ -146,7 +146,7 @@
    "id": "oferecimento_do_dia",
    "titulo": "Ofrecimiento del día",
    "categoria": "ao_longo_do_dia",
-   "texto": "Divino Corazón de Jesús, te ofrezco, por medio del Corazón Inmaculado de María, las oraciones, obras y sufrimientos de este día, en reparación de las ofensas que recibes y por todas las intenciones por las que te inmolas continuamente en el altar. Te lo ofrezco, de modo particular, por las intenciones del Santo Padre. Amén."
+   "texto": "Divino Corazón de Jesús, te ofrezco, por medio del Corazón Inmaculado de María, las oraciones, obras y sufrimientos de este día, en reparación de las ofensas que recibes y por todas las intenciones por las que te inmolas continuamente en el altar. Te los ofrezco, en particular, por las intenciones del Santo Padre. Amén."
   },
   {
    "id": "oracao_ao_acordar",
@@ -158,7 +158,7 @@
    "id": "oracao_antes_do_trabalho",
    "titulo": "Antes de las tareas del día",
    "categoria": "ao_longo_do_dia",
-   "texto": "Señor, bendice el trabajo y las tareas que voy a comenzar. Dame disposición, atención y buen ánimo, para que lo haga todo con amor y honradez, y que mi esfuerzo sirva al bien de mi familia y de mis hermanos. Amén."
+   "texto": "Señor, bendice el trabajo y las tareas que voy a comenzar. Dame fuerzas, atención y buen ánimo, para que lo haga todo con amor y honradez, y que mi esfuerzo sirva al bien de mi familia y de mis hermanos. Amén."
   },
   {
    "id": "oracao_ao_sair_de_casa",
@@ -170,13 +170,13 @@
    "id": "antes_da_refeicao",
    "titulo": "Antes de la comida",
    "categoria": "ao_longo_do_dia",
-   "texto": "Bendícenos, Señor, y bendice estos alimentos que por tu bondad vamos a tomar. Por Jesucristo, nuestro Señor. Amén."
+   "texto": "Bendícenos, Señor, y bendice estos alimentos que por tu bondad vamos a tomar. Amén."
   },
   {
    "id": "depois_da_refeicao",
    "titulo": "Después de la comida",
    "categoria": "ao_longo_do_dia",
-   "texto": "Te damos gracias, Dios todopoderoso, por todos tus beneficios, tú que vives y reinas por los siglos de los siglos. Amén."
+   "texto": "Te damos gracias por todos tus beneficios, Dios todopoderoso, que vives y reinas por los siglos de los siglos. Amén."
   },
   {
    "id": "angelus",
@@ -200,7 +200,7 @@
    "id": "vinde_espirito_santo",
    "titulo": "Ven, Espíritu Santo",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor.\nV. Envía tu Espíritu y todo será creado.\nR. Y repuebla la faz de la tierra.\nOremos. Oh Dios, que has iluminado los corazones de tus hijos con la luz del Espíritu Santo; háznos dóciles a sus inspiraciones, para gustar siempre el bien y gozar de su consuelo. Por Jesucristo nuestro Señor. Amén."
+   "texto": "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor.\nV. Envía tu Espíritu y todo será creado.\nR. Y repuebla la faz de la tierra.\nOremos. Oh Dios, que has iluminado los corazones de tus hijos con la luz del Espíritu Santo; haznos dóciles a sus inspiraciones, para gustar siempre el bien y gozar de su consuelo. Por Jesucristo nuestro Señor. Amén."
   },
   {
    "id": "pedido_dos_dons",
@@ -218,7 +218,7 @@
    "id": "comunhao_espiritual",
    "titulo": "Comunión espiritual",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Creo, Jesús mío, que estás realmente presente en el Santísimo Sacramento del altar. Te amo sobre todas las cosas y deseo recibirte en mi alma. Como ahora no puedo recibirte sacramentalmente, ven al menos espiritualmente a mi corazón. Como si ya te hubiese recibido, te abrazo y me uno del todo a ti. No permitas que jamás me aparte de ti. Amén."
+   "texto": "Creo, Jesús mío, que estás real y verdaderamente en el cielo y en el Santísimo Sacramento del Altar. Te amo sobre todas las cosas y deseo vivamente recibirte dentro de mi alma, pero no pudiendo hacerlo ahora sacramentalmente, ven al menos espiritualmente a mi corazón. Y como si ya te hubiese recibido, te abrazo y me uno del todo a ti. Señor, no permitas que jamás me aparte de ti. Amén."
   },
   {
    "id": "oracao_do_anjo_de_fatima",
@@ -230,7 +230,7 @@
    "id": "gracas_e_louvores",
    "titulo": "Gracias y alabanzas",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Gracias y alabanzas se den a todas horas al Santísimo y Divinísimo Sacramento."
+   "texto": "Gracias y alabanzas se den a cada momento al Santísimo y Divinísimo Sacramento."
   },
   {
    "id": "antes_da_missa",
@@ -278,7 +278,7 @@
    "id": "sao_judas_tadeu",
    "titulo": "A San Judas Tadeo",
    "categoria": "santos_anjos",
-   "texto": "San Judas Tadeo, apóstol de Jesús, a ti recurren los que están en gran aflicción. Mírame en este momento difícil y presenta a Dios mi petición. Que acepte con confianza la voluntad del Padre y nunca pierda la esperanza. Amén."
+   "texto": "Apóstol gloriosísimo de Nuestro Señor Jesucristo, aclamado por los fieles con el dulce título de abogado de los casos desesperados, hazme sentir tu poderosa intercesión aliviando la gravísima necesidad en que me encuentro. Por el estrecho parentesco que te hace primo hermano de Nuestro Señor Jesucristo, por las privaciones y fatigas que por Él sufriste, por el heroico martirio que aceptaste gustoso por su amor, por la promesa que el divino Salvador hizo a santa Brígida de consolar a los fieles que acudiesen a tu poderosa intercesión, obtén del Dios de las misericordias y de su Madre Santísima la gracia que con ilimitada confianza te pido a ti, Padre mío bondadosísimo, seguro que me la obtendrás siempre que convenga a la gloria de Dios y bien de mi alma. Así sea.\nGlorioso apóstol san Judas Tadeo, ruega por nosotros. (Repetir 3 veces)"
   },
   {
    "id": "sao_bento",
@@ -296,7 +296,7 @@
    "id": "ladainha_nossa_senhora",
    "titulo": "Letanías de Nuestra Señora",
    "categoria": "ladainhas_louvores",
-   "texto": "Señor, ten piedad.\nCristo, ten piedad.\nSeñor, ten piedad.\nCristo, óyenos.\nCristo, escúchanos.\nDios, Padre celestial, ten misericordia de nosotros.\nDios, Hijo, Redentor del mundo, ten misericordia de nosotros.\nDios, Espíritu Santo, ten misericordia de nosotros.\nSantísima Trinidad, un solo Dios, ten misericordia de nosotros.\nSanta María, ruega por nosotros.\nSanta Madre de Dios,\nSanta Virgen de las vírgenes,\nMadre de Cristo,\nMadre de la Iglesia,\nMadre de la misericordia,\nMadre de la divina gracia,\nMadre de la esperanza,\nMadre purísima,\nMadre castísima,\nMadre siempre virgen,\nMadre inmaculada,\nMadre amable,\nMadre admirable,\nMadre del buen consejo,\nMadre del Creador,\nMadre del Salvador,\nVirgen prudentísima,\nVirgen digna de veneración,\nVirgen digna de alabanza,\nVirgen poderosa,\nVirgen clemente,\nVirgen fiel,\nEspejo de justicia,\nTrono de la sabiduría,\nCausa de nuestra alegría,\nVaso espiritual,\nVaso digno de honor,\nVaso de insigne devoción,\nRosa mística,\nTorre de David,\nTorre de marfil,\nCasa de oro,\nArca de la Alianza,\nPuerta del cielo,\nEstrella de la mañana,\nSalud de los enfermos,\nRefugio de los pecadores,\nConsoladora de los migrantes,\nConsoladora de los afligidos,\nAuxilio de los cristianos,\nReina de los ángeles,\nReina de los patriarcas,\nReina de los profetas,\nReina de los apóstoles,\nReina de los mártires,\nReina de los confesores,\nReina de las vírgenes,\nReina de todos los santos,\nReina concebida sin pecado original,\nReina asunta al cielo,\nReina del Santísimo Rosario,\nReina de la familia,\nReina de la paz,\nCordero de Dios, que quitas el pecado del mundo, perdónanos, Señor.\nCordero de Dios, que quitas el pecado del mundo, escúchanos, Señor.\nCordero de Dios, que quitas el pecado del mundo, ten misericordia de nosotros.\nV. Ruega por nosotros, santa Madre de Dios.\nR. Para que seamos dignos de las promesas de Cristo.\nOremos. Te rogamos nos concedas, Señor Dios nuestro, gozar de continua salud de alma y cuerpo, y por la gloriosa intercesión de la bienaventurada siempre Virgen María, vernos libres de las tristezas de la vida presente y disfrutar de las alegrías eternas. Por Cristo nuestro Señor. Amén."
+   "texto": "Señor, ten piedad.\nCristo, ten piedad.\nSeñor, ten piedad.\nCristo, óyenos.\nCristo, escúchanos.\nDios, Padre celestial, ten misericordia de nosotros.\nDios, Hijo, Redentor del mundo, ten misericordia de nosotros.\nDios, Espíritu Santo, ten misericordia de nosotros.\nSantísima Trinidad, un solo Dios, ten misericordia de nosotros.\nSanta María, ruega por nosotros.\nSanta Madre de Dios,\nSanta Virgen de las vírgenes,\nMadre de Cristo,\nMadre de la Iglesia,\nMadre de la misericordia,\nMadre de la divina gracia,\nMadre de la esperanza,\nMadre purísima,\nMadre castísima,\nMadre siempre virgen,\nMadre inmaculada,\nMadre amable,\nMadre admirable,\nMadre del buen consejo,\nMadre del Creador,\nMadre del Salvador,\nVirgen prudentísima,\nVirgen digna de veneración,\nVirgen digna de alabanza,\nVirgen poderosa,\nVirgen clemente,\nVirgen fiel,\nEspejo de justicia,\nTrono de la sabiduría,\nCausa de nuestra alegría,\nVaso espiritual,\nVaso digno de honor,\nVaso de insigne devoción,\nRosa mística,\nTorre de David,\nTorre de marfil,\nCasa de oro,\nArca de la Alianza,\nPuerta del cielo,\nEstrella de la mañana,\nSalud de los enfermos,\nRefugio de los pecadores,\nConsuelo de los migrantes,\nConsoladora de los afligidos,\nAuxilio de los cristianos,\nReina de los ángeles,\nReina de los patriarcas,\nReina de los profetas,\nReina de los apóstoles,\nReina de los mártires,\nReina de los confesores,\nReina de las vírgenes,\nReina de todos los santos,\nReina concebida sin pecado original,\nReina asunta a los cielos,\nReina del Santísimo Rosario,\nReina de la familia,\nReina de la paz,\nCordero de Dios, que quitas el pecado del mundo, perdónanos, Señor.\nCordero de Dios, que quitas el pecado del mundo, escúchanos, Señor.\nCordero de Dios, que quitas el pecado del mundo, ten misericordia de nosotros.\nV. Ruega por nosotros, santa Madre de Dios.\nR. Para que seamos dignos de las promesas de Cristo.\nOremos. Te rogamos nos concedas, Señor Dios nuestro, gozar de continua salud de alma y cuerpo, y por la gloriosa intercesión de la bienaventurada siempre Virgen María, vernos libres de las tristezas de la vida presente y disfrutar de las alegrías eternas. Por Cristo nuestro Señor. Amén."
   },
   {
    "id": "te_deum",
@@ -308,13 +308,13 @@
    "id": "bendito",
    "titulo": "Bendito y alabado sea",
    "categoria": "ladainhas_louvores",
-   "texto": "Bendito y alabado sea el Santísimo Sacramento del altar, fruto del vientre sagrado de la Virgen purísima, santa María. Amén."
+   "texto": "Bendito y alabado sea el Santísimo Sacramento del altar, y la Inmaculada Concepción de María Santísima, Madre de Dios y Señora nuestra, concebida sin pecado original en el primer instante de su ser. Amén."
   },
   {
    "id": "louvores_divinos",
    "titulo": "Alabanzas a Dios (Bendito sea Dios)",
    "categoria": "ladainhas_louvores",
-   "texto": "Bendito sea Dios.\nBendito sea su santo nombre.\nBendito sea Jesucristo, verdadero Dios y verdadero hombre.\nBendito sea el nombre de Jesús.\nBendito sea su sacratísimo Corazón.\nBendita sea su preciosísima Sangre.\nBendito sea Jesús en el Santísimo Sacramento del altar.\nBendito sea el Espíritu Santo Paráclito.\nBendita sea la gran Madre de Dios, María Santísima.\nBendita sea su santa e Inmaculada Concepción.\nBendita sea su gloriosa Asunción.\nBendito sea el nombre de María, Virgen y Madre.\nBendito sea san José, su castísimo esposo.\nBendito sea Dios en sus ángeles y en sus santos."
+   "texto": "Bendito sea Dios.\nBendito sea su santo nombre.\nBendito sea Jesucristo, verdadero Dios y verdadero hombre.\nBendito sea el nombre de Jesús.\nBendito sea su sacratísimo Corazón.\nBendita sea su preciosísima Sangre.\nBendito sea Jesús en el Santísimo Sacramento del altar.\nBendito sea el Espíritu Santo Consolador.\nBendita sea la incomparable Madre de Dios, la Santísima Virgen María.\nBendita sea su santa e Inmaculada Concepción.\nBendita sea su gloriosa Asunción.\nBendito sea el nombre de María, Virgen y Madre.\nBendito sea san José, su casto esposo.\nBendito sea Dios en sus ángeles y en sus santos."
   },
   {
    "id": "ato_de_contricao",
@@ -350,13 +350,13 @@
    "id": "na_aflicao",
    "titulo": "En la hora de la aflicción",
    "categoria": "arrependimento_confianca",
-   "texto": "Señor, estoy angustiado y mi corazón está pesado. Ven en mi ayuda, apresúrate a socorrerme. Calma mi alma, dame fuerzas para atravesar esta hora y no permitas que pierda la fe. Santa María, Madre de los dolores, quédate junto a mí. Amén."
+   "texto": "Señor, estoy angustiado y tengo el corazón oprimido. Ven en mi ayuda, apresúrate a socorrerme. Calma mi alma, dame fuerzas para atravesar esta hora y no permitas que pierda la fe. Santa María, Madre de los dolores, quédate junto a mí. Amén."
   },
   {
    "id": "eterno_descanso",
    "titulo": "Eterno descanso",
    "categoria": "pelos_outros",
-   "texto": "V. Dales, Señor, el descanso eterno.\nR. Y brille para ellos la luz perpetua.\nV. Descansen en paz.\nR. Amén."
+   "texto": "V. Dales, Señor, el descanso eterno.\nR. Brille para ellos la luz perpetua.\nV. Descansen en paz.\nR. Amén."
   },
   {
    "id": "pelos_falecidos",
@@ -368,13 +368,13 @@
    "id": "pela_familia",
    "titulo": "Por la familia",
    "categoria": "pelos_outros",
-   "texto": "Señor, bendice a nuestra familia. Haz de nuestra casa un lugar de paz, de perdón y de oración. Protege a los que están cerca y a los que están lejos, sana las heridas entre nosotros y danos paciencia unos con otros. Sagrada Familia de Nazaret, Jesús, María y José, sed nuestro modelo y nuestro amparo. Amén."
+   "texto": "Señor, bendice a nuestra familia. Haz de nuestra casa un lugar de paz, de perdón y de oración. Protege a los que están cerca y a los que están lejos, sana las heridas entre nosotros y danos paciencia unos con otros. Sagrada Familia de Nazaret, Jesús, María y José, sean nuestro modelo y nuestro amparo. Amén."
   },
   {
    "id": "pelos_filhos_e_netos",
    "titulo": "Por los hijos y nietos",
    "categoria": "pelos_outros",
-   "texto": "Padre del cielo, te encomiendo a mis hijos y nietos. Guárdalos de todo mal, condúcelos por el camino del bien y conserva en ellos la fe. Donde yo no pueda estar, está tú. Santa María, cúbrelos con tu manto. Amén."
+   "texto": "Padre del cielo, te encomiendo a mis hijos y nietos. Guárdalos de todo mal, condúcelos por el camino del bien y conserva en ellos la fe. Donde yo no pueda estar, quédate tú con ellos. Santa María, cúbrelos con tu manto. Amén."
   },
   {
    "id": "pelos_doentes",
@@ -398,7 +398,7 @@
    "id": "pela_paz",
    "titulo": "Por la paz",
    "categoria": "pelos_outros",
-   "texto": "Señor, Dios de la paz, mira al mundo herido por la violencia y la división. Convierte los corazones, inspira a los gobernantes a buscar la justicia y consuela a las víctimas de las guerras y de los conflictos. Haz que yo, en mi casa y en mi calle, sea alguien que construye la paz. Amén."
+   "texto": "Señor, Dios de la paz, mira al mundo herido por la violencia y la división. Convierte los corazones, inspira a los gobernantes a buscar la justicia y consuela a las víctimas de las guerras y de los conflictos. Haz que yo, en mi casa y en mi barrio, sea alguien que construye la paz. Amén."
   }
  ]
 }
