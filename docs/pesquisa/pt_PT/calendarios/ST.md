@@ -1,3 +1,5 @@
+**Fonte oficial pendente** (nenhuma conferência episcopal nem Ordo foi lido).
+
 # Calendário litúrgico de São Tomé e Príncipe (ST)
 
 Pesquisa de 16/12/2026. Conferência por amostragem.
@@ -32,3 +34,7 @@ O gcatholic (2026) também mostra "São Tomé, apóstolo, 21/dez, S" e nenhuma o
 ## Divergência
 
 Os graus da Wikipedia e o Calendário Geral atual não são todos iguais; seguir o gcatholic até conferir o Ordo. Cor do 21/dez (vermelho, apóstolo) pela regra do Missal.
+
+## Passado para o JSON (calendarios/ST.json)
+
+Regras no JSON: Epifania, Ascensão e Corpus Christi no domingo (gcatholic 2026). Próprio no JSON: São Tomé, apóstolo, 21/12, solenidade (gcatholic 2026); leituras próprias do apóstolo (Ef 2,19-22; Jo 20,24-29); texto: ST.thomas_apostle_patron_of_sao_tome. A festa de 3/7 do Geral não foi retirada (por confirmar).

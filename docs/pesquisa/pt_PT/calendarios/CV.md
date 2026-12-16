@@ -1,3 +1,5 @@
+**Fonte oficial pendente** (nenhuma conferência episcopal nem Ordo foi lido).
+
 # Calendário litúrgico de Cabo Verde (CV)
 
 Pesquisa de 16/12/2026. Conferência por amostragem.
@@ -30,3 +32,7 @@ A página do gcatholic (CV e diocese de Santiago) não marca nenhuma celebraçã
 ## Divergência
 
 A tabela da Wikipedia e o gcatholic não coincidem no grau do que é próprio (a Wikipedia é mais antiga). Seguir o gcatholic até o Ordo ser conferido.
+
+## Passado para o JSON (calendarios/CV.json)
+
+Regras no JSON: Epifania, Ascensão e Corpus Christi no domingo (gcatholic 2026). Sem próprio no JSON (o gcatholic não marca nenhum; a Wikipedia é antiga).

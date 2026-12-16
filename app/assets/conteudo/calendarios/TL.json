@@ -1,0 +1,18 @@
+{
+ "codigo": "TL",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "our_lady_of_aitara",
+   "nombre": "Nossa Senhora de Aitara",
+   "mes": 10,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
+}

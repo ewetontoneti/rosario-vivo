@@ -58,3 +58,7 @@ Pontos de atenção:
 ## Pendente
 
 - O site da Conferência Episcopal Portuguesa e o "Ordo" impresso não puderam ser abertos; as datas e graus acima vêm de 3 anos do mesmo agregador (gcatholic) mais a tabela da Wikipedia (2 origens parcialmente independentes). Conferir com o Ordo do ano antes de publicar.
+
+## Passado para o JSON (calendarios/PT.json)
+
+Próprio no JSON (18 entradas, nomes em português de Portugal): todas as da tabela acima. Fátima 13/5 e Santo António 13/6 como festa; Inácio de Azevedo 17/7 mantido como próprio de Portugal (mesmo id do Brasil, que o motor tira do Brasil e devolve aqui). Teotónio: memória (a comemoração facultativa da Quaresma não é modelada). Leituras: PT.our_lady_of_fatima e PT.anthony_of_padua_priest (común do Missal), PT.five_wounds_of_the_lord (referências prováveis, por confirmar).

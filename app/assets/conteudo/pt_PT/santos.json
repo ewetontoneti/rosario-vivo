@@ -1292,8 +1292,8 @@
   "texto": "Hoje a Igreja recorda a dedicação de duas grandes basílicas de Roma: a de São Pedro, no Vaticano, e a de São Paulo fora dos Muros. Ambas foram construídas sobre os túmulos dos apóstolos, mortos em Roma por causa da fé no tempo de Nero. A basílica de São Pedro atual foi consagrada em 1626, e a de São Paulo, reconstruída depois de um incêndio, em 1854. Essas igrejas lembram que a nossa fé se apoia no testemunho dos apóstolos, que deram a vida por Cristo. Hoje, reza o Creio com atenção, agradecendo pela fé que chegou até ti."
  },
  "1119": {
-  "nome": "Santos Roque González, Afonso Rodríguez e João de Castillo, presbíteros e mártires",
-  "texto": "Roque González nasceu em Assunção, no Paraguai, em 1576, e entrou para a Companhia de Jesus. Com outros jesuítas, fundou reduções, aldeias onde os povos guaranis viviam protegidos da escravidão e aprendiam a fé, a agricultura e os ofícios. Em 1628, ele e o padre Afonso Rodríguez foram mortos em Caaró, no atual Rio Grande do Sul, e dois dias depois o padre João de Castillo foi morto em Assunção do Ijuí. Foram canonizados por São João Paulo II em 1988. São os mártires das Missões, ligados à história do sul do Brasil. Hoje, reza pelos povos indígenas."
+  "nome": "Santa Matilde de Hackeborn, religiosa",
+  "texto": "Matilde nasceu por volta de 1240, na Turíngia, na atual Alemanha, e ainda criança entrou no mosteiro cisterciense de Helfta, onde viveu até morrer, em 1298. Ali foi mestra do coro e conheceu a irmã Gertrudes, que a acompanhou nos últimos anos. As suas experiências de oração foram postas por escrito pelas irmãs no «Livro da graça especial», em que o amor de Cristo é muitas vezes descrito como o coração aberto que acolhe todos. Hoje, reza com calma e agradece a Deus os pequenos gestos do dia."
  },
  "1120": {
   "nome": "São Edmundo, rei e mártir",
@@ -1462,5 +1462,13 @@
  "1231": {
   "nome": "São Silvestre I, papa",
   "texto": "Silvestre foi bispo de Roma de 314 a 335, logo depois que o imperador Constantino deu liberdade de culto aos cristãos. Depois de séculos de perseguições, a Igreja pôde construir as suas primeiras grandes basílicas, como a de Latrão e a primeira basílica de São Pedro. Durante o seu pontificado realizou-se o Concílio de Niceia, em 325, que proclamou a fé em Jesus como verdadeiro Deus, e ao qual o Papa enviou representantes. Morreu em 335 e foi um dos primeiros santos venerados sem ser mártir. No último dia do ano, agradece a Deus por tudo o que viveu."
+ },
+ "TL.our_lady_of_aitara": {
+  "nome": "Nossa Senhora de Aitara",
+  "texto": "Nossa Senhora de Aitara é uma invocação de Maria venerada pelos católicos de Timor-Leste, e o calendário do país a celebra a 12 de outubro. Hoje, confia a Maria o povo timorense e reza com ela um terço."
+ },
+ "ST.thomas_apostle_patron_of_sao_tome": {
+  "nome": "São Tomé, apóstolo, padroeiro de São Tomé e Príncipe",
+  "texto": "Tomé foi um dos Doze apóstolos. No Evangelho de João, só acreditou que Jesus tinha ressuscitado depois de o ver e disse-lhe: «Meu Senhor e meu Deus!». Segundo a tradição, levou o Evangelho até à Índia. A ilha de São Tomé recebeu o nome do santo porque, por volta de 1470, os navegadores portugueses que a avistaram o fizeram, segundo a tradição, no dia da sua festa. Hoje, repete com ele: «Meu Senhor e meu Deus!»."
  }
 }

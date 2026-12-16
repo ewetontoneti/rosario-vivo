@@ -1,3 +1,5 @@
+**Fonte oficial pendente** (nenhuma conferência episcopal nem Ordo foi lido).
+
 # Calendário litúrgico da Guiné-Bissau (GW)
 
 Pesquisa de 16/12/2026. Conferência por amostragem.
@@ -28,3 +30,7 @@ Sem página no gcatholic (404 para GW). Sem fonte para Epifania/Ascensão/Corpus
 ## Pendente
 
 Apenas 1 fonte, e antiga. Não entra no app sem 2.ª fonte (Conferência Episcopal da Guiné-Bissau ou Ordo).
+
+## Passado para o JSON (calendarios/GW.json)
+
+Regras no JSON NÃO CONFIRMADAS: Epifania, Ascensão e Corpus Christi no domingo (sem página no gcatholic). Sem próprio no JSON.

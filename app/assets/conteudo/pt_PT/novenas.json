@@ -55,51 +55,51 @@
   },
   {
    "id": "nossa_senhora_aparecida",
-   "titulo": "Novena de Nossa Senhora Aparecida",
+   "titulo": "Novena de Nossa Senhora de Fátima (outubro)",
    "festa": {
     "mes": 10,
-    "dia": 12
+    "dia": 13
    },
-   "abertura": "Senhora Aparecida, Mãe de Deus e nossa Mãe, aqui estamos como filhos e filhas que confiam em vós. Assim como fostes encontrada nas águas do rio por pescadores simples, vinde ao encontro da nossa vida, com as suas lutas e esperanças. Ensinai-nos a ouvir Jesus, vosso Filho, e a fazer tudo o que ele nos disser. Acolhei esta novena e apresentai a Deus os nossos pedidos. Ámen.",
+   "abertura": "Nossa Senhora de Fátima, Mãe de Deus e nossa Mãe, vós que na Cova da Iria visitastes três pastorinhos entre maio e outubro de 1917, vinde ao encontro da nossa vida, com as suas lutas e esperanças. Ensinai-nos a rezar, a mudar de vida e a confiar em Deus. Acolhei esta novena, que começa nos dias que antecedem o 13 de outubro, e apresentai a Jesus os nossos pedidos. Ámen.",
    "dias": [
     {
-     "tema": "As redes vazias",
-     "texto": "No ano de 1717, três pescadores, Domingos Garcia, João Alves e Filipe Pedroso, foram encarregados de conseguir peixe para a visita de uma autoridade à região de Guaratinguetá. Lançaram as redes no rio Paraíba do Sul, mas por muito tempo nada apanharam. Eles conheciam bem o cansaço de trabalhar e não ver resultado. Quantas vezes também nós lançamos as redes e voltamos de mãos vazias: no trabalho, na família, na saúde, nas preocupações com os filhos. Os pescadores não desistiram, e foi justamente no meio dessa dificuldade que Nossa Senhora apareceu. Peçamos hoje: Mãe Aparecida, olhai para os que estão cansados e desanimados, para os desempregados e para os que trabalham muito e ganham pouco. Não nos deixeis desistir, e mostrai-nos que Deus está presente também nas horas de redes vazias."
+     "tema": "O Anjo da Paz",
+     "texto": "Em 1916, antes de Nossa Senhora aparecer, os pastorinhos Lúcia, Francisco e Jacinta receberam três visitas de um anjo, que se apresentou como o Anjo da Paz ou o Anjo de Portugal. Ensinou-lhes a rezar de joelhos, com o rosto no chão, e deu-lhes a comunhão. Eram crianças simples, a guardar ovelhas, e Deus preparou-as em silêncio. Peçamos hoje: Senhor, dá-nos um coração atento, que saiba adorar-te, e ensina-nos a rezar com humildade."
     },
     {
-     "tema": "Encontrada nas águas",
-     "texto": "Ao lançar a rede mais uma vez, os pescadores retiraram do rio o corpo de uma pequena imagem de barro, sem a cabeça. Lançaram de novo e veio a cabeça. Juntaram as duas partes e reconheceram Nossa Senhora. Era uma imagem simples, quebrada, que tinha passado muito tempo no fundo do rio. Deus gosta de recolher o que está partido e devolver-lhe dignidade. Também a nossa vida tem partes quebradas: mágoas, perdas, erros, relações rompidas. Nada disso é motivo para nos afastarmos de Deus; ao contrário, é ali que ele quer agir. Maria, com o seu amor de mãe, ajuda a juntar os pedaços. Peçamos hoje: Senhora Aparecida, vós que viestes inteira das águas, ajudai-nos a reconstruir o que está quebrado em nós e em nossas famílias, com paciência e perdão."
+     "tema": "13 de maio de 1917",
+     "texto": "No dia 13 de maio de 1917, na Cova da Iria, perto de Fátima, os três pastorinhos viram uma Senhora vestida de branco, mais brilhante do que o sol. Perguntou-lhes se queriam oferecer-se a Deus e pediu-lhes que viessem ali no dia 13 dos meses seguintes, até outubro, e que rezassem o terço todos os dias. Eles disseram que sim, sem saber o que os esperava. Peçamos hoje: Mãe, ajuda-nos a dizer sim a Deus com simplicidade."
     },
     {
-     "tema": "A pesca abundante",
-     "texto": "Depois que a imagem foi recolhida, os pescadores lançaram novamente as redes e a pesca foi tão grande que mal conseguiam levar os peixes. O povo viu nisso um sinal da bondade de Deus por intercessão de Maria. Lembramos o Evangelho, quando Jesus disse a Pedro: “Avança para águas mais profundas, e lançai as vossas redes para a pesca” (Lc 5,4). Com Jesus, o trabalho que parecia inútil ganha fruto. Deus não esquece as necessidades materiais dos seus filhos: o pão, a casa, o trabalho. Mas a maior abundância que ele nos dá é a sua presença. Peçamos hoje: Mãe Aparecida, apresentai a Jesus as necessidades das nossas casas. Que não falte o pão em nenhuma mesa, e que saibamos repartir com generosidade aquilo que recebemos."
+     "tema": "O terço todos os dias",
+     "texto": "Nas aparições de Fátima, Nossa Senhora pediu várias vezes que se rezasse o terço todos os dias, para obter a paz do mundo e o fim da guerra, então em curso na Europa. O terço é uma oração simples: repetem-se as palavras do Anjo Gabriel e de Isabel, enquanto o coração fica com Jesus, de mistério em mistério. Peçamos hoje: Senhora do Rosário, ensina-nos a rezar o terço com amor, mesmo nos dias cansados."
     },
     {
-     "tema": "Mãe do povo simples",
-     "texto": "A imagem de Nossa Senhora Aparecida é pequena e de cor escura. Não veio de um palácio, mas das mãos de pescadores pobres. Desde o início, foi a gente humilde que a acolheu: lavradores, escravizados, tropeiros, mães de família. Nela, todos se sentiram filhos, sem distinção de cor, de condição ou de lugar. Maria não escolhe os seus filhos pela aparência; ama a todos com o mesmo coração. Ela mesma cantou: “Derrubou do trono os poderosos e elevou os humildes” (Lc 1,52). Peçamos hoje: Mãe Aparecida, que acolheis a todos, livrai o nosso coração de todo preconceito e de toda indiferença. Protegei os pobres, os esquecidos, os que sofrem por causa da cor da pele ou da sua origem, e fazei do Brasil uma casa de irmãos."
+     "tema": "Em junho e em julho",
+     "texto": "Em 13 de junho, a Senhora disse a Lúcia que ela ficaria mais tempo na terra para dar a conhecer a Jesus, enquanto Francisco e Jacinta iriam em breve para o Céu. Em 13 de julho, os pastorinhos tiveram uma visão do inferno e foi-lhes confiada uma mensagem de oração e de reparação pelos pecadores. Peçamos hoje: Senhor, dá-nos coragem para a verdade e um coração que reze pelos que se afastam de ti."
     },
     {
-     "tema": "Uma oração em família",
-     "texto": "A imagem ficou com a família de um dos pescadores. Os vizinhos começaram a reunir-se ali para rezar o terço diante dela. Assim, antes de qualquer igreja grande, a devoção nasceu numa casa simples, em família e entre vizinhos. Isso lembra-nos que o lar é o primeiro lugar da fé. É em casa que se aprende a rezar, a perdoar, a partilhar. Muitos de nós aprendemos o terço com a mãe ou com a avó. Hoje, quando a azáfama separa as famílias, a oração em comum pode voltar a uni-las. Peçamos hoje: Nossa Senhora Aparecida, visitai as nossas casas. Ajudai-nos a rezar juntos, a conversar com carinho e a transmitir a fé aos filhos e netos. Protegei os casais em crise e as famílias divididas."
+     "tema": "Presos por causa da fé",
+     "texto": "Em agosto de 1917, o administrador do concelho de Ourém levou os três pastorinhos para a vila e interrogou-os, prendendo-os por pouco tempo, para os obrigar a calar. Eles não se desdisseram, e a Senhora apareceu-lhes dias depois, a 19 de agosto, em Valinhos. A fidelidade das crianças é um exemplo para nós, quando dizer a verdade custa. Peçamos hoje: Mãe, dá-nos firmeza para ficar do lado de Jesus."
     },
     {
-     "tema": "A Imaculada Conceição",
-     "texto": "A pequena imagem encontrada no rio representa a Imaculada Conceição, isto é, Maria preservada do pecado original desde o primeiro instante da sua existência, por graça de Deus e em vista dos méritos de Jesus. O anjo a saudou: “Alegra-te, cheia de graça, o Senhor está contigo” (Lc 1,28). Maria é toda de Deus. Contemplar a sua pureza não nos afasta dela; ao contrário, mostra o que Deus deseja fazer em nós: limpar o nosso coração e enchê-lo de graça. Pelo Batismo e pela Confissão, ele continua essa obra em cada um de nós. Peçamos hoje: Virgem Imaculada, ajudai-nos a lutar contra o pecado e a buscar a confissão com confiança. Dai-nos um coração limpo, capaz de ver Deus nas pessoas e nas coisas simples."
+     "tema": "Setembro: a promessa de um sinal",
+     "texto": "Em 13 de setembro, a Senhora voltou a pedir o terço e anunciou que em outubro viria um milagre, para que todos acreditassem. A multidão que acompanhava os pastorinhos crescia a cada mês, entre quem acreditava e quem duvidava. Peçamos hoje: Senhor, cura a nossa desconfiança e aumenta a nossa fé, sem exigir sinais para nos entregarmos."
     },
     {
-     "tema": "Rainha e Padroeira do Brasil",
-     "texto": "Com o passar dos anos, a devoção a Nossa Senhora Aparecida espalhou-se por todo o país. Em 1904 a imagem foi coroada, e em 1930 o Papa Pio XI a proclamou Padroeira do Brasil. Maria não é rainha à maneira dos poderosos deste mundo; ela reina servindo, como o seu Filho. Ser padroeira quer dizer proteger, interceder, cuidar. O Brasil tem muitas riquezas, mas também muitas feridas: a violência, a fome, a corrupção, a desigualdade. Maria convida-nos a ser cidadãos honestos e irmãos solidários. Peçamos hoje: Senhora Aparecida, Padroeira do Brasil, intercedei pela nossa nação. Iluminai os que governam, protegei as crianças e os idosos, consolai as vítimas da violência e ajudai-nos a construir um país mais justo e fraterno."
+     "tema": "13 de outubro de 1917",
+     "texto": "No dia 13 de outubro de 1917, com chuva e lama, reuniu-se na Cova da Iria uma grande multidão, que as crónicas da época estimam em dezenas de milhares de pessoas. Lúcia contou que a Senhora disse ser a Senhora do Rosário e pediu que ali se construísse uma capela. Os presentes viram o sol parecer dançar no céu e as roupas secarem de repente: foi o chamado «milagre do sol». Peçamos hoje: Senhor, abre-nos os olhos para vermos os teus sinais no dia a dia."
     },
     {
-     "tema": "Os romeiros",
-     "texto": "Todos os anos, milhões de pessoas vão ao Santuário de Aparecida. Muitos viajam de longe, alguns a pé, outros de autocarro ou de carro, trazendo agradecimentos, pedidos e lágrimas. A romaria é uma imagem da nossa vida: somos peregrinos a caminho da casa do Pai. No caminho há cansaço, mas também partilha, cantos e solidariedade entre desconhecidos. Mesmo quem não pode viajar pode ser romeiro no coração, unindo-se em oração aos que estão lá. O importante é caminhar com Maria rumo a Jesus. Peçamos hoje: Mãe Aparecida, acompanhai todos os romeiros e protegei-os nas estradas. Lembrai-vos também dos que, pela idade ou pela doença, não podem mais viajar. Que todos nós cheguemos um dia, com alegria, à casa do Pai."
+     "tema": "Francisco e Jacinta",
+     "texto": "Francisco morreu a 4 de abril de 1919 e Jacinta a 20 de fevereiro de 1920, ainda crianças, vítimas da gripe espanhola. Ofereceram o seu sofrimento por quem não conhece a Deus. Foram beatificados por São João Paulo II, em Fátima, a 13 de maio de 2000, e canonizados pelo Papa Francisco, também em Fátima, a 13 de maio de 2017. Peçamos hoje: Santos Francisco e Jacinta, rogai por nós e ensinai-nos a oferecer as pequenas cruzes de cada dia."
     },
     {
-     "tema": "Fazei o que ele disser",
-     "texto": "Nas bodas de Caná, quando faltou vinho, Maria percebeu antes de todos e falou com Jesus. Depois disse aos que serviam: “Fazei tudo o que ele vos disser” (Jo 2,5). São as últimas palavras de Maria registradas nos Evangelhos, e resumem toda a sua missão: levar-nos a Jesus. A verdadeira devoção a Nossa Senhora não termina nela; passa por ela e chega ao seu Filho. Ao encerrar esta novena, Maria pede-nos que escutemos o Evangelho, que participemos da Missa, que vivamos a caridade. Peçamos hoje: Mãe Aparecida, vós que notastes a falta de vinho em Caná, notai também o que falta em nossa vida e apresentai-o a Jesus. Agradecemos todas as graças recebidas e confiamos a vós o nosso pedido, abertos à vontade de Deus."
+     "tema": "Lúcia, a longa fidelidade",
+     "texto": "Lúcia dos Santos viveu como religiosa carmelita em Coimbra e morreu a 13 de fevereiro de 2005, com 97 anos. Passou a vida a rezar e a dar testemunho do que viu e ouviu em Fátima, com discrição e fidelidade. Em cada ano, milhões de peregrinos chegam ao Santuário de Fátima, muitos a pé, para rezar com Maria. Peçamos hoje: Senhor, dá-nos perseverança nas promessas que te fazemos."
     }
    ],
-   "oracaoFinal": "Ó Maria Santíssima, Senhora da Conceição Aparecida, Mãe de Deus e Padroeira do Brasil, nós vos agradecemos a vossa presença carinhosa na história do nosso povo. Olhai para as nossas famílias, nossos doentes, nossos jovens e nossos idosos. Consolai os que choram, fortalecei os que estão desanimados e trazei de volta os que se afastaram da fé. Apresentai a Jesus o pedido que hoje vos confiamos e ajudai-nos a aceitar, com serenidade, a resposta de Deus. Guardai o Brasil na paz e na justiça. Ámen.",
+   "oracaoFinal": "Ó Maria Santíssima, Nossa Senhora de Fátima, Mãe de Deus e nossa Mãe, agradecemos-vos a vossa visita aos pastorinhos e a mensagem de oração e de paz que nos deixastes. Olhai para as nossas famílias, os nossos doentes, os jovens e os idosos. Consolai os que choram, fortalecei os que estão desanimados e trazei de volta os que se afastaram da fé. Apresentai a Jesus o pedido que hoje vos confiamos e ajudai-nos a aceitar, com serenidade, a resposta de Deus. Guardai Portugal e o mundo na paz. Ámen.",
    "encerramento": [
     "pai_nosso",
     "ave_maria",

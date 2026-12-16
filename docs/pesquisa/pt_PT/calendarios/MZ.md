@@ -1,3 +1,5 @@
+**Fonte oficial pendente** (nenhuma conferência episcopal nem Ordo foi lido).
+
 # Calendário litúrgico de Moçambique (MZ)
 
 Pesquisa de 16/12/2026. Só fatos de calendário.
@@ -28,3 +30,7 @@ Não foi encontrada fonte própria de Moçambique (o gcatholic não tem página 
 ## Pendente (não alcançou as 2 fontes exigidas para MZ)
 
 Falta uma segunda fonte (Conferência Episcopal de Moçambique ou "Ordo"). MZ só deve entrar no app depois dessa conferência.
+
+## Passado para o JSON (calendarios/MZ.json)
+
+Regras no JSON NÃO CONFIRMADAS: Epifania e Ascensão no domingo, Corpus Christi no domingo (maioria de CV, ST, TL). Sem próprio no JSON (só Wikipedia antiga).

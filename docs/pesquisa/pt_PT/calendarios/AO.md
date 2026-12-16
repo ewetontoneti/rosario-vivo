@@ -1,3 +1,5 @@
+**Fonte oficial pendente** (nenhuma conferência episcopal nem Ordo foi lido).
+
 # Calendário litúrgico de Angola (AO)
 
 Pesquisa de 16/12/2026. Só fatos de calendário.
@@ -42,3 +44,7 @@ As páginas do gcatholic para Angola não marcam o que é próprio; o que aparec
 ## Pendente
 
 CEAST (Conferência Episcopal de Angola e São Tomé) não foi aberta. O próprio nacional de Angola está por confirmar.
+
+## Passado para o JSON (calendarios/AO.json)
+
+Regras no JSON: Epifania e Ascensão no domingo, Corpus Christi na quinta (gcatholic 2026). Próprio no JSON: só Nossa Senhora de Fátima (festa), porque é o único marcado no gcatholic. Omitido: a tabela da Wikipedia (graus em desacordo com o Calendário Geral atual). Leituras: común da Virgem.

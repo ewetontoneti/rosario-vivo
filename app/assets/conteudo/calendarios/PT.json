@@ -1,0 +1,154 @@
+{
+ "codigo": "PT",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "goncalo_de_amarante_priest",
+   "nombre": "Beato Gonçalo de Amarante, presbítero",
+   "mes": 1,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "john_de_britto_priest_and_martyr",
+   "nombre": "São João de Brito, presbítero e mártir",
+   "mes": 2,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "five_wounds_of_the_lord",
+   "nombre": "Cinco Chagas do Senhor",
+   "mes": 2,
+   "dia": 7,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "theotonius_priest",
+   "nombre": "São Teotónio, presbítero",
+   "mes": 2,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "francis_and_jacinta_marto",
+   "nombre": "Santos Francisco e Jacinta Marto",
+   "mes": 2,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "joan_of_portugal_virgin",
+   "nombre": "Beata Joana de Portugal, virgem",
+   "mes": 5,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_fatima",
+   "nombre": "Nossa Senhora de Fátima",
+   "mes": 5,
+   "dia": 13,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "guardian_angel_of_portugal",
+   "nombre": "Santo Anjo da Guarda de Portugal",
+   "mes": 6,
+   "dia": 10,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "anthony_of_padua_priest",
+   "nombre": "Santo António de Lisboa, presbítero e doutor da Igreja",
+   "mes": 6,
+   "dia": 13,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "sancha_mafalda_and_teresa_of_portugal",
+   "nombre": "Beatas Sancha, Mafalda e Teresa",
+   "mes": 6,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "elizabeth_of_portugal",
+   "nombre": "Santa Isabel de Portugal",
+   "mes": 7,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "ignatius_de_azevedo_priest_and_companions_martyrs",
+   "nombre": "Beatos Inácio de Azevedo, presbítero, e companheiros, mártires",
+   "mes": 7,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "bartholomew_of_the_martyrs_bishop",
+   "nombre": "São Bartolomeu dos Mártires, bispo",
+   "mes": 7,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "beatrice_da_silva_virgin",
+   "nombre": "Santa Beatriz da Silva, virgem",
+   "mes": 8,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "goncalo_de_lagos_priest",
+   "nombre": "Beato Gonçalo de Lagos, presbítero",
+   "mes": 10,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "nuno_of_saint_mary_religious",
+   "nombre": "São Nuno de Santa Maria, religioso",
+   "mes": 11,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "maria_clara_of_the_child_jesus_virgin",
+   "nombre": "Beata Maria Clara do Menino Jesus, virgem",
+   "mes": 12,
+   "dia": 1,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "fructuosus_martin_of_dume_and_gerald_bishops",
+   "nombre": "Santos Frutuoso, Martinho de Dume e Geraldo, bispos",
+   "mes": 12,
+   "dia": 5,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
+}

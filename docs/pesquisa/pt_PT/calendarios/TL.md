@@ -1,3 +1,5 @@
+**Fonte oficial pendente** (nenhuma conferência episcopal nem Ordo foi lido).
+
 # Calendário litúrgico de Timor-Leste (TL)
 
 Pesquisa de 16/12/2026. Conferência por amostragem (não é um dos países de conferência rigorosa).
@@ -22,3 +24,7 @@ Só esta celebração aparece fora do Calendário Geral na página consultada. [
 ## Pendente
 
 A página não marca o que é próprio de Timor-Leste. A Wikipedia citada não mostrou a seção de Timor-Leste. Padroeiros (Nossa Senhora de Fátima? Imaculada Conceição) por confirmar com a Conferência Episcopal de Timor-Leste.
+
+## Passado para o JSON (calendarios/TL.json)
+
+Regras no JSON: Epifania, Ascensão e Corpus Christi no domingo (gcatholic 2026). Próprio no JSON: Nossa Senhora de Aitara, 12/10, festa (gcatholic 2026). Leituras: común da Virgem. Texto do santo: chave TL.our_lady_of_aitara.
