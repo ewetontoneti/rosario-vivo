@@ -74,19 +74,19 @@
    "id": "ato_de_fe",
    "titulo": "Akt wiary",
    "categoria": "essenciais",
-   "texto": "Wierzę mocno, że jest jeden Bóg w trzech Osobach rzeczywiście różnych: Ojciec, Syn i Duch Święty, który dobrym daje niebo, a złym piekło, na zawsze. Wierzę, że Syn Boży stał się człowiekiem, cierpiał i umarł na krzyżu, aby nas zbawić, i że trzeciego dnia zmartwychwstał. Wierzę we wszystko, w co wierzy i czego naucza święty Kościół katolicki, apostolski, rzymski, ponieważ Bóg, Prawda nieomylna, to objawił. W tej wierze chcę żyć i umrzeć. Amen."
+   "texto": "Wierzę w Ciebie, Boże żywy,\nw Trójcy jedyny, prawdziwy,\nWierzę, coś objawił, Boże,\nTwe słowo mylić nie może."
   },
   {
    "id": "ato_de_esperanca",
    "titulo": "Akt nadziei",
    "categoria": "essenciais",
-   "texto": "Mam nadzieję, mój Boże, z mocną ufnością, że przez zasługi Pana mojego Jezusa Chrystusa dasz mi życie wieczne i łaski potrzebne, by je osiągnąć, ponieważ Ty, najwyższe Dobro i wszechmocny, obiecałeś je tym, którzy wiernie zachowują Twoje przykazania, jak postanawiam czynić z Twoją pomocą. Amen."
+   "texto": "Ufam Tobie, boś Ty wierny,\nwszechmocny i miłosierny,\ndasz mi grzechów odpuszczenie,\nłaskę i wieczne zbawienie."
   },
   {
    "id": "ato_de_caridade",
    "titulo": "Akt miłości",
    "categoria": "essenciais",
-   "texto": "Miłuję Cię, mój Boże, całym sercem i nade wszystko, bo jesteś nieskończenie dobry i godny miłości; i wolę wszystko utracić, niż Cię obrazić. Ze względu na Ciebie miłuję także bliźniego jak siebie samego. Amen."
+   "texto": "Boże, choć Cię nie pojmuję,\njednak nad wszystko miłuję,\nnad wszystko, co jest stworzone,\nboś Ty dobro nieskończone."
   },
   {
    "id": "salve_rainha",
@@ -138,9 +138,9 @@
   },
   {
    "id": "nossa_senhora_aparecida",
-   "titulo": "Do Matki Bożej z Aparecidy",
+   "titulo": "Do Matki Bożej Częstochowskiej",
    "categoria": "nossa_senhora",
-   "texto": "Matko Boża z Aparecidy, Matko Boża i nasza Matko, patronko Brazylii, spójrz z miłością na swoje dzieci. Przedstaw Jezusowi nasze potrzeby, nasze radości i nasze cierpienia. Strzeż nasze rodziny, pocieszaj cierpiących i naucz nas czynić wszystko, cokolwiek wam powie Twój Syn. Amen."
+   "texto": "Maryjo, Królowo Polski, jestem przy Tobie, pamiętam, czuwam!\nMaryjo, która jesteś obecna tu, na Jasnej Górze, przez tę świętą Ikonę,\nTy jesteś naszą najdroższą Matką,\nktóra zawsze nas przyjmuje z sercem otwartym i czujnym.\nObejmij wszystkich swymi ramionami,\nwysłuchaj naszych pokornych próśb\ni wyproś dla wszystkich błogosławieństwo Twojego Syna Jezusa.\nMaryjo, Matko Boga,\nuczyń z nas wszystkich Twoje uległe dzieci\ni posłusznych uczniów Twojego Boskiego Syna.\nMaryjo, Matko i Królowo, módl się za nami!"
   },
   {
    "id": "oferecimento_do_dia",
@@ -260,7 +260,7 @@
    "id": "sao_miguel",
    "titulo": "Do świętego Michała Archanioła",
    "categoria": "santos_anjos",
-   "texto": "Święty Michale Archaniele, wspomagaj nas w walce, a przeciw zasadzkom i niegodziwości złego ducha bądź naszą obroną. Oby go Bóg pogromić raczył, pokornie o to prosimy, a Ty, Wodzu niebieskich zastępów, szatana i inne duchy złe, które na zgubę dusz ludzkich po tym świecie krążą, mocą Bożą strąć do piekła. Amen."
+   "texto": "Święty Michale Archaniele, wspomagaj nas w walce, a przeciw niegodziwości i zasadzkom złego ducha bądź naszą obroną. Oby go Bóg pogromić raczył, pokornie o to prosimy, a Ty, Wodzu niebieskich zastępów, szatana i inne duchy złe, które na zgubę dusz ludzkich po tym świecie krążą, mocą Bożą strąć do piekła. Amen."
   },
   {
    "id": "sao_jose",
@@ -302,7 +302,7 @@
    "id": "te_deum",
    "titulo": "Te Deum (Ciebie, Boże, chwalimy)",
    "categoria": "ladainhas_louvores",
-   "texto": "Ciebie, Boże, chwalimy,\nCiebie, Panem wyznajemy.\nTobie, Ojcu Przedwieczny,\ncała ziemia cześć oddaje.\nTobie wszyscy Aniołowie,\nTobie niebiosa i wszystkie Moce,\nTobie Cherubini i Serafini\ngłosem nieustannym śpiewają:\nŚwięty, Święty, Święty\nPan Bóg Zastępów.\nPełne są niebiosa i ziemia\nmajestatu chwały Twojej.\nCiebie chór Apostołów,\nCiebie grono Proroków,\nCiebie Męczenników lśniące zastępy wysławiają.\nCiebie po wszystkich krańcach ziemi\nwyznaje Kościół święty:\nOjca niezmierzonego majestatu,\ngodnego uwielbienia, jedynego Syna Twojego\ni Świętego Ducha Pocieszyciela.\nTy, Chryste, Królem chwały,\nTy Ojca Syn Przedwieczny.\nTy, aby wybawić człowieka,\nnie wzgardziłeś łona Dziewicy.\nTy pokonałeś żądło śmierci\ni otworzyłeś wierzącym królestwo niebieskie.\nTy zasiadasz po prawicy Boga w chwale Ojca.\nSędzią będziesz, w to wierzymy.\nProsimy Cię więc, wspomóż sługi Twoje,\nktórych drogocenną krwią odkupiłeś.\nPoliczże ich między Świętych w wiecznej chwale."
+   "texto": "Ciebie, Boże, chwalimy,\nCiebie, Panie, wysławiamy.\nTobie, Ojcu Przedwiecznemu,\nwszystka ziemia cześć oddaje.\nTobie wszyscy Aniołowie,\nTobie niebiosa i wszystkie Moce:\nTobie Cherubini i Serafini\nnieustannym głoszą pieniem:\nŚwięty, Święty, Święty\nPan Bóg Zastępów!\nPełne są niebiosa i ziemia\nmajestatu chwały Twojej.\nCiebie przesławny chór Apostołów,\nCiebie Proroków poczet chwalebny,\nCiebie wychwala Męczenników zastęp świetlany.\nCiebie po wszystkiej ziemi\nwysławia Kościół święty:\nOjca niezmierzonego majestatu,\ngodnego uwielbienia, prawdziwego\ni Jedynego Twojego Syna,\nŚwiętego także\nDucha Pocieszyciela.\nTyś Królem chwały, o Chryste,\nTyś Ojca Synem Przedwiecznym.\nTy, dla zbawienia naszego biorąc człowieczeństwo,\nnie wahałeś się wstąpić w łono Dziewicy.\nTy, skruszywszy żądło śmierci,\notworzyłeś wierzącym królestwo niebios.\nTy po prawicy Boga zasiadasz\nw Ojcowskiej chwale.\nTy przyjdziesz jako Sędzia:\ntak wszyscy wierzymy.\nBłagamy Cię przeto: dopomóż swym sługom,\nktórych najdroższą Krwią odkupiłeś.\nPolicz ich między świętych Twoich\nw wiekuistej chwale."
   },
   {
    "id": "bendito",
@@ -320,13 +320,13 @@
    "id": "ato_de_contricao",
    "titulo": "Akt żalu",
    "categoria": "arrependimento_confianca",
-   "texto": "Panie mój Jezu Chryste, prawdziwy Boże i człowieku, Stwórco i Odkupicielu mój, ponieważ jesteś tym, kim jesteś, najwyższym Dobrem i godnym miłości nade wszystko, i ponieważ Cię kocham i cenię, żałuję z całego serca, że Cię obraziłem; żałuję także, że straciłem niebo i zasłużyłem na piekło. Postanawiam mocno, z pomocą Twojej Boskiej łaski, poprawić się i nigdy więcej Cię nie obrażać, i mam nadzieję otrzymać przebaczenie moich win dzięki Twemu nieskończonemu miłosierdziu. Amen."
+   "texto": "Ach, żałuję za me złości\njedynie dla Twej miłości.\nBądź miłościw mnie grzesznemu,\ndla Ciebie odpuszczam bliźniemu."
   },
   {
    "id": "oracao_de_sao_francisco",
    "titulo": "Modlitwa świętego Franciszka",
    "categoria": "arrependimento_confianca",
-   "texto": "Panie, uczyń mnie narzędziem Twego pokoju:\nabym siał miłość, gdzie panuje nienawiść;\nwprowadzał przebaczenie, gdzie jest uraza;\njednał, tam gdzie jest zwada;\nprawdę głosił, tam gdzie jest błąd;\ndawał wiarę, tam gdzie panuje zwątpienie;\nukazywał nadzieję, tam gdzie panuje rozpacz;\nwnosił radość, tam gdzie jest smutek;\nświatło zapalał, tam gdzie panuje mrok.\nSpraw, abym mógł więcej pocieszać, niż szukać pociechy;\nrozumieć, niż szukać zrozumienia;\nkochać, niż szukać miłości.\nAlbowiem dając, otrzymujemy;\nwybaczając, zyskujemy przebaczenie;\na umierając, rodzimy się do wiecznego życia."
+   "texto": "O Panie, uczyń z nas narzędzia Twego pokoju,\nabyśmy siali miłość tam, gdzie panuje nienawiść;\nwybaczenie, tam gdzie panuje krzywda;\nwiarę, tam gdzie panuje zwątpienie;\nnadzieję, tam gdzie panuje rozpacz;\nświatło, tam gdzie panuje mrok;\nradość, tam gdzie panuje smutek.\nSpraw abyśmy mogli\nnie tyle szukać pociechy, co pociechę dawać;\nnie tyle szukać zrozumienia, co rozumieć;\nnie tyle szukać miłości, co kochać;\nalbowiem dając - otrzymujemy;\nwybaczając - zyskujemy przebaczenie;\na umierając, rodzimy się do wiecznego życia,\nprzez Jezusa Chrystusa, Pana naszego."
   },
   {
    "id": "jesus_manso_e_humilde",
