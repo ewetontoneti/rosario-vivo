@@ -3,6 +3,8 @@
 /// Regras reescritas a partir do romcal (licença MIT).
 library;
 
+import 'calendar_rules.dart';
+
 enum Season { advent, christmas, ordinary, lent, triduum, easter }
 
 DateTime _d(int y, int m, int d) => DateTime.utc(y, m, d);
@@ -26,21 +28,37 @@ DateTime easter(int year) {
 }
 
 DateTime ashWednesday(int year) => _plus(easter(year), -46);
-DateTime ascensionBr(int year) => _plus(easter(year), 42);
 DateTime pentecost(int year) => _plus(easter(year), 49);
 
-/// Epifania no Brasil: domingo entre 2 e 8 de janeiro.
-DateTime epiphanyBr(int year) {
+/// Ascensão: quinta-feira (40 dias depois da Páscoa) ou, onde foi levada ao
+/// domingo, o 7º domingo da Páscoa.
+DateTime ascension(int year, bool onSunday) =>
+    _plus(easter(year), onSunday ? 42 : 39);
+
+DateTime ascensionBr(int year) => ascension(year, true);
+
+/// Epifania: 6/1 ou o domingo entre 2 e 8 de janeiro.
+DateTime epiphany(int year, EpiphanyRule rule) {
+  if (rule == EpiphanyRule.jan6) return _d(year, 1, 6);
   final jan2 = _d(year, 1, 2);
   return _plus(jan2, (8 - _weekday(jan2)) % 7);
 }
 
 /// Batismo do Senhor: domingo depois da Epifania; se a Epifania cai em 7 ou
 /// 8/1, na segunda-feira seguinte.
-DateTime baptismBr(int year) {
-  final ep = epiphanyBr(year);
+DateTime baptism(int year, EpiphanyRule rule) {
+  final ep = epiphany(year, rule);
+  if (rule == EpiphanyRule.jan6) {
+    // Domingo depois de 6/1.
+    return _plus(ep, 8 - _weekday(ep));
+  }
   return ep.day >= 7 ? _plus(ep, 1) : _plus(ep, 7);
 }
+
+/// Epifania no Brasil: domingo entre 2 e 8 de janeiro.
+DateTime epiphanyBr(int year) => epiphany(year, EpiphanyRule.sundayJan2to8);
+
+DateTime baptismBr(int year) => baptism(year, EpiphanyRule.sundayJan2to8);
 
 /// 1º domingo do Advento: 4º domingo antes do Natal.
 DateTime firstAdvent(int year) {
@@ -77,7 +95,7 @@ class LiturgicalTime {
 /// Semana contada a partir do domingo [start] (semana 1).
 int _weekFrom(DateTime start, DateTime date) => _days(start, date) ~/ 7 + 1;
 
-LiturgicalTime timeOf(DateTime date) {
+LiturgicalTime timeOf(DateTime date, {CalendarRules rules = brazilRules}) {
   final day = _d(date.year, date.month, date.day);
   final y = day.year;
   final adventThis = firstAdvent(y);
@@ -101,14 +119,14 @@ LiturgicalTime timeOf(DateTime date) {
     }
     return t(Season.christmas, 1);
   }
-  final baptism = baptismBr(y);
-  if (!day.isAfter(baptism)) return t(Season.christmas, 1);
+  final baptismDay = baptism(y, rules.epiphany);
+  if (!day.isAfter(baptismDay)) return t(Season.christmas, 1);
 
   final ash = ashWednesday(y);
   final e = easter(y);
   if (day.isBefore(ash)) {
     // Semana 1 começa no dia seguinte ao Batismo; o domingo depois dele é o 2º.
-    final firstSunday = _plus(baptism, 8 - _weekday(baptism));
+    final firstSunday = _plus(baptismDay, 8 - _weekday(baptismDay));
     final week = day.isBefore(firstSunday)
         ? 1
         : _weekFrom(firstSunday, day) + 1;
