@@ -627,5 +627,192 @@
     "ref": "Lc 1,39-47"
    }
   ]
+ },
+ "NG.cyprian_michael_iwene_tansi_priest": {
+  "titulo": "Blessed Cyprian Michael Iwene Tansi, Priest (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Pd 5,1-4"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 22(23),1-3a.3b-4.5.6 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-16"
+   }
+  ]
+ },
+ "NG.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "NG.our_lady_queen_of_nigeria": {
+  "titulo": "Our Lady, Queen of Nigeria (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "UG.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "UG.charles_lwanga_and_companions_martyrs": {
+  "titulo": "Saint Charles Lwanga and Companions, Martyrs (the Uganda Martyrs) (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 124(123),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ },
+ "KE.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "ZA.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "TZ.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "GH.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "ZM.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "MW.our_lady_mother_of_africa": {
+  "titulo": "Our Lady, Mother of Africa (common)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
  }
 }

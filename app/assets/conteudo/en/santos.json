@@ -2078,5 +2078,197 @@
   "IN.augustine_thevarparambil_priest": {
     "nome": "Blessed Augustine Thevarparambil, Priest",
     "texto": "Augustine Thevarparambil, called Kunjachan, was born in Kerala in 1891. He was a parish priest who served the poor and the outcast. He died in 1973 and was beatified in 2024."
+  },
+  "NG.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "NG.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "NG.our_lady_queen_of_nigeria": {
+    "nome": "Our Lady, Queen of Nigeria",
+    "texto": "Our Lady, Queen of Nigeria, is Mary honoured as patroness of Nigeria. The solemnity falls on 1 October, the anniversary of the country's independence in 1960."
+  },
+  "NG.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "NG.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "NG.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "UG.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "UG.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "UG.charles_lwanga_and_companions_martyrs": {
+    "nome": "Saint Charles Lwanga and Companions, Martyrs (the Uganda Martyrs)",
+    "texto": "Charles Lwanga and his companions were Christian pages and court servants of the Kabaka Mwanga II of Buganda. Between 1885 and 1887 many were put to death for their faith, and Charles Lwanga and others were burned at Namugongo on 3 June 1886. Twenty-two Catholic martyrs were canonized in 1964."
+  },
+  "UG.isidore_bakanja_martyr": {
+    "nome": "Blessed Isidore Bakanja, Martyr",
+    "texto": "Isidore Bakanja (about 1887-1909) was a Congolese layman who worked on a rubber plantation. He wore the brown scapular and taught the faith to fellow workers. He was badly beaten by an overseer and died on 15 August 1909. He was beatified in 1994."
+  },
+  "UG.victoria_rasoamanarivo": {
+    "nome": "Blessed Victoria Rasoamanarivo",
+    "texto": "Victoria Rasoamanarivo (1848-1894) was a Malagasy noblewoman of Antananarivo. She kept the Catholic community together when missionaries were expelled from Madagascar. She was beatified in 1989."
+  },
+  "UG.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "UG.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "UG.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "KE.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "KE.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "KE.victoria_rasoamanarivo": {
+    "nome": "Blessed Victoria Rasoamanarivo",
+    "texto": "Victoria Rasoamanarivo (1848-1894) was a Malagasy noblewoman of Antananarivo. She kept the Catholic community together when missionaries were expelled from Madagascar. She was beatified in 1989."
+  },
+  "KE.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "KE.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "KE.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "ZA.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "ZA.benedict_daswa_martyr": {
+    "nome": "Blessed Benedict Daswa, Martyr",
+    "texto": "Benedict Daswa (1946-1990) was a Venda schoolteacher and father of eight in the Limpopo region of South Africa. He refused to take part in witchcraft practices and was killed on 2 February 1990. He was beatified in 2015."
+  },
+  "ZA.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "ZA.isidore_bakanja_martyr": {
+    "nome": "Blessed Isidore Bakanja, Martyr",
+    "texto": "Isidore Bakanja (about 1887-1909) was a Congolese layman who worked on a rubber plantation. He wore the brown scapular and taught the faith to fellow workers. He was badly beaten by an overseer and died on 15 August 1909. He was beatified in 1994."
+  },
+  "ZA.victoria_rasoamanarivo": {
+    "nome": "Blessed Victoria Rasoamanarivo",
+    "texto": "Victoria Rasoamanarivo (1848-1894) was a Malagasy noblewoman of Antananarivo. She kept the Catholic community together when missionaries were expelled from Madagascar. She was beatified in 1989."
+  },
+  "ZA.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "ZA.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "ZA.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "TZ.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "TZ.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "TZ.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "TZ.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "TZ.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "GH.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "GH.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "GH.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "GH.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "GH.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "ZM.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "ZM.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "ZM.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "ZM.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "ZM.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
+  },
+  "MW.cyprian_michael_iwene_tansi_priest": {
+    "nome": "Blessed Cyprian Michael Iwene Tansi, Priest",
+    "texto": "Cyprian Michael Iwene Tansi (1903-1964) was born at Aguleri in southeastern Nigeria and was ordained a priest in 1937 for the Onitsha area. In 1950 he joined the Trappist abbey of Mount Saint Bernard in England, where he died in 1964. He was beatified at Onitsha in 1998."
+  },
+  "MW.our_lady_mother_of_africa": {
+    "nome": "Our Lady, Mother of Africa",
+    "texto": "A Marian celebration of the Catholic Church in Africa, observed on 30 April, honouring Mary as mother of the peoples of Africa."
+  },
+  "MW.daudi_okelo_and_jildo_irwa_martyrs": {
+    "nome": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+    "texto": "Daudi Okelo and Jildo Irwa were young catechists from the Acholi people of northern Uganda. They were killed in 1918 at Paimol because of their faith, and were beatified in 2002."
+  },
+  "MW.all_saints_of_africa": {
+    "nome": "All Saints of Africa",
+    "texto": "A memorial honouring all the known and unknown saints and blessed of the African continent."
+  },
+  "MW.marie_clementine_anuarite_nengapeta_virgin_martyr": {
+    "nome": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+    "texto": "Marie-Clémentine Anuarite Nengapeta (1939-1964) was a Congolese sister of the Holy Family. She was killed on 1 December 1964 at Isiro in the Simba rebellion after resisting an attacker. She was beatified in 1985."
   }
 }

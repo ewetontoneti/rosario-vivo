@@ -1,0 +1,74 @@
+{
+ "codigo": "ZA",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "cyprian_michael_iwene_tansi_priest",
+   "nombre": "Blessed Cyprian Michael Iwene Tansi, Priest",
+   "mes": 1,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "benedict_daswa_martyr",
+   "nombre": "Blessed Benedict Daswa, Martyr",
+   "mes": 2,
+   "dia": 1,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_mother_of_africa",
+   "nombre": "Our Lady, Mother of Africa",
+   "mes": 4,
+   "dia": 30,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_bakanja_martyr",
+   "nombre": "Blessed Isidore Bakanja, Martyr",
+   "mes": 8,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "victoria_rasoamanarivo",
+   "nombre": "Blessed Victoria Rasoamanarivo",
+   "mes": 8,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "daudi_okelo_and_jildo_irwa_martyrs",
+   "nombre": "Blessed Daudi Okelo and Blessed Jildo Irwa, Martyrs",
+   "mes": 10,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "all_saints_of_africa",
+   "nombre": "All Saints of Africa",
+   "mes": 11,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "marie_clementine_anuarite_nengapeta_virgin_martyr",
+   "nombre": "Blessed Marie-Clémentine Anuarite Nengapeta, Virgin and Martyr",
+   "mes": 12,
+   "dia": 1,
+   "grau": "facultativa",
+   "cor": "red"
+  }
+ ]
+}
