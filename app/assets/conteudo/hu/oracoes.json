@@ -1,0 +1,404 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Alapimák"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Szűz Mária"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "A nap folyamán"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Szentlélek és Eucharisztia"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Szentek és angyalok"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litániák és dicséretek"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Bánat és bizalom"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Másokért"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Keresztvetés",
+   "categoria": "essenciais",
+   "texto": "Az Atya, a Fiú és a Szentlélek nevében. Ámen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Mi Atyánk",
+   "categoria": "essenciais",
+   "texto": "Mi Atyánk, aki a mennyekben vagy, szenteltessék meg a te neved; jöjjön el a te országod; legyen meg a te akaratod, amint a mennyben, úgy a földön is. Mindennapi kenyerünket add meg nekünk ma; és bocsásd meg vétkeinket, miképpen mi is megbocsátunk az ellenünk vétkezőknek; és ne vígy minket kísértésbe, de szabadíts meg a gonosztól. Ámen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Üdvözlégy, Mária",
+   "categoria": "essenciais",
+   "texto": "Üdvözlégy, Mária, kegyelemmel teljes, az Úr van teveled. Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse, Jézus. Asszonyunk, Szűz Mária, Istennek szent Anyja, imádkozzál érettünk, bűnösökért, most és halálunk óráján. Ámen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Dicsőség az Atyának",
+   "categoria": "essenciais",
+   "texto": "Dicsőség az Atyának, a Fiúnak és a Szentléleknek, miképpen kezdetben, most és mindörökké. Ámen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Hiszekegy (Apostoli hitvallás)",
+   "categoria": "essenciais",
+   "texto": "Hiszek egy Istenben, mindenható Atyában, mennynek és földnek Teremtőjében. És Jézus Krisztusban, az ő egyszülött Fiában, a mi Urunkban; aki fogantatott Szentlélektől, született Szűz Máriától; szenvedett Poncius Pilátus alatt; megfeszítették, meghalt és eltemették. Alászállt a poklokra, harmadnapon feltámadt a halottak közül; fölment a mennybe, ott ül a mindenható Atyaisten jobbján; onnan jön el ítélni élőket és holtakat. Hiszek Szentlélekben. Hiszem a katolikus Anyaszentegyházat; a szentek közösségét, a bűnök bocsánatát; a test feltámadását és az örök életet. Ámen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ó, Jézusom (fatimai fohász)",
+   "categoria": "essenciais",
+   "texto": "Ó, Jézusom, bocsásd meg bűneinket, ments meg minket a pokol tüzétől, és vidd a mennybe a lelkeket, különösen azokat, akik legjobban rászorulnak irgalmadra!"
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "A hit felindítása",
+   "categoria": "essenciais",
+   "texto": "Uram, Istenem, erős hittel hiszem és vallom mindazt, amit a katolikus Anyaszentegyház elém ad, mert, Istenem, te nyilatkoztattad ki mindezeket, aki az örök igazság és örök bölcsesség vagy, aki nem tévesztesz meg és soha nem tévedhetsz. Ebben a hitben akarok élni és meghalni. Ámen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "A remény felindítása",
+   "categoria": "essenciais",
+   "texto": "Uram, Istenem, remélem, hogy kegyelmedből elnyerem összes bűneim bocsánatát és halálom után az örök boldogságot, mert te ígérted meg, aki végtelenül hatalmas, hűséges, jóságos és irgalmas vagy. Ebben a reményben akarok élni és meghalni. Ámen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "A szeretet felindítása",
+   "categoria": "essenciais",
+   "texto": "Uram, Istenem, szeretlek téged mindenekfölött, és a felebarátomat te miattad, mert te vagy a minden szeretetre méltó, legfőbb, végtelen és tökéletes jóság. Ebben a szeretetben akarok élni és meghalni. Ámen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve Regina (Mennyországnak királynéja)",
+   "categoria": "nossa_senhora",
+   "texto": "Mennyországnak királynéja, irgalmasságnak szent Anyja. Élet, édesség, reménység, üdvözlégy, szép Szűz Mária. Évának árva fiai, számkivetett maradéki, siralminak örökösi, sok nyavalyáknak hajléki. E siralomnak völgyében kik kesergünk nagy ínségben, hozzád sóhajtunk mennyégbe, hol vagy örök dicsőségben. Azért, Szószólónk, szemedet fordítsd hozzánk kegyelmedet, és a te bűnös népedet oltalmazzad híveidet. Ó, édes Szűz, irgalmadat mutasd meg kegyes voltodat, holtunk után Szent Fiadat mutasd meg boldogságodat.\nV. Imádkozzál érettünk, Istennek szent Anyja.\nR. Hogy méltók lehessünk Krisztus ígéreteire. Ámen."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Oltalmad alá futunk",
+   "categoria": "nossa_senhora",
+   "texto": "Oltalmad alá futunk, Istennek szent Szülője; könyörgésünket meg ne vesd szükségünk idején; hanem oltalmazz meg minket minden veszedelemtől, ó, dicsőséges és áldott Szűz. Ámen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Emlékezzél",
+   "categoria": "nossa_senhora",
+   "texto": "Emlékezzél, legkegyesebb Szűzanya, Mária! Sohasem hallotta még senki, hogy te gyámoltalanul magára hagytad azt, aki oltalmad alá folyamodott, segítségedért esdekelt, vagy szószólásodat kérte. Én is hasonló bizalomtól lelkesítve sietek hozzád, szüzek szent Szüze! Hozzád jövök, Anyám, és mint szegény bűnös sóhajtozva lábadhoz borulok. Ne vesd meg szavaimat, örök Igének szent Anyja, hanem hallgasd meg kegyelmesen. Ámen."
+  },
+  {
+   "id": "consagracao_a_nossa_senhora",
+   "titulo": "Szűz Mária oltalmába ajánlkozás",
+   "categoria": "nossa_senhora",
+   "texto": "Ó, Asszonyom, ó, én Anyám, egészen neked ajánlom magam, és hozzád való hűségem jeléül ma neked szentelem szememet, fülemet, számat, szívemet és egész lényemet. És mivel így egészen a tied vagyok, ó, páratlan Anyám, őrizz és védj engem, mint a te tulajdonodat. Ámen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Mária hálaéneke, Lk 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Magasztalja lelkem az Urat, és szívem ujjong üdvözítő Istenemben.\nTekintetre méltatta alázatos szolgálóleányát: íme, ezentúl boldognak hirdetnek az összes nemzedékek, mert nagyot művelt velem ő, aki Hatalmas: ő, akit Szentnek hívunk.\nNemzedékről nemzedékre megmarad irgalma azokon, akik istenfélők.\nCsodát művelt erős karjával: a kevélykedőket széjjelszórta, hatalmasokat elűzött trónjukról, kicsinyeket pedig felmagasztalt; az éhezőket minden jóval betölti, a gazdagokat elbocsátja üres kézzel.\nGondjába vette gyermekét, Izraelt, megemlékezett irgalmáról, melyet atyáinknak hajdan megígért, Ábrahámnak és utódainak mindörökké.\nDicsőség az Atyának, a Fiúnak és a Szentléleknek, miképpen kezdetben, most és mindörökké. Ámen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "Ó, Mária, bűn nélkül fogantatott",
+   "categoria": "nossa_senhora",
+   "texto": "Ó, Mária, bűn nélkül fogantatott, könyörögj érettünk, akik hozzád folyamodunk!"
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Felajánlás",
+   "categoria": "nossa_senhora",
+   "texto": "Isteni Jézus, felajánljuk neked ezt a rózsafüzért, amelyet most imádkozunk, megváltásunk titkairól elmélkedve. Add meg nekünk Szűz Mária, Isten Anyja és a mi Anyánk közbenjárására azokat az erényeket, amelyek a jó imádkozáshoz szükségesek, és ennek a szent ájtatosságnak a kegyelmét."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Hálaadás",
+   "categoria": "nossa_senhora",
+   "texto": "Végtelen hálát adunk neked, hatalmas Királynő, a jótéteményekért, amelyeket minden nap kapunk kezedből. Méltóztass most és mindörökké erős oltalmad alá fogadni minket, és hogy még inkább lekötelezzünk, köszöntünk téged a Salve Reginával."
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Magyarok Nagyasszonyához",
+   "categoria": "nossa_senhora",
+   "texto": "Magyarok Nagyasszonya, Isten Anyja és a mi Anyánk, Magyarország pártfogója, tekints szeretettel gyermekeidre. Vidd Jézus elé szükségeinket, örömeinket és fájdalmainkat. Oltalmazd családjainkat, vigasztald a szenvedőket, és taníts minket arra, hogy megtegyük mindazt, amit Fiad mond nekünk. Ámen."
+  },
+  {
+   "id": "oferecimento_do_dia",
+   "titulo": "Napi felajánlás",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Jézus Szentséges Szíve, a Szeplőtelen Szív által felajánlom neked e nap imádságait, munkáit és szenvedéseit, az ellened elkövetett sértések engeszteléséül és mindazokért a szándékokért, amelyekért folyamatosan feláldozod magad az oltáron. Különösen a Szentatya szándékaira ajánlom föl. Ámen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Ébredéskor",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Istenem, köszönöm ezt az új napot és az éjszakai pihenést. Minden, amit ma teszek, legyen a te dicsőségedre. Óvj meg a bűntől, adj türelmet mindenkivel szemben, és taníts meg felismerni jelenlétedet minden pillanatban. Mária, Anyám, kísérj engem. Ámen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "A nap teendői előtt",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Uram, áldd meg a munkát és a feladatokat, amelyeket most kezdek. Adj erőt, figyelmet és jókedvet, hogy mindent szeretettel és becsületesen végezzek, és fáradozásom a családom és testvéreim javát szolgálja. Ámen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Otthonról indulva",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Uram, őrizd meg kimenetelemet és hazatérésemet. Kísérj az úton, ments meg minden veszélytől, és add, hogy mindenkinek, akivel találkozom, a te békédet vigyem. Szent Őrangyalom, oltalmazz engem. Ámen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Étkezés előtt",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Áldd meg, Urunk, minket és ezeket az ajándékokat, amelyeket jóságodból most elfogyasztunk. Krisztus, a mi Urunk által. Ámen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Étkezés után",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Hálát adunk neked, mindenható Isten, minden jótéteményedért, aki élsz és uralkodol mindörökkön-örökké. Ámen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Úrangyala",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Az Úr angyala köszönté a Boldogságos Szűz Máriát.\nR. És ő méhébe fogadá Szentlélektől szent Fiát.\nÜdvözlégy, Mária…\nV. Íme, az Úr szolgálóleánya.\nR. Legyen nekem a te igéd szerint.\nÜdvözlégy, Mária…\nV. És az Ige testté lőn.\nR. És miköztünk lakozék.\nÜdvözlégy, Mária…\nV. Imádkozzál érettünk, Istennek szent Anyja.\nR. Hogy méltók lehessünk Krisztus ígéreteire.\nKönyörögjünk. Kérünk téged, Úristen, öntsd lelkünkbe szent kegyelmedet, hogy akik az angyali üzenet által szent Fiadnak, Jézus Krisztusnak megtestesülését megismertük, az ő kínszenvedése és keresztje által a föltámadás dicsőségébe vitessünk. Ugyanazon a mi Urunk, Jézus Krisztus által. Ámen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Mennynek Királyné asszonya (Regina Caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Mennynek Királyné asszonya, örülj, szép Szűz, alleluja.\nR. Mert kit méhedben hordozni méltó voltál, alleluja.\nV. Amint megmondotta vala, föltámadott, alleluja.\nR. Imádd Istent, hogy lemossa bűneinket, alleluja.\nV. Örülj és örvendezz, Szűz Mária, alleluja.\nR. Mert valóban föltámadott az Úr, alleluja.\nKönyörögjünk. Istenünk, aki Fiadnak, a mi Urunk Jézus Krisztusnak föltámadása által a világot megörvendeztetted, add, kérünk, hogy az ő szent Anyja, Szűz Mária által az örök élet örömeit elnyerhessük. Krisztus, a mi Urunk által. Ámen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Esti ima",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Istenem, a nap végén hálát adok neked minden jóért, amit jóságodból kaptam.\nBocsánatot kérek a rosszért, amit tettem, és a jóért, amit elmulasztottam. Szívből bánom, és kegyelmeddel megfogadom, hogy holnap jobb leszek.\nŐrizz meg ezen az éjszakán engem és mindazokat, akiket szeretek. Adj pihenést a fáradtaknak, enyhülést a betegeknek, és örök nyugodalmat az elhunytaknak.\nKezedbe ajánlom lelkemet, Uram. Szűz Mária és őrangyalom virrasszanak felettem. Ámen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Jöjj el, Szentlélek Úristen",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Jöjj el, Szentlélek Úristen, töltsd be híveid szívét, és lobbantsd fel bennük szereteted tüzét.\nV. Küldd el Lelkedet, és újjáteremtetnek.\nR. És megújítod a föld színét.\nKönyörögjünk. Istenünk, te a Szentlélek világosságával tanítottad híveid szívét; add, hogy ugyanabban a Szentlélekben megismerjük, ami helyes, és mindenkor vigasztalását élvezzük. Krisztus, a mi Urunk által. Ámen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "A Szentlélek ajándékainak kérése",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Szentlélek Úristen, aki az Atyától és a Fiútól származol, jöjj, és lakj bennem. Adj bölcsességet, hogy a jót válasszam, értelmet, hogy megértsem Isten Igéjét, jó tanácsot a kétségekben, lelkierőt a megpróbáltatásokban, tudást, hogy a dolgokat úgy lássam, ahogyan Isten látja, jámborságot, hogy szeretettel imádkozzam, és istenfélelmet, hogy soha el ne szakadjak tőle. Ámen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Krisztus lelke",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Krisztus lelke, szentelj meg engem!\nKrisztus teste, üdvözíts engem!\nKrisztus vére, ihless meg engem!\nKrisztus oldalából kifolyó víz, moss tisztára engem!\nKrisztus kínszenvedése, erősíts meg engem!\nÓ, jóságos Jézus, hallgass meg engem!\nSzent sebeidbe rejts el engem!\nNe engedd, hogy elszakadjak tőled!\nA gonosz ellenségtől oltalmazz engem!\nHalálom óráján hívj magadhoz engem!\nAdd, hogy eljussak hozzád, és szentjeiddel dicsérjelek téged, mindörökkön-örökké. Ámen."
+  },
+  {
+   "id": "comunhao_espiritual",
+   "titulo": "Lelki áldozás",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Jézusom, hiszem, hogy jelen vagy az oltáriszentségben. Szeretlek mindennél jobban, és vágyom arra, hogy befogadjalak a lelkembe. Mivel most szentségileg nem fogadhatlak, jöjj legalább lelkileg a szívembe. Mintha már befogadtalak volna, átölellek és egészen egyesülök veled. Ne engedd, hogy valaha elszakadjak tőled. Ámen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Az Angyal imája (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Istenem, hiszek, imádlak, remélek és szeretlek téged. Bocsánatot kérek azokért, akik nem hisznek, nem imádnak, nem remélnek és nem szeretnek téged."
+  },
+  {
+   "id": "gracas_e_louvores",
+   "titulo": "Hála és dicséret",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Hála és dicséret legyen minden pillanatban a legszentebb és legisteribb Oltáriszentségnek."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Szentmise előtt",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Uram, Jézus, részt veszek a szentmisén, kínszenvedésed, halálod és feltámadásod emlékezetén. Nyisd meg a szívemet, hogy hallgassam szavadat, egyesüljek áldozatoddal, és hittel és szeretettel fogadjalak. Távolítsd el tőlem a szórakozottságot, és add, hogy házadból hozzád hasonlóbban távozzam. Ámen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Szentáldozás után",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Uram, Jézus, imádlak, mert bennem vagy, és köszönöm, hogy eljöttél a szívembe. Maradj velem, erősítsd a hitemet, és segíts, hogy ma a te tanítványodként éljek. Rád bízom az életemet, a családomat és minden szándékomat. Ámen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Az Oltáriszentség előtt",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Uram, Jézus, az Eucharisztiában valóságosan jelen vagy, imádlak és szeretlek. Itt vagyok előtted, azzal, ami vagyok, és azzal, amit a szívemben hordozok. Tekints rám, vigasztalj, és taníts meg veled maradni. Áldott légy mindörökké. Ámen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Őrangyal",
+   "categoria": "santos_anjos",
+   "texto": "Isten Angyala, őrangyalom, mivel rád bízott engem az isteni jóság, világosíts meg és őrizz, vezess és kormányozz engem. Ámen."
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Szent Mihály arkangyalhoz",
+   "categoria": "santos_anjos",
+   "texto": "Szent Mihály arkangyal, védj meg minket a harcban; légy oltalmunk a gonosz lélek gonoszsága és kelepcéi ellen. Parancsoljon neki az Isten, esdve kérjük; te pedig, mennyei seregek fejedelme, az isteni erő által taszítsd a pokolba a Sátánt és a többi gonosz lelket, akik a világban kóborolnak a lelkek vesztére. Ámen."
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Szent Józsefhez",
+   "categoria": "santos_anjos",
+   "texto": "Hozzád folyamodunk, Szent József, nyomorúságunkban, és miután kértük szentséges jegyesed segítségét, bizalommal kérjük a te pártfogásodat is. Annak a szent szeretetköteléknek nevében, amely a Szeplőtelen Szűzzel, Isten Anyjával egyesített, és az atyai szeretetért, amellyel a gyermek Jézust körülvetted, esdve kérünk, hogy kegyes szemmel tekints arra az örökségre, amelyet Jézus Krisztus a vérével szerzett, és szükségeinkben segíts minket hatalmaddal. Óvd, ó, a Szent Család gondviselő őrzője, Jézus Krisztus választott népét. Távolítsd el tőlünk, ó, szeretetreméltó Atya, a tévedés és a bűn kórságát. Támogass minket a magasból, ó, erős pártfogónk, a sötétség hatalma elleni küzdelemben; és ahogyan egykor megmentetted a gyermek Jézus életét a haláltól, úgy védd most Isten szent Egyházát ellenségei cselvetéseitől és minden bajtól. Oltalmazz mindannyiunkat állandó pártfogásoddal, hogy példádat követve és segítségeddel megerősödve erényesen élhessünk, kegyesen halhassunk meg, és a mennyben elnyerhessük az örök boldogságot. Ámen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Szent Antalhoz",
+   "categoria": "santos_anjos",
+   "texto": "Dicsőséges Szent Antal, a szegények és a szenvedők barátja, aki annyira szeretted Isten igéjét, járj közben értünk Jézusnál. Eszközölj ki nekünk minden kegyelmet, amelyre szükségünk van, ha lelkünk javára válik, és segíts megtalálni, amit elveszítettünk, főként a hitet, a békét és a szeretetet. Ámen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Szent Júdás Tádéhoz",
+   "categoria": "santos_anjos",
+   "texto": "Szent Júdás Tádé, Jézus apostola, hozzád folyamodnak azok, akik nagy szorongatásban vannak. Tekints rám ebben a nehéz órában, és vidd Isten elé kérésemet. Add, hogy bizalommal fogadjam az Atya akaratát, és soha el ne veszítsem a reményt. Ámen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Szent Benedekhez",
+   "categoria": "santos_anjos",
+   "texto": "Dicsőséges Szent Benedek, a szerzetesek atyja és az imádság mestere, aki arra tanítottál, hogy semmit se tegyünk Krisztus szeretete elé, oltalmazz minket az ellenség cselvetései ellen. Ments meg otthonunkat minden bajtól, és taníts meg az imádságot és a munkát békében és alázatban összekapcsolni. Ámen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "A nap szentjéhez",
+   "categoria": "santos_anjos",
+   "texto": "Jóságos Isten, aki a szenteket példaképül és a mennyben barátainkul adtad, hálát adok neked azért a szentért, akire ma emlékezünk. Közbenjárására add, hogy erényeit kövessem, és hűségesen kövessem Jézust, míg el nem jutok házadba, ahol minden szent örökké dicsér téged. Ámen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Loretói litánia (Szűz Mária litániája)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Uram, irgalmazz nekünk.\nKrisztus, kegyelmezz nekünk.\nUram, irgalmazz nekünk.\nKrisztus, hallgass meg minket.\nKrisztus, hallgasd meg kérésünket.\nMennyei Atyaisten, irgalmazz nekünk.\nMegváltó Fiúisten, irgalmazz nekünk.\nSzentlélek Úristen, irgalmazz nekünk.\nSzentháromság, egy Isten, irgalmazz nekünk.\nSzent Mária, könyörögj érettünk.\nIstennek szent Anyja,\nSzüzek szent Szüze,\nKrisztus Anyja,\nAz Egyház Anyja,\nIsteni kegyelem Anyja,\nA remény Anyja,\nLegtisztább Anya,\nLegtisztességesebb Anya,\nSzeplőtelen Anya,\nSérthetetlen Anya,\nSzeretetre méltó Anya,\nCsodálatra méltó Anya,\nJó tanács Anyja,\nTeremtőnk Anyja,\nMegváltónk Anyja,\nLegokosabb Szűz,\nTiszteletre méltó Szűz,\nDicséretre méltó Szűz,\nHatalmas Szűz,\nKegyelmes Szűz,\nHű Szűz,\nAz igazság tükre,\nA bölcsesség széke,\nÖrömünk oka,\nSzellemi edény,\nTiszteletre méltó edény,\nA szentség kiváló edénye,\nTitokzatos rózsa,\nDávid tornya,\nElefántcsonttorony,\nArany ház,\nA szövetség ládája,\nA menny kapuja,\nHajnalcsillag,\nA betegek üdve,\nA bűnösök menedéke,\nA vándorok vigasza,\nA szenvedők vigasztalója,\nA keresztények segítsége,\nAngyalok Királynéja,\nPátriárkák Királynéja,\nPróféták Királynéja,\nApostolok Királynéja,\nVértanúk Királynéja,\nHitvallók Királynéja,\nSzüzek Királynéja,\nMinden szentek Királynéja,\nEredeti bűn nélkül fogantatott Királynő,\nMennybe fölvett Királynő,\nA legszentebb Rózsafüzér Királynéja,\nA család Királynéja,\nA béke Királynéja,\nIsten Báránya, aki elveszed a világ bűneit, bocsáss meg nekünk, Uram.\nIsten Báránya, aki elveszed a világ bűneit, hallgass meg minket, Uram.\nIsten Báránya, aki elveszed a világ bűneit, irgalmazz nekünk.\nV. Imádkozzál érettünk, Istennek szent Anyja.\nR. Hogy méltók lehessünk Krisztus ígéreteire.\nKönyörögjünk. Kérünk, Urunk Istenünk, add, hogy szolgáid lelki és testi egészségnek örvendjenek, és a boldogságos, mindenkor Szűz Mária dicsőséges közbenjárására szabaduljanak meg a jelen szomorúságtól, és élvezzék az örök örömöt. Krisztus, a mi Urunk által. Ámen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (Téged, Isten, dicsérünk)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Téged, Isten, dicsérünk, téged Úrnak ismerünk.\nTéged, örök Atyaisten, mind egész föld áld és tisztel.\nTéged minden szép angyalok, kerubok és szeráfkarok,\negek és minden hatalmak szüntelenül magasztalnak:\nSzent vagy, szent vagy, erősséges Szent Isten vagy.\nNagyságoddal telve ég s föld, dicsőséged mindent betölt.\nTéged dicsér, egek Ura, apostolok boldog kara,\ndicséretes nagy próféták súlyos ajka hirdet és áld.\nJeles mártírseregek magasztalnak tégedet.\nVall tégedet világszerte szent Egyházad ezerszerte,\nó, Atyánk téged, s mérhetetlen nagy fölséged,\ns azt, ki hozzánk tőled jött le, Atya igaz Egyszülöttje;\nés áldjuk veled vigasztaló Szentlelkedet.\nKrisztus, Isten egyszülöttje, király vagy te mindörökre.\nMentésünkre közénk szálltál, szűzi méhet nem utáltál.\nHalál mérgét megtiportad, mennyországod megnyitottad.\nIsten jobbján ülsz most széket, Atyádéval egy fölséged.\nOnnan leszel eljövendő, mindeneket ítélendő.\nTéged azért, Uram, kérünk, mi Megváltónk, maradj vélünk.\nSzentjeidhez végy föl égbe az örökös dicsőségbe."
+  },
+  {
+   "id": "bendito",
+   "titulo": "Áldott és dicsért legyen",
+   "categoria": "ladainhas_louvores",
+   "texto": "Áldott és dicsért legyen a legszentebb Oltáriszentség, a tisztaságos Szűz, Szent Mária méhének gyümölcse. Ámen."
+  },
+  {
+   "id": "louvores_divinos",
+   "titulo": "Isten dicsérete (Áldott legyen az Isten)",
+   "categoria": "ladainhas_louvores",
+   "texto": "Áldott legyen az Isten.\nÁldott legyen az ő szent neve.\nÁldott legyen Jézus Krisztus, igaz Isten és igaz ember.\nÁldott legyen Jézus neve.\nÁldott legyen az ő szentséges Szíve.\nÁldott legyen az ő legdrágább Vére.\nÁldott legyen Jézus az oltár legszentebb Szentségében.\nÁldott legyen a Szentlélek, a Vigasztaló.\nÁldott legyen Isten nagy Anyja, a legszentebb Szűz Mária.\nÁldott legyen az ő szent és szeplőtelen Fogantatása.\nÁldott legyen az ő dicsőséges Mennybevétele.\nÁldott legyen Mária neve, a Szűz és Anya.\nÁldott legyen Szent József, az ő legtisztább jegyese.\nÁldott legyen Isten az ő angyalaiban és szentjeiben."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "A bánat felindítása",
+   "categoria": "arrependimento_confianca",
+   "texto": "Istenem, teljes szívemből bánom minden bűnömet, mert azokkal nemcsak jogos büntetésedet érdemeltem ki, hanem főként azért, mert téged, a végtelen jó és minden szeretetre méltó Istenemet megbántottalak. Ezért erősen megígérem, hogy kegyelmed segítségével többé nem vétkezem és a közeli bűnre vezető alkalmakat elkerülöm. Ámen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Assisi Szent Ferenc imája",
+   "categoria": "arrependimento_confianca",
+   "texto": "Uram, tégy engem békéd eszközévé!\nHol gyűlölet van, vigyek szeretetet;\nhol sértés van, vigyek megbocsátást;\nhol viszály van, vigyek egyetértést;\nhol kétség van, vigyek hitet;\nhol tévedés van, vigyek igazságot;\nhol kétségbeesés van, vigyek reményt;\nhol szomorúság van, vigyek örömet;\nhol sötétség van, vigyek világosságot.\nÓ, Mester, add, hogy ne annyira azt keressem,\nhogy vigasztaljanak, mint hogy vigasztaljak;\nhogy megértsenek, mint hogy megértsek;\nhogy szeressenek, mint hogy szeressek.\nMert aki ad, az kap;\naki megbocsát, annak megbocsáttatik;\nés aki meghal, az ébred az örök életre."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Jézus, szelíd és alázatos szívű",
+   "categoria": "arrependimento_confianca",
+   "texto": "Jézus, szelíd és alázatos szívű, alakítsd szívünket a te Szíved szerint."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Szentgyónás előtt",
+   "categoria": "arrependimento_confianca",
+   "texto": "Uram, te nem a bűnös halálát akarod, hanem azt, hogy megtérjen és éljen; világosítsd meg a lelkiismeretemet, hogy felismerjem bűneimet. Adj igaz bánatot, bátorságot, hogy őszintén meggyónjam őket, és szilárd elhatározást, hogy többé nem vétkezem. Bízom irgalmadban, amely nagyobb minden vétkemnél. Ámen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Bizalom imája",
+   "categoria": "arrependimento_confianca",
+   "texto": "Uram, a kezedbe teszem magamat. Te jobban ismered gondjaimat, mint én. Amikor nem értem utaidat, add meg a bizalom kegyelmét; amikor a félelem szorongat, emlékeztess, hogy te Atya vagy, és sosem hagysz el. Legyen meg a te akaratod, ma és mindenkor. Ámen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "Szorongatás idején",
+   "categoria": "arrependimento_confianca",
+   "texto": "Uram, szorongatott vagyok, és nehéz a szívem. Jöjj segítségemre, siess megsegíteni. Csendesítsd lelkemet, adj erőt, hogy átvészeljem ezt az órát, és ne engedd, hogy elveszítsem a hitemet. Fájdalmas Anya, Szűz Mária, maradj mellettem. Ámen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Örök nyugodalmat",
+   "categoria": "pelos_outros",
+   "texto": "V. Adj, Uram, örök nyugodalmat nekik, és az örök világosság fényeskedjék nekik.\nR. Nyugodjanak békességben. Ámen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Az elhunytakért",
+   "categoria": "pelos_outros",
+   "texto": "Uram, az élők Istene, ajánljuk neked elhunyt szeretteinket, különösen azokat, akik a legkedvesebbek voltak számunkra. Bocsásd meg nekik az emberi gyengeségből elkövetett vétkeiket, és fogadd őket világosságodba. Vigasztald azokat, akik elvesztésük miatt sírnak, és tartsd meg bennünk a feltámadás reményét, amikor mindnyájan egyesülünk veled. Krisztus, a mi Urunk által. Ámen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "A családért",
+   "categoria": "pelos_outros",
+   "texto": "Uram, áldd meg a családunkat. Tedd otthonunkat a béke, a megbocsátás és az imádság helyévé. Oltalmazd azokat, akik közel vannak, és azokat, akik távol, gyógyítsd a közöttünk lévő sebeket, és adj türelmet egymás iránt. Názáreti Szent Család, Jézus, Mária és József, légy példaképünk és támaszunk. Ámen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "A gyermekekért és unokákért",
+   "categoria": "pelos_outros",
+   "texto": "Mennyei Atyám, rád bízom gyermekeimet és unokáimat. Óvd meg őket minden bajtól, vezesd őket a jó úton, és tartsd meg bennük a hitet. Ahol én nem lehetek, ott légy te velük. Szűz Mária, takard be őket palástoddal. Ámen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "A betegekért",
+   "categoria": "pelos_outros",
+   "texto": "Uram, Jézus, aki jót tevően jártál a világban és meggyógyítottad a betegeket, tekints jóságosan a betegekre, különösen azokra, akiket most eléd viszek. Adj nekik enyhülést a fájdalomban, türelmet a szenvedésben, és ha akaratod, testi egészséget. Erősítsd azokat, akik gondozzák őket. Betegek Üdve, Szűz Mária, könyörögj értük. Ámen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Az idősekért és az egyedül élőkért",
+   "categoria": "pelos_outros",
+   "texto": "Uram, aki sosem hagyod el gyermekeidet, emlékezz meg az idősekről, az egyedül élőkről és azokról, akik elfeledettnek érzik magukat. Légy a társuk, adj nekik bátorságot és békét, és ébressz bennünk gondoskodást és hálát azok iránt, akik oly sokat adtak nekünk. Ámen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "A pápáért és az Egyházért",
+   "categoria": "pelos_outros",
+   "texto": "Uram, oltalmazd Egyházadat. Világosítsd meg és erősítsd a pápát, a püspököket, a papokat és a diakónusokat, hogy a te szíved szerint való pásztorok legyenek. Hívj sok fiatalt a papi és a szerzetesi életre, és tégy minket mindnyájunkat hűséges tanítványokká és szereteted misszionáriusaivá. Ámen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "A békéért",
+   "categoria": "pelos_outros",
+   "texto": "Uram, a béke Istene, tekints az erőszaktól és megosztottságtól sebzett világra. Téríts meg szíveket, add, hogy a vezetők az igazságosságot keressék, és vigasztald a háborúk és konfliktusok áldozatait. Tégy engem, otthonomban és utcámban, a béke építőjévé. Ámen."
+  }
+ ]
+}
