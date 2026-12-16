@@ -1462,5 +1462,557 @@
  "1231": {
   "nome": "San Silvestre I, papa",
   "texto": "Silvestre fue obispo de Roma del 314 al 335, justo después de que el emperador Constantino concediera libertad de culto a los cristianos. Tras siglos de persecución, la Iglesia pudo construir sus primeras grandes basílicas, como la de Letrán y la primera de San Pedro. Durante su pontificado se celebró el Concilio de Nicea, en el 325, que proclamó la fe en Jesús como verdadero Dios y al que el papa envió representantes. Murió en el 335 y fue uno de los primeros santos venerados sin ser mártir. En este último día del año, da gracias a Dios por todo lo que has vivido."
+ },
+ "AR.laura_vicuna": {
+  "nome": "Beata Laura Vicuña, virgen",
+  "texto": "Laura Vicuña nació en Santiago de Chile en 1891 y creció en la Patagonia argentina, en Junín de los Andes. Fue alumna de las Hijas de María Auxiliadora, recibió la primera comunión con gran fervor y, siendo una niña, ofreció su vida por la conversión de su madre. Murió el 22 de enero de 1904, a los doce años. Fue beatificada por san Juan Pablo II en 1988. Su ejemplo recuerda a los jóvenes que la santidad también es para ellos."
+ },
+ "AR.ludovica_de_angelis": {
+  "nome": "Beata Luisa de Angelis, virgen",
+  "texto": "María Ludovica De Angelis nació en 1880 en San Gregorio, en los Abruzos (Italia). Ingresó en las Hijas de Nuestra Señora de la Misericordia y en 1907 fue enviada a la Argentina, donde sirvió durante décadas a los niños enfermos en el hospital de La Plata, del que llegó a ser administradora. Murió en La Plata el 25 de febrero de 1962. Fue beatificada por san Juan Pablo II en 2004. Su lema fue hacer el bien a todos, sin distinción."
+ },
+ "AR.maria_antonia_de_paz_y_figueroa": {
+  "nome": "Santa María Antonia de Paz y Figueroa, virgen",
+  "texto": "Mama Antula, como la llamaba el pueblo, nació en Santiago del Estero en 1730. Cuando los jesuitas fueron expulsados de los territorios españoles, en 1767, ella continuó difundiendo los Ejercicios Espirituales de san Ignacio y recorrió a pie largas distancias hasta Buenos Aires, donde abrió una casa de ejercicios. Murió el 7 de marzo de 1799. Fue canonizada por el papa Francisco el 11 de febrero de 2024, como primera santa argentina."
+ },
+ "AR.jose_gabriel_brochero": {
+  "nome": "San José Gabriel del Rosario Brochero, presbítero",
+  "texto": "José Gabriel del Rosario Brochero, el «cura Brochero», nació en 1840 en la provincia de Córdoba (Argentina). Como sacerdote recorrió a lomo de mula los valles de Traslasierra, abrió caminos, escuelas y capillas, y predicó los Ejercicios Espirituales. Contrajo lepra y terminó ciego, pero siguió sirviendo a su gente. Murió en 1914. Fue canonizado por el papa Francisco el 16 de octubre de 2016."
+ },
+ "AR.turibius_of_mogrovejo_bishop": {
+  "nome": "Santo Toribio de Mogrovejo, obispo",
+  "texto": "Toribio de Mogrovejo nació en Mayorga (España) hacia 1538 y fue nombrado arzobispo de Lima en 1579. Recorrió tres veces su inmensa diócesis, aprendió las lenguas indígenas, defendió a los indios, fundó el primer seminario de América (1591) y convocó concilios provinciales. Murió en 1606 en Saña (Perú), en plena visita pastoral. Fue canonizado en 1726 y es patrono del episcopado latinoamericano."
+ },
+ "AR.our_lady_of_lujan": {
+  "nome": "Nuestra Señora de Luján, Patrona de la República Argentina",
+  "texto": "En 1630, una carreta que llevaba una pequeña imagen de la Inmaculada Concepción hacia el norte de la actual Argentina se detuvo junto al río Luján y no pudo seguir hasta que se bajó la imagen. Se interpretó como una señal y allí se quedó la Virgen. Hoy se venera en la Basílica de Luján. Pío XI la proclamó patrona de la Argentina, el Paraguay y el Uruguay en 1930. Su fiesta se celebra el 8 de mayo."
+ },
+ "AR.luigi_orione": {
+  "nome": "San Luis Orione, presbítero",
+  "texto": "Luis Orione nació en 1872 en Pontecurone (Italia). Siendo sacerdote fundó la Pequeña Obra de la Divina Providencia para atender a huérfanos, enfermos y pobres. Viajó a América del Sur, donde fundó casas, sobre todo en la Argentina, el Brasil y el Uruguay. Murió el 12 de marzo de 1940 y fue canonizado por san Juan Pablo II en 2004. Repetía que solo la caridad salvará al mundo."
+ },
+ "AR.crescencia_perez": {
+  "nome": "Beata Crescencia Pérez, virgen",
+  "texto": "María Crescencia Pérez nació en 1897 en la Argentina y fue religiosa de las Hijas de María Santísima del Huerto. Se dedicó a educar y cuidar a niños enfermos de tuberculosis, y por su trato amable la llamaban «Sor Dulzura». Murió el 20 de mayo de 1932 en Vallenar (Chile). Fue beatificada el 17 de noviembre de 2012 en Pergamino, Buenos Aires."
+ },
+ "AR.nazaria_ignacia_march_mesa": {
+  "nome": "Santa Nazaria Ignacia March Mesa, virgen",
+  "texto": "Nazaria Ignacia March Mesa nació en Madrid en 1889 y vivió buena parte de su vida en Bolivia. Fundó las Misioneras Cruzadas de la Iglesia, dedicadas a la atención de los obreros, los enfermos y los más pobres, y trabajó en la Argentina, Bolivia y España. Murió en Buenos Aires el 6 de julio de 1943. Fue canonizada por el papa Francisco en 2018."
+ },
+ "AR.rose_of_lima_virgin": {
+  "nome": "Santa Rosa de Lima, virgen",
+  "texto": "Isabel Flores de Oliva nació en Lima en 1586 y es conocida como santa Rosa. Fue terciaria dominica, vivió en oración y penitencia en una pequeña ermita de la casa de sus padres y atendió a enfermos y a pobres. Murió el 24 de agosto de 1617. Fue canonizada en 1671 por Clemente X y es la primera santa de América. Es patrona de América Latina y de Filipinas."
+ },
+ "AR.our_lady_of_itati": {
+  "nome": "Nuestra Señora de Itatí",
+  "texto": "La Virgen de Itatí se venera en la provincia de Corrientes (Argentina). Su imagen de la Inmaculada Concepción fue llevada por los franciscanos a la reducción indígena de Itatí a comienzos del siglo XVII, y desde entonces la región la ha acogido como Madre. Su basílica es uno de los santuarios más visitados del nordeste argentino. A ella acuden miles de peregrinos para pedir protección."
+ },
+ "AR.augustine_zhao_rong_priest_and_companions_martyrs": {
+  "nome": "San Agustín Zhao Rong, presbítero, y compañeros, mártires",
+  "texto": "San Agustín Zhao Rong fue un soldado chino que escoltó a un obispo misionero hacia la ejecución; conmovido por su testimonio, se convirtió, fue ordenado sacerdote y murió mártir en 1815. Con él, la Iglesia recuerda a ciento veinte mártires de China, entre obispos, sacerdotes, religiosos y laicos, de distintas épocas, canonizados por san Juan Pablo II el 1 de octubre de 2000."
+ },
+ "AR.sharbel_makhluf_priest": {
+  "nome": "San Charbel Makhlouf, presbítero",
+  "texto": "San Charbel Makhlouf nació en 1828 en Biqa Kafra, en el Líbano. Se hizo monje maronita y luego vivió como ermitaño en Annaya, en oración, silencio y trabajo. Murió el 24 de diciembre de 1898. Fue canonizado por san Pablo VI en 1977. Su sepulcro es un lugar de peregrinación para cristianos y no cristianos."
+ },
+ "AR.francis_solanus": {
+  "nome": "San Francisco Solano, presbítero",
+  "texto": "San Francisco Solano nació en Montilla (Córdoba, España) en 1549 y entró en los franciscanos. Fue enviado a América, donde recorrió Tucumán, el Paraguay y el Perú anunciando el Evangelio a españoles e indígenas, a quienes aprendió a hablar en sus lenguas. Murió en Lima el 14 de julio de 1610. Fue canonizado en 1726."
+ },
+ "AR.maria_del_transito_cabanillas": {
+  "nome": "Beata María del Tránsito Cabanillas, virgen",
+  "texto": "María del Tránsito de Jesús Sacramentado nació en 1821 en la provincia de Córdoba (Argentina). Siendo terciaria franciscana, fundó en 1878 las Hermanas Terciarias Misioneras Franciscanas para educar a los niños y atender a los pobres. Murió el 25 de agosto de 1885 en San Vicente, Córdoba. Fue beatificada por san Juan Pablo II el 14 de abril de 2002."
+ },
+ "AR.ceferino_namuncura": {
+  "nome": "Beato Ceferino Namuncurá",
+  "texto": "Ceferino Namuncurá nació el 26 de agosto de 1886 en Chimpay (Río Negro, Argentina), hijo del cacique mapuche Manuel Namuncurá. Estudió con los salesianos en Buenos Aires y deseaba ser sacerdote para servir a su pueblo. Enfermó de tuberculosis y murió en Roma el 11 de marzo de 1905, con 18 años. Fue beatificado por Benedicto XVI en 2007."
+ },
+ "AR.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "AR.hector_valdivielso": {
+  "nome": "San Héctor Valdivielso Sáez, mártir",
+  "texto": "Héctor Valdivielso Sáez nació en Buniel (Burgos, España) en 1910 y entró en los Hermanos de las Escuelas Cristianas con el nombre de Benito de Jesús. Fue maestro y murió mártir en Turón (Asturias) el 9 de octubre de 1934, durante la Revolución de ese año, por su condición de religioso. Fue canonizado por san Juan Pablo II el 21 de noviembre de 1999."
+ },
+ "AR.mary_mediatrix_of_grace": {
+  "nome": "Bienaventurada Virgen María, Madre y Medianera de la gracia",
+  "texto": "La Iglesia invoca a María como Madre y Medianera de la gracia. El Concilio Vaticano II recuerda que su maternidad espiritual no oscurece la mediación única de Cristo, sino que muestra su eficacia: María intercede por nosotros ante su Hijo, como en las bodas de Caná. Se la llama así porque nos ayuda a recibir las gracias que vienen de Jesús."
+ },
+ "AR.artemides_zatti": {
+  "nome": "San Artémides Zatti, religioso",
+  "texto": "Artémides Zatti nació en Boretto (Italia) en 1880 y emigró con su familia a Bahía Blanca (Argentina). Enfermo de tuberculosis, se curó, según creyó, por intercesión de María Auxiliadora. Hizo la profesión como salesiano coadjutor y trabajó como enfermero y farmacéutico en Viedma (Patagonia), atendiendo gratuitamente a los pobres. Murió el 15 de marzo de 1951 y fue canonizado por el papa Francisco el 9 de octubre de 2022."
+ },
+ "AR.roch_gonzalez_alphonsus_rodriguez_and_john_del_castillo_priests": {
+  "nome": "San Roque González, San Alfonso Rodríguez y San Juan del Castillo, presbíteros y mártires",
+  "texto": "Roque González nació en Asunción en 1576 y fue jesuita; fundó reducciones entre los guaraníes. Junto a Alonso Rodríguez y Juan del Castillo, también jesuitas, fue asesinado en noviembre de 1628 en la región de Caaró y Yijuí (hoy Brasil) por instigación de un hechicero local. Fueron canonizados por san Juan Pablo II en Asunción el 16 de mayo de 1988, como primeros santos del Paraguay."
+ },
+ "AR.elizabeth_of_hungary_religious": {
+  "nome": "Santa Isabel de Hungría, religiosa",
+  "texto": "Santa Isabel de Hungría nació en 1207. Casada con el landgrave Luis de Turingia, quedó viuda a los veinte años y se dedicó a servir a los pobres y a los enfermos, para lo que fundó un hospital. Se hizo terciaria franciscana. Murió en Marburgo el 17 de noviembre de 1231 con apenas 24 años y fue canonizada en 1235."
+ },
+ "BO.nazaria_ignacia_march_mesa": {
+  "nome": "Santa Nazaria Ignacia March Mesa, religiosa",
+  "texto": "Nazaria Ignacia March Mesa nació en Madrid en 1889 y vivió buena parte de su vida en Bolivia. Fundó las Misioneras Cruzadas de la Iglesia, dedicadas a la atención de los obreros, los enfermos y los más pobres, y trabajó en la Argentina, Bolivia y España. Murió en Buenos Aires el 6 de julio de 1943. Fue canonizada por el papa Francisco en 2018."
+ },
+ "BO.francis_solanus": {
+  "nome": "San Francisco Solano, presbítero",
+  "texto": "San Francisco Solano nació en Montilla (Córdoba, España) en 1549 y entró en los franciscanos. Fue enviado a América, donde recorrió Tucumán, el Paraguay y el Perú anunciando el Evangelio a españoles e indígenas, a quienes aprendió a hablar en sus lenguas. Murió en Lima el 14 de julio de 1610. Fue canonizado en 1726."
+ },
+ "BO.our_lady_of_mount_carmel": {
+  "nome": "Nuestra Señora del Carmen",
+  "texto": "La Virgen del Carmen es una advocación de María unida a la Orden del Carmen, nacida en el monte Carmelo, en Tierra Santa, donde vivieron los primeros ermitaños. Su fiesta es el 16 de julio. El escapulario del Carmen es un signo de su protección y de la entrega a ella. En muchos pueblos de América es patrona y se le encomiendan los viajeros, los marinos y las familias."
+ },
+ "BO.juan_macias": {
+  "nome": "San Juan Macías, religioso",
+  "texto": "San Juan Macías nació en Ribera del Fresno (Extremadura, España) en 1585. Pastor en su juventud, viajó al Perú y entró como hermano en el convento dominico de Lima, donde fue portero durante años. Atendía a los pobres que llegaban a la puerta y rezaba el rosario por las almas del purgatorio. Murió el 16 de septiembre de 1645 y fue canonizado en 1975 por san Pablo VI."
+ },
+ "BO.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "BO.louis_bertrand": {
+  "nome": "San Luis Beltrán, presbítero",
+  "texto": "San Luis Beltrán nació en Valencia (España) en 1526 y fue dominico. Fue enviado como misionero a Nueva Granada (hoy Colombia, Panamá y el Caribe), donde predicó entre los indígenas desde 1562 hasta 1569. Después regresó a su tierra, donde murió el 9 de octubre de 1581. Fue canonizado en 1671 y es uno de los patronos de Colombia."
+ },
+ "BO.miguel_febres_cordero": {
+  "nome": "San Miguel Febres Cordero, religioso",
+  "texto": "San Miguel Febres Cordero nació en Cuenca (Ecuador) el 7 de noviembre de 1854. Fue Hermano de las Escuelas Cristianas, maestro y escritor, autor de textos de gramática y de literatura. Murió en Premià de Mar (España) el 9 de febrero de 1910. Fue canonizado por san Juan Pablo II en 1984, el primer santo ecuatoriano varón."
+ },
+ "CL.laura_vicuna": {
+  "nome": "Beata Laura Vicuña, virgen",
+  "texto": "Laura Vicuña nació en Santiago de Chile en 1891 y creció en la Patagonia argentina, en Junín de los Andes. Fue alumna de las Hijas de María Auxiliadora, recibió la primera comunión con gran fervor y, siendo una niña, ofreció su vida por la conversión de su madre. Murió el 22 de enero de 1904, a los doce años. Fue beatificada por san Juan Pablo II en 1988. Su ejemplo recuerda a los jóvenes que la santidad también es para ellos."
+ },
+ "CL.teresa_de_los_andes": {
+  "nome": "Santa Teresa de Jesús de Los Andes, virgen",
+  "texto": "Juana Fernández Solar nació en Santiago de Chile el 13 de julio de 1900. Ingresó en el Carmelo de Los Andes en 1919 y tomó el nombre de Teresa de Jesús. Murió el 12 de abril de 1920, con 19 años y solo once meses de vida carmelita. Fue canonizada por san Juan Pablo II en 1993 y fue la primera santa chilena."
+ },
+ "CL.henry_ii_emperor": {
+  "nome": "San Enrique, emperador",
+  "texto": "San Enrique nació en Baviera en 973. Fue rey de Alemania y, desde 1014, emperador del Sacro Imperio Romano Germánico, y gobernó con la Iglesia como aliada: apoyó a los monasterios y fundó la diócesis de Bamberg. Murió el 13 de julio de 1024 y fue canonizado en 1146. Su esposa, santa Cunegunda, también es venerada."
+ },
+ "CL.our_lady_of_mount_carmel": {
+  "nome": "Nuestra Señora del Carmen, Madre y Reina de Chile",
+  "texto": "La Virgen del Carmen es una advocación de María unida a la Orden del Carmen, nacida en el monte Carmelo, en Tierra Santa, donde vivieron los primeros ermitaños. Su fiesta es el 16 de julio. El escapulario del Carmen es un signo de su protección y de la entrega a ella. En muchos pueblos de América es patrona y se le encomiendan los viajeros, los marinos y las familias."
+ },
+ "CL.alberto_hurtado": {
+  "nome": "San Alberto Hurtado Cruchaga, presbítero",
+  "texto": "Alberto Hurtado nació en Viña del Mar (Chile) en 1901. Fue jesuita y sacerdote, y se entregó a los pobres: fundó el Hogar de Cristo en 1944, para acoger a los niños y a los adultos sin techo, y promovió el sindicalismo cristiano. Murió el 18 de agosto de 1952. Fue canonizado por Benedicto XVI el 23 de octubre de 2005."
+ },
+ "CL.ceferino_namuncura": {
+  "nome": "Beato Ceferino Namuncurá",
+  "texto": "Ceferino Namuncurá nació el 26 de agosto de 1886 en Chimpay (Río Negro, Argentina), hijo del cacique mapuche Manuel Namuncurá. Estudió con los salesianos en Buenos Aires y deseaba ser sacerdote para servir a su pueblo. Enfermó de tuberculosis y murió en Roma el 11 de marzo de 1905, con 18 años. Fue beatificado por Benedicto XVI en 2007."
+ },
+ "CL.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "CO.maria_bernarda_butler": {
+  "nome": "Santa María Bernarda Bütler, virgen",
+  "texto": "Verena Bütler nació en 1848 en Auw (Suiza). Como religiosa franciscana tomó el nombre de María Bernarda y fundó las Misioneras Franciscanas de María Auxiliadora. Trabajó en el Ecuador, donde fue perseguida durante la revolución liberal, y pasó a Colombia. Murió en Cartagena de Indias el 19 de mayo de 1924. Fue canonizada por Benedicto XVI en 2008."
+ },
+ "CO.mariana_de_jesus_paredes": {
+  "nome": "Santa Mariana de Jesús Paredes y Flórez, virgen",
+  "texto": "Mariana de Jesús Paredes nació en Quito en 1618 y es llamada «Azucena de Quito». Vivió retirada en la casa de su hermana, en oración y penitencia, y practicó la caridad con los pobres. Durante la epidemia y los terremotos de 1645, se ofreció a Dios por su ciudad. Murió el 26 de mayo de 1645. Fue canonizada en 1950 por Pío XII, como primera santa del Ecuador."
+ },
+ "CO.philip_neri_priest": {
+  "nome": "San Felipe Neri, presbítero",
+  "texto": "San Felipe Neri nació en Florencia en 1515 y se estableció en Roma, donde se dedicó a los jóvenes y a los pobres. Fundó el Oratorio, un grupo de oración y de charla sencilla sobre la fe. Se le conoce por su alegría y su sentido del humor. Murió el 26 de mayo de 1595 y fue canonizado en 1622."
+ },
+ "CO.our_lady_of_the_rosary_of_chiquinquira": {
+  "nome": "Nuestra Señora del Rosario de Chiquinquirá, Patrona de Colombia",
+  "texto": "La imagen de la Virgen del Rosario de Chiquinquirá es una pintura sobre tela hecha en el siglo XVI, en Tunja. Con el paso del tiempo se deterioró hasta quedar casi ilegible. El 26 de diciembre de 1586, una mujer sencilla, María Ramos, vio que la imagen recobraba sus colores. Desde entonces la Virgen es venerada en Chiquinquirá (Boyacá), en Colombia, donde es patrona del país. Su fiesta se celebra el 9 de julio."
+ },
+ "CO.augustine_zhao_rong_priest_and_companions_martyrs": {
+  "nome": "San Agustín Zhao Rong, presbítero, y compañeros, mártires",
+  "texto": "San Agustín Zhao Rong fue un soldado chino que escoltó a un obispo misionero hacia la ejecución; conmovido por su testimonio, se convirtió, fue ordenado sacerdote y murió mártir en 1815. Con él, la Iglesia recuerda a ciento veinte mártires de China, entre obispos, sacerdotes, religiosos y laicos, de distintas épocas, canonizados por san Juan Pablo II el 1 de octubre de 2000."
+ },
+ "CO.beatrice_of_silva": {
+  "nome": "Santa Beatriz de Silva, virgen",
+  "texto": "Santa Beatriz de Silva nació en Ceuta en 1424 y fue dama de la corte de Castilla. Después de años de vida recogida y oración, fundó en Toledo, en 1484, la Orden de la Inmaculada Concepción, para vivir en clausura y honrar a María. Murió el 1 de septiembre de 1492. Fue canonizada por san Pablo VI en 1976."
+ },
+ "CO.ezequiel_moreno_diaz": {
+  "nome": "San Ezequiel Moreno Díaz, obispo",
+  "texto": "San Ezequiel Moreno Díaz nació en Alfaro (La Rioja, España) en 1848. Religioso agustino recoleto, fue misionero en Filipinas y en Colombia, y en 1896 se hizo obispo de Pasto. Trabajó mucho por la fe y por los pobres. Murió de cáncer en Monteagudo (Navarra, España) el 19 de agosto de 1906. Fue canonizado por san Juan Pablo II en 1992."
+ },
+ "CO.louis_bertrand": {
+  "nome": "San Luis Beltrán, presbítero",
+  "texto": "San Luis Beltrán nació en Valencia (España) en 1526 y fue dominico. Fue enviado como misionero a Nueva Granada (hoy Colombia, Panamá y el Caribe), donde predicó entre los indígenas desde 1562 hasta 1569. Después regresó a su tierra, donde murió el 9 de octubre de 1581. Fue canonizado en 1671 y es uno de los patronos de Colombia."
+ },
+ "CR.cristo_de_esquipulas": {
+  "nome": "Santo Cristo de Esquipulas",
+  "texto": "El Cristo Negro de Esquipulas es una imagen de Cristo crucificado, tallada en madera en 1594 por el escultor Quirio Cataño, en Esquipulas (Guatemala). Es uno de los santuarios más visitados de Centroamérica, y cada año acuden peregrinos de toda la región, sobre todo el 15 de enero. Ante el Crucificado, muchos depositan sus penas y piden paz."
+ },
+ "CR.our_lady_of_mount_carmel": {
+  "nome": "Nuestra Señora del Carmen",
+  "texto": "La Virgen del Carmen es una advocación de María unida a la Orden del Carmen, nacida en el monte Carmelo, en Tierra Santa, donde vivieron los primeros ermitaños. Su fiesta es el 16 de julio. El escapulario del Carmen es un signo de su protección y de la entrega a ella. En muchos pueblos de América es patrona y se le encomiendan los viajeros, los marinos y las familias."
+ },
+ "CR.our_lady_of_the_angels": {
+  "nome": "Nuestra Señora de los Ángeles",
+  "texto": "La Virgen de los Ángeles, venerada como La Negrita, es la patrona de Costa Rica. Según la tradición, el 2 de agosto de 1635, una joven sencilla, Juana Pereira, encontró cerca de Cartago una pequeña imagen de piedra que reaparecía en el mismo lugar cada vez que la llevaba a su casa. Allí se levantó una ermita y hoy está la Basílica de Cartago. Miles de peregrinos caminan hasta ella cada 2 de agosto."
+ },
+ "DO.our_lady_of_altagracia": {
+  "nome": "Nuestra Señora de la Altagracia",
+  "texto": "Nuestra Señora de la Altagracia es la patrona de la República Dominicana. Su imagen, una pintura del siglo XVI que representa el nacimiento de Jesús, se venera en Higüey, donde se levantó una basílica. La devoción llegó con los primeros colonos españoles y, con los años, se hizo muy popular. Su fiesta es el 21 de enero. San Juan Pablo II visitó el santuario en 1979."
+ },
+ "EC.miguel_febres_cordero": {
+  "nome": "San Miguel Febres Cordero, religioso",
+  "texto": "San Miguel Febres Cordero nació en Cuenca (Ecuador) el 7 de noviembre de 1854. Fue Hermano de las Escuelas Cristianas, maestro y escritor, autor de textos de gramática y de literatura. Murió en Premià de Mar (España) el 9 de febrero de 1910. Fue canonizado por san Juan Pablo II en 1984, el primer santo ecuatoriano varón."
+ },
+ "EC.virgin_dolorosa_del_colegio": {
+  "nome": "Santísima Virgen Dolorosa del Colegio",
+  "texto": "La Virgen Dolorosa del Colegio es una imagen venerada en el Colegio San Gabriel de Quito (Ecuador). El 20 de abril de 1906, varios estudiantes y profesores afirmaron haber visto que los ojos de la imagen se abrían y cerraban. Desde entonces es muy querida por el pueblo ecuatoriano, que se acerca a ella en su dolor. Recordamos con ella a María al pie de la cruz."
+ },
+ "EC.maria_bernarda_butler": {
+  "nome": "Santa María Bernarda Bütler, virgen",
+  "texto": "Verena Bütler nació en 1848 en Auw (Suiza). Como religiosa franciscana tomó el nombre de María Bernarda y fundó las Misioneras Franciscanas de María Auxiliadora. Trabajó en el Ecuador, donde fue perseguida durante la revolución liberal, y pasó a Colombia. Murió en Cartagena de Indias el 19 de mayo de 1924. Fue canonizada por Benedicto XVI en 2008."
+ },
+ "EC.mariana_de_jesus_paredes": {
+  "nome": "Santa Mariana de Jesús de Paredes, virgen",
+  "texto": "Mariana de Jesús Paredes nació en Quito en 1618 y es llamada «Azucena de Quito». Vivió retirada en la casa de su hermana, en oración y penitencia, y practicó la caridad con los pobres. Durante la epidemia y los terremotos de 1645, se ofreció a Dios por su ciudad. Murió el 26 de mayo de 1645. Fue canonizada en 1950 por Pío XII, como primera santa del Ecuador."
+ },
+ "EC.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "ES.eulogius_of_cordoba": {
+  "nome": "San Eulogio de Córdoba, presbítero y mártir",
+  "texto": "San Eulogio nació en Córdoba a comienzos del siglo IX, en tiempos de dominio musulmán. Fue sacerdote y escribió para animar a los cristianos que sufrían persecución. Elegido arzobispo de Toledo, no llegó a ser consagrado. Fue decapitado el 11 de marzo de 859 y es venerado como mártir."
+ },
+ "ES.fructuosus_augurius_eulogius": {
+  "nome": "Santos Fructuoso, Augurio y Eulogio, mártires",
+  "texto": "San Fructuoso, obispo de Tarragona, y sus diáconos Augurio y Eulogio fueron arrestados en el año 259, bajo la persecución del emperador Valeriano. Fueron condenados a la hoguera en el anfiteatro de Tarragona. Se cuenta que, ante el fuego, rezaron con los brazos en cruz. Son de los primeros mártires de la Iglesia de España."
+ },
+ "ES.hermenegild": {
+  "nome": "San Hermenegildo, mártir",
+  "texto": "San Hermenegildo fue un príncipe visigodo, hijo del rey Leovigildo, que se hizo católico por influencia de su esposa Ingunda y de san Leandro de Sevilla. Su padre, arriano, se opuso, y hubo guerra entre ellos. Hermenegildo fue encarcelado y, por no recibir la comunión de manos de un obispo arriano, murió asesinado en Tarragona hacia el año 585."
+ },
+ "ES.isidore_of_seville_bishop": {
+  "nome": "San Isidoro, obispo y doctor de la Iglesia",
+  "texto": "San Isidoro nació hacia 560 y fue arzobispo de Sevilla durante más de treinta años, tras su hermano san Leandro. Gran sabio, escribió las Etimologías, una enciclopedia del saber de su tiempo, y presidió concilios. Murió en 636. Fue declarado doctor de la Iglesia en 1722."
+ },
+ "ES.joaquina_vedruna": {
+  "nome": "Santa Joaquina de Vedruna, religiosa",
+  "texto": "Santa Joaquina de Vedruna nació en Barcelona en 1783 y se casó con Teodoro de Mas; fue madre de nueve hijos. Quedó viuda a los 33 años, y en 1826 fundó en Vic las Carmelitas de la Caridad, dedicadas a la educación y a los enfermos. Murió el 28 de agosto de 1854 en Barcelona y fue canonizada en 1959."
+ },
+ "ES.ferdinand_iii": {
+  "nome": "San Fernando III, rey",
+  "texto": "San Fernando III fue rey de Castilla desde 1217 y de León desde 1230. Reconquistó Córdoba (1236) y Sevilla (1248) y apoyó las catedrales y las universidades. Se le recuerda por su justicia y su piedad. Murió el 30 de mayo de 1252 y fue canonizado en 1671."
+ },
+ "ES.maria_micaela": {
+  "nome": "Santa María Micaela del Santísimo Sacramento, virgen",
+  "texto": "Santa María Micaela del Santísimo Sacramento nació en Madrid en 1809 y fue vizcondesa de Jorbalán. Al conocer la situación de mujeres explotadas, fundó las Esclavas del Santísimo Sacramento y de la Caridad (Adoratrices) para acogerlas y devolverles su dignidad. Murió en Valencia el 24 de agosto de 1865. Fue canonizada en 1934."
+ },
+ "ES.pelagius": {
+  "nome": "San Pelayo, mártir",
+  "texto": "San Pelayo fue un adolescente cristiano de Galicia que, en el año 925, fue encarcelado en Córdoba por orden del califa Abderramán III. Se cuenta que rechazó propuestas contrarias a su fe y fue martirizado. Su culto se extendió pronto por la Península. Es patrono de varias iglesias de España."
+ },
+ "ES.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "ES.francis_borgia": {
+  "nome": "San Francisco de Borja, presbítero",
+  "texto": "San Francisco de Borja nació en Gandía (Valencia) en 1510 y fue duque. Tras la muerte de su esposa, entró en la Compañía de Jesús y fue tercer superior general. Impulsó la educación y las misiones, entre ellas las de América. Murió en Roma el 30 de septiembre de 1572 y fue canonizado en 1671."
+ },
+ "ES.faustina_kowalska_virgin": {
+  "nome": "Santa Faustina Kowalska, virgen",
+  "texto": "Santa Faustina Kowalska nació en Polonia en 1905 y entró en las Hermanas de la Bienaventurada Virgen María de la Misericordia. Según su Diario, Jesús le pidió que difundiera su misericordia. De ahí nacen la imagen de Jesús Misericordioso y la Coronilla de la Misericordia. Murió en Cracovia el 5 de octubre de 1938. Fue canonizada por san Juan Pablo II en el año 2000."
+ },
+ "ES.thomas_of_villanova": {
+  "nome": "Santo Tomás de Villanueva, obispo",
+  "texto": "Santo Tomás de Villanueva nació en 1486 en Fuenllana (Ciudad Real, España), fue religioso agustino y, en 1544, arzobispo de Valencia. Se le conoció como «padre de los pobres» por su limosna y su atención a los necesitados. Murió el 8 de septiembre de 1555. Fue canonizado en 1658."
+ },
+ "ES.angela_de_la_cruz": {
+  "nome": "Santa Ángela de la Cruz, virgen",
+  "texto": "Santa Ángela de la Cruz nació en Sevilla en 1846. Fue obrera de un taller de zapatos y, bajo la guía de un sacerdote, fundó en 1875 la Compañía de la Cruz, hermanas que viven pobres para atender a los pobres y enfermos. Murió el 2 de marzo de 1932. Fue canonizada por san Juan Pablo II en Madrid, en 2003."
+ },
+ "ES.pedro_poveda_and_companions": {
+  "nome": "San Pedro Poveda, Inocencio Canoura y compañeros, mártires",
+  "texto": "San Pedro Poveda nació en Linares (Jaén, España) en 1874. Sacerdote y educador, fundó la Institución Teresiana para promover la formación cristiana. Fue asesinado en Madrid el 28 de julio de 1936, al comienzo de la guerra civil, por ser sacerdote. Fue canonizado en 2003. La Iglesia recuerda hoy con él a los mártires españoles del siglo XX."
+ },
+ "ES.leander_of_seville": {
+  "nome": "San Leandro de Sevilla, obispo",
+  "texto": "San Leandro, nacido en Cartagena (España) hacia 534, fue monje y obispo de Sevilla. Hermano de san Isidoro, ayudó a convertir al catolicismo al príncipe Hermenegildo y al rey Recaredo; este se hizo católico en el Concilio III de Toledo (589). Murió hacia 600."
+ },
+ "ES.eulalia_of_merida": {
+  "nome": "Santa Eulalia de Mérida, virgen y mártir",
+  "texto": "Santa Eulalia fue una joven cristiana de Mérida que, hacia el año 304, bajo la persecución de Diocleciano, rechazó rendir culto a los ídolos y fue martirizada. El poeta Prudencio le dedicó un himno. Es patrona de Mérida, y su culto se extendió por toda España."
+ },
+ "GT.cristo_de_esquipulas": {
+  "nome": "Santo Cristo de Esquipulas",
+  "texto": "El Cristo Negro de Esquipulas es una imagen de Cristo crucificado, tallada en madera en 1594 por el escultor Quirio Cataño, en Esquipulas (Guatemala). Es uno de los santuarios más visitados de Centroamérica, y cada año acuden peregrinos de toda la región, sobre todo el 15 de enero. Ante el Crucificado, muchos depositan sus penas y piden paz."
+ },
+ "GT.hermano_pedro_de_san_jose_betancur": {
+  "nome": "Santo Hermano Pedro de San José Betancur",
+  "texto": "Pedro de San José de Betancur nació en 1626 en Vilaflor (Tenerife, España) y llegó en 1651 a Guatemala. Se hizo terciario franciscano y, en Antigua Guatemala, abrió un hospital y una escuela para pobres y fundó la Orden Betlemita. Murió el 25 de abril de 1667. Fue canonizado por san Juan Pablo II en Guatemala en 2002, como primer santo guatemalteco."
+ },
+ "HN.our_lady_of_suyapa": {
+  "nome": "Nuestra Señora de Suyapa",
+  "texto": "La Virgen de Suyapa es la patrona de Honduras. Su imagen, de unos seis centímetros, representa a la Inmaculada Concepción. Según la tradición, fue hallada el 3 de febrero de 1747 por un joven campesino, Alejandro Colindres, en el valle de Suyapa, cerca de Tegucigalpa. Hoy se venera en la basílica del lugar, a donde acuden peregrinos de todo el país."
+ },
+ "MX.agatha_of_sicily_virgin": {
+  "nome": "Santa Águeda, virgen y mártir",
+  "texto": "Santa Águeda fue una joven cristiana de Sicilia, martirizada en Catania probablemente en el siglo III. Según relatos antiguos, rechazó las pretensiones de un gobernador y no renunció a su fe. Su nombre está en el Canon Romano. Es patrona de Catania y se la invoca contra los incendios y las enfermedades del pecho."
+ },
+ "MX.felipe_de_jesus": {
+  "nome": "San Felipe de Jesús, mártir",
+  "texto": "San Felipe de Jesús nació en la Ciudad de México en 1572 y entró en los franciscanos en Manila. En el viaje de regreso a México naufragó en Japón, donde fue arrestado. Murió mártir en Nagasaki el 5 de febrero de 1597, con otros veintiséis cristianos. Fue canonizado por Pío IX en 1862 y es el primer santo mexicano."
+ },
+ "MX.jose_luis_sanchez_del_rio": {
+  "nome": "San José Luis Sánchez del Río, mártir",
+  "texto": "José Luis Sánchez del Río nació en Sahuayo (Michoacán) en 1913. Durante la persecución religiosa en México, se unió a los cristeros siendo aún adolescente. Fue capturado y, por no renegar de su fe, fue torturado y asesinado el 10 de febrero de 1928, a los 14 años. Fue canonizado por el papa Francisco el 16 de octubre de 2016."
+ },
+ "MX.maria_guadalupe_garcia_zavala": {
+  "nome": "Santa María Guadalupe García Zavala, virgen",
+  "texto": "Santa María Guadalupe García Zavala, «Madre Lupita», nació en Zapopan (Jalisco) en 1878. Fundó las Siervas de Santa Margarita María y de los Pobres, y durante la persecución religiosa atendió a heridos y enfermos en Guadalajara. Murió el 24 de junio de 1963. Fue canonizada por san Juan Pablo II el 21 de mayo de 2000."
+ },
+ "MX.john_nepomucene": {
+  "nome": "San Juan Nepomuceno, presbítero y mártir",
+  "texto": "San Juan Nepomuceno fue sacerdote y vicario general de Praga, en el siglo XIV. Según la tradición, el rey Wenceslao IV lo mandó arrojar al río Moldava en 1393, pues se negó a violar el secreto de confesión. Es patrono de los confesores y se lo invoca ante las calumnias. Fue canonizado en 1729."
+ },
+ "MX.our_lady_of_perpetual_help": {
+  "nome": "Nuestra Señora del Perpetuo Socorro",
+  "texto": "El icono de Nuestra Señora del Perpetuo Socorro es una pintura bizantina de origen cretense, de hace varios siglos. Muestra a María con el Niño Jesús, que se asusta ante los instrumentos de la Pasión y se agarra de su mano. En 1866, Pío IX confió la imagen a los Redentoristas, que la difundieron por el mundo. Se invoca su ayuda en toda necesidad."
+ },
+ "MX.our_lady_of_refuge": {
+  "nome": "Nuestra Señora del Refugio",
+  "texto": "Nuestra Señora del Refugio es una advocación de María como refugio de los pecadores, muy arraigada en México. La Iglesia llama a María «refugio de los pecadores» en las Letanías Lauretanas. Quienes sufren o están en dificultades acuden a ella, que, como madre, no abandona a ningún hijo."
+ },
+ "MX.maria_de_jesus_sacramentado_venegas": {
+  "nome": "Santa María de Jesús Sacramentado Venegas, virgen",
+  "texto": "Santa María de Jesús Sacramentado Venegas nació en 1868 en Zapopan (Jalisco). Fundó las Hijas del Sagrado Corazón de Jesús, que atendían a los enfermos en los hospitales y a los niños pobres. Murió en Guadalajara el 30 de julio de 1959. Fue canonizada por san Juan Pablo II el 21 de mayo de 2000."
+ },
+ "MX.pedro_zuniga_and_luis_flores": {
+  "nome": "Beatos Pedro de Zúñiga y Luis Flores, mártires",
+  "texto": "Pedro de Zúñiga, agustino, y Luis Flores, dominico, fueron misioneros que viajaron a Japón disfrazados, en tiempos de persecución. Fueron arrestados y quemados vivos en Nagasaki el 19 de agosto de 1622, junto a algunos de sus compañeros. Fueron beatificados en 1867, con otros mártires del Japón."
+ },
+ "MX.junipero_serra": {
+  "nome": "San Junípero Serra, presbítero",
+  "texto": "San Junípero Serra nació en Mallorca en 1713 y fue franciscano. Se fue a México y, desde 1769, fundó misiones en la Alta California, entre ellas San Diego, para anunciar el Evangelio y enseñar oficios a los indígenas. Murió el 28 de agosto de 1784. Fue canonizado por el papa Francisco en 2015."
+ },
+ "MX.bartolome_gutierrez": {
+  "nome": "Beato Bartolomé Gutiérrez, presbítero y mártir",
+  "texto": "Bartolomé Gutiérrez nació en la Ciudad de México hacia 1580 y fue religioso agustino. Se fue como misionero al Japón y fue arrestado en tiempos de persecución. Murió mártir en Nagasaki el 3 de septiembre de 1632. Fue beatificado en 1867."
+ },
+ "MX.jose_maria_yermo_y_parres": {
+  "nome": "San José María de Yermo y Parres, presbítero",
+  "texto": "San José María de Yermo y Parres nació en 1851 en Jalmolonga (Estado de México). Fue sacerdote y fundó las Siervas del Sagrado Corazón de Jesús y de los Pobres, para atender a los enfermos, a los ancianos y a los huérfanos. Murió el 20 de septiembre de 1904. Fue canonizado por san Juan Pablo II en 2000."
+ },
+ "MX.martyrs_of_tlaxcala": {
+  "nome": "Santos Cristóbal, Antonio y Juan, mártires de Tlaxcala",
+  "texto": "Cristóbal, Antonio y Juan eran niños indígenas de Tlaxcala que se hicieron cristianos y fueron asesinados entre 1527 y 1529 por defender su fe y por oponerse a la idolatría. Son de los primeros mártires de América. Fueron canonizados por el papa Francisco el 15 de octubre de 2017."
+ },
+ "MX.rafael_guizar_y_valencia": {
+  "nome": "San Rafael Guízar y Valencia, obispo",
+  "texto": "San Rafael Guízar y Valencia nació en Cotija (Michoacán) en 1878. Sacerdote, y desde 1919 obispo de Veracruz, durante la persecución religiosa tuvo que ejercer su ministerio escondido, y fundó un seminario. Murió el 6 de junio de 1938. Fue canonizado por Benedicto XVI en 2006."
+ },
+ "MX.miguel_agustin_pro": {
+  "nome": "Beato Miguel Agustín Pro, presbítero y mártir",
+  "texto": "Miguel Agustín Pro nació en Guadalupe (Zacatecas) en 1891 y fue jesuita. Ordenado sacerdote en Bélgica, regresó a México y ejerció su ministerio de manera clandestina en plena persecución religiosa. Fue fusilado en la Ciudad de México el 23 de noviembre de 1927 y murió gritando «¡Viva Cristo Rey!». Fue beatificado por san Juan Pablo II en 1988."
+ },
+ "MX.rose_of_lima_virgin": {
+  "nome": "Santa Rosa de Lima, virgen",
+  "texto": "Isabel Flores de Oliva nació en Lima en 1586 y es conocida como santa Rosa. Fue terciaria dominica, vivió en oración y penitencia en una pequeña ermita de la casa de sus padres y atendió a enfermos y a pobres. Murió el 24 de agosto de 1617. Fue canonizada en 1671 por Clemente X y es la primera santa de América. Es patrona de América Latina y de Filipinas."
+ },
+ "PA.our_lady_of_la_antigua": {
+  "nome": "Santa María la Antigua",
+  "texto": "Santa María la Antigua es la patrona de Panamá. Su nombre viene de la imagen de la Virgen de la Antigua, venerada en la catedral de Sevilla. En 1513, la primera diócesis de tierra firme en América fue erigida con el nombre de Santa María la Antigua del Darién, en el territorio del actual Panamá. Su fiesta es el 9 de septiembre."
+ },
+ "PA.thomas_of_villanova_bishop": {
+  "nome": "Santo Tomás de Villanueva, obispo",
+  "texto": "Santo Tomás de Villanueva nació en 1486 en Fuenllana (Ciudad Real, España), fue religioso agustino y, en 1544, arzobispo de Valencia. Se le conoció como «padre de los pobres» por su limosna y su atención a los necesitados. Murió el 8 de septiembre de 1555. Fue canonizado en 1658."
+ },
+ "PA.our_lady_of_the_miraculous_medal": {
+  "nome": "Nuestra Señora de la Medalla Milagrosa",
+  "texto": "En 1830, en París, santa Catalina Labouré, joven hermana de las Hijas de la Caridad, vio a la Virgen María, que le pidió acuñar una medalla. En ella aparece María con las manos extendidas y la oración «Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti». La medalla se hizo en 1832 y se difundió por el mundo; el pueblo empezó a llamarla «Medalla Milagrosa». Su fiesta es el 27 de noviembre."
+ },
+ "PE.ana_de_los_angeles_monteagudo": {
+  "nome": "Beata Ana de los Ángeles Monteagudo, virgen",
+  "texto": "Ana de los Ángeles Monteagudo nació en Arequipa (Perú) en 1602. Ingresó como religiosa dominica en el monasterio de Santa Catalina y fue priora. Se distinguió por su oración y su caridad con los pobres y los enfermos. Murió el 10 de enero de 1686. Fue beatificada por san Juan Pablo II en 1985."
+ },
+ "PE.turibius_of_mogrovejo_bishop": {
+  "nome": "Santo Toribio de Mogrovejo, obispo",
+  "texto": "Toribio de Mogrovejo nació en Mayorga (España) hacia 1538 y fue nombrado arzobispo de Lima en 1579. Recorrió tres veces su inmensa diócesis, aprendió las lenguas indígenas, defendió a los indios, fundó el primer seminario de América (1591) y convocó concilios provinciales. Murió en 1606 en Saña (Perú), en plena visita pastoral. Fue canonizado en 1726 y es patrono del episcopado latinoamericano."
+ },
+ "PE.mariana_de_jesus_paredes": {
+  "nome": "Santa Mariana de Jesús Paredes y Flórez, virgen",
+  "texto": "Mariana de Jesús Paredes nació en Quito en 1618 y es llamada «Azucena de Quito». Vivió retirada en la casa de su hermana, en oración y penitencia, y practicó la caridad con los pobres. Durante la epidemia y los terremotos de 1645, se ofreció a Dios por su ciudad. Murió el 26 de mayo de 1645. Fue canonizada en 1950 por Pío XII, como primera santa del Ecuador."
+ },
+ "PE.philip_neri_priest": {
+  "nome": "San Felipe Neri, presbítero",
+  "texto": "San Felipe Neri nació en Florencia en 1515 y se estableció en Roma, donde se dedicó a los jóvenes y a los pobres. Fundó el Oratorio, un grupo de oración y de charla sencilla sobre la fe. Se le conoce por su alegría y su sentido del humor. Murió el 26 de mayo de 1595 y fue canonizado en 1622."
+ },
+ "PE.francis_solanus": {
+  "nome": "San Francisco Solano, presbítero",
+  "texto": "San Francisco Solano nació en Montilla (Córdoba, España) en 1549 y entró en los franciscanos. Fue enviado a América, donde recorrió Tucumán, el Paraguay y el Perú anunciando el Evangelio a españoles e indígenas, a quienes aprendió a hablar en sus lenguas. Murió en Lima el 14 de julio de 1610. Fue canonizado en 1726."
+ },
+ "PE.our_lady_queen_of_peace": {
+  "nome": "Nuestra Señora, Reina de la Paz",
+  "texto": "El título de Reina de la Paz es una invocación de María que la Iglesia reza en las Letanías Lauretanas. Fue añadido por Benedicto XV en 1917, durante la Primera Guerra Mundial, para pedir a la Virgen el fin del conflicto. En el Evangelio, Jesús es el Príncipe de la Paz, y su Madre nos ayuda a ser constructores de paz."
+ },
+ "PE.rose_of_lima_virgin": {
+  "nome": "Santa Rosa de Lima, virgen",
+  "texto": "Isabel Flores de Oliva nació en Lima en 1586 y es conocida como santa Rosa. Fue terciaria dominica, vivió en oración y penitencia en una pequeña ermita de la casa de sus padres y atendió a enfermos y a pobres. Murió el 24 de agosto de 1617. Fue canonizada en 1671 por Clemente X y es la primera santa de América. Es patrona de América Latina y de Filipinas."
+ },
+ "PE.juan_macias": {
+  "nome": "San Juan Macías, religioso",
+  "texto": "San Juan Macías nació en Ribera del Fresno (Extremadura, España) en 1585. Pastor en su juventud, viajó al Perú y entró como hermano en el convento dominico de Lima, donde fue portero durante años. Atendía a los pobres que llegaban a la puerta y rezaba el rosario por las almas del purgatorio. Murió el 16 de septiembre de 1645 y fue canonizado en 1975 por san Pablo VI."
+ },
+ "PE.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "PE.carlo_acutis": {
+  "nome": "Beato Carlos Acutis",
+  "texto": "Carlos Acutis nació en Londres el 3 de mayo de 1991 y vivió en Milán. Desde niño amó la Eucaristía y participaba en la Misa a diario. Usó sus conocimientos de informática para crear una exposición virtual sobre los milagros eucarísticos. Murió de leucemia el 12 de octubre de 2006, con 15 años. Fue beatificado en 2020 y canonizado el 7 de septiembre de 2025."
+ },
+ "PE.our_lord_of_miracles": {
+  "nome": "Señor de los Milagros",
+  "texto": "El Señor de los Milagros es una imagen de Cristo crucificado, pintada en el siglo XVII en un muro, en Lima, por un esclavo de origen africano. Cuando un gran terremoto destruyó la ciudad en 1655, el muro con la imagen quedó en pie. Desde entonces es muy venerada. Cada octubre, una multitud vestida de morado la acompaña en procesión por las calles de Lima."
+ },
+ "PE.simon_and_jude_apostles": {
+  "nome": "San Simón y San Judas, apóstoles",
+  "texto": "San Simón, llamado el Zelote, y san Judas Tadeo fueron dos de los doce Apóstoles que Jesús eligió (Lc 6,15-16). La tradición dice que predicaron el Evangelio juntos en regiones de Oriente y que ambos murieron mártires. La Iglesia los celebra el mismo día, el 28 de octubre. Judas Tadeo es autor de una breve carta del Nuevo Testamento."
+ },
+ "PR.our_lady_of_bethlehem": {
+  "nome": "Nuestra Señora de Belén",
+  "texto": "El título de Nuestra Señora de Belén recuerda a María, que dio a luz al Salvador en Belén: «Dio a luz a su hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre» (Lc 2,7). Su recuerdo, a comienzos de enero, nos mantiene en el ambiente de la Navidad. María nos entrega a Jesús y nos invita a recibirlo con sencillez."
+ },
+ "PR.maria_dolores_rodriguez_sopena": {
+  "nome": "Beata María Dolores Rodríguez Sopeña, virgen",
+  "texto": "Dolores Sopeña nació en Vélez-Rubio (Almería, España) en 1848. Se dedicó a la catequesis y a la formación de los obreros y de los pobres, y fundó el Instituto Catequista Dolores Sopeña. Murió en Madrid el 10 de enero de 1918. Fue beatificada por san Juan Pablo II en 2003."
+ },
+ "PR.carlos_manuel_rodriguez": {
+  "nome": "Beato Carlos Manuel Rodríguez",
+  "texto": "Carlos Manuel Rodríguez nació en Caguas (Puerto Rico) en 1918. Fue un laico sencillo, empleado, que amó la Liturgia y la Biblia y promovió en su país una vivencia más participativa de la Misa. Sufrió una enfermedad que lo llevó a la muerte el 13 de julio de 1963. Fue beatificado por san Juan Pablo II el 29 de abril de 2001."
+ },
+ "PR.our_lady_of_mount_carmel": {
+  "nome": "Nuestra Señora del Carmen",
+  "texto": "La Virgen del Carmen es una advocación de María unida a la Orden del Carmen, nacida en el monte Carmelo, en Tierra Santa, donde vivieron los primeros ermitaños. Su fiesta es el 16 de julio. El escapulario del Carmen es un signo de su protección y de la entrega a ella. En muchos pueblos de América es patrona y se le encomiendan los viajeros, los marinos y las familias."
+ },
+ "PR.spinola_and_de_angelis_martyrs": {
+  "nome": "Beatos Carlos Spínola y Jerónimo de Angelis, presbíteros y mártires",
+  "texto": "Carlos Spínola y Jerónimo de Angelis fueron sacerdotes jesuitas que fueron misioneros en Japón en tiempos de persecución. Spínola fue martirizado en Nagasaki el 10 de septiembre de 1622, y De Angelis, en Edo, el 4 de diciembre de 1623. Fueron beatificados en 1867."
+ },
+ "PR.junipero_serra": {
+  "nome": "San Junípero Serra, presbítero",
+  "texto": "San Junípero Serra nació en Mallorca en 1713 y fue franciscano. Se fue a México y, desde 1769, fundó misiones en la Alta California, entre ellas San Diego, para anunciar el Evangelio y enseñar oficios a los indígenas. Murió el 28 de agosto de 1784. Fue canonizado por el papa Francisco en 2015."
+ },
+ "PR.our_lady_of_divine_providence": {
+  "nome": "Nuestra Señora Madre de la Divina Providencia",
+  "texto": "Nuestra Señora de la Divina Providencia es la patrona de Puerto Rico. La devoción, de origen italiano, se unió a la fe del pueblo puertorriqueño, que la invoca como Madre que cuida de sus hijos. Pablo VI la proclamó patrona de la isla en 1969. Su fiesta se celebra el 19 de noviembre, día del descubrimiento de la isla."
+ },
+ "PR.our_lady_of_the_miraculous_medal": {
+  "nome": "Nuestra Señora de la Medalla Milagrosa",
+  "texto": "En 1830, en París, santa Catalina Labouré, joven hermana de las Hijas de la Caridad, vio a la Virgen María, que le pidió acuñar una medalla. En ella aparece María con las manos extendidas y la oración «Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti». La medalla se hizo en 1832 y se difundió por el mundo; el pueblo empezó a llamarla «Medalla Milagrosa». Su fiesta es el 27 de noviembre."
+ },
+ "PR.expectation_of_the_birth_of_mary": {
+  "nome": "La Expectación del Parto de la Bienaventurada Virgen María",
+  "texto": "La fiesta de la Expectación del Parto es una celebración antigua de María, que espera el nacimiento de Jesús. En España ya se celebraba en el siglo VII y por eso la devoción ha llegado a América. Se la conoce también como Nuestra Señora de la O, por las antífonas «O» del Adviento. Es un tiempo para esperar a Jesús con la ternura de María."
+ },
+ "SV.our_lady_of_peace": {
+  "nome": "Nuestra Señora de la Paz",
+  "texto": "Nuestra Señora de la Paz es la patrona de El Salvador. Su imagen se venera en la catedral de San Miguel desde hace siglos. Su devoción cobró nuevo sentido tras los Acuerdos de Paz de 1992, que pusieron fin a una larga guerra. Se la invoca por la reconciliación en las familias y entre los pueblos."
+ },
+ "US.vincent_of_saragossa_deacon": {
+  "nome": "San Vicente, diácono y mártir",
+  "texto": "San Vicente fue diácono de Zaragoza, y su martirio ocurrió en Valencia hacia el año 304, bajo la persecución de Diocleciano. Según las actas antiguas, sufrió torturas con firmeza. Su culto se extendió rápidamente por toda la Iglesia. Es patrono de Valencia."
+ },
+ "US.marianne_cope": {
+  "nome": "Santa Marianne Cope, virgen",
+  "texto": "Santa Marianne Cope nació en 1838 en Heppenheim (Alemania) y creció en Estados Unidos. Religiosa franciscana de Siracusa, en 1883 viajó a Hawái para atender a los enfermos de lepra, y más tarde acompañó al padre Damián en Molokai. Murió el 9 de agosto de 1918. Fue canonizada por Benedicto XVI el 21 de octubre de 2012."
+ },
+ "US.kateri_tekakwitha": {
+  "nome": "Santa Kateri Tekakwitha, virgen",
+  "texto": "Santa Kateri Tekakwitha nació hacia 1656 en el actual estado de Nueva York, hija de un jefe mohawk y de una mujer algonquina cristiana. Una viruela le dejó marcas en el rostro. Fue bautizada en 1676 y se retiró a Kahnawake, cerca de Montreal, donde vivió en oración. Murió el 17 de abril de 1680. Fue canonizada por Benedicto XVI el 21 de octubre de 2012, como primera santa indígena norteamericana."
+ },
+ "US.camillus_de_lellis_priest": {
+  "nome": "San Camilo de Lelis, presbítero",
+  "texto": "San Camilo de Lelis nació en 1550 en Bucchianico (Italia). Fue soldado y jugador, y se convirtió. Más tarde, tras servir en un hospital, fundó los Ministros de los Enfermos (Camilos), que llevan una cruz roja en su hábito. Murió el 14 de julio de 1614 y fue canonizado en 1746. Es patrono de los enfermos y de los hospitales."
+ },
+ "US.francis_xavier_seelos": {
+  "nome": "Beato Francisco Javier Seelos, presbítero",
+  "texto": "Francisco Javier Seelos nació en 1819 en Füssen (Baviera). Fue redentorista y misionero en varias ciudades de los Estados Unidos, muy querido por su predicación sencilla y su dedicación a los enfermos. Murió en Nueva Orleans de fiebre amarilla, el 4 de octubre de 1867, contagiado al atender a los enfermos. Fue beatificado por san Juan Pablo II en 2000."
+ },
+ "US.marie_rose_durocher": {
+  "nome": "Beata María Rosa Durocher, virgen",
+  "texto": "María Rosa Durocher nació en 1811 en Quebec (Canadá). Fundó en 1843 las Hermanas de los Santos Nombres de Jesús y de María, dedicadas a la educación de niñas y jóvenes. Murió el 6 de octubre de 1849. Fue beatificada por san Juan Pablo II en 1982. Sus hermanas trabajan también en los Estados Unidos."
+ },
+ "US.paul_of_the_cross_priest": {
+  "nome": "San Pablo de la Cruz, presbítero",
+  "texto": "San Pablo de la Cruz nació en Ovada (Italia) en 1694. Fundó la Congregación de la Pasión de Jesucristo (Pasionistas), cuyos miembros predican el amor de Dios revelado en la Pasión de Cristo. Murió en Roma el 18 de octubre de 1775 y fue canonizado en 1867. Sus religiosos trabajan también en América."
+ },
+ "US.frances_xavier_cabrini": {
+  "nome": "Santa Francisca Javier Cabrini, virgen",
+  "texto": "Santa Francisca Javier Cabrini nació en 1850 en Sant'Angelo Lodigiano (Italia). Fundó las Misioneras del Sagrado Corazón y, enviada por el papa León XIII, llegó a Nueva York en 1889 para atender a los inmigrantes italianos. Fundó escuelas, orfanatos y hospitales en América. Murió en Chicago el 22 de diciembre de 1917. Fue canonizada en 1946 y es patrona de los emigrantes."
+ },
+ "US.rose_philippine_duchesne": {
+  "nome": "Santa Rosa Filipina Duchesne, virgen",
+  "texto": "Santa Rosa Filipina Duchesne nació en Grenoble (Francia) en 1769. Religiosa del Sagrado Corazón, en 1818 viajó a los Estados Unidos y fundó una escuela cerca de San Luis (Misuri). Ya mayor, trabajó entre los indígenas potawatomi, que la llamaron «la mujer que siempre reza». Murió el 18 de noviembre de 1852. Fue canonizada por san Juan Pablo II en 1988."
+ },
+ "US.miguel_agustin_pro": {
+  "nome": "Beato Miguel Agustín Pro, presbítero y mártir",
+  "texto": "Miguel Agustín Pro nació en Guadalupe (Zacatecas) en 1891 y fue jesuita. Ordenado sacerdote en Bélgica, regresó a México y ejerció su ministerio de manera clandestina en plena persecución religiosa. Fue fusilado en la Ciudad de México el 23 de noviembre de 1927 y murió gritando «¡Viva Cristo Rey!». Fue beatificado por san Juan Pablo II en 1988."
+ },
+ "UY.our_lady_of_the_thirty_three": {
+  "nome": "Nuestra Señora de los Treinta y Tres",
+  "texto": "La Virgen de los Treinta y Tres es la patrona del Uruguay. Su imagen se venera en la catedral de Florida. Está unida a la historia nacional: en 1825, los Treinta y Tres Orientales, liderados por Juan Antonio Lavalleja, iniciaron la independencia del país, y en Florida se declaró la independencia el 25 de agosto de ese año. Su fiesta se celebra el 8 de noviembre."
+ },
+ "VE.felipe_de_jesus": {
+  "nome": "San Felipe de Jesús, mártir",
+  "texto": "San Felipe de Jesús nació en la Ciudad de México en 1572 y entró en los franciscanos en Manila. En el viaje de regreso a México naufragó en Japón, donde fue arrestado. Murió mártir en Nagasaki el 5 de febrero de 1597, con otros veintiséis cristianos. Fue canonizado por Pío IX en 1862 y es el primer santo mexicano."
+ },
+ "VE.turibius_of_mogrovejo_bishop": {
+  "nome": "Santo Toribio de Mogrovejo, obispo",
+  "texto": "Toribio de Mogrovejo nació en Mayorga (España) hacia 1538 y fue nombrado arzobispo de Lima en 1579. Recorrió tres veces su inmensa diócesis, aprendió las lenguas indígenas, defendió a los indios, fundó el primer seminario de América (1591) y convocó concilios provinciales. Murió en 1606 en Saña (Perú), en plena visita pastoral. Fue canonizado en 1726 y es patrono del episcopado latinoamericano."
+ },
+ "VE.maria_de_san_jose_alvarado": {
+  "nome": "Beata María de San José Alvarado Cardozo, virgen",
+  "texto": "María de San José Alvarado nació en 1875 en Venezuela y fue religiosa agustina. Fundó las Agustinas Recoletas del Corazón de Jesús, dedicadas a la atención de los enfermos y los ancianos. Murió el 2 de abril de 1967. Fue beatificada por san Juan Pablo II en 1995."
+ },
+ "VE.carmen_rendiles": {
+  "nome": "Santa Carmen Rendiles Martínez, virgen",
+  "texto": "Santa Carmen Rendiles nació en Caracas en 1903. Fundó las Siervas de Jesús de Venezuela, una congregación dedicada a la educación y la atención a los pobres. Murió en Caracas el 9 de mayo de 1977. Fue canonizada el 19 de octubre de 2025."
+ },
+ "VE.mariana_de_jesus_paredes": {
+  "nome": "Santa Mariana de Jesús de Paredes, virgen",
+  "texto": "Mariana de Jesús Paredes nació en Quito en 1618 y es llamada «Azucena de Quito». Vivió retirada en la casa de su hermana, en oración y penitencia, y practicó la caridad con los pobres. Durante la epidemia y los terremotos de 1645, se ofreció a Dios por su ciudad. Murió el 26 de mayo de 1645. Fue canonizada en 1950 por Pío XII, como primera santa del Ecuador."
+ },
+ "VE.our_lady_of_perpetual_help": {
+  "nome": "Nuestra Señora del Perpetuo Socorro",
+  "texto": "El icono de Nuestra Señora del Perpetuo Socorro es una pintura bizantina de origen cretense, de hace varios siglos. Muestra a María con el Niño Jesús, que se asusta ante los instrumentos de la Pasión y se agarra de su mano. En 1866, Pío IX confió la imagen a los Redentoristas, que la difundieron por el mundo. Se invoca su ayuda en toda necesidad."
+ },
+ "VE.teresa_de_los_andes": {
+  "nome": "Santa Teresa de Jesús de Los Andes, virgen",
+  "texto": "Juana Fernández Solar nació en Santiago de Chile el 13 de julio de 1900. Ingresó en el Carmelo de Los Andes en 1919 y tomó el nombre de Teresa de Jesús. Murió el 12 de abril de 1920, con 19 años y solo once meses de vida carmelita. Fue canonizada por san Juan Pablo II en 1993 y fue la primera santa chilena."
+ },
+ "VE.francis_solanus": {
+  "nome": "San Francisco Solano, presbítero",
+  "texto": "San Francisco Solano nació en Montilla (Córdoba, España) en 1549 y entró en los franciscanos. Fue enviado a América, donde recorrió Tucumán, el Paraguay y el Perú anunciando el Evangelio a españoles e indígenas, a quienes aprendió a hablar en sus lenguas. Murió en Lima el 14 de julio de 1610. Fue canonizado en 1726."
+ },
+ "VE.our_lady_of_mount_carmel": {
+  "nome": "Nuestra Señora del Carmen",
+  "texto": "La Virgen del Carmen es una advocación de María unida a la Orden del Carmen, nacida en el monte Carmelo, en Tierra Santa, donde vivieron los primeros ermitaños. Su fiesta es el 16 de julio. El escapulario del Carmen es un signo de su protección y de la entrega a ella. En muchos pueblos de América es patrona y se le encomiendan los viajeros, los marinos y las familias."
+ },
+ "VE.our_lady_of_coromoto": {
+  "nome": "Nuestra Señora de Coromoto",
+  "texto": "Nuestra Señora de Coromoto es la patrona de Venezuela. Según la tradición, en el siglo XVII la Virgen se apareció a un cacique indígena en la región de Guanare, y dejó una pequeña imagen sobre un pergamino. Se venera en la basílica de Coromoto. Pío XII la proclamó patrona de Venezuela en 1944. Su fiesta es el 11 de septiembre."
+ },
+ "VE.our_lady_of_mercy": {
+  "nome": "Nuestra Señora de la Merced",
+  "texto": "Nuestra Señora de la Merced está unida a la Orden de la Merced, fundada por san Pedro Nolasco en Barcelona en 1218 para rescatar a cristianos cautivos. Según la tradición, la Virgen inspiró la fundación. Su fiesta se celebra el 24 de septiembre. En América, la devoción llegó con los mercedarios y es muy querida en varios países. Se le pide libertad para los que viven prisioneros del miedo, del vicio o de la injusticia."
+ },
+ "VE.louis_bertrand": {
+  "nome": "San Luis Beltrán, presbítero",
+  "texto": "San Luis Beltrán nació en Valencia (España) en 1526 y fue dominico. Fue enviado como misionero a Nueva Granada (hoy Colombia, Panamá y el Caribe), donde predicó entre los indígenas desde 1562 hasta 1569. Después regresó a su tierra, donde murió el 9 de octubre de 1581. Fue canonizado en 1671 y es uno de los patronos de Colombia."
+ },
+ "VE.jose_gregorio_hernandez": {
+  "nome": "San José Gregorio Hernández Cisneros",
+  "texto": "José Gregorio Hernández nació en Isnotú (Trujillo, Venezuela) en 1864. Médico y profesor, estudió en París y atendió a los más pobres sin cobrar. Vivió una fe profunda. Murió en Caracas el 29 de junio de 1919, atropellado por un automóvil cuando iba a llevar medicinas a una enferma. Fue beatificado en 2021 y canonizado el 19 de octubre de 2025."
+ },
+ "VE.our_lady_of_the_miraculous_medal": {
+  "nome": "Nuestra Señora de la Medalla Milagrosa",
+  "texto": "En 1830, en París, santa Catalina Labouré, joven hermana de las Hijas de la Caridad, vio a la Virgen María, que le pidió acuñar una medalla. En ella aparece María con las manos extendidas y la oración «Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti». La medalla se hizo en 1832 y se difundió por el mundo; el pueblo empezó a llamarla «Medalla Milagrosa». Su fiesta es el 27 de noviembre."
  }
 }

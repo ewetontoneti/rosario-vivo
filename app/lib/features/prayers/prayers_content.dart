@@ -136,6 +136,10 @@ class Saints {
   final Map<String, SaintOfDay> _byKey;
 
   SaintOfDay? forDate(DateTime d) => _byKey['${_two(d.month)}${_two(d.day)}'];
+
+  /// Texto de uma chave qualquer: `MMDD` ou `<PAIS>.<id>` (santo próprio de um
+  /// país, com o código do país em maiúsculas, como nas chaves de leituras).
+  SaintOfDay? forKey(String key) => _byKey[key];
 }
 
 String _two(int n) => n.toString().padLeft(2, '0');
@@ -172,10 +176,27 @@ final prayerBookProvider = FutureProvider<PrayerBook>(
   ),
 );
 
-final novenasProvider = FutureProvider<List<Novena>>(
-  (ref) async => parseNovenas(await _load(ref)('assets/conteudo/novenas.json')),
-);
+/// Novenas cuja festa é só do Brasil: só são oferecidas com o calendário do
+/// Brasil (a de Nossa Senhora Aparecida).
+const brazilOnlyNovenaIds = {'nossa_senhora_aparecida'};
+
+final novenasProvider = FutureProvider<List<Novena>>((ref) async {
+  final language = ref.watch(appLanguageProvider);
+  final country = ref.watch(calendarCountryProvider);
+  final all = parseNovenas(
+    await _load(ref)(contentPath('novenas.json', language)),
+  );
+  if (country == kBrazilCalendar) return all;
+  return [
+    for (final n in all)
+      if (!brazilOnlyNovenaIds.contains(n.id)) n,
+  ];
+});
 
 final saintsProvider = FutureProvider<Saints>(
-  (ref) async => parseSaints(await _load(ref)('assets/conteudo/santos.json')),
+  (ref) async => parseSaints(
+    await _load(ref)(
+      contentPath('santos.json', ref.watch(appLanguageProvider)),
+    ),
+  ),
 );
