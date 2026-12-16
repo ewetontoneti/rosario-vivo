@@ -1,0 +1,369 @@
+{
+  "@@locale": "it",
+  "appTitle": "Rosário Vivo",
+  "tabToday": "Oggi",
+  "tabRosary": "Rosario",
+  "tabPrayers": "Preghiere",
+  "tabMe": "Io",
+  "tabOffering": "Offerta",
+  "displayTitle": "Dimensione del testo",
+  "displaySample": "Ave, o Maria, piena di grazia, il Signore è con te.",
+  "decreaseFont": "Riduci il testo",
+  "increaseFont": "Ingrandisci il testo",
+  "themeTitle": "Tema",
+  "themeLight": "Chiaro",
+  "themeDark": "Scuro",
+  "themeSepia": "Seppia",
+  "accentTitle": "Colore principale",
+  "accentManto": "Predefinito",
+  "accentRosa": "Rosa",
+  "accentVerde": "Verde",
+  "accentDourado": "Dorato",
+  "rosaryOptionsTitle": "Impostazioni del rosario",
+  "optOferecimento": "Offerta iniziale",
+  "optAbertura": "Credo e preghiere iniziali",
+  "optOMeuJesus": "O Gesù mio (dopo il Gloria)",
+  "optAgradecimento": "Ringraziamento",
+  "optSalveRainha": "Salve Regina",
+  "optAppliesNext": "Vale dal prossimo rosario",
+  "rosaryToday": "Rosario di oggi",
+  "rosaryPray": "Recita il rosario",
+  "rosaryContinue": "Continua il rosario",
+  "rosaryRestart": "Ricomincia",
+  "rosaryOtherTitle": "Iniziare un altro rosario?",
+  "rosaryOtherBody": "Sei a metà di un rosario. Se ne inizi un altro, il punto in cui ti eri fermato andrà perso.",
+  "rosaryOtherConfirm": "Inizia un altro",
+  "rosaryRestartTitle": "Ricominciare dall'inizio?",
+  "rosaryRestartBody": "Il rosario torna al Segno della Croce.",
+  "cancel": "Annulla",
+  "rosaryOthers": "Altri rosari",
+  "rosaryFull": "Rosario completo",
+  "rosaryMercy": "Coroncina della Divina Misericordia",
+  "tapForNext": "Tocca per la preghiera successiva",
+  "back": "Indietro",
+  "backOnePrayer": "Torna alla preghiera precedente",
+  "close": "Chiudi",
+  "rosaryDone": "Rosario concluso",
+  "rosaryDoneText": "Che la Madonna interceda per te.",
+  "backHome": "Torna all'inizio",
+  "prayAgain": "Prega di nuovo",
+  "introLabel": "Preghiere iniziali",
+  "mysteryOrdinal": "{n}º Mistero {set, select, gozosos{Gaudioso} luminosos{Luminoso} dolorosos{Doloroso} other{Glorioso}}",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "{n}ª Ave Maria",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "{n}ª decina",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "{n}º grano",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Modalità chiesa",
+  "audioPlay": "Prega con la voce",
+  "audioPause": "Pausa",
+  "voiceSection": "Voce",
+  "audioEnabled": "Prega con la voce",
+  "voiceMale": "Voce maschile (Leo)",
+  "voiceFemale": "Voce femminile (Elena)",
+  "voicePreview": "Ascolta",
+  "speedTitle": "Velocità della preghiera",
+  "speedHint": "A sinistra, più lenta; a destra, più veloce.",
+  "sleepMusicTitle": "Musica per dormire",
+  "sleepMusicHint": "Suona piano sotto la voce, solo nella modalità notte.",
+  "sleepTrack1": "Gymnopédie n. 1 – Satie",
+  "sleepTrack2": "Preludio in Do maggiore – Bach",
+  "sleepTrack3": "Notturno in Mi minore (postumo) – Chopin",
+  "voicesGenerated": "Le voci sono generate da computer.",
+  "creditsVoices": "Voci del rosario: Leo Antonio ed Elena Vinter, generate con ElevenLabs.",
+  "modeMenu": "Modalità del rosario",
+  "modeNormal": "Modalità normale",
+  "modeCar": "Modalità auto",
+  "modeSleep": "Modalità notte",
+  "rankSolemnity": "Solennità",
+  "rankFeast": "Festa",
+  "rankMemorial": "Memoria",
+  "rankOptional": "Memoria facoltativa",
+  "seasonAdvent": "Avvento",
+  "seasonChristmas": "Tempo di Natale",
+  "seasonOrdinary": "Tempo Ordinario",
+  "seasonLent": "Quaresima",
+  "seasonTriduum": "Triduo Pasquale",
+  "seasonEaster": "Tempo di Pasqua",
+  "seasonWeek": "{n}ª settimana",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "Anno {c}",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "Anno {n, select, 1{I} other{II}}",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "1ª lettura",
+  "readingPsalm": "Salmo",
+  "readingSecond": "2ª lettura",
+  "readingGospel": "Vangelo",
+  "readingShort": "forma breve: {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Memoria facoltativa: {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Colore liturgico: {color, select, green{verde} red{rosso} purple{viola} rose{rosa} other{bianco}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Leggi sul sito dei vescovi",
+  "linkFailed": "Non è stato possibile aprire il sito.",
+  "nextDays": "Prossimi giorni",
+  "liturgyToday": "Liturgia di oggi",
+  "creditsCalendar": "Calendario calcolato con romcal (licenza MIT).",
+  "creditsReadings": "Riferimenti delle letture verificati con malbq/lectionary e LiturgicalCalendarAPI.",
+  "searchPrayers": "Cerca preghiera",
+  "noPrayerFound": "Nessuna preghiera trovata.",
+  "favorites": "Preferite",
+  "prayerNotFound": "Preghiera non trovata.",
+  "addFavorite": "Segna {title} come preferita",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Togli {title} dalle preferite",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Novene",
+  "novenaStart": "Inizia la novena",
+  "novenaDayOf": "Giorno {n} di 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Ho pregato il giorno {n}",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Pregato oggi",
+  "novenaDone": "Novena conclusa. Sia lodato Dio!",
+  "novenaStartsOn": "Inizia il {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "In corso – giorno {n} di 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "In corso – oggi è il giorno {n} di 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} – giorno {n} di 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Prega",
+  "novenaSwitchTitle": "Cambiare novena?",
+  "novenaSwitchBody": "Stai pregando la {title}. Se cambi, si ferma al giorno in cui si trova.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Cambia",
+  "novenaOpening": "Per iniziare",
+  "novenaClosingPrayer": "Preghiera finale",
+  "novenaStop": "Interrompi questa novena",
+  "novenaStopTitle": "Interrompere la novena?",
+  "novenaStopBody": "I progressi dei giorni già pregati verranno cancellati.",
+  "novenaStopConfirm": "Interrompi",
+  "novenaNotFound": "Novena non trovata.",
+  "saintOfDay": "Santo del giorno",
+  "readMore": "Leggi tutto",
+  "readLess": "Leggi meno",
+  "reminders": "Promemoria",
+  "reminderRosary": "Ricordami il rosario ogni giorno",
+  "reminderTime": "Orario: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Angelus a mezzogiorno",
+  "reminderAngelusHint": "Nel Tempo di Pasqua, il Regina Caeli.",
+  "reminderNovena": "Ricordami la novena in corso",
+  "reminderNovenaHint": "Ogni giorno, fino alla fine della novena.",
+  "reminderNovenaStart": "Avvisami quando inizia una novena",
+  "reminderNovenaStartHint": "Alle 9 del primo giorno di ogni novena.",
+  "remindersOffInPhone": "Le notifiche di Rosário Vivo sono disattivate sul telefono, quindi i promemoria non arriveranno.",
+  "remindersAllow": "Consenti le notifiche",
+  "remindersDenied": "Per ricevere i promemoria, consenti le notifiche di Rosário Vivo nelle impostazioni del telefono.",
+  "reminderRosaryTitle": "È l'ora del rosario",
+  "reminderRosaryBody": "Preghiamo il rosario di oggi?",
+  "reminderAngelusTitle": "Angelus",
+  "reminderReginaTitle": "Regina Caeli",
+  "reminderAngelusBody": "Mezzogiorno: un momento con la Madonna.",
+  "reminderNovenaBody": "È ora di pregare il giorno della tua novena.",
+  "reminderNovenaStartTitle": "Oggi inizia una novena",
+  "notNow": "Non ora",
+  "tipTitle": "Fai un'offerta",
+  "tipIntro": "Rosário Vivo è gratuito, senza pubblicità e senza registrazione, per tutti. Se ti aiuta a pregare, puoi aiutarci con un'offerta, tutte le volte che vuoi.",
+  "storeUnavailable": "Non è stato possibile contattare lo store in questo momento. Controlla la connessione a internet e riprova.",
+  "offeringPending": "Pagamento in verifica. Grazie!",
+  "offeringInviteTitle": "Rosário Vivo ti ha aiutato oggi?",
+  "offeringInviteBody": "È gratuito e senza pubblicità. Un'offerta aiuta a mantenerlo così.",
+  "offeringInviteOpen": "Fai un'offerta",
+  "offeringLink": "💛 Fai un'offerta",
+  "offeringInviteChristmas": "Buon e Santo Natale! Rosário Vivo ti ha accompagnato quest'anno?",
+  "offeringInviteEaster": "Buona Pasqua! Rosário Vivo ti ha aiutato in questa Settimana Santa?",
+  "offeringInviteAparecida": "Nostra Signora Aparecida, prega per noi! Vuoi aiutare Rosário Vivo?",
+  "offeringInviteNewYear": "Buon Anno con Maria! Vuoi aiutare Rosário Vivo?",
+  "offeringInviteNovena": "Novena conclusa! Rosário Vivo ti ha aiutato in questi nove giorni?",
+  "offeringInviteRosaryDay": "Oggi è la festa della Beata Vergine del Rosario! Vuoi aiutare Rosário Vivo?",
+  "offeringInviteRosaryMonth": "Ottobre, mese del Rosario! Rosário Vivo ti aiuta a pregare?",
+  "offeringInviteFatima": "Nostra Signora di Fátima ha chiesto il rosario ogni giorno. Vuoi aiutare Rosário Vivo?",
+  "offeringInviteMothersDay": "Buona Festa della Mamma, con la Madre di Dio! Vuoi aiutare Rosário Vivo?",
+  "offeringInviteMaryMonth": "Maggio, mese di Maria! Rosário Vivo ti aiuta a pregare?",
+  "offeringInviteImmaculate": "Immacolata Concezione, prega per noi! Vuoi aiutare Rosário Vivo?",
+  "offeringInvitePentecost": "Vieni, Spirito Santo! Vuoi aiutare Rosário Vivo?",
+  "offeringInviteAnniversary": "È un anno che preghiamo insieme! Vuoi aiutare Rosário Vivo?",
+  "offeringInviteFullRosary": "Rosario completo! Che benedizione. Rosário Vivo ti ha aiutato oggi?",
+  "milestoneDays7": "Che benedizione: 7 giorni di rosario! 🙏",
+  "milestoneDays30": "Che benedizione: 30 giorni di rosario! 🙏",
+  "milestoneRosaries100": "Che benedizione: 100 rosari pregati! 🙏",
+  "shareApp": "Condividi Rosário Vivo",
+  "shareText": "Sto pregando il rosario con Rosário Vivo: rosario con voce, liturgia del giorno e novene, gratis e senza pubblicità. Scaricalo: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Valuta l'app",
+  "tipThanks": "Dio ti ricompensi per l'offerta!",
+  "reportError": "Segnala un errore",
+  "monthCalendarOpen": "Vedi tutto il mese",
+  "monthPrevious": "Mese precedente",
+  "monthNext": "Mese successivo",
+  "lifePlanTitle": "Piano di Vita",
+  "lifePlanRosaryDays": "{n, plural, =1{Questo mese: 1 giorno con il rosario} other{Questo mese: {n} giorni con il rosario}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, =1{1 giorno di novena} other{{n} giorni di novena}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Quando preghi, i giorni compaiono qui.",
+  "lifePlanMarkRosary": "rosario",
+  "lifePlanMarkNovena": "novena",
+  "tryAgain": "Riprova",
+  "contentError": "Non è stato possibile aprire questo contenuto. Riprova; se continua, chiudi e riapri l'app.",
+  "termsOfUse": "Termini d'uso",
+  "privacyPolicy": "Informativa sulla privacy",
+  "reportErrorFallback": "Scrivi a contato@tonetisistemas.com.br",
+  "publicDomain": "Pubblico dominio",
+  "sacredArtZoom": "Ingrandisci il dipinto",
+  "audioChannelName": "Rosario in audio",
+  "remindersChannelName": "Promemoria di preghiera",
+  "sleepMusicLicense": "Musica per dormire",
+  "reportSubject": "Rosário Vivo – errore"
+}
