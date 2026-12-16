@@ -48,7 +48,7 @@ class RealAudioPort extends BaseAudioHandler implements RosaryAudioPort {
   final _music = AudioPlayer(handleInterruptions: false);
   final _commands = StreamController<AudioCommand>.broadcast();
   Completer<bool>? _current;
-  static const _musicVolume = 0.18;
+  static const _musicVolume = 0.26;
   int _musicGen = 0;
   bool _ducked = false;
   bool _pausedByInterruption = false;
