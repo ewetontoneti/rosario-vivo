@@ -415,6 +415,13 @@
    "dia": 12,
    "grau": "facultativa",
    "cor": "white"
+  },
+  {
+   "id": "mary_consoler_of_the_afflicted",
+   "nombre": "La Bienheureuse Vierge Marie, Consolatrice des Affligés",
+   "pascua": 27,
+   "grau": "solenidade",
+   "cor": "white"
   }
  ]
 }

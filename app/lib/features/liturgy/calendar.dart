@@ -65,12 +65,18 @@ class SantoralEntry {
     required this.grade,
     required this.color,
     this.readingKey,
+    this.easterOffset,
   });
 
   final String id;
   final String name;
   final int month;
   final int day;
+
+  /// Festa móvel: dias depois do domingo de Páscoa (0 = Páscoa). Quando
+  /// existe, [month] e [day] não valem. Ex.: 27 = sábado depois do 4º domingo
+  /// da Páscoa (Nossa Senhora Consoladora dos Aflitos, Luxemburgo).
+  final int? easterOffset;
 
   /// Chave das leituras próprias na tabela (ex.: 'MX.felipe_de_jesus' ou a
   /// MMDD do geral, quando a data mudou). null = pela data (MMDD).
@@ -483,7 +489,9 @@ Map<DateTime, List<_Cand>> _place(
   ];
 
   for (final x in entries) {
-    var date = _d(y, x.month, x.day);
+    var date = x.easterOffset != null
+        ? _plus(e, x.easterOffset!)
+        : _d(y, x.month, x.day);
     final isSunday = _wd(date) == 1;
     if (rules.toSunday.contains(x.id) && !isSunday) {
       switch (x.id) {

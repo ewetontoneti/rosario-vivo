@@ -9,7 +9,7 @@ Fonte de todos os dados: gcatholic.org (2026 a 2028) e, onde existe, a API do AE
 - CD: transferências irregulares de Assunção, Todos os Santos e Sagrado Coração para o domingo, não aplicadas.
 - CM e CI: sem nenhuma fonte; JSON igual ao Calendário Romano Geral.
 - HT: Ascensão e Corpus Christi na quinta (gcatholic).
-- Móveis nacionais não codificados (o motor ainda não tem): LU Consolatrice des Affligés, LU Jesus Cristo Sumo Sacerdote; vários dias de Octave.
+- Móveis nacionais: LU Consolatrice des Affligés está codificada (campo `pascua` no JSON: dias depois da Páscoa; ver LU.md). Não codificados: LU Jesus Cristo Sumo Sacerdote; demais dias da Octave.
 
 ## Convenções de arquivo
 

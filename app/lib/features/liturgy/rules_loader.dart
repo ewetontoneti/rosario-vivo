@@ -10,6 +10,7 @@
 /// - `propio`: lista no formato do `santoral.json` (com `nombre` em espanhol)
 ///   que soma ou substitui (pelo id) o Calendário Romano Geral; `clave`
 ///   opcional diz de que data/chave vêm as leituras próprias;
+/// - festa móvel: em vez de `mes`/`dia`, `pascua` = dias depois da Páscoa;
 /// - `quitar`: ids do Geral que o país não celebra.
 ///
 /// Todo país parte do Calendário Romano Geral: sem o próprio do Brasil
@@ -50,8 +51,9 @@ CalendarRules rulesFromJson(
     proper[id] = SantoralEntry(
       id: id,
       name: e['nombre'] as String,
-      month: e['mes'] as int,
-      day: e['dia'] as int,
+      month: e['mes'] as int? ?? 0,
+      day: e['dia'] as int? ?? 0,
+      easterOffset: e['pascua'] as int?,
       grade: grade,
       color: _colorOf(e['cor'] as String),
       readingKey:

@@ -168,5 +168,22 @@
     "ref": "Lc 1,39-47"
    }
   ]
+ },
+ "LU.mary_consoler_of_the_afflicted": {
+  "titulo": "Notre-Dame, Consolatrice des Affligés",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 66,10-14c"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jn 19,25-27"
+   }
+  ]
  }
 }
