@@ -137,16 +137,10 @@
    "texto": "Nous te rendons infiniment grâce, Reine souveraine, pour les bienfaits que nous recevons chaque jour de tes mains généreuses. Daigne, maintenant et pour toujours, nous prendre sous ta puissante protection et, pour mieux nous attacher à toi, nous te saluons d’un Salut, ô Reine."
   },
   {
-   "id": "nossa_senhora_aparecida",
-   "titulo": "À Notre-Dame d’Aparecida",
+   "id": "nossa_senhora_de_lourdes",
+   "titulo": "À Notre-Dame de Lourdes",
    "categoria": "nossa_senhora",
-   "texto": "Notre-Dame de la Conception d’Aparecida, Mère de Dieu et notre Mère, patronne du Brésil, regardez avec tendresse vos enfants. Présentez à Jésus nos besoins, nos joies et nos peines. Protégez nos familles, consolez ceux qui souffrent et apprenez-nous à faire tout ce que votre Fils nous dira. Amen."
-  },
-  {
-   "id": "oferecimento_do_dia",
-   "titulo": "Offrande de la journée",
-   "categoria": "ao_longo_do_dia",
-   "texto": "Ô Jésus, par le Cœur Immaculé de Marie, je t’offre en ce jour mes prières, mes actions, mes joies et mes souffrances, en réparation de nos péchés et pour toutes les intentions de ton divin Cœur, en union avec le sacrifice eucharistique offert dans le monde entier. Je te les offre en particulier pour les intentions du Saint-Père. Amen."
+   "texto": "Marie,\nNotre-Dame de Lourdes,\nToi qui es apparue dans le creux du rocher de Massabielle\nA Bernadette, petite et simple bergère de Bigorre,\nTu lui as apporté la lumière rayonnante de ton sourire,\nLe doux et radieux éclat de ta présence.\nTu as tissé avec elle au long des jours une relation\nOù tu la regardais comme une personne parle à une personne.\nNous voici devant toi, pauvres nous aussi, et nous te prions humblement.\nDonne à ceux qui doutent de découvrir la joie de la confiance,\nDonne à ceux qui désespèrent de goûter ta discrète présence.\nMarie,\nNotre-Dame de Lourdes,\nToi qui as dévoilé à Bernadette ton nom\nEn disant simplement « Je suis l’Immaculée Conception ».\nFais-nous découvrir la joie du pardon sans cesse offert,\nMets-en nous le désir de l’innocence recouvrée et de la sainteté joyeuse.\nViens en aide aux pécheurs aveuglés.\nTu as donné naissance au Sauveur du monde,\nRegarde avec tendresse notre monde splendide et dramatique.\nOuvre en nous les chemins de l’espérance,\nGuide-nous vers Celui qui est la Source vive,\nJésus, ton Fils, qui nous apprend à dire\nNotre-Père…"
   },
   {
    "id": "oracao_ao_acordar",
@@ -200,7 +194,7 @@
    "id": "vinde_espirito_santo",
    "titulo": "Viens, Esprit Saint",
    "categoria": "espirito_santo_eucaristia",
-   "texto": "Viens, Esprit Saint, remplis le cœur de tes fidèles et allume en eux le feu de ton amour.\nV. Envoie ton Esprit, et tout sera créé.\nR. Et tu renouvelleras la face de la terre.\nPrions. Ô Dieu, toi qui as instruit le cœur de tes fidèles par la lumière du Saint-Esprit, donne-nous, dans ce même Esprit, de goûter ce qui est droit et de jouir toujours de sa consolation. Par le Christ, notre Seigneur. Amen."
+   "texto": "Viens, Esprit Saint, remplis le cœur de tes fidèles et allume en eux le feu de ton amour.\nV. Envoie ton Esprit, et tout sera créé.\nR. Et tu renouvelleras la face de la terre."
   },
   {
    "id": "pedido_dos_dons",
@@ -327,12 +321,6 @@
    "titulo": "Prière de saint François",
    "categoria": "arrependimento_confianca",
    "texto": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l’amour.\nLà où est l’offense, que je mette le pardon.\nLà où est la discorde, que je mette l’union.\nLà où est l’erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l’espérance.\nLà où sont les ténèbres, que je mette la lumière.\nLà où est la tristesse, que je mette la joie.\nÔ Seigneur, que je ne cherche pas tant\nà être consolé qu’à consoler,\nà être compris qu’à comprendre,\nà être aimé qu’à aimer.\nCar c’est en se donnant qu’on reçoit,\nc’est en s’oubliant qu’on se retrouve,\nc’est en pardonnant qu’on est pardonné,\nc’est en mourant qu’on ressuscite à l’éternelle vie."
-  },
-  {
-   "id": "jesus_manso_e_humilde",
-   "titulo": "Jésus, doux et humble",
-   "categoria": "arrependimento_confianca",
-   "texto": "Jésus, doux et humble de cœur, rends notre cœur semblable au tien."
   },
   {
    "id": "antes_da_confissao",

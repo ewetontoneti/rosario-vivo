@@ -221,10 +221,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get audioEnabled => 'Prier avec la voix';
 
   @override
-  String get voiceMale => 'Voix masculine (Leo)';
+  String get voiceMale => 'Voix masculine (Adrien)';
 
   @override
-  String get voiceFemale => 'Voix féminine (Elena)';
+  String get voiceFemale => 'Voix féminine (Marie Alice)';
 
   @override
   String get voicePreview => 'Écouter';
@@ -259,7 +259,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Voix du chapelet : Leo Antonio et Elena Vinter, générées avec ElevenLabs.';
+      'Voix du chapelet : Adrien et Marie Alice, générées avec ElevenLabs.';
 
   @override
   String get modeMenu => 'Modes du chapelet';
