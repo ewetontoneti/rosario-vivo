@@ -1,0 +1,274 @@
+{
+ "IT.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Santi Cirillo e Metodio",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "IT.catherine_of_siena_virgin": {
+  "titulo": "Santa Caterina da Siena",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "IT.benedict_of_nursia_abbot": {
+  "titulo": "San Benedetto",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "IT.bridget_of_sweden_religious": {
+  "titulo": "Santa Brigida",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "IT.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Santa Teresa Benedetta della Croce",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 7,25-35"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. cf. 11)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "IT.francis_of_assisi": {
+  "titulo": "San Francesco d'Assisi",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 6,14-18"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "SM.our_lady_of_graces": {
+  "titulo": "Beata Vergine Maria Madre delle Grazie",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 4,4-7"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "SM.dedication_of_the_cathedral": {
+  "titulo": "Dedicazione della chiesa cattedrale",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ap 21,1-5a"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 83(84),3.4.5.10 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 19,1-10"
+   }
+  ]
+ },
+ "SM.apollinaris_of_ravenna_bishop": {
+  "titulo": "Sant'Apollinare",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2Tm 2,8-13; 3,10-12"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "SM.leo_of_montefeltro_priest": {
+  "titulo": "San Leone",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Pt 5,1-4"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 22(23),1-3a.3b-4.5.6 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 21,15-17"
+   }
+  ]
+ },
+ "SM.marinus_of_rimini_deacon": {
+  "titulo": "San Marino",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,14-23"
+   }
+  ]
+ },
+ "SM.our_lady_of_loreto": {
+  "titulo": "Beata Vergine Maria di Loreto",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 4,4-7"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "CH.nicholas_of_flue_hermit": {
+  "titulo": "San Nicolao della Flüe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2a.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "CH.our_lady_of_sasso": {
+  "titulo": "Beata Vergine Maria del Sasso",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 4,4-7"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "CH.dedication_of_the_cathedral_lugano": {
+  "titulo": "Dedicazione della chiesa cattedrale",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ap 21,1-5a"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 83(84),3.4.5.10 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 19,1-10"
+   }
+  ]
+ },
+ "CH.charles_borromeo_bishop": {
+  "titulo": "San Carlo Borromeo",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2Cor 4,1-2.5-7"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 88(89),2-3.4-5.21-22.25.27 (R. cf. 2)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-16"
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "_nota": "Nomi in italiano per CH (Svizzera italiana, diocesi di Lugano). Nessun CH.json criado aqui: regras (Epifania 6/1, Ascensione e Corpus Domini na quinta) e entradas 'propio' abaixo para fundir no CH.json do francês.",
+ "nomes": {
+  "nicholas_of_flue_hermit": "San Nicolao della Flüe, eremita, patrono della Svizzera",
+  "abundius_of_como_bishop": "Sant'Abbondio di Como, vescovo",
+  "our_lady_of_sasso": "Beata Vergine Maria del Sasso",
+  "dedication_of_the_cathedral_lugano": "Anniversario della dedicazione della chiesa cattedrale",
+  "charles_borromeo_bishop": "San Carlo Borromeo, vescovo",
+  "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": "Santi Cirillo, monaco, e Metodio, vescovo, patroni d'Europa"
+ },
+ "regras": {
+  "epifania": "6gen",
+  "ascension_domingo": false,
+  "corpus_domingo": false
+ },
+ "propio": [
+  {
+   "id": "nicholas_of_flue_hermit",
+   "nombre": "San Nicolao della Flüe, eremita, patrono della Svizzera",
+   "mes": 9,
+   "dia": 25,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "abundius_of_como_bishop",
+   "nombre": "Sant'Abbondio di Como, vescovo",
+   "mes": 8,
+   "dia": 31,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_sasso",
+   "nombre": "Beata Vergine Maria del Sasso",
+   "mes": 9,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "dedication_of_the_cathedral_lugano",
+   "nombre": "Anniversario della dedicazione della chiesa cattedrale",
+   "mes": 10,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "charles_borromeo_bishop",
+   "nombre": "San Carlo Borromeo, vescovo",
+   "mes": 11,
+   "dia": 4,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
+}

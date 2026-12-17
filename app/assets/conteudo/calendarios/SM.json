@@ -1,0 +1,139 @@
+{
+ "codigo": "SM",
+ "epifania": "6gen",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [
+  "alphonsus_mary_liguori_bishop",
+  "gregory_i_the_great_pope"
+ ],
+ "propio": [
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Santi Cirillo, monaco, e Metodio, vescovo, patroni d'Europa",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Santa Caterina da Siena, vergine e dottore della Chiesa, patrona d'Italia e d'Europa",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.catherine_of_siena_virgin"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "San Benedetto, abate, patrono d'Europa",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.benedict_of_nursia_abbot"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Santa Brigida, religiosa, patrona d'Europa",
+   "mes": 7,
+   "dia": 20,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.bridget_of_sweden_religious"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Santa Teresa Benedetta della Croce, vergine e martire, patrona d'Europa",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red",
+   "clave": "IT.teresa_benedicta_of_the_cross_stein_virgin"
+  },
+  {
+   "id": "francis_of_assisi",
+   "nombre": "San Francesco d'Assisi, patrono d'Italia",
+   "mes": 10,
+   "dia": 4,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "IT.francis_of_assisi"
+  },
+  {
+   "id": "our_lady_of_graces",
+   "nombre": "Beata Vergine Maria Madre delle Grazie",
+   "mes": 3,
+   "dia": 20,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "quirinus_of_siscia_bishop_and_martyr",
+   "nombre": "San Quirino, vescovo e martire",
+   "mes": 6,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "dedication_of_the_cathedral",
+   "nombre": "Anniversario della dedicazione della chiesa cattedrale",
+   "mes": 6,
+   "dia": 17,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "apollinaris_of_ravenna_bishop",
+   "nombre": "Sant'Apollinare, vescovo e martire",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "leo_of_montefeltro_priest",
+   "nombre": "San Leone, sacerdote",
+   "mes": 8,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "marinus_of_rimini_deacon",
+   "nombre": "San Marino, diacono",
+   "mes": 9,
+   "dia": 3,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "dominic_spadafora_religious",
+   "nombre": "Beato Domenico Spadafora, religioso",
+   "mes": 9,
+   "dia": 11,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy_montefeltro",
+   "nombre": "Beata Vergine Maria della Misericordia",
+   "mes": 11,
+   "dia": 14,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_loreto",
+   "nombre": "Beata Vergine Maria di Loreto",
+   "mes": 12,
+   "dia": 10,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# Suíça italiana (CH, diocese de Lugano)
+**Fonte oficial pendente** (Conferência dos bispos suíços não lida). Fonte: gcatholic CH-it e CH-luga0-it 2026; `docs/pesquisa/it/calendarios/CH.md`.
+Não foi criado `CH.json` (cabe ao francês). `CH.it.names.json` traz nomes, regras (Epifania 6/1; Ascensão e Corpus na quinta, `ascension_domingo=false`, `corpus_domingo=false`) e `propio`: 25/9 Nicolao della Flüe (solenidade), 31/8 Abbondio (memória), 1/9 Madonna del Sasso (festa), 14/10 dedicação da catedral (festa), 4/11 Carlo Borromeo (festa em Lugano). Leituras `CH.<id>` commune em `leituras_propias.it.json`; textos de santos `CH.<id>` em `it/santos.json`. Os ids são sugestões: alinhar com o `CH.json` do francês.

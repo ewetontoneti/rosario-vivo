@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Segno della Croce",
+   "texto": "Nel nome del Padre e del Figlio e dello Spirito Santo. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Offerta del rosario",
+   "texto": "Gesù divino, ti offriamo questo rosario che stiamo per recitare, meditando i misteri della nostra redenzione. Concedici, per intercessione della Vergine Maria, Madre di Dio e Madre nostra, le virtù necessarie per recitarlo bene e la grazia di lucrare le indulgenze di questa santa devozione."
+  },
+  {
+   "id": "creio",
+   "titulo": "Credo",
+   "texto": "Io credo in Dio, Padre onnipotente, creatore del cielo e della terra; e in Gesù Cristo, suo unico Figlio, nostro Signore, il quale fu concepito di Spirito Santo, nacque da Maria Vergine, patì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto; discese agli inferi; il terzo giorno risuscitò da morte; salì al cielo, siede alla destra di Dio Padre onnipotente: di là verrà a giudicare i vivi e i morti. Credo nello Spirito Santo, la santa Chiesa cattolica, la comunione dei santi, la remissione dei peccati, la risurrezione della carne, la vita eterna. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Padre nostro",
+   "texto": "Padre nostro, che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra. Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come anche noi li rimettiamo ai nostri debitori, e non abbandonarci alla tentazione, ma liberaci dal male. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Ave Maria",
+   "texto": "Ave, o Maria, piena di grazia, il Signore è con te. Tu sei benedetta fra le donne e benedetto è il frutto del tuo seno, Gesù. Santa Maria, Madre di Dio, prega per noi peccatori, adesso e nell'ora della nostra morte. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Gloria",
+   "texto": "Gloria al Padre e al Figlio e allo Spirito Santo, come era nel principio, e ora e sempre, nei secoli dei secoli. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O Gesù mio",
+   "texto": "O Gesù mio, perdona le nostre colpe, preservaci dal fuoco dell'inferno, porta in cielo tutte le anime, specialmente le più bisognose della tua misericordia."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Ringraziamento",
+   "texto": "Infinite grazie ti rendiamo, sovrana Regina, per i benefici che ogni giorno riceviamo dalle tue mani generose. Degnati, ora e per sempre, di prenderci sotto la tua potente protezione e, per renderti ancora più omaggio, ti salutiamo con una Salve Regina."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve Regina",
+   "texto": "Salve, Regina, madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva; a te sospiriamo, gementi e piangenti in questa valle di lacrime. Orsù dunque, avvocata nostra, rivolgi a noi gli occhi tuoi misericordiosi. E mostraci, dopo questo esilio, Gesù, il frutto benedetto del tuo seno. O clemente, o pia, o dolce Vergine Maria.\nV. Prega per noi, santa Madre di Dio.\nR. Perché diventiamo degni delle promesse di Cristo. Amen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Eterno Padre",
+   "texto": "Eterno Padre, ti offro il Corpo e il Sangue, l'anima e la Divinità del tuo dilettissimo Figlio e Signore nostro Gesù Cristo, in espiazione dei nostri peccati e di quelli del mondo intero."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Per la sua dolorosa Passione",
+   "texto": "Per la sua dolorosa Passione, abbi misericordia di noi e del mondo intero."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Santo Dio",
+   "texto": "Santo Dio, Santo Forte, Santo Immortale, abbi pietà di noi e del mondo intero."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "L'annunciazione dell'angelo Gabriele a Maria",
+    "referencia": "Lc 1,26-38"
+   },
+   {
+    "titulo": "La visita di Maria a sua cugina Elisabetta",
+    "referencia": "Lc 1,39-56"
+   },
+   {
+    "titulo": "La nascita di Gesù a Betlemme",
+    "referencia": "Lc 2,1-20"
+   },
+   {
+    "titulo": "La presentazione di Gesù al Tempio",
+    "referencia": "Lc 2,22-38"
+   },
+   {
+    "titulo": "Il ritrovamento di Gesù nel Tempio",
+    "referencia": "Lc 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Il battesimo di Gesù nel fiume Giordano",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "L'automanifestazione di Gesù alle nozze di Cana",
+    "referencia": "Gv 2,1-12"
+   },
+   {
+    "titulo": "L'annuncio del Regno di Dio con l'invito alla conversione",
+    "referencia": "Mc 1,14-15"
+   },
+   {
+    "titulo": "La trasfigurazione di Gesù",
+    "referencia": "Lc 9,28-36"
+   },
+   {
+    "titulo": "L'istituzione dell'Eucaristia",
+    "referencia": "Lc 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "L'agonia di Gesù nel Getsemani",
+    "referencia": "Lc 22,39-46"
+   },
+   {
+    "titulo": "La flagellazione di Gesù",
+    "referencia": "Gv 19,1"
+   },
+   {
+    "titulo": "L'incoronazione di spine",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Gesù porta la croce verso il Calvario",
+    "referencia": "Gv 19,16-17"
+   },
+   {
+    "titulo": "La crocifissione e la morte di Gesù",
+    "referencia": "Lc 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "La risurrezione di Gesù",
+    "referencia": "Mc 16,1-8"
+   },
+   {
+    "titulo": "L'ascensione di Gesù al cielo",
+    "referencia": "At 1,6-11"
+   },
+   {
+    "titulo": "La discesa dello Spirito Santo su Maria e sugli Apostoli",
+    "referencia": "At 2,1-4"
+   },
+   {
+    "titulo": "L'assunzione di Maria al cielo",
+    "referencia": "Ap 12,1"
+   },
+   {
+    "titulo": "L'incoronazione di Maria Regina del cielo e della terra",
+    "referencia": "Ap 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Misteri gaudiosi",
+  "luminosos": "Misteri luminosi",
+  "dolorosos": "Misteri dolorosi",
+  "gloriosos": "Misteri gloriosi"
+ }
+}
