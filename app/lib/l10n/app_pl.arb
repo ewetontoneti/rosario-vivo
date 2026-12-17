@@ -1,0 +1,369 @@
+{
+  "@@locale": "pl",
+  "appTitle": "Rosário Vivo",
+  "tabToday": "Dziś",
+  "tabRosary": "Różaniec",
+  "tabPrayers": "Modlitwy",
+  "tabMe": "Ja",
+  "tabOffering": "Ofiara",
+  "displayTitle": "Wielkość liter",
+  "displaySample": "Zdrowaś Maryjo, łaski pełna, Pan z Tobą.",
+  "decreaseFont": "Zmniejsz litery",
+  "increaseFont": "Powiększ litery",
+  "themeTitle": "Motyw",
+  "themeLight": "Jasny",
+  "themeDark": "Ciemny",
+  "themeSepia": "Sepia",
+  "accentTitle": "Kolor wyróżnienia",
+  "accentManto": "Domyślny",
+  "accentRosa": "Różowy",
+  "accentVerde": "Zielony",
+  "accentDourado": "Złoty",
+  "rosaryOptionsTitle": "Ustawienia różańca",
+  "optOferecimento": "Ofiarowanie",
+  "optAbertura": "Wierzę w Boga i modlitwy początkowe",
+  "optOMeuJesus": "O mój Jezu (po Chwała Ojcu)",
+  "optAgradecimento": "Podziękowanie",
+  "optSalveRainha": "Witaj, Święta Królowo",
+  "optAppliesNext": "Obowiązuje od następnego różańca",
+  "rosaryToday": "Dzisiejszy różaniec",
+  "rosaryPray": "Odmów różaniec",
+  "rosaryContinue": "Kontynuuj różaniec",
+  "rosaryRestart": "Zacznij od nowa",
+  "rosaryOtherTitle": "Zacząć inny różaniec?",
+  "rosaryOtherBody": "Jesteś w trakcie różańca. Jeśli zaczniesz inny, miejsce, w którym skończyłeś, zostanie utracone.",
+  "rosaryOtherConfirm": "Zacznij inny",
+  "rosaryRestartTitle": "Zacząć od początku?",
+  "rosaryRestartBody": "Różaniec wraca do Znaku Krzyża.",
+  "cancel": "Anuluj",
+  "rosaryOthers": "Inne różańce",
+  "rosaryFull": "Pełny różaniec",
+  "rosaryMercy": "Koronka do Miłosierdzia Bożego",
+  "tapForNext": "Dotknij, aby przejść do następnej modlitwy",
+  "back": "Wstecz",
+  "backOnePrayer": "Wróć o jedną modlitwę",
+  "close": "Zamknij",
+  "rosaryDone": "Różaniec zakończony",
+  "rosaryDoneText": "Niech Matka Boża wstawia się za Tobą.",
+  "backHome": "Wróć na początek",
+  "prayAgain": "Pomódl się jeszcze raz",
+  "introLabel": "Modlitwy początkowe",
+  "mysteryOrdinal": "{n}. Tajemnica {set, select, gozosos{Radosna} luminosos{Światła} dolorosos{Bolesna} other{Chwalebna}}",
+  "@mysteryOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "set": {
+        "type": "String"
+      }
+    }
+  },
+  "aveOrdinal": "{n}. Zdrowaś Maryjo",
+  "@aveOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mercyDecade": "{n}. dziesiątka",
+  "@mercyDecade": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "beadOrdinal": "{n}. paciorek",
+  "@beadOrdinal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "churchMode": "Tryb kościelny",
+  "audioPlay": "Módl się z głosem",
+  "audioPause": "Wstrzymaj",
+  "voiceSection": "Głos",
+  "audioEnabled": "Módl się z głosem",
+  "voiceMale": "Głos męski (Leo)",
+  "voiceFemale": "Głos żeński (Elena)",
+  "voicePreview": "Posłuchaj",
+  "speedTitle": "Tempo modlitwy",
+  "speedHint": "W lewo wolniej, w prawo szybciej.",
+  "sleepMusicTitle": "Muzyka do snu",
+  "sleepMusicHint": "Gra cichutko pod głosem, tylko w trybie snu.",
+  "sleepTrack1": "Gymnopédie nr 1 — Satie",
+  "sleepTrack2": "Preludium C-dur — Bach",
+  "sleepTrack3": "Nokturn e-moll (pośmiertny) — Chopin",
+  "voicesGenerated": "Głosy są generowane komputerowo.",
+  "creditsVoices": "Głosy różańca: Leo Antonio i Elena Vinter, wygenerowane w ElevenLabs.",
+  "modeMenu": "Tryby różańca",
+  "modeNormal": "Tryb zwykły",
+  "modeCar": "Tryb samochodowy",
+  "modeSleep": "Tryb snu",
+  "rankSolemnity": "Uroczystość",
+  "rankFeast": "Święto",
+  "rankMemorial": "Wspomnienie obowiązkowe",
+  "rankOptional": "Wspomnienie dowolne",
+  "seasonAdvent": "Adwent",
+  "seasonChristmas": "Okres Bożego Narodzenia",
+  "seasonOrdinary": "Okres zwykły",
+  "seasonLent": "Wielki Post",
+  "seasonTriduum": "Triduum Paschalne",
+  "seasonEaster": "Okres Wielkanocny",
+  "seasonWeek": "{n}. tydzień",
+  "@seasonWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sundayCycle": "Rok {c}",
+  "@sundayCycle": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "weekdayCycle": "Rok {n, select, 1{I} other{II}}",
+  "@weekdayCycle": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFirst": "1. czytanie",
+  "readingPsalm": "Psalm",
+  "readingSecond": "2. czytanie",
+  "readingGospel": "Ewangelia",
+  "readingShort": "forma krótsza: {ref}",
+  "@readingShort": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "optionalMemorials": "Wspomnienie dowolne: {names}",
+  "@optionalMemorials": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Kolor liturgiczny: {color, select, green{zielony} red{czerwony} purple{fioletowy} rose{różowy} other{biały}}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "readOnCnbb": "Czytaj na stronie episkopatu",
+  "linkFailed": "Nie udało się otworzyć strony.",
+  "nextDays": "Najbliższe dni",
+  "liturgyToday": "Liturgia na dziś",
+  "creditsCalendar": "Kalendarz obliczany na podstawie romcal (licencja MIT).",
+  "creditsReadings": "Odnośniki do czytań sprawdzone z malbq/lectionary i LiturgicalCalendarAPI.",
+  "searchPrayers": "Szukaj modlitwy",
+  "noPrayerFound": "Nie znaleziono modlitwy.",
+  "favorites": "Ulubione",
+  "prayerNotFound": "Nie znaleziono modlitwy.",
+  "addFavorite": "Dodaj {title} do ulubionych",
+  "@addFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeFavorite": "Usuń {title} z ulubionych",
+  "@removeFavorite": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenas": "Nowenny",
+  "novenaStart": "Rozpocznij nowennę",
+  "novenaDayOf": "Dzień {n} z 9",
+  "@novenaDayOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedDay": "Odmówiłem dzień {n}",
+  "@novenaPrayedDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPrayedToday": "Odmówiona dzisiaj",
+  "novenaDone": "Nowenna zakończona. Bogu niech będą dzięki!",
+  "novenaStartsOn": "Zaczyna się {date}",
+  "@novenaStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaInProgress": "W toku · dzień {n} z 9",
+  "@novenaInProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaRunningNow": "W toku · dziś jest dzień {n} z 9",
+  "@novenaRunningNow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaCard": "{title} · dzień {n} z 9",
+  "@novenaCard": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "novenaPray": "Odmów",
+  "novenaSwitchTitle": "Zmienić nowennę?",
+  "novenaSwitchBody": "Odmawiasz teraz nowennę: {title}. Jeśli ją zmienisz, zatrzyma się na dniu, na którym jesteś.",
+  "@novenaSwitchBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "novenaSwitch": "Zmień",
+  "novenaOpening": "Na początek",
+  "novenaClosingPrayer": "Modlitwa na zakończenie",
+  "novenaStop": "Zatrzymaj tę nowennę",
+  "novenaStopTitle": "Zatrzymać nowennę?",
+  "novenaStopBody": "Postęp odmówionych dni zostanie usunięty.",
+  "novenaStopConfirm": "Zatrzymaj",
+  "novenaNotFound": "Nie znaleziono nowenny.",
+  "saintOfDay": "Święty dnia",
+  "readMore": "Czytaj więcej",
+  "readLess": "Czytaj mniej",
+  "reminders": "Przypomnienia",
+  "reminderRosary": "Przypominaj o różańcu codziennie",
+  "reminderTime": "Godzina: {time}",
+  "@reminderTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAngelus": "Anioł Pański w południe",
+  "reminderAngelusHint": "W okresie wielkanocnym Regina caeli.",
+  "reminderNovena": "Przypominaj o trwającej nowennie",
+  "reminderNovenaHint": "Codziennie, aż do końca nowenny.",
+  "reminderNovenaStart": "Powiadom, gdy zacznie się nowenna",
+  "reminderNovenaStartHint": "O 9:00 w pierwszym dniu każdej nowenny.",
+  "remindersOffInPhone": "Powiadomienia Rosário Vivo są wyłączone w telefonie, więc przypomnienia nie dotrą.",
+  "remindersAllow": "Zezwól na powiadomienia",
+  "remindersDenied": "Aby otrzymywać przypomnienia, zezwól na powiadomienia Rosário Vivo w ustawieniach telefonu.",
+  "reminderRosaryTitle": "Czas na różaniec",
+  "reminderRosaryBody": "Odmówimy dziś różaniec?",
+  "reminderAngelusTitle": "Anioł Pański",
+  "reminderReginaTitle": "Regina caeli",
+  "reminderAngelusBody": "Południe: chwila z Matką Bożą.",
+  "reminderNovenaBody": "Czas na dzień Twojej nowenny.",
+  "reminderNovenaStartTitle": "Dziś zaczyna się nowenna",
+  "notNow": "Nie teraz",
+  "tipTitle": "Złóż ofiarę",
+  "tipIntro": "Rosário Vivo jest bezpłatny, bez reklam i bez rejestracji, dla wszystkich. Jeśli pomaga Ci się modlić, możesz wesprzeć go ofiarą, tyle razy, ile zechcesz.",
+  "storeUnavailable": "Nie udało się teraz połączyć ze sklepem. Sprawdź internet i spróbuj ponownie.",
+  "offeringPending": "Płatność jest sprawdzana. Dziękujemy!",
+  "offeringInviteTitle": "Czy Rosário Vivo pomógł Ci dzisiaj?",
+  "offeringInviteBody": "Jest bezpłatny i bez reklam. Ofiara pomaga go takim zachować.",
+  "offeringInviteOpen": "Złóż ofiarę",
+  "offeringLink": "💛 Złóż ofiarę",
+  "offeringInviteChristmas": "Błogosławionych Świąt Bożego Narodzenia! Czy Rosário Vivo towarzyszył Ci w tym roku?",
+  "offeringInviteEaster": "Wesołego Alleluja! Czy Rosário Vivo pomógł Ci w tym Wielkim Tygodniu?",
+  "offeringInviteAparecida": "Maryjo, Matko Boża, módl się za nami! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteNewYear": "Szczęśliwego Nowego Roku z Maryją! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteNovena": "Nowenna zakończona! Czy Rosário Vivo pomógł Ci przez te dziewięć dni?",
+  "offeringInviteRosaryDay": "Dziś święto Matki Bożej Różańcowej! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteRosaryMonth": "Październik, miesiąc różańca! Czy Rosário Vivo pomaga Ci się modlić?",
+  "offeringInviteFatima": "Matka Boża Fatimska prosiła o różaniec każdego dnia. Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteMothersDay": "Z Maryją, Matką Bożą i naszą Matką! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteMaryMonth": "Maj, miesiąc Maryi! Czy Rosário Vivo pomaga Ci się modlić?",
+  "offeringInviteImmaculate": "Niepokalane Poczęcie, módl się za nami! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInvitePentecost": "Przyjdź, Duchu Święty! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteAnniversary": "Modlimy się razem już od roku! Chcesz wesprzeć Rosário Vivo?",
+  "offeringInviteFullRosary": "Pełny różaniec! Cóż za błogosławieństwo. Czy Rosário Vivo pomógł Ci dzisiaj?",
+  "milestoneDays7": "Cóż za błogosławieństwo: 7 dni z różańcem! 🙏",
+  "milestoneDays30": "Cóż za błogosławieństwo: 30 dni z różańcem! 🙏",
+  "milestoneRosaries100": "Cóż za błogosławieństwo: 100 odmówionych różańców! 🙏",
+  "shareApp": "Poleć Rosário Vivo",
+  "shareText": "Modlę się na różańcu z Rosário Vivo: różaniec z głosem, liturgia dnia i nowenny, bezpłatnie i bez reklam. Pobierz: {url}",
+  "@shareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "rateApp": "Oceń aplikację",
+  "tipThanks": "Bóg zapłać za ofiarę!",
+  "reportError": "Zgłoś błąd",
+  "monthCalendarOpen": "Zobacz cały miesiąc",
+  "monthPrevious": "Poprzedni miesiąc",
+  "monthNext": "Następny miesiąc",
+  "lifePlanTitle": "Plan życia",
+  "lifePlanRosaryDays": "{n, plural, one{W tym miesiącu: 1 dzień z różańcem} few{W tym miesiącu: {n} dni z różańcem} many{W tym miesiącu: {n} dni z różańcem} other{W tym miesiącu: {n} dnia z różańcem}}",
+  "@lifePlanRosaryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanNovenaDays": "{n, plural, one{1 dzień nowenny} few{{n} dni nowenny} many{{n} dni nowenny} other{{n} dnia nowenny}}",
+  "@lifePlanNovenaDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lifePlanEmpty": "Gdy się pomodlisz, dni pojawią się tutaj.",
+  "lifePlanMarkRosary": "różaniec",
+  "lifePlanMarkNovena": "nowenna",
+  "tryAgain": "Spróbuj ponownie",
+  "contentError": "Nie udało się otworzyć tej treści. Spróbuj ponownie; jeśli to się powtarza, zamknij i otwórz aplikację.",
+  "termsOfUse": "Regulamin",
+  "privacyPolicy": "Polityka prywatności",
+  "reportErrorFallback": "Napisz na contato@tonetisistemas.com.br",
+  "publicDomain": "Domena publiczna",
+  "sacredArtZoom": "Powiększ obraz",
+  "audioChannelName": "Różaniec audio",
+  "remindersChannelName": "Przypomnienia o modlitwie",
+  "sleepMusicLicense": "Muzyka do snu",
+  "reportSubject": "Rosário Vivo – błąd"
+}

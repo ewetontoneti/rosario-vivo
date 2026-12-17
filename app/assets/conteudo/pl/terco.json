@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Znak Krzyża",
+   "texto": "W imię Ojca i Syna, i Ducha Świętego. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Ofiarowanie",
+   "texto": "Boski Jezu, ofiarujemy Ci ten różaniec, który zamierzamy odmówić, rozważając tajemnice naszego odkupienia. Racz nam udzielić, za wstawiennictwem Maryi Dziewicy, Matki Bożej i naszej Matki, cnót potrzebnych do dobrego jego odmówienia oraz łaski uzyskania odpustów związanych z tym świętym nabożeństwem."
+  },
+  {
+   "id": "creio",
+   "titulo": "Wierzę w Boga",
+   "texto": "Wierzę w Boga, Ojca Wszechmogącego, Stworzyciela nieba i ziemi, i w Jezusa Chrystusa, Syna Jego jedynego, Pana naszego, który się począł z Ducha Świętego, narodził się z Maryi Panny, umęczon pod Ponckim Piłatem, ukrzyżowan, umarł i pogrzebion. Zstąpił do piekieł, trzeciego dnia zmartwychwstał. Wstąpił na niebiosa, siedzi po prawicy Boga Ojca Wszechmogącego. Stamtąd przyjdzie sądzić żywych i umarłych. Wierzę w Ducha Świętego, Święty Kościół powszechny, Świętych obcowanie, grzechów odpuszczenie, ciała zmartwychwstanie, żywot wieczny. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Ojcze nasz",
+   "texto": "Ojcze nasz, któryś jest w niebie, święć się imię Twoje, przyjdź królestwo Twoje, bądź wola Twoja jako w niebie, tak i na ziemi. Chleba naszego powszedniego daj nam dzisiaj. I odpuść nam nasze winy, jako i my odpuszczamy naszym winowajcom. I nie wódź nas na pokuszenie, ale nas zbaw ode złego. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Zdrowaś Maryjo",
+   "texto": "Zdrowaś Maryjo, łaski pełna, Pan z Tobą. Błogosławionaś Ty między niewiastami i błogosławiony owoc żywota Twojego, Jezus. Święta Maryjo, Matko Boża, módl się za nami grzesznymi, teraz i w godzinę śmierci naszej. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Chwała Ojcu",
+   "texto": "Chwała Ojcu i Synowi, i Duchowi Świętemu. Jak była na początku, teraz i zawsze, i na wieki wieków. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mój Jezu",
+   "texto": "O mój Jezu, przebacz nam nasze grzechy, zachowaj nas od ognia piekielnego, zaprowadź wszystkie dusze do nieba i dopomóż szczególnie tym, którzy najbardziej potrzebują Twojego miłosierdzia."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Podziękowanie",
+   "texto": "Składamy Ci nieskończone dzięki, najwyższa Królowo, za dobrodziejstwa, które codziennie otrzymujemy z Twoich hojnych rąk. Raczże nas teraz i na zawsze wziąć pod swoją potężną opiekę, a aby Cię jeszcze bardziej zobowiązać, pozdrawiamy Cię modlitwą „Witaj, Królowo”."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Witaj, Królowo",
+   "texto": "Witaj, Królowo, Matko miłosierdzia, życie, słodyczy i nadziejo nasza, witaj. Do Ciebie wołamy wygnańcy, synowie Ewy. Do Ciebie wzdychamy, jęcząc i płacząc na tym łez padole. Przeto, Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć. A Jezusa, błogosławiony owoc żywota Twojego, po tym wygnaniu nam okaż. O łaskawa, o litościwa, o słodka Panno Maryjo."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Ojcze Przedwieczny",
+   "texto": "Ojcze Przedwieczny, ofiaruję Ci Ciało i Krew, Duszę i Bóstwo najmilszego Syna Twojego, a Pana naszego Jezusa Chrystusa, na przebłaganie za grzechy nasze i całego świata."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Dla Jego bolesnej męki",
+   "texto": "Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Święty Boże",
+   "texto": "Święty Boże, Święty Mocny, Święty Nieśmiertelny, zmiłuj się nad nami i nad całym światem."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Zwiastowanie Najświętszej Maryi Pannie przez anioła Gabriela",
+    "referencia": "Łk 1,26-38"
+   },
+   {
+    "titulo": "Nawiedzenie świętej Elżbiety przez Najświętszą Maryję Pannę",
+    "referencia": "Łk 1,39-56"
+   },
+   {
+    "titulo": "Narodzenie Pana Jezusa w Betlejem",
+    "referencia": "Łk 2,1-20"
+   },
+   {
+    "titulo": "Ofiarowanie Pana Jezusa w świątyni",
+    "referencia": "Łk 2,22-38"
+   },
+   {
+    "titulo": "Odnalezienie Pana Jezusa w świątyni",
+    "referencia": "Łk 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Chrzest Pana Jezusa w Jordanie",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Objawienie się Pana Jezusa na weselu w Kanie",
+    "referencia": "J 2,1-12"
+   },
+   {
+    "titulo": "Głoszenie Królestwa Bożego i wzywanie do nawrócenia",
+    "referencia": "Mk 1,14-15"
+   },
+   {
+    "titulo": "Przemienienie Pana Jezusa",
+    "referencia": "Łk 9,28-36"
+   },
+   {
+    "titulo": "Ustanowienie Eucharystii",
+    "referencia": "Łk 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Modlitwa Pana Jezusa w Ogrójcu",
+    "referencia": "Łk 22,39-46"
+   },
+   {
+    "titulo": "Biczowanie Pana Jezusa",
+    "referencia": "J 19,1"
+   },
+   {
+    "titulo": "Ukoronowanie Pana Jezusa cierniem",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Dźwiganie krzyża przez Pana Jezusa na Kalwarię",
+    "referencia": "J 19,16-17"
+   },
+   {
+    "titulo": "Ukrzyżowanie i śmierć Pana Jezusa",
+    "referencia": "Łk 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Zmartwychwstanie Pana Jezusa",
+    "referencia": "Mk 16,1-8"
+   },
+   {
+    "titulo": "Wniebowstąpienie Pana Jezusa",
+    "referencia": "Dz 1,6-11"
+   },
+   {
+    "titulo": "Zesłanie Ducha Świętego na Maryję i Apostołów",
+    "referencia": "Dz 2,1-4"
+   },
+   {
+    "titulo": "Wniebowzięcie Najświętszej Maryi Panny",
+    "referencia": "Ap 12,1"
+   },
+   {
+    "titulo": "Ukoronowanie Najświętszej Maryi Panny na Królową nieba i ziemi",
+    "referencia": "Ap 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Tajemnice Radosne",
+  "luminosos": "Tajemnice Światła",
+  "dolorosos": "Tajemnice Bolesne",
+  "gloriosos": "Tajemnice Chwalebne"
+ }
+}

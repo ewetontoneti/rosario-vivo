@@ -1,0 +1,308 @@
+{
+ "codigo": "PL",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "jozef_sebastian_pelczar",
+   "nombre": "Św. Józef Sebastian Pelczar, biskup",
+   "mes": 1,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Święci Cyryl, mnich, i Metody, biskup, patroni Europy",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "casimir_of_poland",
+   "nombre": "Św. Kazimierz Jagiellończyk",
+   "mes": 3,
+   "dia": 4,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "adalbert_of_prague_bishop",
+   "nombre": "Św. Wojciech, biskup i męczennik, główny patron Polski",
+   "mes": 4,
+   "dia": 23,
+   "grau": "solenidade",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_queen_of_poland",
+   "nombre": "Najświętsza Maryja Panna, Królowa Polski, główna patronka Polski",
+   "mes": 5,
+   "dia": 3,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "florian_martyr",
+   "nombre": "Św. Florian, męczennik",
+   "mes": 5,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red",
+   "clave": "0504"
+  },
+  {
+   "id": "stanislaw_kazimierczyk",
+   "nombre": "Św. Stanisław Kazimierczyk, prezbiter",
+   "mes": 5,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "philip_and_james_apostles",
+   "nombre": "Święci Filip i Jakub, apostołowie",
+   "mes": 5,
+   "dia": 6,
+   "grau": "festa",
+   "cor": "red",
+   "clave": "0503"
+  },
+  {
+   "id": "stanislaus_of_szczepanow_bishop_martyr",
+   "nombre": "Św. Stanisław, biskup i męczennik, główny patron Polski",
+   "mes": 5,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "red"
+  },
+  {
+   "id": "andrew_bobola_priest_martyr",
+   "nombre": "Św. Andrzej Bobola, prezbiter i męczennik",
+   "mes": 5,
+   "dia": 16,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "urszula_ledochowska",
+   "nombre": "Św. Urszula Ledóchowska, dziewica",
+   "mes": 5,
+   "dia": 29,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "jan_sarkander",
+   "nombre": "Św. Jan Sarkander, prezbiter i męczennik",
+   "mes": 5,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "hedwig_queen_of_poland",
+   "nombre": "Św. Jadwiga Królowa",
+   "mes": 6,
+   "dia": 8,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "albert_chmielowski",
+   "nombre": "Św. Albert Chmielowski, zakonnik",
+   "mes": 6,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "zygmunt_gorazdowski",
+   "nombre": "Św. Zygmunt Gorazdowski, prezbiter",
+   "mes": 6,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maria_teresa_ledochowska",
+   "nombre": "Bł. Maria Teresa Ledóchowska, dziewica",
+   "mes": 7,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "jan_z_dukli",
+   "nombre": "Św. Jan z Dukli, prezbiter",
+   "mes": 7,
+   "dia": 8,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "andrzej_swierad_and_benedykt",
+   "nombre": "Święci pustelnicy Andrzej Świerad i Benedykt",
+   "mes": 7,
+   "dia": 13,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "szymon_z_lipnicy",
+   "nombre": "Św. Szymon z Lipnicy, prezbiter",
+   "mes": 7,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "czeslaw_odrowaz",
+   "nombre": "Bł. Czesław Odrowąż, prezbiter",
+   "mes": 7,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "kinga_of_poland",
+   "nombre": "Św. Kinga, dziewica",
+   "mes": 7,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "hyacinth_odrowaz_priest",
+   "nombre": "Św. Jacek Odrowąż, prezbiter",
+   "mes": 8,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_czestochowa",
+   "nombre": "Najświętsza Maryja Panna Częstochowska",
+   "mes": 8,
+   "dia": 26,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "maria_stella_mardosewicz",
+   "nombre": "Bł. Maria Stella Mardosewicz i Towarzyszki, dziewice i męczennice",
+   "mes": 9,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "melchior_grodziecki",
+   "nombre": "Św. Melchior Grodziecki, prezbiter i męczennik",
+   "mes": 9,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "zygmunt_szczesny_felinski",
+   "nombre": "Św. Zygmunt Szczęsny Feliński, biskup",
+   "mes": 9,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "stanislaus_kostka",
+   "nombre": "Św. Stanisław Kostka, zakonnik",
+   "mes": 9,
+   "dia": 18,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "faustina_kowalska_virgin",
+   "nombre": "Św. Faustyna Kowalska, dziewica",
+   "mes": 10,
+   "dia": 5,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "jan_beyzym",
+   "nombre": "Bł. Jan Beyzym, prezbiter",
+   "mes": 10,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "honorat_kozminski",
+   "nombre": "Bł. Honorat Koźmiński, prezbiter",
+   "mes": 10,
+   "dia": 13,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "hedwig_of_silesia_religious",
+   "nombre": "Św. Jadwiga Śląska, zakonnica",
+   "mes": 10,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_cantius_priest",
+   "nombre": "Św. Jan Kanty, prezbiter",
+   "mes": 10,
+   "dia": 20,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_paul_ii_pope",
+   "nombre": "Św. Jan Paweł II, papież",
+   "mes": 10,
+   "dia": 22,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "jozef_bilczewski",
+   "nombre": "Św. Józef Bilczewski, biskup",
+   "mes": 10,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "first_martyrs_of_poland",
+   "nombre": "Święci Benedykt, Jan, Mateusz, Izaak i Krystyn, pierwsi męczennicy Polski",
+   "mes": 11,
+   "dia": 13,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "karolina_kozkowna",
+   "nombre": "Bł. Karolina Kózkówna, dziewica i męczennica",
+   "mes": 11,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "rafal_kalinowski",
+   "nombre": "Św. Rafał Kalinowski, prezbiter",
+   "mes": 11,
+   "dia": 20,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
+}
