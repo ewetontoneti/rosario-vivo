@@ -27,6 +27,10 @@ Padroeira do Brasil: só com o calendário `BR`. Nos outros países, 12/10 cai n
 | BI, BF | 8 de março | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte) |
 | BJ | 14 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte) |
 | RW, TG | não constam na tabela da Wikipedia: sem convite de Dia das Mães | (sem fonte) |
+| IT | 2º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day), tabela "Dates around the world" (conferido em 17/12/2026) |
+| SM | fontes divergem (sites italianos dizem 15 de março; um site comercial diz 2º domingo de maio; não consta na Wikipedia): sem convite de Dia das Mães | [San Marino RTV](https://www.sanmarinortv.sm/news/attualita-c4/10-maggio-1914-istituita-prima-festa-mamma-a55919) (sem fonte oficial) |
+| VA | sem fonte encontrada (não consta na Wikipedia): sem convite de Dia das Mães | (sem fonte) |
+| CH | já consta acima (2º domingo de maio, Wikipedia); o mecanismo é por país, não por idioma, então vale também em italiano | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | ES | 1º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | MX, GT, SV | 10 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PY | 15 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |

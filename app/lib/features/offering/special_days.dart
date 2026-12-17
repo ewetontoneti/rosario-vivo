@@ -112,6 +112,8 @@ final Map<String, _MothersRule> _mothersDay = {
   'BF': (d) => _fixed(d, 3, 8),
   'BJ': (d) => _fixed(d, 5, 14),
   // RW e TG: sem fonte, ficam de fora.
+  // Itália (fonte: Wikipedia, Mother's Day). SM (fontes divergem: 15/3 ou maio) e VA (sem fonte) ficam de fora.
+  'IT': _secondSundayOfMay,
   'AR': (d) => _nthSunday(d, 10, 3),
   'MX': (d) => _fixed(d, 5, 10),
   'GT': (d) => _fixed(d, 5, 10),

@@ -280,4 +280,24 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('pref.calendarCountry'), 'BE');
   });
+  testWidgets('escolher Italiano muda na hora e Automático volta', (t) async {
+    await pumpApp(t);
+    await _openMe(t, 'Eu');
+    await _pick(t, 'Idioma', 'Italiano');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.language'), 'it');
+    expect(find.text('Oggi'), findsWidgets);
+    expect(find.text('Hoje'), findsNothing);
+    await _pick(t, 'Lingua', 'Automatica (lingua del telefono)');
+    expect(prefs.getString('pref.language'), isNull);
+    expect(find.text('Hoje'), findsWidgets);
+  });
+
+  testWidgets('país IT em italiano mostra a lista com Italia', (t) async {
+    await pumpApp(t, prefs: {'pref.language': 'it'});
+    await _openMe(t, 'Io');
+    await _pick(t, 'Paese del calendario', 'San Marino');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.calendarCountry'), 'SM');
+  });
 }

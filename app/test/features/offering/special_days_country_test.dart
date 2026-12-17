@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/features/offering/special_days.dart';
 import 'package:rosario_vivo/l10n/app_localizations_es.dart';
 import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
+import 'package:rosario_vivo/l10n/app_localizations_it.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 
 void main() {
@@ -150,6 +151,18 @@ void main() {
     expect(is_('BF', DateTime(2027, 3, 8)), isTrue);
     expect(is_('BJ', DateTime(2027, 5, 14)), isTrue);
     for (final c in ['RW', 'TG']) {
+      expect(is_(c, DateTime(2027, 5, 9)), isFalse, reason: c);
+    }
+  });
+
+  test('Dia das Mães na Itália (e CH em italiano); SM e VA sem convite', () {
+    final it = AppLocalizationsIt();
+    bool is_(String c, DateTime d) =>
+        specialOfferMessage(d, it, country: c) == it.offeringInviteMothersDay;
+    expect(is_('IT', DateTime(2027, 5, 9)), isTrue);
+    expect(is_('IT', DateTime(2027, 5, 2)), isFalse);
+    expect(is_('CH', DateTime(2027, 5, 9)), isTrue);
+    for (final c in ['SM', 'VA']) {
       expect(is_(c, DateTime(2027, 5, 9)), isFalse, reason: c);
     }
   });
