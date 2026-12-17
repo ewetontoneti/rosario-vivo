@@ -1,6 +1,6 @@
 """Monta as imagens da vitrine da Play (1080x1920) a partir das fotos das telas.
 
-Uso: python docs/loja/montar_imagens.py PASTA_DAS_FOTOS [pt|es|en|pt_PT|fr]
+Uso: python docs/loja/montar_imagens.py PASTA_DAS_FOTOS [pt|es|en|pt_PT|fr|it]
 O idioma "es" usa os textos em espanhol e grava em docs/loja/saida-es/.
 As fotos vêm do workflow "Telas da loja" (artefato telas-loja: 01-hoje.png...).
 Estilo do Sarça com as cores do Rosário: fundo em degradê azul-manto com
@@ -130,6 +130,27 @@ IMAGENS_FR = [
      ["Sans publicité", "Sans abonnement"], (16, 27, 48), (40, 62, 102)),
 ]
 
+# Versão em italiano (mesmas fotos, mesma ordem e cores).
+SELO_IT = "Gratis · Senza pubblicità · Senza registrazione"
+IMAGENS_IT = [
+    ("01-hoje", "Prega in pace", "ogni giorno", "Rosario, liturgia del giorno e novene.",
+     None, (14, 27, 48), (31, 58, 95)),
+    ("03-pintura", "Il rosario con", "l'arte sacra", "Dipinti classici a ogni mistero.",
+     ["Tocca per avanzare", "Tiene il segno"], (18, 30, 54), (40, 66, 108)),
+    ("02-terco", "Tutti i rosari", "in un tocco", "Quello del giorno, il completo e la Misericordia.",
+     ["Con voce", "Tiene il segno"], (12, 24, 44), (34, 56, 96)),
+    ("04-novenas", "15 novene", "con promemoria", "L'app ricorda a che giorno sei arrivato.",
+     ["Madonna di Fatima", "Sant'Antonio", "Natale"], (16, 28, 50), (44, 62, 104)),
+    ("06-oracoes", "Quasi 60", "preghiere", "Le preghiere di sempre, con ricerca.",
+     ["Preferite", "Lettere grandi"], (14, 26, 46), (36, 60, 100)),
+    ("09-mes", "La liturgia", "di tutto il mese", "La celebrazione e il colore di ogni giorno.",
+     ["Senza internet", "Calendario del tuo paese"], (18, 30, 52), (42, 64, 106)),
+    ("08-plano-de-vida", "I tuoi giorni", "di preghiera", "Un calendario discreto, senza pressioni.",
+     ["Rosario", "Novena"], (12, 25, 45), (32, 58, 98)),
+    ("07-ofertar", "Gratis", "per tutti", "Offerta solo se vuoi. Non sblocca nulla.",
+     ["Senza pubblicità", "Senza abbonamento"], (16, 27, 48), (40, 62, 102)),
+]
+
 
 def usar_idioma(idioma):
     """Troca textos e pasta de saída; "pt" não muda nada. Devolve o sufixo da pasta."""
@@ -150,8 +171,12 @@ def usar_idioma(idioma):
         IMAGENS, SELO = IMAGENS_FR, SELO_FR
         SAIDA = RAIZ / "docs/loja/saida-fr"
         return "-fr"
+    if idioma == "it":
+        IMAGENS, SELO = IMAGENS_IT, SELO_IT
+        SAIDA = RAIZ / "docs/loja/saida-it"
+        return "-it"
     if idioma != "pt":
-        raise SystemExit("idioma deve ser pt, es, en, pt_PT ou fr")
+        raise SystemExit("idioma deve ser pt, es, en, pt_PT, fr ou it")
     return ""
 
 
