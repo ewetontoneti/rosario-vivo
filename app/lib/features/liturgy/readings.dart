@@ -10,7 +10,8 @@ import 'refs_es.dart';
 
 /// A referência como o idioma do app a mostra (em português, a da CNBB).
 String readingRefFor(AppLanguage language, String ref) => switch (language) {
-  AppLanguage.pt => ref,
+  // TODO(ptPT) Tarefa 3: referências de Portugal.
+  AppLanguage.pt || AppLanguage.ptPT => ref,
   AppLanguage.es => refEs(ref),
   AppLanguage.en => refEn(ref),
 };

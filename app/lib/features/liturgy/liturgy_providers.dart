@@ -103,7 +103,8 @@ final ptNamesProvider = FutureProvider<Map<String, String>>((ref) async {
 /// nomes carregam ([liturgicalDayProvider] espera por eles).
 final liturgyLabelsProvider = Provider<LiturgyLabels>(
   (ref) => switch (ref.watch(appLanguageProvider)) {
-    AppLanguage.pt => () {
+    // TODO(ptPT) Tarefa 2: nomes e calendários de Portugal.
+    AppLanguage.pt || AppLanguage.ptPT => () {
       final code = ref.watch(calendarCountryProvider);
       if (code == kBrazilCalendar || code == kRomanCalendar) {
         return const PtLabels();
@@ -164,6 +165,7 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
 const cnbbUrl = 'https://www.cnbb.org.br/liturgia-diaria/';
 const vaticanNewsEsUrl = 'https://www.vaticannews.va/es/evangelio-de-hoy.html';
 const vaticanNewsEnUrl = 'https://www.vaticannews.va/en/word-of-the-day.html';
+const vaticanNewsPtUrl = 'https://www.vaticannews.va/pt/palavra-do-dia.html';
 const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
 
 /// Onde ler o texto completo das leituras do dia, por idioma. Em inglês, os
@@ -171,6 +173,8 @@ const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
 String readingsUrlFor(AppLanguage language, [String? country]) =>
     switch (language) {
       AppLanguage.pt => cnbbUrl,
+      // TODO(ptPT) Tarefa 3: conferir o site.
+      AppLanguage.ptPT => vaticanNewsPtUrl,
       AppLanguage.es => vaticanNewsEsUrl,
       AppLanguage.en => country == 'US' ? usccbUrl : vaticanNewsEnUrl,
     };

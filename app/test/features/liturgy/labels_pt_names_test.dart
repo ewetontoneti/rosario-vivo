@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/liturgy/liturgy_providers.dart';
 
 import '../../helpers/app_harness.dart';
@@ -24,7 +25,13 @@ void main() {
           in Directory('assets/conteudo/calendarios')
               .listSync()
               .whereType<File>()
-              .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))) {
+              .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
+              // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
+              .where(
+                (f) => !kPortugueseCountries.any(
+                  (c) => f.path.endsWith('${Platform.pathSeparator}$c.json'),
+                ),
+              )) {
         final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
         for (final e in (j['propio'] as List)) {
           total++;

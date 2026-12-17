@@ -17,6 +17,43 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   group('migração da 1.2.0', migrationTests);
+  test('pt_PT, pt_AO, pt_MZ e pt_TL viram português de Portugal e o país', () {
+    for (final c in ['PT', 'AO', 'MZ', 'TL', 'CV', 'GW', 'ST']) {
+      expect(choose(Locale('pt', c)), (AppLanguage.ptPT, c));
+    }
+  });
+  test('pt_CH continua português do Brasil e Brasil', () {
+    expect(choose(const Locale('pt', 'CH')), (AppLanguage.pt, 'BR'));
+  });
+  test('pt_BR e pt sem país continuam Brasil', () {
+    expect(choose(const Locale('pt', 'BR')), (AppLanguage.pt, 'BR'));
+    expect(choose(const Locale('pt')), (AppLanguage.pt, 'BR'));
+  });
+  test('escolha manual ptPT num pt_BR dá ptPT e calendário PT', () {
+    expect(choose(const Locale('pt', 'BR'), lang: AppLanguage.ptPT), (
+      AppLanguage.ptPT,
+      'PT',
+    ));
+  });
+  test('ptPT aceita calendário manual dos 7 países e recusa o de fora', () {
+    for (final c in kPortugueseCountries) {
+      expect(
+        choose(const Locale('pt', 'BR'), lang: AppLanguage.ptPT, country: c),
+        (AppLanguage.ptPT, c),
+      );
+    }
+    expect(
+      choose(const Locale('pt', 'PT'), lang: AppLanguage.ptPT, country: 'XX'),
+      (AppLanguage.ptPT, 'PT'),
+    );
+  });
+  test('ptPT: locale do app, datas e nome gravado', () {
+    expect(appLocale(AppLanguage.ptPT), const Locale('pt', 'PT'));
+    expect(appLocale(AppLanguage.pt), const Locale('pt'));
+    expect(dateLocale(AppLanguage.ptPT), 'pt_PT');
+    expect(manualLanguage('ptPT'), AppLanguage.ptPT);
+    expect(AppLanguage.ptPT.name, 'ptPT');
+  });
   test('es_MX vira espanhol e México', () {
     expect(choose(const Locale('es', 'MX')), (AppLanguage.es, 'MX'));
   });
@@ -66,7 +103,8 @@ void main() {
     expect(choose(const Locale('en', 'GB')), (AppLanguage.en, 'GB'));
   });
   test('portuguese_anywhere_keeps_brazil', () {
-    for (final c in ['BR', 'PT', 'US']) {
+    // Fora dos países de língua portuguesa da lista, pt continua Brasil.
+    for (final c in ['BR', 'CH', 'US']) {
       expect(choose(Locale('pt', c)), (AppLanguage.pt, 'BR'), reason: c);
     }
   });

@@ -113,7 +113,7 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     return MaterialApp.router(
       onGenerateTitle: (c) => AppLocalizations.of(c).appTitle,
       debugShowCheckedModeBanner: false,
-      locale: Locale(ref.watch(appLanguageProvider).name),
+      locale: appLocale(ref.watch(appLanguageProvider)),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       theme: rvTheme(display.theme, accent: display.accent),

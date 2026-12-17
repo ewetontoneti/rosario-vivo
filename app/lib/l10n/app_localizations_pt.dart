@@ -777,3 +777,270 @@ class AppLocalizationsPt extends AppLocalizations {
     return '$_temp0';
   }
 }
+
+/// The translations for Portuguese, as used in Portugal (`pt_PT`).
+class AppLocalizationsPtPt extends AppLocalizationsPt {
+  AppLocalizationsPtPt() : super('pt_PT');
+
+  @override
+  String get displaySample => 'Avé Maria, cheia de graça, o Senhor é convosco.';
+
+  @override
+  String get rosaryOptionsTitle => 'Definições do terço';
+
+  @override
+  String get optSalveRainha => 'Salve Rainha';
+
+  @override
+  String get rosaryOtherBody =>
+      'Estás a meio de um terço. Se começares outro, perde-se o sítio onde paraste.';
+
+  @override
+  String get tapForNext => 'Toca para a oração seguinte';
+
+  @override
+  String get rosaryDoneText => 'Que Nossa Senhora interceda por ti.';
+
+  @override
+  String mysteryOrdinal(String n, String set) {
+    String _temp0 = intl.Intl.selectLogic(set, {
+      'gozosos': 'Gozoso',
+      'luminosos': 'Luminoso',
+      'dolorosos': 'Doloroso',
+      'other': 'Glorioso',
+    });
+    return '$n.º Mistério $_temp0';
+  }
+
+  @override
+  String aveOrdinal(int n) {
+    return '$n.ª Avé-Maria';
+  }
+
+  @override
+  String mercyDecade(int n) {
+    return '$n.ª dezena';
+  }
+
+  @override
+  String beadOrdinal(int n) {
+    return '$n.ª conta';
+  }
+
+  @override
+  String seasonWeek(int n) {
+    return '$n.ª semana';
+  }
+
+  @override
+  String get readingFirst => '1.ª leitura';
+
+  @override
+  String get readingSecond => '2.ª leitura';
+
+  @override
+  String get readOnCnbb => 'Ler no site da Conferência Episcopal';
+
+  @override
+  String get searchPrayers => 'Procurar oração';
+
+  @override
+  String novenaInProgress(int n) {
+    return 'Em curso · dia $n de 9';
+  }
+
+  @override
+  String novenaRunningNow(int n) {
+    return 'Em curso · hoje é o dia $n de 9';
+  }
+
+  @override
+  String novenaSwitchBody(String title) {
+    return 'Estás a rezar a $title. Se trocares, ela pára no dia em que está.';
+  }
+
+  @override
+  String get reminderRosary => 'Lembrar o terço todos os dias';
+
+  @override
+  String get reminderNovena => 'Lembrar a novena em curso';
+
+  @override
+  String get reminderNovenaHint => 'Todos os dias, até terminar a novena.';
+
+  @override
+  String get remindersOffInPhone =>
+      'Os avisos do Rosário Vivo estão desligados no telemóvel, por isso os lembretes não vão chegar.';
+
+  @override
+  String get remindersDenied =>
+      'Para receber lembretes, permite as notificações do Rosário Vivo nas definições do telemóvel.';
+
+  @override
+  String get reminderNovenaBody => 'Hora de rezar o dia da tua novena.';
+
+  @override
+  String get tipIntro =>
+      'O Rosário Vivo é grátis, sem anúncios e sem registo, para todos. Se te ajuda a rezar, podes ajudar com uma oferta, as vezes que quiseres.';
+
+  @override
+  String get storeUnavailable =>
+      'Não foi possível comunicar com a loja agora. Verifica a internet e tenta novamente.';
+
+  @override
+  String get offeringInviteTitle => 'O Rosário Vivo ajudou-te hoje?';
+
+  @override
+  String get offeringInviteBody =>
+      'Ele é grátis e sem anúncios. Uma oferta ajuda a mantê-lo assim.';
+
+  @override
+  String get offeringInviteChristmas =>
+      'Feliz e santo Natal! O Rosário Vivo acompanhou-te este ano?';
+
+  @override
+  String get offeringInviteEaster =>
+      'Feliz Páscoa! O Rosário Vivo ajudou-te nesta Semana Santa?';
+
+  @override
+  String get offeringInviteAparecida =>
+      'Nossa Senhora de Fátima, rogai por nós! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteNewYear =>
+      'Feliz Ano Novo com Maria! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteNovena =>
+      'Novena concluída! O Rosário Vivo ajudou-te nestes nove dias?';
+
+  @override
+  String get offeringInviteRosaryDay =>
+      'Hoje é dia de Nossa Senhora do Rosário! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteRosaryMonth =>
+      'Outubro, mês do Rosário! O Rosário Vivo ajuda-te a rezar?';
+
+  @override
+  String get offeringInviteFatima =>
+      'Nossa Senhora de Fátima pediu o terço todos os dias. Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteMothersDay =>
+      'Feliz Dia da Mãe, com a Mãe de Deus! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteMaryMonth =>
+      'Maio, mês de Maria! O Rosário Vivo ajuda-te a rezar?';
+
+  @override
+  String get offeringInviteImmaculate =>
+      'Imaculada Conceição, rogai por nós! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInvitePentecost =>
+      'Vinde, Espírito Santo! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteAnniversary =>
+      'Faz um ano que rezamos juntos! Queres ajudar o Rosário Vivo?';
+
+  @override
+  String get offeringInviteFullRosary =>
+      'Rosário completo! Que bênção. O Rosário Vivo ajudou-te hoje?';
+
+  @override
+  String get milestoneDays7 => 'Que bênção: 7 dias a rezar o terço! 🙏';
+
+  @override
+  String get milestoneDays30 => 'Que bênção: 30 dias a rezar o terço! 🙏';
+
+  @override
+  String get shareApp => 'Partilhar o Rosário Vivo';
+
+  @override
+  String shareText(String url) {
+    return 'Estou a rezar o terço com o Rosário Vivo: terço com voz, liturgia do dia e novenas, grátis e sem anúncios. Descarrega: $url';
+  }
+
+  @override
+  String get rateApp => 'Avaliar a aplicação';
+
+  @override
+  String get tipThanks => 'Bem-haja pela oferta!';
+
+  @override
+  String get reportError => 'Comunicar um erro';
+
+  @override
+  String get lifePlanEmpty => 'Quando rezares, os dias aparecem aqui.';
+
+  @override
+  String get tryAgain => 'Tentar novamente';
+
+  @override
+  String get contentError =>
+      'Não foi possível abrir este conteúdo. Tenta novamente; se continuar, fecha e abre a aplicação.';
+
+  @override
+  String get termsOfUse => 'Termos de utilização';
+
+  @override
+  String get reportErrorFallback =>
+      'Escreve para contato@tonetisistemas.com.br';
+
+  @override
+  String get languageAuto => 'Automático (idioma do telemóvel)';
+
+  @override
+  String calendarCountryName(String code) {
+    String _temp0 = intl.Intl.selectLogic(code, {
+      'PT': 'Portugal',
+      'AO': 'Angola',
+      'MZ': 'Moçambique',
+      'CV': 'Cabo Verde',
+      'GW': 'Guiné-Bissau',
+      'ST': 'São Tomé e Príncipe',
+      'TL': 'Timor-Leste',
+      'MX': 'México',
+      'CO': 'Colômbia',
+      'AR': 'Argentina',
+      'ES': 'Espanha',
+      'PE': 'Peru',
+      'VE': 'Venezuela',
+      'EC': 'Equador',
+      'CL': 'Chile',
+      'GT': 'Guatemala',
+      'BO': 'Bolívia',
+      'PY': 'Paraguai',
+      'DO': 'República Dominicana',
+      'HN': 'Honduras',
+      'CR': 'Costa Rica',
+      'SV': 'El Salvador',
+      'NI': 'Nicarágua',
+      'PA': 'Panamá',
+      'UY': 'Uruguai',
+      'PR': 'Porto Rico',
+      'GQ': 'Guiné Equatorial',
+      'US': 'Estados Unidos',
+      'PH': 'Filipinas',
+      'NG': 'Nigéria',
+      'IN': 'Índia',
+      'UG': 'Uganda',
+      'TZ': 'Tanzânia',
+      'KE': 'Quénia',
+      'CA': 'Canadá',
+      'GB': 'Reino Unido',
+      'IE': 'Irlanda',
+      'AU': 'Austrália',
+      'NZ': 'Nova Zelândia',
+      'GH': 'Gana',
+      'ZM': 'Zâmbia',
+      'MW': 'Malawi',
+      'ZA': 'África do Sul',
+      'other': '$code',
+    });
+    return '$_temp0';
+  }
+}

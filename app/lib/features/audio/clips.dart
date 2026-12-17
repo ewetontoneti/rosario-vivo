@@ -9,7 +9,8 @@ import 'audio_prefs.dart';
 /// Em espanhol os arquivos ficam em `assets/audio/es_<voz>/` e em inglês em
 /// `assets/audio/en_<voz>/`.
 String _folder(RosaryVoice voice, AppLanguage lang) => switch (lang) {
-  AppLanguage.pt => voice.name,
+  // TODO(ptPT) Tarefa 3: pasta com as vozes de Portugal.
+  AppLanguage.pt || AppLanguage.ptPT => voice.name,
   AppLanguage.es => 'es_${voice.name}',
   AppLanguage.en => 'en_${voice.name}',
 };
@@ -35,6 +36,8 @@ final esClipsBundledProvider = Provider<bool>((_) => kEsClipsBundled);
 /// no texto (nunca toca a voz de outro idioma sob o texto).
 final audioReadyProvider = Provider<bool>((ref) {
   if (!ref.watch(audioPortProvider).available) return false;
-  return ref.watch(appLanguageProvider) == AppLanguage.pt ||
-      ref.watch(esClipsBundledProvider);
+  final lang = ref.watch(appLanguageProvider);
+  // TODO(ptPT) Tarefa 3: sem voz de Portugal ainda, o terço fica só no texto.
+  if (lang == AppLanguage.ptPT) return false;
+  return lang == AppLanguage.pt || ref.watch(esClipsBundledProvider);
 });
