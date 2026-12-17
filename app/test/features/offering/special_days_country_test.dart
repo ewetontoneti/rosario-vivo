@@ -25,6 +25,15 @@ void main() {
     }
   });
 
+  test('Aparecida não dispara com o app em polonês', () {
+    final pl = AppLocalizationsPl();
+    final d = DateTime(2027, 10, 12);
+    expect(
+      specialOfferMessage(d, pl, country: 'BR'),
+      isNot(pl.offeringInviteAparecida),
+    );
+  });
+
   test('Dia das Mães por país (tabela com fontes)', () {
     // 2027: 1º domingo de maio = 2/5; 2º = 9/5; último = 30/5;
     // 3º domingo de outubro = 17/10.

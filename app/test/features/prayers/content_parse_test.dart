@@ -50,5 +50,6 @@ void main() {
 
   test('normalize', () {
     expect(normalize('Oração a SÃO José'), 'oracao a sao jose');
+    expect(normalize('Zdrowaś Maryjo, Różaniec ŁÓDŹ'), 'zdrowas maryjo, rozaniec lodz');
   });
 }

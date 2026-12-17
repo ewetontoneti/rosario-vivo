@@ -127,6 +127,25 @@ void main() {
     expect(bad, isEmpty);
   });
 
+  test('Florian usa as próprias leituras (sem clave quebrada)', () {
+    final l = dayOf(d(2027, 5, 4), santoral, rules: plRules, labels: pl);
+    expect(l.main.id, 'florian_martyr');
+    expect(l.readingsKey, 'PL.florian_martyr');
+    expect(readingsFor(l, table), isNotEmpty);
+  });
+
+  test('domingo antes da Epifania é II Niedziela po Narodzeniu Pańskim', () {
+    final l = dayOf(d(2027, 1, 3), santoral, rules: plRules, labels: pl);
+    expect(l.main.name, 'II Niedziela po Narodzeniu Pańskim');
+  });
+
+  test('our_lady_of_aparecida em polonês nomeia Aparecida', () {
+    expect(
+      names['our_lady_of_aparecida'],
+      'Najświętsza Maryja Panna z Aparecidy',
+    );
+  });
+
   test('pl_labels_basic_names', () {
     const l = PlLabels();
     expect(

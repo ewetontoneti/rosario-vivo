@@ -3,7 +3,7 @@
 > Wierna adaptacja `ficha-it.md` (Play i App Store) na język polski, ze zwrotem „Ty" (jak w aplikacji).
 > Fakty sprawdzone w kodzie (gałąź plano-11-polones): 59 modlitw, 15 nowenn (z Matką Bożą Częstochowską zamiast Aparecidy, święto 26 sierpnia),
 > kalendarz liturgiczny Kościoła w Polsce z polskimi własnymi obchodami i czytaniami własnymi, 4 produkty ofiar (`oferta_5/10/20/50`),
-> głos męski (Tomasz) i żeński (Anna).
+> głosy: męski (Tomasz) i żeński (Anna).
 > Przycisk czytań: „Czytaj na stronie episkopatu" (episkopat.pl/liturgia).
 > Aplikacja jest darmowa, bez reklam i bez subskrypcji.
 > 2 modlitwy bez ustalonego tekstu polskiego (Poświęcenie się Matce Bożej, Bendito) są w polskiej wersji ukryte.
@@ -12,7 +12,7 @@
 ## Nazwa (30 max) — Play i App Store
 Rosario Vivo: Święty Różaniec
 
-> Rosario Vivo: Święty Różaniec znaków. „Za darmo" i „bez reklam" NIE trafiają do nazwy (reguła Play i Apple 2.3.7); otwierają krótki opis i są na obrazach.
+> 29 znaków. „Za darmo" i „bez reklam" NIE trafiają do nazwy (reguła Play i Apple 2.3.7); otwierają krótki opis i są na obrazach.
 
 ---
 # GOOGLE PLAY (pl-PL)
@@ -30,15 +30,15 @@ Za darmo, bez reklam i bez konta. Rosario Vivo jest stworzone do modlitwy w spok
 • Tajemnica dnia jest już wybrana (radosna, bolesna, chwalebna lub światła), a Ty możesz ją zmienić.
 • Jest też pełny różaniec i Koronka do Miłosierdzia Bożego.
 • Duże paciorki: dotknięcie w dowolnym miejscu ekranu przechodzi do następnej modlitwy.
-• Jeśli przerwiesz w połowie, aplikacja zapamiętuje miejsce i wrócisz dokładnie tam, gdzie skończyłeś.
+• Jeśli przerwiesz w połowie, aplikacja zapamiętuje miejsce i wrócisz dokładnie w to miejsce.
 • Klasyczne obrazy sakralne przy każdej tajemnicy, z nazwiskiem malarza.
 • To Ty wybierasz części: modlitwy na początek, Wierzę w Boga, modlitwę fatimską, modlitwę na zakończenie i Salve Regina.
 
 🎧 MÓDL SIĘ Z GŁOSEM
-• Głos męski (Tomasz) lub żeński (Anna), wygenerowane komputerowo, z regulacją prędkości.
+• Głosy: męski (Tomasz) lub żeński (Anna), wygenerowane komputerowo, z regulacją prędkości.
 • Działa przy wyłączonym ekranie i ze słuchawkami.
-• Tryb auto: modli się sam, z bardzo dużymi literami i ekranem stale włączonym.
-• Tryb nocny: zmniejsza jasność, może odtwarzać łagodną muzykę w tle (Satie, Bach lub Chopin) i sam się wyłącza na końcu.
+• Tryb samochodowy: modli się sam, z bardzo dużymi literami i ekranem stale włączonym.
+• Tryb snu: zmniejsza jasność, może odtwarzać łagodną muzykę w tle (Satie, Bach lub Chopin) i sam się wyłącza na końcu.
 • Tryb kościelny: ciemny ekran i bez dźwięku, aby uczestniczyć we Mszy lub we wspólnocie modlitewnej.
 
 ⛪ LITURGIA DNIA, BEZ INTERNETU
@@ -61,7 +61,7 @@ Za darmo, bez reklam i bez konta. Rosario Vivo jest stworzone do modlitwy w spok
 • Skrót do różańca na ekranie głównym telefonu.
 
 📅 PLAN ŻYCIA
-Dyskretny kalendarz dni, w których odmówiłeś różaniec i nowennę. Bez presji i bez „serii, których nie wolno przerwać".
+Dyskretny kalendarz dni, w których odmówiono różaniec i nowennę. Bez presji i bez „serii, których nie wolno przerwać".
 
 💛 DOBROWOLNA OFIARA
 W aplikacji wszystko jest za darmo dla wszystkich i żadna modlitwa nie jest zablokowana. Jeśli chcesz, możesz pomóc utrzymać Rosario Vivo ofiarą, bezpośrednio przez Google Play, tyle razy, ile zechcesz. Ofiara niczego nie odblokowuje: to tylko pomoc.
@@ -147,15 +147,15 @@ RÓŻANIEC NA KAŻDY DZIEŃ
 • Tajemnica dnia jest już wybrana (radosna, bolesna, chwalebna lub światła), a Ty możesz ją zmienić.
 • Jest też pełny różaniec i Koronka do Miłosierdzia Bożego.
 • Duże paciorki: dotknięcie w dowolnym miejscu ekranu przechodzi do następnej modlitwy.
-• Jeśli przerwiesz w połowie, aplikacja zapamiętuje miejsce i wrócisz dokładnie tam, gdzie skończyłeś.
+• Jeśli przerwiesz w połowie, aplikacja zapamiętuje miejsce i wrócisz dokładnie w to miejsce.
 • Klasyczne obrazy sakralne przy każdej tajemnicy, z nazwiskiem malarza.
 • To Ty wybierasz części: modlitwy na początek, Wierzę w Boga, modlitwę fatimską, modlitwę na zakończenie i Salve Regina.
 
 MÓDL SIĘ Z GŁOSEM
-• Głos męski (Tomasz) lub żeński (Anna), wygenerowane komputerowo, z regulacją prędkości.
+• Głosy: męski (Tomasz) lub żeński (Anna), wygenerowane komputerowo, z regulacją prędkości.
 • Działa przy wyłączonym ekranie i ze słuchawkami.
-• Tryb auto: modli się sam, z bardzo dużymi literami i ekranem stale włączonym.
-• Tryb nocny: zmniejsza jasność, może odtwarzać łagodną muzykę w tle (Satie, Bach lub Chopin) i sam się wyłącza na końcu.
+• Tryb samochodowy: modli się sam, z bardzo dużymi literami i ekranem stale włączonym.
+• Tryb snu: zmniejsza jasność, może odtwarzać łagodną muzykę w tle (Satie, Bach lub Chopin) i sam się wyłącza na końcu.
 • Tryb kościelny: ciemny ekran i bez dźwięku, aby uczestniczyć we Mszy lub we wspólnocie modlitewnej.
 
 LITURGIA DNIA, BEZ INTERNETU
@@ -177,7 +177,7 @@ STWORZONE DO WYGODNEGO CZYTANIA
 • Motyw jasny, ciemny lub sepia.
 
 PLAN ŻYCIA
-Dyskretny kalendarz dni, w których odmówiłeś różaniec i nowennę. Bez presji i bez „serii, których nie wolno przerwać".
+Dyskretny kalendarz dni, w których odmówiono różaniec i nowennę. Bez presji i bez „serii, których nie wolno przerwać".
 
 DOBROWOLNA OFIARA
 W aplikacji wszystko jest za darmo dla wszystkich i żadna modlitwa nie jest zablokowana. Jeśli chcesz, możesz pomóc utrzymać Rosario Vivo ofiarą, bezpośrednio przez App Store, tyle razy, ile zechcesz. Ofiara niczego nie odblokowuje: to tylko pomoc.
@@ -197,7 +197,7 @@ Prywatność: https://rosariovivo-site.gqkqsd.easypanel.host/polityka-prywatnosc
 - Prywatność: https://rosariovivo-site.gqkqsd.easypanel.host/polityka-prywatnosci.html (strona po polsku)
 - Warunki użytkowania: https://rosariovivo-site.gqkqsd.easypanel.host/regulamin.html (strona po polsku)
 - Copyright: 2026 Toneti Sistemas & Soluções Digitais
-- Kategorie: Styl życia (główna), Reference. Wiek: 4+. Prywatność aplikacji: identyczna jak w `ficha-apple.md` (zakupy, niepowiązane z tożsamością, bez śledzenia).
+- Kategorie: Styl życia (główna), Materiały referencyjne. Wiek: 4+. Prywatność aplikacji: identyczna jak w `ficha-apple.md` (zakupy, niepowiązane z tożsamością, bez śledzenia).
 
 ## Uwagi dla recenzji (Apple)
 The app has no login. Everything is free; offerings are voluntary consumable donations and unlock nothing. The rosary voices were generated with ElevenLabs and are recorded inside the app (the app says so). Audio uses the background mode (audio) to keep playing with the screen locked. The app detects the phone language (Portuguese, European Portuguese, Spanish, English, French, Italian or Polish) and it can be changed in Settings.

@@ -31,7 +31,7 @@
   "rosaryContinue": "Kontynuuj różaniec",
   "rosaryRestart": "Zacznij od nowa",
   "rosaryOtherTitle": "Zacząć inny różaniec?",
-  "rosaryOtherBody": "Jesteś w trakcie różańca. Jeśli zaczniesz inny, miejsce, w którym skończyłeś, zostanie utracone.",
+  "rosaryOtherBody": "Jesteś w trakcie różańca. Jeśli zaczniesz inny, miejsce, w którym przerwano, zostanie utracone.",
   "rosaryOtherConfirm": "Zacznij inny",
   "rosaryRestartTitle": "Zacząć od początku?",
   "rosaryRestartBody": "Różaniec wraca do Znaku Krzyża.",
@@ -99,7 +99,7 @@
   "sleepTrack2": "Preludium C-dur — Bach",
   "sleepTrack3": "Nokturn e-moll (pośmiertny) — Chopin",
   "voicesGenerated": "Głosy są generowane komputerowo.",
-  "creditsVoices": "Głosy różańca: Tomasz i Anna Kuś, wygenerowane w ElevenLabs.",
+  "creditsVoices": "Głosy różańca: Tomasz i Anna, wygenerowane w ElevenLabs.",
   "modeMenu": "Tryby różańca",
   "modeNormal": "Tryb zwykły",
   "modeCar": "Tryb samochodowy",
@@ -202,7 +202,7 @@
       }
     }
   },
-  "novenaPrayedDay": "Odmówiłem dzień {n}",
+  "novenaPrayedDay": "Dzień {n} odmówiony",
   "@novenaPrayedDay": {
     "placeholders": {
       "n": {

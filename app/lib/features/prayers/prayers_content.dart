@@ -155,8 +155,8 @@ Saints parseSaints(String text) {
 /// Minúsculas e sem acento, para a busca.
 String normalize(String s) {
   const from =
-      'áàâãäéèêëíìîïóòôõöúùûüçñ'; // l10n-ignore: tabela de letras, não é texto da tela
-  const to = 'aaaaaeeeeiiiiooooouuuucn';
+      'áàâãäéèêëíìîïóòôõöúùûüçñąćęłńśźż'; // l10n-ignore: tabela de letras, não é texto da tela
+  const to = 'aaaaaeeeeiiiiooooouuuucnacelnszz';
   final b = StringBuffer();
   for (final ch in s.toLowerCase().split('')) {
     final i = from.indexOf(ch);

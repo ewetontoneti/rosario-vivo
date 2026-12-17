@@ -91,7 +91,9 @@ class PlLabels implements LiturgyLabels {
       return '$name w oktawie Narodzenia Pańskiego';
     }
     if (id.startsWith('before_epiphany_')) {
-      return '$name przed Objawieniem Pańskim';
+      return t.weekday == 1
+          ? 'II Niedziela po Narodzeniu Pańskim'
+          : '$name przed Objawieniem Pańskim';
     }
     if (id.startsWith('after_epiphany_')) {
       return '$name po Objawieniu Pańskim';

@@ -103,7 +103,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get rosaryOtherBody =>
-      'Jesteś w trakcie różańca. Jeśli zaczniesz inny, miejsce, w którym skończyłeś, zostanie utracone.';
+      'Jesteś w trakcie różańca. Jeśli zaczniesz inny, miejsce, w którym przerwano, zostanie utracone.';
 
   @override
   String get rosaryOtherConfirm => 'Zacznij inny';
@@ -232,7 +232,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Głosy różańca: Tomasz i Anna Kuś, wygenerowane w ElevenLabs.';
+      'Głosy różańca: Tomasz i Anna, wygenerowane w ElevenLabs.';
 
   @override
   String get modeMenu => 'Tryby różańca';
@@ -381,7 +381,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String novenaPrayedDay(int n) {
-    return 'Odmówiłem dzień $n';
+    return 'Dzień $n odmówiony';
   }
 
   @override

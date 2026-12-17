@@ -156,7 +156,10 @@ final List<_Rule> _specificRules = [
   (
     // Padroeira do Brasil: só no calendário do Brasil.
     matches: (c) =>
-        c.country == kBrazilCalendar && c.day.month == 10 && c.day.day == 12,
+        c.country == kBrazilCalendar &&
+        c.language != 'pl' &&
+        c.day.month == 10 &&
+        c.day.day == 12,
     message: (l) => l.offeringInviteAparecida,
   ),
   (
