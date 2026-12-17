@@ -83,6 +83,7 @@ final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
   ref,
 ) async {
   final load = ref.read(assetTextLoaderProvider);
+  // TODO(fr) Tarefa 2: carregar também os 18 calendários dos países francófonos.
   final english = ref.watch(appLanguageProvider) == AppLanguage.en;
   final out = <String, CalendarRules>{};
   for (final code in {

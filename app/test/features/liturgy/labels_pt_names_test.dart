@@ -26,6 +26,7 @@ void main() {
               .listSync()
               .whereType<File>()
               .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
+              // TODO(fr) Tarefa 2: teste equivalente com os nomes em francês.
               // Os países só de língua francesa não aparecem em português.
               .where(
                 (f) => !kFrenchCountries

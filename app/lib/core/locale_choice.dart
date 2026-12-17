@@ -61,10 +61,12 @@ AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
   return AppLanguage.en;
 }
 
-/// País do calendário: `BR`, um código de [kSpanishCountries] ou de
-/// [kEnglishCountries], ou `ROMANO`. Ordem: escolha manual; português → `BR`;
+/// País do calendário: `BR`, um código de [kSpanishCountries], de
+/// [kEnglishCountries], de [kPortugueseCountries] ou de [kFrenchCountries], ou
+/// `ROMANO`. Ordem: escolha manual; português → `BR`;
 /// espanhol com país do celular em [kSpanishCountries] → o país; inglês com
-/// país em [kEnglishCountries] → o país; senão `ROMANO`.
+/// país em [kEnglishCountries] → o país; francês com país em
+/// [kFrenchCountries] → o país; senão `ROMANO`.
 String resolveCalendarCountry({
   required AppLanguage lang,
   required Locale device,
@@ -106,14 +108,24 @@ Locale appLocale(AppLanguage l) =>
     l == AppLanguage.ptPT ? const Locale('pt', 'PT') : Locale(l.name);
 
 /// Padrões de data por idioma: o inglês não leva "de" nem o dia antes do mês.
-String longDatePattern(AppLanguage l) =>
-    l == AppLanguage.en ? 'EEEE, MMMM d' : "EEEE, d 'de' MMMM";
+/// O francês também não leva "de": "mercredi 17 décembre".
+String longDatePattern(AppLanguage l) => switch (l) {
+  AppLanguage.en => 'EEEE, MMMM d',
+  AppLanguage.fr => 'EEEE d MMMM',
+  _ => "EEEE, d 'de' MMMM",
+};
 
-String monthYearPattern(AppLanguage l) =>
-    l == AppLanguage.en ? 'MMMM y' : "MMMM 'de' y";
+String monthYearPattern(AppLanguage l) => switch (l) {
+  AppLanguage.en => 'MMMM y',
+  AppLanguage.fr => 'MMMM y',
+  _ => "MMMM 'de' y",
+};
 
-String shortDatePattern(AppLanguage l) =>
-    l == AppLanguage.en ? 'EEEE, MMM d' : 'EEEE, d/M';
+String shortDatePattern(AppLanguage l) => switch (l) {
+  AppLanguage.en => 'EEEE, MMM d',
+  AppLanguage.fr => 'EEEE d MMM',
+  _ => 'EEEE, d/M',
+};
 
 /// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/` e
 /// `en` em `assets/conteudo/en/` e `ptPT` em `assets/conteudo/pt_PT/`.
