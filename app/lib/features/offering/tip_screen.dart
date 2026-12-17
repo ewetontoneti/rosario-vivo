@@ -107,8 +107,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
                   switch (lang) {
                     AppLanguage.es => 'terminos.html',
                     AppLanguage.en => 'terms.html',
-                    // O site ainda não tem páginas em francês: usa as em inglês.
-                    AppLanguage.fr => 'terms.html',
+                    AppLanguage.fr => 'conditions.html',
                     AppLanguage.pt || AppLanguage.ptPT => 'termos.html',
                   },
                 ),
@@ -117,8 +116,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
                   switch (lang) {
                     AppLanguage.es => 'privacidad.html',
                     AppLanguage.en => 'privacy.html',
-                    // O site ainda não tem páginas em francês: usa as em inglês.
-                    AppLanguage.fr => 'privacy.html',
+                    AppLanguage.fr => 'confidentialite.html',
                     AppLanguage.pt || AppLanguage.ptPT => 'privacidade.html',
                   },
                 ),

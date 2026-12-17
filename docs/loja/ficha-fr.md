@@ -1,8 +1,8 @@
 # Fiche de la boutique — Rosario Vivo en français (1.4.0)
 
 > Adaptation fidèle de `ficha-pt_PT.md` et `ficha-en.md` (Play et App Store) en français de France, avec « vous ».
-> Faits vérifiés dans le code (branche plano-9-frances) : 59 prières, 14 neuvaines, calendrier liturgique propre
-> à 18 pays francophones (plus le Calendrier romain général), 4 produits d’offrande (`oferta_5/10/20/50`),
+> Faits vérifiés dans le code (branche plano-9-frances) : 59 prières, 14 neuvaines, calendrier liturgique romain avec fêtes propres
+> pour 18 pays francophones (propres complets : FR, BE, CH, LU, CA ; quelques fêtes nationales ailleurs), 4 produits d’offrande (`oferta_5/10/20/50`),
 > voix masculine (Adrien) et féminine (Marie Alice). L’appli est gratuite, sans publicité et sans abonnement.
 > Les 3 prières sans source (Offrande du jour, fin de Viens, Esprit Saint, Jésus doux et humble) sont masquées en français.
 > Nombre de caractères vérifié par script.
@@ -43,7 +43,7 @@ Gratuit, sans publicité et sans compte. Rosario Vivo est fait pour prier en pai
 • Mode église : écran sombre et sans son, pour suivre à la messe ou en groupe de prière.
 
 ⛪ LA LITURGIE DU JOUR, SANS INTERNET
-• Temps liturgique, couleur, célébration et le calendrier liturgique de votre pays (France, Belgique, Suisse, Luxembourg, Canada, Haïti, RD Congo, Congo-Brazzaville, Cameroun, Côte d’Ivoire, Madagascar, Burundi, Rwanda, Burkina Faso, Sénégal, Togo, Bénin et Gabon), ou le Calendrier romain général.
+• Temps liturgique, couleur et célébration du jour, d’après le Calendrier romain général, avec les fêtes propres de la France, de la Belgique, de la Suisse, du Luxembourg et du Canada, et les principales fêtes nationales d’Haïti, de la RD Congo, du Congo-Brazzaville, du Cameroun, de la Côte d’Ivoire, de Madagascar, du Burundi, du Rwanda, du Burkina Faso, du Sénégal, du Togo, du Bénin et du Gabon.
 • Références des lectures de la messe de chaque jour, avec un bouton pour lire les textes du jour sur internet (AELF).
 • Saint du jour, avec un petit texte sur sa vie.
 • Les jours à venir et le calendrier du mois entier.
@@ -74,10 +74,10 @@ Pas de compte, pas de connexion et pas de publicité. L’appli n’utilise aucu
 Touchez « Signaler une erreur » dans l’appli ou écrivez à contato@tonetisistemas.com.br.
 
 Rosario Vivo est réalisé par Toneti Sistemas & Soluções Digitais.
-Confidentialité : https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
+Confidentialité : https://rosariovivo-site.gqkqsd.easypanel.host/confidentialite.html
 
 ## Nouveautés de cette version (1.4.0), 500 max
-Nouveau : l’application en français, avec le calendrier liturgique de 18 pays francophones, des voix en français et les prières traditionnelles. Petites corrections.
+Nouveau : l’application en français, avec le calendrier liturgique romain et les fêtes de 18 pays francophones, des voix en français et les prières traditionnelles. Petites corrections.
 
 > 165 caractères.
 
@@ -86,13 +86,13 @@ Nouveau : l’application en français, avec le calendrier liturgique de 18 pays
 - pt-PT: Agora também em francês, com o calendário de 18 países francófonos. Pequenas correções.
 - es-419, es-ES, es-US: Ahora también en francés, con el calendario de 18 países francófonos. Pequeñas correcciones.
 - en-US, en-GB, en-AU, en-CA, en-IN: Now also in French, with the calendar of 18 French-speaking countries. Small fixes.
-- fr-FR, fr-CA: Nouveau : l’application en français, avec le calendrier liturgique de 18 pays francophones, des voix en français et les prières traditionnelles. Petites corrections.
+- fr-FR, fr-CA: Nouveau : l’application en français, avec le calendrier liturgique romain et les fêtes de 18 pays francophones, des voix en français et les prières traditionnelles. Petites corrections.
 
 ## Catégorie et contact (identique au portugais du Brésil)
 - Appli · Catégorie : Style de vie · Étiquettes : Religion, Prière, Spiritualité
 - E-mail : contato@tonetisistemas.com.br
 - Politique de confidentialité (Play) : champ unique de l’appli pour toutes les langues (ne pas changer) : https://rosariovivo-site.gqkqsd.easypanel.host/privacidade.html
-- Dans le texte français, le lien de confidentialité est celui de la page anglaise (https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html), car le site n’a pas encore de pages en français.
+- Dans le texte français, le lien de confidentialité est la page française : https://rosariovivo-site.gqkqsd.easypanel.host/confidentialite.html
 - Achats dans l’appli : oui (4 produits de consommation, offrande). Publicité : non. Âge : 18+. Autres formulaires (sécurité des données, IARC, etc.) : identiques à `ficha.md`.
 
 ## Offrandes (4 produits de consommation ; ids `oferta_5`, `oferta_10`, `oferta_20`, `oferta_50`)
@@ -156,7 +156,7 @@ PRIEZ AVEC LA VOIX
 • Mode église : écran sombre et sans son, pour suivre à la messe ou en groupe de prière.
 
 LA LITURGIE DU JOUR, SANS INTERNET
-• Temps liturgique, couleur, célébration et le calendrier liturgique de votre pays (France, Belgique, Suisse, Luxembourg, Canada, Haïti, RD Congo, Congo-Brazzaville, Cameroun, Côte d’Ivoire, Madagascar, Burundi, Rwanda, Burkina Faso, Sénégal, Togo, Bénin et Gabon), ou le Calendrier romain général.
+• Temps liturgique, couleur et célébration du jour, d’après le Calendrier romain général, avec les fêtes propres de la France, de la Belgique, de la Suisse, du Luxembourg et du Canada, et les principales fêtes nationales d’Haïti, de la RD Congo, du Congo-Brazzaville, du Cameroun, de la Côte d’Ivoire, de Madagascar, du Burundi, du Rwanda, du Burkina Faso, du Sénégal, du Togo, du Bénin et du Gabon.
 • Références des lectures de la messe de chaque jour, avec un bouton pour lire les textes du jour sur internet (AELF).
 • Saint du jour, avec un petit texte sur sa vie.
 • Les jours à venir et le calendrier du mois entier.
@@ -186,13 +186,13 @@ UNE ERREUR ?
 Touchez « Signaler une erreur » dans l’appli ou écrivez à contato@tonetisistemas.com.br.
 
 Rosario Vivo est réalisé par Toneti Sistemas & Soluções Digitais.
-Conditions d’utilisation : https://rosariovivo-site.gqkqsd.easypanel.host/terms.html
-Confidentialité : https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
+Conditions d’utilisation : https://rosariovivo-site.gqkqsd.easypanel.host/conditions.html
+Confidentialité : https://rosariovivo-site.gqkqsd.easypanel.host/confidentialite.html
 
 ## Adresses
 - Assistance et marketing : https://rosariovivo-site.gqkqsd.easypanel.host
-- Confidentialité : https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html (page en anglais ; pas encore de page en français)
-- Conditions d’utilisation : https://rosariovivo-site.gqkqsd.easypanel.host/terms.html (page en anglais)
+- Confidentialité : https://rosariovivo-site.gqkqsd.easypanel.host/confidentialite.html (page en français)
+- Conditions d’utilisation : https://rosariovivo-site.gqkqsd.easypanel.host/conditions.html (page en français)
 - Copyright : 2026 Toneti Sistemas & Soluções Digitais
 - Catégories : Style de vie (principale), Référence. Âge : 4+. Confidentialité de l’appli : identique à `ficha-apple.md` (achats, sans lien avec l’identité, sans suivi).
 
@@ -201,5 +201,5 @@ The app has no login. Everything is free; offerings are voluntary consumable don
 
 ## En attente pour l’étape d’envoi (non fait ici)
 - Prix des 4 offrandes par pays : déjà décidés hors Brésil (0,99 € / 1,99 € / 3,99 € / 9,99 €) ; définir les équivalents locaux dans Play Console / App Store Connect.
-- Le site n’a pas de pages en français : `privacy.html` et `terms.html` (anglais) sont utilisées. À créer plus tard (`confidentialite.html`, `conditions.html`) ; l’appli utilise déjà ces pages anglaises.
+- Pages en français créées dans `site/` (`confidentialite.html`, `conditions.html`) : à publier avant l’envoi ; l’appli les utilise déjà.
 - L’envoi aux boutiques NE fait PAS partie de ce plan : seulement après l’approbation de la 1.3.0 et avec l’accord du propriétaire.
