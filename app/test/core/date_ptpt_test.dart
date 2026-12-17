@@ -31,6 +31,22 @@ void main() {
     }
   });
 
+  test('padrões de data em italiano não levam "de"', () async {
+    await initializeDateFormatting('it');
+    final d = DateTime(2026, 12, 17);
+    String fmt(String Function(AppLanguage) p) =>
+        DateFormat(p(AppLanguage.it), dateLocale(AppLanguage.it)).format(d);
+    expect(fmt(longDatePattern), 'giovedì 17 dicembre');
+    expect(fmt(monthYearPattern), 'dicembre 2026');
+    for (final s in [
+      fmt(longDatePattern),
+      fmt(monthYearPattern),
+      fmt(shortDatePattern),
+    ]) {
+      expect(s, isNot(contains(' de ')));
+    }
+  });
+
   testWidgets('datas em pt_PT formatam sem erro com o app em ptPT', (t) async {
     await pumpApp(t, prefs: {'pref.language': 'ptPT'});
     ProviderScope.containerOf(t.element(find.byType(RosarioVivoApp)));

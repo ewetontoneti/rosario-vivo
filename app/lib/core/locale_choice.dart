@@ -131,16 +131,17 @@ Locale appLocale(AppLanguage l) =>
     l == AppLanguage.ptPT ? const Locale('pt', 'PT') : Locale(l.name);
 
 /// Padrões de data por idioma: o inglês não leva "de" nem o dia antes do mês.
-/// O francês também não leva "de": "mercredi 17 décembre".
+/// O francês e o italiano também não levam "de": "mercredi 17 décembre",
+/// "giovedì 17 dicembre".
 String longDatePattern(AppLanguage l) => switch (l) {
   AppLanguage.en => 'EEEE, MMMM d',
-  AppLanguage.fr => 'EEEE d MMMM',
+  AppLanguage.fr || AppLanguage.it => 'EEEE d MMMM',
   _ => "EEEE, d 'de' MMMM",
 };
 
 String monthYearPattern(AppLanguage l) => switch (l) {
   AppLanguage.en => 'MMMM y',
-  AppLanguage.fr => 'MMMM y',
+  AppLanguage.fr || AppLanguage.it => 'MMMM y',
   _ => "MMMM 'de' y",
 };
 
