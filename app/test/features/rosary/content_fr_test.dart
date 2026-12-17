@@ -117,7 +117,7 @@ void main() {
     }
     expect(byId['vinde_espirito_santo'], isNot(contains('Prions')));
     expect(byId['vinde_espirito_santo'], contains('Viens, Esprit Saint'));
-    expect(byId['nossa_senhora_de_lourdes'], contains('Massabielle'));
+    expect(byId['nossa_senhora_de_lourdes'], contains('Bernadette'));
     final todo = jsonEncode([
       o,
       read('assets/conteudo/fr/novenas.json'),

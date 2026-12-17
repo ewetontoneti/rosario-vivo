@@ -593,7 +593,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get offeringInviteAparecida =>
-      'Notre-Dame d’Aparecida, priez pour nous ! Voulez-vous aider Rosário Vivo ?';
+      'Notre-Dame de Lourdes, priez pour nous ! Voulez-vous aider Rosário Vivo ?';
 
   @override
   String get offeringInviteNewYear =>
