@@ -1,6 +1,6 @@
 {
   "@@locale": "fr",
-  "appTitle": "Rosário Vivo",
+  "appTitle": "Rosario Vivo",
   "tabToday": "Aujourd’hui",
   "tabRosary": "Chapelet",
   "tabPrayers": "Prières",
@@ -92,14 +92,14 @@
   "voiceFemale": "Voix féminine (Marie Alice)",
   "voicePreview": "Écouter",
   "speedTitle": "Vitesse de la prière",
-  "speedHint": "À gauche, plus lentement ; à droite, plus vite.",
+  "speedHint": "À gauche, plus lentement ; à droite, plus vite.",
   "sleepMusicTitle": "Musique pour s’endormir",
   "sleepMusicHint": "Joue tout doucement sous la voix, seulement en mode sommeil.",
   "sleepTrack1": "Gymnopédie nº 1 — Satie",
   "sleepTrack2": "Prélude en do majeur — Bach",
   "sleepTrack3": "Nocturne en mi mineur (posthume) — Chopin",
   "voicesGenerated": "Les voix sont générées par ordinateur.",
-  "creditsVoices": "Voix du chapelet : Adrien et Marie Alice, générées avec ElevenLabs.",
+  "creditsVoices": "Voix du chapelet : Adrien et Marie Alice, générées avec ElevenLabs.",
   "modeMenu": "Modes du chapelet",
   "modeNormal": "Mode normal",
   "modeCar": "Mode voiture",
@@ -142,7 +142,7 @@
   "readingPsalm": "Psaume",
   "readingSecond": "2e lecture",
   "readingGospel": "Évangile",
-  "readingShort": "forme brève : {ref}",
+  "readingShort": "forme brève : {ref}",
   "@readingShort": {
     "placeholders": {
       "ref": {
@@ -150,7 +150,7 @@
       }
     }
   },
-  "optionalMemorials": "Mémoire facultative : {names}",
+  "optionalMemorials": "Mémoire facultative : {names}",
   "@optionalMemorials": {
     "placeholders": {
       "names": {
@@ -158,7 +158,7 @@
       }
     }
   },
-  "colorLabel": "Couleur liturgique : {color, select, green{vert} red{rouge} purple{violet} rose{rose} other{blanc}}",
+  "colorLabel": "Couleur liturgique : {color, select, green{vert} red{rouge} purple{violet} rose{rose} other{blanc}}",
   "@colorLabel": {
     "placeholders": {
       "color": {
@@ -166,7 +166,7 @@
       }
     }
   },
-  "readOnCnbb": "Lire sur le site des évêques",
+  "readOnCnbb": "Lire les lectures du jour",
   "linkFailed": "Impossible d’ouvrir le site.",
   "nextDays": "Prochains jours",
   "liturgyToday": "Liturgie du jour",
@@ -270,7 +270,7 @@
   "readLess": "Lire moins",
   "reminders": "Rappels",
   "reminderRosary": "Me rappeler le chapelet chaque jour",
-  "reminderTime": "Heure : {time}",
+  "reminderTime": "Heure : {time}",
   "@reminderTime": {
     "placeholders": {
       "time": {
@@ -284,44 +284,44 @@
   "reminderNovenaHint": "Chaque jour, jusqu’à la fin de la neuvaine.",
   "reminderNovenaStart": "Me prévenir quand une neuvaine commence",
   "reminderNovenaStartHint": "À 9 h le premier jour de chaque neuvaine.",
-  "remindersOffInPhone": "Les notifications de Rosário Vivo sont désactivées sur votre téléphone ; les rappels ne vous parviendront donc pas.",
+  "remindersOffInPhone": "Les notifications de Rosario Vivo sont désactivées sur votre téléphone ; les rappels ne vous parviendront donc pas.",
   "remindersAllow": "Autoriser les notifications",
-  "remindersDenied": "Pour recevoir des rappels, autorisez les notifications de Rosário Vivo dans les réglages du téléphone.",
+  "remindersDenied": "Pour recevoir des rappels, autorisez les notifications de Rosario Vivo dans les réglages du téléphone.",
   "reminderRosaryTitle": "L’heure du chapelet",
   "reminderRosaryBody": "Si nous priions le chapelet d’aujourd’hui ?",
   "reminderAngelusTitle": "Angélus",
   "reminderReginaTitle": "Regina Caeli",
-  "reminderAngelusBody": "Midi : un moment avec Notre-Dame.",
+  "reminderAngelusBody": "Midi : un moment avec Notre-Dame.",
   "reminderNovenaBody": "C’est l’heure de prier le jour de votre neuvaine.",
   "reminderNovenaStartTitle": "Une neuvaine commence aujourd’hui",
   "notNow": "Pas maintenant",
   "tipTitle": "Faire une offrande",
-  "tipIntro": "Rosário Vivo est gratuit, sans publicité et sans inscription, pour tous. S’il vous aide à prier, vous pouvez aider par une offrande, autant de fois que vous le souhaitez.",
+  "tipIntro": "Rosario Vivo est gratuit, sans publicité et sans inscription, pour tous. S’il vous aide à prier, vous pouvez aider par une offrande, autant de fois que vous le souhaitez.",
   "storeUnavailable": "Impossible de joindre la boutique pour le moment. Vérifiez votre connexion et réessayez.",
   "offeringPending": "Paiement en cours de vérification. Merci !",
-  "offeringInviteTitle": "Rosário Vivo vous a-t-il aidé aujourd’hui ?",
+  "offeringInviteTitle": "Rosario Vivo vous a-t-il aidé aujourd’hui ?",
   "offeringInviteBody": "Il est gratuit et sans publicité. Une offrande aide à le garder ainsi.",
   "offeringInviteOpen": "Faire une offrande",
   "offeringLink": "💛 Faire une offrande",
-  "offeringInviteChristmas": "Joyeux et saint Noël ! Rosário Vivo vous a-t-il accompagné cette année ?",
-  "offeringInviteEaster": "Joyeuses Pâques ! Rosário Vivo vous a-t-il aidé pendant cette Semaine sainte ?",
-  "offeringInviteAparecida": "Notre-Dame de Lourdes, priez pour nous ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteNewYear": "Bonne année avec Marie ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteNovena": "Neuvaine terminée ! Rosário Vivo vous a-t-il aidé pendant ces neuf jours ?",
-  "offeringInviteRosaryDay": "Aujourd’hui, c’est la fête de Notre-Dame du Rosaire ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteRosaryMonth": "Octobre, mois du Rosaire ! Rosário Vivo vous aide-t-il à prier ?",
-  "offeringInviteFatima": "Notre-Dame de Fatima a demandé le chapelet tous les jours. Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteMothersDay": "Bonne fête des mères, avec la Mère de Dieu ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteMaryMonth": "Mai, mois de Marie ! Rosário Vivo vous aide-t-il à prier ?",
-  "offeringInviteImmaculate": "Immaculée Conception, priez pour nous ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInvitePentecost": "Viens, Esprit Saint ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteAnniversary": "Cela fait un an que nous prions ensemble ! Voulez-vous aider Rosário Vivo ?",
-  "offeringInviteFullRosary": "Rosaire complet ! Quelle bénédiction. Rosário Vivo vous a-t-il aidé aujourd’hui ?",
+  "offeringInviteChristmas": "Joyeux et saint Noël ! Rosario Vivo vous a-t-il accompagné cette année ?",
+  "offeringInviteEaster": "Joyeuses Pâques ! Rosario Vivo vous a-t-il aidé pendant cette Semaine sainte ?",
+  "offeringInviteAparecida": "Notre-Dame de Lourdes, priez pour nous ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteNewYear": "Bonne année avec Marie ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteNovena": "Neuvaine terminée ! Rosario Vivo vous a-t-il aidé pendant ces neuf jours ?",
+  "offeringInviteRosaryDay": "Aujourd’hui, c’est la fête de Notre-Dame du Rosaire ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteRosaryMonth": "Octobre, mois du Rosaire ! Rosario Vivo vous aide-t-il à prier ?",
+  "offeringInviteFatima": "Notre-Dame de Fatima a demandé le chapelet tous les jours. Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteMothersDay": "Bonne fête des mères, avec la Mère de Dieu ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteMaryMonth": "Mai, mois de Marie ! Rosario Vivo vous aide-t-il à prier ?",
+  "offeringInviteImmaculate": "Immaculée Conception, priez pour nous ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInvitePentecost": "Viens, Esprit Saint ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteAnniversary": "Cela fait un an que nous prions ensemble ! Voulez-vous aider Rosario Vivo ?",
+  "offeringInviteFullRosary": "Rosaire complet ! Quelle bénédiction. Rosario Vivo vous a-t-il aidé aujourd’hui ?",
   "milestoneDays7": "Quelle bénédiction : 7 jours de chapelet ! 🙏",
   "milestoneDays30": "Quelle bénédiction : 30 jours de chapelet ! 🙏",
   "milestoneRosaries100": "Quelle bénédiction : 100 chapelets priés ! 🙏",
-  "shareApp": "Partager Rosário Vivo",
-  "shareText": "Je prie le chapelet avec Rosário Vivo : chapelet avec voix, liturgie du jour et neuvaines, gratuit et sans publicité. Téléchargez-le : {url}",
+  "shareApp": "Partager Rosario Vivo",
+  "shareText": "Je prie le chapelet avec Rosario Vivo : chapelet avec voix, liturgie du jour et neuvaines, gratuit et sans publicité. Téléchargez-le : {url}",
   "@shareText": {
     "placeholders": {
       "url": {
@@ -336,7 +336,7 @@
   "monthPrevious": "Mois précédent",
   "monthNext": "Mois suivant",
   "lifePlanTitle": "Plan de vie",
-  "lifePlanRosaryDays": "{n, plural, =1{Ce mois-ci : 1 jour de chapelet} other{Ce mois-ci : {n} jours de chapelet}}",
+  "lifePlanRosaryDays": "{n, plural, =1{Ce mois-ci : 1 jour de chapelet} other{Ce mois-ci : {n} jours de chapelet}}",
   "@lifePlanRosaryDays": {
     "placeholders": {
       "n": {
@@ -356,7 +356,7 @@
   "lifePlanMarkRosary": "chapelet",
   "lifePlanMarkNovena": "neuvaine",
   "tryAgain": "Réessayer",
-  "contentError": "Impossible d’ouvrir ce contenu. Réessayez ; si le problème continue, fermez puis rouvrez l’application.",
+  "contentError": "Impossible d’ouvrir ce contenu. Réessayez ; si le problème continue, fermez puis rouvrez l’application.",
   "termsOfUse": "Conditions d’utilisation",
   "privacyPolicy": "Politique de confidentialité",
   "reportErrorFallback": "Écrivez à contato@tonetisistemas.com.br",
@@ -365,7 +365,7 @@
   "audioChannelName": "Chapelet audio",
   "remindersChannelName": "Rappels de prière",
   "sleepMusicLicense": "Musiques pour s’endormir",
-  "reportSubject": "Rosário Vivo – erreur",
+  "reportSubject": "Rosario Vivo – erreur",
   "widgetToday": "Aujourd’hui",
   "languageTitle": "Langue",
   "languageAuto": "Automatique (langue du téléphone)",

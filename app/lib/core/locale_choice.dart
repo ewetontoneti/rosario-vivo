@@ -36,6 +36,10 @@ enum AppLanguage { pt, es, en, ptPT, fr }
 const kPrefLanguage = 'pref.language';
 const kPrefCalendarCountry = 'pref.calendarCountry';
 
+/// Línguas europeias de países francófonos (BE, CH, LU) que NÃO viram francês
+/// sozinhas: mantêm o inglês de antes. Línguas africanas locais viram fr.
+const _notFrenchFallback = {'nl', 'de', 'it', 'rm', 'lb'};
+
 /// Idioma do app. Ordem: escolha manual; celular em `pt` com país de
 /// [kPortugueseCountries] → `ptPT`; outro `pt` (inclusive sem país) → `pt`;
 /// em `es`; em `en`; em `fr`; outro idioma num país de língua inglesa; num país de língua espanhola; num país de língua francesa;
@@ -57,7 +61,10 @@ AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
   final country = device.countryCode;
   if (kEnglishCountries.contains(country)) return AppLanguage.en;
   if (kSpanishCountries.contains(country)) return AppLanguage.es;
-  if (kFrenchCountries.contains(country)) return AppLanguage.fr;
+  if (kFrenchCountries.contains(country) &&
+      !_notFrenchFallback.contains(device.languageCode)) {
+    return AppLanguage.fr;
+  }
   return AppLanguage.en;
 }
 

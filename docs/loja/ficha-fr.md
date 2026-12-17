@@ -173,7 +173,6 @@ FAIT POUR LIRE CONFORTABLEMENT
 • Des lettres qui grandissent vraiment, dans une police pensée pour les yeux fatigués.
 • Thème clair, sombre ou sépia.
 
-
 PLAN DE VIE
 Un calendrier discret des jours où vous avez prié le chapelet et la neuvaine. Sans pression et sans « série à ne pas perdre ».
 

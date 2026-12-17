@@ -37,6 +37,18 @@ void main() {
       expect(choose(Locale(lang, c)), (AppLanguage.fr, c));
     }
   });
+  test('nl, de, it, rm, lb em país francófono seguem em inglês', () {
+    for (final (lang, c) in [
+      ('nl', 'BE'),
+      ('de', 'CH'),
+      ('it', 'CH'),
+      ('rm', 'CH'),
+      ('de', 'LU'),
+      ('lb', 'LU'),
+    ]) {
+      expect(choose(Locale(lang, c)), (AppLanguage.en, 'ROMANO'));
+    }
+  });
   test('de_DE vira inglês e calendário romano', () {
     expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
   });

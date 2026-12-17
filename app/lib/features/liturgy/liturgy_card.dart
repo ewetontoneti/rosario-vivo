@@ -178,7 +178,7 @@ class _ReadingLine extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            '$label: ${readingRefFor(lang, reading.ref)}',
+            '$label${lang == AppLanguage.fr ? '\u00A0' : ''}: ${readingRefFor(lang, reading.ref)}',
             style: text.bodyLarge,
           ),
           if (reading.shortRef != null)
