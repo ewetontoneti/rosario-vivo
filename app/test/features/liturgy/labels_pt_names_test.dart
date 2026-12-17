@@ -10,7 +10,7 @@ import '../../helpers/app_harness.dart';
 
 void main() {
   test(
-    'nomes_pt cobre todo o próprio dos 21 países em espanhol e dos 16 em inglês',
+    'nomes_pt cobre todo o próprio dos países em espanhol, inglês e francês',
     () {
       final names =
           (jsonDecode(
@@ -26,16 +26,6 @@ void main() {
               .listSync()
               .whereType<File>()
               .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
-              // Os países só de língua francesa não aparecem em português; os
-              // nomes deles são conferidos em `labels_fr_test.dart`.
-              .where(
-                (f) => !kFrenchCountries
-                    .difference(kEnglishCountries)
-                    .any(
-                      (c) =>
-                          f.path.endsWith('${Platform.pathSeparator}$c.json'),
-                    ),
-              )
               // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
               .where(
                 (f) => !kPortugueseCountries.any(

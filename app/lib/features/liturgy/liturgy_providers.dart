@@ -148,6 +148,24 @@ final ptNamesProvider = FutureProvider<Map<String, String>>((ref) async {
   }
 });
 
+/// Nomes em português de Portugal que diferem dos de [ptNamesProvider]
+/// (`PAIS.id` → nome, por exemplo «Colónia» em vez de «Colônia»). Sem o
+/// arquivo, valem os nomes de [ptNamesProvider].
+final ptPtNamesProvider = FutureProvider<Map<String, String>>((ref) async {
+  final base = await ref.watch(ptNamesProvider.future);
+  try {
+    final text = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/calendarios/nomes_pt_pt.json',
+    );
+    return {
+      ...base,
+      ...(jsonDecode(text) as Map<String, dynamic>).cast<String, String>(),
+    };
+  } catch (_) {
+    return base;
+  }
+});
+
 /// Textos do calendário no idioma do app. Em espanhol, só vale depois que os
 /// nomes carregam ([liturgicalDayProvider] espera por eles).
 final liturgyLabelsProvider = Provider<LiturgyLabels>(
@@ -156,7 +174,7 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       final code = ref.watch(calendarCountryProvider);
       return PtPtLabels(
         ref.watch(santoralNamesPtPtProvider).value ?? {},
-        ref.watch(ptNamesProvider).value ?? {},
+        ref.watch(ptPtNamesProvider).value ?? {},
         code,
       );
     }(),
@@ -222,7 +240,7 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
           (!kPortugueseCountries.contains(code) &&
               code != kBrazilCalendar &&
               code != kRomanCalendar &&
-              ref.watch(ptNamesProvider).isLoading))) {
+              ref.watch(ptPtNamesProvider).isLoading))) {
     return null;
   }
   // Em português com o calendário de outro país, espera os nomes em
