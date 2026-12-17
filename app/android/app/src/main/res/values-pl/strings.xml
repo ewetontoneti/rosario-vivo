@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terco_widget_desc">Tajemnica dnia</string>
+    <string name="terco_widget_hoje">Dziś</string>
+    <string name="terco_widget_gozosos">Tajemnice radosne</string>
+    <string name="terco_widget_luminosos">Tajemnice światła</string>
+    <string name="terco_widget_dolorosos">Tajemnice bolesne</string>
+    <string name="terco_widget_gloriosos">Tajemnice chwalebne</string>
+</resources>

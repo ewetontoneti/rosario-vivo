@@ -6,6 +6,7 @@ import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_it.dart';
+import 'package:rosario_vivo/l10n/app_localizations_pl.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
@@ -103,6 +104,20 @@ void main() {
     expect(fake.scheduled[3000]!.body, it.reminderRosaryBody);
     expect(
       fake.scheduled.values.every((s) => s.title == it.reminderRosaryTitle),
+      isTrue,
+    );
+  });
+
+  testWidgets('reminders_resync_on_language_change para polonês', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, prefs: {'lembretes.terco': true}, notifier: fake);
+    await _container(t).read(localeChoicesProvider).setLanguage(AppLanguage.pl);
+    await t.pumpAndSettle();
+    final pl = AppLocalizationsPl();
+    expect(fake.scheduled[3000]!.title, pl.reminderRosaryTitle);
+    expect(fake.scheduled[3000]!.body, pl.reminderRosaryBody);
+    expect(
+      fake.scheduled.values.every((s) => s.title == pl.reminderRosaryTitle),
       isTrue,
     );
   });

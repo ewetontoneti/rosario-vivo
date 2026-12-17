@@ -31,6 +31,7 @@ Padroeira do Brasil: só com o calendário `BR`. Nos outros países, 12/10 cai n
 | SM | fontes divergem (sites italianos dizem 15 de março; um site comercial diz 2º domingo de maio; não consta na Wikipedia): sem convite de Dia das Mães | [San Marino RTV](https://www.sanmarinortv.sm/news/attualita-c4/10-maggio-1914-istituita-prima-festa-mamma-a55919) (sem fonte oficial) |
 | VA | sem fonte encontrada (não consta na Wikipedia): sem convite de Dia das Mães | (sem fonte) |
 | CH | já consta acima (2º domingo de maio, Wikipedia); o mecanismo é por país, não por idioma, então vale também em italiano | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
+| PL | 26 de maio (Dzień Matki) | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day), tabela "Dates around the world" (conferido em 17/12/2026) |
 | ES | 1º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | MX, GT, SV | 10 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PY | 15 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
@@ -46,3 +47,7 @@ Pendências de conferência: GT ("só mães trabalhadoras" na Wikipedia, 10/5 é
 
 ## Nomes dos santos
 `San Óscar (Ansgario), obispo` (3/2): a forma `Óscar` leva tilde pela ortografia da RAE; o Martirologio Romano em espanhol traz "San Oscar o Ansgario" ([Catholic.net](https://es.catholic.net/op/articulos/34843/oscar-ansgario-de-bremen-santo.html)). Não consegui abrir o Misal da CEE para conferir a grafia exata; ficou com o apelido entre parênteses para ser reconhecido de qualquer forma.
+
+## Padroeira da Polônia (26/8)
+
+Nossa Senhora de Częstochowa (festa em 26 de agosto): convite só com o calendário `PL`, reaproveitando a mensagem da padroeira (`offeringInviteAparecida`, que em polonês já fala de Częstochowa). Em 12/10 o PL não mostra Aparecida.

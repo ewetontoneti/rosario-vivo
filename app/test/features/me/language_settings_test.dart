@@ -300,4 +300,35 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('pref.calendarCountry'), 'SM');
   });
+
+  testWidgets('escolher Polski muda na hora e Automático volta', (t) async {
+    await pumpApp(t);
+    await _openMe(t, 'Eu');
+    await _pick(t, 'Idioma', 'Polski');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.language'), 'pl');
+    expect(find.text('Dziś'), findsWidgets);
+    expect(find.text('Hoje'), findsNothing);
+    await _pick(t, 'Język', 'Automatycznie (język telefonu)');
+    expect(prefs.getString('pref.language'), isNull);
+    expect(find.text('Hoje'), findsWidgets);
+  });
+
+  testWidgets('país PL em polonês: lista com Polônia', (t) async {
+    await pumpApp(t, prefs: {'pref.language': 'pl'});
+    await _openMe(t, 'Ja');
+    await _reveal(t, 'Kraj kalendarza');
+    await t.tap(find.text('Kraj kalendarza'));
+    await t.pumpAndSettle();
+    await t.scrollUntilVisible(
+      find.text('Polska'),
+      100,
+      scrollable: find.byType(Scrollable).last,
+    );
+    await t.pumpAndSettle();
+    await t.tap(find.text('Polska').last);
+    await t.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.calendarCountry'), 'PL');
+  });
 }

@@ -3,6 +3,7 @@ import 'package:rosario_vivo/features/offering/special_days.dart';
 import 'package:rosario_vivo/l10n/app_localizations_es.dart';
 import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_it.dart';
+import 'package:rosario_vivo/l10n/app_localizations_pl.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 
 void main() {
@@ -165,5 +166,16 @@ void main() {
     for (final c in ['SM', 'VA']) {
       expect(is_(c, DateTime(2027, 5, 9)), isFalse, reason: c);
     }
+  });
+
+  test('Dia das Mães na Polônia (26/5) e padroeira de Częstochowa em 26/8', () {
+    final pl = AppLocalizationsPl();
+    String? m(DateTime d, String c) =>
+        specialOfferMessage(d, pl, country: c);
+    expect(m(DateTime(2027, 5, 26), 'PL'), pl.offeringInviteMothersDay);
+    expect(m(DateTime(2027, 5, 25), 'PL'), isNot(pl.offeringInviteMothersDay));
+    expect(m(DateTime(2027, 8, 26), 'PL'), pl.offeringInviteAparecida);
+    expect(m(DateTime(2027, 8, 26), 'ES'), isNot(pl.offeringInviteAparecida));
+    expect(m(DateTime(2027, 10, 12), 'PL'), isNot(pl.offeringInviteAparecida));
   });
 }

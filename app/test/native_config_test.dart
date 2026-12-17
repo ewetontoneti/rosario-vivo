@@ -133,4 +133,28 @@ void main() {
       expect(s, contains(k));
     }
   });
+
+  test('ios_declara_polones', () {
+    expect(
+      File('ios/Runner/Info.plist').readAsStringSync(),
+      matches(
+        RegExp(
+          r'CFBundleLocalizations</key>\s*<array>[\s\S]*?<string>pl</string>',
+        ),
+      ),
+    );
+  });
+
+  test('android_widget_tem_textos_em_polones', () {
+    final s = File(
+      'android/app/src/main/res/values-pl/strings.xml',
+    ).readAsStringSync();
+    for (final k in [
+      'terco_widget_hoje',
+      'terco_widget_gozosos',
+      'terco_widget_desc',
+    ]) {
+      expect(s, contains(k));
+    }
+  });
 }

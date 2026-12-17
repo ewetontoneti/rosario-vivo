@@ -114,6 +114,8 @@ final Map<String, _MothersRule> _mothersDay = {
   // RW e TG: sem fonte, ficam de fora.
   // Itália (fonte: Wikipedia, Mother's Day). SM (fontes divergem: 15/3 ou maio) e VA (sem fonte) ficam de fora.
   'IT': _secondSundayOfMay,
+  // Polônia: 26/5, Dzień Matki (fonte: Wikipedia, Mother's Day, tabela "Dates around the world").
+  'PL': (d) => _fixed(d, 5, 26),
   'AR': (d) => _nthSunday(d, 10, 3),
   'MX': (d) => _fixed(d, 5, 10),
   'GT': (d) => _fixed(d, 5, 10),
@@ -150,6 +152,12 @@ final List<_Rule> _specificRules = [
     // Padroeira do Brasil: só no calendário do Brasil.
     matches: (c) =>
         c.country == kBrazilCalendar && c.day.month == 10 && c.day.day == 12,
+    message: (l) => l.offeringInviteAparecida,
+  ),
+  (
+    // Padroeira da Polônia (Częstochowa): só no calendário da Polônia. O
+    // texto é o mesmo chave do convite da padroeira (em pl já é Częstochowa).
+    matches: (c) => c.country == 'PL' && c.day.month == 8 && c.day.day == 26,
     message: (l) => l.offeringInviteAparecida,
   ),
   (
