@@ -107,12 +107,6 @@
    "texto": "Ricordati, o piissima Vergine Maria, non si è mai udito al mondo che qualcuno abbia ricorso al tuo patrocinio, implorato il tuo aiuto, chiesto la tua protezione e sia stato abbandonato. Animato da tale confidenza, a te ricorro, o Madre, Vergine delle vergini; a te vengo e, peccatore contrito, innanzi a te mi prostro. Non volere, o Madre del Verbo, disprezzare le mie preghiere, ma ascoltami propizia ed esaudiscimi. Amen."
   },
   {
-   "id": "consagracao_a_nossa_senhora",
-   "titulo": "Consacrazione alla Madonna",
-   "categoria": "nossa_senhora",
-   "texto": "O Signora mia, o Madre mia, io mi offro tutto a te e, in prova della mia devozione verso di te, ti consacro in questo giorno i miei occhi, le mie orecchie, la mia bocca, il mio cuore e interamente tutto me stesso. E poiché così sono tuo, o buona Madre, custodiscimi e difendimi come cosa e proprietà tua. Amen."
-  },
-  {
    "id": "magnificat",
    "titulo": "Magnificat (Cantico di Maria, Lc 1,46-55)",
    "categoria": "nossa_senhora",
@@ -137,7 +131,7 @@
    "texto": "Infinite grazie ti rendiamo, sovrana Regina, per i benefici che ogni giorno riceviamo dalle tue mani generose. Degnati, ora e per sempre, di prenderci sotto la tua potente protezione e, per renderti ancora più omaggio, ti salutiamo con una Salve Regina."
   },
   {
-   "id": "nossa_senhora_aparecida",
+   "id": "nossa_senhora_de_loreto",
    "titulo": "Alla Madonna di Loreto",
    "categoria": "nossa_senhora",
    "texto": "O Maria, ci rivolgiamo a Te, nella tua Santa Casa di Loreto, memoria del mistero di Dio fatto uomo nel tuo seno purissimo per opera dello Spirito Santo. Adoriamo il prodigioso evento, segno stupendo dell'amore di Dio per noi: il tuo esempio ci incoraggia ad affidarci al tuo amato Figlio nell'edificare la nostra vita sulla parola del Vangelo. Madre di misericordia, ottienici da Gesù il perdono e la liberazione dal male; ottieni per l'intera umanità, ancora dominata dall'odio e dall'egoismo, la salvezza e la pace. Sulle orme degli innumerevoli pellegrini, che da sette secoli accorrono in questa Casa, veniamo a deporre nelle tue mani il nostro impegno di vera e profonda conversione. Possa la tua Casa di Nazaret diventare per le nostre case modello di fede vissuta e di intrepida speranza, affinché, nelle chiese domestiche cresca la Santa Chiesa e dappertutto si diffonda l'amore di Cristo. O clemente, o pia, o dolce Vergine Maria."
@@ -303,12 +297,6 @@
    "titulo": "Te Deum (Noi ti lodiamo, Dio)",
    "categoria": "ladainhas_louvores",
    "texto": "Noi ti lodiamo, Dio, ti proclamiamo Signore.\nO eterno Padre, tutta la terra ti adora.\nA te cantano gli angeli\ne tutte le potenze dei cieli:\nSanto, Santo, Santo\nil Signore Dio dell'universo.\nI cieli e la terra\nsono pieni della tua gloria.\nTi acclama il coro degli apostoli\ne la candida schiera dei martiri;\nle voci dei profeti si uniscono nella tua lode;\nla santa Chiesa proclama la tua gloria,\nadora il tuo unico Figlio,\ne lo Spirito Santo Paraclito.\nO Cristo, re della gloria,\neterno Figlio del Padre,\ntu nascesti dalla Vergine Madre\nper la salvezza dell'uomo.\nVincitore della morte,\nhai aperto ai credenti il regno dei cieli.\nTu siedi alla destra di Dio, nella gloria del Padre.\nVerrai a giudicare il mondo alla fine dei tempi.\nSoccorri i tuoi figli, Signore,\nche hai redento col tuo sangue prezioso.\nAccoglici nella tua gloria\nnell'assemblea dei santi.\nSalva il tuo popolo, Signore,\nguida e proteggi i tuoi figli.\nOgni giorno ti benediciamo,\nlodiamo il tuo nome per sempre.\nDegnati oggi, Signore,\ndi custodirci senza peccato.\nSia sempre con noi la tua misericordia:\nin te abbiamo sperato.\nPietà di noi, Signore, pietà di noi.\nTu sei la nostra speranza,\nnon saremo confusi in eterno."
-  },
-  {
-   "id": "bendito",
-   "titulo": "Benedetto e lodato sia",
-   "categoria": "ladainhas_louvores",
-   "texto": "Benedetto e lodato sia il Santissimo Sacramento dell'Eucaristia, frutto del seno purissimo della Vergine Maria. Amen."
   },
   {
    "id": "louvores_divinos",

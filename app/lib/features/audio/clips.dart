@@ -8,14 +8,13 @@ import 'audio_prefs.dart';
 /// Arquivo de áudio de um passo do terço na voz e no idioma escolhidos.
 /// Em espanhol os arquivos ficam em `assets/audio/es_<voz>/` e em inglês em
 /// `assets/audio/en_<voz>/`; em português de Portugal, `assets/audio/ptpt_<voz>/`;
-/// em francês, `assets/audio/fr_<voz>/`.
+/// em francês, `assets/audio/fr_<voz>/`; em italiano, `assets/audio/it_<voz>/`.
 String _folder(RosaryVoice voice, AppLanguage lang) => switch (lang) {
   AppLanguage.pt => voice.name,
   AppLanguage.es => 'es_${voice.name}',
   AppLanguage.en => 'en_${voice.name}',
   AppLanguage.ptPT => 'ptpt_${voice.name}',
   AppLanguage.fr => 'fr_${voice.name}',
-  // TODO(it) Tarefa 3: vozes em italiano (por ora só texto, sem áudio)
   AppLanguage.it => 'it_${voice.name}',
 };
 
@@ -30,8 +29,8 @@ String clipAsset(RosaryStep step, RosaryVoice voice, AppLanguage lang) {
 String voiceSampleAsset(RosaryVoice voice, AppLanguage lang) =>
     'assets/audio/${_folder(voice, lang)}/gloria.mp3';
 
-/// As vozes em espanhol, inglês, português de Portugal e francês estão no app
-/// (pastas es_*, en_*, ptpt_* e fr_* no pubspec).
+/// As vozes em espanhol, inglês, português de Portugal, francês e italiano
+/// estão no app (pastas es_*, en_*, ptpt_*, fr_* e it_* no pubspec).
 const kEsClipsBundled = true;
 
 final esClipsBundledProvider = Provider<bool>((_) => kEsClipsBundled);
@@ -41,7 +40,5 @@ final esClipsBundledProvider = Provider<bool>((_) => kEsClipsBundled);
 final audioReadyProvider = Provider<bool>((ref) {
   if (!ref.watch(audioPortProvider).available) return false;
   final lang = ref.watch(appLanguageProvider);
-  // TODO(it) Tarefa 3: italiano fica só no texto até as vozes entrarem.
-  if (lang == AppLanguage.it) return false;
   return lang == AppLanguage.pt || ref.watch(esClipsBundledProvider);
 });

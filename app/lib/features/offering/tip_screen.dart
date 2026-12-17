@@ -108,8 +108,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
                     AppLanguage.es => 'terminos.html',
                     AppLanguage.en => 'terms.html',
                     AppLanguage.fr => 'conditions.html',
-                    // TODO(it) Tarefa 5: páginas em italiano
-                    AppLanguage.it => 'terms.html',
+                    AppLanguage.it => 'termini.html',
                     AppLanguage.pt || AppLanguage.ptPT => 'termos.html',
                   },
                 ),
@@ -119,8 +118,7 @@ class _TipScreenState extends ConsumerState<TipScreen> {
                     AppLanguage.es => 'privacidad.html',
                     AppLanguage.en => 'privacy.html',
                     AppLanguage.fr => 'confidentialite.html',
-                    // TODO(it) Tarefa 5: páginas em italiano
-                    AppLanguage.it => 'privacy.html',
+                    AppLanguage.it => 'informativa-privacy.html',
                     AppLanguage.pt || AppLanguage.ptPT => 'privacidade.html',
                   },
                 ),

@@ -196,10 +196,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get audioEnabled => 'Prega con la voce';
 
   @override
-  String get voiceMale => 'Voce maschile (Leo)';
+  String get voiceMale => 'Voce maschile (Marco)';
 
   @override
-  String get voiceFemale => 'Voce femminile (Elena)';
+  String get voiceFemale => 'Voce femminile (Samanta)';
 
   @override
   String get voicePreview => 'Ascolta';
@@ -234,7 +234,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Voci del rosario: Leo Antonio ed Elena Vinter, generate con ElevenLabs.';
+      'Voci del rosario: Marco e Samanta, generate con ElevenLabs.';
 
   @override
   String get modeMenu => 'Modalità del rosario';
@@ -560,7 +560,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get offeringInviteAparecida =>
-      'Nostra Signora Aparecida, prega per noi! Vuoi aiutare Rosário Vivo?';
+      'Madonna di Loreto, prega per noi! Vuoi aiutare Rosário Vivo?';
 
   @override
   String get offeringInviteNewYear =>
