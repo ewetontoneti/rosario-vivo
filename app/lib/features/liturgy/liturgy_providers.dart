@@ -7,6 +7,7 @@ import '../../core/locale_choice.dart';
 import 'calendar.dart';
 import 'labels_en.dart';
 import 'labels_es.dart';
+import 'labels_pt_pt.dart';
 import 'readings.dart';
 import 'rules_loader.dart';
 
@@ -39,6 +40,15 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
   try {
     final own = await ref.read(assetTextLoaderProvider)(
       'assets/conteudo/leituras_propias.en.json',
+    );
+    for (final e in parseReadings(own).entries) {
+      table.putIfAbsent(e.key, () => e.value);
+    }
+  } catch (_) {}
+  // Leituras próprias de Portugal e dos países lusófonos (só referências).
+  try {
+    final own = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/leituras_propias.pt_PT.json',
     );
     for (final e in parseReadings(own).entries) {
       table.putIfAbsent(e.key, () => e.value);
@@ -77,6 +87,16 @@ final santoralNamesEnProvider = FutureProvider<Map<String, String>>((
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
 });
 
+/// Nomes dos santos em português de Portugal (id → nome).
+final santoralNamesPtPtProvider = FutureProvider<Map<String, String>>((
+  ref,
+) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/pt_PT/santoral_names.json',
+  );
+  return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
 /// Nomes em inglês das festas próprias dos EUA (o `US.json` os tem em
 /// espanhol).
 final usNamesEnProvider = FutureProvider<Map<String, String>>((ref) async {
@@ -103,8 +123,15 @@ final ptNamesProvider = FutureProvider<Map<String, String>>((ref) async {
 /// nomes carregam ([liturgicalDayProvider] espera por eles).
 final liturgyLabelsProvider = Provider<LiturgyLabels>(
   (ref) => switch (ref.watch(appLanguageProvider)) {
-    // TODO(ptPT) Tarefa 2: nomes e calendários de Portugal.
-    AppLanguage.pt || AppLanguage.ptPT => () {
+    AppLanguage.ptPT => () {
+      final code = ref.watch(calendarCountryProvider);
+      return PtPtLabels(
+        ref.watch(santoralNamesPtPtProvider).value ?? {},
+        ref.watch(ptNamesProvider).value ?? {},
+        code,
+      );
+    }(),
+    AppLanguage.pt => () {
       final code = ref.watch(calendarCountryProvider);
       if (code == kBrazilCalendar || code == kRomanCalendar) {
         return const PtLabels();
@@ -143,9 +170,19 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
               ref.watch(usNamesEnProvider).isLoading))) {
     return null;
   }
+  // Em português de Portugal, espera os nomes de Portugal (e os do país, se o
+  // calendário for de um país de língua espanhola ou inglesa).
+  final code = ref.watch(calendarCountryProvider);
+  if (ref.watch(appLanguageProvider) == AppLanguage.ptPT &&
+      (ref.watch(santoralNamesPtPtProvider).isLoading ||
+          (!kPortugueseCountries.contains(code) &&
+              code != kBrazilCalendar &&
+              code != kRomanCalendar &&
+              ref.watch(ptNamesProvider).isLoading))) {
+    return null;
+  }
   // Em português com o calendário de outro país, espera os nomes em
   // português (só quando o calendário não é o do Brasil nem o romano).
-  final code = ref.watch(calendarCountryProvider);
   if (ref.watch(appLanguageProvider) == AppLanguage.pt &&
       code != kBrazilCalendar &&
       code != kRomanCalendar &&
@@ -166,6 +203,7 @@ const cnbbUrl = 'https://www.cnbb.org.br/liturgia-diaria/';
 const vaticanNewsEsUrl = 'https://www.vaticannews.va/es/evangelio-de-hoy.html';
 const vaticanNewsEnUrl = 'https://www.vaticannews.va/en/word-of-the-day.html';
 const vaticanNewsPtUrl = 'https://www.vaticannews.va/pt/palavra-do-dia.html';
+const liturgiaPtUrl = 'https://liturgia.pt/liturgiadiaria/';
 const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
 
 /// Onde ler o texto completo das leituras do dia, por idioma. Em inglês, os
@@ -173,8 +211,7 @@ const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
 String readingsUrlFor(AppLanguage language, [String? country]) =>
     switch (language) {
       AppLanguage.pt => cnbbUrl,
-      // TODO(ptPT) Tarefa 3: conferir o site.
-      AppLanguage.ptPT => vaticanNewsPtUrl,
+      AppLanguage.ptPT => liturgiaPtUrl,
       AppLanguage.es => vaticanNewsEsUrl,
       AppLanguage.en => country == 'US' ? usccbUrl : vaticanNewsEnUrl,
     };

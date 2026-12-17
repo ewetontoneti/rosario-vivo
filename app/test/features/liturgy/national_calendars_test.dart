@@ -69,7 +69,11 @@ void main() {
   test(
     'every_country_json_has_no_brazil_only',
     () {
-      for (final code in {...kSpanishCountries, ...kEnglishCountries}) {
+      for (final code in {
+        ...kSpanishCountries,
+        ...kEnglishCountries,
+        ...kPortugueseCountries,
+      }) {
         final r = rulesOf(code);
         expect(r.removed.containsAll(brazilOnlyIds), isTrue, reason: code);
         for (
@@ -509,6 +513,7 @@ void main() {
       for (final code in {
         ...kSpanishCountries,
         ...kEnglishCountries,
+        ...kPortugueseCountries,
       }.followedBy(['ROMANO'])) {
         final f = File('assets/conteudo/calendarios/$code.json');
         // Em inglês os EUA somam as 2 memórias que o calendário em espanhol

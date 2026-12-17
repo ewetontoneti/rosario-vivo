@@ -6,6 +6,8 @@ import 'package:flutter_test/flutter_test.dart';
 /// Arquivos que ainda têm português dentro do código.
 const _allowedFiles = {
   'lib/features/liturgy/labels_pt.dart',
+  'lib/features/liturgy/refs_pt_pt.dart',
+  'lib/features/liturgy/labels_pt_pt.dart',
   'lib/features/liturgy/labels_es.dart',
   'lib/features/liturgy/refs_es.dart',
   'lib/features/liturgy/labels_en.dart',
