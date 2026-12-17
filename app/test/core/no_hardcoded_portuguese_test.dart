@@ -53,17 +53,20 @@ void main() {
     );
   });
 
-  test('app_es.arb e app_en.arb têm exatamente as chaves de app_pt.arb', () {
-    Set<String> keys(String name) =>
-        (jsonDecode(File('lib/l10n/$name').readAsStringSync())
-                as Map<String, dynamic>)
-            .keys
-            .toSet();
-    final pt = keys('app_pt.arb');
-    for (final other in ['es', 'en']) {
-      final k = keys('app_$other.arb');
-      expect(pt.difference(k), isEmpty, reason: 'faltam em $other');
-      expect(k.difference(pt), isEmpty, reason: 'sobram em $other');
-    }
-  });
+  test(
+    'app_es.arb, app_en.arb e app_fr.arb têm exatamente as chaves de app_pt.arb',
+    () {
+      Set<String> keys(String name) =>
+          (jsonDecode(File('lib/l10n/$name').readAsStringSync())
+                  as Map<String, dynamic>)
+              .keys
+              .toSet();
+      final pt = keys('app_pt.arb');
+      for (final other in ['es', 'en', 'fr']) {
+        final k = keys('app_$other.arb');
+        expect(pt.difference(k), isEmpty, reason: 'faltam em $other');
+        expect(k.difference(pt), isEmpty, reason: 'sobram em $other');
+      }
+    },
+  );
 }

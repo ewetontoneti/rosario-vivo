@@ -48,11 +48,11 @@
   "backHome": "Retour à l’accueil",
   "prayAgain": "Prier à nouveau",
   "introLabel": "Prières d’ouverture",
-  "mysteryOrdinal": "{n, plural, =1{1er} other{{n}e}} mystère {set, select, gozosos{joyeux} luminosos{lumineux} dolorosos{douloureux} other{glorieux}}",
+  "mysteryOrdinal": "{n, select, 1{1er} 2{2e} 3{3e} 4{4e} other{5e}} mystère {set, select, gozosos{joyeux} luminosos{lumineux} dolorosos{douloureux} other{glorieux}}",
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
-        "type": "int"
+        "type": "String"
       },
       "set": {
         "type": "String"
@@ -365,5 +365,19 @@
   "audioChannelName": "Chapelet audio",
   "remindersChannelName": "Rappels de prière",
   "sleepMusicLicense": "Musiques pour s’endormir",
-  "reportSubject": "Rosário Vivo – erreur"
+  "reportSubject": "Rosário Vivo – erreur",
+  "widgetToday": "Aujourd’hui",
+  "languageTitle": "Langue",
+  "languageAuto": "Automatique (langue du téléphone)",
+  "languagePt": "Português (Brasil)",
+  "languagePtPT": "Português (Portugal)",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "languageFr": "Français",
+  "calendarCountryTitle": "Pays du calendrier",
+  "calendarAuto": "Automatique",
+  "calendarBrazil": "Brésil",
+  "calendarRoman": "Calendrier romain général",
+  "calendarCountryName": "{code, select, MX{Mexique}CO{Colombie}AR{Argentine}ES{Espagne}PE{Pérou}VE{Venezuela}EC{Équateur}CL{Chili}GT{Guatemala}BO{Bolivie}PY{Paraguay}DO{République dominicaine}HN{Honduras}CR{Costa Rica}SV{Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Porto Rico}GQ{Guinée équatoriale}US{États-Unis}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cap-Vert}GW{Guinée-Bissau}ST{Sao Tomé-et-Principe}TL{Timor oriental}PH{Philippines}NG{Nigéria}IN{Inde}UG{Ouganda}TZ{Tanzanie}KE{Kenya}CA{Canada}GB{Royaume-Uni}IE{Irlande}AU{Australie}NZ{Nouvelle-Zélande}GH{Ghana}ZM{Zambie}MW{Malawi}ZA{Afrique du Sud}FR{France}BE{Belgique}CH{Suisse}LU{Luxembourg}HT{Haïti}CD{RD Congo}CM{Cameroun}CI{Côte d’Ivoire}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Sénégal}TG{Togo}BJ{Bénin}GA{Gabon}CG{Congo-Brazzaville} other{{code}}}",
+  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

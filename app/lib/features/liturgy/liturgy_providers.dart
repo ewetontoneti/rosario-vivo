@@ -139,7 +139,8 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       return PtLabels(ref.watch(ptNamesProvider).value ?? {}, code);
     }(),
     AppLanguage.es => EsLabels(ref.watch(santoralNamesEsProvider).value ?? {}),
-    AppLanguage.en => () {
+    // TODO(fr) Tarefa 2: rótulos do calendário em francês (por ora, inglês)
+    AppLanguage.en || AppLanguage.fr => () {
       final code = ref.watch(calendarCountryProvider);
       final names = {...?ref.watch(santoralNamesEnProvider).value};
       if (code == 'US') {
@@ -214,4 +215,6 @@ String readingsUrlFor(AppLanguage language, [String? country]) =>
       AppLanguage.ptPT => liturgiaPtUrl,
       AppLanguage.es => vaticanNewsEsUrl,
       AppLanguage.en => country == 'US' ? usccbUrl : vaticanNewsEnUrl,
+      // TODO(fr) Tarefa 2: site de leituras em francês
+      AppLanguage.fr => vaticanNewsEnUrl,
     };

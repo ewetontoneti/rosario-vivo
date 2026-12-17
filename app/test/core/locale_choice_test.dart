@@ -17,6 +17,48 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   group('migração da 1.2.0', migrationTests);
+  test('fr_FR vira francês e França; fr_CA vira francês e Canadá', () {
+    expect(choose(const Locale('fr', 'FR')), (AppLanguage.fr, 'FR'));
+    expect(choose(const Locale('fr', 'CA')), (AppLanguage.fr, 'CA'));
+  });
+  test('en_CA continua inglês e Canadá', () {
+    expect(choose(const Locale('en', 'CA')), (AppLanguage.en, 'CA'));
+  });
+  test('fr_US vira francês e calendário romano', () {
+    expect(choose(const Locale('fr', 'US')), (AppLanguage.fr, 'ROMANO'));
+  });
+  test('língua local africana vira francês com o país', () {
+    for (final (lang, c) in [
+      ('ln', 'CD'),
+      ('wo', 'SN'),
+      ('rw', 'RW'),
+      ('mg', 'MG'),
+    ]) {
+      expect(choose(Locale(lang, c)), (AppLanguage.fr, c));
+    }
+  });
+  test('de_DE vira inglês e calendário romano', () {
+    expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('francês: calendário manual dos 18 países, recusa o de fora', () {
+    expect(kFrenchCountries.length, 18);
+    for (final c in kFrenchCountries) {
+      expect(
+        choose(const Locale('fr', 'FR'), lang: AppLanguage.fr, country: c),
+        (AppLanguage.fr, c),
+      );
+    }
+    expect(
+      choose(const Locale('fr', 'FR'), lang: AppLanguage.fr, country: 'XX'),
+      (AppLanguage.fr, 'FR'),
+    );
+  });
+  test('fr: locale do app, datas e nome gravado', () {
+    expect(appLocale(AppLanguage.fr), const Locale('fr'));
+    expect(dateLocale(AppLanguage.fr), 'fr');
+    expect(manualLanguage('fr'), AppLanguage.fr);
+    expect(AppLanguage.fr.name, 'fr');
+  });
   test('pt_PT, pt_AO, pt_MZ e pt_TL viram português de Portugal e o país', () {
     for (final c in ['PT', 'AO', 'MZ', 'TL', 'CV', 'GW', 'ST']) {
       expect(choose(Locale('pt', c)), (AppLanguage.ptPT, c));

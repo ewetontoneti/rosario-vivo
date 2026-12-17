@@ -26,6 +26,15 @@ void main() {
               .listSync()
               .whereType<File>()
               .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
+              // Os países só de língua francesa não aparecem em português.
+              .where(
+                (f) => !kFrenchCountries
+                    .difference(kEnglishCountries)
+                    .any(
+                      (c) =>
+                          f.path.endsWith('${Platform.pathSeparator}$c.json'),
+                    ),
+              )
               // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
               .where(
                 (f) => !kPortugueseCountries.any(

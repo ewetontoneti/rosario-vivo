@@ -289,6 +289,7 @@ class _LanguageTile extends ConsumerWidget {
       (AppLanguage.ptPT, l.languagePtPT),
       (AppLanguage.es, l.languageEs),
       (AppLanguage.en, l.languageEn),
+      (AppLanguage.fr, l.languageFr),
     ];
     return ListTile(
       leading: const Icon(Icons.language),
@@ -320,6 +321,9 @@ class _CalendarCountryTile extends ConsumerWidget {
           ...kSpanishCountries,
           ...kEnglishCountries,
           ...kPortugueseCountries,
+          // Os países só de língua francesa aparecem só em francês.
+          if (ref.read(appLanguageProvider) == AppLanguage.fr)
+            ...kFrenchCountries,
         }.toList()..sort(
           (a, b) => _plain(
             l.calendarCountryName(a),
