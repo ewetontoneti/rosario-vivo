@@ -731,6 +731,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get languageIt => 'Italiano';
 
   @override
+  String get languagePl => 'Polski';
+
+  @override
   String get calendarCountryTitle => 'País do calendário';
 
   @override
@@ -808,6 +811,7 @@ class AppLocalizationsPt extends AppLocalizations {
       'IT': 'Itália',
       'SM': 'San Marino',
       'VA': 'Vaticano',
+      'PL': 'Polônia',
       'other': '$code',
     });
     return '$_temp0';
@@ -1105,6 +1109,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
       'IT': 'Itália',
       'SM': 'São Marinho',
       'VA': 'Vaticano',
+      'PL': 'Polónia',
       'other': '$code',
     });
     return '$_temp0';

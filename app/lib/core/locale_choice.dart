@@ -30,12 +30,15 @@ const kFrenchCountries = {
 /// [kFrenchCountries]; o calendário suíço também serve ao italiano).
 const kItalianCountries = {'IT', 'SM', 'VA'};
 
+/// País de língua polonesa que o app atende.
+const kPolishCountries = {'PL'};
+
 /// Calendário geral, para quem usa o app em espanhol fora da lista.
 const kRomanCalendar = 'ROMANO';
 
 const kBrazilCalendar = 'BR';
 
-enum AppLanguage { pt, es, en, ptPT, fr, it }
+enum AppLanguage { pt, es, en, ptPT, fr, it, pl }
 
 const kPrefLanguage = 'pref.language';
 const kPrefCalendarCountry = 'pref.calendarCountry';
@@ -46,7 +49,7 @@ const _notFrenchFallback = {'nl', 'de', 'rm', 'lb'};
 
 /// Idioma do app. Ordem: escolha manual; celular em `pt` com país de
 /// [kPortugueseCountries] → `ptPT`; outro `pt` (inclusive sem país) → `pt`;
-/// em `es`; em `en`; em `fr`; em `it`; outro idioma num país de língua inglesa;
+/// em `es`; em `en`; em `fr`; em `it`; em `pl`; outro idioma num país de língua inglesa;
 /// num país de língua espanhola; num país de língua francesa; num país de
 /// língua italiana; qualquer outro caso, inglês.
 AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
@@ -64,6 +67,8 @@ AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
       return AppLanguage.fr;
     case 'it':
       return AppLanguage.it;
+    case 'pl':
+      return AppLanguage.pl;
   }
   final country = device.countryCode;
   if (kEnglishCountries.contains(country)) return AppLanguage.en;
@@ -73,6 +78,7 @@ AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
     return AppLanguage.fr;
   }
   if (kItalianCountries.contains(country)) return AppLanguage.it;
+  if (kPolishCountries.contains(country)) return AppLanguage.pl;
   return AppLanguage.en;
 }
 
@@ -95,7 +101,8 @@ String resolveCalendarCountry({
           kEnglishCountries.contains(manual) ||
           kPortugueseCountries.contains(manual) ||
           kFrenchCountries.contains(manual) ||
-          kItalianCountries.contains(manual))) {
+          kItalianCountries.contains(manual) ||
+          kPolishCountries.contains(manual))) {
     return manual;
   }
   if (lang == AppLanguage.pt) return kBrazilCalendar;
@@ -111,6 +118,9 @@ String resolveCalendarCountry({
         ? country!
         : kRomanCalendar;
   }
+  if (lang == AppLanguage.pl) {
+    return kPolishCountries.contains(country) ? country! : kRomanCalendar;
+  }
   final list = lang == AppLanguage.es ? kSpanishCountries : kEnglishCountries;
   if (country != null && list.contains(country)) return country;
   return kRomanCalendar;
@@ -124,6 +134,7 @@ String dateLocale(AppLanguage l) => switch (l) {
   AppLanguage.ptPT => 'pt_PT',
   AppLanguage.fr => 'fr',
   AppLanguage.it => 'it',
+  AppLanguage.pl => 'pl',
 };
 
 /// `Locale` do `MaterialApp`: o português de Portugal usa `pt_PT`.
@@ -136,12 +147,14 @@ Locale appLocale(AppLanguage l) =>
 String longDatePattern(AppLanguage l) => switch (l) {
   AppLanguage.en => 'EEEE, MMMM d',
   AppLanguage.fr || AppLanguage.it => 'EEEE d MMMM',
+  AppLanguage.pl => 'EEEE, d MMMM',
   _ => "EEEE, d 'de' MMMM",
 };
 
 String monthYearPattern(AppLanguage l) => switch (l) {
   AppLanguage.en => 'MMMM y',
   AppLanguage.fr || AppLanguage.it => 'MMMM y',
+  AppLanguage.pl => 'LLLL y',
   _ => "MMMM 'de' y",
 };
 
@@ -160,6 +173,8 @@ String contentPath(String file, AppLanguage l) => switch (l) {
   AppLanguage.ptPT => 'assets/conteudo/pt_PT/$file',
   AppLanguage.fr => 'assets/conteudo/fr/$file',
   AppLanguage.it => 'assets/conteudo/it/$file',
+  // TODO(pl) Tarefa 3: conteúdo em polonês (por ora, o inglês)
+  AppLanguage.pl => 'assets/conteudo/en/$file',
 };
 
 const kPrefLocaleMigrated = 'migracao.idioma120';
@@ -200,6 +215,7 @@ AppLanguage? manualLanguage(String? stored) => switch (stored) {
   'ptPT' => AppLanguage.ptPT,
   'fr' => AppLanguage.fr,
   'it' => AppLanguage.it,
+  'pl' => AppLanguage.pl,
   _ => null,
 };
 

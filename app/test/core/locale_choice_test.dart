@@ -89,6 +89,38 @@ void main() {
     expect(manualLanguage('it'), AppLanguage.it);
     expect(AppLanguage.it.name, 'it');
   });
+  test(
+    'polonês: pl_PL vira polonês e Polônia; pl_US e pl_GB, calendário romano',
+    () {
+      expect(choose(const Locale('pl', 'PL')), (AppLanguage.pl, 'PL'));
+      expect(choose(const Locale('pl', 'US')), (AppLanguage.pl, 'ROMANO'));
+      expect(choose(const Locale('pl', 'GB')), (AppLanguage.pl, 'ROMANO'));
+      expect(choose(const Locale('pl')), (AppLanguage.pl, 'ROMANO'));
+    },
+  );
+  test('uk_PL e de_PL viram polonês e Polônia; en_PL segue o en_IT', () {
+    expect(choose(const Locale('uk', 'PL')), (AppLanguage.pl, 'PL'));
+    expect(choose(const Locale('de', 'PL')), (AppLanguage.pl, 'PL'));
+    expect(choose(const Locale('en', 'PL')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('polonês: calendário manual PL, recusa o de fora', () {
+    expect(kPolishCountries, {'PL'});
+    expect(
+      choose(const Locale('pl', 'US'), lang: AppLanguage.pl, country: 'PL'),
+      (AppLanguage.pl, 'PL'),
+    );
+    expect(
+      choose(const Locale('pl', 'PL'), lang: AppLanguage.pl, country: 'XX'),
+      (AppLanguage.pl, 'PL'),
+    );
+  });
+  test('pl: locale do app, datas, nome gravado e pasta de conteúdo', () {
+    expect(appLocale(AppLanguage.pl), const Locale('pl'));
+    expect(dateLocale(AppLanguage.pl), 'pl');
+    expect(manualLanguage('pl'), AppLanguage.pl);
+    expect(AppLanguage.pl.name, 'pl');
+    expect(AppLanguage.values.last, AppLanguage.pl);
+  });
   test('de_DE vira inglês e calendário romano', () {
     expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
   });

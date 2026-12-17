@@ -27,6 +27,12 @@ void main() {
               .listSync()
               .whereType<File>()
               .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
+              // TODO(pl) Tarefa 2: nomes em português do próprio de PL.
+              .where(
+                (f) => !kPolishCountries.any(
+                  (c) => f.path.endsWith('${Platform.pathSeparator}$c.json'),
+                ),
+              )
               // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
               .where(
                 (f) => !kPortugueseCountries.any(

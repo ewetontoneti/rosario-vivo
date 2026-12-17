@@ -16,6 +16,8 @@ String _folder(RosaryVoice voice, AppLanguage lang) => switch (lang) {
   AppLanguage.ptPT => 'ptpt_${voice.name}',
   AppLanguage.fr => 'fr_${voice.name}',
   AppLanguage.it => 'it_${voice.name}',
+  // TODO(pl) Tarefa 3: vozes em polonês (por ora só texto, sem áudio)
+  AppLanguage.pl => 'pl_${voice.name}',
 };
 
 String clipAsset(RosaryStep step, RosaryVoice voice, AppLanguage lang) {
@@ -40,5 +42,7 @@ final esClipsBundledProvider = Provider<bool>((_) => kEsClipsBundled);
 final audioReadyProvider = Provider<bool>((ref) {
   if (!ref.watch(audioPortProvider).available) return false;
   final lang = ref.watch(appLanguageProvider);
+  // TODO(pl) Tarefa 3: polonês fica só no texto até as vozes entrarem.
+  if (lang == AppLanguage.pl) return false;
   return lang == AppLanguage.pt || ref.watch(esClipsBundledProvider);
 });

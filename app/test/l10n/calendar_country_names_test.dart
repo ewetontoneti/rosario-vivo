@@ -5,6 +5,7 @@ import 'package:rosario_vivo/l10n/app_localizations_en.dart';
 import 'package:rosario_vivo/l10n/app_localizations_es.dart';
 import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_it.dart';
+import 'package:rosario_vivo/l10n/app_localizations_pl.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 
 void main() {
@@ -14,6 +15,7 @@ void main() {
     ...kPortugueseCountries,
     ...kFrenchCountries,
     ...kItalianCountries,
+    ...kPolishCountries,
   };
   final langs = <String, AppLocalizations>{
     'pt': AppLocalizationsPt(),
@@ -22,6 +24,7 @@ void main() {
     'en': AppLocalizationsEn(),
     'fr': AppLocalizationsFr(),
     'it': AppLocalizationsIt(),
+    'pl': AppLocalizationsPl(),
   };
   for (final e in langs.entries) {
     test('nomes dos países do calendário em ${e.key}', () {
