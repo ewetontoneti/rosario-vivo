@@ -1,4 +1,3 @@
-import 'dart:ui';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -21,11 +20,11 @@ Future<void> main() async {
   await migrateLegacyLocale(prefs, PlatformDispatcher.instance.locale);
   // Textos que nascem antes da primeira tela, no idioma do app.
   final strings = lookupAppLocalizations(
-    Locale(
+    appLocale(
       resolveLanguage(
         device: PlatformDispatcher.instance.locale,
         manual: manualLanguage(prefs.getString(kPrefLanguage)),
-      ).name,
+      ),
     ),
   );
   LicenseRegistry.addLicense(() async* {

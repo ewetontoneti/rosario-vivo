@@ -286,6 +286,7 @@ class _LanguageTile extends ConsumerWidget {
     final options = <(AppLanguage?, String)>[
       (null, l.languageAuto),
       (AppLanguage.pt, l.languagePt),
+      (AppLanguage.ptPT, l.languagePtPT),
       (AppLanguage.es, l.languageEs),
       (AppLanguage.en, l.languageEn),
     ];
@@ -314,12 +315,16 @@ class _CalendarCountryTile extends ConsumerWidget {
     ref.watch(calendarCountryProvider); // refaz a tela quando a escolha muda
     final choices = ref.read(localeChoicesProvider);
     final current = choices.calendar;
-    final countries = {...kSpanishCountries, ...kEnglishCountries}.toList()
-      ..sort(
-        (a, b) => _plain(
-          l.calendarCountryName(a),
-        ).compareTo(_plain(l.calendarCountryName(b))),
-      );
+    final countries =
+        {
+          ...kSpanishCountries,
+          ...kEnglishCountries,
+          ...kPortugueseCountries,
+        }.toList()..sort(
+          (a, b) => _plain(
+            l.calendarCountryName(a),
+          ).compareTo(_plain(l.calendarCountryName(b))),
+        );
     final options = <(String?, String)>[
       (null, l.calendarAuto),
       (kBrazilCalendar, l.calendarBrazil),

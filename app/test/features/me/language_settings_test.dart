@@ -175,4 +175,71 @@ void main() {
     expect(c2.read(appLanguageProvider), AppLanguage.pt); // celular pt_BR
     expect(c2.read(calendarCountryProvider), 'BR');
   });
+
+  testWidgets('escolher Português (Portugal) muda na hora e Automático volta', (
+    t,
+  ) async {
+    await pumpApp(t);
+    await _openMe(t, 'Eu');
+    await _pick(t, 'Idioma', 'Português (Portugal)');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.language'), 'ptPT');
+    // Texto só do pt-PT: "telemóvel" no lugar de "celular".
+    expect(find.text('Automático (idioma do telemóvel)'), findsNothing);
+    await _reveal(t, 'Idioma');
+    await t.tap(find.text('Idioma'));
+    await t.pumpAndSettle();
+    expect(find.text('Automático (idioma do telemóvel)'), findsOneWidget);
+    await t.tap(find.text('Automático (idioma do telemóvel)'));
+    await t.pumpAndSettle();
+    expect(prefs.getString('pref.language'), isNull);
+    await _reveal(t, 'Idioma');
+    expect(find.text('Automático (idioma do celular)'), findsOneWidget);
+  });
+
+  testWidgets('país PT faz o 13/5 virar Fátima', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2026, 5, 13, 10)),
+      prefs: {'pref.language': 'ptPT', 'pref.calendarCountry': 'BR'},
+    );
+    await _openMe(t, 'Eu');
+    await _pick(t, 'País do calendário', 'Portugal');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.calendarCountry'), 'PT');
+    await _openMe(t, 'Hoje');
+    expect(find.textContaining('Fátima'), findsWidgets);
+  });
+
+  testWidgets('lista de países em português de Portugal traz os 7', (t) async {
+    await pumpApp(t, prefs: {'pref.language': 'ptPT'});
+    await _openMe(t, 'Eu');
+    await _reveal(t, 'País do calendário');
+    await t.tap(find.text('País do calendário'));
+    await t.pumpAndSettle();
+    final seen = <String>{};
+    final names = [
+      'Angola',
+      'Cabo Verde',
+      'Guiné-Bissau',
+      'Moçambique',
+      'Portugal',
+      'São Tomé e Príncipe',
+      'Timor-Leste',
+    ];
+    for (var k = 0; k < 40 && seen.length < names.length; k++) {
+      for (final n in names) {
+        if (find.text(n).evaluate().isNotEmpty) seen.add(n);
+      }
+      await t.drag(
+        find.descendant(
+          of: find.byType(AlertDialog),
+          matching: find.byType(ListView),
+        ),
+        const Offset(0, -150),
+      );
+      await t.pumpAndSettle();
+    }
+    expect(seen, names.toSet());
+  });
 }

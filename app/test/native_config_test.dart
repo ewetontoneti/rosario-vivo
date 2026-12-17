@@ -61,4 +61,28 @@ void main() {
       expect(s, contains(k));
     }
   });
+
+  test('ios_declara_portugues_de_portugal', () {
+    expect(
+      File('ios/Runner/Info.plist').readAsStringSync(),
+      matches(
+        RegExp(
+          r'CFBundleLocalizations</key>\s*<array>[\s\S]*?<string>pt-PT</string>',
+        ),
+      ),
+    );
+  });
+
+  test('android_widget_tem_textos_em_portugues_de_portugal', () {
+    final s = File(
+      'android/app/src/main/res/values-pt-rPT/strings.xml',
+    ).readAsStringSync();
+    for (final k in [
+      'terco_widget_hoje',
+      'terco_widget_gozosos',
+      'terco_widget_desc',
+    ]) {
+      expect(s, contains(k));
+    }
+  });
 }

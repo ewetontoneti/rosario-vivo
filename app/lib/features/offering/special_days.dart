@@ -76,6 +76,13 @@ final Map<String, _MothersRule> _mothersDay = {
   'IE': _motheringSunday,
   'NG': _motheringSunday,
   // MW (15/10 "ou o dia útil seguinte") fica de fora: regra ambígua.
+  // Países de língua portuguesa: 1º domingo de maio.
+  'PT': (d) => _nthSunday(d, 5, 1),
+  'AO': (d) => _nthSunday(d, 5, 1),
+  'MZ': (d) => _nthSunday(d, 5, 1),
+  'CV': (d) => _nthSunday(d, 5, 1),
+  'ST': (d) => _nthSunday(d, 5, 1),
+  // GW (sem fonte) e TL (só a Wikipedia, 3/11) ficam de fora.
   'ES': (d) => _nthSunday(d, 5, 1),
   'AR': (d) => _nthSunday(d, 10, 3),
   'MX': (d) => _fixed(d, 5, 10),

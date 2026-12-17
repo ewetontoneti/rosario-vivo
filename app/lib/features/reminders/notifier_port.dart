@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'dart:ui';
 
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -174,7 +173,7 @@ class FlutterLocalNotifier implements NotifierPort {
 final notifierProvider = Provider<NotifierPort>(
   (ref) => FlutterLocalNotifier(
     channelName: () => lookupAppLocalizations(
-      Locale(ref.read(appLanguageProvider).name),
+      appLocale(ref.read(appLanguageProvider)),
     ).remindersChannelName,
   ),
 );

@@ -725,7 +725,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get languageAuto => 'Automatic (phone language)';
 
   @override
-  String get languagePt => 'Português';
+  String get languagePt => 'Português (Brasil)';
+
+  @override
+  String get languagePtPT => 'Português (Portugal)';
 
   @override
   String get languageEs => 'Español';

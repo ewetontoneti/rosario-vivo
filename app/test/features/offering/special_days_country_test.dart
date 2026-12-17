@@ -117,4 +117,15 @@ void main() {
     }
     expect(isMothersDay('MW', DateTime(2027, 5, 9)), isFalse);
   });
+
+  test('Dia da Mãe em países de língua portuguesa: 1º domingo de maio', () {
+    for (final c in ['PT', 'AO', 'MZ', 'CV', 'ST']) {
+      expect(isMothersDay(c, DateTime(2027, 5, 2)), isTrue, reason: c);
+      expect(isMothersDay(c, DateTime(2027, 5, 9)), isFalse, reason: c);
+    }
+    // Sem fonte conferida: sem convite.
+    for (final c in ['GW', 'TL']) {
+      expect(isMothersDay(c, DateTime(2027, 5, 2)), isFalse, reason: c);
+    }
+  });
 }

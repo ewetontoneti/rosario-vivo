@@ -117,9 +117,7 @@ class ReminderSync {
     }
     if (!s.anyOn || !await port.permissionGranted()) return;
 
-    final l = lookupAppLocalizations(
-      Locale(_ref.read(appLanguageProvider).name),
-    );
+    final l = lookupAppLocalizations(appLocale(_ref.read(appLanguageProvider)));
     final c = _ref.read(clockProvider).now();
     final now = tz.TZDateTime(
       tz.local,

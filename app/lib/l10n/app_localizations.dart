@@ -1316,8 +1316,14 @@ abstract class AppLocalizations {
   /// No description provided for @languagePt.
   ///
   /// In pt, this message translates to:
-  /// **'Português'**
+  /// **'Português (Brasil)'**
   String get languagePt;
+
+  /// No description provided for @languagePtPT.
+  ///
+  /// In pt, this message translates to:
+  /// **'Português (Portugal)'**
+  String get languagePtPT;
 
   /// No description provided for @languageEs.
   ///

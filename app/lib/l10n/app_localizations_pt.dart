@@ -713,7 +713,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get languageAuto => 'Automático (idioma do celular)';
 
   @override
-  String get languagePt => 'Português';
+  String get languagePt => 'Português (Brasil)';
+
+  @override
+  String get languagePtPT => 'Português (Portugal)';
 
   @override
   String get languageEs => 'Español';
@@ -826,6 +829,16 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   String beadOrdinal(int n) {
     return '$n.ª conta';
   }
+
+  @override
+  String get voiceMale => 'Voz masculina (Pedro)';
+
+  @override
+  String get voiceFemale => 'Voz feminina (Joana)';
+
+  @override
+  String get creditsVoices =>
+      'Vozes do terço: Pedro e Joana, geradas com ElevenLabs.';
 
   @override
   String seasonWeek(int n) {

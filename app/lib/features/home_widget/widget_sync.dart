@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:home_widget/home_widget.dart';
 
@@ -139,7 +138,7 @@ class WidgetSync {
         (d) => _ref.read(liturgicalDayProvider(dayKey(d)))?.main.color,
       );
       final l = lookupAppLocalizations(
-        Locale(_ref.read(appLanguageProvider).name),
+        appLocale(_ref.read(appLanguageProvider)),
       );
       await port.save('dias', jsonEncode([for (final d in days) d.toJson()]));
       await port.save(

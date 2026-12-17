@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/core/prefs.dart';
+import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
 import 'package:rosario_vivo/features/reminders/reminder_sync.dart';
@@ -61,6 +62,19 @@ void main() {
       fake.scheduled.values.every((s) => s.title == 'Time for the rosary'),
       isTrue,
     );
+  });
+
+  testWidgets('reminders_resync_on_language_change para pt-PT', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, prefs: {'lembretes.terco': true}, notifier: fake);
+    await _container(
+      t,
+    ).read(localeChoicesProvider).setLanguage(AppLanguage.ptPT);
+    await t.pumpAndSettle();
+    final pt = AppLocalizationsPtPt();
+    expect(fake.scheduled[3000]!.title, pt.reminderRosaryTitle);
+    expect(fake.scheduled[3000]!.body, pt.reminderRosaryBody);
+    expect(fake.scheduled.values.every((s) => s.title.isNotEmpty), isTrue);
   });
 
   testWidgets('o atalho da tela inicial vai para o inglês', (t) async {
