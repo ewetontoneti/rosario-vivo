@@ -374,10 +374,11 @@
   "languageEs": "Español",
   "languageEn": "English",
   "languageFr": "Français",
+  "languageIt": "Italiano",
   "calendarCountryTitle": "País del calendario",
   "calendarAuto": "Automático",
   "calendarBrazil": "Brasil",
   "calendarRoman": "Calendario Romano General",
-  "calendarCountryName": "{code, select, MX{México}CO{Colombia}AR{Argentina}ES{España}PE{Perú}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panamá}UY{Uruguay}PR{Puerto Rico}GQ{Guinea Ecuatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cabo Verde}GW{Guinea-Bisáu}ST{Santo Tomé y Príncipe}TL{Timor Oriental}PH{Filipinas}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Australia}NZ{Nueva Zelanda}GH{Ghana}ZM{Zambia}MW{Malaui}ZA{Sudáfrica}FR{Francia}BE{Bélgica}CH{Suiza}LU{Luxemburgo}HT{Haití}CD{RD Congo}CM{Camerún}CI{Costa de Marfil}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benín}GA{Gabón}CG{Congo-Brazzaville} other{{code}}}",
+  "calendarCountryName": "{code, select, MX{México}CO{Colombia}AR{Argentina}ES{España}PE{Perú}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panamá}UY{Uruguay}PR{Puerto Rico}GQ{Guinea Ecuatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cabo Verde}GW{Guinea-Bisáu}ST{Santo Tomé y Príncipe}TL{Timor Oriental}PH{Filipinas}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Australia}NZ{Nueva Zelanda}GH{Ghana}ZM{Zambia}MW{Malaui}ZA{Sudáfrica}FR{Francia}BE{Bélgica}CH{Suiza}LU{Luxemburgo}HT{Haití}CD{RD Congo}CM{Camerún}CI{Costa de Marfil}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benín}GA{Gabón}CG{Congo-Brazzaville} IT{Italia}SM{San Marino}VA{Vaticano}other{{code}}}",
   "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

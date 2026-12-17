@@ -374,10 +374,11 @@
   "languageEs": "Español",
   "languageEn": "English",
   "languageFr": "Français",
+  "languageIt": "Italiano",
   "calendarCountryTitle": "Pays du calendrier",
   "calendarAuto": "Automatique",
   "calendarBrazil": "Brésil",
   "calendarRoman": "Calendrier romain général",
-  "calendarCountryName": "{code, select, MX{Mexique}CO{Colombie}AR{Argentine}ES{Espagne}PE{Pérou}VE{Venezuela}EC{Équateur}CL{Chili}GT{Guatemala}BO{Bolivie}PY{Paraguay}DO{République dominicaine}HN{Honduras}CR{Costa Rica}SV{Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Porto Rico}GQ{Guinée équatoriale}US{États-Unis}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cap-Vert}GW{Guinée-Bissau}ST{Sao Tomé-et-Principe}TL{Timor oriental}PH{Philippines}NG{Nigéria}IN{Inde}UG{Ouganda}TZ{Tanzanie}KE{Kenya}CA{Canada}GB{Royaume-Uni}IE{Irlande}AU{Australie}NZ{Nouvelle-Zélande}GH{Ghana}ZM{Zambie}MW{Malawi}ZA{Afrique du Sud}FR{France}BE{Belgique}CH{Suisse}LU{Luxembourg}HT{Haïti}CD{RD Congo}CM{Cameroun}CI{Côte d’Ivoire}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Sénégal}TG{Togo}BJ{Bénin}GA{Gabon}CG{Congo-Brazzaville} other{{code}}}",
+  "calendarCountryName": "{code, select, MX{Mexique}CO{Colombie}AR{Argentine}ES{Espagne}PE{Pérou}VE{Venezuela}EC{Équateur}CL{Chili}GT{Guatemala}BO{Bolivie}PY{Paraguay}DO{République dominicaine}HN{Honduras}CR{Costa Rica}SV{Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Porto Rico}GQ{Guinée équatoriale}US{États-Unis}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cap-Vert}GW{Guinée-Bissau}ST{Sao Tomé-et-Principe}TL{Timor oriental}PH{Philippines}NG{Nigéria}IN{Inde}UG{Ouganda}TZ{Tanzanie}KE{Kenya}CA{Canada}GB{Royaume-Uni}IE{Irlande}AU{Australie}NZ{Nouvelle-Zélande}GH{Ghana}ZM{Zambie}MW{Malawi}ZA{Afrique du Sud}FR{France}BE{Belgique}CH{Suisse}LU{Luxembourg}HT{Haïti}CD{RD Congo}CM{Cameroun}CI{Côte d’Ivoire}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Sénégal}TG{Togo}BJ{Bénin}GA{Gabon}CG{Congo-Brazzaville} IT{Italie}SM{Saint-Marin}VA{Vatican}other{{code}}}",
   "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

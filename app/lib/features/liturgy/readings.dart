@@ -17,6 +17,8 @@ String readingRefFor(AppLanguage language, String ref) => switch (language) {
   AppLanguage.es => refEs(ref),
   AppLanguage.en => refEn(ref),
   AppLanguage.fr => refFr(ref),
+  // TODO(it) Tarefa 2: referências em italiano
+  AppLanguage.it => refEn(ref),
 };
 
 enum ReadingKind { first, psalm, second, gospel }

@@ -52,7 +52,7 @@
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
-        "type": "int"
+        "type": "String"
       },
       "set": {
         "type": "String"
@@ -365,5 +365,20 @@
   "audioChannelName": "Rosario in audio",
   "remindersChannelName": "Promemoria di preghiera",
   "sleepMusicLicense": "Musica per dormire",
-  "reportSubject": "Rosário Vivo – errore"
+  "reportSubject": "Rosário Vivo – errore",
+  "widgetToday": "Oggi",
+  "languageTitle": "Lingua",
+  "languageAuto": "Automatica (lingua del telefono)",
+  "languagePt": "Português (Brasil)",
+  "languagePtPT": "Português (Portugal)",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "languageFr": "Français",
+  "languageIt": "Italiano",
+  "calendarCountryTitle": "Paese del calendario",
+  "calendarAuto": "Automatico",
+  "calendarBrazil": "Brasile",
+  "calendarRoman": "Calendario romano generale",
+  "calendarCountryName": "{code, select, MX{Messico}CO{Colombia}AR{Argentina}ES{Spagna}PE{Perù}VE{Venezuela}EC{Ecuador}CL{Cile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{Repubblica Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Porto Rico}GQ{Guinea Equatoriale}US{Stati Uniti}PT{Portogallo}AO{Angola}MZ{Mozambico}CV{Capo Verde}GW{Guinea-Bissau}ST{São Tomé e Príncipe}TL{Timor Est}PH{Filippine}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenya}CA{Canada}GB{Regno Unito}IE{Irlanda}AU{Australia}NZ{Nuova Zelanda}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{Sudafrica}FR{Francia}BE{Belgio}CH{Svizzera}LU{Lussemburgo}HT{Haiti}CD{RD Congo}CM{Camerun}CI{Costa d’Avorio}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Congo-Brazzaville}IT{Italia}SM{San Marino}VA{Vaticano}other{{code}}}",
+  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }
