@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Kreuzzeichen",
+   "texto": "Im Namen des Vaters und des Sohnes und des Heiligen Geistes. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Aufopferung des Rosenkranzes",
+   "texto": "Göttlicher Jesus, wir opfern dir diesen Rosenkranz auf, den wir beten wollen, und betrachten dabei die Geheimnisse unserer Erlösung. Gewähre uns durch die Fürsprache der Jungfrau Maria, der Mutter Gottes und unserer Mutter, die Tugenden, die wir brauchen, um ihn gut zu beten, und die Gnade, die Ablässe dieser heiligen Andacht zu gewinnen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Glaubensbekenntnis",
+   "texto": "Ich glaube an Gott, den Vater, den Allmächtigen, den Schöpfer des Himmels und der Erde, und an Jesus Christus, seinen eingeborenen Sohn, unsern Herrn, empfangen durch den Heiligen Geist, geboren von der Jungfrau Maria, gelitten unter Pontius Pilatus, gekreuzigt, gestorben und begraben, hinabgestiegen in das Reich des Todes, am dritten Tage auferstanden von den Toten, aufgefahren in den Himmel; er sitzt zur Rechten Gottes, des allmächtigen Vaters; von dort wird er kommen, zu richten die Lebenden und die Toten. Ich glaube an den Heiligen Geist, die heilige katholische Kirche, Gemeinschaft der Heiligen, Vergebung der Sünden, Auferstehung der Toten und das ewige Leben. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Vaterunser",
+   "texto": "Vater unser im Himmel, geheiligt werde dein Name. Dein Reich komme. Dein Wille geschehe, wie im Himmel so auf Erden. Unser tägliches Brot gib uns heute. Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern. Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Gegrüßet seist du, Maria",
+   "texto": "Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir. Du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes, Jesus. Heilige Maria, Mutter Gottes, bitte für uns Sünder, jetzt und in der Stunde unseres Todes. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Ehre sei dem Vater",
+   "texto": "Ehre sei dem Vater und dem Sohn und dem Heiligen Geist. Wie im Anfang, so auch jetzt und alle Zeit und in Ewigkeit. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mein Jesus",
+   "texto": "O mein Jesus, verzeih uns unsere Sünden, bewahre uns vor dem Feuer der Hölle und führe alle Seelen in den Himmel, besonders jene, die am meisten deiner Barmherzigkeit bedürfen."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Danksagung",
+   "texto": "Unendlichen Dank sagen wir dir, erhabene Königin, für die Wohltaten, die wir jeden Tag aus deinen freigebigen Händen empfangen. Nimm uns, jetzt und für immer, unter deinen mächtigen Schutz auf, und um dir noch mehr zu danken, grüßen wir dich mit einem Salve Regina."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve Regina",
+   "texto": "Sei gegrüßt, o Königin, Mutter der Barmherzigkeit, unser Leben, unsre Wonne und unsre Hoffnung, sei gegrüßt! Zu dir rufen wir verbannte Kinder Evas. Zu dir seufzen wir trauernd und weinend in diesem Tal der Tränen. Wohlan denn, unsre Fürsprecherin, wende deine barmherzigen Augen uns zu, und nach diesem Elend zeige uns Jesus, die gebenedeite Frucht deines Leibes! O gütige, o milde, o süße Jungfrau Maria!\nV. Bitte für uns, heilige Gottesmutter.\nR. Dass wir würdig werden der Verheißungen Christi. Amen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Ewiger Vater",
+   "texto": "Ewiger Vater, ich opfere dir auf den Leib und das Blut, die Seele und die Gottheit deines über alles geliebten Sohnes, unseres Herrn Jesus Christus, zur Sühne für unsere Sünden und die der ganzen Welt."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Durch sein schmerzhaftes Leiden",
+   "texto": "Durch sein schmerzhaftes Leiden hab Erbarmen mit uns und mit der ganzen Welt."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Heiliger Gott",
+   "texto": "Heiliger Gott, heiliger starker Gott, heiliger unsterblicher Gott, erbarme dich unser und der ganzen Welt."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Die Verkündigung des Engels Gabriel an Maria",
+    "referencia": "Lk 1,26-38"
+   },
+   {
+    "titulo": "Der Besuch Marias bei ihrer Verwandten Elisabet",
+    "referencia": "Lk 1,39-56"
+   },
+   {
+    "titulo": "Die Geburt Jesu in Betlehem",
+    "referencia": "Lk 2,1-20"
+   },
+   {
+    "titulo": "Die Darstellung Jesu im Tempel",
+    "referencia": "Lk 2,22-38"
+   },
+   {
+    "titulo": "Der zwölfjährige Jesus im Tempel: verloren und wiedergefunden",
+    "referencia": "Lk 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Die Taufe Jesu im Jordan",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Die Offenbarung Jesu bei der Hochzeit zu Kana",
+    "referencia": "Joh 2,1-12"
+   },
+   {
+    "titulo": "Die Verkündigung des Reiches Gottes mit dem Ruf zur Umkehr",
+    "referencia": "Mk 1,14-15"
+   },
+   {
+    "titulo": "Die Verklärung Jesu",
+    "referencia": "Lk 9,28-36"
+   },
+   {
+    "titulo": "Die Einsetzung der Eucharistie",
+    "referencia": "Lk 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Die Todesangst Jesu am Ölberg",
+    "referencia": "Lk 22,39-46"
+   },
+   {
+    "titulo": "Die Geißelung Jesu",
+    "referencia": "Joh 19,1"
+   },
+   {
+    "titulo": "Die Dornenkrönung",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Jesus trägt das Kreuz nach Golgota",
+    "referencia": "Joh 19,16-17"
+   },
+   {
+    "titulo": "Die Kreuzigung und der Tod Jesu",
+    "referencia": "Lk 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Die Auferstehung Jesu",
+    "referencia": "Mk 16,1-8"
+   },
+   {
+    "titulo": "Die Himmelfahrt Jesu",
+    "referencia": "Apg 1,6-11"
+   },
+   {
+    "titulo": "Die Herabkunft des Heiligen Geistes auf Maria und die Apostel",
+    "referencia": "Apg 2,1-4"
+   },
+   {
+    "titulo": "Die Aufnahme Marias in den Himmel",
+    "referencia": "Offb 12,1"
+   },
+   {
+    "titulo": "Die Krönung Marias zur Königin des Himmels und der Erde",
+    "referencia": "Offb 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Freudenreicher Rosenkranz",
+  "luminosos": "Lichtreicher Rosenkranz",
+  "dolorosos": "Schmerzhafter Rosenkranz",
+  "gloriosos": "Glorreicher Rosenkranz"
+ }
+}

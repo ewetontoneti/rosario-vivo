@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Weihnachtsnovene",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Gütiger Gott und Vater, in diesen Tagen bereiten wir unser Herz auf die Geburt deines Sohnes Jesus vor. Wie Maria und Josef wollen wir im Glauben warten und mit Freude empfangen. Nimm von uns Hast, Lärm und Selbstsucht, die den Sinn von Weihnachten verdecken. Unser Haus werde ein kleines Betlehem, in dem Jesus Platz findet und niemand draußen bleiben muss. Amen.",
+   "dias": [
+    {
+     "tema": "Das lange Warten",
+     "texto": "Jahrhundertelang wartete das Volk Israel auf den verheißenen Retter. Die Propheten hielten diese Hoffnung wach, auch in Zeiten des Exils und der Trauer. Jesaja kündigte an, dass eine Jungfrau einen Sohn gebären werde, den man Immanuel nennt (Jes 7,14). Gott vergisst seine Verheißungen nicht, auch wenn die Zeit lang scheint. Auch wir kennen das Warten: auf Heilung, auf die Heimkehr eines Kindes, auf Frieden in einer verletzten Familie. Der Advent lehrt uns, nicht zu verzagen, sondern die Lampe brennen zu lassen. Wir beten: Herr, schenke uns Geduld und Hoffnung im Warten, und lass uns dein Kommen in den kleinen Zeichen jedes Tages erkennen."
+    },
+    {
+     "tema": "Maria sagt Ja",
+     "texto": "In Nazaret besuchte der Engel Gabriel eine einfache junge Frau. Gott bat sie um etwas, das sie nicht ganz verstehen konnte: die Mutter des Erlösers zu werden. Maria fragte, dachte nach und antwortete voll Vertrauen: „Siehe, ich bin die Magd des Herrn; mir geschehe nach deinem Wort“ (Lk 1,38). Dieses Ja öffnete Jesus die Tür zur Welt. Auch uns bittet Gott manchmal um etwas, das wir nicht verstehen: eine Veränderung annehmen, für jemanden sorgen, nach einem Verlust neu anfangen. Vertrauen heißt nicht, alles zu wissen, sondern sich dem anzuvertrauen, der uns liebt. Wir beten: Maria, lehre uns, im Alltag Ja zu Gott zu sagen, auch wenn der Weg nicht klar ist."
+    },
+    {
+     "tema": "Josef, der gerechte Mann",
+     "texto": "Josef war Zimmermann in Nazaret und mit Maria verlobt. Als er erfuhr, dass sie ein Kind erwartete, war er verwirrt und wollte sich im Stillen von ihr trennen, um sie nicht bloßzustellen. Im Traum sagte ihm der Engel, er solle sich nicht fürchten, Maria als seine Frau zu sich zu nehmen (Mt 1,20). Josef erwachte und tat, was Gott wollte. Er hat kein Wort hinterlassen, aber ein Beispiel: schützen, sorgen, Verantwortung übernehmen. Er ist Vorbild für Väter, Großväter und alle, die eine Familie mit Treue tragen. Wir beten: Heiliger Josef, hilf uns, Gottes Plan auch dann anzunehmen, wenn er unsere Pläne durchkreuzt."
+    },
+    {
+     "tema": "Der Besuch bei Elisabet",
+     "texto": "Kaum hatte Maria die Botschaft des Engels empfangen, machte sie sich auf den Weg zu ihrer Verwandten Elisabet, die in den Bergen von Judäa lebte (Lk 1,39-56). Sie ging nicht, um sich feiern zu lassen, sondern um zu helfen. Als die beiden Frauen sich begegneten, jubelte das Kind in Elisabets Leib, und Maria sang das Magnificat. Wo Jesus ankommt, entsteht Freude, und wo Menschen einander dienen, wird er gegenwärtig. Vielleicht wartet jemand in unserer Nähe auf einen Besuch, ein Telefonat, ein gutes Wort. Wir beten: Herr, mach uns bereit, anderen entgegenzugehen und deine Freude zu teilen."
+    },
+    {
+     "tema": "Der Weg nach Betlehem",
+     "texto": "Ein Befehl des Kaisers Augustus zwang Josef und die hochschwangere Maria, von Nazaret nach Betlehem zu ziehen, um sich dort eintragen zu lassen (Lk 2,1-5). Es war ein beschwerlicher Weg von mehreren Tagen, ohne Sicherheit, wo sie ankommen würden. Gott machte die Mächtigen zu Werkzeugen seines Plans: Der Retter wurde dort geboren, wo es der Prophet Micha vorausgesagt hatte. Auch unsere Wege verlaufen oft anders, als wir es planen, und Gott begleitet uns dennoch. Wir beten: Herr, sei bei allen, die sich auf den Weg machen müssen, bei Reisenden, Flüchtlingen und Menschen auf der Suche nach einer Bleibe."
+    },
+    {
+     "tema": "Kein Platz in der Herberge",
+     "texto": "In Betlehem fanden Maria und Josef keinen Raum in der Herberge (Lk 2,7). Gottes Sohn kam in Armut zur Welt und wurde in eine Krippe gelegt. Von Anfang an stellt sich Jesus an die Seite derer, für die es keinen Platz gibt: die Armen, die Fremden, die Übersehenen. Weihnachten fragt uns, ob in unserem Herzen und in unserem Haus noch Platz für ihn ist, oft in Gestalt eines Menschen, der Hilfe braucht. Wir beten: Herr Jesus, mach unser Herz weit, damit niemand abgewiesen wird, der an unsere Tür klopft."
+    },
+    {
+     "tema": "Die Hirten",
+     "texto": "Die ersten, denen die Geburt Jesu verkündet wurde, waren Hirten, einfache Menschen, die nachts auf dem Feld ihre Herden hüteten (Lk 2,8-20). Der Engel sagte ihnen: Fürchtet euch nicht, euch ist heute der Retter geboren. Sie machten sich ohne Zögern auf den Weg, fanden das Kind in der Krippe und erzählten allen, was sie gehört hatten. Gott offenbart sich gern den Kleinen und denen, die offen sind. Auch wir dürfen kommen, wie wir sind, und anderen weitersagen, was wir erfahren haben. Wir beten: Herr, schenke uns ein Herz, das schnell auf dein Wort hört und das Gute weitergibt."
+    },
+    {
+     "tema": "Der Gesang der Engel",
+     "texto": "In der Heiligen Nacht sangen die Engel: „Ehre sei Gott in der Höhe und Friede auf Erden den Menschen seiner Gnade“ (Lk 2,14). Seit damals singt die Kirche dieses Lob in jeder Messe. Der Friede, den die Engel verkünden, ist Gottes Geschenk, doch er braucht Menschen, die ihn leben: in der Familie, am Arbeitsplatz, in der Nachbarschaft. Weihnachten ruft uns, Streit zu beenden und den ersten Schritt zur Versöhnung zu tun. Wir beten: Herr, lass deinen Frieden in uns beginnen, damit wir Boten des Friedens für andere werden."
+    },
+    {
+     "tema": "Gott mit uns",
+     "texto": "Der Name Immanuel bedeutet „Gott mit uns“ (Mt 1,23). In der Krippe zeigt sich ein Gott, der nicht fern bleibt, sondern Mensch wird, klein, verletzlich und nah. Er hat unsere Freude und unsere Not geteilt, unseren Hunger, unsere Müdigkeit, unseren Tod. Darum sind wir nie allein. Am Ende dieser Novene danken wir für das Geschenk der Menschwerdung und bitten, dass Jesus in unseren Häusern, Familien und Herzen geboren wird. Wir beten: Herr Jesus, du bist Gott mit uns, bleibe bei uns, heute und alle Tage."
+    }
+   ],
+   "oracaoFinal": "Jesuskind, ewiger Sohn des Vaters, du wolltest arm in Betlehem geboren werden, um uns nahe zu sein. Komm und wohne in unserem Herzen und in unserem Haus. Segne unsere Familien, besonders die Kranken, die Alten, die Einsamen und alle, die dieses Weihnachten mit Wehmut erleben. Gib Brot denen, die hungern, und Frieden denen, die im Krieg leben. Maria, deine Mutter, und Josef, dein Beschützer, mögen uns lehren, dich einfach und herzlich aufzunehmen. Nimm die Bitte an, die wir dir heute vortragen, wenn sie zu unserem Heil dient. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_aparecida",
+   "titulo": "Novene zur Muttergottes von Altötting",
+   "festa": {
+    "mes": 9,
+    "dia": 8
+   },
+   "abertura": "Gott, Vater im Himmel, wir kommen zu dir mit Maria, die seit Jahrhunderten in Altötting verehrt wird. Sie hat auf der Hochzeit zu Kana gesagt: „Was er euch sagt, das tut.“ Lass uns in diesen neun Tagen auf ihren Sohn hören und mit ihr beten, wie die Jünger im Abendmahlssaal. Segne unsere Familien, unsere Heimat und die Kirche. Amen.",
+   "dias": [
+    {
+     "tema": "Ein Ort des Gebets",
+     "texto": "Altötting liegt im Süden Bayerns, an der Alz, und gilt als das wichtigste Marienheiligtum im deutschen Sprachraum. Mitten auf dem Kapellplatz steht die Gnadenkapelle, ein achteckiger Bau, der zu den ältesten Kirchenbauten Bayerns gezählt wird. Seit Jahrhunderten kommen Menschen aus Deutschland, Österreich und anderen Ländern hierher, um zu beten, zu danken und zu bitten. Ein Ort der Stille und des Vertrauens ist kein Zauber, sondern eine Einladung, bei Gott anzukommen. Wir beten: Herr, schenke uns Orte und Zeiten, an denen wir zur Ruhe kommen und dir begegnen."
+    },
+    {
+     "tema": "Das Gnadenbild",
+     "texto": "In der Gnadenkapelle wird eine Marienfigur verehrt, die aus Lindenholz geschnitzt und etwa 64 Zentimeter hoch ist. Sie zeigt Maria mit dem Jesuskind auf dem Arm und stammt nach der Überlieferung aus dem Mittelalter, vermutlich aus dem 14. Jahrhundert. Wegen ihres dunklen Aussehens wird sie oft die „Schwarze Madonna“ genannt. Ein Bild ist nie das Ziel des Gebets, es führt zu dem, den es zeigt: Maria weist stets auf Jesus. Wir beten: Maria, zeige uns Jesus, wie du ihn im Arm trägst, und lehre uns, ihn zu lieben."
+    },
+    {
+     "tema": "Pilger und Votivtafeln",
+     "texto": "Die Wallfahrt nach Altötting reicht bis ins späte Mittelalter zurück; als Ausgangspunkt wird häufig das Jahr 1489 genannt, als nach der Überlieferung ein verunglücktes Kind vor dem Gnadenbild wieder zum Leben kam. Seither bringen die Pilger ihre Sorgen und ihren Dank mit. An den Wänden der Kapelle und der Gänge hängen unzählige Votivtafeln, kleine Bilder und Worte des Dankes für erhörte Gebete. Dank ist selbst ein Gebet. Wir beten: Herr, öffne unsere Augen für das Gute, das du uns schenkst, und lass uns nicht vergessen zu danken."
+    },
+    {
+     "tema": "Was er euch sagt, das tut",
+     "texto": "Bei der Hochzeit zu Kana ging der Wein aus. Maria bemerkte es und sagte zu Jesus: „Sie haben keinen Wein mehr.“ Zu den Dienern sagte sie: „Was er euch sagt, das tut“ (Joh 2,1-12). Das ist ihr Vermächtnis an uns. Sie lenkt nicht auf sich, sondern auf ihren Sohn, und sie sieht auch die kleinen Nöte. Wer ihr vertraut, lernt, auf Jesus zu hören und zu tun, was er sagt. Wir beten: Maria, bring unsere Anliegen vor deinen Sohn und lehre uns, auf sein Wort zu hören."
+    },
+    {
+     "tema": "Unter dem Kreuz",
+     "texto": "Maria hat Jesus bis zum Kreuz begleitet. Der Evangelist Johannes berichtet, dass sie bei Jesus stand, als er starb (Joh 19,25). Dort vertraute Jesus ihr den Jünger an und dem Jünger sie: „Siehe, deine Mutter“ (Joh 19,27). So wurde Maria die Mutter aller, die Jesus nachfolgen. Wer leidet, kann sich bei ihr verstanden fühlen, denn sie kennt Schmerz und Treue. Wir beten: Mutter der Schmerzen, stehe allen bei, die in diesen Tagen Leid tragen, und stärke unseren Glauben in der Dunkelheit."
+    },
+    {
+     "tema": "Im Abendmahlssaal",
+     "texto": "Nach der Himmelfahrt Jesu blieben die Apostel in Jerusalem. Die Apostelgeschichte erzählt, dass sie einmütig im Gebet verharrten, zusammen mit einigen Frauen und mit Maria, der Mutter Jesu (Apg 1,14). So war Maria dabei, als der Heilige Geist über die junge Kirche kam. Papst Johannes Paul II. erinnerte bei seinem Besuch in Altötting 1980 daran und vertraute der Gottesmutter die Kirche an. Wir beten: Maria, bete mit uns um den Heiligen Geist und mache unsere Gemeinden zu Orten des Glaubens und der Einheit."
+    },
+    {
+     "tema": "Mutter der Gnaden",
+     "texto": "Seit Jahrhunderten wird Maria in Altötting als „Mutter der Gnaden“ angerufen. Alle Gnade kommt von Gott, doch Maria ist nach dem Glauben der Kirche diejenige, die uns Jesus geschenkt hat und für uns eintritt. Papst Benedikt XVI., der aus der Nähe stammt, besuchte Altötting 2006 und betete dort. Viele Familien der Region geben diese Frömmigkeit von Generation zu Generation weiter. Wir beten: Maria, Mutter der Gnaden, bewahre unseren Glauben und gib ihn an unsere Kinder und Enkel weiter."
+    },
+    {
+     "tema": "Frieden und Einheit",
+     "texto": "Johannes Paul II. bat Maria in Altötting auch um den Frieden in der Welt und um die Einheit der Christen. Gerade ein Land, das zwei Weltkriege erlebt hat und in dem die Konfessionen lange getrennt waren, kennt den Wert von Versöhnung. Frieden fängt klein an: mit einem Wort der Entschuldigung, mit Geduld, mit Gebet für die, die uns schwerfallen. Wir beten: Königin des Friedens, bitte für uns und für die Völker, damit Gerechtigkeit und Versöhnung wachsen und alle Christen eins werden."
+    },
+    {
+     "tema": "Mein Herz preist den Herrn",
+     "texto": "Zum Abschluss der Novene singen wir mit Maria ihr Danklied: „Meine Seele preist die Größe des Herrn“ (Lk 1,46). Maria weiß, dass alles Große, das ihr geschehen ist, Gott verdankt wird. Auch wir haben allen Grund zum Danken: für das Leben, für den Glauben, für Menschen, die uns tragen. Wer dankbar lebt, wird gelassener und offener für andere. Wir beten: Herr, wir danken dir für Maria, unsere Mutter. Lass uns mit ihr dein Lob singen und deinen Willen tun."
+    }
+   ],
+   "oracaoFinal": "Maria, Mutter der Gnaden von Altötting, Mutter Jesu und unsere Mutter, wir stehen vor dir mit unseren Freuden und Sorgen. Bringe unsere Bitten vor deinen Sohn. Beschütze unsere Familien, tröste die Kranken und Einsamen, stärke die Jugend im Glauben und schenke der Kirche und der Welt Frieden. Lehre uns, Jesus zu hören und zu tun, was er uns sagt. Nimm diese Novene an und erwirke uns, was uns zum Heil dient. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Novene zur Unbefleckten Empfängnis",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Gott, barmherziger Vater, du hast deinem Sohn eine würdige Wohnung bereitet und Maria von Anfang an vor jeder Sünde bewahrt. Wir danken dir für dieses Geschenk. Schau auf uns, die wir mit Schwächen leben, und hilf uns, durch Marias Fürsprache auf dem Weg der Heiligkeit voranzugehen. Amen.",
+   "dias": [
+    {
+     "tema": "Von Anfang an erwählt",
+     "texto": "Bevor die Welt geschaffen wurde, hat Gott an jeden von uns gedacht. Der Brief an die Epheser sagt, dass Gott uns in Christus erwählt hat, damit wir heilig und untadelig vor ihm leben (Eph 1,4). Maria ist das schönste Beispiel dieser Erwählung. Gott hat auch dich und mich aus Liebe gewollt, mit einem Namen und einem Weg. Wir beten: Herr, lass uns verstehen, dass wir gewollt und geliebt sind, und mache uns bereit, unsere Berufung zu leben."
+    },
+    {
+     "tema": "Voll der Gnade",
+     "texto": "Als der Engel Gabriel zu Maria kam, nannte er sie nicht bei ihrem Namen, sondern sagte: „Sei gegrüßt, du Begnadete, der Herr ist mit dir“ (Lk 1,28). Voll der Gnade bedeutet: ganz von Gottes Liebe erfüllt, ohne Raum für die Sünde. Diese Fülle hat Maria nicht aus sich selbst, sondern als Geschenk Gottes im Blick auf die Verdienste ihres Sohnes. Wir beten: Maria, du Begnadete, bitte für uns, damit auch unser Leben von Gottes Gnade erfüllt wird."
+    },
+    {
+     "tema": "Die erste Verheißung",
+     "texto": "Nach dem ersten Sündenfall verließ Gott den Menschen nicht. Er kündigte an, dass zwischen der Schlange und der Frau, zwischen ihren Nachkommen Feindschaft sein werde und dass einer ihr den Kopf zertreten wird (Gen 3,15). Die Kirche hat in diesen Worten schon früh die Verheißung des Erlösers und seiner Mutter gesehen. Gottes Barmherzigkeit ist älter als unsere Schuld. Wir beten: Herr, danke, dass du uns nie aufgibst, und lass uns auf deine Verheißungen vertrauen."
+    },
+    {
+     "tema": "Der Glaube der Kirche",
+     "texto": "Jahrhundertelang glaubten die Christen, dass Maria vom ersten Augenblick ihres Daseins an von der Erbsünde bewahrt war. Am 8. Dezember 1854 verkündete Papst Pius IX. dies feierlich als Glaubenssatz. Marias Reinheit ist kein eigenes Verdienst, sondern ein Geschenk Gottes im Blick auf Jesus Christus, ihren Erlöser. Sie zeigt, was Gottes Gnade am Menschen vollbringen kann. Wir beten: Herr, wir danken dir für dieses Geheimnis. Lass es uns Mut machen, an die Kraft deiner Gnade zu glauben."
+    },
+    {
+     "tema": "Ein reines Herz",
+     "texto": "Jesus sagt: „Selig, die ein reines Herz haben; denn sie werden Gott schauen“ (Mt 5,8). Ein reines Herz meint mehr, als Unreines zu meiden: Es ist ein Herz mit lauteren Absichten, ohne Falschheit, ohne nachgetragenen Groll. Maria hat ein solches Herz. Wer ihr nachfolgt, übt sich im Wahrhaftigen, im Vergeben und im Dienen. Wir beten: Maria, bitte für uns, dass Gott in uns ein reines Herz schafft und wir ihn schon jetzt in den Menschen erkennen."
+    },
+    {
+     "tema": "Die demütige Magd",
+     "texto": "Maria, die Heiligste unter den Geschöpfen, hat sich nie über andere gestellt. Vor dem Engel nannte sie sich „Magd des Herrn“ (Lk 1,38), und in ihrem Lobgesang bekannte sie, dass Gott auf die Niedrigkeit seiner Magd geschaut hat (Lk 1,48). Wahre Größe zeigt sich im Dienen. Wir beten: Maria, lehre uns Demut, damit wir ohne Neid und Stolz dem Nächsten dienen und Gott die Ehre geben."
+    },
+    {
+     "tema": "Die neue Eva",
+     "texto": "Die Kirchenväter verglichen Maria mit Eva. Eva hörte auf die Schlange und verweigerte Gott den Gehorsam; Maria hörte auf den Engel und antwortete im Glauben mit Ja. Darum wird Maria die neue Eva genannt, Mutter aller, die aus Gott leben. Wo Eva Verwirrung stiftete, hat Maria den Weg zum Leben geöffnet. Wir beten: Herr, lass uns wie Maria dein Wort annehmen und dich zu den Menschen bringen."
+    },
+    {
+     "tema": "Mutter von uns allen",
+     "texto": "Vom Kreuz aus sah Jesus seine Mutter und den Jünger, den er liebte, und sagte zu ihm: „Siehe, deine Mutter“ (Joh 19,27). In diesem Augenblick empfing Maria alle Jünger Jesu als Kinder. Ihre Mutterliebe ist nicht verschwunden, sie sorgt weiter für uns. Wer eine Mutter hat, ist nie allein. Wir beten: Maria, unsere Mutter, nimm uns unter deinen Schutz, besonders die Verlassenen, die Kranken und alle, die keine Mutter mehr haben."
+    },
+    {
+     "tema": "Zeichen der Hoffnung",
+     "texto": "Die Offenbarung spricht von einem großen Zeichen am Himmel: einer Frau, mit der Sonne bekleidet, den Mond unter ihren Füßen und einen Kranz von zwölf Sternen auf ihrem Haupt (Offb 12,1). Die Kirche sieht in dieser Frau auch ein Bild für Maria. Sie ist ein Zeichen der Hoffnung: Was Gott an ihr getan hat, will er an uns allen vollenden. Wir beten: Unbefleckt Empfangene, geleite uns auf unserem Weg und lass uns am Ziel bei deinem Sohn ankommen."
+    }
+   ],
+   "oracaoFinal": "Unbefleckt empfangene Jungfrau Maria, Mutter Gottes und unsere Mutter, wir danken dir für dein Ja und für dein Beispiel. Hilf uns, die Sünde zu meiden, das Gute zu wählen und Jesus treu zu folgen. Schütze unsere Familien, stärke die Schwachen und führe uns zum Ziel, das Gott uns bereitet hat. Nimm die Bitten an, die wir dir in dieser Novene anvertrauen, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Novene zum heiligen Antonius",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Gütiger Gott, du hast dem heiligen Antonius eine große Liebe zu deinem Wort und zu den Armen geschenkt. Wir danken dir für sein Beispiel. Schau in diesen neun Tagen auf unsere Anliegen und hilf uns, wie er auf dein Wort zu hören, den Armen zu dienen und im Glauben treu zu bleiben. Amen.",
+   "dias": [
+    {
+     "tema": "Fernando aus Lissabon",
+     "texto": "Antonius wurde um das Jahr 1195 in Lissabon in Portugal geboren und erhielt in der Taufe den Namen Fernando. Er stammte aus einer wohlhabenden Familie und besuchte die Domschule. Schon jung spürte er, dass Gott ihn für etwas anderes rief als für ein Leben in Reichtum und Ansehen, und er trat in ein Kloster der Augustiner-Chorherren ein. Gott beruft jeden von uns, mitten im Alltag. Wir beten: Herr, öffne unser Herz, damit wir deinen Ruf hören und ihm folgen."
+    },
+    {
+     "tema": "Der Mut der Märtyrer",
+     "texto": "In Coimbra lernte Fernando einige Franziskanerbrüder kennen, arme und frohe Männer. 1220 kamen die Leichname von fünf dieser Brüder nach Coimbra, die in Marokko getötet worden waren, weil sie das Evangelium verkündet hatten. Ihr Zeugnis erschütterte Fernando. Er bat, in den Orden aufgenommen zu werden, und nahm den Namen Antonius an. Das Beispiel anderer kann uns den Mut geben, den wir allein nicht hätten. Wir beten: Herr, lass uns durch das Zeugnis der Heiligen im Glauben stärker werden."
+    },
+    {
+     "tema": "Wenn Pläne sich ändern",
+     "texto": "Bruder Antonius reiste als Missionar nach Marokko, erkrankte dort aber schwer und musste umkehren. Auf der Heimfahrt verschlug ein Sturm das Schiff nach Sizilien. Nichts verlief, wie er es geplant hatte. Doch gerade dort begann der Weg, auf dem Gott ihn brauchen wollte. Manchmal sind unsere durchkreuzten Pläne der Anfang von Gottes Plan. Wir beten: Herr, gib uns Gelassenheit, wenn nichts so läuft, wie wir wollten, und das Vertrauen, dass du uns trotzdem führst."
+    },
+    {
+     "tema": "Verborgen und demütig",
+     "texto": "1221 nahm Antonius an einem großen Treffen der Brüder in Assisi teil, bei dem auch Franziskus war. Niemand kannte ihn oder wusste, was er gelernt hatte. Er wurde in eine kleine Einsiedelei bei Montepaolo geschickt, wo er betete und einfache Arbeiten tat. Jahre im Verborgenen sind keine verlorenen Jahre. Wir beten: Herr, lehre uns, im Kleinen treu zu sein, auch wenn niemand es sieht."
+    },
+    {
+     "tema": "Das Wort, das trifft",
+     "texto": "Bei einer Priesterweihe in Forlì fehlte ein Prediger, und die Oberen baten Antonius zu sprechen. Alle waren erstaunt über die Weisheit und die Glut seiner Worte. Von da an wurde er ausgesandt, in Italien und Frankreich zu predigen, und viele fanden durch ihn zum Glauben zurück. Worte, die aus einem betenden Herzen kommen, erreichen Menschen. Wir beten: Herr, gib uns Worte der Wahrheit und des Trostes, wenn wir von dir sprechen."
+    },
+    {
+     "tema": "Freund des Wortes Gottes",
+     "texto": "Antonius kannte die Bibel so gut, dass er sie ganz im Herzen zu tragen schien. Franziskus selbst schrieb ihm einen Brief und erlaubte ihm, den Brüdern Theologie zu lehren, solange der Geist des Gebets nicht erlösche. Wissen ohne Gebet bleibt kalt, Gebet ohne Wissen kann fehlgehen. Die Kirche ehrt ihn deshalb als Kirchenlehrer. Wir beten: Herr, lass uns dein Wort lesen und leben, damit es in uns Frucht bringt."
+    },
+    {
+     "tema": "Vater der Armen",
+     "texto": "Antonius hatte großes Mitleid mit den Armen. In seinen Predigten verteidigte er Menschen, die von Wucherern und ungerechten Eintreibern ausgebeutet wurden, und rief die Reichen zum Teilen auf. Darum entstand schon bald das Brauchtum des „Antoniusbrotes“, durch das viele Gemeinden Bedürftigen helfen. Wer teilt, wird nicht ärmer, sondern reicher. Wir beten: Herr, mach uns aufmerksam für die Not unserer Nächsten und großzügig im Helfen."
+    },
+    {
+     "tema": "Was verloren ging",
+     "texto": "Das Volk ruft den heiligen Antonius an, um verlorene Dinge wiederzufinden. Die Überlieferung erzählt, dass ein Novize ohne Erlaubnis ein Psalmenbuch des Heiligen mitnahm und nach dessen Gebet bewegt wurde, es zurückzugeben. Es gibt aber auch Verluste, die tiefer gehen: Glaube, Frieden, Hoffnung, Vertrauen. Wir beten: Heiliger Antonius, hilf uns, das wiederzufinden, was wir verloren haben, vor allem die Nähe zu Gott und zu den Menschen."
+    },
+    {
+     "tema": "Ein ruhiger Tod",
+     "texto": "Von Arbeit und Krankheit aufgezehrt, starb Antonius am 13. Juni 1231 in der Nähe von Padua im Alter von etwa 36 Jahren. Der Überlieferung nach sagte er den Brüdern kurz vor dem Ende, er sehe seinen Herrn. Schon ein Jahr später wurde er heiliggesprochen. Der Tod eines Heiligen ist kein Ende, sondern ein Heimkommen. Wir beten: Herr, schenke uns ein Leben, das dir gehört, und einen Tod in deinem Frieden."
+    }
+   ],
+   "oracaoFinal": "Heiliger Antonius, Freund der Armen und Prediger des Wortes Gottes, du hast die Menschen zu Christus geführt. Bitte für uns bei Gott. Hilf uns, auf sein Wort zu hören, die Not unserer Mitmenschen zu sehen und das Verlorene wiederzufinden. Trage unsere Bitte vor den Herrn, wenn sie zum Heil unserer Seele dient. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Novene zum heiligen Josef",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Heiliger Josef, Bräutigam der Jungfrau Maria und Beschützer Jesu, wir wählen dich zum Schutzherrn unserer Familie. Du hast Gott still und treu gedient. Lehre uns, auf Gottes Plan zu vertrauen, unsere Arbeit gewissenhaft zu tun und füreinander zu sorgen. Wir bitten dich um deine Fürsprache. Amen.",
+   "dias": [
+    {
+     "tema": "Der gerechte Mann",
+     "texto": "Das Evangelium beschreibt Josef mit einem einzigen Wort: Er war „gerecht“ (Mt 1,19). In der Bibel ist gerecht, wer nach Gottes Willen lebt, aufrichtig und gütig. Als Josef erfuhr, dass Maria ein Kind erwartete, wollte er sie nicht bloßstellen und dachte daran, sich im Stillen von ihr zu trennen. Gerechtigkeit ohne Güte wäre hart gewesen, und er wählte den Weg des Erbarmens. Wir beten: Heiliger Josef, hilf uns, gerecht und milde zu sein, besonders mit denen, die uns enttäuschen."
+    },
+    {
+     "tema": "Gehorsam gegenüber Gottes Traum",
+     "texto": "Im Traum sagte der Engel des Herrn Josef, dass das Kind, das Maria erwartete, vom Heiligen Geist stamme. Als Josef erwachte, tat er, was der Engel ihm befohlen hatte (Mt 1,24). Er diskutierte nicht und stellte keine Bedingungen. Sein Gehorsam war Vertrauen. Es fällt uns schwer, Pläne loszulassen, doch Gott weiß mehr als wir. Wir beten: Heiliger Josef, lehre uns, auf Gottes Zeichen zu achten und bereitwillig zu antworten."
+    },
+    {
+     "tema": "Bräutigam Marias",
+     "texto": "Josef nahm Maria in sein Haus auf und lebte mit ihr in reiner, respektvoller und treuer Liebe. Er war ihr Gefährte in allen Stunden: in der Freude über die Geburt Jesu, auf Reisen, in Schwierigkeiten und in der Arbeit des Alltags. Die Ehe und jede Beziehung leben von Treue, Achtung und gegenseitigem Dienst. Wir beten: Heiliger Josef, segne alle Ehepaare und Familien und hilf ihnen, einander in Liebe zu tragen."
+    },
+    {
+     "tema": "Vater in Betlehem",
+     "texto": "Josef führte Maria nach Betlehem und suchte einen Platz für die Geburt Jesu. Er fand keine Herberge und musste mit einem armen Unterschlupf vorliebnehmen. Dennoch tat er, was er konnte, um Mutter und Kind zu schützen. Ein guter Vater schafft Geborgenheit, auch wenn die Umstände schwierig sind. Wir beten: Heiliger Josef, bitte für alle Eltern, damit sie ihren Kindern Schutz und Liebe geben können, und für alle, die keine Bleibe haben."
+    },
+    {
+     "tema": "Beschützer auf der Flucht",
+     "texto": "Als König Herodes das Kind töten wollte, warnte der Engel Josef im Traum. Er „stand auf, nahm das Kind und seine Mutter und floh in der Nacht nach Ägypten“ (Mt 2,14). Es war eine Flucht in ein fremdes Land, ungewiss und gefährlich. Auch heute müssen Millionen Menschen ihre Heimat verlassen. Wir beten: Heiliger Josef, beschütze Flüchtlinge und Vertriebene, öffne ihnen Türen und die Herzen derer, die sie aufnehmen."
+    },
+    {
+     "tema": "Der Arbeiter von Nazaret",
+     "texto": "Zurück in Nazaret, sorgte Josef mit seiner Arbeit für die Familie. Die Leute nannten Jesus „den Sohn des Zimmermanns“ (Mt 13,55). Mit seinen Händen verdiente er das tägliche Brot und lehrte Jesus das Handwerk. Arbeit ist kein Fluch, sondern Teil unserer Würde, wenn sie gerecht geschieht. Wir beten: Heiliger Josef, bitte für alle, die arbeiten, und für die, die ohne Arbeit sind, und hilf uns, jede Mühe aus Liebe zu tun."
+    },
+    {
+     "tema": "Die Suche im Tempel",
+     "texto": "Als Jesus zwölf Jahre alt war, zog die Familie zum Pascha-Fest nach Jerusalem. Auf dem Rückweg merkten sie, dass der Junge nicht bei ihnen war. Drei Tage lang suchten Josef und Maria ihn voller Sorge und fanden ihn im Tempel (Lk 2,41-52). Auch gute Eltern erleben Angst um ihre Kinder. Wir beten: Heiliger Josef, hilf allen, die um ein Kind bangen oder einen Menschen verloren haben, und lass uns Jesus nie aus den Augen verlieren."
+    },
+    {
+     "tema": "Das Schweigen Josefs",
+     "texto": "Die Evangelien überliefern kein einziges Wort des heiligen Josef. Er sprach durch sein Leben: durch Gehorsam, Arbeit, Schutz und Treue. Sein Schweigen war nicht leer, sondern voll Hören und Gebet. In einer lauten Welt braucht es Stille, um Gottes Stimme zu vernehmen. Wir beten: Heiliger Josef, lehre uns zu schweigen, zu hören und zu tun, was Gott will."
+    },
+    {
+     "tema": "Patron der Kirche und der guten Sterbestunde",
+     "texto": "1870 erklärte Papst Pius IX. den heiligen Josef zum Schutzpatron der ganzen Kirche. Wie er Jesus und Maria in Nazaret beschützt hat, so schützt er heute den Leib Christi, die Kirche. Die Gläubigen rufen ihn auch als Patron einer guten Sterbestunde an, weil er nach der Überlieferung im Beisein von Jesus und Maria gestorben ist. Wir beten: Heiliger Josef, begleite uns im Leben und in der Stunde unseres Todes."
+    }
+   ],
+   "oracaoFinal": "Heiliger Josef, gerechter und treuer Mann, du hast Jesus und Maria beschützt. Beschütze auch unsere Familien, unsere Arbeit und die Kirche. Bitte für alle, die in Not sind, für die Kranken und für die Sterbenden. Trage unsere Anliegen zu Gott, damit wir, wie du, in Treue leben und im Frieden sterben. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Novene zum heiligen Judas Thaddäus",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Herr Jesus, du hast den heiligen Judas Thaddäus zu einem der zwölf Apostel erwählt. Wir danken dir für sein Zeugnis. Hilf uns in diesen neun Tagen, wie er im Glauben fest zu bleiben, in Schwierigkeiten nicht zu verzagen und in deiner Liebe zu bleiben. Amen.",
+   "dias": [
+    {
+     "tema": "Berufen unter den Zwölf",
+     "texto": "Jesus verbrachte eine ganze Nacht im Gebet und wählte am Morgen zwölf Jünger zu Aposteln. Unter ihnen war Judas, der Sohn des Jakobus (Lk 6,16), den Matthäus Thaddäus nennt (Mt 10,3). Jesus ruft nicht nur die Großen und Bekannten, sondern einfache Menschen, wie sie sind. Auch wir sind gerufen. Wir beten: Herr, lass uns dir antworten, wie die Apostel es getan haben."
+    },
+    {
+     "tema": "Ein Name ohne Glanz",
+     "texto": "Lange wurde der heilige Judas Thaddäus wenig beachtet, vielleicht weil sein Name an den Verräter Judas Iskariot erinnert. Die Evangelisten achteten darauf, beide zu unterscheiden. Dennoch war Thaddäus ein treuer Freund Jesu. Gott misst nicht an Berühmtheit, sondern an Treue. Wir beten: Herr, hilf uns, ohne Beifall das Gute zu tun, und bewahre uns vor Neid und Eitelkeit."
+    },
+    {
+     "tema": "Die Frage beim Abendmahl",
+     "texto": "Beim letzten Abendmahl sagte Jesus, dass er sich seinen Jüngern zeigen werde. Judas, nicht der Iskariot, fragte: „Herr, warum willst du dich nur uns offenbaren und nicht der Welt?“ (Joh 14,22). Jesus antwortete: Wer mich liebt, hält an meinem Wort fest, und mein Vater wird ihn lieben; wir werden zu ihm kommen und bei ihm wohnen. Gott wohnt dort, wo man ihn liebt. Wir beten: Herr, mache unser Herz zu deiner Wohnung."
+    },
+    {
+     "tema": "Zeuge der Auferstehung",
+     "texto": "Nach dem Tod Jesu schlossen sich die Apostel aus Angst ein. Doch der Auferstandene erschien ihnen und schenkte ihnen Frieden. Judas Thaddäus gehörte zu denen, die Jesus lebend sahen. Mit Maria und den anderen verharrte er im Gebet und empfing den Heiligen Geist. Wer dem Auferstandenen begegnet ist, wird vom Zweifler zum Zeugen. Wir beten: Herr, stärke unseren Glauben an die Auferstehung."
+    },
+    {
+     "tema": "Bote des Evangeliums",
+     "texto": "Nach Pfingsten zogen die Apostel aus, um Jesus zu verkünden. Der Überlieferung nach predigte Judas Thaddäus in Ländern des Ostens, oft gemeinsam mit dem heiligen Simon, mit dem die Kirche am 28. Oktober sein Fest feiert. Missionar sein heißt nicht nur reisen, sondern Zeugnis geben, wo man lebt. Wir beten: Herr, mache uns zu Boten deiner Liebe in Familie, Beruf und Nachbarschaft."
+    },
+    {
+     "tema": "Bleibt in der Liebe Gottes",
+     "texto": "Die Kirche schreibt dem heiligen Judas den kurzen Brief zu, der seinen Namen im Neuen Testament trägt. Darin ermahnt der Verfasser die Christen, am überlieferten Glauben festzuhalten, und sagt: „Haltet fest an der Liebe Gottes“ (Jud 21). In stürmischen Zeiten gibt der Glaube Halt. Wir beten: Herr, lass uns in deiner Liebe bleiben, wenn Zweifel oder Müdigkeit kommen."
+    },
+    {
+     "tema": "Treu bis zum Ende",
+     "texto": "Nach der Überlieferung gab der heilige Judas Thaddäus sein Leben für Christus als Märtyrer. Die Einzelheiten sind nicht sicher bekannt, doch die Kirche hat ihn immer als treuen Apostel verehrt. Er folgte Jesus nicht nur in guten Tagen, sondern bis zuletzt. Wir beten: Herr, schenke uns die Beharrlichkeit, auf deinem Weg zu bleiben, auch wenn es schwer wird."
+    },
+    {
+     "tema": "Hoffnung in schweren Anliegen",
+     "texto": "Im Lauf der Zeit riefen die Menschen den heiligen Judas Thaddäus in aussichtslosen Lagen an: bei schwerer Krankheit, Schulden, Sorgen in der Familie, schlaflosen Nächten. Diese Verehrung lehrt uns, auch in der Dunkelheit zu hoffen, nicht weil alles gut ausgeht, sondern weil Gott uns trägt. Wir beten: Heiliger Judas Thaddäus, hilf uns, die Hoffnung nicht zu verlieren, und trage unsere Sorgen zu Gott."
+    },
+    {
+     "tema": "Dank und Vertrauen",
+     "texto": "Am Ende dieser Novene wenden wir unser Herz dem Dank zu. Wie oft hat Gott uns schon geholfen! Vieles bleibt unbemerkt: eine abgewendete Gefahr, eine Hilfe zur rechten Zeit, ein Mensch, der uns zur Seite stand. Wer dankt, vertraut auch für morgen. Wir beten: Herr, wir danken dir für alles Gute. Gib uns die Gnade, in jeder Lage auf dich zu vertrauen."
+    }
+   ],
+   "oracaoFinal": "Heiliger Judas Thaddäus, Apostel und treuer Freund Jesu, bitte für uns, die wir in Not zu dir kommen. Hilf uns, den Willen des Vaters anzunehmen, in der Liebe Gottes zu bleiben und die Hoffnung nie zu verlieren. Trage unsere Bitten zu Gott und erwirke uns Frieden. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Novene zur heiligen Rita von Cascia",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Gott, du hast der heiligen Rita die Gnade geschenkt, dich als Tochter, Ehefrau, Mutter, Witwe und Ordensfrau zu lieben. Wir danken dir für ihr Beispiel. Hilf uns in diesen neun Tagen, wie sie zu vergeben, Frieden zu stiften und im Leid auf dich zu vertrauen. Amen.",
+   "dias": [
+    {
+     "tema": "Eine Kindheit im Gebet",
+     "texto": "Rita wurde um 1381 in Roccaporena geboren, einem kleinen Dorf in den Bergen nahe Cascia in Italien. Die Überlieferung erzählt, dass ihre Eltern schon älter waren und sie als Geschenk Gottes empfingen. Von klein auf liebte sie das Gebet. Die ersten Jahre prägen unser Leben. Wir beten: Herr, segne die Kinder und alle, die sie im Glauben erziehen."
+    },
+    {
+     "tema": "Die geduldige Ehefrau",
+     "texto": "Als junge Frau heiratete Rita nach damaliger Sitte, auf Wunsch ihrer Eltern, Paolo Mancini. Der Überlieferung nach war ihr Mann jähzornig und manchmal gewalttätig. Rita antwortete mit Geduld, Gebet und Güte, und mit der Zeit änderte er sich. Die Kirche empfiehlt niemandem, Gewalt zu ertragen; wer bedroht wird, soll Hilfe suchen. Doch Ritas Güte zeigt die Kraft der Liebe. Wir beten: Herr, schenke allen Eheleuten Frieden, Geduld und Gewaltfreiheit."
+    },
+    {
+     "tema": "Die hingebungsvolle Mutter",
+     "texto": "Rita und Paolo hatten zwei Söhne. Sie zog sie liebevoll auf und lehrte sie, Gott zu achten. Wie jede Mutter sorgte sie sich um die Gefahren, die ihre Kinder umgaben, besonders in einer Zeit der Gewalt. Mütter und Väter tragen ihre Kinder im Gebet. Wir beten: Herr, beschütze alle Kinder und gib den Eltern Weisheit und Kraft."
+    },
+    {
+     "tema": "Die Vergebung, die befreit",
+     "texto": "Eines Tages wurde Paolo ermordet, Opfer der Fehden zwischen Familien. Rita wurde Witwe und litt unendlich. Damals war Rache üblich, doch Rita vergab den Mördern ihres Mannes und fürchtete, ihre Söhne könnten Rache nehmen. Vergebung befreit auch den, der vergibt. Wir beten: Herr, gib uns die Kraft zu vergeben, wo es schwerfällt, und heile unsere Verletzungen."
+    },
+    {
+     "tema": "Friedensstifterin",
+     "texto": "Als Witwe und ohne ihre Söhne wollte Rita in das Kloster der Augustinerinnen von Santa Maria Maddalena in Cascia eintreten. Der Überlieferung nach wurde sie zunächst abgewiesen, unter anderem wegen der Feindschaft ihrer Familie. Sie setzte sich für die Versöhnung ein, und dann wurde sie aufgenommen. Frieden stiften kostet Mühe, ist aber ein Auftrag Jesu. Wir beten: Herr, mache uns zu Menschen, die Streit schlichten."
+    },
+    {
+     "tema": "Das Leben im Kloster",
+     "texto": "Im Kloster lebte Rita etwa vierzig Jahre in Gebet, Arbeit und Gehorsam nach der Regel des heiligen Augustinus. Die Überlieferung berichtet, dass die Oberin sie prüfen wollte und ihr auftrug, einen trockenen Stock zu gießen, was sie ohne Widerrede tat. Wer geduldig gehorcht, gewinnt innere Freiheit. Wir beten: Herr, lehre uns, treu zu sein in den kleinen Dingen, auch wenn sie sinnlos erscheinen."
+    },
+    {
+     "tema": "Der Dorn des Kreuzes",
+     "texto": "Rita verehrte das Leiden Jesu. Der Überlieferung nach empfing sie nach einer Predigt über die Passion beim Gebet vor dem Kruzifix eine Wunde an der Stirn, wie von einem Dorn der Dornenkrone, an der sie lange litt. Wer mit dem Gekreuzigten verbunden ist, findet Sinn im Schmerz. Wir beten: Herr Jesus, lass uns unser Kreuz im Vertrauen tragen und bei dir Trost finden."
+    },
+    {
+     "tema": "Die Rose im Winter",
+     "texto": "Die Überlieferung erzählt, dass Rita, schon krank, eine Verwandte bat, ihr eine Rose aus dem Garten ihres Elternhauses in Roccaporena zu bringen. Es war Winter, und doch fand die Verwandte eine blühende Rose. Dieses Bild erinnert uns, dass Gott in Zeiten der Kälte Zeichen der Hoffnung schenkt. Wir beten: Herr, lass uns in schweren Zeiten Zeichen deiner Nähe erkennen."
+    },
+    {
+     "tema": "Heilige der aussichtslosen Anliegen",
+     "texto": "Rita starb am 22. Mai 1457 im Kloster von Cascia. Seitdem pilgern viele zu ihrem Grab. 1900 wurde sie von Papst Leo XIII. heiliggesprochen. Das Volk nennt sie die Heilige der aussichtslosen Anliegen, weil sie selbst Leid, Vergebung und Frieden erfahren hat. Wir beten: Heilige Rita, bitte für uns und trage unsere Sorgen zu Gott, der alles vermag."
+    }
+   ],
+   "oracaoFinal": "Heilige Rita, Vorbild als Ehefrau, Mutter, Witwe und Ordensfrau, du hast vergeben und Frieden gestiftet. Bitte für uns bei Gott, damit wir in Not nicht verzagen. Trage unsere Anliegen zu ihm, besonders die, die uns aussichtslos scheinen, und erwirke uns Kraft und Vertrauen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Novene zu Unserer Lieben Frau von der Wundertätigen Medaille",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "O Maria, ohne Sünde empfangen, bitte für uns, die wir zu dir unsere Zuflucht nehmen. Mutter Gottes und unsere Mutter, du hast der heiligen Katharina Labouré die Wundertätige Medaille anvertraut. Wir kommen zu dir mit unseren Bitten und Danksagungen. Führe uns zu Jesus. Amen.",
+   "dias": [
+    {
+     "tema": "Ein Mädchen ohne Mutter",
+     "texto": "Catherine Labouré wurde 1806 in einer Bauernfamilie in Frankreich geboren. Mit neun Jahren starb ihre Mutter. Der Überlieferung nach nahm das Mädchen in diesem Schmerz ein Bild Mariens und bat sie, ihre Mutter zu sein. Wer Maria zur Mutter hat, ist nie verwaist. Wir beten: Maria, sei Mutter aller, die um einen lieben Menschen trauern."
+    },
+    {
+     "tema": "Die Mutter kommt entgegen",
+     "texto": "1830 sah die junge Schwester Catherine in der Kapelle der Barmherzigen Schwestern in der Rue du Bac in Paris die Gottesmutter. Nach ihrem Bericht sprach Maria gütig mit ihr und vertraute ihr eine Aufgabe an. Die Kirche hat diese Erscheinungen anerkannt. Gott lässt sich von den Kleinen finden. Wir beten: Maria, komm unserem Leben entgegen und lehre uns Vertrauen."
+    },
+    {
+     "tema": "Hände voller Gnaden",
+     "texto": "Am 27. November 1830 sah die heilige Catherine Maria mit ausgestreckten Händen, aus denen Lichtstrahlen fielen. Nach ihrem Bericht erklärte Maria, dass diese Strahlen die Gnaden sind, die sie für die Menschen erwirkt, die darum bitten. Alle Gnade kommt von Gott, doch Maria vermittelt sie durch ihre Fürsprache. Wir beten: Maria, erbitte für uns die Gnaden, die wir am meisten brauchen."
+    },
+    {
+     "tema": "Ohne Sünde empfangen",
+     "texto": "Um das Bild, das Catherine sah, standen die Worte: „O Maria, ohne Sünde empfangen, bitte für uns, die wir zu dir unsere Zuflucht nehmen.“ Vierundzwanzig Jahre später, 1854, verkündete die Kirche das Dogma von der Unbefleckten Empfängnis. Das Gebet auf der Medaille kam also schon vor. Wir beten: Maria, du Unbefleckte, bitte für uns, die wir zu dir kommen."
+    },
+    {
+     "tema": "Das Böse besiegt",
+     "texto": "Auf dem Bild der Medaille steht Maria auf der Erdkugel und zertritt den Kopf einer Schlange. Das erinnert an die Verheißung Gottes am Anfang der Geschichte, als er Feindschaft zwischen der Schlange und der Frau ankündigte. Das Böse ist stark, doch Christus hat es besiegt. Wir beten: Herr, bewahre uns vor dem Bösen und stärke uns in jeder Versuchung."
+    },
+    {
+     "tema": "Unter dem Kreuz",
+     "texto": "Auf der Rückseite der Medaille steht der Buchstabe M, der Anfangsbuchstabe von Maria, mit einem Kreuz verbunden. Das Zeichen erinnert daran, dass Maria immer eng mit Jesus verbunden war, besonders auf Golgota. Das Evangelium sagt: „Bei dem Kreuz Jesu standen seine Mutter“ (Joh 19,25). Wir beten: Maria, hilf uns, im Leid bei Jesus zu bleiben."
+    },
+    {
+     "tema": "Die zwei Herzen",
+     "texto": "Unter dem M sind auf der Medaille zwei Herzen zu sehen: das Herz Jesu, von Dornen umgeben, und das Herz Mariens, von einem Schwert durchbohrt. Das Schwert erinnert an die Weissagung des greisen Simeon: „Dir selbst wird ein Schwert durch die Seele dringen“ (Lk 2,35). Beide Herzen schlagen aus Liebe zu uns. Wir beten: Herz Jesu und Herz Mariens, erbarmt euch unser."
+    },
+    {
+     "tema": "Zwölf Sterne",
+     "texto": "Um das M und die beiden Herzen stehen zwölf Sterne. Sie erinnern an die zwölf Apostel, das Fundament der Kirche, und an die Frau der Offenbarung mit der Krone aus zwölf Sternen (Offb 12,1). Maria ist Mutter der Kirche. Wir beten: Maria, Mutter der Kirche, beschütze alle, die Jesus nachfolgen, und führe uns zur Einheit."
+    },
+    {
+     "tema": "Ein Zeichen, kein Talisman",
+     "texto": "Die Medaille wurde 1832 geprägt und verbreitete sich rasch während einer schweren Epidemie in Paris. Weil viele Gnaden ihrer Fürsprache zugeschrieben wurden, nannte das Volk sie die Wundertätige Medaille. Sie ist ein Sakramentale, also ein heiliges Zeichen, das zum Gebet und zum Vertrauen einlädt, kein Glücksbringer. Wer sie trägt, will Maria nachahmen. Wir beten: Maria, hilf uns, dein Zeichen im Vertrauen und in der Tat zu leben."
+    }
+   ],
+   "oracaoFinal": "O Maria, ohne Sünde empfangen, Mutter der Gnaden, du hast uns ein Zeichen deiner Liebe geschenkt. Bitte für uns bei deinem Sohn. Beschütze unsere Familien, heile die Kranken und tröste die Betrübten. Erwirke uns die Gnaden, die wir in dieser Novene erbitten, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Novene zu Unserer Lieben Frau vom Berg Karmel",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Jungfrau Maria, Unsere Liebe Frau vom Berg Karmel, Mutter und Schwester aller, die in der Gegenwart Gottes leben wollen, wir kommen zu dir. Lehre uns, wie du das Wort Gottes im Herzen zu bewahren und im Gebet treu zu sein. Begleite uns in diesen neun Tagen zu deinem Sohn. Amen.",
+   "dias": [
+    {
+     "tema": "Der Berg Karmel",
+     "texto": "Der Karmel ist ein Bergzug im Heiligen Land nahe dem Meer, in der Bibel für seine Schönheit bekannt und als Ort des Gebets. Dort verteidigte der Prophet Elija den Glauben an den einen wahren Gott, als das Volk zwischen Gott und den Götzen schwankte (1 Kön 18). Der Karmel erinnert uns, dass wir Orte der Stille und des Glaubens brauchen. Wir beten: Herr, lass uns in der Hektik des Alltags Raum für das Gebet finden."
+    },
+    {
+     "tema": "Die kleine Wolke",
+     "texto": "Nach langer Dürre stieg Elija auf den Gipfel des Karmel und betete, das Gesicht zwischen den Knien. Er schickte seinen Diener siebenmal, nach dem Meer zu schauen. Beim siebten Mal sah dieser „eine Wolke, klein wie eine Menschenhand“ (1 Kön 18,44), die aus dem Meer aufstieg, und bald kam der Regen. Die Tradition sieht in der kleinen Wolke ein Bild für Maria, durch die der Erlöser kommt. Wir beten: Maria, du kleine Wolke der Hoffnung, bringe auch uns Gottes Segen."
+    },
+    {
+     "tema": "Die Einsiedler vom Karmel",
+     "texto": "Ende des 12. Jahrhunderts ließen sich Christen als Einsiedler auf dem Berg Karmel nieder, inspiriert vom Beispiel Elijas. Sie lebten im Gebet und betrachteten Tag und Nacht das Gesetz des Herrn. Sie bauten dort eine kleine Kapelle zu Ehren Marias. So entstand der Karmelitenorden, der Maria besonders verehrt. Wir beten: Herr, lass uns im Gebet verwurzelt bleiben, wo immer wir leben."
+    },
+    {
+     "tema": "Maria, Lehrerin des Gebets",
+     "texto": "Die Karmeliten haben in Maria immer das Vorbild des Gebetslebens gesehen. Das Evangelium sagt, dass sie „alles, was geschehen war, in ihrem Herzen bewahrte und darüber nachdachte“ (Lk 2,19). Maria verstand nicht sofort alles, aber sie bewahrte es und trug es vor Gott. Beten heißt, Gottes Wirken im Leben zu betrachten. Wir beten: Maria, lehre uns beten, wie du es getan hast."
+    },
+    {
+     "tema": "Das Kleid Marias",
+     "texto": "Das Skapulier ist ein Teil des Ordensgewandes der Karmeliten, ein Tuch, das über die Schultern getragen wird. Im Lauf der Zeit erlaubte die Kirche auch den Laien, es in kleiner Form zu tragen, als Zeichen der Zugehörigkeit zur Familie Marias. Der Überlieferung nach ist es ein Zeichen ihres Schutzes. Wir beten: Maria, hülle uns in deinen Schutz und lass uns Jesus nachfolgen."
+    },
+    {
+     "tema": "Eine Lebensverpflichtung",
+     "texto": "Das Skapulier ist ein Sakramentale, ein von der Kirche gebilligtes heiliges Zeichen, das uns bereit macht, Gottes Gnade zu empfangen. Es ist kein Amulett und keine automatische Heilsgarantie. Wer es trägt, verpflichtet sich, ein christliches Leben zu führen, zu beten und Maria nachzuahmen. Wir beten: Herr, lass das Zeichen, das wir tragen, zum Ausdruck unseres Lebens werden."
+    },
+    {
+     "tema": "Heilige des Karmel",
+     "texto": "Die Karmelfamilie hat der Kirche große Heilige geschenkt. Teresa von Ávila erneuerte im 16. Jahrhundert das Karmelitenleben und lehrte, dass Gebet ein Gespräch unter Freunden ist mit dem, von dem wir wissen, dass er uns liebt. Johannes vom Kreuz zeigte den Weg zur inneren Vereinigung mit Gott. Therese von Lisieux wählte den kleinen Weg des Vertrauens. Wir beten: Herr, lass uns von den Heiligen des Karmel das Beten lernen."
+    },
+    {
+     "tema": "Blume des Karmel",
+     "texto": "Die Karmeliten nennen Maria „Blume des Karmel“ und „Meerstern“. Blume, weil sie die Schönste aller Geschöpfe ist, ganz rein und voll Gnade. Meerstern, weil sie den Seefahrern in der Nacht den Weg weist und ihnen hilft, den Hafen zu erreichen. Auch wir brauchen Orientierung auf dem Meer des Lebens. Wir beten: Meerstern, leite uns sicher zu Jesus."
+    },
+    {
+     "tema": "Dem Ziel entgegen",
+     "texto": "Die Tradition des Karmel hat Maria immer die Sterbestunde und die Läuterung der Seelen anvertraut. Die Gläubigen, die das Skapulier tragen, bitten sie, sie bis zum Ende zu begleiten und ihrem Sohn zu übergeben. Die Kirche lehrt uns, auch für die Verstorbenen zu beten. Wir beten: Maria, begleite uns in der Stunde des Todes und führe uns zu Gott, und tritt für unsere Verstorbenen ein."
+    }
+   ],
+   "oracaoFinal": "Unsere Liebe Frau vom Berg Karmel, Blume des Karmel und Meerstern, wir danken dir für deine Nähe. Lehre uns beten, schütze unsere Familien und führe uns zu Jesus. Bitte für uns und für unsere Verstorbenen und erwirke uns die Gnaden, die wir in dieser Novene erbitten, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Novene zu Unserer Lieben Frau von Fatima",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Jungfrau Maria, Unsere Liebe Frau von Fatima, Königin des Rosenkranzes, du hast drei einfache Kinder besucht, um die Welt zu Gebet und Umkehr zu rufen. Wir kommen zu dir mit unseren Sorgen und unserem Dank. Lehre uns, den Rosenkranz zu beten, und führe uns zu Jesus. Amen.",
+   "dias": [
+    {
+     "tema": "Drei Hirtenkinder",
+     "texto": "1917 hüteten in einem armen Dorf in Portugal namens Fatima drei Kinder Schafe: die zehnjährige Lúcia und ihre Cousins Francisco, neun, und Jacinta, sieben Jahre alt. Sie konnten nicht lesen und stammten aus einfachen Familien. Gott wählt oft die Kleinen. Wir beten: Herr, mach unser Herz einfach, damit es deine Botschaft empfangen kann."
+    },
+    {
+     "tema": "Fürchtet euch nicht",
+     "texto": "Am 13. Mai 1917 sahen die Kinder in der Cova da Iria eine Frau in Weiß, heller als die Sonne. Nach dem Bericht Lúcias waren ihre ersten Worte beruhigend: Sie sollten keine Angst haben. Die Gottesmutter lud sie ein, wiederzukommen, und bat um Gebet. Wer Gott begegnet, erfährt zuerst Frieden. Wir beten: Herr, nimm unsere Ängste von uns und lass uns auf dich vertrauen."
+    },
+    {
+     "tema": "Der Rosenkranz jeden Tag",
+     "texto": "Bei allen Erscheinungen bat die Gottesmutter, jeden Tag den Rosenkranz für den Frieden in der Welt und das Ende des Krieges zu beten. Im Oktober stellte sie sich als Frau vom Rosenkranz vor. Der Rosenkranz ist ein einfaches Gebet, bei dem wir mit Maria das Leben Jesu betrachten. Wir beten: Maria, lehre uns, den Rosenkranz mit dem Herzen zu beten."
+    },
+    {
+     "tema": "Umkehr und Buße",
+     "texto": "Die Botschaft von Fatima wiederholt den Ruf des Evangeliums: „Kehrt um und glaubt an das Evangelium“ (Mk 1,15). Maria bat um Gebet und Opfer für die Bekehrung der Sünder und darum, Gott nicht mehr zu beleidigen. Buße heißt, das Herz wieder auf Gott auszurichten und in kleinen Opfern Liebe zu zeigen. Wir beten: Herr, schenke uns den Mut zur Umkehr und die Bereitschaft, Gutes zu tun."
+    },
+    {
+     "tema": "Das Unbefleckte Herz",
+     "texto": "In Fatima sprach die Gottesmutter von ihrem Unbefleckten Herzen und bat die Gläubigen, sich ihm zu weihen. Das Herz Mariens ist ihre mütterliche Liebe, ganz Gott hingegeben und voll Zärtlichkeit für ihre Kinder. Sich ihr zu weihen heißt, sich ihrer Führung anzuvertrauen, damit sie uns zu Jesus bringt. Wir beten: Maria, nimm uns in dein Herz auf und führe uns zu deinem Sohn."
+    },
+    {
+     "tema": "Der heilige Francisco Marto",
+     "texto": "Francisco war ein ruhiger Junge, der gern allein betete. Nach den Erscheinungen wollte er vor allem den Herrn trösten, den er traurig über die Sünden der Welt gesehen hatte. Er verbrachte Stunden vor dem Tabernakel. Er starb 1919 mit zehn Jahren an einer Krankheit. 2017 wurde er von Papst Franziskus heiliggesprochen. Wir beten: Herr, lass uns dich trösten, wie Francisco es tat, durch Anbetung und Liebe."
+    },
+    {
+     "tema": "Die heilige Jacinta Marto",
+     "texto": "Jacinta war die Jüngste der drei, fröhlich und lebhaft. Nach den Erscheinungen wurde sie sehr großherzig. Sie hatte tiefes Mitgefühl mit den Sündern und betete und opferte für ihre Rettung. Sie betete auch für den Papst. Sie starb 1920 mit neun Jahren nach schwerer Krankheit und wurde 2017 zusammen mit ihrem Bruder heiliggesprochen. Wir beten: Herr, gib uns ein weites Herz für alle Menschen."
+    },
+    {
+     "tema": "Lúcia, lange Treue",
+     "texto": "Lúcia lebte viele Jahre länger als ihre Cousins. Sie wurde Ordensfrau und später Karmelitin in Coimbra, wo sie im Gebet lebte, bis sie 2005 im Alter von fast 98 Jahren starb. Aus Gehorsam schrieb sie ihre Erinnerungen an die Erscheinungen nieder. Treue ist ein langer Weg, der Tag für Tag gegangen wird. Wir beten: Herr, schenke uns Beständigkeit im Glauben bis zum Ende."
+    },
+    {
+     "tema": "Das Zeichen und der Friede",
+     "texto": "Am 13. Oktober 1917 versammelte sich eine große Menschenmenge in der Cova da Iria bei Regen. Viele Zeugen berichteten, die Sonne habe sich zu drehen und am Himmel zu bewegen geschienen, ein Ereignis, das Gläubige und Skeptiker beeindruckte. Die Kirche hat die Erscheinungen als glaubwürdig anerkannt, ohne zur Annahme zu verpflichten. Das Entscheidende ist die Botschaft: Gebet, Umkehr und Frieden. Wir beten: Maria, Königin des Friedens, bitte für die Welt."
+    }
+   ],
+   "oracaoFinal": "Unsere Liebe Frau von Fatima, Königin des Rosenkranzes, du hast uns zu Gebet und Umkehr gerufen. Bitte für uns bei Gott. Hilf uns, jeden Tag den Rosenkranz zu beten, den Frieden zu suchen und deinem Sohn zu folgen. Erwirke uns die Gnaden, die wir in dieser Novene erbitten, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Novene zum Heiligsten Herzen Jesu",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Herr Jesus, du hast uns bis zum Äußersten geliebt und uns dein offenes Herz gezeigt. Hier sind wir vor dir. Wir bringen dir unsere Müdigkeit, unsere Sorgen und unsere Dankbarkeit. Lehre uns, mit deinem Herzen zu lieben, und mache unser Herz sanft und demütig wie das deine. Amen.",
+   "dias": [
+    {
+     "tema": "Die geöffnete Seite",
+     "texto": "Als Jesus am Kreuz schon gestorben war, „stieß ein Soldat mit der Lanze in seine Seite, und sogleich floss Blut und Wasser heraus“ (Joh 19,34). Die Heiligen der Kirche sahen in der geöffneten Seite die Quelle der Sakramente: das Wasser der Taufe und das Blut der Eucharistie. Das Herz Jesu ist Zeichen seiner Liebe bis zum Letzten. Wir beten: Herz Jesu, Quelle des Lebens, erbarme dich unser."
+    },
+    {
+     "tema": "Sanft und demütig",
+     "texto": "Jesus sagt: „Kommt alle zu mir, die ihr euch plagt und schwere Lasten zu tragen habt; ich will euch Ruhe verschaffen. Lernt von mir; denn ich bin gütig und von Herzen demütig“ (Mt 11,28-29). Es ist die einzige Stelle im Evangelium, an der Jesus sein Herz beschreibt: sanft und demütig. Bei ihm dürfen wir ausruhen. Wir beten: Jesus, sanft und demütig von Herzen, bilde unser Herz nach deinem Herzen."
+    },
+    {
+     "tema": "Mitleid mit den Menschen",
+     "texto": "Das Evangelium erzählt, dass Jesus beim Anblick der Menschenmenge Mitleid hatte, „denn sie waren müde und erschöpft wie Schafe, die keinen Hirten haben“ (Mt 9,36). Das Herz Jesu ist vom Leid der Menschen berührt. Er heilte Kranke, tröstete Trauernde und nahm Sünder auf. Wir beten: Herz Jesu, schau auf die Müden und Verlassenen und lass uns Werkzeuge deines Mitleids sein."
+    },
+    {
+     "tema": "Der gute Hirte",
+     "texto": "Jesus stellte sich als guter Hirte vor: „Der gute Hirt gibt sein Leben hin für die Schafe“ (Joh 10,11). Er kennt jedes Schaf beim Namen, sucht das verlorene und trägt es auf den Schultern. Das Herz Jesu schlägt für jeden von uns. Wir beten: Guter Hirte, suche uns, wenn wir uns verirren, und bringe uns heim."
+    },
+    {
+     "tema": "Der Vater, der entgegenläuft",
+     "texto": "Um zu zeigen, wie das Herz Gottes ist, erzählte Jesus vom Sohn, der das Haus verließ und alles verschwendete. Als er heimkehrte, „sah ihn der Vater schon von weitem, und er hatte Mitleid, lief ihm entgegen, fiel ihm um den Hals und küsste ihn“ (Lk 15,20). Gott wartet nicht mit Vorwürfen, sondern mit offenen Armen. Wir beten: Vater, danke für deine Barmherzigkeit. Lass uns immer heimkehren dürfen."
+    },
+    {
+     "tema": "Das Herz in der Eucharistie",
+     "texto": "In der Nacht, in der er ausgeliefert wurde, nahm Jesus das Brot und sagte: „Das ist mein Leib, der für euch hingegeben wird“ (Lk 22,19). In der Eucharistie schenkt sich das Herz Jesu jeden Tag neu. Er ist wirklich gegenwärtig und wartet im Tabernakel. Wir beten: Herr Jesus, lass uns dich in der Eucharistie mit Liebe empfangen und anbeten."
+    },
+    {
+     "tema": "Die heilige Margareta Maria",
+     "texto": "Im 17. Jahrhundert empfing die heilige Margareta Maria Alacoque, eine Ordensfrau der Heimsuchung in Paray-le-Monial in Frankreich, Offenbarungen, in denen Jesus ihr sein Herz zeigte, brennend vor Liebe zu den Menschen und von so wenigen geliebt. Daraus entwickelte sich die Verehrung des Herzens Jesu, die die Kirche verbreitet hat. Wir beten: Herr, lass uns deine Liebe erwidern und sie bezeugen."
+    },
+    {
+     "tema": "Trösten und wiedergutmachen",
+     "texto": "Wiedergutmachen heißt, dort Liebe zu schenken, wo Gleichgültigkeit war, und mit Gutem auszugleichen, was das Böse zerstört hat. Wenn wir die Welt von Gewalt, Verachtung des Lebens und Gottvergessenheit verwundet sehen, können wir mit Gebet, Anbetung und guten Taten antworten. Wir beten: Herz Jesu, nimm unsere kleinen Opfer an und lass sie zu Trost und Heilung werden."
+    },
+    {
+     "tema": "Vertrauen und Weihe",
+     "texto": "Viele Familien haben ein Bild des Herzens Jesu im Haus und sich ihm geweiht. Sich weihen heißt sagen: Herr, dieses Haus gehört dir, wir gehören dir. Es ist keine magische Handlung, sondern die Entscheidung, nach dem Evangelium zu leben. Am Ende dieser Novene vertrauen wir uns dem Herzen Jesu an. Wir beten: Jesus, ich vertraue auf dich."
+    }
+   ],
+   "oracaoFinal": "Heiligstes Herz Jesu, voll Güte und Liebe, wir danken dir für deine Nähe. Nimm unsere Familien, unsere Kranken und alle, die uns anvertraut sind, in dein Herz auf. Gib uns Vertrauen, Frieden und Mut, dir zu folgen, und erhöre die Bitten, die wir dir in dieser Novene vortragen, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Novene zum Heiligen Geist",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Komm, Heiliger Geist, erfülle die Herzen deiner Gläubigen und entzünde in ihnen das Feuer deiner Liebe. Wie die Apostel mit Maria im Abendmahlssaal wollen wir in diesen neun Tagen einmütig beten und auf deine Gaben warten. Erneuere uns und das Antlitz der Erde. Amen.",
+   "dias": [
+    {
+     "tema": "Mit Maria im Abendmahlssaal",
+     "texto": "Nach der Himmelfahrt Jesu kehrten die Apostel nach Jerusalem zurück und versammelten sich im oberen Raum. „Sie alle verharrten einmütig im Gebet, zusammen mit den Frauen und mit Maria, der Mutter Jesu“ (Apg 1,14). So beginnt die erste Novene der Kirche. Wer auf den Geist wartet, betet gemeinsam und vertraut. Wir beten: Heiliger Geist, bereite uns wie Maria für dein Kommen."
+    },
+    {
+     "tema": "Die Gabe der Weisheit",
+     "texto": "Der Prophet Jesaja kündigte an, dass auf dem Messias der Geist des Herrn ruhen werde: der Geist der Weisheit und der Einsicht, des Rates und der Stärke, der Erkenntnis und der Gottesfurcht (Jes 11,2). Die Tradition der Kirche spricht von den sieben Gaben des Heiligen Geistes. Weisheit lässt uns die Dinge mit Gottes Augen sehen und das Wesentliche wählen. Wir beten: Heiliger Geist, schenke uns Weisheit, das Gute zu erkennen und zu wählen."
+    },
+    {
+     "tema": "Die Gabe der Einsicht",
+     "texto": "Die Gabe der Einsicht hilft uns, die Wahrheiten des Glaubens von innen zu verstehen. Es geht nicht darum, alles zu erklären, sondern den tiefen Sinn von Gottes Wort, der Sakramente und der Ereignisse zu erfassen. Die Jünger von Emmaus verstanden Jesus erst, als er ihnen die Schrift erschloss. Wir beten: Heiliger Geist, öffne unseren Verstand und unser Herz für Gottes Wort."
+    },
+    {
+     "tema": "Die Gabe des Rates",
+     "texto": "Jeden Tag treffen wir Entscheidungen, kleine und große: was wir sagen, wie wir handeln, welchen Weg wir gehen. Die Gabe des Rates hilft uns, im Sinne Gottes zu wählen. Sie ist wie eine innere Stimme, die uns leitet, wenn wir sie nicht übertönen. Wir beten: Heiliger Geist, sei unser Ratgeber in Zweifeln und Entscheidungen."
+    },
+    {
+     "tema": "Die Gabe der Stärke",
+     "texto": "Vor Pfingsten hatten die Apostel Angst. Nachdem sie den Heiligen Geist empfangen hatten, verkündete Petrus Jesus ohne Furcht vor der Menge (Apg 2,14). Die Gabe der Stärke gibt uns Mut, das Gute zu tun, auch wenn es kostet, und Widerstand und Prüfungen auszuhalten. Wir beten: Heiliger Geist, mache uns stark im Glauben und mutig im Zeugnis."
+    },
+    {
+     "tema": "Die Gabe der Erkenntnis",
+     "texto": "Die Gabe der Erkenntnis hilft uns, Geschöpfe und Ereignisse im Licht Gottes zu sehen. Sie lehrt uns, die Dinge der Welt gut zu gebrauchen, ohne uns an sie zu hängen, als wären sie alles. Natur, Geld, Arbeit, Gesundheit sind Gaben, die zu Gott führen sollen. Wir beten: Heiliger Geist, lass uns die Welt als Geschenk Gottes sehen."
+    },
+    {
+     "tema": "Die Gabe der Frömmigkeit",
+     "texto": "Die Gabe der Frömmigkeit weckt in uns die kindliche Zuneigung zu Gott. Durch den Geist dürfen wir Gott voll Vertrauen Vater nennen. Paulus schreibt: „Ihr habt den Geist empfangen, der euch zu Söhnen macht, den Geist, in dem wir rufen: Abba, Vater“ (Röm 8,15). Wir beten: Heiliger Geist, lehre uns, mit Liebe zu beten und Gott als Vater zu erfahren."
+    },
+    {
+     "tema": "Die Gabe der Gottesfurcht",
+     "texto": "Gottesfurcht ist nicht Angst vor Gott. Es ist die liebende Ehrfurcht dessen, der Gottes Größe erkennt und ihn nicht verletzen will, wie ein Kind, das den geliebten Vater nicht kränken möchte. Die Bibel sagt, dass die Gottesfurcht der Anfang der Weisheit ist (Spr 9,10). Wir beten: Heiliger Geist, schenke uns Ehrfurcht vor Gott und hilf uns, ihm zu gefallen."
+    },
+    {
+     "tema": "Die Früchte des Geistes",
+     "texto": "Wenn der Heilige Geist in uns wohnt, bringt unser Leben Frucht. Paulus nennt sie: „Liebe, Freude, Friede, Langmut, Freundlichkeit, Güte, Treue, Sanftmut, Selbstbeherrschung“ (Gal 5,22-23). An den Früchten erkennt man, ob der Geist wirkt. Am Ende dieser Novene bitten wir um ein Pfingsten für unser Leben. Wir beten: Heiliger Geist, erneuere uns und lass in uns deine Früchte wachsen."
+    }
+   ],
+   "oracaoFinal": "Komm, Heiliger Geist, Geist der Wahrheit, Geist der Liebe. Erfülle uns mit deinen Gaben, stärke unseren Glauben und schenke deiner Kirche Einheit und Mut. Erneuere unsere Familien, unsere Gemeinden und die Welt. Erhöre die Bitten, die wir dir in dieser Novene vortragen, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Novene zum heiligen Erzengel Michael",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Allmächtiger Gott, du hast die Engel geschaffen, damit sie dich loben und dem Heil der Menschen dienen. Wir danken dir für den heiligen Erzengel Michael und für alle Engel, die über uns wachen. Hilf uns in diesen neun Tagen, im Kampf gegen das Böse standhaft zu bleiben und dir treu zu dienen. Amen.",
+   "dias": [
+    {
+     "tema": "Wer ist wie Gott?",
+     "texto": "Der Name Michael bedeutet auf Hebräisch „Wer ist wie Gott?“. Es ist eine Frage und zugleich ein Glaubensbekenntnis: Niemand ist Gott gleich. Stolz heißt, Gottes Platz einnehmen und allein bestimmen zu wollen, was gut und böse ist. Demut heißt, Gott als Gott anzuerkennen. Wir beten: Herr, lehre uns, dich über alles zu stellen."
+    },
+    {
+     "tema": "Der Kampf gegen das Böse",
+     "texto": "Die Offenbarung beschreibt einen Kampf im Himmel: „Michael und seine Engel erhoben sich, um mit dem Drachen zu kämpfen“ (Offb 12,7). Der Drache steht für den Teufel, den Feind Gottes und der Menschen. Die Kirche lehrt, dass das Böse wirklich ist, aber dass Christus es besiegt hat. Wir beten: Heiliger Michael, hilf uns im Kampf gegen die Versuchung und stärke unser Vertrauen auf Christus."
+    },
+    {
+     "tema": "Beschützer des Gottesvolkes",
+     "texto": "Im Buch Daniel heißt Michael „der große Engelfürst, der für die Söhne deines Volkes eintritt“ (Dan 12,1). Seit dem Alten Testament gilt er als Verteidiger des Volkes Gottes in Zeiten der Not. Darum ruft die Kirche ihn in Bedrängnis an. Wir beten: Heiliger Michael, beschütze die Kirche und alle, die verfolgt werden."
+    },
+    {
+     "tema": "Standhaft ohne Hass",
+     "texto": "Der Judasbrief erzählt, dass der Erzengel Michael im Streit mit dem Teufel keine Schmähungen aussprach, sondern nur sagte: „Der Herr verweise dich“ (Jud 9). Welche Lehre für uns: Auch im Kampf gegen das Böse bleibt Michael ruhig und überlässt das Urteil Gott. Wir beten: Herr, lass uns das Böse bekämpfen, ohne Menschen zu hassen."
+    },
+    {
+     "tema": "Diener Gottes",
+     "texto": "Engel sind geistige Geschöpfe, von Gott erschaffen. Der Hebräerbrief nennt sie „dienstbare Geister, die Gott aussendet, damit sie denen helfen, die das Heil ererben sollen“ (Hebr 1,14). Sie beten Gott unaufhörlich an und tun seinen Willen. Wer Gott dient, findet Freiheit. Wir beten: Herr, lass uns dir mit der Bereitschaft der Engel dienen."
+    },
+    {
+     "tema": "Der heilige Gabriel, der Bote",
+     "texto": "Am 29. September feiert die Kirche auch die Erzengel Gabriel und Raphael. Gabriel ist der Bote der großen Nachrichten Gottes. Er kündigte Zacharias die Geburt Johannes des Täufers an: „Ich bin Gabriel, der vor Gott steht“ (Lk 1,19), und Maria die Geburt Jesu. Wir beten: Heiliger Gabriel, hilf uns, Gottes Botschaft zu hören und weiterzugeben."
+    },
+    {
+     "tema": "Der heilige Raphael, der Begleiter",
+     "texto": "Das Buch Tobit erzählt, wie der Erzengel Raphael den jungen Tobias auf einer langen Reise begleitete, ihn beschützte, beriet und half, die Blindheit seines Vaters Tobit zu heilen. Am Ende offenbarte er: „Ich bin Rafael, einer von den sieben Engeln, die vor Gott treten“ (Tob 12,15). Gott schickt uns Begleiter. Wir beten: Heiliger Raphael, begleite uns auf unseren Wegen und heile unsere Wunden."
+    },
+    {
+     "tema": "Die Schutzengel",
+     "texto": "Jesus sagt über die Kinder: „Ihre Engel im Himmel sehen stets das Angesicht meines Vaters“ (Mt 18,10). Die Kirche lehrt, dass jeder Mensch einen Engel hat, der ihn schützt und durch das Leben führt. Viele von uns haben als Kinder das Schutzengelgebet gelernt. Wir beten: Heiliger Schutzengel, bleib bei mir, behüte mich und führe mich zu Gott."
+    },
+    {
+     "tema": "In der Stunde unseres Todes",
+     "texto": "Die Tradition der Kirche hat den heiligen Michael immer gebeten, die Seelen in der Stunde des Todes zu begleiten und vor Gott zu führen. In der alten Liturgie für die Verstorbenen bat man, der heilige Michael als Bannerträger möge die Seelen in das heilige Licht führen. Wir beten: Heiliger Michael, begleite uns im Tod und tritt für unsere Verstorbenen ein."
+    }
+   ],
+   "oracaoFinal": "Heiliger Erzengel Michael, Streiter Gottes und Beschützer seines Volkes, bitte für uns. Verteidige uns im Kampf gegen das Böse, stärke uns in der Versuchung und führe uns zu Gott. Heilige Engel, Gabriel und Raphael, Schutzengel, begleitet uns auf dem Weg. Erhört die Bitten dieser Novene, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Novene zur heiligen Therese vom Kinde Jesus",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Gott, unser Vater, du offenbarst den Kleinen die Geheimnisse deines Reiches. Wir danken dir für die heilige Therese vom Kinde Jesus. Lehre uns durch sie, dir mit kindlichem Vertrauen zu begegnen und die kleinen Dinge des Tages aus Liebe zu tun. Amen.",
+   "dias": [
+    {
+     "tema": "Eine heilige Familie",
+     "texto": "Therese Martin wurde am 2. Januar 1873 in Alençon in Frankreich geboren, als jüngste von neun Kindern, von denen fünf Mädchen das Erwachsenenalter erreichten. Ihre Eltern Louis und Zélie Martin waren gläubige, arbeitsame Christen und wurden später selbst heiliggesprochen. In einer glaubenden Familie wächst der Glaube. Wir beten: Herr, segne unsere Familien und hilf uns, den Glauben weiterzugeben."
+    },
+    {
+     "tema": "Schmerz und Lächeln",
+     "texto": "Als Therese vier Jahre alt war, starb ihre Mutter an Krebs. Die Familie zog nach Lisieux, und das zuvor fröhliche Mädchen wurde sehr empfindsam und weinerlich. Mit zehn erkrankte sie schwer. Sie selbst erzählte später, dass ein Lächeln der Statue Marias sie heilte. Maria tröstet in der Not. Wir beten: Maria, Mutter, heile unsere Wunden und schenke uns wieder Freude."
+    },
+    {
+     "tema": "Die Gnade der Weihnacht",
+     "texto": "Therese berichtete, dass sie in der Weihnachtsnacht 1886 nach der Messe eine müde Bemerkung ihres Vaters über ihre Geschenke hörte. Früher hätte sie geweint. In dieser Nacht hielt sie die Tränen zurück und nahm die Geschenke fröhlich entgegen. Sie nannte es die Gnade ihrer Bekehrung. Gott kann uns in einem Augenblick verwandeln. Wir beten: Herr, schenke uns die Kraft, über unsere Empfindlichkeit hinauszuwachsen."
+    },
+    {
+     "tema": "Mit fünfzehn in den Karmel",
+     "texto": "Therese wollte in den Karmel von Lisieux eintreten, wo schon zwei ihrer Schwestern waren, war aber zu jung. Sie reiste mit ihrem Vater nach Rom und bat bei einer Audienz Papst Leo XIII. um die Erlaubnis. Der Papst antwortete, sie werde eintreten, wenn Gott es will. 1888 wurde sie mit fünfzehn Jahren aufgenommen. Beharrlich zu bitten ist Glaube. Wir beten: Herr, gib uns Mut und Geduld für unsere Wünsche, die dir gefallen."
+    },
+    {
+     "tema": "Der kleine Weg",
+     "texto": "Therese fühlte sich zu klein, um wie die großen Heiligen heilig zu werden. Sie entdeckte, was sie den „kleinen Weg“ nannte: das Vertrauen eines Kindes in den Armen des Vaters. Sie brauchte die Treppe der Vollkommenheit nicht allein zu erklimmen, Jesus würde sie tragen wie ein Aufzug. Heiligkeit ist für alle erreichbar. Wir beten: Herr, trage uns auf dem Weg der Liebe, auch wenn wir schwach sind."
+    },
+    {
+     "tema": "Kleine Dinge mit Liebe",
+     "texto": "Im Kloster war Thereses Leben einfach und verborgen: Gebet, Arbeit, Zusammenleben mit den Schwestern. Sie versuchte, jede kleine Geste in einen Akt der Liebe zu verwandeln: einer Schwester zulächeln, die sie ärgerte, ohne Klage etwas annehmen, das ihr lästig war. Große Taten sind selten, aber kleine Gelegenheiten gibt es täglich. Wir beten: Herr, lehre uns, im Alltag aus Liebe zu handeln."
+    },
+    {
+     "tema": "Patronin der Missionen",
+     "texto": "Nach ihrem Eintritt verließ Therese das Kloster nie wieder, aber sie hatte ein missionarisches Herz. Sie betete und opferte für Missionare und tauschte Briefe mit zwei Priestern in fernen Ländern, die sie im Gebet unterstützte. 1927 erklärte Papst Pius XI. sie zur Patronin der Missionen. Mission geschieht auch durch Gebet. Wir beten: Heilige Therese, unterstütze alle, die das Evangelium verkünden."
+    },
+    {
+     "tema": "Die Nacht des Glaubens",
+     "texto": "In den letzten eineinhalb Lebensjahren litt Therese an Tuberkulose und hatte starke Schmerzen. Dazu kam eine große innere Prüfung: Sie spürte Dunkelheit im Glauben, als wäre der Himmel verschlossen. Dennoch setzte sie ihr Vertrauen auf Gott. Glaube ist nicht immer Gefühl, sondern Treue. Wir beten: Herr, bleibe bei uns in der Dunkelheit und stärke unser Vertrauen."
+    },
+    {
+     "tema": "Gutes tun auf Erden",
+     "texto": "Kurz vor ihrem Tod am 30. September 1897 sagte Therese, sie wolle ihren Himmel damit verbringen, auf Erden Gutes zu tun. Darum stellt man sich vor, dass sie einen Rosenregen, also Gnaden, über die Welt ausstreut. Ihre Aufzeichnungen, die in der „Geschichte einer Seele“ erschienen, machten sie weltberühmt. 1925 wurde sie heiliggesprochen, 1997 zur Kirchenlehrerin erhoben. Wir beten: Heilige Therese, lass einen Rosenregen auf uns fallen und führe uns zu Gott."
+    }
+   ],
+   "oracaoFinal": "Heilige Therese vom Kinde Jesus, du hast den kleinen Weg des Vertrauens gelehrt. Bitte für uns bei Gott. Lehre uns, die kleinen Dinge aus Liebe zu tun, Leid mit Vertrauen zu tragen und im Glauben treu zu bleiben. Erwirke uns die Gnaden dieser Novene, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Novene zum heiligen Franziskus von Assisi",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Herr Jesus, du hast den heiligen Franziskus von Assisi gerufen, deinem Evangelium in Einfachheit und Freude zu folgen. Wir danken dir für sein Beispiel. Lehre uns in diesen neun Tagen, die Armut zu lieben, Frieden zu stiften und alle Geschöpfe als Gaben deiner Liebe zu achten. Amen.",
+   "dias": [
+    {
+     "tema": "Der junge Mann, der von Ruhm träumte",
+     "texto": "Franziskus wurde um 1181 in Assisi in Italien als Sohn eines reichen Tuchhändlers geboren. In der Jugend liebte er Feste, schöne Kleider und Freunde. Er träumte davon, Ritter zu werden und Ruhm zu erlangen. Doch Gott hatte andere Pläne mit ihm. Wir beten: Herr, zeige uns, was in unserem Leben wirklich zählt."
+    },
+    {
+     "tema": "Baue mein Haus wieder auf",
+     "texto": "Die ersten Biographen erzählen, dass Franziskus in der verfallenen Kirche San Damiano betete und das Kreuz zu ihm sprach: „Franziskus, geh und stelle mein Haus wieder her.“ Zunächst verstand er es wörtlich und besserte Kirchen aus. Später begriff er, dass die Kirche Gottes aus lebendigen Menschen besteht. Wir beten: Herr, gebrauche uns, um deine Kirche zu erneuern."
+    },
+    {
+     "tema": "Entblößt vor dem Bischof",
+     "texto": "Der Vater von Franziskus war wütend, als er sah, dass sein Sohn Geld für die Armen und für Kirchen ausgab, und brachte ihn vor den Bischof von Assisi. Vor aller Augen gab Franziskus dem Vater das Geld und sogar die Kleider zurück und erklärte, dass Gott nun sein Vater sei. Er entschied sich für ein Leben in Armut. Wir beten: Herr, mach uns frei von dem, was uns bindet."
+    },
+    {
+     "tema": "Die Umarmung des Aussätzigen",
+     "texto": "In seinem Testament erzählt Franziskus, dass es ihm früher bitter vorkam, Aussätzige zu sehen, doch der Herr führte ihn zu ihnen, und er übte Barmherzigkeit; was ihm bitter erschien, verwandelte sich in Süßigkeit der Seele und des Leibes. Er umarmte einen Aussätzigen. Wer sich Leidenden zuwendet, begegnet Christus. Wir beten: Herr, öffne unsere Augen und unser Herz für die Ausgestoßenen."
+    },
+    {
+     "tema": "Brüder im Evangelium",
+     "texto": "Andere junge Männer begannen, Franziskus zu folgen. Er wollte keine große Einrichtung gründen, sondern das Evangelium wörtlich und einfach leben. Um 1209 ging er mit den ersten Gefährten nach Rom, und Papst Innozenz III. billigte mündlich ihre Lebensweise. So begann der Orden der Minderbrüder. Wir beten: Herr, lass uns das Evangelium einfach und mit Freude leben."
+    },
+    {
+     "tema": "Bote des Friedens",
+     "texto": "Franziskus grüßte die Menschen mit dem Wunsch nach dem Frieden des Herrn. In einer Zeit von Kriegen und Kreuzzügen ging er 1219 nach Ägypten und traf unbewaffnet den Sultan al-Kamil, um von Christus zu sprechen. Das bekannte „Friedensgebet“ wird ihm zugeschrieben, stammt aber aus späterer Zeit. Frieden beginnt im Herzen. Wir beten: Herr, mache uns zu Werkzeugen deines Friedens."
+    },
+    {
+     "tema": "Die Krippe von Greccio",
+     "texto": "An Weihnachten 1223 wollte Franziskus im Dorf Greccio mit eigenen Augen sehen, in welcher Armut Jesus geboren wurde. Er ließ eine Krippe mit Heu, einen Ochsen und einen Esel aufstellen, und in einer Grotte wurde die Christmette gefeiert. So entstand der Brauch der Weihnachtskrippe. Wir beten: Herr Jesus, lass uns in der Armut der Krippe deine Liebe erkennen."
+    },
+    {
+     "tema": "Die Wundmale Christi",
+     "texto": "1224 zog sich Franziskus zum Gebet auf den Berg La Verna zurück. Dort empfing er an seinem Leib die Wundmale Christi, an Händen, Füßen und in der Seite, wie seine Gefährten bezeugten. Es war das Zeichen seiner Liebe zum Gekreuzigten. Wir beten: Herr, lass uns dein Kreuz lieben und tragen."
+    },
+    {
+     "tema": "Sonnengesang und Schwester Tod",
+     "texto": "Schon krank und fast blind dichtete Franziskus den Sonnengesang, ein Lob Gottes für alle Geschöpfe: Sonne, Mond, Sterne, Wind, Wasser, Feuer, Erde. Er nannte sie Brüder und Schwestern. Am Ende fügte er eine Strophe für „Schwester Tod“ hinzu. Franziskus starb am 3. Oktober 1226 bei Assisi und wurde schon 1228 heiliggesprochen. Wir beten: Herr, gelobt seist du für alle Geschöpfe und für das Leben, das du uns geschenkt hast."
+    }
+   ],
+   "oracaoFinal": "Heiliger Franziskus, Bruder aller Geschöpfe und Bote des Friedens, du hast Christus in Armut und Freude gefolgt. Bitte für uns bei Gott. Hilf uns, einfach zu leben, die Armen zu lieben, die Schöpfung zu bewahren und Frieden zu stiften. Erwirke uns die Gnaden dieser Novene, wenn sie zu unserem Heil dienen. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}
