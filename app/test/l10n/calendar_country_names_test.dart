@@ -11,6 +11,7 @@ void main() {
     ...kSpanishCountries,
     ...kEnglishCountries,
     ...kPortugueseCountries,
+    ...kFrenchCountries,
   };
   final langs = <String, AppLocalizations>{
     'pt': AppLocalizationsPt(),
@@ -21,7 +22,7 @@ void main() {
   };
   for (final e in langs.entries) {
     test('nomes dos países do calendário em ${e.key}', () {
-      for (final c in e.key == 'fr' ? {...all, ...kFrenchCountries} : all) {
+      for (final c in all) {
         final name = e.value.calendarCountryName(c);
         expect(name, isNotEmpty, reason: c);
         expect(name, isNot(c), reason: '${e.key} $c');

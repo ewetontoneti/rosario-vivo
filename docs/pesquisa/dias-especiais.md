@@ -20,6 +20,13 @@ Padroeira do Brasil: só com o calendário `BR`. Nos outros países, 12/10 cai n
 | ST | 1º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte; mesma linha de PT/AO/MZ/CV) |
 | GW | sem fonte encontrada: sem convite de Dia das Mães | (não consta na Wikipedia nem na RFM) |
 | TL | Wikipedia cita 3 de novembro, sem segunda fonte: sem convite de Dia das Mães | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
+| FR | último domingo de maio; se coincidir com a Pentecostes, passa ao 1º domingo de junho | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (conferido em 17/12/2026) |
+| BE, CH, CD, CI, GA, CG | 2º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte; BE tem outra data em Antuérpia, 15/8, ignorada) |
+| LU | 2º domingo de junho (não de maio) | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte) |
+| HT, CM, MG, SN | último domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte) |
+| BI, BF | 8 de março | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte) |
+| BJ | 14 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) (única fonte) |
+| RW, TG | não constam na tabela da Wikipedia: sem convite de Dia das Mães | (sem fonte) |
 | ES | 1º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | MX, GT, SV | 10 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PY | 15 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |

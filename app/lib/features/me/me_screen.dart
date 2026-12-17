@@ -321,9 +321,7 @@ class _CalendarCountryTile extends ConsumerWidget {
           ...kSpanishCountries,
           ...kEnglishCountries,
           ...kPortugueseCountries,
-          // Os países só de língua francesa aparecem só em francês.
-          if (ref.read(appLanguageProvider) == AppLanguage.fr)
-            ...kFrenchCountries,
+          ...kFrenchCountries,
         }.toList()..sort(
           (a, b) => _plain(
             l.calendarCountryName(a),

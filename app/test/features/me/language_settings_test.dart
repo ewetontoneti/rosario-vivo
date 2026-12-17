@@ -83,8 +83,8 @@ void main() {
     expect(find.text('Automático'), findsWidgets);
     expect(find.text('Brasil'), findsWidgets);
     double y(String s) => t.getTopLeft(find.text(s).first).dy;
-    expect(y('Argentina'), lessThan(y('Bolívia')));
-    expect(y('Bolívia'), lessThan(y('Cabo Verde')));
+    expect(y('Argentina'), lessThan(y('Bélgica')));
+    expect(y('Bélgica'), lessThan(y('Bolívia')));
     await t.scrollUntilVisible(
       find.text('Calendário Romano Geral'),
       200,
@@ -241,5 +241,43 @@ void main() {
       await t.pumpAndSettle();
     }
     expect(seen, names.toSet());
+  });
+
+  testWidgets('escolher Français muda na hora e Automático volta', (t) async {
+    await pumpApp(t);
+    await _openMe(t, 'Eu');
+    await _pick(t, 'Idioma', 'Français');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.language'), 'fr');
+    expect(find.text('Aujourd’hui'), findsWidgets);
+    expect(find.text('Hoje'), findsNothing);
+    await _pick(t, 'Langue', 'Automatique (langue du téléphone)');
+    expect(prefs.getString('pref.language'), isNull);
+    expect(find.text('Hoje'), findsWidgets);
+  });
+
+  testWidgets(
+    'lista de países em português traz os países de língua francesa',
+    (t) async {
+      await pumpApp(t);
+      await _openMe(t, 'Eu');
+      await _reveal(t, 'País do calendário');
+      await t.tap(find.text('País do calendário'));
+      await t.pumpAndSettle();
+      await t.scrollUntilVisible(
+        find.text('França'),
+        200,
+        scrollable: find.byType(Scrollable).last,
+      );
+      expect(find.text('França'), findsOneWidget);
+    },
+  );
+
+  testWidgets('país FR em francês mostra a lista com os 18 países', (t) async {
+    await pumpApp(t, prefs: {'pref.language': 'fr'});
+    await _openMe(t, 'Moi');
+    await _pick(t, 'Pays du calendrier', 'Belgique');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.calendarCountry'), 'BE');
   });
 }

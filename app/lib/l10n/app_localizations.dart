@@ -1372,7 +1372,7 @@ abstract class AppLocalizations {
   /// No description provided for @calendarCountryName.
   ///
   /// In pt, this message translates to:
-  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul} other{{code}}}'**
+  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul}FR{França}BE{Bélgica}CH{Suíça}LU{Luxemburgo}HT{Haiti}CD{RD Congo}CM{Camarões}CI{Costa do Marfim}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benim}GA{Gabão}CG{Congo-Brazzaville} other{{code}}}'**
   String calendarCountryName(String code);
 }
 

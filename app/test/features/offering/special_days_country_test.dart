@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/features/offering/special_days.dart';
 import 'package:rosario_vivo/l10n/app_localizations_es.dart';
+import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 
 void main() {
@@ -126,6 +127,30 @@ void main() {
     // Sem fonte conferida: sem convite.
     for (final c in ['GW', 'TL']) {
       expect(isMothersDay(c, DateTime(2027, 5, 2)), isFalse, reason: c);
+    }
+  });
+
+  test('Dia das Mães nos países de língua francesa', () {
+    final fr = AppLocalizationsFr();
+    bool is_(String c, DateTime d) =>
+        specialOfferMessage(d, fr, country: c) == fr.offeringInviteMothersDay;
+    // 2027: Pentecostes em 16/5; último domingo de maio = 30/5.
+    expect(is_('FR', DateTime(2027, 5, 30)), isTrue);
+    expect(is_('FR', DateTime(2027, 5, 9)), isFalse);
+    // Ano em que coincide:
+    // 2039: Pentecostes = 29/5 (último domingo) -> 1º domingo de junho = 5/6.
+    expect(is_('FR', DateTime(2039, 5, 29)), isFalse);
+    expect(is_('FR', DateTime(2039, 6, 5)), isTrue);
+    for (final c in ['BE', 'CH', 'CA']) {
+      expect(is_(c, DateTime(2027, 5, 9)), isTrue, reason: c);
+    }
+    expect(is_('LU', DateTime(2027, 6, 13)), isTrue);
+    expect(is_('LU', DateTime(2027, 5, 9)), isFalse);
+    expect(is_('HT', DateTime(2027, 5, 30)), isTrue);
+    expect(is_('BF', DateTime(2027, 3, 8)), isTrue);
+    expect(is_('BJ', DateTime(2027, 5, 14)), isTrue);
+    for (final c in ['RW', 'TG']) {
+      expect(is_(c, DateTime(2027, 5, 9)), isFalse, reason: c);
     }
   });
 }

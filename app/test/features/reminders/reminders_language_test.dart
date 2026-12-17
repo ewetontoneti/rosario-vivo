@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/core/prefs.dart';
+import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pt.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:rosario_vivo/features/reminders/notifier_port.dart';
@@ -75,6 +76,20 @@ void main() {
     expect(fake.scheduled[3000]!.title, pt.reminderRosaryTitle);
     expect(fake.scheduled[3000]!.body, pt.reminderRosaryBody);
     expect(fake.scheduled.values.every((s) => s.title.isNotEmpty), isTrue);
+  });
+
+  testWidgets('reminders_resync_on_language_change para francês', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, prefs: {'lembretes.terco': true}, notifier: fake);
+    await _container(t).read(localeChoicesProvider).setLanguage(AppLanguage.fr);
+    await t.pumpAndSettle();
+    final fr = AppLocalizationsFr();
+    expect(fake.scheduled[3000]!.title, fr.reminderRosaryTitle);
+    expect(fake.scheduled[3000]!.body, fr.reminderRosaryBody);
+    expect(
+      fake.scheduled.values.every((s) => s.title == fr.reminderRosaryTitle),
+      isTrue,
+    );
   });
 
   testWidgets('o atalho da tela inicial vai para o inglês', (t) async {

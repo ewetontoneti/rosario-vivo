@@ -48,6 +48,17 @@ _MothersRule _secondSundayOfMay = (d) => _nthSunday(d, 5, 2);
 bool _motheringSunday(DateTime d) =>
     _sameDay(d, easter(d.year).subtract(const Duration(days: 21)));
 
+/// França: último domingo de maio; se for a Pentecostes, passa ao 1º de junho.
+bool _frenchMothersDay(DateTime d) {
+  if (d.weekday != DateTime.sunday) return false;
+  final lastMay = DateTime(d.year, 5, 31);
+  final last = lastMay.subtract(Duration(days: lastMay.weekday % 7));
+  final target = _sameDay(last, pentecost(d.year))
+      ? last.add(const Duration(days: 7))
+      : last;
+  return _sameDay(d, target);
+}
+
 final Map<String, _MothersRule> _mothersDay = {
   'BR': _secondSundayOfMay,
   'US': _secondSundayOfMay,
@@ -84,6 +95,23 @@ final Map<String, _MothersRule> _mothersDay = {
   'ST': (d) => _nthSunday(d, 5, 1),
   // GW (sem fonte) e TL (só a Wikipedia, 3/11) ficam de fora.
   'ES': (d) => _nthSunday(d, 5, 1),
+  // Países de língua francesa (fonte: Wikipedia, Mother's Day).
+  'FR': _frenchMothersDay,
+  'BE': _secondSundayOfMay,
+  'CH': _secondSundayOfMay,
+  'LU': (d) => _nthSunday(d, 6, 2),
+  'HT': (d) => _lastSunday(d, 5),
+  'CD': _secondSundayOfMay,
+  'CI': _secondSundayOfMay,
+  'GA': _secondSundayOfMay,
+  'CG': _secondSundayOfMay,
+  'CM': (d) => _lastSunday(d, 5),
+  'MG': (d) => _lastSunday(d, 5),
+  'SN': (d) => _lastSunday(d, 5),
+  'BI': (d) => _fixed(d, 3, 8),
+  'BF': (d) => _fixed(d, 3, 8),
+  'BJ': (d) => _fixed(d, 5, 14),
+  // RW e TG: sem fonte, ficam de fora.
   'AR': (d) => _nthSunday(d, 10, 3),
   'MX': (d) => _fixed(d, 5, 10),
   'GT': (d) => _fixed(d, 5, 10),
