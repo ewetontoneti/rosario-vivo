@@ -36,7 +36,7 @@ Grátis, sem anúncios e sem registo. O Rosário Vivo foi feito para rezares em 
 • Voz masculina ou feminina (vozes geradas por computador), com controlo da velocidade.
 • Continua com o ecrã apagado e com auriculares.
 • Modo carro: reza sozinho, com letra enorme e o ecrã sempre aceso.
-• Modo adormecer: baixa o brilho do ecrã, pode tocar música suave de fundo (Satie, Bach ou Chopin) e para sozinho no fim.
+• Modo dormir: baixa o brilho do ecrã, pode tocar música suave de fundo (Satie, Bach ou Chopin) e para sozinho no fim.
 • Modo igreja: ecrã escuro e sem som, para acompanhares na Missa ou num grupo de oração.
 
 ⛪ A LITURGIA DO DIA, SEM INTERNET
@@ -68,10 +68,10 @@ Tudo na app é grátis para todos e nenhuma oração está bloqueada. Quem quise
 Sem conta, sem início de sessão e sem anúncios. A app não usa rastreadores nem vende os teus dados.
 
 ✉️ ENCONTRASTE UM ERRO?
-Toca em "Comunicar um problema" na app ou escreve para contato@tonetisistemas.com.br.
+Toca em "Comunicar um erro" na app ou escreve para contato@tonetisistemas.com.br.
 
 O Rosário Vivo é feito por Toneti Sistemas & Soluções Digitais.
-Privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
+Privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacidade.html
 
 ## Novidades desta versão (1.3.0), até 500 caracteres
 O Rosário Vivo agora em português de Portugal, com o calendário do teu país, Nossa Senhora de Fátima e vozes portuguesas.
@@ -87,7 +87,7 @@ O Rosário Vivo agora em português de Portugal, com o calendário do teu país,
 ## Categoria e contacto (igual ao português do Brasil)
 - App · Categoria: Estilo de vida · Etiquetas: Religião, Oração, Espiritualidade
 - E-mail: contato@tonetisistemas.com.br
-- Política de privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
+- Política de privacidade (Play): igual a `ficha.md`, campo único da app para todos os idiomas (não mudar): https://rosariovivo-site.gqkqsd.easypanel.host/privacidade.html
 - Compras na app: sim (4 produtos de consumo, oferta). Anúncios: não. Idade: 18+. Restantes formulários (segurança dos dados, IARC etc.): iguais a `ficha.md`.
 
 ## Ofertas (4 produtos de consumo; ids `oferta_5`, `oferta_10`, `oferta_20`, `oferta_50`)
@@ -145,7 +145,7 @@ REZA COM VOZ
 • Voz masculina ou feminina (vozes geradas por computador), com controlo da velocidade.
 • Continua com o ecrã apagado e com auriculares.
 • Modo carro: reza sozinho, com letra enorme e o ecrã sempre aceso.
-• Modo adormecer: baixa o brilho do ecrã, pode tocar música suave de fundo (Satie, Bach ou Chopin) e para sozinho no fim.
+• Modo dormir: baixa o brilho do ecrã, pode tocar música suave de fundo (Satie, Bach ou Chopin) e para sozinho no fim.
 • Modo igreja: ecrã escuro e sem som, para acompanhares na Missa ou num grupo de oração.
 
 A LITURGIA DO DIA, SEM INTERNET
@@ -176,15 +176,15 @@ OS TEUS DADOS FICAM NO TEU TELEMÓVEL
 Sem conta, sem início de sessão e sem anúncios. A app não usa rastreadores nem vende os teus dados.
 
 ENCONTRASTE UM ERRO?
-Toca em "Comunicar um problema" na app ou escreve para contato@tonetisistemas.com.br.
+Toca em "Comunicar um erro" na app ou escreve para contato@tonetisistemas.com.br.
 
 O Rosário Vivo é feito por Toneti Sistemas & Soluções Digitais.
-Termos de Utilização: https://rosariovivo-site.gqkqsd.easypanel.host/terms.html
-Privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
+Termos de Utilização: https://rosariovivo-site.gqkqsd.easypanel.host/termos.html
+Privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacidade.html
 
 ## Endereços
 - Suporte e marketing: https://rosariovivo-site.gqkqsd.easypanel.host
-- Privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacy.html
+- Privacidade: https://rosariovivo-site.gqkqsd.easypanel.host/privacidade.html
 - Copyright: 2026 Toneti Sistemas & Soluções Digitais
 - Categorias: Estilo de vida (principal), Referência. Idade: 4+. Privacidade da app: igual a `ficha-apple.md` (compras, sem ligação à identidade, sem rastreio).
 
@@ -193,5 +193,5 @@ A app não tem início de sessão. Tudo é grátis; as ofertas são donativos de
 
 ## Pendente para o passo do envio (não feito aqui)
 - Preços das 4 ofertas por país: já decididos fora do Brasil (0,99 € / 1,99 € / 3,99 € / 9,99 €); definir os equivalentes locais na Play Console / App Store Connect.
-- A página em português de Portugal do site (`privacy.html`, `terms.html`) só existe depois de o site ser publicado.
+- O site usa as mesmas páginas em português (`privacidade.html`, `termos.html`).
 - O envio às lojas NÃO faz parte desta tarefa: só depois da aprovação da 1.2.0 na Play e com o ok do dono.

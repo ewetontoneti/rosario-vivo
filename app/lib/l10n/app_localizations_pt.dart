@@ -859,7 +859,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   String get readingSecond => '2.ª leitura';
 
   @override
-  String get readOnCnbb => 'Ler no site da Conferência Episcopal';
+  String get readOnCnbb => 'Ler as leituras do dia';
 
   @override
   String get searchPrayers => 'Procurar oração';
@@ -876,7 +876,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String novenaSwitchBody(String title) {
-    return 'Estás a rezar a $title. Se trocares, ela pára no dia em que está.';
+    return 'Estás a rezar a $title. Se trocares, ela para no dia em que está.';
   }
 
   @override
@@ -912,7 +912,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get offeringInviteBody =>
-      'Ele é grátis e sem anúncios. Uma oferta ajuda a mantê-lo assim.';
+      'É grátis e sem anúncios. Uma oferta ajuda a mantê-lo assim.';
 
   @override
   String get offeringInviteChristmas =>
@@ -924,7 +924,7 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get offeringInviteAparecida =>
-      'Nossa Senhora de Fátima, rogai por nós! Queres ajudar o Rosário Vivo?';
+      'Nossa Senhora Aparecida, rogai por nós! Queres ajudar o Rosário Vivo?';
 
   @override
   String get offeringInviteNewYear =>

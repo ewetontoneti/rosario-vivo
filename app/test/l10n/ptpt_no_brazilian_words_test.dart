@@ -6,7 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// Palavras do Brasil que não podem aparecer para quem usa o app em português
 /// de Portugal. "tela" só vale como palavra inteira (não pega "estrela").
 final _brazilian = RegExp(
-  r'(?<![\p{L}])(?:você|vocês|celular|celulares|telas?|cadastr\p{L}*|ônibus|registros?)(?![\p{L}])',
+  r'(?<![\p{L}])(?:você|vocês|celular|celulares|telas?|cadastr\p{L}*|ônibus|registros?|registram|chamad[oa] de)(?![\p{L}])',
   caseSensitive: false,
   unicode: true,
 );
