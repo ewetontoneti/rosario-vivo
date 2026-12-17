@@ -9,7 +9,6 @@ import 'package:rosario_vivo/features/rosary/rosary_content.dart';
 import 'package:rosario_vivo/features/rosary/rosary_script.dart';
 
 import '../../helpers/app_harness.dart';
-import '../../helpers/fixed_clock.dart';
 
 Map<String, dynamic> read(String path) =>
     jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>;
