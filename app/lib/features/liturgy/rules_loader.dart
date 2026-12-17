@@ -75,21 +75,21 @@ CalendarRules rulesFromJson(
   );
 }
 
-/// Regras de todos os países de língua espanhola, inglesa e portuguesa (fora o
-/// Brasil), por código. País
+/// Regras de todos os países de língua espanhola, inglesa, portuguesa e
+/// francesa (fora o Brasil), por código. País
 /// sem JSON (ou com JSON ilegível) fica com o Calendário Romano Geral. Com o
 /// app em inglês, os EUA somam `US.en.missing_propio.json`.
 final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
   ref,
 ) async {
   final load = ref.read(assetTextLoaderProvider);
-  // TODO(fr) Tarefa 2: carregar também os 18 calendários dos países francófonos.
   final english = ref.watch(appLanguageProvider) == AppLanguage.en;
   final out = <String, CalendarRules>{};
   for (final code in {
     ...kSpanishCountries,
     ...kEnglishCountries,
     ...kPortugueseCountries,
+    ...kFrenchCountries,
   }) {
     try {
       final text = await load('assets/conteudo/calendarios/$code.json');

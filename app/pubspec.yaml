@@ -85,6 +85,7 @@ flutter:
     - assets/conteudo/es/
     - assets/conteudo/en/
     - assets/conteudo/pt_PT/
+    - assets/conteudo/fr/
     - assets/conteudo/calendarios/
     - assets/arte/
     - assets/audio/leo/

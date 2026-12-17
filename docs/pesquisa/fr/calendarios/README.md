@@ -34,3 +34,7 @@ Fonte: só RW tem página no gcatholic; os outros 8 não têm página, e o AELF 
 - MG: Geral mais 3 santos (Rafiringa, Berthieu, Victoire); regras de transferência não confirmadas.
 - RW: regras do gcatholic (Epifania, Ascensão, Corpus e Todos os Santos no domingo); ordo oficial não lido.
 - Móveis não codificados: RW Lwanga (domingo após o Corpus Christi), RW Kibeho em 2027, SN Popenguine (Pentecostes).
+
+## Sem fonte oficial (não bloqueiam a entrega)
+
+Não há ordo de conferência episcopal legível nem página no gcatholic ou na AELF (que só tem as zonas romain, Afrique du Nord, Belgique, Canada, France, Luxembourg, Suisse e Monaco) para: HT (Haiti) e os 12 países da África: CD, CM, CI, MG, BI, RW, BF, SN, TG, BJ, GA, CG. Eles ficam com os JSON descritos acima (em vários, igual ao Calendário Romano Geral) e a leitura é a da AELF (zona romain). Quando uma conferência publicar o ordo, basta conferir o `<PAIS>.json`.

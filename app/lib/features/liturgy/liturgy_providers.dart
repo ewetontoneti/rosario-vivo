@@ -7,6 +7,7 @@ import '../../core/locale_choice.dart';
 import 'calendar.dart';
 import 'labels_en.dart';
 import 'labels_es.dart';
+import 'labels_fr.dart';
 import 'labels_pt_pt.dart';
 import 'readings.dart';
 import 'rules_loader.dart';
@@ -54,6 +55,15 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
       table.putIfAbsent(e.key, () => e.value);
     }
   } catch (_) {}
+  // Leituras próprias dos países francófonos (só referências).
+  try {
+    final own = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/leituras_propias.fr.json',
+    );
+    for (final e in parseReadings(own).entries) {
+      table.putIfAbsent(e.key, () => e.value);
+    }
+  } catch (_) {}
   return table;
 });
 
@@ -87,6 +97,16 @@ final santoralNamesEnProvider = FutureProvider<Map<String, String>>((
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
 });
 
+/// Nomes dos santos em francês (id → nome).
+final santoralNamesFrProvider = FutureProvider<Map<String, String>>((
+  ref,
+) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/fr/santoral_names.json',
+  );
+  return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
 /// Nomes dos santos em português de Portugal (id → nome).
 final santoralNamesPtPtProvider = FutureProvider<Map<String, String>>((
   ref,
@@ -102,6 +122,15 @@ final santoralNamesPtPtProvider = FutureProvider<Map<String, String>>((
 final usNamesEnProvider = FutureProvider<Map<String, String>>((ref) async {
   final text = await ref.read(assetTextLoaderProvider)(
     'assets/conteudo/calendarios/US.en.names.json',
+  );
+  return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
+/// Nomes em francês das festas próprias do Canadá (o `CA.json` os tem em
+/// inglês, e o mesmo calendário serve ao app em inglês e em francês).
+final caNamesFrProvider = FutureProvider<Map<String, String>>((ref) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/calendarios/CA.fr.names.json',
   );
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
 });
@@ -139,8 +168,15 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       return PtLabels(ref.watch(ptNamesProvider).value ?? {}, code);
     }(),
     AppLanguage.es => EsLabels(ref.watch(santoralNamesEsProvider).value ?? {}),
-    // TODO(fr) Tarefa 2: rótulos do calendário em francês (por ora, inglês)
-    AppLanguage.en || AppLanguage.fr => () {
+    AppLanguage.fr => () {
+      final code = ref.watch(calendarCountryProvider);
+      final names = {...?ref.watch(santoralNamesFrProvider).value};
+      if (code == 'CA') {
+        names.addAll(ref.watch(caNamesFrProvider).value ?? {});
+      }
+      return FrLabels(names);
+    }(),
+    AppLanguage.en => () {
       final code = ref.watch(calendarCountryProvider);
       final names = {...?ref.watch(santoralNamesEnProvider).value};
       if (code == 'US') {
@@ -169,6 +205,13 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
       (ref.watch(santoralNamesEnProvider).isLoading ||
           (ref.watch(calendarCountryProvider) == 'US' &&
               ref.watch(usNamesEnProvider).isLoading))) {
+    return null;
+  }
+  // Em francês, espera os nomes em francês (e os do Canadá, no calendário CA).
+  if (ref.watch(appLanguageProvider) == AppLanguage.fr &&
+      (ref.watch(santoralNamesFrProvider).isLoading ||
+          (ref.watch(calendarCountryProvider) == 'CA' &&
+              ref.watch(caNamesFrProvider).isLoading))) {
     return null;
   }
   // Em português de Portugal, espera os nomes de Portugal (e os do país, se o
@@ -205,16 +248,17 @@ const vaticanNewsEsUrl = 'https://www.vaticannews.va/es/evangelio-de-hoy.html';
 const vaticanNewsEnUrl = 'https://www.vaticannews.va/en/word-of-the-day.html';
 const vaticanNewsPtUrl = 'https://www.vaticannews.va/pt/palavra-do-dia.html';
 const liturgiaPtUrl = 'https://liturgia.pt/liturgiadiaria/';
+const aelfUrl = 'https://www.aelf.org/';
 const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
 
 /// Onde ler o texto completo das leituras do dia, por idioma. Em inglês, os
-/// EUA ([country] = 'US') têm o site da conferência dos bispos.
+/// EUA ([country] = 'US') têm o site da conferência dos bispos. Em francês,
+/// a AELF serve a todos os países (a página do dia traz o calendário de cada um).
 String readingsUrlFor(AppLanguage language, [String? country]) =>
     switch (language) {
       AppLanguage.pt => cnbbUrl,
       AppLanguage.ptPT => liturgiaPtUrl,
       AppLanguage.es => vaticanNewsEsUrl,
       AppLanguage.en => country == 'US' ? usccbUrl : vaticanNewsEnUrl,
-      // TODO(fr) Tarefa 2: site de leituras em francês
-      AppLanguage.fr => vaticanNewsEnUrl,
+      AppLanguage.fr => aelfUrl,
     };

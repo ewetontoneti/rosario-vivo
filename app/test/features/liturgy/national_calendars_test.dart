@@ -471,6 +471,68 @@ void main() {
     }
   });
 
+  test('french_countries_known_days', () {
+    const s = Rank.solemnity, f = Rank.feast, m = Rank.memorial;
+    // Datas das fontes em docs/pesquisa/fr/calendarios/<PAIS>.md (gcatholic e
+    // AELF). Cada caso: a celebração é a principal do dia.
+    final cases = <(String, int, int, int, String, Rank)>[
+      // França
+      ('FR', 2026, 5, 30, 'joan_of_arc_virgin', m),
+      ('FR', 2027, 1, 3, 'epiphany', s),
+      ('FR', 2027, 5, 6, 'ascension_of_the_lord', s),
+      ('FR', 2027, 5, 30, 'corpus_christi', s),
+      // Bélgica
+      ('BE', 2026, 2, 6, 'amand_of_maastricht_bishop', m),
+      ('BE', 2028, 5, 10, 'damien_de_veuster_priest', m),
+      ('BE', 2026, 11, 3, 'hubert_of_liege_bishop', m),
+      ('BE', 2027, 5, 30, 'corpus_christi', s),
+      // Suíça
+      ('CH', 2026, 9, 25, 'nicholas_of_flue_hermit', s),
+      ('CH', 2027, 1, 6, 'epiphany', s),
+      ('CH', 2027, 5, 27, 'corpus_christi', s),
+      ('CH', 2027, 5, 6, 'ascension_of_the_lord', s),
+      // Luxemburgo
+      ('LU', 2026, 2, 24, 'matthias_apostle', f),
+      ('LU', 2026, 7, 2, 'visitation_of_mary', f),
+      ('LU', 2027, 1, 6, 'epiphany', s),
+      ('LU', 2027, 5, 30, 'corpus_christi', s),
+      // Canadá (o mesmo CA.json do inglês)
+      ('CA', 2026, 1, 7, 'andre_bessette', m),
+      ('CA', 2027, 4, 17, 'kateri_tekakwitha', m),
+      ('CA', 2026, 5, 6, 'francois_de_laval_bishop', m),
+      ('CA', 2027, 7, 26, 'joachim_and_anne_parents_of_mary', f),
+      ('CA', 2027, 1, 3, 'epiphany', s),
+      ('CA', 2027, 5, 9, 'ascension_of_the_lord', s),
+      // Haiti
+      ('HT', 2027, 5, 6, 'ascension_of_the_lord', s),
+      ('HT', 2027, 5, 27, 'corpus_christi', s),
+    ];
+    for (final (code, y, mo, dd, id, rank) in cases) {
+      expectDay(rulesOf(code), y, mo, dd, id, rank);
+    }
+    // Facultativas: aparecem entre as opcionais do dia.
+    for (final (code, y, mo, dd, id) in [
+      ('FR', 2026, 1, 3, 'genevieve_virgin'),
+      ('FR', 2028, 2, 18, 'bernadette_soubirous_virgin'),
+      ('FR', 2026, 9, 19, 'our_lady_of_la_salette'),
+      ('BE', 2026, 6, 10, 'edward_poppe_priest'),
+      ('CH', 2026, 9, 22, 'maurice_and_companions_martyrs'),
+      ('CH', 2026, 4, 27, 'peter_canisius_priest'),
+      ('LU', 2026, 1, 7, 'valentine_of_raetia_bishop'),
+      ('LU', 2026, 5, 4, 'florian_and_companions_martyrs'),
+      ('CA', 2026, 1, 8, 'raymond_of_penyafort_priest'),
+      ('CA', 2026, 5, 4, 'marie_leonie_paradis_religious'),
+      ('CA', 2026, 8, 5, 'frederic_janssoone_priest'),
+    ]) {
+      final l = day(rulesOf(code), y, mo, dd);
+      expect(
+        [l.main.id, ...l.optional.map((c) => c.id)],
+        contains(id),
+        reason: '$code $y-$mo-$dd',
+      );
+    }
+  });
+
   test('us_in_english_adds_the_two_missing_memorials', () {
     final extra =
         jsonDecode(
@@ -514,6 +576,7 @@ void main() {
         ...kSpanishCountries,
         ...kEnglishCountries,
         ...kPortugueseCountries,
+        ...kFrenchCountries,
       }.followedBy(['ROMANO'])) {
         final f = File('assets/conteudo/calendarios/$code.json');
         // Em inglês os EUA somam as 2 memórias que o calendário em espanhol

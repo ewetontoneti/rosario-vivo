@@ -26,8 +26,8 @@ void main() {
               .listSync()
               .whereType<File>()
               .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
-              // TODO(fr) Tarefa 2: teste equivalente com os nomes em francês.
-              // Os países só de língua francesa não aparecem em português.
+              // Os países só de língua francesa não aparecem em português; os
+              // nomes deles são conferidos em `labels_fr_test.dart`.
               .where(
                 (f) => !kFrenchCountries
                     .difference(kEnglishCountries)
