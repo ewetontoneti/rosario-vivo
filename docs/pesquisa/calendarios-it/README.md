@@ -33,3 +33,9 @@ Todas marcadas **commune** (Comum do Missal), exceto onde a lecionário próprio
 - **S. Marino 3/9**: grau não confirmado; mantido como festa.
 - **VA Pallotti 22/1 e S. Vincenzo**: duas facultativas; aceitável, sem fonte de supressão.
 - **Oração de Loreto**: trocada pela *Preghiera alla Madonna di Loreto* de São João Paulo II, 10/12/1994 (dirigida a Maria, na Santa Casa), texto de vatican.va (Santa Sé). Fonte única (o santuário não publica texto citável). A oração dos aviadores (1979) foi retirada de oracoes.json. Alternativa lida: Bento XVI 1/9/2007 (voltada aos jovens da Agorà).
+
+## Entrada no app (Tarefa 2, 17/12/2026)
+- `IT.json`, `SM.json`, `VA.json`: `epifania` passou de `"6gen"` para `"6ene"`, o valor que os outros calendários usam (o carregador tratava os dois do mesmo jeito: só `"domingo"` muda a regra). Conteúdo igual.
+- `CH.it.names.json`: não é fundido no `CH.json` (o francês da Suíça ganharia o próprio de Lugano). Fica só para o app em italiano: `nomes` traduz os nomes, `propio` soma ao `CH.json`. A chave `regras` saiu: era igual às regras do `CH.json`. Acrescentado o nome «Santi Maurizio e compagni, martiri» (22/9, memória do `CH.json`, sem nome em italiano no santoral; forma do gcatholic CH-it).
+- `nomes_pt.json`: nomes em português das festas próprias de IT, SM e VA (33 chaves), para o seletor do calendário com o app em português.
+- `leituras_propias.it.json`: `CH.nicholas_of_flue_hermit` já existia no francês; vale a do francês (entra antes). Ver `docs/pesquisa/leituras-it.md`.

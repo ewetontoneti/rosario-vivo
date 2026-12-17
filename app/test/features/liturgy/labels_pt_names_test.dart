@@ -10,7 +10,8 @@ import '../../helpers/app_harness.dart';
 
 void main() {
   test(
-    'nomes_pt cobre todo o próprio dos países em espanhol, inglês e francês',
+    'nomes_pt cobre todo o próprio dos países em espanhol, inglês, francês e '
+    'italiano',
     () {
       final names =
           (jsonDecode(
@@ -26,12 +27,6 @@ void main() {
               .listSync()
               .whereType<File>()
               .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
-              // TODO(it) Tarefa 2: nomes em português do próprio de IT, SM e VA.
-              .where(
-                (f) => !kItalianCountries.any(
-                  (c) => f.path.endsWith('${Platform.pathSeparator}$c.json'),
-                ),
-              )
               // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
               .where(
                 (f) => !kPortugueseCountries.any(

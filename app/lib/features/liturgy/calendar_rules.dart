@@ -19,10 +19,19 @@ class CalendarRules {
     this.allSaintsSaturdayWhenNov2Sunday = false,
     this.proper = const [],
     this.removed = const {},
+    this.variant,
   });
 
   /// 'BR', 'MX', 'ROMANO'...
   final String code;
+
+  /// Versão do calendário do mesmo país por idioma: 'it' na Suíça com o app em
+  /// italiano (soma o próprio de Lugano). Null no calendário comum.
+  final String? variant;
+
+  /// Chave do cache do ano: o país e, se houver, a versão.
+  String get cacheKey => variant == null ? code : '$code.$variant';
+
   final EpiphanyRule epiphany;
   final bool ascensionOnSunday, corpusOnSunday;
 

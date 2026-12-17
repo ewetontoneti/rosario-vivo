@@ -534,6 +534,65 @@ void main() {
     }
   });
 
+  test('italian_countries_known_days', () {
+    const s = Rank.solemnity, f = Rank.feast, m = Rank.memorial;
+    // A Suíça em italiano soma o próprio de Lugano (CH.it.names.json).
+    final chIt =
+        jsonDecode(
+              File(
+                'assets/conteudo/calendarios/CH.it.names.json',
+              ).readAsStringSync(),
+            )
+            as Map<String, dynamic>;
+    final chItRules = rulesFromJson(
+      File('assets/conteudo/calendarios/CH.json').readAsStringSync(),
+      extraProper: chIt['propio'] as List,
+      variant: 'it',
+    );
+    // Datas das fontes em docs/pesquisa/it/calendarios/<PAIS>.md (gcatholic,
+    // CEI). Cada caso: a celebração é a principal do dia.
+    final cases = <(CalendarRules, int, int, int, String, Rank)>[
+      // Itália
+      (rulesOf('IT'), 2027, 10, 4, 'francis_of_assisi', f),
+      (rulesOf('IT'), 2027, 4, 29, 'catherine_of_siena_virgin', f),
+      (rulesOf('IT'), 2026, 7, 23, 'bridget_of_sweden_religious', f),
+      (rulesOf('IT'), 2027, 1, 6, 'epiphany', s),
+      (rulesOf('IT'), 2027, 5, 9, 'ascension_of_the_lord', s),
+      (rulesOf('IT'), 2027, 5, 30, 'corpus_christi', s),
+      // San Marino
+      (rulesOf('SM'), 2026, 9, 3, 'marinus_of_rimini_deacon', f),
+      (rulesOf('SM'), 2026, 8, 1, 'leo_of_montefeltro_priest', f),
+      (rulesOf('SM'), 2027, 7, 20, 'bridget_of_sweden_religious', f),
+      (rulesOf('SM'), 2027, 12, 10, 'our_lady_of_loreto', f),
+      (rulesOf('SM'), 2026, 6, 4, 'quirinus_of_siscia_bishop_and_martyr', m),
+      // Vaticano
+      (rulesOf('VA'), 2027, 6, 29, 'peter_and_paul_apostles', s),
+      (rulesOf('VA'), 2027, 6, 30, 'first_martyrs_of_the_holy_roman_church', m),
+      (rulesOf('VA'), 2027, 1, 22, 'vincent_pallotti_priest', m),
+      (rulesOf('VA'), 2027, 7, 7, 'holy_bishops_of_the_roman_church', m),
+      // Suíça em italiano
+      (chItRules, 2026, 9, 25, 'nicholas_of_flue_hermit', s),
+      (chItRules, 2026, 9, 1, 'our_lady_of_sasso', f),
+      (chItRules, 2026, 10, 14, 'dedication_of_the_cathedral_lugano', f),
+      (chItRules, 2026, 11, 4, 'charles_borromeo_bishop', f),
+      (chItRules, 2027, 5, 6, 'ascension_of_the_lord', s),
+      (chItRules, 2027, 5, 27, 'corpus_christi', s),
+    ];
+    for (final (r, y, mo, dd, id, rank) in cases) {
+      expectDay(r, y, mo, dd, id, rank);
+    }
+    // O francês da Suíça não ganha o próprio de Lugano.
+    expectDay(rulesOf('CH'), 2026, 11, 4, 'charles_borromeo_bishop', m);
+    // San Marino não celebra Santo Afonso (1/8) nem São Gregório (3/9).
+    for (final (y, mo, dd, id) in [
+      (2026, 8, 1, 'alphonsus_mary_liguori_bishop'),
+      (2026, 9, 3, 'gregory_i_the_great_pope'),
+    ]) {
+      final l = day(rulesOf('SM'), y, mo, dd);
+      expect([l.main.id, ...l.optional.map((c) => c.id)], isNot(contains(id)));
+    }
+  });
+
   test('us_in_english_adds_the_two_missing_memorials', () {
     final extra =
         jsonDecode(
@@ -578,8 +637,13 @@ void main() {
         ...kEnglishCountries,
         ...kPortugueseCountries,
         ...kFrenchCountries,
-      }.followedBy(['ROMANO'])) {
-        final f = File('assets/conteudo/calendarios/$code.json');
+        ...kItalianCountries,
+      }.followedBy(['ROMANO', 'CH.it'])) {
+        // 'CH.it': a Suíça com o app em italiano (soma o próprio de Lugano).
+        final italianSwiss = code == 'CH.it';
+        final f = File(
+          'assets/conteudo/calendarios/${italianSwiss ? 'CH' : code}.json',
+        );
         // Em inglês os EUA somam as 2 memórias que o calendário em espanhol
         // não tem (Damien 10/5 e Elizabeth de Portugal 5/7).
         final extra = code == 'US'
@@ -589,9 +653,21 @@ void main() {
                     ).readAsStringSync(),
                   )
                   as List
+            : italianSwiss
+            ? (jsonDecode(
+                        File(
+                          'assets/conteudo/calendarios/CH.it.names.json',
+                        ).readAsStringSync(),
+                      )
+                      as Map<String, dynamic>)['propio']
+                  as List
             : const [];
         final r = f.existsSync()
-            ? rulesFromJson(f.readAsStringSync(), extraProper: extra)
+            ? rulesFromJson(
+                f.readAsStringSync(),
+                extraProper: extra,
+                variant: italianSwiss ? 'it' : null,
+              )
             : romanRules;
         for (
           var x = d(2026, 12, 1);

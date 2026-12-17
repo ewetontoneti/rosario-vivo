@@ -37,10 +37,12 @@ LitColor _colorOf(String c) => switch (c) {
 /// Lê o JSON de um país e devolve as regras dele.
 ///
 /// [extraProper] soma entradas ao `propio` (no formato do JSON): os EUA em
-/// inglês ganham as 2 memórias que o `US.json` em espanhol não tem.
+/// inglês ganham as 2 memórias que o `US.json` em espanhol não tem, e a Suíça
+/// em italiano ganha o próprio de Lugano ([variant] 'it').
 CalendarRules rulesFromJson(
   String source, {
   List<dynamic> extraProper = const [],
+  String? variant,
 }) {
   final j = jsonDecode(source) as Map<String, dynamic>;
   final code = j['codigo'] as String;
@@ -78,24 +80,30 @@ CalendarRules rulesFromJson(
     allSaintsSaturdayWhenNov2Sunday: j['todos_santos_sabado'] as bool? ?? false,
     proper: proper.values.toList(),
     removed: {...brazilOnlyIds, ...?(j['quitar'] as List?)?.cast<String>()},
+    variant: variant,
   );
 }
 
-/// Regras de todos os países de língua espanhola, inglesa, portuguesa e
-/// francesa (fora o Brasil), por código. País
+/// Regras de todos os países de língua espanhola, inglesa, portuguesa,
+/// francesa e italiana (fora o Brasil), por código. País
 /// sem JSON (ou com JSON ilegível) fica com o Calendário Romano Geral. Com o
-/// app em inglês, os EUA somam `US.en.missing_propio.json`.
+/// app em inglês, os EUA somam `US.en.missing_propio.json`; com o app em
+/// italiano, a Suíça soma o `propio` de `CH.it.names.json` (diocese de Lugano),
+/// que o francês da Suíça não tem.
 final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
   ref,
 ) async {
   final load = ref.read(assetTextLoaderProvider);
-  final english = ref.watch(appLanguageProvider) == AppLanguage.en;
+  final language = ref.watch(appLanguageProvider);
+  final english = language == AppLanguage.en;
+  final italian = language == AppLanguage.it;
   final out = <String, CalendarRules>{};
   for (final code in {
     ...kSpanishCountries,
     ...kEnglishCountries,
     ...kPortugueseCountries,
     ...kFrenchCountries,
+    ...kItalianCountries,
   }) {
     try {
       final text = await load('assets/conteudo/calendarios/$code.json');
@@ -113,7 +121,21 @@ final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
           debugPrint('Memórias extras dos EUA não carregaram: $e');
         }
       }
-      out[code] = rulesFromJson(text, extraProper: extra);
+      String? variant;
+      if (italian && code == 'CH') {
+        try {
+          final it =
+              jsonDecode(
+                    await load('assets/conteudo/calendarios/CH.it.names.json'),
+                  )
+                  as Map<String, dynamic>;
+          extra = it['propio'] as List;
+          variant = 'it';
+        } catch (e) {
+          debugPrint('Próprio de Lugano não carregou: $e');
+        }
+      }
+      out[code] = rulesFromJson(text, extraProper: extra, variant: variant);
     } catch (e) {
       debugPrint('Calendário $code não carregou, usando o Romano Geral: $e');
       out[code] = romanRules;

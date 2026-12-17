@@ -323,7 +323,7 @@ class _CalendarCountryTile extends ConsumerWidget {
           ...kEnglishCountries,
           ...kPortugueseCountries,
           ...kFrenchCountries,
-          // TODO(it) Tarefa 2: IT, SM e VA no seletor, junto com o calendário.
+          ...kItalianCountries,
         }.toList()..sort(
           (a, b) => _plain(
             l.calendarCountryName(a),

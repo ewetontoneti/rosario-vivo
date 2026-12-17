@@ -8,6 +8,7 @@ import 'calendar.dart';
 import 'labels_en.dart';
 import 'labels_es.dart';
 import 'labels_fr.dart';
+import 'labels_it.dart';
 import 'labels_pt_pt.dart';
 import 'readings.dart';
 import 'rules_loader.dart';
@@ -64,6 +65,16 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
       table.putIfAbsent(e.key, () => e.value);
     }
   } catch (_) {}
+  // Leituras próprias da Itália, de San Marino e de Lugano (só referências).
+  // O que o francês já tem (CH.nicholas_of_flue_hermit) fica como está.
+  try {
+    final own = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/leituras_propias.it.json',
+    );
+    for (final e in parseReadings(own).entries) {
+      table.putIfAbsent(e.key, () => e.value);
+    }
+  } catch (_) {}
   return table;
 });
 
@@ -107,6 +118,16 @@ final santoralNamesFrProvider = FutureProvider<Map<String, String>>((
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
 });
 
+/// Nomes dos santos em italiano (id → nome).
+final santoralNamesItProvider = FutureProvider<Map<String, String>>((
+  ref,
+) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/it/santoral_names.json',
+  );
+  return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
 /// Nomes dos santos em português de Portugal (id → nome).
 final santoralNamesPtPtProvider = FutureProvider<Map<String, String>>((
   ref,
@@ -133,6 +154,16 @@ final caNamesFrProvider = FutureProvider<Map<String, String>>((ref) async {
     'assets/conteudo/calendarios/CA.fr.names.json',
   );
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
+/// Nomes em italiano das festas da Suíça (o `CH.json` os tem em francês) e do
+/// próprio de Lugano: a chave `nomes` de `CH.it.names.json`.
+final chNamesItProvider = FutureProvider<Map<String, String>>((ref) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/calendarios/CH.it.names.json',
+  );
+  final j = jsonDecode(text) as Map<String, dynamic>;
+  return (j['nomes'] as Map<String, dynamic>).cast<String, String>();
 });
 
 /// Nomes em português das festas próprias dos países de língua espanhola
@@ -176,8 +207,15 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       }
       return FrLabels(names);
     }(),
-    // TODO(it) Tarefa 2: rótulos do calendário em italiano (por ora, inglês)
-    AppLanguage.en || AppLanguage.it => () {
+    AppLanguage.it => () {
+      final code = ref.watch(calendarCountryProvider);
+      final names = {...?ref.watch(santoralNamesItProvider).value};
+      if (code == 'CH') {
+        names.addAll(ref.watch(chNamesItProvider).value ?? {});
+      }
+      return ItLabels(names);
+    }(),
+    AppLanguage.en => () {
       final code = ref.watch(calendarCountryProvider);
       final names = {...?ref.watch(santoralNamesEnProvider).value};
       if (code == 'US') {
@@ -213,6 +251,13 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
       (ref.watch(santoralNamesFrProvider).isLoading ||
           (ref.watch(calendarCountryProvider) == 'CA' &&
               ref.watch(caNamesFrProvider).isLoading))) {
+    return null;
+  }
+  // Em italiano, espera os nomes em italiano (e os da Suíça, no calendário CH).
+  if (ref.watch(appLanguageProvider) == AppLanguage.it &&
+      (ref.watch(santoralNamesItProvider).isLoading ||
+          (ref.watch(calendarCountryProvider) == 'CH' &&
+              ref.watch(chNamesItProvider).isLoading))) {
     return null;
   }
   // Em português de Portugal, espera os nomes de Portugal (e os do país, se o
@@ -251,10 +296,12 @@ const vaticanNewsPtUrl = 'https://www.vaticannews.va/pt/palavra-do-dia.html';
 const liturgiaPtUrl = 'https://liturgia.pt/liturgiadiaria/';
 const aelfUrl = 'https://www.aelf.org/';
 const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
+const ceiLiturgiaUrl = 'https://www.chiesacattolica.it/liturgia-del-giorno/';
 
 /// Onde ler o texto completo das leituras do dia, por idioma. Em inglês, os
 /// EUA ([country] = 'US') têm o site da conferência dos bispos. Em francês,
 /// a AELF serve a todos os países (a página do dia traz o calendário de cada um).
+/// Em italiano, a «Liturgia del giorno» da CEI (respondeu 200 em 17/12/2026).
 String readingsUrlFor(AppLanguage language, [String? country]) =>
     switch (language) {
       AppLanguage.pt => cnbbUrl,
@@ -262,6 +309,5 @@ String readingsUrlFor(AppLanguage language, [String? country]) =>
       AppLanguage.es => vaticanNewsEsUrl,
       AppLanguage.en => country == 'US' ? usccbUrl : vaticanNewsEnUrl,
       AppLanguage.fr => aelfUrl,
-      // TODO(it) Tarefa 2: site de leituras em italiano
-      AppLanguage.it => vaticanNewsEnUrl,
+      AppLanguage.it => ceiLiturgiaUrl,
     };

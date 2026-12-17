@@ -1,17 +1,13 @@
 {
- "_nota": "Nomi in italiano per CH (Svizzera italiana, diocesi di Lugano). Nessun CH.json criado aqui: regras (Epifania 6/1, Ascensione e Corpus Domini na quinta) e entradas 'propio' abaixo para fundir no CH.json do francês.",
+ "_nota": "Svizzera italiana (diocesi di Lugano), só com o app em italiano. 'nomes': nomes em italiano das festas do CH.json (escrito em francês) e do próprio de Lugano. 'propio': o próprio de Lugano, somado ao CH.json (como o US.en.missing_propio.json) só em italiano; o francês da Suíça não muda. As regras (Epifania 6/1, Ascensione e Corpus Domini na quinta) são as do CH.json.",
  "nomes": {
   "nicholas_of_flue_hermit": "San Nicolao della Flüe, eremita, patrono della Svizzera",
   "abundius_of_como_bishop": "Sant'Abbondio di Como, vescovo",
   "our_lady_of_sasso": "Beata Vergine Maria del Sasso",
   "dedication_of_the_cathedral_lugano": "Anniversario della dedicazione della chiesa cattedrale",
   "charles_borromeo_bishop": "San Carlo Borromeo, vescovo",
-  "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": "Santi Cirillo, monaco, e Metodio, vescovo, patroni d'Europa"
- },
- "regras": {
-  "epifania": "6gen",
-  "ascension_domingo": false,
-  "corpus_domingo": false
+  "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": "Santi Cirillo, monaco, e Metodio, vescovo, patroni d'Europa",
+  "maurice_and_companions_martyrs": "Santi Maurizio e compagni, martiri"
  },
  "propio": [
   {
