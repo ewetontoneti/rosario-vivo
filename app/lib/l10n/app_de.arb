@@ -52,7 +52,7 @@
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
-        "type": "int"
+        "type": "String"
       },
       "set": {
         "type": "String"
@@ -336,7 +336,7 @@
   "monthPrevious": "Vorheriger Monat",
   "monthNext": "Nächster Monat",
   "lifePlanTitle": "Lebensplan",
-  "lifePlanRosaryDays": "{n, plural, =1{In diesem Monat: 1 Tag mit Rosenkranz} other{In diesem Monat: {n} Tage mit Rosenkranz}}",
+  "lifePlanRosaryDays": "{n, plural, one{In diesem Monat: 1 Tag mit Rosenkranz} other{In diesem Monat: {n} Tage mit Rosenkranz}}",
   "@lifePlanRosaryDays": {
     "placeholders": {
       "n": {
@@ -344,7 +344,7 @@
       }
     }
   },
-  "lifePlanNovenaDays": "{n, plural, =1{1 Tag Novene} other{{n} Tage Novene}}",
+  "lifePlanNovenaDays": "{n, plural, one{1 Tag Novene} other{{n} Tage Novene}}",
   "@lifePlanNovenaDays": {
     "placeholders": {
       "n": {
@@ -365,5 +365,22 @@
   "audioChannelName": "Rosenkranz als Audio",
   "remindersChannelName": "Gebetserinnerungen",
   "sleepMusicLicense": "Musik zum Einschlafen",
-  "reportSubject": "Rosario Vivo – Fehler"
+  "reportSubject": "Rosario Vivo – Fehler",
+  "widgetToday": "Heute",
+  "languageTitle": "Sprache",
+  "languageAuto": "Automatisch (Sprache des Handys)",
+  "languagePt": "Português (Brasil)",
+  "languagePtPT": "Português (Portugal)",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "languageFr": "Français",
+  "languageIt": "Italiano",
+  "languagePl": "Polski",
+  "languageDe": "Deutsch",
+  "calendarCountryTitle": "Land des Kalenders",
+  "calendarAuto": "Automatisch",
+  "calendarBrazil": "Brasilien",
+  "calendarRoman": "Allgemeiner Römischer Kalender",
+  "calendarCountryName": "{code, select, MX{Mexiko}CO{Kolumbien}AR{Argentinien}ES{Spanien}PE{Peru}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivien}PY{Paraguay}DO{Dominikanische Republik}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Puerto Rico}GQ{Äquatorialguinea}US{Vereinigte Staaten}PT{Portugal}AO{Angola}MZ{Mosambik}CV{Kap Verde}GW{Guinea-Bissau}ST{São Tomé und Príncipe}TL{Timor-Leste}PH{Philippinen}NG{Nigeria}IN{Indien}UG{Uganda}TZ{Tansania}KE{Kenia}CA{Kanada}GB{Vereinigtes Königreich}IE{Irland}AU{Australien}NZ{Neuseeland}GH{Ghana}ZM{Sambia}MW{Malawi}ZA{Südafrika}FR{Frankreich}BE{Belgien}CH{Schweiz}LU{Luxemburg}HT{Haiti}CD{DR Kongo}CM{Kamerun}CI{Elfenbeinküste}MG{Madagaskar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabun}CG{Kongo-Brazzaville}IT{Italien}SM{San Marino}VA{Vatikan}PL{Polen}DE{Deutschland}AT{Österreich}LI{Liechtenstein}other{{code}}}",
+  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

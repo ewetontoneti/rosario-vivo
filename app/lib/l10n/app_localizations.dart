@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_fr.dart';
@@ -98,6 +99,7 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('de'),
     Locale('en'),
     Locale('es'),
     Locale('fr'),
@@ -1361,6 +1363,12 @@ abstract class AppLocalizations {
   /// **'Polski'**
   String get languagePl;
 
+  /// No description provided for @languageDe.
+  ///
+  /// In pt, this message translates to:
+  /// **'Deutsch'**
+  String get languageDe;
+
   /// No description provided for @calendarCountryTitle.
   ///
   /// In pt, this message translates to:
@@ -1388,7 +1396,7 @@ abstract class AppLocalizations {
   /// No description provided for @calendarCountryName.
   ///
   /// In pt, this message translates to:
-  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul}FR{França}BE{Bélgica}CH{Suíça}LU{Luxemburgo}HT{Haiti}CD{RD Congo}CM{Camarões}CI{Costa do Marfim}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benim}GA{Gabão}CG{Congo-Brazzaville} IT{Itália}SM{San Marino}VA{Vaticano}PL{Polônia}other{{code}}}'**
+  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul}FR{França}BE{Bélgica}CH{Suíça}LU{Luxemburgo}HT{Haiti}CD{RD Congo}CM{Camarões}CI{Costa do Marfim}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benim}GA{Gabão}CG{Congo-Brazzaville} IT{Itália}SM{San Marino}VA{Vaticano}PL{Polônia}DE{Alemanha}AT{Áustria}LI{Liechtenstein}other{{code}}}'**
   String calendarCountryName(String code);
 }
 
@@ -1403,6 +1411,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) => <String>[
+    'de',
     'en',
     'es',
     'fr',
@@ -1430,6 +1439,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
 
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'de':
+      return AppLocalizationsDe();
     case 'en':
       return AppLocalizationsEn();
     case 'es':

@@ -60,7 +60,7 @@ void main() {
   });
 
   test(
-    'app_es.arb, app_en.arb, app_fr.arb, app_it.arb e app_pl.arb têm exatamente as chaves de app_pt.arb',
+    'app_es.arb, app_en.arb, app_fr.arb, app_it.arb, app_pl.arb e app_de.arb têm exatamente as chaves de app_pt.arb',
     () {
       Set<String> keys(String name) =>
           (jsonDecode(File('lib/l10n/$name').readAsStringSync())
@@ -68,7 +68,7 @@ void main() {
               .keys
               .toSet();
       final pt = keys('app_pt.arb');
-      for (final other in ['es', 'en', 'fr', 'it', 'pl']) {
+      for (final other in ['es', 'en', 'fr', 'it', 'pl', 'de']) {
         final k = keys('app_$other.arb');
         expect(pt.difference(k), isEmpty, reason: 'faltam em $other');
         expect(k.difference(pt), isEmpty, reason: 'sobram em $other');

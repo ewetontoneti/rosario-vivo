@@ -376,10 +376,11 @@
   "languageFr": "Français",
   "languageIt": "Italiano",
   "languagePl": "Polski",
+  "languageDe": "Deutsch",
   "calendarCountryTitle": "Kraj kalendarza",
   "calendarAuto": "Automatycznie",
   "calendarBrazil": "Brazylia",
   "calendarRoman": "Powszechny kalendarz rzymski",
-  "calendarCountryName": "{code, select, MX{Meksyk}CO{Kolumbia}AR{Argentyna}ES{Hiszpania}PE{Peru}VE{Wenezuela}EC{Ekwador}CL{Chile}GT{Gwatemala}BO{Boliwia}PY{Paragwaj}DO{Dominikana}HN{Honduras}CR{Kostaryka}SV{Salwador}NI{Nikaragua}PA{Panama}UY{Urugwaj}PR{Portoryko}GQ{Gwinea Równikowa}US{Stany Zjednoczone}PT{Portugalia}AO{Angola}MZ{Mozambik}CV{Republika Zielonego Przylądka}GW{Gwinea Bissau}ST{Wyspy Świętego Tomasza i Książęca}TL{Timor Wschodni}PH{Filipiny}NG{Nigeria}IN{Indie}UG{Uganda}TZ{Tanzania}KE{Kenia}CA{Kanada}GB{Wielka Brytania}IE{Irlandia}AU{Australia}NZ{Nowa Zelandia}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{Republika Południowej Afryki}FR{Francja}BE{Belgia}CH{Szwajcaria}LU{Luksemburg}HT{Haiti}CD{Demokratyczna Republika Konga}CM{Kamerun}CI{Wybrzeże Kości Słoniowej}MG{Madagaskar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Kongo}IT{Włochy}SM{San Marino}VA{Watykan}PL{Polska} other{{code}}}",
+  "calendarCountryName": "{code, select, MX{Meksyk}CO{Kolumbia}AR{Argentyna}ES{Hiszpania}PE{Peru}VE{Wenezuela}EC{Ekwador}CL{Chile}GT{Gwatemala}BO{Boliwia}PY{Paragwaj}DO{Dominikana}HN{Honduras}CR{Kostaryka}SV{Salwador}NI{Nikaragua}PA{Panama}UY{Urugwaj}PR{Portoryko}GQ{Gwinea Równikowa}US{Stany Zjednoczone}PT{Portugalia}AO{Angola}MZ{Mozambik}CV{Republika Zielonego Przylądka}GW{Gwinea Bissau}ST{Wyspy Świętego Tomasza i Książęca}TL{Timor Wschodni}PH{Filipiny}NG{Nigeria}IN{Indie}UG{Uganda}TZ{Tanzania}KE{Kenia}CA{Kanada}GB{Wielka Brytania}IE{Irlandia}AU{Australia}NZ{Nowa Zelandia}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{Republika Południowej Afryki}FR{Francja}BE{Belgia}CH{Szwajcaria}LU{Luksemburg}HT{Haiti}CD{Demokratyczna Republika Konga}CM{Kamerun}CI{Wybrzeże Kości Słoniowej}MG{Madagaskar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Kongo}IT{Włochy}SM{San Marino}VA{Watykan}PL{Polska}DE{Niemcy}AT{Austria}LI{Liechtenstein} other{{code}}}",
   "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

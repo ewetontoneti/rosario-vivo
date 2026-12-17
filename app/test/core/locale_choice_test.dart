@@ -37,14 +37,8 @@ void main() {
       expect(choose(Locale(lang, c)), (AppLanguage.fr, c));
     }
   });
-  test('nl, de, rm, lb em país francófono seguem em inglês', () {
-    for (final (lang, c) in [
-      ('nl', 'BE'),
-      ('de', 'CH'),
-      ('rm', 'CH'),
-      ('de', 'LU'),
-      ('lb', 'LU'),
-    ]) {
+  test('nl, rm, lb em país francófono seguem em inglês', () {
+    for (final (lang, c) in [('nl', 'BE'), ('rm', 'CH'), ('lb', 'LU')]) {
       expect(choose(Locale(lang, c)), (AppLanguage.en, 'ROMANO'));
     }
   });
@@ -58,12 +52,12 @@ void main() {
     expect(choose(const Locale('it', 'BR')), (AppLanguage.it, 'ROMANO'));
     expect(choose(const Locale('it')), (AppLanguage.it, 'ROMANO'));
   });
-  test('fr_CH continua francês e Suíça; de_CH vira inglês', () {
+  test('fr_CH continua francês e Suíça; de_CH vira alemão e Suíça', () {
     expect(choose(const Locale('fr', 'CH')), (AppLanguage.fr, 'CH'));
-    expect(choose(const Locale('de', 'CH')), (AppLanguage.en, 'ROMANO'));
+    expect(choose(const Locale('de', 'CH')), (AppLanguage.de, 'CH'));
   });
   test('outra língua na Itália, San Marino e Vaticano vira italiano', () {
-    expect(choose(const Locale('de', 'IT')), (AppLanguage.it, 'IT'));
+    expect(choose(const Locale('tr', 'IT')), (AppLanguage.it, 'IT'));
     expect(choose(const Locale('sc', 'IT')), (AppLanguage.it, 'IT'));
     expect(choose(const Locale('la', 'VA')), (AppLanguage.it, 'VA'));
   });
@@ -100,7 +94,7 @@ void main() {
   );
   test('uk_PL e de_PL viram polonês e Polônia; en_PL segue o en_IT', () {
     expect(choose(const Locale('uk', 'PL')), (AppLanguage.pl, 'PL'));
-    expect(choose(const Locale('de', 'PL')), (AppLanguage.pl, 'PL'));
+    expect(choose(const Locale('tr', 'PL')), (AppLanguage.pl, 'PL'));
     expect(choose(const Locale('en', 'PL')), (AppLanguage.en, 'ROMANO'));
   });
   test('polonês: calendário manual PL, recusa o de fora', () {
@@ -119,10 +113,7 @@ void main() {
     expect(dateLocale(AppLanguage.pl), 'pl');
     expect(manualLanguage('pl'), AppLanguage.pl);
     expect(AppLanguage.pl.name, 'pl');
-    expect(AppLanguage.values.last, AppLanguage.pl);
-  });
-  test('de_DE vira inglês e calendário romano', () {
-    expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
+    expect(AppLanguage.values[6], AppLanguage.pl);
   });
   test('francês: calendário manual dos 18 países, recusa o de fora', () {
     expect(kFrenchCountries.length, 18);
@@ -192,6 +183,51 @@ void main() {
   test('es de país fora da lista vira calendário romano', () {
     expect(choose(const Locale('es', 'DE')), (AppLanguage.es, 'ROMANO'));
   });
+  test('alemão: tabela de celular, idioma e calendário', () {
+    for (final (device, lang, cal) in [
+      (const Locale('de', 'DE'), AppLanguage.de, 'DE'),
+      (const Locale('de', 'AT'), AppLanguage.de, 'AT'),
+      (const Locale('de', 'LI'), AppLanguage.de, 'LI'),
+      (const Locale('de', 'CH'), AppLanguage.de, 'CH'),
+      (const Locale('de', 'LU'), AppLanguage.de, 'LU'),
+      (const Locale('de', 'US'), AppLanguage.de, 'ROMANO'),
+      (const Locale('de'), AppLanguage.de, 'ROMANO'),
+      (const Locale('de', 'PL'), AppLanguage.de, 'ROMANO'),
+      (const Locale('de', 'IT'), AppLanguage.de, 'ROMANO'),
+      (const Locale('tr', 'DE'), AppLanguage.de, 'DE'),
+      (const Locale('tr', 'AT'), AppLanguage.de, 'AT'),
+      (const Locale('en', 'DE'), AppLanguage.en, 'ROMANO'),
+      (const Locale('fr', 'CH'), AppLanguage.fr, 'CH'),
+      (const Locale('it', 'CH'), AppLanguage.it, 'CH'),
+      (const Locale('fr', 'LU'), AppLanguage.fr, 'LU'),
+    ]) {
+      expect(choose(device), (lang, cal), reason: '$device');
+    }
+  });
+  test(
+    'alemão: países, calendário manual DE/AT/LI/CH/LU, recusa o de fora',
+    () {
+      expect(kGermanCountries, {'DE', 'AT', 'LI'});
+      for (final c in ['DE', 'AT', 'LI', 'CH', 'LU']) {
+        expect(
+          choose(const Locale('de', 'US'), lang: AppLanguage.de, country: c),
+          (AppLanguage.de, c),
+        );
+      }
+      expect(
+        choose(const Locale('de', 'DE'), lang: AppLanguage.de, country: 'XX'),
+        (AppLanguage.de, 'DE'),
+      );
+    },
+  );
+  test('de: locale do app, datas, nome gravado, pasta e ordem do enum', () {
+    expect(appLocale(AppLanguage.de), const Locale('de'));
+    expect(dateLocale(AppLanguage.de), 'de');
+    expect(manualLanguage('de'), AppLanguage.de);
+    expect(AppLanguage.de.name, 'de');
+    expect(AppLanguage.values.last, AppLanguage.de);
+    expect(contentPath('x.json', AppLanguage.de), isNotEmpty);
+  });
   test('en_US vira inglês e Estados Unidos', () {
     expect(choose(const Locale('en', 'US')), (AppLanguage.en, 'US'));
   });
@@ -208,7 +244,7 @@ void main() {
     expect(choose(const Locale('en')), (AppLanguage.en, 'ROMANO'));
   });
   test('língua sem suporte vira inglês e calendário romano', () {
-    expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
+    expect(choose(const Locale('ja', 'JP')), (AppLanguage.en, 'ROMANO'));
   });
   test('fil_PH vira inglês e Filipinas', () {
     expect(choose(const Locale('fil', 'PH')), (AppLanguage.en, 'PH'));

@@ -105,6 +105,7 @@ final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
     ...kFrenchCountries,
     ...kItalianCountries,
     ...kPolishCountries,
+    // TODO(de) Tarefa 2: ...kGermanCountries, quando os calendários chegarem.
   }) {
     try {
       final text = await load('assets/conteudo/calendarios/$code.json');

@@ -292,6 +292,7 @@ class _LanguageTile extends ConsumerWidget {
       (AppLanguage.fr, l.languageFr),
       (AppLanguage.it, l.languageIt),
       (AppLanguage.pl, l.languagePl),
+      (AppLanguage.de, l.languageDe),
     ];
     return ListTile(
       leading: const Icon(Icons.language),
@@ -326,6 +327,7 @@ class _CalendarCountryTile extends ConsumerWidget {
           ...kFrenchCountries,
           ...kItalianCountries,
           ...kPolishCountries,
+          // TODO(de) Tarefa 2: DE, AT e LI no seletor, junto com o calendário.
         }.toList()..sort(
           (a, b) => _plain(
             l.calendarCountryName(a),
