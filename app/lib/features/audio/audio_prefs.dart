@@ -2,7 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/prefs.dart';
 
-/// Vozes do terço (geradas na ElevenLabs): Leo Antonio e Elena Vinter.
+/// Vozes do terço (geradas na ElevenLabs): masculina (`leo`) e feminina
+/// (`elena`); em cada idioma a pasta tem o seu prefixo (es_, en_, ptpt_).
 enum RosaryVoice { leo, elena }
 
 /// Velocidades oferecidas.

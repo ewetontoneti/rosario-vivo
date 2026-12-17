@@ -2,13 +2,14 @@
 
 Uso (fora do app; precisa de Python 3 e de um ffmpeg):
     python tool/audio/gerar_voz.py <caminho-do-ffmpeg> [--so id1,id2] [--refazer]
-        [--idioma pt|es|en]
+        [--idioma pt|es|en|pt_PT]
     python tool/audio/gerar_voz.py --amostra <voz_id> <arquivo.mp3>
         (só a Ave María em espanhol, para ouvir uma voz candidata)
 
 - --idioma es: lê app/assets/conteudo/es/terco.json e grava em
   app/assets/audio/es_<voz>/ (vozes em VOZES_ES).
 - --idioma en: idem com en/terco.json e en_<voz>/ (vozes em VOZES_EN).
+- --idioma pt_PT: idem com pt_PT/terco.json e ptpt_<voz>/ (vozes em VOZES_PTPT).
 - Se a chave não estiver em chave/elevenlabs.txt, aponte o arquivo pela
   variável de ambiente ELEVENLABS_KEY_FILE.
 
@@ -34,6 +35,7 @@ CONTEUDO = {
     "pt": RAIZ / "app" / "assets" / "conteudo" / "terco.json",
     "es": RAIZ / "app" / "assets" / "conteudo" / "es" / "terco.json",
     "en": RAIZ / "app" / "assets" / "conteudo" / "en" / "terco.json",
+    "pt_PT": RAIZ / "app" / "assets" / "conteudo" / "pt_PT" / "terco.json",
 }
 SAIDA = RAIZ / "app" / "assets" / "audio"
 BRUTO = RAIZ / "tool" / "audio" / "bruto"
@@ -53,6 +55,11 @@ VOZES_ES = {
 VOZES_EN = {
     "leo": "MFZUKuGQUsGJPQjTS4wC",  # Jon (masculina)
     "elena": "qSeXEcewz7tA0Q0qk9fH",  # Victoria (feminina)
+}
+# Vozes de Portugal (sotaque europeu; da biblioteca da ElevenLabs).
+VOZES_PTPT = {
+    "leo": "aTdsQ1StVOmqF6Z8GKd9",  # Pedro - Informative (masculina)
+    "elena": "nJ5NFqyKb8kn9JBPmo6i",  # Joana - Natural and gentle (feminina)
 }
 MODELO = "eleven_multilingual_v2"
 AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
@@ -88,7 +95,7 @@ def falas(idioma: str = "pt") -> dict[str, str]:
             elif idioma == "es":
                 frase = (f"En el {ORDINAIS_ES[i]} Misterio "
                          f"{ADJETIVO_ES[conjunto]}, contemplamos {titulo}.")
-            else:
+            else:  # pt e pt_PT: os ordinais e os títulos vêm do terco.json
                 frase = (f"No {ORDINAIS[i]} Mistério {ADJETIVO[conjunto]}, "
                          f"contemplamos {titulo}.")
             out[f"misterio_{conjunto}_{i + 1}"] = frase
@@ -140,8 +147,8 @@ def main() -> None:
         return
     ffmpeg = args[0]
     idioma = args[args.index("--idioma") + 1] if "--idioma" in args else "pt"
-    vozes = {"es": VOZES_ES, "en": VOZES_EN}.get(idioma, VOZES)
-    prefixo = {"es": "es_", "en": "en_"}.get(idioma, "")
+    vozes = {"es": VOZES_ES, "en": VOZES_EN, "pt_PT": VOZES_PTPT}.get(idioma, VOZES)
+    prefixo = {"es": "es_", "en": "en_", "pt_PT": "ptpt_"}.get(idioma, "")
     if not vozes:
         sys.exit("nenhuma voz configurada para este idioma")
     so = None

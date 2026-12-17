@@ -102,13 +102,12 @@ String shortDatePattern(AppLanguage l) =>
     l == AppLanguage.en ? 'EEEE, MMM d' : 'EEEE, d/M';
 
 /// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/` e
-/// `en` em `assets/conteudo/en/`.
+/// `en` em `assets/conteudo/en/` e `ptPT` em `assets/conteudo/pt_PT/`.
 String contentPath(String file, AppLanguage l) => switch (l) {
   AppLanguage.pt => 'assets/conteudo/$file',
   AppLanguage.es => 'assets/conteudo/es/$file',
   AppLanguage.en => 'assets/conteudo/en/$file',
-  // TODO(ptPT) Tarefa 2: assets/conteudo/pt_PT/$file
-  AppLanguage.ptPT => 'assets/conteudo/$file',
+  AppLanguage.ptPT => 'assets/conteudo/pt_PT/$file',
 };
 
 const kPrefLocaleMigrated = 'migracao.idioma120';
