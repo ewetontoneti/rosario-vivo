@@ -39,6 +39,9 @@ def faixa(img, x, y, texto, f):
     """Selo dourado com o texto em azul-manto."""
     d = ImageDraw.Draw(img)
     pad_x, alt = 26, 58
+    # Textos longos (ex.: italiano) diminuem a letra para caber até a margem.
+    while d.textlength(texto, font=f) + 2 * pad_x > img.width - x - 24 and f.size > 18:
+        f = f.font_variant(size=f.size - 1)
     larg = d.textlength(texto, font=f) + 2 * pad_x
     d.rounded_rectangle((x, y, x + larg, y + alt), alt // 2, fill=DOURADO)
     d.text((x + pad_x, y + alt / 2), texto, font=f, fill=NOITE, anchor="lm")
