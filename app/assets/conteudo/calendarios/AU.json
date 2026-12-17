@@ -1,0 +1,98 @@
+{
+ "codigo": "AU",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "timothy_of_ephesus_and_titus_of_crete_bishops",
+   "nombre": "Saint Timothy and Saint Titus, Bishops",
+   "mes": 1,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "patrick_of_ireland_bishop",
+   "nombre": "Saint Patrick, Bishop",
+   "mes": 3,
+   "dia": 17,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "bernadette_soubirous_virgin",
+   "nombre": "Saint Bernadette Soubirous, Virgin",
+   "mes": 4,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "louis_grignion_de_montfort_priest",
+   "nombre": "Saint Louis Grignion de Montfort, Priest",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_chanel_priest",
+   "nombre": "Saint Peter Chanel, Priest and Martyr",
+   "mes": 4,
+   "dia": 28,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_help_of_christians",
+   "nombre": "Our Lady Help of Christians",
+   "mes": 5,
+   "dia": 24,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "john_fisher_bishop_and_thomas_more_martyrs",
+   "nombre": "Saint John Fisher, Bishop, and Saint Thomas More, Martyrs",
+   "mes": 6,
+   "dia": 22,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "paulinus_of_nola_bishop",
+   "nombre": "Saint Paulinus of Nola, Bishop",
+   "mes": 6,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_to_rot_martyr",
+   "nombre": "Saint Peter To Rot, Martyr",
+   "mes": 7,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "dominic_de_guzman_priest",
+   "nombre": "Saint Dominic, Priest",
+   "mes": 8,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "mary_of_the_cross_mackillop_religious",
+   "nombre": "Saint Mary of the Cross MacKillop, Religious",
+   "mes": 8,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
+}

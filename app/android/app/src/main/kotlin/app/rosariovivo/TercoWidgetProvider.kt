@@ -9,6 +9,7 @@ import android.widget.RemoteViews
 import es.antonborri.home_widget.HomeWidgetLaunchIntent
 import es.antonborri.home_widget.HomeWidgetProvider
 import org.json.JSONArray
+import org.json.JSONObject
 import java.util.Calendar
 
 /** Atalho do terço: mostra os mistérios de hoje e abre a aba do terço. */
@@ -20,12 +21,16 @@ class TercoWidgetProvider : HomeWidgetProvider() {
         widgetData: SharedPreferences,
     ) {
         val hoje = hoje()
+        val textos = leTextos(widgetData.getString("textos", null))
         val (titulo, cor) = achaDia(widgetData.getString("dias", null), hoje)
-            ?: Pair(tituloDoDiaDaSemana(context), "#1F3A5F")
+            ?: Pair(tituloDoDiaDaSemana(context, textos), "#1F3A5F")
 
         appWidgetIds.forEach { id ->
             val views = RemoteViews(context.packageName, R.layout.terco_widget).apply {
                 setTextViewText(R.id.terco_titulo, titulo)
+                textos?.optString("hoje")?.takeIf { it.isNotEmpty() }?.let {
+                    setTextViewText(R.id.terco_hoje, it)
+                }
                 setInt(R.id.terco_faixa, "setBackgroundColor", corOuPadrao(cor))
                 val toque = HomeWidgetLaunchIntent.getActivity(
                     context,
@@ -61,8 +66,24 @@ class TercoWidgetProvider : HomeWidgetProvider() {
         }
     }
 
+    /** Textos no idioma do app, gravados pelo Dart. */
+    private fun leTextos(json: String?): JSONObject? =
+        try {
+            if (json == null) null else JSONObject(json)
+        } catch (e: Exception) {
+            null
+        }
+
     /** Sem dados do app (ou dados velhos): usa o dia da semana. */
-    private fun tituloDoDiaDaSemana(context: Context): String {
+    private fun tituloDoDiaDaSemana(context: Context, textos: JSONObject?): String {
+        val chave = when (Calendar.getInstance().get(Calendar.DAY_OF_WEEK)) {
+            Calendar.MONDAY, Calendar.SATURDAY -> "gozosos"
+            Calendar.TUESDAY, Calendar.FRIDAY -> "dolorosos"
+            Calendar.THURSDAY -> "luminosos"
+            else -> "gloriosos"
+        }
+        val doApp = textos?.optString(chave)
+        if (!doApp.isNullOrEmpty()) return doApp
         val id = when (Calendar.getInstance().get(Calendar.DAY_OF_WEEK)) {
             Calendar.MONDAY, Calendar.SATURDAY -> R.string.terco_widget_gozosos
             Calendar.TUESDAY, Calendar.FRIDAY -> R.string.terco_widget_dolorosos

@@ -52,7 +52,7 @@
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
-        "type": "int"
+        "type": "String"
       },
       "set": {
         "type": "String"
@@ -99,7 +99,8 @@
   "sleepTrack2": "Preludio en Do mayor — Bach",
   "sleepTrack3": "Nocturno en Mi menor (póstumo) — Chopin",
   "voicesGenerated": "Las voces son generadas por computadora.",
-  "creditsVoices": "Voces del rosario: Leo Antonio y Elena Vinter, generadas con ElevenLabs.",
+  "widgetToday": "Hoy",
+  "creditsVoices": "Voces del rosario: Martin Alvarez y Tatiana Martin, generadas con ElevenLabs.",
   "modeMenu": "Modos del rosario",
   "modeNormal": "Modo normal",
   "modeCar": "Modo auto",
@@ -166,7 +167,7 @@
       }
     }
   },
-  "readOnCnbb": "Leer en el sitio de los obispos",
+  "readOnCnbb": "Leer el Evangelio del día",
   "linkFailed": "No se pudo abrir el sitio.",
   "nextDays": "Próximos días",
   "liturgyToday": "Liturgia de hoy",
@@ -249,7 +250,7 @@
   },
   "novenaPray": "Rezar",
   "novenaSwitchTitle": "¿Cambiar de novena?",
-  "novenaSwitchBody": "Estás rezando la {title}. Si cambias, se detiene en el día en que va.",
+  "novenaSwitchBody": "Estás rezando la {title}. Si cambias, la novena queda guardada en el día en que ibas.",
   "@novenaSwitchBody": {
     "placeholders": {
       "title": {
@@ -284,9 +285,9 @@
   "reminderNovenaHint": "Todos los días, hasta terminar la novena.",
   "reminderNovenaStart": "Avisar cuando empiece una novena",
   "reminderNovenaStartHint": "A las 9 h del primer día de cada novena.",
-  "remindersOffInPhone": "Los avisos de Rosario Vivo están desactivados en el celular, así que los recordatorios no van a llegar.",
+  "remindersOffInPhone": "Los avisos de Rosario Vivo están desactivados en el teléfono, así que los recordatorios no van a llegar.",
   "remindersAllow": "Permitir avisos",
-  "remindersDenied": "Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del celular.",
+  "remindersDenied": "Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del teléfono.",
   "reminderRosaryTitle": "Hora del rosario",
   "reminderRosaryBody": "¿Rezamos el rosario de hoy?",
   "reminderAngelusTitle": "Ángelus",
@@ -311,7 +312,7 @@
   "offeringInviteRosaryDay": "¡Hoy es el día de Nuestra Señora del Rosario! ¿Quieres ayudar a Rosario Vivo?",
   "offeringInviteRosaryMonth": "¡Octubre, mes del Rosario! ¿Rosario Vivo te ayuda a rezar?",
   "offeringInviteFatima": "Nuestra Señora de Fátima pidió el rosario todos los días. ¿Quieres ayudar a Rosario Vivo?",
-  "offeringInviteMothersDay": "¡Feliz Día de las Madres, con la Madre de Dios! ¿Quieres ayudar a Rosario Vivo?",
+  "offeringInviteMothersDay": "¡Feliz Día de las Madres, con la Madre de Dios! Si quieres, puedes ayudar a Rosario Vivo.",
   "offeringInviteMaryMonth": "¡Mayo, mes de María! ¿Rosario Vivo te ayuda a rezar?",
   "offeringInviteImmaculate": "¡Inmaculada Concepción, ruega por nosotros! ¿Quieres ayudar a Rosario Vivo?",
   "offeringInvitePentecost": "¡Ven, Espíritu Santo! ¿Quieres ayudar a Rosario Vivo?",
@@ -365,5 +366,17 @@
   "audioChannelName": "Rosario en audio",
   "remindersChannelName": "Recordatorios de oración",
   "sleepMusicLicense": "Música para dormir",
-  "reportSubject": "Rosario Vivo – error"
+  "reportSubject": "Rosario Vivo – error",
+  "languageTitle": "Idioma",
+  "languageAuto": "Automático (idioma del teléfono)",
+  "languagePt": "Português (Brasil)",
+  "languagePtPT": "Português (Portugal)",
+  "languageEs": "Español",
+  "languageEn": "English",
+  "calendarCountryTitle": "País del calendario",
+  "calendarAuto": "Automático",
+  "calendarBrazil": "Brasil",
+  "calendarRoman": "Calendario Romano General",
+  "calendarCountryName": "{code, select, MX{México}CO{Colombia}AR{Argentina}ES{España}PE{Perú}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panamá}UY{Uruguay}PR{Puerto Rico}GQ{Guinea Ecuatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cabo Verde}GW{Guinea-Bisáu}ST{Santo Tomé y Príncipe}TL{Timor Oriental}PH{Filipinas}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Australia}NZ{Nueva Zelanda}GH{Ghana}ZM{Zambia}MW{Malaui}ZA{Sudáfrica} other{{code}}}",
+  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
 }

@@ -1,0 +1,163 @@
+{
+ "codigo": "US",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "elizabeth_ann_seton",
+   "nombre": "Santa Isabel Ana Seton, religiosa",
+   "mes": 1,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_neumann",
+   "nombre": "San Juan Neumann, obispo",
+   "mes": 1,
+   "dia": 5,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "andre_bessette",
+   "nombre": "San Andrés Bessette, religioso",
+   "mes": 1,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "vincent_of_saragossa_deacon",
+   "nombre": "San Vicente, diácono y mártir",
+   "mes": 1,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "marianne_cope",
+   "nombre": "Santa Marianne Cope, virgen",
+   "mes": 1,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "katharine_drexel",
+   "nombre": "Santa Catalina Drexel, virgen",
+   "mes": 3,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "junipero_serra",
+   "nombre": "San Junípero Serra, presbítero",
+   "mes": 7,
+   "dia": 1,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "kateri_tekakwitha",
+   "nombre": "Santa Kateri Tekakwitha, virgen",
+   "mes": 7,
+   "dia": 14,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "camillus_de_lellis_priest",
+   "nombre": "San Camilo de Lelis, presbítero",
+   "mes": 7,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_claver_priest",
+   "nombre": "San Pedro Claver, presbítero",
+   "mes": 9,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "francis_xavier_seelos",
+   "nombre": "Beato Francisco Javier Seelos, presbítero",
+   "mes": 10,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "marie_rose_durocher",
+   "nombre": "Beata María Rosa Durocher, virgen",
+   "mes": 10,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs",
+   "nombre": "San Juan de Brébeuf y San Isaac Jogues, presbíteros, y compañeros, mártires",
+   "mes": 10,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "paul_of_the_cross_priest",
+   "nombre": "San Pablo de la Cruz, presbítero",
+   "mes": 10,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "frances_xavier_cabrini",
+   "nombre": "Santa Francisca Javier Cabrini, virgen",
+   "mes": 11,
+   "dia": 13,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "rose_philippine_duchesne",
+   "nombre": "Santa Rosa Filipina Duchesne, virgen",
+   "mes": 11,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "miguel_agustin_pro",
+   "nombre": "Beato Miguel Agustín Pro, presbítero y mártir",
+   "mes": 11,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

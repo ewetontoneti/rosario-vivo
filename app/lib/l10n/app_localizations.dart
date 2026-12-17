@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_pt.dart';
 
@@ -94,8 +95,10 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('en'),
     Locale('es'),
     Locale('pt'),
+    Locale('pt', 'PT'),
   ];
 
   /// No description provided for @appTitle.
@@ -390,7 +393,7 @@ abstract class AppLocalizations {
   ///
   /// In pt, this message translates to:
   /// **'{n}º Mistério {set, select, gozosos{Gozoso} luminosos{Luminoso} dolorosos{Doloroso} other{Glorioso}}'**
-  String mysteryOrdinal(int n, String set);
+  String mysteryOrdinal(String n, String set);
 
   /// No description provided for @aveOrdinal.
   ///
@@ -505,6 +508,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'As vozes são geradas por computador.'**
   String get voicesGenerated;
+
+  /// No description provided for @widgetToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje'**
+  String get widgetToday;
 
   /// No description provided for @creditsVoices.
   ///
@@ -1291,6 +1300,72 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Rosário Vivo – erro'**
   String get reportSubject;
+
+  /// No description provided for @languageTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Idioma'**
+  String get languageTitle;
+
+  /// No description provided for @languageAuto.
+  ///
+  /// In pt, this message translates to:
+  /// **'Automático (idioma do celular)'**
+  String get languageAuto;
+
+  /// No description provided for @languagePt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Português (Brasil)'**
+  String get languagePt;
+
+  /// No description provided for @languagePtPT.
+  ///
+  /// In pt, this message translates to:
+  /// **'Português (Portugal)'**
+  String get languagePtPT;
+
+  /// No description provided for @languageEs.
+  ///
+  /// In pt, this message translates to:
+  /// **'Español'**
+  String get languageEs;
+
+  /// No description provided for @languageEn.
+  ///
+  /// In pt, this message translates to:
+  /// **'English'**
+  String get languageEn;
+
+  /// No description provided for @calendarCountryTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'País do calendário'**
+  String get calendarCountryTitle;
+
+  /// No description provided for @calendarAuto.
+  ///
+  /// In pt, this message translates to:
+  /// **'Automático'**
+  String get calendarAuto;
+
+  /// No description provided for @calendarBrazil.
+  ///
+  /// In pt, this message translates to:
+  /// **'Brasil'**
+  String get calendarBrazil;
+
+  /// No description provided for @calendarRoman.
+  ///
+  /// In pt, this message translates to:
+  /// **'Calendário Romano Geral'**
+  String get calendarRoman;
+
+  /// No description provided for @calendarCountryName.
+  ///
+  /// In pt, this message translates to:
+  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul} other{{code}}}'**
+  String calendarCountryName(String code);
 }
 
 class _AppLocalizationsDelegate
@@ -1304,15 +1379,29 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['es', 'pt'].contains(locale.languageCode);
+      <String>['en', 'es', 'pt'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
 }
 
 AppLocalizations lookupAppLocalizations(Locale locale) {
+  // Lookup logic when language+country codes are specified.
+  switch (locale.languageCode) {
+    case 'pt':
+      {
+        switch (locale.countryCode) {
+          case 'PT':
+            return AppLocalizationsPtPt();
+        }
+        break;
+      }
+  }
+
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'en':
+      return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
     case 'pt':

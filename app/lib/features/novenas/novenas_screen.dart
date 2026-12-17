@@ -5,6 +5,7 @@ import 'package:intl/intl.dart';
 
 import '../../core/content_error.dart';
 import '../../core/current_day.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../prayers/prayers_content.dart';
 import 'novena_progress.dart';
@@ -17,6 +18,7 @@ class NovenasScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
+    final lang = ref.watch(appLanguageProvider);
     final novenasAsync = ref.watch(novenasProvider);
     final novenas = novenasAsync.value ?? const <Novena>[];
     final progress = ref.watch(novenaProgressProvider);
@@ -48,7 +50,12 @@ class NovenasScreen extends ConsumerWidget {
                           : running[n.id] != null
                           ? l.novenaRunningNow(running[n.id]!)
                           : l.novenaStartsOn(
-                              DateFormat('dd/MM').format(starts[n.id]!),
+                              lang == AppLanguage.en
+                                  ? DateFormat(
+                                      'MMM d',
+                                      'en',
+                                    ).format(starts[n.id]!)
+                                  : DateFormat('dd/MM').format(starts[n.id]!),
                             ),
                     ),
                     trailing: const Icon(Icons.chevron_right),

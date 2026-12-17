@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/audio_port.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../audio/audio_prefs.dart';
+import '../audio/clips.dart';
 import '../audio/rosary_audio.dart';
 import '../audio/sleep_music.dart';
 import 'rosary_script.dart';
@@ -64,7 +66,7 @@ class RosaryOptionsScreen extends ConsumerWidget {
             padding: const EdgeInsets.all(16),
             child: Text(l.optAppliesNext),
           ),
-          if (ref.watch(audioPortProvider).available) ...[
+          if (ref.watch(audioReadyProvider)) ...[
             const Divider(),
             const _VoiceSection(),
           ],
@@ -91,7 +93,10 @@ class _VoiceSection extends ConsumerWidget {
       ref.read(rosaryAudioProvider.notifier).pause();
       ref
           .read(audioPortProvider)
-          .playClip('assets/audio/${v.name}/gloria.mp3', speed: p.speed);
+          .playClip(
+            voiceSampleAsset(v, ref.read(appLanguageProvider)),
+            speed: p.speed,
+          );
     }
 
     return Column(

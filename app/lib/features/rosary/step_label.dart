@@ -10,7 +10,7 @@ String stepLabel(RosaryStep s, AppLocalizations l) {
   if (s.mystery == null) return '';
   if (s.set != null) {
     return withBead(
-      l.mysteryOrdinal(s.mystery!, s.set!.name),
+      l.mysteryOrdinal('${s.mystery!}', s.set!.name),
       s.bead == null ? null : l.aveOrdinal(s.bead!),
     );
   }

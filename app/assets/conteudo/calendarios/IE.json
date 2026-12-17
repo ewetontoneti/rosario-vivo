@@ -1,0 +1,506 @@
+{
+ "codigo": "IE",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "munchin_of_limerick_bishop",
+   "nombre": "Saint Munchin of Limerick, Bishop",
+   "mes": 1,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ita_of_killeedy_virgin",
+   "nombre": "Saint Ita of Limerick, Virgin",
+   "mes": 1,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "fursa_abbot",
+   "nombre": "Saint Fursa, Abbot",
+   "mes": 1,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "aidan_of_ferns_bishop",
+   "nombre": "Saint Aidan of Ferns, Bishop",
+   "mes": 1,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "brigid_of_kildare_abbess",
+   "nombre": "Saint Brigid of Kildare, Abbess",
+   "mes": 2,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "mel_of_ardagh_bishop",
+   "nombre": "Saint Mel of Ardagh, Bishop",
+   "mes": 2,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gobnait_virgin",
+   "nombre": "Saint Gobnait, Virgin",
+   "mes": 2,
+   "dia": 11,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Saint Cyril, Monk, and Saint Methodius, Bishop",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "fintan_of_clonenagh_abbot",
+   "nombre": "Saint Fintan of Clonenagh, Abbot",
+   "mes": 2,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "patrick_of_ireland_bishop",
+   "nombre": "Saint Patrick, Bishop",
+   "mes": 3,
+   "dia": 17,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "laserian_of_leighlin_bishop",
+   "nombre": "Saint Laserian of Leighlin, Bishop",
+   "mes": 4,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "asicus_of_elphin_bishop",
+   "nombre": "Saint Asicus, Bishop",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Saint Catherine of Siena, Virgin and Doctor of the Church",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "conleth_of_kildare_bishop",
+   "nombre": "Saint Conleth, Bishop",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "edmund_rice_religious",
+   "nombre": "Blessed Edmund Rice, Religious",
+   "mes": 5,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "comgall_of_bangor_abbot",
+   "nombre": "Saint Comgall, Abbot",
+   "mes": 5,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "carthage_of_lismore_bishop",
+   "nombre": "Saint Carthage, Bishop",
+   "mes": 5,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "brendan_of_clonfert_abbot",
+   "nombre": "Saint Brendan of Clonfert, Abbot",
+   "mes": 5,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "kevin_of_glendalough_abbot",
+   "nombre": "Saint Kevin, Abbot",
+   "mes": 6,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "charles_lwanga_and_companions_martyrs",
+   "nombre": "Saint Charles Lwanga and Companions, Martyrs",
+   "mes": 6,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "jarlath_of_tuam_bishop",
+   "nombre": "Saint Jarlath, Bishop",
+   "mes": 6,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "colman_of_dromore_bishop",
+   "nombre": "Saint Colman of Dromore, Bishop",
+   "mes": 6,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "columba_of_iona_abbot",
+   "nombre": "Saint Columba, Abbot",
+   "mes": 6,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "ephrem_the_syrian_deacon",
+   "nombre": "Saint Ephrem, Deacon and Doctor of the Church",
+   "mes": 6,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "davnet_of_sliabh_beagh_virgin",
+   "nombre": "Saint Davnet, Virgin",
+   "mes": 6,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "blessed_irish_martyrs",
+   "nombre": "The Blessed Irish Martyrs",
+   "mes": 6,
+   "dia": 20,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "oliver_plunkett_bishop",
+   "nombre": "Saint Oliver Plunkett, Bishop and Martyr",
+   "mes": 7,
+   "dia": 1,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "monnine_of_killeevy_virgin",
+   "nombre": "Saint Monnine, Virgin",
+   "mes": 7,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maelruain_of_tallaght_bishop",
+   "nombre": "Saint Maelruain, Bishop and Abbot",
+   "mes": 7,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "kilian_of_wurzburg_bishop",
+   "nombre": "Saint Kilian, Bishop and Martyr",
+   "mes": 7,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Saint Benedict, Abbot",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Saint Bridget, Religious",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "declan_of_ardmore_bishop",
+   "nombre": "Saint Declan, Bishop",
+   "mes": 7,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Saint Teresa Benedicta of the Cross, Virgin and Martyr",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "attracta_of_killaraght_virgin",
+   "nombre": "Saint Attracta of Killaraght, Virgin",
+   "mes": 8,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "lelia_of_killeely_virgin",
+   "nombre": "Saint Lelia of Killeely, Virgin",
+   "mes": 8,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "muredach_of_killala_bishop",
+   "nombre": "Saint Muredach of Killala, Bishop",
+   "mes": 8,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "fachtna_of_ross_bishop",
+   "nombre": "Saint Fachtna, Bishop",
+   "mes": 8,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_knock",
+   "nombre": "Our Lady of Knock",
+   "mes": 8,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "eugene_of_ardstraw_bishop",
+   "nombre": "Saint Eugene of Ardstraw, Bishop",
+   "mes": 8,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "fiacre_of_breuil_monk",
+   "nombre": "Saint Fiacre, Monk",
+   "mes": 8,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "aidan_of_lindisfarne_bishop",
+   "nombre": "Saint Aidan of Lindisfarne, Bishop",
+   "mes": 8,
+   "dia": 31,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "mac_nissi_of_connor_bishop",
+   "nombre": "Saint Mac Nissi, Bishop",
+   "mes": 9,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ciaran_of_clonmacnoise_abbot",
+   "nombre": "Saint Ciaran of Clonmacnoise, Abbot",
+   "mes": 9,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "peter_claver_priest",
+   "nombre": "Saint Peter Claver, Priest",
+   "mes": 9,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ailbe_of_emly_bishop",
+   "nombre": "Saint Ailbe, Bishop",
+   "mes": 9,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "finbarr_of_cork_bishop",
+   "nombre": "Saint Finbarr, Bishop",
+   "mes": 9,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "columba_marmion_priest",
+   "nombre": "Blessed Columba Marmion, Priest",
+   "mes": 10,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "canice_of_kilkenny_abbot",
+   "nombre": "Saint Canice, Abbot",
+   "mes": 10,
+   "dia": 11,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gall_abbot",
+   "nombre": "Saint Gall, Abbot",
+   "mes": 10,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "otteran_of_iona_monk",
+   "nombre": "Saint Otteran, Monk",
+   "mes": 10,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "colman_of_kilmacduagh_bishop",
+   "nombre": "Saint Colman of Kilmacduagh, Bishop",
+   "mes": 10,
+   "dia": 29,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "malachy_of_armagh_bishop",
+   "nombre": "Saint Malachy, Bishop",
+   "mes": 11,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "martin_de_porres_religious",
+   "nombre": "Saint Martin de Porres, Religious",
+   "mes": 11,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "all_saints_of_ireland",
+   "nombre": "All Saints of Ireland",
+   "mes": 11,
+   "dia": 6,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "willibrord_of_utrecht_bishop",
+   "nombre": "Saint Willibrord, Bishop",
+   "mes": 11,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "laurence_otoole_bishop",
+   "nombre": "Saint Laurence O’Toole, Bishop",
+   "mes": 11,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "columban_of_luxeuil_abbot",
+   "nombre": "Saint Columban, Abbot",
+   "mes": 11,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "clement_i_pope",
+   "nombre": "Saint Clement I, Pope and Martyr",
+   "mes": 11,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "colman_of_cloyne_bishop",
+   "nombre": "Saint Colman of Cloyne, Bishop",
+   "mes": 11,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "vergilius_of_salzburg_bishop",
+   "nombre": "Saint Vergilius of Salzburg, Bishop",
+   "mes": 11,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "finnian_of_clonard_bishop",
+   "nombre": "Saint Finnian, Bishop",
+   "mes": 12,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  }
+ ]
+}

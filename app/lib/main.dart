@@ -1,4 +1,3 @@
-import 'dart:ui';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -18,13 +17,14 @@ import 'l10n/app_localizations.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
+  await migrateLegacyLocale(prefs, PlatformDispatcher.instance.locale);
   // Textos que nascem antes da primeira tela, no idioma do app.
   final strings = lookupAppLocalizations(
-    Locale(
+    appLocale(
       resolveLanguage(
         device: PlatformDispatcher.instance.locale,
-        manual: manualLanguage(prefs.getString('pref.language')),
-      ).name,
+        manual: manualLanguage(prefs.getString(kPrefLanguage)),
+      ),
     ),
   );
   LicenseRegistry.addLicense(() async* {

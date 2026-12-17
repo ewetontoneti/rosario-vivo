@@ -47,6 +47,8 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
       ..listenManual(currentDayProvider, (_, _) => sync())
       ..listenManual(reminderSettingsProvider, (_, _) => sync())
       ..listenManual(novenaProgressProvider, (_, _) => sync())
+      // Trocou o idioma: os títulos dos avisos mudam de língua.
+      ..listenManual(appLanguageProvider, (_, _) => sync())
       // Permissão de avisos devolvida: agenda de novo.
       ..listenManual(notificationPermissionProvider, (before, now) {
         if (now == true && before == false) sync();
@@ -55,7 +57,13 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     // Atalho do terço na tela inicial (Android): grava os dias ao abrir e
     // quando o dia muda; o toque nele abre o terço.
     void syncWidget() => unawaited(ref.read(widgetSyncProvider).run());
-    ref.listenManual(currentDayProvider, (_, _) => syncWidget());
+    ref
+      ..listenManual(currentDayProvider, (_, _) => syncWidget())
+      // Depois de a troca chegar aos textos do terço.
+      ..listenManual(
+        appLanguageProvider,
+        (_, _) => Future.microtask(syncWidget),
+      );
     syncWidget();
     final widget = ref.read(homeWidgetPortProvider);
     _widgetClicks = widget.clicks.listen(_openFromWidget);
@@ -105,7 +113,7 @@ class _RosarioVivoAppState extends ConsumerState<RosarioVivoApp> {
     return MaterialApp.router(
       onGenerateTitle: (c) => AppLocalizations.of(c).appTitle,
       debugShowCheckedModeBanner: false,
-      locale: Locale(ref.watch(appLanguageProvider).name),
+      locale: appLocale(ref.watch(appLanguageProvider)),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       theme: rvTheme(display.theme, accent: display.accent),

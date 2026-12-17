@@ -1,0 +1,43 @@
+{
+ "codigo": "GT",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "cristo_de_esquipulas",
+   "nombre": "Santo Cristo de Esquipulas",
+   "mes": 1,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "hermano_pedro_de_san_jose_betancur",
+   "nombre": "Santo Hermano Pedro de San José Betancur",
+   "mes": 4,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_rosary",
+   "nombre": "Nuestra Señora del Rosario",
+   "mes": 10,
+   "dia": 7,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

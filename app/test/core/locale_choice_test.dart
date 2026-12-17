@@ -16,6 +16,44 @@ import 'package:shared_preferences/shared_preferences.dart';
 }
 
 void main() {
+  group('migração da 1.2.0', migrationTests);
+  test('pt_PT, pt_AO, pt_MZ e pt_TL viram português de Portugal e o país', () {
+    for (final c in ['PT', 'AO', 'MZ', 'TL', 'CV', 'GW', 'ST']) {
+      expect(choose(Locale('pt', c)), (AppLanguage.ptPT, c));
+    }
+  });
+  test('pt_CH continua português do Brasil e Brasil', () {
+    expect(choose(const Locale('pt', 'CH')), (AppLanguage.pt, 'BR'));
+  });
+  test('pt_BR e pt sem país continuam Brasil', () {
+    expect(choose(const Locale('pt', 'BR')), (AppLanguage.pt, 'BR'));
+    expect(choose(const Locale('pt')), (AppLanguage.pt, 'BR'));
+  });
+  test('escolha manual ptPT num pt_BR dá ptPT e calendário PT', () {
+    expect(choose(const Locale('pt', 'BR'), lang: AppLanguage.ptPT), (
+      AppLanguage.ptPT,
+      'PT',
+    ));
+  });
+  test('ptPT aceita calendário manual dos 7 países e recusa o de fora', () {
+    for (final c in kPortugueseCountries) {
+      expect(
+        choose(const Locale('pt', 'BR'), lang: AppLanguage.ptPT, country: c),
+        (AppLanguage.ptPT, c),
+      );
+    }
+    expect(
+      choose(const Locale('pt', 'PT'), lang: AppLanguage.ptPT, country: 'XX'),
+      (AppLanguage.ptPT, 'PT'),
+    );
+  });
+  test('ptPT: locale do app, datas e nome gravado', () {
+    expect(appLocale(AppLanguage.ptPT), const Locale('pt', 'PT'));
+    expect(appLocale(AppLanguage.pt), const Locale('pt'));
+    expect(dateLocale(AppLanguage.ptPT), 'pt_PT');
+    expect(manualLanguage('ptPT'), AppLanguage.ptPT);
+    expect(AppLanguage.ptPT.name, 'ptPT');
+  });
   test('es_MX vira espanhol e México', () {
     expect(choose(const Locale('es', 'MX')), (AppLanguage.es, 'MX'));
   });
@@ -28,17 +66,45 @@ void main() {
   test('es de país fora da lista vira calendário romano', () {
     expect(choose(const Locale('es', 'DE')), (AppLanguage.es, 'ROMANO'));
   });
-  test('en_US vira espanhol e Estados Unidos', () {
-    expect(choose(const Locale('en', 'US')), (AppLanguage.es, 'US'));
+  test('en_US vira inglês e Estados Unidos', () {
+    expect(choose(const Locale('en', 'US')), (AppLanguage.en, 'US'));
+  });
+  test('es_US continua espanhol e Estados Unidos', () {
+    expect(choose(const Locale('es', 'US')), (AppLanguage.es, 'US'));
+  });
+  test('en_PH vira inglês e Filipinas', () {
+    expect(choose(const Locale('en', 'PH')), (AppLanguage.en, 'PH'));
+  });
+  test('en_DE vira inglês e calendário romano', () {
+    expect(choose(const Locale('en', 'DE')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('en sem região vira inglês e calendário romano', () {
+    expect(choose(const Locale('en')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('língua sem suporte vira inglês e calendário romano', () {
+    expect(choose(const Locale('de', 'DE')), (AppLanguage.en, 'ROMANO'));
+  });
+  test('fil_PH vira inglês e Filipinas', () {
+    expect(choose(const Locale('fil', 'PH')), (AppLanguage.en, 'PH'));
+  });
+  test('pt_US continua português e Brasil', () {
+    expect(choose(const Locale('pt', 'US')), (AppLanguage.pt, 'BR'));
+  });
+  test('escolha manual de inglês num pt_BR dá calendário romano', () {
+    expect(choose(const Locale('pt', 'BR'), lang: AppLanguage.en), (
+      AppLanguage.en,
+      'ROMANO',
+    ));
   });
   test('ca_ES vira espanhol e Espanha', () {
     expect(choose(const Locale('ca', 'ES')), (AppLanguage.es, 'ES'));
   });
-  test('en_GB vira português e Brasil', () {
-    expect(choose(const Locale('en', 'GB')), (AppLanguage.pt, 'BR'));
+  test('en_GB vira inglês e Reino Unido', () {
+    expect(choose(const Locale('en', 'GB')), (AppLanguage.en, 'GB'));
   });
   test('portuguese_anywhere_keeps_brazil', () {
-    for (final c in ['BR', 'PT', 'US']) {
+    // Fora dos países de língua portuguesa da lista, pt continua Brasil.
+    for (final c in ['BR', 'CH', 'US']) {
       expect(choose(Locale('pt', c)), (AppLanguage.pt, 'BR'), reason: c);
     }
   });
@@ -64,6 +130,7 @@ void main() {
   test('dateLocale', () {
     expect(dateLocale(AppLanguage.pt), 'pt_BR');
     expect(dateLocale(AppLanguage.es), 'es');
+    expect(dateLocale(AppLanguage.en), 'en');
   });
 
   group('provedores', () {
@@ -100,5 +167,72 @@ void main() {
       expect(pt.read(appLanguageProvider), AppLanguage.pt);
       expect(pt.read(calendarCountryProvider), 'BR');
     });
+  });
+}
+
+/// Abre o app como a main faz: migra e depois resolve idioma e calendário.
+Future<(AppLanguage, String)> openApp(
+  Locale device,
+  Map<String, Object> stored,
+) async {
+  SharedPreferences.setMockInitialValues(stored);
+  final prefs = await SharedPreferences.getInstance();
+  await migrateLegacyLocale(prefs, device);
+  final c = ProviderContainer(
+    overrides: [
+      sharedPreferencesProvider.overrideWithValue(prefs),
+      deviceLocaleProvider.overrideWithValue(device),
+    ],
+  );
+  addTearDown(c.dispose);
+  return (c.read(appLanguageProvider), c.read(calendarCountryProvider));
+}
+
+void migrationTests() {
+  const old = {'terco.hora': '07:00'};
+  test('usuário antigo en_BR sem escolha continua pt/BR', () async {
+    expect(await openApp(const Locale('en', 'BR'), old), (
+      AppLanguage.pt,
+      'BR',
+    ));
+  });
+  test('usuário antigo de_DE continua pt/BR', () async {
+    expect(await openApp(const Locale('de', 'DE'), old), (
+      AppLanguage.pt,
+      'BR',
+    ));
+  });
+  test('usuário antigo en_US passa a en/US', () async {
+    expect(await openApp(const Locale('en', 'US'), old), (
+      AppLanguage.en,
+      'US',
+    ));
+  });
+  test('usuário antigo es_MX continua es/MX', () async {
+    expect(await openApp(const Locale('es', 'MX'), old), (
+      AppLanguage.es,
+      'MX',
+    ));
+  });
+  test('instalação nova en_BR segue a regra nova: en/ROMANO', () async {
+    expect(await openApp(const Locale('en', 'BR'), {}), (
+      AppLanguage.en,
+      'ROMANO',
+    ));
+  });
+  test('roda uma vez só', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    await migrateLegacyLocale(prefs, const Locale('en', 'BR'));
+    await prefs.setString('terco.hora', '07:00');
+    await migrateLegacyLocale(prefs, const Locale('en', 'BR'));
+    expect(prefs.getString(kPrefLanguage), isNull);
+  });
+  test('quem já escolheu o idioma não é mexido', () async {
+    final r = await openApp(const Locale('en', 'BR'), {
+      ...old,
+      kPrefLanguage: 'en',
+    });
+    expect(r.$1, AppLanguage.en);
   });
 }

@@ -1,6 +1,7 @@
 """Imagens da App Store (iPhone 6,7": 1290x2796), mesmo estilo das da Play.
 
-Uso: python docs/loja/montar_imagens_iphone.py PASTA_DAS_FOTOS
+Uso: python docs/loja/montar_imagens_iphone.py PASTA_DAS_FOTOS [pt|es|en|pt_PT]
+Com "es": textos em espanhol, saída em docs/loja/saida-iphone-es/.
 As fotos vêm do workflow "Telas da loja" (01-hoje.png...). Saída em
 docs/loja/saida-iphone/. Reaproveita textos e cores de montar_imagens.py;
 o desenho é feito numa base de 1080 de largura e multiplicado por K.
@@ -96,7 +97,8 @@ def selo(img, y, f):
     d.text((W / 2, y + alt / 2), base.SELO, font=f, fill=base.NOITE, anchor="mm")
 
 
-def montar(pasta_fotos: Path):
+def montar(pasta_fotos: Path, sufixo=""):
+    SAIDA = base.RAIZ / f"docs/loja/saida-iphone{sufixo}"
     SAIDA.mkdir(parents=True, exist_ok=True)
     titulo = base.fonte("BricolageGrotesque.ttf", k(96), 800)
     sub = base.fonte("AtkinsonHyperlegible-Regular.ttf", k(42))
@@ -126,4 +128,4 @@ def montar(pasta_fotos: Path):
 
 
 if __name__ == "__main__":
-    montar(Path(sys.argv[1]))
+    montar(Path(sys.argv[1]), base.usar_idioma(sys.argv[2] if len(sys.argv) > 2 else "pt"))

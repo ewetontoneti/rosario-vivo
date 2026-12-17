@@ -1,0 +1,139 @@
+{
+ "codigo": "BO",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "paul_miki_and_companions_martyrs",
+   "nombre": "Santos Felipe de Jesús, Pablo Miki y compañeros, mártires",
+   "mes": 2,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "nazaria_ignacia_march_mesa",
+   "nombre": "Santa Nazaria Ignacia March Mesa, religiosa",
+   "mes": 7,
+   "dia": 6,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "francis_solanus",
+   "nombre": "San Francisco Solano, presbítero",
+   "mes": 7,
+   "dia": 14,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Carmen",
+   "mes": 7,
+   "dia": 16,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_de_jesus_jornet",
+   "nombre": "Santa Teresa de Jesús Jornet e Ibars, virgen",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_claver_priest",
+   "nombre": "San Pedro Claver, presbítero",
+   "mes": 9,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "juan_macias",
+   "nombre": "San Juan Macías, religioso",
+   "mes": 9,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy",
+   "nombre": "Nuestra Señora de la Merced",
+   "mes": 9,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "louis_bertrand",
+   "nombre": "San Luis Beltrán, presbítero",
+   "mes": 10,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_pillar",
+   "nombre": "Nuestra Señora del Pilar",
+   "mes": 10,
+   "dia": 12,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "miguel_febres_cordero",
+   "nombre": "San Miguel Febres Cordero, religioso",
+   "mes": 10,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "anthony_mary_claret_bishop",
+   "nombre": "San Antonio María Claret, obispo",
+   "mes": 10,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "martin_de_porres_religious",
+   "nombre": "San Martín de Porres, religioso",
+   "mes": 11,
+   "dia": 3,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "roch_gonzalez_alphonsus_rodriguez_and_john_del_castillo_priests",
+   "nombre": "San Roque González, San Alfonso Rodríguez y San Juan del Castillo, presbíteros y mártires",
+   "mes": 11,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

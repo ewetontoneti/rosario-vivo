@@ -1,0 +1,87 @@
+{
+ "PT.our_lady_of_fatima": {
+  "titulo": "Nossa Senhora de Fátima",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "AO.our_lady_of_fatima": {
+  "titulo": "Nossa Senhora de Fátima",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "TL.our_lady_of_aitara": {
+  "titulo": "Nossa Senhora de Aitara",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 3,9-15.20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46-47.48-49.50-51.52-53.54-55 (R. 49)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,39-47"
+   }
+  ]
+ },
+ "PT.anthony_of_padua_priest": {
+  "titulo": "Santo António de Lisboa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ez 34,11-16"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 22(23),1-3a.3b-4.5.6 (R. 1)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-16"
+   }
+  ]
+ },
+ "ST.thomas_apostle_patron_of_sao_tome": {
+  "titulo": "São Tomé, apóstolo",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ef 2,19-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 20,24-29"
+   }
+  ]
+ }
+}

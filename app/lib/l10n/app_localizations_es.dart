@@ -155,7 +155,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get introLabel => 'Oraciones iniciales';
 
   @override
-  String mysteryOrdinal(int n, String set) {
+  String mysteryOrdinal(String n, String set) {
     String _temp0 = intl.Intl.selectLogic(set, {
       'gozosos': 'Gozoso',
       'luminosos': 'Luminoso',
@@ -231,8 +231,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get voicesGenerated => 'Las voces son generadas por computadora.';
 
   @override
+  String get widgetToday => 'Hoy';
+
+  @override
   String get creditsVoices =>
-      'Voces del rosario: Leo Antonio y Elena Vinter, generadas con ElevenLabs.';
+      'Voces del rosario: Martin Alvarez y Tatiana Martin, generadas con ElevenLabs.';
 
   @override
   String get modeMenu => 'Modos del rosario';
@@ -327,7 +330,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get readOnCnbb => 'Leer en el sitio de los obispos';
+  String get readOnCnbb => 'Leer el Evangelio del día';
 
   @override
   String get linkFailed => 'No se pudo abrir el sitio.';
@@ -418,7 +421,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String novenaSwitchBody(String title) {
-    return 'Estás rezando la $title. Si cambias, se detiene en el día en que va.';
+    return 'Estás rezando la $title. Si cambias, la novena queda guardada en el día en que ibas.';
   }
 
   @override
@@ -486,14 +489,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get remindersOffInPhone =>
-      'Los avisos de Rosario Vivo están desactivados en el celular, así que los recordatorios no van a llegar.';
+      'Los avisos de Rosario Vivo están desactivados en el teléfono, así que los recordatorios no van a llegar.';
 
   @override
   String get remindersAllow => 'Permitir avisos';
 
   @override
   String get remindersDenied =>
-      'Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del celular.';
+      'Para recibir recordatorios, permite las notificaciones de Rosario Vivo en los ajustes del teléfono.';
 
   @override
   String get reminderRosaryTitle => 'Hora del rosario';
@@ -580,7 +583,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get offeringInviteMothersDay =>
-      '¡Feliz Día de las Madres, con la Madre de Dios! ¿Quieres ayudar a Rosario Vivo?';
+      '¡Feliz Día de las Madres, con la Madre de Dios! Si quieres, puedes ayudar a Rosario Vivo.';
 
   @override
   String get offeringInviteMaryMonth =>
@@ -705,4 +708,85 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get reportSubject => 'Rosario Vivo – error';
+
+  @override
+  String get languageTitle => 'Idioma';
+
+  @override
+  String get languageAuto => 'Automático (idioma del teléfono)';
+
+  @override
+  String get languagePt => 'Português (Brasil)';
+
+  @override
+  String get languagePtPT => 'Português (Portugal)';
+
+  @override
+  String get languageEs => 'Español';
+
+  @override
+  String get languageEn => 'English';
+
+  @override
+  String get calendarCountryTitle => 'País del calendario';
+
+  @override
+  String get calendarAuto => 'Automático';
+
+  @override
+  String get calendarBrazil => 'Brasil';
+
+  @override
+  String get calendarRoman => 'Calendario Romano General';
+
+  @override
+  String calendarCountryName(String code) {
+    String _temp0 = intl.Intl.selectLogic(code, {
+      'MX': 'México',
+      'CO': 'Colombia',
+      'AR': 'Argentina',
+      'ES': 'España',
+      'PE': 'Perú',
+      'VE': 'Venezuela',
+      'EC': 'Ecuador',
+      'CL': 'Chile',
+      'GT': 'Guatemala',
+      'BO': 'Bolivia',
+      'PY': 'Paraguay',
+      'DO': 'República Dominicana',
+      'HN': 'Honduras',
+      'CR': 'Costa Rica',
+      'SV': 'El Salvador',
+      'NI': 'Nicaragua',
+      'PA': 'Panamá',
+      'UY': 'Uruguay',
+      'PR': 'Puerto Rico',
+      'GQ': 'Guinea Ecuatorial',
+      'US': 'Estados Unidos',
+      'PT': 'Portugal',
+      'AO': 'Angola',
+      'MZ': 'Mozambique',
+      'CV': 'Cabo Verde',
+      'GW': 'Guinea-Bisáu',
+      'ST': 'Santo Tomé y Príncipe',
+      'TL': 'Timor Oriental',
+      'PH': 'Filipinas',
+      'NG': 'Nigeria',
+      'IN': 'India',
+      'UG': 'Uganda',
+      'TZ': 'Tanzania',
+      'KE': 'Kenia',
+      'CA': 'Canadá',
+      'GB': 'Reino Unido',
+      'IE': 'Irlanda',
+      'AU': 'Australia',
+      'NZ': 'Nueva Zelanda',
+      'GH': 'Ghana',
+      'ZM': 'Zambia',
+      'MW': 'Malaui',
+      'ZA': 'Sudáfrica',
+      'other': '$code',
+    });
+    return '$_temp0';
+  }
 }

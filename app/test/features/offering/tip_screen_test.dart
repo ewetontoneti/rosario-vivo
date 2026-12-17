@@ -85,6 +85,28 @@ void main() {
     ]);
   });
 
+  testWidgets('termos_e_privacidade_em_espanhol_abrem_as_paginas_es', (
+    t,
+  ) async {
+    final link = FakeLinkPort();
+    await pumpApp(
+      t,
+      prefs: {'pref.language': 'es'},
+      billing: FakeBilling(),
+      extra: [linkPortProvider.overrideWithValue(link)],
+    );
+    await open(t);
+    await t.scrollUntilVisible(find.text('Términos de uso'), 300);
+    await t.tap(find.text('Términos de uso'));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Política de privacidad'));
+    await t.pumpAndSettle();
+    expect(link.opened, [
+      Uri.parse('$kSiteUrl/terminos.html'),
+      Uri.parse('$kSiteUrl/privacidad.html'),
+    ]);
+  });
+
   testWidgets('letra_grande_rola_sem_estourar', (t) async {
     await pumpApp(t, prefs: {'display.textScale': 2.0}, billing: FakeBilling());
     await open(t);

@@ -1,3 +1,4 @@
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../liturgy/dates.dart';
 
@@ -25,8 +26,82 @@ bool _isHolyWeek(DateTime day) {
       !isSilentDay(day);
 }
 
+/// Como cada país marca o Dia das Mães. Fontes e datas em
+/// `docs/pesquisa/dias-especiais.md`. País fora da tabela: sem convite.
+typedef _MothersRule = bool Function(DateTime d);
+
+bool _nthSunday(DateTime d, int month, int n) =>
+    d.month == month &&
+    d.weekday == DateTime.sunday &&
+    d.day > (n - 1) * 7 &&
+    d.day <= n * 7;
+
+bool _lastSunday(DateTime d, int month) =>
+    d.month == month &&
+    d.weekday == DateTime.sunday &&
+    d.day + 7 > DateTime(d.year, month + 1, 0).day;
+
+bool _fixed(DateTime d, int month, int day) => d.month == month && d.day == day;
+
+_MothersRule _secondSundayOfMay = (d) => _nthSunday(d, 5, 2);
+
+bool _motheringSunday(DateTime d) =>
+    _sameDay(d, easter(d.year).subtract(const Duration(days: 21)));
+
+final Map<String, _MothersRule> _mothersDay = {
+  'BR': _secondSundayOfMay,
+  'US': _secondSundayOfMay,
+  'PR': _secondSundayOfMay,
+  'CO': _secondSundayOfMay,
+  'PE': _secondSundayOfMay,
+  'VE': _secondSundayOfMay,
+  'EC': _secondSundayOfMay,
+  'CL': _secondSundayOfMay,
+  'HN': _secondSundayOfMay,
+  'UY': _secondSundayOfMay,
+  // Países de língua inglesa: 2º domingo de maio.
+  'CA': _secondSundayOfMay,
+  'AU': _secondSundayOfMay,
+  'NZ': _secondSundayOfMay,
+  'PH': _secondSundayOfMay,
+  'IN': _secondSundayOfMay,
+  'ZA': _secondSundayOfMay,
+  'GH': _secondSundayOfMay,
+  'UG': _secondSundayOfMay,
+  'TZ': _secondSundayOfMay,
+  'KE': _secondSundayOfMay,
+  'ZM': _secondSundayOfMay,
+  // Mothering Sunday: 4º domingo da Quaresma, 21 dias antes da Páscoa.
+  'GB': _motheringSunday,
+  'IE': _motheringSunday,
+  'NG': _motheringSunday,
+  // MW (15/10 "ou o dia útil seguinte") fica de fora: regra ambígua.
+  // Países de língua portuguesa: 1º domingo de maio.
+  'PT': (d) => _nthSunday(d, 5, 1),
+  'AO': (d) => _nthSunday(d, 5, 1),
+  'MZ': (d) => _nthSunday(d, 5, 1),
+  'CV': (d) => _nthSunday(d, 5, 1),
+  'ST': (d) => _nthSunday(d, 5, 1),
+  // GW (sem fonte) e TL (só a Wikipedia, 3/11) ficam de fora.
+  'ES': (d) => _nthSunday(d, 5, 1),
+  'AR': (d) => _nthSunday(d, 10, 3),
+  'MX': (d) => _fixed(d, 5, 10),
+  'GT': (d) => _fixed(d, 5, 10),
+  'SV': (d) => _fixed(d, 5, 10),
+  'PY': (d) => _fixed(d, 5, 15),
+  'BO': (d) => _fixed(d, 5, 27),
+  'NI': (d) => _fixed(d, 5, 30),
+  'DO': (d) => _lastSunday(d, 5),
+  'CR': (d) => _fixed(d, 8, 15),
+  // Panamá (8/12) coincide com a Imaculada, que já tem o seu convite.
+};
+
+/// Se [day] é o Dia das Mães em [country] (código do calendário).
+bool isMothersDay(String country, DateTime day) =>
+    _mothersDay[country]?.call(day) ?? false;
+
 /// Contexto de um dia: a data e, se já se sabe, o dia do 1º uso do app.
-typedef _Ctx = ({DateTime day, DateTime? firstSeen});
+typedef _Ctx = ({DateTime day, DateTime? firstSeen, String country});
 
 /// Regra de um dia especial: quando vale e o título do convite.
 typedef _Rule = ({
@@ -42,7 +117,9 @@ final List<_Rule> _specificRules = [
     message: (l) => l.offeringInviteChristmas,
   ),
   (
-    matches: (c) => c.day.month == 10 && c.day.day == 12,
+    // Padroeira do Brasil: só no calendário do Brasil.
+    matches: (c) =>
+        c.country == kBrazilCalendar && c.day.month == 10 && c.day.day == 12,
     message: (l) => l.offeringInviteAparecida,
   ),
   (
@@ -58,12 +135,9 @@ final List<_Rule> _specificRules = [
     message: (l) => l.offeringInviteFatima,
   ),
   (
-    // 2º domingo de maio.
-    matches: (c) =>
-        c.day.month == 5 &&
-        c.day.weekday == DateTime.sunday &&
-        c.day.day >= 8 &&
-        c.day.day <= 14,
+    // Cada país tem o seu dia (tabela em `_mothersDay`); sem país na tabela,
+    // sem convite.
+    matches: (c) => isMothersDay(c.country, c.day),
     message: (l) => l.offeringInviteMothersDay,
   ),
   (
@@ -101,20 +175,26 @@ bool _any(List<_Rule> rules, _Ctx c) => rules.any((r) => r.matches(c));
 
 /// Dias em que o convite da oferta ganha uma mensagem própria. [firstSeen]
 /// é o dia do 1º uso, para o aniversário.
-bool isSpecialOfferDay(DateTime day, {DateTime? firstSeen}) {
-  final c = (day: day, firstSeen: firstSeen);
+bool isSpecialOfferDay(
+  DateTime day, {
+  DateTime? firstSeen,
+  String country = kBrazilCalendar,
+}) {
+  final c = (day: day, firstSeen: firstSeen, country: country);
   return _any(_specificRules, c) || _any(_periodRules, c);
 }
 
-/// Título do convite do dia especial, ou null nos outros dias. Prioridade:
+/// Título do convite do dia especial, ou null nos outros dias. [country] é
+/// o calendário em uso (padrão: Brasil). Prioridade:
 /// dia específico, depois [novenaEnd] (fim de novena), depois período.
 String? specialOfferMessage(
   DateTime day,
   AppLocalizations l, {
   DateTime? firstSeen,
   String? novenaEnd,
+  String country = kBrazilCalendar,
 }) {
-  final c = (day: day, firstSeen: firstSeen);
+  final c = (day: day, firstSeen: firstSeen, country: country);
   for (final r in _specificRules) {
     if (r.matches(c)) return r.message(l);
   }

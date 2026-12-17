@@ -2,6 +2,16 @@
 
 Uso (fora do app; precisa de Python 3 e de um ffmpeg):
     python tool/audio/gerar_voz.py <caminho-do-ffmpeg> [--so id1,id2] [--refazer]
+        [--idioma pt|es|en|pt_PT]
+    python tool/audio/gerar_voz.py --amostra <voz_id> <arquivo.mp3>
+        (só a Ave María em espanhol, para ouvir uma voz candidata)
+
+- --idioma es: lê app/assets/conteudo/es/terco.json e grava em
+  app/assets/audio/es_<voz>/ (vozes em VOZES_ES).
+- --idioma en: idem com en/terco.json e en_<voz>/ (vozes em VOZES_EN).
+- --idioma pt_PT: idem com pt_PT/terco.json e ptpt_<voz>/ (vozes em VOZES_PTPT).
+- Se a chave não estiver em chave/elevenlabs.txt, aponte o arquivo pela
+  variável de ambiente ELEVENLABS_KEY_FILE.
 
 - Lê os textos oficiais de app/assets/conteudo/terco.json (a voz fala
   exatamente o que a tela mostra).
@@ -13,6 +23,7 @@ Uso (fora do app; precisa de Python 3 e de um ffmpeg):
   (0,6 s; 2 s depois do anúncio do mistério, para meditar).
 """
 import json
+import os
 import subprocess
 import sys
 import urllib.error
@@ -20,14 +31,35 @@ import urllib.request
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
-CONTEUDO = RAIZ / "app" / "assets" / "conteudo" / "terco.json"
+CONTEUDO = {
+    "pt": RAIZ / "app" / "assets" / "conteudo" / "terco.json",
+    "es": RAIZ / "app" / "assets" / "conteudo" / "es" / "terco.json",
+    "en": RAIZ / "app" / "assets" / "conteudo" / "en" / "terco.json",
+    "pt_PT": RAIZ / "app" / "assets" / "conteudo" / "pt_PT" / "terco.json",
+}
 SAIDA = RAIZ / "app" / "assets" / "audio"
 BRUTO = RAIZ / "tool" / "audio" / "bruto"
-CHAVE = RAIZ / "chave" / "elevenlabs.txt"
+CHAVE = Path(os.environ.get("ELEVENLABS_KEY_FILE")
+             or RAIZ / "chave" / "elevenlabs.txt")
 
 VOZES = {
     "leo": "EbiSUflQjzm4g7S895SC",  # Leo Antonio (masculina)
     "elena": "S4M4JhZIzYGUlDsYIOow",  # Elena Vinter (feminina)
+}
+# Vozes em espanhol (escolhidas pelo dono).
+VOZES_ES = {
+    "leo": "Wl3O9lmFSMgGFTTwuS6f",  # Martin Alvarez (masculina)
+    "elena": "2rigMbVWLdqtBSCahJFX",  # Tatiana Martin (feminina)
+}
+# Vozes em inglês (escolhidas pelo dono; da biblioteca da ElevenLabs).
+VOZES_EN = {
+    "leo": "MFZUKuGQUsGJPQjTS4wC",  # Jon (masculina)
+    "elena": "qSeXEcewz7tA0Q0qk9fH",  # Victoria (feminina)
+}
+# Vozes de Portugal (sotaque europeu; da biblioteca da ElevenLabs).
+VOZES_PTPT = {
+    "leo": "aTdsQ1StVOmqF6Z8GKd9",  # Pedro - Informative (masculina)
+    "elena": "nJ5NFqyKb8kn9JBPmo6i",  # Joana - Natural and gentle (feminina)
 }
 MODELO = "eleven_multilingual_v2"
 AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
@@ -36,11 +68,17 @@ AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
 ORDINAIS = ["primeiro", "segundo", "terceiro", "quarto", "quinto"]
 ADJETIVO = {"gozosos": "Gozoso", "luminosos": "Luminoso",
             "dolorosos": "Doloroso", "gloriosos": "Glorioso"}
+ORDINAIS_ES = ["primer", "segundo", "tercer", "cuarto", "quinto"]
+ADJETIVO_ES = {"gozosos": "Gozoso", "luminosos": "Luminoso",
+               "dolorosos": "Doloroso", "gloriosos": "Glorioso"}
+ORDINAIS_EN = ["First", "Second", "Third", "Fourth", "Fifth"]
+ADJETIVO_EN = {"gozosos": "Joyful", "luminosos": "Luminous",
+               "dolorosos": "Sorrowful", "gloriosos": "Glorious"}
 
 
-def falas() -> dict[str, str]:
+def falas(idioma: str = "pt") -> dict[str, str]:
     """id do arquivo -> texto falado."""
-    d = json.loads(CONTEUDO.read_text(encoding="utf-8"))
+    d = json.loads(CONTEUDO[idioma].read_text(encoding="utf-8"))
     out = {}
     for o in d["oracoes"]:
         texto = o["texto"]
@@ -50,10 +88,17 @@ def falas() -> dict[str, str]:
     for conjunto, lista in d["misterios"].items():
         for i, m in enumerate(lista):
             titulo = m["titulo"][0].lower() + m["titulo"][1:]
-            out[f"misterio_{conjunto}_{i + 1}"] = (
-                f"No {ORDINAIS[i]} Mistério {ADJETIVO[conjunto]}, "
-                f"contemplamos {titulo}."
-            )
+            if idioma == "en":
+                # O título já vem em inglês com inicial maiúscula.
+                frase = (f"The {ORDINAIS_EN[i]} {ADJETIVO_EN[conjunto]} "
+                         f"Mystery: {m['titulo']}.")
+            elif idioma == "es":
+                frase = (f"En el {ORDINAIS_ES[i]} Misterio "
+                         f"{ADJETIVO_ES[conjunto]}, contemplamos {titulo}.")
+            else:  # pt e pt_PT: os ordinais e os títulos vêm do terco.json
+                frase = (f"No {ORDINAIS[i]} Mistério {ADJETIVO[conjunto]}, "
+                         f"contemplamos {titulo}.")
+            out[f"misterio_{conjunto}_{i + 1}"] = frase
     return out
 
 
@@ -84,18 +129,36 @@ def finalizar(ffmpeg: str, bruto: Path, final: Path, pausa: float) -> None:
     )
 
 
+def amostra(voz_id: str, destino: Path) -> None:
+    """Só a Ave María (em espanhol) numa voz candidata; sem acabamento."""
+    texto = falas("es")["ave_maria"]
+    chave = CHAVE.read_text(encoding="utf-8").strip()
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_bytes(gerar(chave, voz_id, texto))
+    print(f"amostra {destino} ({len(texto)} letras)")
+
+
 def main() -> None:
     args = sys.argv[1:]
     if not args:
         sys.exit(__doc__)
+    if args[0] == "--amostra":
+        amostra(args[1], Path(args[2]))
+        return
     ffmpeg = args[0]
+    idioma = args[args.index("--idioma") + 1] if "--idioma" in args else "pt"
+    vozes = {"es": VOZES_ES, "en": VOZES_EN, "pt_PT": VOZES_PTPT}.get(idioma, VOZES)
+    prefixo = {"es": "es_", "en": "en_", "pt_PT": "ptpt_"}.get(idioma, "")
+    if not vozes:
+        sys.exit("nenhuma voz configurada para este idioma")
     so = None
     if "--so" in args:
         so = set(args[args.index("--so") + 1].split(","))
     refazer = "--refazer" in args
     chave = CHAVE.read_text(encoding="utf-8").strip()
-    textos = falas()
-    for voz, voz_id in VOZES.items():
+    textos = falas(idioma)
+    for voz, voz_id in vozes.items():
+        voz = prefixo + voz
         (BRUTO / voz).mkdir(parents=True, exist_ok=True)
         (SAIDA / voz).mkdir(parents=True, exist_ok=True)
         for fid, texto in textos.items():

@@ -1,0 +1,99 @@
+{
+ "codigo": "PR",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "our_lady_of_bethlehem",
+   "nombre": "Nuestra Señora de Belén",
+   "mes": 1,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maria_dolores_rodriguez_sopena",
+   "nombre": "Beata María Dolores Rodríguez Sopeña, virgen",
+   "mes": 1,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "carlos_manuel_rodriguez",
+   "nombre": "Beato Carlos Manuel Rodríguez",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Carmen",
+   "mes": 7,
+   "dia": 16,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_de_jesus_jornet",
+   "nombre": "Santa Teresa de Jesús Jornet e Ibars, virgen",
+   "mes": 8,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "spinola_and_de_angelis_martyrs",
+   "nombre": "Beatos Carlos Spínola y Jerónimo de Angelis, presbíteros y mártires",
+   "mes": 9,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "junipero_serra",
+   "nombre": "San Junípero Serra, presbítero",
+   "mes": 10,
+   "dia": 20,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_divine_providence",
+   "nombre": "Nuestra Señora Madre de la Divina Providencia",
+   "mes": 11,
+   "dia": 19,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_miraculous_medal",
+   "nombre": "Nuestra Señora de la Medalla Milagrosa",
+   "mes": 11,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "expectation_of_the_birth_of_mary",
+   "nombre": "La Expectación del Parto de la Bienaventurada Virgen María",
+   "mes": 12,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_guadalupe",
+   "nombre": "Nuestra Señora de Guadalupe",
+   "mes": 12,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "LATAM.our_lady_of_guadalupe"
+  }
+ ]
+}

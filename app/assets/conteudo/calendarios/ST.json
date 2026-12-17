@@ -1,0 +1,18 @@
+{
+ "codigo": "ST",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "thomas_apostle_patron_of_sao_tome",
+   "nombre": "São Tomé, apóstolo, padroeiro do país",
+   "mes": 12,
+   "dia": 21,
+   "grau": "solenidade",
+   "cor": "red"
+  }
+ ]
+}

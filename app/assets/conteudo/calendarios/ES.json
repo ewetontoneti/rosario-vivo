@@ -1,0 +1,252 @@
+{
+ "codigo": "ES",
+ "epifania": "6ene",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "eulogius_of_cordoba",
+   "nombre": "San Eulogio de Córdoba, presbítero y mártir",
+   "mes": 1,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "fructuosus_augurius_eulogius",
+   "nombre": "Santos Fructuoso, Augurio y Eulogio, mártires",
+   "mes": 1,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "vincent_of_saragossa_deacon",
+   "nombre": "San Vicente, diácono y mártir",
+   "mes": 1,
+   "dia": 22,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "ildefonsus_of_toledo",
+   "nombre": "San Ildefonso de Toledo, obispo",
+   "mes": 1,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "San Cirilo, monje, y San Metodio, obispo",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "hermenegild",
+   "nombre": "San Hermenegildo, mártir",
+   "mes": 4,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Santa Catalina de Siena, virgen y doctora de la Iglesia",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_the_farmer",
+   "nombre": "San Isidro Labrador",
+   "mes": 5,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_of_avila_priest",
+   "nombre": "San Juan de Ávila, presbítero y doctor de la Iglesia",
+   "mes": 5,
+   "dia": 10,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "isidore_of_seville_bishop",
+   "nombre": "San Isidoro, obispo y doctor de la Iglesia",
+   "mes": 4,
+   "dia": 26,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "joaquina_vedruna",
+   "nombre": "Santa Joaquina de Vedruna, religiosa",
+   "mes": 5,
+   "dia": 22,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ferdinand_iii",
+   "nombre": "San Fernando III, rey",
+   "mes": 5,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maria_micaela",
+   "nombre": "Santa María Micaela del Santísimo Sacramento, virgen",
+   "mes": 6,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "pelagius",
+   "nombre": "San Pelayo, mártir",
+   "mes": 6,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "San Benito, abad",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mount_carmel",
+   "nombre": "Nuestra Señora del Monte Carmelo",
+   "mes": 7,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white",
+   "clave": "0716"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Santa Brígida, religiosa",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "james_apostle",
+   "nombre": "Santiago, apóstol",
+   "mes": 7,
+   "dia": 25,
+   "grau": "solenidade",
+   "cor": "red",
+   "clave": "0725"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Santa Teresa Benedicta de la Cruz, virgen y mártir",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "teresa_de_jesus_jornet",
+   "nombre": "Santa Teresa de Jesús Jornet e Ibars, virgen",
+   "mes": 8,
+   "dia": 26,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_mercy",
+   "nombre": "Nuestra Señora de la Merced",
+   "mes": 9,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "francis_borgia",
+   "nombre": "San Francisco de Borja, presbítero",
+   "mes": 10,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "faustina_kowalska_virgin",
+   "nombre": "Santa Faustina Kowalska, virgen",
+   "mes": 10,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "thomas_of_villanova",
+   "nombre": "Santo Tomás de Villanueva, obispo",
+   "mes": 10,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_the_pillar",
+   "nombre": "Nuestra Señora del Pilar",
+   "mes": 10,
+   "dia": 12,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_of_jesus_of_avila_virgin",
+   "nombre": "Santa Teresa de Jesús, virgen y doctora de la Iglesia",
+   "mes": 10,
+   "dia": 15,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "angela_de_la_cruz",
+   "nombre": "Santa Ángela de la Cruz, virgen",
+   "mes": 11,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "pedro_poveda_and_companions",
+   "nombre": "San Pedro Poveda Castroverde, presbítero y mártir",
+   "mes": 11,
+   "dia": 6,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "leander_of_seville",
+   "nombre": "San Leandro de Sevilla, obispo",
+   "mes": 11,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "eulalia_of_merida",
+   "nombre": "Santa Eulalia de Mérida, virgen y mártir",
+   "mes": 12,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  }
+ ]
+}

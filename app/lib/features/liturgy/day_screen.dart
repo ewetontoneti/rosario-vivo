@@ -24,7 +24,7 @@ class DayScreen extends ConsumerWidget {
         !ref.watch(churchModeProvider) &&
         !isSilentDay(ref.read(clockProvider).now());
     final date = DateFormat(
-      "EEEE, d 'de' MMMM",
+      longDatePattern(ref.watch(appLanguageProvider)),
       dateLocale(ref.watch(appLanguageProvider)),
     ).format(DateTime.parse(dayKey));
     return Scaffold(

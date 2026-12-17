@@ -1,0 +1,123 @@
+{
+ "codigo": "IN",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "devasahayam_pillai_martyr",
+   "nombre": "Saint Devasahayam, Martyr",
+   "mes": 1,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "joseph_vaz_priest",
+   "nombre": "Saint Joseph Vaz, Priest",
+   "mes": 1,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "timothy_of_ephesus_and_titus_of_crete_bishops",
+   "nombre": "Saint Timothy and Saint Titus, Bishops",
+   "mes": 1,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "john_de_britto_priest_martyr",
+   "nombre": "Saint John de Britto, Priest and Martyr",
+   "mes": 2,
+   "dia": 4,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "gonsalo_garcia_martyr",
+   "nombre": "Saint Gonsalo Garcia, Religious and Martyr",
+   "mes": 2,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "kuriakose_elias_chavara_priest",
+   "nombre": "Saint Kuriakose Elias Chavara, Priest",
+   "mes": 2,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "thresia_chiramel_virgin",
+   "nombre": "Saint Thresia Chiramel Mankidiyan, Virgin",
+   "mes": 6,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "thomas_apostle",
+   "nombre": "Saint Thomas, Apostle",
+   "mes": 7,
+   "dia": 3,
+   "grau": "solenidade",
+   "cor": "red",
+   "clave": "0703"
+  },
+  {
+   "id": "alphonsa_of_the_immaculate_conception_virgin",
+   "nombre": "Saint Alphonsa Muttathupadathu, Virgin",
+   "mes": 7,
+   "dia": 28,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "euphrasia_eluvathingal_virgin",
+   "nombre": "Saint Euphrasia, Virgin",
+   "mes": 8,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_of_calcutta_religious",
+   "nombre": "Saint Teresa of Calcutta, Religious",
+   "mes": 9,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin",
+   "nombre": "Saint Thérèse of the Child Jesus, Virgin and Doctor of the Church",
+   "mes": 10,
+   "dia": 1,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "augustine_thevarparambil_priest",
+   "nombre": "Blessed Augustine Thevarparambil, Priest",
+   "mes": 10,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "francis_xavier_priest",
+   "nombre": "Saint Francis Xavier, Priest",
+   "mes": 12,
+   "dia": 3,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
+}

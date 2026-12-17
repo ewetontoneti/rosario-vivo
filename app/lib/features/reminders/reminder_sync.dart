@@ -5,6 +5,7 @@ import 'package:timezone/timezone.dart' as tz;
 
 import '../../core/clock.dart';
 import '../../core/day_key.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import '../liturgy/dates.dart';
 import '../novenas/novena_progress.dart';
@@ -116,7 +117,7 @@ class ReminderSync {
     }
     if (!s.anyOn || !await port.permissionGranted()) return;
 
-    final l = lookupAppLocalizations(const Locale('pt'));
+    final l = lookupAppLocalizations(appLocale(_ref.read(appLanguageProvider)));
     final c = _ref.read(clockProvider).now();
     final now = tz.TZDateTime(
       tz.local,

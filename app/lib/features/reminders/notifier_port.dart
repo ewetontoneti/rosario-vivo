@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'dart:ui';
 
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -36,8 +35,10 @@ const _channel = 'lembretes';
 class FlutterLocalNotifier implements NotifierPort {
   FlutterLocalNotifier({required this.channelName});
 
-  /// Nome do canal de avisos, no idioma do app.
-  final String channelName;
+  /// Nome do canal de avisos, no idioma do app (lido na hora de usar, para
+  /// acompanhar uma troca de idioma sem recriar o avisador).
+  final String Function() channelName;
+  String? _channelNameSet;
 
   final _plugin = FlutterLocalNotificationsPlugin();
   final _taps = StreamController<String>.broadcast();
@@ -74,15 +75,23 @@ class FlutterLocalNotifier implements NotifierPort {
         if (route != null && route.isNotEmpty) _taps.add(route);
       },
     );
+    await _ensureChannel();
+  }
+
+  /// Cria o canal (ou renomeia, se o idioma mudou).
+  Future<void> _ensureChannel() async {
+    final name = channelName();
+    if (name == _channelNameSet) return;
     await _android?.createNotificationChannel(
       AndroidNotificationChannel(
         _channel,
-        channelName,
+        name,
         importance: Importance.defaultImportance,
         playSound: false,
         enableVibration: false,
       ),
     );
+    _channelNameSet = name;
   }
 
   @override
@@ -120,6 +129,7 @@ class FlutterLocalNotifier implements NotifierPort {
     required String route,
   }) async {
     await _init();
+    await _ensureChannel();
     await _plugin.zonedSchedule(
       id: id,
       scheduledDate: at,
@@ -130,7 +140,7 @@ class FlutterLocalNotifier implements NotifierPort {
       notificationDetails: NotificationDetails(
         android: AndroidNotificationDetails(
           _channel,
-          channelName,
+          channelName(),
           importance: Importance.defaultImportance,
           priority: Priority.defaultPriority,
           playSound: false,
@@ -162,8 +172,8 @@ class FlutterLocalNotifier implements NotifierPort {
 
 final notifierProvider = Provider<NotifierPort>(
   (ref) => FlutterLocalNotifier(
-    channelName: lookupAppLocalizations(
-      Locale(ref.read(appLanguageProvider).name),
+    channelName: () => lookupAppLocalizations(
+      appLocale(ref.read(appLanguageProvider)),
     ).remindersChannelName,
   ),
 );

@@ -32,7 +32,7 @@ class MonthScreen extends ConsumerWidget {
     final mon = (parts.length > 1 ? int.tryParse(parts[1]) : null) ?? 1;
     final first = DateTime(year, mon);
     final title = DateFormat(
-      "MMMM 'de' y",
+      monthYearPattern(ref.watch(appLanguageProvider)),
       dateLocale(ref.watch(appLanguageProvider)),
     ).format(first);
     String route(DateTime d) => '/hoje/mes/${DateFormat('yyyy-MM').format(d)}';
@@ -73,9 +73,11 @@ class _MonthDay extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final lit = ref.watch(liturgicalDayProvider(dayKey));
+    final lang = ref.watch(appLanguageProvider);
+    // Em inglês, d/M x M/d muda de país: usa o mês por extenso curto.
     final label = DateFormat(
-      "EEE, d/M",
-      dateLocale(ref.watch(appLanguageProvider)),
+      lang == AppLanguage.en ? "EEE, MMM d" : "EEE, d/M",
+      dateLocale(lang),
     ).format(DateTime.parse(dayKey));
     return ListTile(
       key: Key('month-day-$dayKey'),

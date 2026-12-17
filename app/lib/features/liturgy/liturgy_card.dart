@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/link_port.dart';
+import '../../core/locale_choice.dart';
 import '../../l10n/app_localizations.dart';
 import 'liturgy_providers.dart';
 
@@ -68,7 +69,16 @@ class LiturgyCard extends ConsumerWidget {
       icon: const Icon(Icons.open_in_new),
       label: Text(l.readOnCnbb),
       onPressed: () async {
-        final ok = await ref.read(linkPortProvider).open(Uri.parse(cnbbUrl));
+        final ok = await ref
+            .read(linkPortProvider)
+            .open(
+              Uri.parse(
+                readingsUrlFor(
+                  ref.read(appLanguageProvider),
+                  ref.read(calendarCountryProvider),
+                ),
+              ),
+            );
         if (!ok && context.mounted) {
           ScaffoldMessenger.of(
             context,
@@ -146,13 +156,14 @@ class LiturgyCard extends ConsumerWidget {
   }
 }
 
-class _ReadingLine extends StatelessWidget {
+class _ReadingLine extends ConsumerWidget {
   const _ReadingLine({required this.reading});
 
   final Reading reading;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final lang = ref.watch(appLanguageProvider);
     final l = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final label = switch (reading.kind) {
@@ -166,9 +177,15 @@ class _ReadingLine extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('$label: ${reading.ref}', style: text.bodyLarge),
+          Text(
+            '$label: ${readingRefFor(lang, reading.ref)}',
+            style: text.bodyLarge,
+          ),
           if (reading.shortRef != null)
-            Text(l.readingShort(reading.shortRef!), style: text.bodySmall),
+            Text(
+              l.readingShort(readingRefFor(lang, reading.shortRef!)),
+              style: text.bodySmall,
+            ),
         ],
       ),
     );

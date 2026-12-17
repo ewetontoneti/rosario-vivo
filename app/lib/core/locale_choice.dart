@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'prefs.dart';
 
@@ -10,33 +11,51 @@ const kSpanishCountries = {
   'DO', 'HN', 'CR', 'SV', 'NI', 'PA', 'UY', 'PR', 'GQ', 'US',
 };
 
+/// Países de língua inglesa que o app atende. Os EUA estão nas duas listas.
+const kEnglishCountries = {
+  'PH', 'US', 'NG', 'IN', 'UG', 'TZ', 'KE', 'CA', //
+  'GB', 'IE', 'AU', 'NZ', 'GH', 'ZM', 'MW', 'ZA',
+};
+
+/// Países de língua portuguesa (fora o Brasil) que o app atende.
+const kPortugueseCountries = {'PT', 'AO', 'MZ', 'CV', 'GW', 'ST', 'TL'};
+
 /// Calendário geral, para quem usa o app em espanhol fora da lista.
 const kRomanCalendar = 'ROMANO';
 
 const kBrazilCalendar = 'BR';
 
-enum AppLanguage { pt, es }
+enum AppLanguage { pt, es, en, ptPT }
 
-const _prefLanguage = 'pref.language';
-const _prefCalendarCountry = 'pref.calendarCountry';
+const kPrefLanguage = 'pref.language';
+const kPrefCalendarCountry = 'pref.calendarCountry';
 
-/// Idioma do app. Ordem: escolha manual; celular em `es`; celular em `pt`;
-/// outro idioma num país de língua espanhola; senão português.
+/// Idioma do app. Ordem: escolha manual; celular em `pt` com país de
+/// [kPortugueseCountries] → `ptPT`; outro `pt` (inclusive sem país) → `pt`;
+/// em `es`; em `en`; outro idioma num país de língua inglesa; num país de língua espanhola;
+/// qualquer outro caso, inglês.
 AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
   if (manual != null) return manual;
   switch (device.languageCode) {
+    case 'pt':
+      return kPortugueseCountries.contains(device.countryCode)
+          ? AppLanguage.ptPT
+          : AppLanguage.pt;
     case 'es':
       return AppLanguage.es;
-    case 'pt':
-      return AppLanguage.pt;
+    case 'en':
+      return AppLanguage.en;
   }
-  if (kSpanishCountries.contains(device.countryCode)) return AppLanguage.es;
-  return AppLanguage.pt;
+  final country = device.countryCode;
+  if (kEnglishCountries.contains(country)) return AppLanguage.en;
+  if (kSpanishCountries.contains(country)) return AppLanguage.es;
+  return AppLanguage.en;
 }
 
-/// País do calendário: `BR`, um código de [kSpanishCountries] ou `ROMANO`.
-/// Ordem: escolha manual; app em português → `BR`; app em espanhol com país
-/// do celular na lista → o país; senão `ROMANO`.
+/// País do calendário: `BR`, um código de [kSpanishCountries] ou de
+/// [kEnglishCountries], ou `ROMANO`. Ordem: escolha manual; português → `BR`;
+/// espanhol com país do celular em [kSpanishCountries] → o país; inglês com
+/// país em [kEnglishCountries] → o país; senão `ROMANO`.
 String resolveCalendarCountry({
   required AppLanguage lang,
   required Locale device,
@@ -45,17 +64,76 @@ String resolveCalendarCountry({
   if (manual != null &&
       (manual == kBrazilCalendar ||
           manual == kRomanCalendar ||
-          kSpanishCountries.contains(manual))) {
+          kSpanishCountries.contains(manual) ||
+          kEnglishCountries.contains(manual) ||
+          kPortugueseCountries.contains(manual))) {
     return manual;
   }
   if (lang == AppLanguage.pt) return kBrazilCalendar;
   final country = device.countryCode;
-  if (country != null && kSpanishCountries.contains(country)) return country;
+  if (lang == AppLanguage.ptPT) {
+    return kPortugueseCountries.contains(country) ? country! : 'PT';
+  }
+  final list = lang == AppLanguage.es ? kSpanishCountries : kEnglishCountries;
+  if (country != null && list.contains(country)) return country;
   return kRomanCalendar;
 }
 
 /// Nome do idioma para o `DateFormat`.
-String dateLocale(AppLanguage l) => l == AppLanguage.es ? 'es' : 'pt_BR';
+String dateLocale(AppLanguage l) => switch (l) {
+  AppLanguage.pt => 'pt_BR',
+  AppLanguage.es => 'es',
+  AppLanguage.en => 'en',
+  AppLanguage.ptPT => 'pt_PT',
+};
+
+/// `Locale` do `MaterialApp`: o português de Portugal usa `pt_PT`.
+Locale appLocale(AppLanguage l) =>
+    l == AppLanguage.ptPT ? const Locale('pt', 'PT') : Locale(l.name);
+
+/// Padrões de data por idioma: o inglês não leva "de" nem o dia antes do mês.
+String longDatePattern(AppLanguage l) =>
+    l == AppLanguage.en ? 'EEEE, MMMM d' : "EEEE, d 'de' MMMM";
+
+String monthYearPattern(AppLanguage l) =>
+    l == AppLanguage.en ? 'MMMM y' : "MMMM 'de' y";
+
+String shortDatePattern(AppLanguage l) =>
+    l == AppLanguage.en ? 'EEEE, MMM d' : 'EEEE, d/M';
+
+/// Caminho de um arquivo de conteúdo: `es` fica em `assets/conteudo/es/` e
+/// `en` em `assets/conteudo/en/` e `ptPT` em `assets/conteudo/pt_PT/`.
+String contentPath(String file, AppLanguage l) => switch (l) {
+  AppLanguage.pt => 'assets/conteudo/$file',
+  AppLanguage.es => 'assets/conteudo/es/$file',
+  AppLanguage.en => 'assets/conteudo/en/$file',
+  AppLanguage.ptPT => 'assets/conteudo/pt_PT/$file',
+};
+
+const kPrefLocaleMigrated = 'migracao.idioma120';
+
+/// Primeira abertura da 1.2.0: quem já usava o app e nunca escolheu o idioma
+/// fica como estava na 1.1.0. Se a regra antiga dava português, grava `pt` (e
+/// o calendário `BR`); se dava espanhol, deixa a regra nova decidir. Roda uma
+/// vez só; instalação nova não é afetada.
+Future<void> migrateLegacyLocale(SharedPreferences prefs, Locale device) async {
+  if (prefs.getBool(kPrefLocaleMigrated) ?? false) return;
+  final usedBefore = prefs.getKeys().isNotEmpty;
+  if (usedBefore && prefs.getString(kPrefLanguage) == null) {
+    final code = device.languageCode;
+    final oldIsEs =
+        code == 'es' ||
+        (code != 'pt' && kSpanishCountries.contains(device.countryCode));
+    if (!oldIsEs) {
+      await prefs.setString(kPrefLanguage, AppLanguage.pt.name);
+      final cal = prefs.getString(kPrefCalendarCountry);
+      if (cal == null || cal.isEmpty) {
+        await prefs.setString(kPrefCalendarCountry, kBrazilCalendar);
+      }
+    }
+  }
+  await prefs.setBool(kPrefLocaleMigrated, true);
+}
 
 /// Idioma do celular (nos testes é sobrescrito).
 final deviceLocaleProvider = Provider<Locale>(
@@ -66,6 +144,8 @@ final deviceLocaleProvider = Provider<Locale>(
 AppLanguage? manualLanguage(String? stored) => switch (stored) {
   'pt' => AppLanguage.pt,
   'es' => AppLanguage.es,
+  'en' => AppLanguage.en,
+  'ptPT' => AppLanguage.ptPT,
   _ => null,
 };
 
@@ -74,7 +154,7 @@ final appLanguageProvider = Provider<AppLanguage>((ref) {
   final prefs = ref.watch(sharedPreferencesProvider);
   return resolveLanguage(
     device: ref.watch(deviceLocaleProvider),
-    manual: manualLanguage(prefs.getString(_prefLanguage)),
+    manual: manualLanguage(prefs.getString(kPrefLanguage)),
   );
 });
 
@@ -84,6 +164,44 @@ final calendarCountryProvider = Provider<String>((ref) {
   return resolveCalendarCountry(
     lang: ref.watch(appLanguageProvider),
     device: ref.watch(deviceLocaleProvider),
-    manual: prefs.getString(_prefCalendarCountry),
+    manual: prefs.getString(kPrefCalendarCountry),
   );
 });
+
+/// Grava as escolhas de idioma e país e faz o app inteiro trocar na hora.
+class LocaleChoices {
+  LocaleChoices(this._ref);
+  final Ref _ref;
+
+  /// Idioma escolhido; `null` é automático.
+  AppLanguage? get language => manualLanguage(
+    _ref.read(sharedPreferencesProvider).getString(kPrefLanguage),
+  );
+
+  /// País escolhido (`BR`, `ROMANO` ou um país); `null` é automático.
+  String? get calendar =>
+      _ref.read(sharedPreferencesProvider).getString(kPrefCalendarCountry);
+
+  Future<void> setLanguage(AppLanguage? l) async {
+    final p = _ref.read(sharedPreferencesProvider);
+    if (l == null) {
+      await p.remove(kPrefLanguage);
+    } else {
+      await p.setString(kPrefLanguage, l.name);
+    }
+    _ref.invalidate(appLanguageProvider);
+    _ref.invalidate(calendarCountryProvider);
+  }
+
+  Future<void> setCalendar(String? code) async {
+    final p = _ref.read(sharedPreferencesProvider);
+    if (code == null) {
+      await p.remove(kPrefCalendarCountry);
+    } else {
+      await p.setString(kPrefCalendarCountry, code);
+    }
+    _ref.invalidate(calendarCountryProvider);
+  }
+}
+
+final localeChoicesProvider = Provider<LocaleChoices>(LocaleChoices.new);
