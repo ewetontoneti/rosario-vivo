@@ -167,7 +167,7 @@ void main() {
         }
       }
     }
-    expect(checked, greaterThan(100));
+    expect(checked, greaterThan(90));
     // O arquivo de nomes do Canadá não traz id que o CA.json não tem.
     final ca =
         jsonDecode(

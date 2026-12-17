@@ -47,6 +47,10 @@ CalendarRules rulesFromJson(
   final proper = <String, SantoralEntry>{for (final r in grcRestore) r.id: r};
   for (final e in [...(j['propio'] as List? ?? const []), ...extraProper]) {
     final id = e['id'] as String;
+    assert(
+      e['pascua'] != null || (e['mes'] != null && e['dia'] != null),
+      '$code.$id: precisa de mes/dia ou pascua',
+    );
     final grade = e['grau'] as String;
     proper[id] = SantoralEntry(
       id: id,

@@ -492,8 +492,9 @@ void main() {
       ('CH', 2027, 5, 27, 'corpus_christi', s),
       ('CH', 2027, 5, 6, 'ascension_of_the_lord', s),
       // Luxemburgo
-      ('LU', 2026, 2, 24, 'matthias_apostle', f),
-      ('LU', 2026, 7, 2, 'visitation_of_mary', f),
+      ('LU', 2026, 5, 2, 'mary_consoler_of_the_afflicted', s),
+      ('LU', 2026, 7, 13, 'henry_ii_emperor', m),
+      ('LU', 2028, 11, 7, 'willibrord_of_utrecht_bishop', f),
       ('LU', 2027, 1, 6, 'epiphany', s),
       ('LU', 2027, 5, 30, 'corpus_christi', s),
       // Canadá (o mesmo CA.json do inglês)
@@ -518,8 +519,8 @@ void main() {
       ('BE', 2026, 6, 10, 'edward_poppe_priest'),
       ('CH', 2026, 9, 22, 'maurice_and_companions_martyrs'),
       ('CH', 2026, 4, 27, 'peter_canisius_priest'),
-      ('LU', 2026, 1, 7, 'valentine_of_raetia_bishop'),
-      ('LU', 2026, 5, 4, 'florian_and_companions_martyrs'),
+      ('LU', 2026, 1, 3, 'irmina_of_trier_abbess'),
+      ('LU', 2026, 9, 18, 'lambert_of_maastricht_bishop'),
       ('CA', 2026, 1, 8, 'raymond_of_penyafort_priest'),
       ('CA', 2026, 5, 4, 'marie_leonie_paradis_religious'),
       ('CA', 2026, 8, 5, 'frederic_janssoone_priest'),

@@ -23,17 +23,13 @@ void main() {
   final frSaints = _names('assets/conteudo/fr/santoral_names.json');
   final caFr = _names('assets/conteudo/calendarios/CA.fr.names.json');
   final ptNames = _names('assets/conteudo/calendarios/nomes_pt.json');
-  final ptPtOverlay = {
-    ...ptNames,
-    ..._names('assets/conteudo/calendarios/nomes_pt_pt.json'),
-  };
   final ptPtSaints = _names('assets/conteudo/pt_PT/santoral_names.json');
   final esSaints = _names('assets/conteudo/es/santoral_nombres.json');
   final enSaints = _names('assets/conteudo/en/santoral_names.json');
 
   LiturgyLabels labelsFor(String lang, String code) => switch (lang) {
     'pt' => PtLabels(ptNames, code),
-    'ptPT' => PtPtLabels(ptPtSaints, ptPtOverlay, code),
+    'ptPT' => PtPtLabels(ptPtSaints, ptNames, code),
     'es' => EsLabels(esSaints),
     'en' => EnLabels(enSaints),
     _ => throw ArgumentError(lang),
@@ -90,19 +86,9 @@ void main() {
           }
         }
       }
-      expect(checked, greaterThan(100));
+      expect(checked, greaterThan(90));
     });
   }
-
-  test('nomes_pt_pt só tem chaves PAIS.id que existem em nomes_pt', () {
-    for (final k in _names(
-      'assets/conteudo/calendarios/nomes_pt_pt.json',
-    ).keys) {
-      expect(ptNames.containsKey(k), isTrue, reason: k);
-    }
-    expect(ptPtOverlay['LU.anno_of_cologne_bishop'], contains('Colónia'));
-    expect(ptNames['LU.anno_of_cologne_bishop'], contains('Colônia'));
-  });
 
   test('exemplos conferidos: Joana d’Arc nos quatro idiomas', () {
     final e = {'id': 'joan_of_arc_virgin', 'nombre': 'Sainte Jeanne d’Arc'};

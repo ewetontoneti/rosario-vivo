@@ -21,7 +21,7 @@ Fonte de todos os dados: gcatholic.org (2026 a 2028) e, onde existe, a API do AE
 
 ## Ressalvas gerais
 
-- Duas entradas com o mesmo id no mesmo país não existem; entradas que movem um santo do Geral usam o mesmo id (o `propio` o substitui). Em CH e LU isso move São Pedro Canísio de 21/12 para 27/4.
+- Duas entradas com o mesmo id no mesmo país não existem; entradas que movem um santo do Geral usam o mesmo id (o `propio` o substitui). Em CH isso move São Pedro Canísio de 21/12 para 27/4 (em LU deixou de mover: ver LU.md).
 - Textos curtos, só fatos, sem trecho copiado; os de santos menos conhecidos (LU) merecem revisão.
 
 ## Parte 2 (MG BI RW BF SN TG BJ GA CG)

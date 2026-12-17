@@ -18,67 +18,30 @@ Só solenidades e festas nacionais têm leitura em `leituras_propias.fr.json`; o
 
 - LU.willibrord_of_utrecht_bishop: commune (missionnaires)
 
-## Próprio nacional no JSON (52 entradas)
+## Próprio nacional no JSON (6 entradas, só o que o Ordo oficial traz)
 
-- móvel (Páscoa+27) mary_consoler_of_the_afflicted: La Bienheureuse Vierge Marie, Consolatrice des Affligés (solenidade, white), sábado depois do 4º domingo da Páscoa. Leituras: referências em `leituras_propias.fr.json`, `LU.mary_consoler_of_the_afflicted` (Is 66,10-14c; Lc 1,46-55; Jn 19,25-27: Comum de Nossa Senhora, a confirmar com o Direktorium da arquidiocese).
+Regra do controlador (17/12/2026): o Luxemburgo segue **somente** o Ordo oficial das conferências francófonas.
 
 - 03/01 irmina_of_trier_abbess: Sainte Irmine de Trèves, religieuse (facultativa, white)
-- 07/01 valentine_of_raetia_bishop: Saint Valentin de Rhétie, évêque (facultativa, white)
-- 08/01 severinus_of_noricum_monk: Saint Séverin du Norique, religieux (facultativa, white)
-- 21/01 meinrad_of_einsiedeln_hermit_martyr: Saint Meinrad, ermite et martyr (facultativa, red)
-- 23/01 henry_suso_priest: Bienheureux Henri Suso, prêtre (facultativa, white)
-- 04/02 rabanus_maurus_bishop: Saint Raban Maur, évêque (facultativa, white)
-- 24/02 matthias_apostle: Saint Matthias, apôtre (festa, red) clave 0514
-- 25/02 walburga_abbess: Sainte Walburge, abbesse (facultativa, white)
-- 19/04 leo_ix_pope: Saint Léon IX, pape (facultativa, white)
-- 21/04 conrad_of_parzham_religious: Saint Conrad de Parzham, religieux (facultativa, white)
-- 27/04 peter_canisius_priest: Saint Pierre Canisius, prêtre et docteur de l’Église (facultativa, white)
-- 04/05 florian_and_companions_martyrs: Saint Florian et ses compagnons, martyrs (facultativa, red)
-- 05/05 godehard_of_hildesheim_bishop: Saint Godehard de Hildesheim, évêque (facultativa, white)
-- 16/05 john_nepomucene_priest_martyr: Saint Jean Népomucène, prêtre et martyr (facultativa, red)
-- 21/05 hermann_joseph_priest: Saint Hermann Joseph, prêtre (facultativa, white)
-- 15/06 vitus_martyr: Saint Vitus, martyr (facultativa, red)
-- 16/06 benno_of_meissen_bishop: Saint Benno, évêque (facultativa, white)
-- 27/06 emma_of_gurk: Sainte Emma (facultativa, white)
-- 30/06 otto_of_bamberg_bishop: Saint Othon de Bamberg, évêque (facultativa, white)
-- 02/07 visitation_of_mary: La Visitation de la Vierge Marie (festa, white) clave 0531
-- 04/07 ulrich_of_augsburg_bishop: Saint Ulrich d’Augsbourg, évêque (facultativa, white)
-- 07/07 willibald_of_eichstatt_bishop: Saint Willibald, évêque (facultativa, white)
-- 08/07 kilian_and_companions_martyrs: Saint Kilian, évêque, et ses compagnons, martyrs (facultativa, red)
-- 10/07 canute_eric_olaf_martyrs: Saint Knud IV, Saint Éric IX et Saint Olaf II, martyrs (facultativa, red)
-- 13/07 henry_ii_emperor: Saint Henri et Sainte Cunégonde (facultativa, white)
-- 20/07 margaret_of_antioch_martyr: Sainte Marguerite d’Antioche, martyre (facultativa, red)
-- 24/07 christopher_martyr: Saint Christophe, martyr (facultativa, red)
-- 11/08 schetzelo_of_echternach_hermit: Bienheureux Schetzel, ermite (facultativa, white)
-- 31/08 paulinus_of_trier_bishop_martyr: Saint Paulin de Trèves, évêque et martyr (facultativa, red)
+- móvel (Páscoa+27) mary_consoler_of_the_afflicted: La Bienheureuse Vierge Marie, Consolatrice des Affligés (solenidade, white), sábado depois do 4º domingo da Páscoa. Leituras: referências em `leituras_propias.fr.json`, `LU.mary_consoler_of_the_afflicted` (Is 66,10-14c; Lc 1,46-55; Jn 19,25-27: Comum de Nossa Senhora, a confirmar com o Direktorium da arquidiocese).
+- 13/07 henry_ii_emperor: Saint Henri et Sainte Cunégonde (memória, white)
 - 18/09 lambert_of_maastricht_bishop: Saint Lambert de Maastricht, évêque et martyr (facultativa, red)
-- 22/09 maurice_and_companions_martyrs: Saint Maurice d’Agaune et ses compagnons, martyrs (facultativa, red)
-- 24/09 rupert_and_virgil_bishops: Saint Rupert et Saint Virgile, évêques (facultativa, white)
-- 25/09 nicholas_of_flue_hermit: Saint Nicolas de Flüe, ermite (facultativa, white)
-- 28/09 lioba_abbess: Sainte Lioba, abbesse (facultativa, white)
-- 16/10 gall_abbot: Saint Gall, abbé (facultativa, white)
-- 20/10 wendelin_hermit: Saint Wendelin, ermite (facultativa, white)
-- 21/10 ursula_and_companions_virgins_martyrs: Sainte Ursule et ses compagnes, vierges et martyres (facultativa, red)
-- 31/10 wolfgang_of_regensburg_bishop: Saint Wolfgang, évêque (facultativa, white)
 - 03/11 hubert_of_liege_bishop: Saint Hubert de Liège, évêque (facultativa, white)
-- 03/11 pirmin_abbot_bishop: Saint Pirmin, abbé et évêque (facultativa, white)
-- 06/11 leonard_of_noblac_hermit: Saint Léonard de Noblat, ermite (facultativa, white)
-- 07/11 willibrord_of_utrecht_bishop: Saint Willibrord, évêque (festa, white)
-- 15/11 leopold_of_austria: Saint Léopold, margrave d’Autriche (facultativa, white)
-- 17/11 gertrude_the_great_virgin: Sainte Gertrude, vierge (facultativa, white)
-- 19/11 elizabeth_of_hungary_religious: Sainte Élisabeth de Hongrie, religieuse (memória, white)
-- 26/11 conrad_and_gebhard_bishops: Saint Conrad et Saint Gebhard, évêques (facultativa, white)
-- 02/12 lucius_of_chur_bishop_martyr: Saint Lucius de Coire, évêque et martyr (facultativa, red)
-- 04/12 barbara_virgin_martyr: Sainte Barbe, vierge et martyre (facultativa, red)
-- 05/12 anno_of_cologne_bishop: Saint Anno de Cologne, évêque (facultativa, white)
-- 13/12 odilia_of_hohenburg_abbess: Sainte Odile de Hohenbourg, abbesse (facultativa, white)
+- 07/11 willibrord_of_utrecht_bishop: Saint Willibrord, évêque (festa, white; patrono secundário) clave LU.willibrord_of_utrecht_bishop (commune des missionnaires)
+
+## Removido em 17/12/2026 e por quê
+
+Removidas **46 entradas** que o Ordo não traz e que só vinham do gcatholic (calendário regional de língua alemã):
+- 5 que sobrescreviam o Calendário Romano Geral com datas/graus que a Igreja francófona não usa: São Matias (24/2, geral 14/5), Visitação (2/7, geral 31/5), Santa Isabel da Hungria (19/11, geral 17/11), Santa Gertrudes (17/11, geral 16/11), São Pedro Canísio (27/4, geral 21/12; volta ao 21/12). Só recolocar se o Direktorium de Luxemburgo confirmar.
+- 40 santos de língua alemã facultativos não confirmados (Valentim da Récia, Severino, Meinrad, Henrique Suso, Rabano Mauro, Valburga, Leão IX, Conrado de Parzham, Floriano, Godeardo, João Nepomuceno, Hermano José, Vito, Beno, Ema, Oto, Ulrico, Willibaldo, Kilian, Canuto/Érico/Olavo, Margarida, Cristóvão, Schetzel, Paulino, Rupert e Virgílio, Maurício, Nicolau de Flüe, Lioba, Galo, Wendelin, Úrsula, Wolfgang, Pirmínio, Leonardo, Leopoldo, Conrado e Gebardo, Lúcio, Bárbara, Anno, Odília).
+- 1 redundante: Nossa Senhora de Guadalupe 12/12 (já está no Geral, mesma data e grau).
+Os nomes pt/es/en dessas entradas foram retirados dos arquivos de nomes (e o ajuste de «Colónia» para pt-PT deixou de existir).
 
 ## Omissões, divergências e dúvidas
 
-- O calendário luxemburguês vem do gcatholic e traz muitos santos de língua alemã. Os textos são curtos e só com fatos.
-- Omitidos por serem móveis ou diocesanos: Jesus Cristo Sumo e Eterno Sacerdote (quinta depois de Pentecostes), Dedicação da catedral (29/8).
-- Omitida a mudança de grau de Santa Inês, Santa Clara e Santa Luzia (memória obrigatória no Geral, facultativa em Luxemburgo): o gcatholic as mostra como facultativas, mas é provável rebaixamento local e não foi confirmado.
-- Santo Henrique e Santa Cunegundes (13/7) substituem Santo Henrique do Geral.
+- Não codificados: Nossa Senhora Consoladora aparece acima; faltam Jesus Cristo Sumo e Eterno Sacerdote (quinta depois de Pentecostes; grau não informado no Ordo), Dedicação da catedral (29/8, fixa; solenidade na catedral), Santa Clara (11/8) e Martírio de São João Batista (movido ao domingo seguinte quando coincide).
+- Omitida a mudança de grau de Santa Inês, Santa Clara e Santa Luzia (não confirmada).
+- Colisão rara: a Consolatrice cai em 25/4 quando a Páscoa é 29/3 (ex.: 2037) e vence São Marcos (festa); liturgicamente correto.
 
 ## Conferência (16/12/2026)
 
