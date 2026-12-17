@@ -84,7 +84,7 @@ void main() {
     expect(find.text('Brasil'), findsWidgets);
     double y(String s) => t.getTopLeft(find.text(s).first).dy;
     expect(y('Argentina'), lessThan(y('Bolívia')));
-    expect(y('Bolívia'), lessThan(y('Chile')));
+    expect(y('Bolívia'), lessThan(y('Cabo Verde')));
     await t.scrollUntilVisible(
       find.text('Calendário Romano Geral'),
       200,
