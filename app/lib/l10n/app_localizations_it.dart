@@ -9,7 +9,7 @@ class AppLocalizationsIt extends AppLocalizations {
   AppLocalizationsIt([String locale = 'it']) : super(locale);
 
   @override
-  String get appTitle => 'Rosário Vivo';
+  String get appTitle => 'Rosario Vivo';
 
   @override
   String get tabToday => 'Oggi';
@@ -489,14 +489,14 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get remindersOffInPhone =>
-      'Le notifiche di Rosário Vivo sono disattivate sul telefono, quindi i promemoria non arriveranno.';
+      'Le notifiche di Rosario Vivo sono disattivate sul telefono, quindi i promemoria non arriveranno.';
 
   @override
   String get remindersAllow => 'Consenti le notifiche';
 
   @override
   String get remindersDenied =>
-      'Per ricevere i promemoria, consenti le notifiche di Rosário Vivo nelle impostazioni del telefono.';
+      'Per ricevere i promemoria, consenti le notifiche di Rosario Vivo nelle impostazioni del telefono.';
 
   @override
   String get reminderRosaryTitle => 'È l\'ora del rosario';
@@ -528,7 +528,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get tipIntro =>
-      'Rosário Vivo è gratuito, senza pubblicità e senza registrazione, per tutti. Se ti aiuta a pregare, puoi aiutarci con un\'offerta, tutte le volte che vuoi.';
+      'Rosario Vivo è gratuito, senza pubblicità e senza registrazione, per tutti. Se ti aiuta a pregare, puoi aiutarci con un\'offerta, tutte le volte che vuoi.';
 
   @override
   String get storeUnavailable =>
@@ -538,7 +538,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get offeringPending => 'Pagamento in verifica. Grazie!';
 
   @override
-  String get offeringInviteTitle => 'Rosário Vivo ti ha aiutato oggi?';
+  String get offeringInviteTitle => 'Rosario Vivo ti ha aiutato oggi?';
 
   @override
   String get offeringInviteBody =>
@@ -552,59 +552,59 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get offeringInviteChristmas =>
-      'Buon e Santo Natale! Rosário Vivo ti ha accompagnato quest\'anno?';
+      'Buon e Santo Natale! Rosario Vivo ti ha accompagnato quest\'anno?';
 
   @override
   String get offeringInviteEaster =>
-      'Buona Pasqua! Rosário Vivo ti ha aiutato in questa Settimana Santa?';
+      'Buona Pasqua! Rosario Vivo ti ha aiutato in questa Settimana Santa?';
 
   @override
   String get offeringInviteAparecida =>
-      'Madonna di Loreto, prega per noi! Vuoi aiutare Rosário Vivo?';
+      'Madonna di Loreto, prega per noi! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteNewYear =>
-      'Buon Anno con Maria! Vuoi aiutare Rosário Vivo?';
+      'Buon Anno con Maria! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteNovena =>
-      'Novena conclusa! Rosário Vivo ti ha aiutato in questi nove giorni?';
+      'Novena conclusa! Rosario Vivo ti ha aiutato in questi nove giorni?';
 
   @override
   String get offeringInviteRosaryDay =>
-      'Oggi è la festa della Beata Vergine del Rosario! Vuoi aiutare Rosário Vivo?';
+      'Oggi è la festa della Beata Vergine del Rosario! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteRosaryMonth =>
-      'Ottobre, mese del Rosario! Rosário Vivo ti aiuta a pregare?';
+      'Ottobre, mese del Rosario! Rosario Vivo ti aiuta a pregare?';
 
   @override
   String get offeringInviteFatima =>
-      'Nostra Signora di Fátima ha chiesto il rosario ogni giorno. Vuoi aiutare Rosário Vivo?';
+      'Nostra Signora di Fátima ha chiesto il rosario ogni giorno. Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteMothersDay =>
-      'Buona Festa della Mamma, con la Madre di Dio! Vuoi aiutare Rosário Vivo?';
+      'Buona Festa della Mamma, con la Madre di Dio! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteMaryMonth =>
-      'Maggio, mese di Maria! Rosário Vivo ti aiuta a pregare?';
+      'Maggio, mese di Maria! Rosario Vivo ti aiuta a pregare?';
 
   @override
   String get offeringInviteImmaculate =>
-      'Immacolata Concezione, prega per noi! Vuoi aiutare Rosário Vivo?';
+      'Immacolata Concezione, prega per noi! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInvitePentecost =>
-      'Vieni, Spirito Santo! Vuoi aiutare Rosário Vivo?';
+      'Vieni, Spirito Santo! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteAnniversary =>
-      'È un anno che preghiamo insieme! Vuoi aiutare Rosário Vivo?';
+      'È un anno che preghiamo insieme! Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteFullRosary =>
-      'Rosario completo! Che benedizione. Rosário Vivo ti ha aiutato oggi?';
+      'Rosario completo! Che benedizione. Rosario Vivo ti ha aiutato oggi?';
 
   @override
   String get milestoneDays7 => 'Che benedizione: 7 giorni di rosario! 🙏';
@@ -616,11 +616,11 @@ class AppLocalizationsIt extends AppLocalizations {
   String get milestoneRosaries100 => 'Che benedizione: 100 rosari pregati! 🙏';
 
   @override
-  String get shareApp => 'Condividi Rosário Vivo';
+  String get shareApp => 'Condividi Rosario Vivo';
 
   @override
   String shareText(String url) {
-    return 'Sto pregando il rosario con Rosário Vivo: rosario con voce, liturgia del giorno e novene, gratis e senza pubblicità. Scaricalo: $url';
+    return 'Sto pregando il rosario con Rosario Vivo: rosario con voce, liturgia del giorno e novene, gratis e senza pubblicità. Scaricalo: $url';
   }
 
   @override
@@ -707,7 +707,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get sleepMusicLicense => 'Musica per dormire';
 
   @override
-  String get reportSubject => 'Rosário Vivo – errore';
+  String get reportSubject => 'Rosario Vivo – errore';
 
   @override
   String get languageTitle => 'Lingua';
