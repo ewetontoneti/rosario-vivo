@@ -9,46 +9,37 @@ import 'package:rosario_vivo/features/liturgy/liturgy_providers.dart';
 import '../../helpers/app_harness.dart';
 
 void main() {
-  test(
-    'nomes_pt cobre todo o próprio dos países em espanhol, inglês, francês e '
-    'italiano',
-    () {
-      final names =
-          (jsonDecode(
-                    File(
-                      'assets/conteudo/calendarios/nomes_pt.json',
-                    ).readAsStringSync(),
-                  )
-                  as Map<String, dynamic>)
-              .cast<String, String>();
-      var total = 0;
-      for (final f
-          in Directory('assets/conteudo/calendarios')
-              .listSync()
-              .whereType<File>()
-              .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
-              // TODO(pl) Tarefa 2: nomes em português do próprio de PL.
-              .where(
-                (f) => !kPolishCountries.any(
-                  (c) => f.path.endsWith('${Platform.pathSeparator}$c.json'),
-                ),
-              )
-              // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
-              .where(
-                (f) => !kPortugueseCountries.any(
-                  (c) => f.path.endsWith('${Platform.pathSeparator}$c.json'),
-                ),
-              )) {
-        final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
-        for (final e in (j['propio'] as List)) {
-          total++;
-          final k = '${j['codigo']}.${e['id']}';
-          expect(names[k], isNotNull, reason: k);
-        }
+  test('nomes_pt cobre todo o próprio dos países em espanhol, inglês, francês, '
+      'italiano e polonês', () {
+    final names =
+        (jsonDecode(
+                  File(
+                    'assets/conteudo/calendarios/nomes_pt.json',
+                  ).readAsStringSync(),
+                )
+                as Map<String, dynamic>)
+            .cast<String, String>();
+    var total = 0;
+    for (final f
+        in Directory('assets/conteudo/calendarios')
+            .listSync()
+            .whereType<File>()
+            .where((f) => RegExp(r'[/\\][A-Z]{2}\.json$').hasMatch(f.path))
+            // Os 7 países de língua portuguesa têm os nomes no próprio JSON.
+            .where(
+              (f) => !kPortugueseCountries.any(
+                (c) => f.path.endsWith('${Platform.pathSeparator}$c.json'),
+              ),
+            )) {
+      final j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+      for (final e in (j['propio'] as List)) {
+        total++;
+        final k = '${j['codigo']}.${e['id']}';
+        expect(names[k], isNotNull, reason: k);
       }
-      expect(names.length, total);
-    },
-  );
+    }
+    expect(names.length, total);
+  });
 
   test('PtLabels usa o nome em português do país antes do fallback', () {
     const l = PtLabels({

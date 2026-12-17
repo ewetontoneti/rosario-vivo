@@ -85,7 +85,7 @@ CalendarRules rulesFromJson(
 }
 
 /// Regras de todos os países de língua espanhola, inglesa, portuguesa,
-/// francesa e italiana (fora o Brasil), por código. País
+/// francesa, italiana e polonesa (fora o Brasil), por código. País
 /// sem JSON (ou com JSON ilegível) fica com o Calendário Romano Geral. Com o
 /// app em inglês, os EUA somam `US.en.missing_propio.json`; com o app em
 /// italiano, a Suíça soma o `propio` de `CH.it.names.json` (diocese de Lugano),
@@ -104,6 +104,7 @@ final rulesByCodeProvider = FutureProvider<Map<String, CalendarRules>>((
     ...kPortugueseCountries,
     ...kFrenchCountries,
     ...kItalianCountries,
+    ...kPolishCountries,
   }) {
     try {
       final text = await load('assets/conteudo/calendarios/$code.json');

@@ -21,6 +21,13 @@ void main() {
   final table = parseReadings(
     File('assets/conteudo/leituras.json').readAsStringSync(),
   );
+  // Em polonês o PL soma as leituras próprias (só referências).
+  final plTable = {
+    ...table,
+    ...parseReadings(
+      File('assets/conteudo/leituras_propias.pl.json').readAsStringSync(),
+    ),
+  };
   final mx = rulesOf('MX');
   final co = rulesOf('CO');
   final ar = rulesOf('AR');
@@ -593,6 +600,44 @@ void main() {
     }
   });
 
+  test('polish_calendar_known_days', () {
+    const s = Rank.solemnity, f = Rank.feast;
+    final pl = rulesOf('PL');
+    // Datas de docs/pesquisa/calendarios-pl/pl.md (gcatholic, Ordo de Poznań).
+    final cases = <(int, int, int, String, Rank)>[
+      (2027, 4, 23, 'adalbert_of_prague_bishop', s),
+      (2027, 5, 3, 'our_lady_queen_of_poland', s),
+      (2027, 5, 8, 'stanislaus_of_szczepanow_bishop_martyr', s),
+      (2027, 8, 26, 'our_lady_of_czestochowa', s),
+      (2027, 9, 18, 'stanislaus_kostka', f),
+      (2027, 3, 4, 'casimir_of_poland', f),
+      (2028, 5, 16, 'andrew_bobola_priest_martyr', f),
+      (2027, 1, 6, 'epiphany', s),
+      (2027, 5, 9, 'ascension_of_the_lord', s),
+      (2027, 5, 27, 'corpus_christi', s),
+      // 3/5/2026 é domingo da Páscoa: a Rainha da Polônia passa para 4/5.
+      (2026, 5, 4, 'our_lady_queen_of_poland', s),
+      // Filip e Jakub na festa de 6/5 (3/5 é a solenidade da Rainha).
+      (2027, 5, 6, 'philip_and_james_apostles', f),
+    ];
+    for (final (y, mo, dd, id, rank) in cases) {
+      expectDay(pl, y, mo, dd, id, rank);
+    }
+    final l = day(pl, 2026, 5, 3);
+    expect(l.main.id, isNot('our_lady_queen_of_poland'));
+    // Aparecida não existe no calendário polonês.
+    for (final y in [2026, 2027, 2028, 2030]) {
+      final a = day(pl, y, 10, 12);
+      expect(
+        [
+          a.main.id,
+          ...a.optional.map((c) => c.id),
+        ].where((i) => i.contains('aparecida')),
+        isEmpty,
+      );
+    }
+  });
+
   test('us_in_english_adds_the_two_missing_memorials', () {
     final extra =
         jsonDecode(
@@ -638,6 +683,7 @@ void main() {
         ...kPortugueseCountries,
         ...kFrenchCountries,
         ...kItalianCountries,
+        ...kPolishCountries,
       }.followedBy(['ROMANO', 'CH.it'])) {
         // 'CH.it': a Suíça com o app em italiano (soma o próprio de Lugano).
         final italianSwiss = code == 'CH.it';
@@ -675,7 +721,7 @@ void main() {
           x = d(x.year, x.month, x.day + 1)
         ) {
           final l = dayOf(x, santoral, rules: r);
-          final t = readingsFor(l, table);
+          final t = readingsFor(l, code == 'PL' ? plTable : table);
           if (t == null || t.isEmpty) {
             falhas.add(
               '$code ${x.toIso8601String().substring(0, 10)} ${l.readingsKey}',

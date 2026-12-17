@@ -9,6 +9,7 @@ import 'labels_en.dart';
 import 'labels_es.dart';
 import 'labels_fr.dart';
 import 'labels_it.dart';
+import 'labels_pl.dart';
 import 'labels_pt_pt.dart';
 import 'readings.dart';
 import 'rules_loader.dart';
@@ -75,6 +76,15 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
       table.putIfAbsent(e.key, () => e.value);
     }
   } catch (_) {}
+  // Leituras próprias da Polônia (só referências).
+  try {
+    final own = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/leituras_propias.pl.json',
+    );
+    for (final e in parseReadings(own).entries) {
+      table.putIfAbsent(e.key, () => e.value);
+    }
+  } catch (_) {}
   return table;
 });
 
@@ -124,6 +134,16 @@ final santoralNamesItProvider = FutureProvider<Map<String, String>>((
 ) async {
   final text = await ref.read(assetTextLoaderProvider)(
     'assets/conteudo/it/santoral_names.json',
+  );
+  return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
+/// Nomes dos santos em polonês (id → nome).
+final santoralNamesPlProvider = FutureProvider<Map<String, String>>((
+  ref,
+) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/pl/santoral_names.json',
   );
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
 });
@@ -215,8 +235,8 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       }
       return ItLabels(names);
     }(),
-    // TODO(pl) Tarefa 2: rótulos do calendário em polonês (por ora, inglês)
-    AppLanguage.en || AppLanguage.pl => () {
+    AppLanguage.pl => PlLabels({...?ref.watch(santoralNamesPlProvider).value}),
+    AppLanguage.en => () {
       final code = ref.watch(calendarCountryProvider);
       final names = {...?ref.watch(santoralNamesEnProvider).value};
       if (code == 'US') {
@@ -261,6 +281,11 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
               ref.watch(chNamesItProvider).isLoading))) {
     return null;
   }
+  // Em polonês, espera os nomes em polonês.
+  if (ref.watch(appLanguageProvider) == AppLanguage.pl &&
+      ref.watch(santoralNamesPlProvider).isLoading) {
+    return null;
+  }
   // Em português de Portugal, espera os nomes de Portugal (e os do país, se o
   // calendário for de um país de língua espanhola ou inglesa).
   final code = ref.watch(calendarCountryProvider);
@@ -297,12 +322,15 @@ const vaticanNewsPtUrl = 'https://www.vaticannews.va/pt/palavra-do-dia.html';
 const liturgiaPtUrl = 'https://liturgia.pt/liturgiadiaria/';
 const aelfUrl = 'https://www.aelf.org/';
 const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
+const kepLiturgiaUrl = 'https://episkopat.pl/liturgia/';
 const ceiLiturgiaUrl = 'https://www.chiesacattolica.it/liturgia-del-giorno/';
 
 /// Onde ler o texto completo das leituras do dia, por idioma. Em inglês, os
 /// EUA ([country] = 'US') têm o site da conferência dos bispos. Em francês,
 /// a AELF serve a todos os países (a página do dia traz o calendário de cada um).
 /// Em italiano, a «Liturgia del giorno» da CEI (respondeu 200 em 17/12/2026).
+/// Em polonês, a página «Liturgia» da Conferência Episcopal Polonesa
+/// (respondeu 200 em 17/12/2026; traz as leituras do dia).
 String readingsUrlFor(AppLanguage language, [String? country]) =>
     switch (language) {
       AppLanguage.pt => cnbbUrl,
@@ -311,6 +339,5 @@ String readingsUrlFor(AppLanguage language, [String? country]) =>
       AppLanguage.en => country == 'US' ? usccbUrl : vaticanNewsEnUrl,
       AppLanguage.fr => aelfUrl,
       AppLanguage.it => ceiLiturgiaUrl,
-      // TODO(pl) Tarefa 2: site de leituras em polonês
-      AppLanguage.pl => vaticanNewsEnUrl,
+      AppLanguage.pl => kepLiturgiaUrl,
     };

@@ -9,6 +9,7 @@ import 'refs_en.dart';
 import 'refs_es.dart';
 import 'refs_fr.dart';
 import 'refs_it.dart';
+import 'refs_pl.dart';
 import 'refs_pt_pt.dart';
 
 /// A referência como o idioma do app a mostra (em português, a da CNBB).
@@ -19,8 +20,7 @@ String readingRefFor(AppLanguage language, String ref) => switch (language) {
   AppLanguage.en => refEn(ref),
   AppLanguage.fr => refFr(ref),
   AppLanguage.it => refIt(ref),
-  // TODO(pl) Tarefa 2: referências em polonês
-  AppLanguage.pl => refEn(ref),
+  AppLanguage.pl => refPl(ref),
 };
 
 enum ReadingKind { first, psalm, second, gospel }
