@@ -17,6 +17,14 @@ class FakeBilling implements BillingPort {
     TipOffer(amount: TipAmount.fifty, price: r'$9.99'),
   ];
 
+  /// Preços em euro, como a loja mostra em português de Portugal.
+  static const euroTips = [
+    TipOffer(amount: TipAmount.five, price: '0,99 €'),
+    TipOffer(amount: TipAmount.ten, price: '1,99 €'),
+    TipOffer(amount: TipAmount.twenty, price: '3,99 €'),
+    TipOffer(amount: TipAmount.fifty, price: '9,99 €'),
+  ];
+
   static const defaultTips = [
     TipOffer(amount: TipAmount.five, price: r'R$ 5,00'),
     TipOffer(amount: TipAmount.ten, price: r'R$ 10,00'),
