@@ -1,0 +1,11 @@
+{
+ "_nota": "Deutsch für Luxemburg (nur mit der App auf Deutsch). 'nomes': deutsche Namen der Feste aus LU.json (auf Französisch geschrieben). Die Regeln (Epiphanie 6.1., Himmelfahrt am Donnerstag, Fronleichnam am Sonntag) sind die der LU.json. Kein zusätzliches 'propio'.",
+ "nomes": {
+  "irmina_of_trier_abbess": "Hl. Irmina von Trier, Ordensfrau",
+  "henry_ii_emperor": "Hl. Heinrich II. und hl. Kunigunde, Kaiserpaar",
+  "lambert_of_maastricht_bishop": "Hl. Lambert von Maastricht, Bischof, Märtyrer",
+  "hubert_of_liege_bishop": "Hl. Hubert von Lüttich, Bischof",
+  "willibrord_of_utrecht_bishop": "Hl. Willibrord, Bischof",
+  "mary_consoler_of_the_afflicted": "Unsere Liebe Frau der Betrübten"
+ }
+}

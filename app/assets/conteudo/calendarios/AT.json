@@ -1,0 +1,396 @@
+{
+ "codigo": "AT",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": [
+  {
+   "id": "valentin_of_raetia_bishop",
+   "nombre": "Hl. Valentin von Rätien, Bischof",
+   "mes": 1,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "severin_of_noricum_monk",
+   "nombre": "Hl. Severin, Mönch",
+   "mes": 1,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "meinrad_of_einsiedeln_hermit",
+   "nombre": "Hl. Meinrad, Einsiedler, Märtyrer",
+   "mes": 1,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "henry_suso_priest",
+   "nombre": "Sel. Heinrich Seuse, Ordenspriester",
+   "mes": 1,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "rabanus_maurus_bishop",
+   "nombre": "Hl. Rabanus Maurus, Bischof",
+   "mes": 2,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Hl. Cyrill, Mönch, und hl. Methodius, Bischof",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "matthias_apostle",
+   "nombre": "Hl. Matthias, Apostel",
+   "mes": 2,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "red",
+   "clave": "0514"
+  },
+  {
+   "id": "conrad_of_parzham_religious",
+   "nombre": "Hl. Konrad von Parzham, Ordensmann",
+   "mes": 4,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_canisius_priest",
+   "nombre": "Hl. Petrus Kanisius, Ordenspriester, Kirchenlehrer",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Hl. Katharina von Siena, Ordensfrau, Kirchenlehrerin",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "florian_martyr",
+   "nombre": "Hl. Florian und heilige Märtyrer von Lorch",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "godehard_of_hildesheim_bishop",
+   "nombre": "Hl. Godehard von Hildesheim, Bischof",
+   "mes": 5,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "john_nepomucene_priest_martyr",
+   "nombre": "Hl. Johannes Nepomuk, Priester, Märtyrer",
+   "mes": 5,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "hermann_joseph_priest",
+   "nombre": "Hl. Hermann Josef, Ordenspriester",
+   "mes": 5,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "vitus_martyr",
+   "nombre": "Hl. Vitus, Märtyrer",
+   "mes": 6,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "benno_of_meissen_bishop",
+   "nombre": "Hl. Benno, Bischof",
+   "mes": 6,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "hemma_of_gurk",
+   "nombre": "Hl. Hemma von Gurk",
+   "mes": 6,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "otto_of_bamberg_bishop",
+   "nombre": "Hl. Otto von Bamberg, Bischof",
+   "mes": 6,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "visitation_of_mary",
+   "nombre": "Mariä Heimsuchung",
+   "mes": 7,
+   "dia": 2,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0531"
+  },
+  {
+   "id": "ulrich_of_augsburg_bishop",
+   "nombre": "Hl. Ulrich von Augsburg, Bischof",
+   "mes": 7,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "willibald_of_eichstatt_bishop",
+   "nombre": "Hl. Willibald, Bischof",
+   "mes": 7,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "kilian_of_wurzburg_bishop",
+   "nombre": "Hl. Kilian, Bischof, und Gefährten, Märtyrer",
+   "mes": 7,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "canute_eric_and_olaf_kings_martyrs",
+   "nombre": "Hl. Knud IV., hl. Erich IX., Märtyrer, und hl. Olaf II.",
+   "mes": 7,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Hl. Benedikt, Mönchsvater",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "henry_ii_emperor",
+   "nombre": "Hl. Heinrich II. und hl. Kunigunde",
+   "mes": 7,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "margaret_of_antioch_virgin_martyr",
+   "nombre": "Hl. Margareta von Antiochien, Jungfrau, Märtyrin",
+   "mes": 7,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Hl. Birgitta von Schweden, Ordensfrau",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "christopher_martyr",
+   "nombre": "Hl. Christophorus, Märtyrer",
+   "mes": 7,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "paulinus_of_trier_bishop_martyr",
+   "nombre": "Hl. Paulinus von Trier, Bischof, Märtyrer",
+   "mes": 8,
+   "dia": 31,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "lambert_of_maastricht_bishop",
+   "nombre": "Hl. Lambert von Maastricht, Bischof, Märtyrer",
+   "mes": 9,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "maurice_and_companions_martyrs",
+   "nombre": "Hl. Mauritius und Gefährten, Märtyrer",
+   "mes": 9,
+   "dia": 22,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "rupert_and_virgil_bishops",
+   "nombre": "Hl. Rupert und hl. Virgil, Bischöfe",
+   "mes": 9,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "nicholas_of_flue_hermit",
+   "nombre": "Hl. Niklaus von Flüe, Einsiedler",
+   "mes": 9,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "lioba_abbess",
+   "nombre": "Hl. Lioba, Äbtissin",
+   "mes": 9,
+   "dia": 28,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gallus_monk",
+   "nombre": "Hl. Gallus, Mönch",
+   "mes": 10,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "wendelin_hermit",
+   "nombre": "Hl. Wendelin, Einsiedler",
+   "mes": 10,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ursula_and_companions_martyrs",
+   "nombre": "Hl. Ursula und Gefährtinnen, Märtyrinnen",
+   "mes": 10,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "wolfgang_of_regensburg_bishop",
+   "nombre": "Hl. Wolfgang, Bischof",
+   "mes": 10,
+   "dia": 31,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "hubert_of_liege_bishop",
+   "nombre": "Hl. Hubert von Lüttich, Bischof",
+   "mes": 11,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "pirmin_abbot_bishop",
+   "nombre": "Hl. Pirmin, Abtbischof",
+   "mes": 11,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "leonard_of_noblac_hermit",
+   "nombre": "Hl. Leonhard, Einsiedler",
+   "mes": 11,
+   "dia": 6,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "willibrord_of_utrecht_bishop",
+   "nombre": "Hl. Willibrord, Bischof",
+   "mes": 11,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gertrude_the_great_virgin",
+   "nombre": "Hl. Gertrud, Ordensfrau",
+   "mes": 11,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "elizabeth_of_hungary_religious",
+   "nombre": "Hl. Elisabeth von Thüringen, Ordensfrau",
+   "mes": 11,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "conrad_and_gebhard_of_constance_bishops",
+   "nombre": "Hl. Konrad und hl. Gebhard, Bischöfe",
+   "mes": 11,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "lucius_of_chur_bishop_martyr",
+   "nombre": "Hl. Luzius von Chur, Bischof, Märtyrer",
+   "mes": 12,
+   "dia": 2,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "barbara_martyr",
+   "nombre": "Hl. Barbara, Märtyrin",
+   "mes": 12,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "anno_of_cologne_bishop",
+   "nombre": "Hl. Anno von Köln, Bischof",
+   "mes": 12,
+   "dia": 5,
+   "grau": "facultativa",
+   "cor": "white"
+  }
+ ]
+}

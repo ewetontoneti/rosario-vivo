@@ -1,0 +1,283 @@
+{
+ "DE.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Hl. Cyrill, Mönch, und hl. Methodius, Bischof, Schutzpatrone Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "DE.catherine_of_siena_virgin": {
+  "titulo": "Hl. Katharina von Siena, Ordensfrau, Kirchenlehrerin, Schutzpatronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "DE.benedict_of_nursia_abbot": {
+  "titulo": "Hl. Benedikt von Nursia, Vater des abendländischen Mönchtums, Schutzpatron Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4 e 6.9 e 12.14-15 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "DE.bridget_of_sweden_religious": {
+  "titulo": "Hl. Birgitta von Schweden, Ordensfrau, Schutzpatronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "AT.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Hl. Cyrill, Mönch, und hl. Methodius, Bischof, Schutzpatrone Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "AT.catherine_of_siena_virgin": {
+  "titulo": "Hl. Katharina von Siena, Ordensfrau, Kirchenlehrerin, Schutzpatronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "AT.benedict_of_nursia_abbot": {
+  "titulo": "Hl. Benedikt von Nursia, Vater des abendländischen Mönchtums, Schutzpatron Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4 e 6.9 e 12.14-15 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "AT.bridget_of_sweden_religious": {
+  "titulo": "Hl. Birgitta von Schweden, Ordensfrau, Schutzpatronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "LI.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Hl. Cyrill, Mönch, und hl. Methodius, Bischof, Schutzpatrone Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "LI.catherine_of_siena_virgin": {
+  "titulo": "Hl. Katharina von Siena, Ordensfrau, Kirchenlehrerin, Schutzpatronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "LI.benedict_of_nursia_abbot": {
+  "titulo": "Hl. Benedikt von Nursia, Vater des abendländischen Mönchtums, Schutzpatron Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4 e 6.9 e 12.14-15 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "LI.bridget_of_sweden_religious": {
+  "titulo": "Hl. Birgitta von Schweden, Ordensfrau, Schutzpatronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "DE.boniface_of_mainz_bishop": {
+  "titulo": "Hl. Bonifatius, Bischof, Märtyrer",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 26,19-23"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,14-16a.18-20"
+   }
+  ]
+ },
+ "LI.lucius_of_chur_bishop_martyr": {
+  "titulo": "Hl. Luzius von Chur, Bischof, Märtyrer, Landespatron Liechtensteins",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 61,1-3a"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Tg 1,12-18"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 10,11-16"
+   }
+  ]
+ },
+ "LI.nicholas_of_flue_hermit": {
+  "titulo": "Hl. Niklaus von Flüe (Bruder Klaus), Einsiedler, Friedensstifter",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Lv 19,1-2.17-19a"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 14,17-19"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "LI.dedication_of_the_cathedral_vaduz": {
+  "titulo": "Kirchweihe der Kathedrale",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ez 47,1-2.8-9.12"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 19,1-10"
+   }
+  ]
+ },
+ "LI.precious_blood_of_our_lord_jesus_christ": {
+  "titulo": "Fest vom Kostbaren Blut unseres Herrn Jesus Christus",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ex 24,3-8"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 14,12-16.22-26"
+   }
+  ]
+ }
+}

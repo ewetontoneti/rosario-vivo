@@ -1,0 +1,9 @@
+{
+ "_nota": "Deutsch für die Schweiz (nur mit der App auf Deutsch). 'nomes': deutsche Namen der Feste aus CH.json (auf Französisch geschrieben). Die Regeln (Epiphanie 6.1., Himmelfahrt und Fronleichnam am Donnerstag) sind die der CH.json. Kein zusätzliches 'propio': Diözesanes (Basel, Chur, St. Gallen, Sitten) gehört nicht hierher.",
+ "nomes": {
+  "peter_canisius_priest": "Hl. Petrus Kanisius, Ordenspriester, Kirchenlehrer",
+  "maurice_and_companions_martyrs": "Hl. Mauritius und Gefährten, Märtyrer",
+  "nicholas_of_flue_hermit": "Hl. Niklaus von Flüe, Einsiedler, Friedensstifter",
+  "our_lady_of_guadalupe": "Unsere Liebe Frau in Guadalupe"
+ }
+}
