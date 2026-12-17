@@ -133,7 +133,12 @@ bool isMothersDay(String country, DateTime day) =>
     _mothersDay[country]?.call(day) ?? false;
 
 /// Contexto de um dia: a data e, se já se sabe, o dia do 1º uso do app.
-typedef _Ctx = ({DateTime day, DateTime? firstSeen, String country});
+typedef _Ctx = ({
+  DateTime day,
+  DateTime? firstSeen,
+  String country,
+  String? language,
+});
 
 /// Regra de um dia especial: quando vale e o título do convite.
 typedef _Rule = ({
@@ -155,9 +160,14 @@ final List<_Rule> _specificRules = [
     message: (l) => l.offeringInviteAparecida,
   ),
   (
-    // Padroeira da Polônia (Częstochowa): só no calendário da Polônia. O
-    // texto é o mesmo chave do convite da padroeira (em pl já é Częstochowa).
-    matches: (c) => c.country == 'PL' && c.day.month == 8 && c.day.day == 26,
+    // Padroeira da Polônia (Częstochowa): só no calendário da Polônia e com
+    // o app em polonês. A chave do convite da padroeira nomeia uma santa
+    // diferente em cada idioma (em pl é Częstochowa).
+    matches: (c) =>
+        c.country == 'PL' &&
+        c.language == 'pl' &&
+        c.day.month == 8 &&
+        c.day.day == 26,
     message: (l) => l.offeringInviteAparecida,
   ),
   (
@@ -217,8 +227,14 @@ bool isSpecialOfferDay(
   DateTime day, {
   DateTime? firstSeen,
   String country = kBrazilCalendar,
+  String? language,
 }) {
-  final c = (day: day, firstSeen: firstSeen, country: country);
+  final c = (
+    day: day,
+    firstSeen: firstSeen,
+    country: country,
+    language: language,
+  );
   return _any(_specificRules, c) || _any(_periodRules, c);
 }
 
@@ -232,7 +248,12 @@ String? specialOfferMessage(
   String? novenaEnd,
   String country = kBrazilCalendar,
 }) {
-  final c = (day: day, firstSeen: firstSeen, country: country);
+  final c = (
+    day: day,
+    firstSeen: firstSeen,
+    country: country,
+    language: l.localeName,
+  );
   for (final r in _specificRules) {
     if (r.matches(c)) return r.message(l);
   }
