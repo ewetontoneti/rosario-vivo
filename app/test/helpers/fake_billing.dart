@@ -25,6 +25,14 @@ class FakeBilling implements BillingPort {
     TipOffer(amount: TipAmount.fifty, price: '9,99 €'),
   ];
 
+  /// Preços em złoty, como a loja mostra em polonês.
+  static const zlotyTips = [
+    TipOffer(amount: TipAmount.five, price: '4,99 zł'),
+    TipOffer(amount: TipAmount.ten, price: '9,99 zł'),
+    TipOffer(amount: TipAmount.twenty, price: '19,99 zł'),
+    TipOffer(amount: TipAmount.fifty, price: '49,99 zł'),
+  ];
+
   static const defaultTips = [
     TipOffer(amount: TipAmount.five, price: r'R$ 5,00'),
     TipOffer(amount: TipAmount.ten, price: r'R$ 10,00'),

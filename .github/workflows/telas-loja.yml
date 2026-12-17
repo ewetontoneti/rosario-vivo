@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       idioma:
-        description: 'Idioma das fotos: pt, es, en, ptPT, fr ou it'
+        description: 'Idioma das fotos: pt, es, en, ptPT, fr, it ou pl'
         required: false
         default: 'pt'
   push:
