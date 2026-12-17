@@ -2,7 +2,7 @@
 
 Uso (fora do app; precisa de Python 3 e de um ffmpeg):
     python tool/audio/gerar_voz.py <caminho-do-ffmpeg> [--so id1,id2] [--refazer]
-        [--idioma pt|es|en|pt_PT|fr|it]
+        [--idioma pt|es|en|pt_PT|fr|it|pl]
     python tool/audio/gerar_voz.py --amostra <voz_id> <arquivo.mp3>
         (só a Ave María em espanhol, para ouvir uma voz candidata)
 
@@ -12,6 +12,7 @@ Uso (fora do app; precisa de Python 3 e de um ffmpeg):
 - --idioma pt_PT: idem com pt_PT/terco.json e ptpt_<voz>/ (vozes em VOZES_PTPT).
 - --idioma fr: idem com fr/terco.json e fr_<voz>/ (vozes em VOZES_FR).
 - --idioma it: idem com it/terco.json e it_<voz>/ (vozes em VOZES_IT).
+- --idioma pl: idem com pl/terco.json e pl_<voz>/ (vozes em VOZES_PL).
 - Se a chave não estiver em chave/elevenlabs.txt, aponte o arquivo pela
   variável de ambiente ELEVENLABS_KEY_FILE.
 
@@ -40,6 +41,7 @@ CONTEUDO = {
     "pt_PT": RAIZ / "app" / "assets" / "conteudo" / "pt_PT" / "terco.json",
     "fr": RAIZ / "app" / "assets" / "conteudo" / "fr" / "terco.json",
     "it": RAIZ / "app" / "assets" / "conteudo" / "it" / "terco.json",
+    "pl": RAIZ / "app" / "assets" / "conteudo" / "pl" / "terco.json",
 }
 SAIDA = RAIZ / "app" / "assets" / "audio"
 BRUTO = RAIZ / "tool" / "audio" / "bruto"
@@ -75,6 +77,11 @@ VOZES_IT = {
     "leo": "13Cuh3NuYvWOVQtLbRN8",  # Marco - Deep, Rich and Reflective (masculina)
     "elena": "fQmr8dTaOQq116mo2X7F",  # Samanta - Reassuring, Warm and Deep (feminina)
 }
+# Vozes em polonês (Polônia; da biblioteca da ElevenLabs).
+VOZES_PL = {
+    "leo": "bNwTHNehsVFANP3oAi0z",  # Tomasz - Deep and Thoughtful (masculina)
+    "elena": "rOk6tNRlYkN5FHUSM4ct",  # Anna Kus - Polish Audiobook, calma (feminina)
+}
 MODELO = "eleven_multilingual_v2"
 AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
            "use_speaker_boost": True}
@@ -94,6 +101,9 @@ ADJETIVO_FR = {"gozosos": "joyeux", "luminosos": "lumineux",
 ORDINAIS_IT = ["primo", "secondo", "terzo", "quarto", "quinto"]
 ADJETIVO_IT = {"gozosos": "gaudioso", "luminosos": "luminoso",
                "dolorosos": "doloroso", "gloriosos": "glorioso"}
+ORDINAIS_PL = ["Pierwsza", "Druga", "Trzecia", "Czwarta", "Piąta"]
+ADJETIVO_PL = {"gozosos": "radosna", "luminosos": "światła",
+               "dolorosos": "bolesna", "gloriosos": "chwalebna"}
 
 
 def falas(idioma: str = "pt") -> dict[str, str]:
@@ -118,6 +128,9 @@ def falas(idioma: str = "pt") -> dict[str, str]:
             elif idioma == "it":
                 frase = (f"Nel {ORDINAIS_IT[i]} mistero {ADJETIVO_IT[conjunto]}, "
                          f"contempliamo {titulo}.")
+            elif idioma == "pl":
+                frase = (f"{ORDINAIS_PL[i]} tajemnica {ADJETIVO_PL[conjunto]}: "
+                         f"{m['titulo']}.")
             elif idioma == "es":
                 frase = (f"En el {ORDINAIS_ES[i]} Misterio "
                          f"{ADJETIVO_ES[conjunto]}, contemplamos {titulo}.")
@@ -174,9 +187,9 @@ def main() -> None:
     ffmpeg = args[0]
     idioma = args[args.index("--idioma") + 1] if "--idioma" in args else "pt"
     vozes = {"es": VOZES_ES, "en": VOZES_EN, "pt_PT": VOZES_PTPT,
-             "fr": VOZES_FR, "it": VOZES_IT}.get(idioma, VOZES)
+             "fr": VOZES_FR, "it": VOZES_IT, "pl": VOZES_PL}.get(idioma, VOZES)
     prefixo = {"es": "es_", "en": "en_", "pt_PT": "ptpt_", "fr": "fr_",
-               "it": "it_"}.get(idioma, "")
+               "it": "it_", "pl": "pl_"}.get(idioma, "")
     if not vozes:
         sys.exit("nenhuma voz configurada para este idioma")
     so = None

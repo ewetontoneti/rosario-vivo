@@ -107,12 +107,6 @@
    "texto": "Pomnij, o Najświętsza Panno Maryjo, że nigdy nie słyszano, abyś opuściła tego, kto się do Ciebie ucieka, Twej pomocy wzywa, Ciebie o przyczynę prosi. Tą ufnością ożywiony, do Ciebie, o Panno nad pannami i Matko, biegnę, do Ciebie przychodzę, przed Tobą jako grzesznik płaczący staję. O, Matko Słowa, racz nie gardzić słowami moimi, ale usłysz je łaskawie i wysłuchaj. Amen."
   },
   {
-   "id": "consagracao_a_nossa_senhora",
-   "titulo": "Poświęcenie się Matce Bożej",
-   "categoria": "nossa_senhora",
-   "texto": "O Pani moja, o Matko moja, cały się Tobie oddaję i na dowód mego nabożeństwa poświęcam Ci dzisiaj moje oczy, uszy, usta, serce i całą moją istotę. A ponieważ jestem cały Twój, o Matko niezrównana, strzeż mnie i broń jako rzecz i własność Twoją. Amen."
-  },
-  {
    "id": "magnificat",
    "titulo": "Magnificat (Pieśń Maryi, Łk 1,46-55)",
    "categoria": "nossa_senhora",
@@ -137,7 +131,7 @@
    "texto": "Składamy Ci nieskończone dzięki, najwyższa Królowo, za dobrodziejstwa, które codziennie otrzymujemy z Twoich hojnych rąk. Raczże nas teraz i na zawsze wziąć pod swoją potężną opiekę, a aby Cię jeszcze bardziej zobowiązać, pozdrawiamy Cię modlitwą „Witaj, Królowo”."
   },
   {
-   "id": "nossa_senhora_aparecida",
+   "id": "nossa_senhora_de_czestochowa",
    "titulo": "Do Matki Bożej Częstochowskiej",
    "categoria": "nossa_senhora",
    "texto": "Maryjo, Królowo Polski, jestem przy Tobie, pamiętam, czuwam!\nMaryjo, która jesteś obecna tu, na Jasnej Górze, przez tę świętą Ikonę,\nTy jesteś naszą najdroższą Matką,\nktóra zawsze nas przyjmuje z sercem otwartym i czujnym.\nObejmij wszystkich swymi ramionami,\nwysłuchaj naszych pokornych próśb\ni wyproś dla wszystkich błogosławieństwo Twojego Syna Jezusa.\nMaryjo, Matko Boga,\nuczyń z nas wszystkich Twoje uległe dzieci\ni posłusznych uczniów Twojego Boskiego Syna.\nMaryjo, Matko i Królowo, módl się za nami!"
@@ -303,12 +297,6 @@
    "titulo": "Te Deum (Ciebie, Boże, chwalimy)",
    "categoria": "ladainhas_louvores",
    "texto": "Ciebie, Boże, chwalimy,\nCiebie, Panie, wysławiamy.\nTobie, Ojcu Przedwiecznemu,\nwszystka ziemia cześć oddaje.\nTobie wszyscy Aniołowie,\nTobie niebiosa i wszystkie Moce:\nTobie Cherubini i Serafini\nnieustannym głoszą pieniem:\nŚwięty, Święty, Święty\nPan Bóg Zastępów!\nPełne są niebiosa i ziemia\nmajestatu chwały Twojej.\nCiebie przesławny chór Apostołów,\nCiebie Proroków poczet chwalebny,\nCiebie wychwala Męczenników zastęp świetlany.\nCiebie po wszystkiej ziemi\nwysławia Kościół święty:\nOjca niezmierzonego majestatu,\ngodnego uwielbienia, prawdziwego\ni Jedynego Twojego Syna,\nŚwiętego także\nDucha Pocieszyciela.\nTyś Królem chwały, o Chryste,\nTyś Ojca Synem Przedwiecznym.\nTy, dla zbawienia naszego biorąc człowieczeństwo,\nnie wahałeś się wstąpić w łono Dziewicy.\nTy, skruszywszy żądło śmierci,\notworzyłeś wierzącym królestwo niebios.\nTy po prawicy Boga zasiadasz\nw Ojcowskiej chwale.\nTy przyjdziesz jako Sędzia:\ntak wszyscy wierzymy.\nBłagamy Cię przeto: dopomóż swym sługom,\nktórych najdroższą Krwią odkupiłeś.\nPolicz ich między świętych Twoich\nw wiekuistej chwale."
-  },
-  {
-   "id": "bendito",
-   "titulo": "Błogosławiony i uwielbiony niech będzie",
-   "categoria": "ladainhas_louvores",
-   "texto": "Błogosławiony i uwielbiony niech będzie Najświętszy Sakrament Eucharystii, owoc świętego łona czystej Dziewicy, Świętej Maryi. Amen."
   },
   {
    "id": "louvores_divinos",

@@ -195,10 +195,10 @@ class AppLocalizationsPl extends AppLocalizations {
   String get audioEnabled => 'Módl się z głosem';
 
   @override
-  String get voiceMale => 'Głos męski (Leo)';
+  String get voiceMale => 'Głos męski (Tomasz)';
 
   @override
-  String get voiceFemale => 'Głos żeński (Elena)';
+  String get voiceFemale => 'Głos żeński (Anna)';
 
   @override
   String get voicePreview => 'Posłuchaj';
@@ -232,7 +232,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Głosy różańca: Leo Antonio i Elena Vinter, wygenerowane w ElevenLabs.';
+      'Głosy różańca: Tomasz i Anna Kuś, wygenerowane w ElevenLabs.';
 
   @override
   String get modeMenu => 'Tryby różańca';
@@ -556,7 +556,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get offeringInviteAparecida =>
-      'Maryjo, Matko Boża, módl się za nami! Chcesz wesprzeć Rosario Vivo?';
+      'Matko Boża Częstochowska, módl się za nami! Chcesz wesprzeć Rosario Vivo?';
 
   @override
   String get offeringInviteNewYear =>

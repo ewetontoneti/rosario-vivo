@@ -129,6 +129,26 @@ void main() {
     ]);
   });
 
+  testWidgets('termos_e_privacidade_em_polones_abrem_as_paginas_pl', (t) async {
+    final link = FakeLinkPort();
+    await pumpApp(
+      t,
+      prefs: {'pref.language': 'pl'},
+      billing: FakeBilling(),
+      extra: [linkPortProvider.overrideWithValue(link)],
+    );
+    await open(t);
+    await t.scrollUntilVisible(find.text("Regulamin"), 300);
+    await t.tap(find.text("Regulamin"));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Polityka prywatności'));
+    await t.pumpAndSettle();
+    expect(link.opened, [
+      Uri.parse('$kSiteUrl/regulamin.html'),
+      Uri.parse('$kSiteUrl/polityka-prywatnosci.html'),
+    ]);
+  });
+
   testWidgets('letra_grande_rola_sem_estourar', (t) async {
     await pumpApp(t, prefs: {'display.textScale': 2.0}, billing: FakeBilling());
     await open(t);

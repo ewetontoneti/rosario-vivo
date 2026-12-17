@@ -177,7 +177,8 @@ final prayerBookProvider = FutureProvider<PrayerBook>(
 );
 
 /// Novenas cuja festa é só do Brasil: só são oferecidas com o calendário do
-/// Brasil (a de Nossa Senhora Aparecida).
+/// Brasil (a de Nossa Senhora Aparecida). Em polonês e nos demais idiomas a
+/// padroeira tem outro id (Częstochowa: `nossa_senhora_de_czestochowa`).
 const brazilOnlyNovenaIds = {'nossa_senhora_aparecida'};
 
 final novenasProvider = FutureProvider<List<Novena>>((ref) async {

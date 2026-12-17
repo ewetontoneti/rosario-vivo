@@ -102,6 +102,8 @@ flutter:
     - assets/audio/fr_elena/
     - assets/audio/it_leo/
     - assets/audio/it_elena/
+    - assets/audio/pl_leo/
+    - assets/audio/pl_elena/
     - assets/musica/
     - assets/fonts/OFL-Atkinson.txt
     - assets/fonts/OFL-Bricolage.txt

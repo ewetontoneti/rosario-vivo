@@ -173,8 +173,7 @@ String contentPath(String file, AppLanguage l) => switch (l) {
   AppLanguage.ptPT => 'assets/conteudo/pt_PT/$file',
   AppLanguage.fr => 'assets/conteudo/fr/$file',
   AppLanguage.it => 'assets/conteudo/it/$file',
-  // TODO(pl) Tarefa 3: conteúdo em polonês (por ora, o inglês)
-  AppLanguage.pl => 'assets/conteudo/en/$file',
+  AppLanguage.pl => 'assets/conteudo/pl/$file',
 };
 
 const kPrefLocaleMigrated = 'migracao.idioma120';
