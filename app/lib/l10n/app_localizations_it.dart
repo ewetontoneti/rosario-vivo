@@ -580,7 +580,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get offeringInviteFatima =>
-      'Nostra Signora di Fátima ha chiesto il rosario ogni giorno. Vuoi aiutare Rosario Vivo?';
+      'La Madonna di Fatima ha chiesto il rosario ogni giorno. Vuoi aiutare Rosario Vivo?';
 
   @override
   String get offeringInviteMothersDay =>
