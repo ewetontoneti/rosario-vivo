@@ -1,1 +1,40 @@
-{}
+{
+ "ID.indonesia_independence_day": {
+  "titulo": "Hari Raya Kemerdekaan Republik Indonesia",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Eclo 10,1-8"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 100(101),1a.2ac.3a.6-7"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Pd 2,13-17"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 22,15-21"
+   }
+  ]
+ },
+ "ID.francis_xavier_priest": {
+  "titulo": "Santo Fransiskus Xaverius, imam",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Cor 9,16-19.22-23"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 16,15-20"
+   }
+  ]
+ }
+}
