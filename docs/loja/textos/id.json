@@ -1,12 +1,12 @@
 {
- "_nota": "Esqueleto do plano 13: textos das imagens da loja em id (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
- "selo": "Free · No ads · No sign-up",
+ "_nota": "Textos das imagens da loja em indonésio (plano 13). 'imagens': foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2; 'destaque': nome, linha 1, linha 2, selo.",
+ "selo": "Gratis · Tanpa iklan · Tanpa akun",
  "imagens": [
   [
    "01-hoje",
-   "Pray in peace",
-   "every day",
-   "Rosary, daily liturgy and novenas.",
+   "Berdoa dengan tenang",
+   "setiap hari",
+   "Rosario, liturgi harian, dan novena.",
    null,
    [
     14,
@@ -21,12 +21,12 @@
   ],
   [
    "03-pintura",
-   "The rosary with",
-   "sacred art",
-   "Classic paintings for every mystery.",
+   "Rosario dengan",
+   "seni rohani",
+   "Lukisan klasik untuk setiap peristiwa.",
    [
-    "Tap to continue",
-    "Saves your place"
+    "Ketuk untuk lanjut",
+    "Mengingat tempat Anda"
    ],
    [
     18,
@@ -41,12 +41,12 @@
   ],
   [
    "02-terco",
-   "Every rosary",
-   "in one tap",
-   "Today's, the full Rosary and Divine Mercy.",
+   "Semua rosario",
+   "sekali ketuk",
+   "Hari ini, rosario lengkap, dan Koronka.",
    [
-    "With voice",
-    "Saves your place"
+    "Dengan suara",
+    "Mengingat tempat Anda"
    ],
    [
     12,
@@ -61,13 +61,13 @@
   ],
   [
    "04-novenas",
-   "15 novenas",
-   "with reminders",
-   "The app remembers which day you are on.",
+   "15 novena",
+   "dengan pengingat",
+   "Aplikasi mengingat hari novena Anda.",
    [
-    "St. Anthony",
-    "St. Jude",
-    "Christmas"
+    "St. Antonius",
+    "St. Yudas",
+    "Natal"
    ],
    [
     16,
@@ -82,12 +82,12 @@
   ],
   [
    "06-oracoes",
-   "Over 60",
-   "prayers",
-   "The traditional ones, with search.",
+   "Lebih dari 45",
+   "doa",
+   "Doa-doa tradisional, dengan pencarian.",
    [
-    "Favorites",
-    "Large text"
+    "Favorit",
+    "Huruf besar"
    ],
    [
     14,
@@ -102,12 +102,12 @@
   ],
   [
    "09-mes",
-   "The liturgy",
-   "for the whole month",
-   "The feast and color of every day.",
+   "Liturgi",
+   "sebulan penuh",
+   "Perayaan dan warna setiap hari.",
    [
-    "Works offline",
-    "Your country's calendar"
+    "Tanpa internet",
+    "Kalender Indonesia"
    ],
    [
     18,
@@ -122,11 +122,11 @@
   ],
   [
    "08-plano-de-vida",
-   "Your days",
-   "of prayer",
-   "A quiet calendar, no pressure.",
+   "Hari-hari",
+   "doa Anda",
+   "Kalender sederhana, tanpa tekanan.",
    [
-    "Rosary",
+    "Rosario",
     "Novena"
    ],
    [
@@ -142,12 +142,12 @@
   ],
   [
    "07-ofertar",
-   "Free",
-   "for everyone",
-   "Give only if you wish. It unlocks nothing.",
+   "Gratis",
+   "untuk semua",
+   "Beri hanya jika mau. Tidak membuka apa pun.",
    [
-    "No ads",
-    "No subscription"
+    "Tanpa iklan",
+    "Tanpa langganan"
    ],
    [
     16,
@@ -163,8 +163,8 @@
  ],
  "destaque": [
   "Rosario Vivo",
-  "Holy Rosary with voice, daily",
-  "liturgy and novenas",
-  "Free · No ads · No sign-up"
+  "Rosario dengan suara, liturgi",
+  "harian, dan novena",
+  "Gratis · Tanpa iklan · Tanpa akun"
  ]
 }
