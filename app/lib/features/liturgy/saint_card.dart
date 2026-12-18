@@ -33,7 +33,12 @@ class _SaintCardState extends ConsumerState<SaintCard> {
             if (day.main.rank == Rank.weekday || day.main.rank == Rank.sunday)
               ...day.optional,
           ].map((c) => saints?.forKey('$country.${c.id}')).nonNulls.firstOrNull;
-    final saint = own ?? saints?.forDate(DateTime.parse(widget.dayKey));
+    final date = DateTime.parse(widget.dayKey);
+    final saint =
+        own ??
+        (dateTextMovedAway(ref.watch(calendarRulesProvider), day, date)
+            ? null
+            : saints?.forDate(date));
     if (saint == null) return const SizedBox.shrink();
     return Card(
       child: Padding(
@@ -60,4 +65,25 @@ class _SaintCardState extends ConsumerState<SaintCard> {
       ),
     );
   }
+}
+
+/// Se o texto do santo da data [date] deve sumir porque o país levou essa
+/// festa para outro dia (na Alemanha, Matias vai para 24/2 e a Visitação para
+/// 2/7; no Peru, Santa Rosa vai para 30/8). Se o próprio dia ainda usa as
+/// leituras da data (como a Exaltação da Cruz nas Filipinas), o texto fica.
+bool dateTextMovedAway(
+  CalendarRules? rules,
+  LiturgicalDay? day,
+  DateTime date,
+) {
+  if (rules == null || day == null) return false;
+  final mmdd =
+      '${date.month.toString().padLeft(2, '0')}'
+      '${date.day.toString().padLeft(2, '0')}';
+  if (day.readingsKey == mmdd) return false;
+  return rules.proper.any(
+    (e) =>
+        e.readingKey == mmdd &&
+        (e.easterOffset != null || e.month != date.month || e.day != date.day),
+  );
 }

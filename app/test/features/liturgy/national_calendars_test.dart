@@ -711,9 +711,20 @@ void main() {
       day(de, 2026, 11, 17).main.id,
       ...day(de, 2026, 11, 17).optional.map((c) => c.id),
     ], contains('gertrude_the_great_virgin'));
-    // Edith Stein (9/8) não foi acrescentada (sem leituras conferidas).
+    // Edith Stein (9/8) é festa (padroeira da Europa), com leituras do Schott;
+    // em 2026 o 9/8 cai num domingo e a festa não aparece.
     for (final r in [de, at, li]) {
-      expect(r.proper.where((e) => e.id.contains('edith_stein')), isEmpty);
+      final d = day(r, 2027, 8, 9);
+      expect(d.main.id, 'teresa_benedicta_of_the_cross_stein_virgin');
+      expect(d.main.rank, Rank.feast);
+      expect(
+        d.readingsKey,
+        '${r.code}.teresa_benedicta_of_the_cross_stein_virgin',
+      );
+      expect(
+        day(r, 2026, 8, 9).main.id,
+        isNot('teresa_benedicta_of_the_cross_stein_virgin'),
+      );
     }
     // Aparecida não existe nos calendários de língua alemã.
     for (final r in [de, at, li, ch, lu]) {

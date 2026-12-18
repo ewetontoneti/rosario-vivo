@@ -279,5 +279,56 @@
     "ref": "Mc 14,12-16.22-26"
    }
   ]
+ },
+ "DE.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Hl. Teresia Benedicta vom Kreuz (Edith Stein), Ordensfrau, Märtyrin, Patronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Est 4,17k.l-m.r-t"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 17(18),2-3.5 e 7a.17 e 20.29 e 50 (R. cf. 20.29)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 4,19-24"
+   }
+  ]
+ },
+ "AT.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Hl. Teresia Benedicta vom Kreuz (Edith Stein), Ordensfrau, Märtyrin, Patronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Est 4,17k.l-m.r-t"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 17(18),2-3.5 e 7a.17 e 20.29 e 50 (R. cf. 20.29)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 4,19-24"
+   }
+  ]
+ },
+ "LI.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Hl. Teresia Benedicta vom Kreuz (Edith Stein), Ordensfrau, Märtyrin, Patronin Europas",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Est 4,17k.l-m.r-t"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 17(18),2-3.5 e 7a.17 e 20.29 e 50 (R. cf. 20.29)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 4,19-24"
+   }
+  ]
  }
 }
