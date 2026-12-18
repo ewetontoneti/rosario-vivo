@@ -1,54 +1,54 @@
 {
   "@@locale": "sk",
   "appTitle": "Rosario Vivo",
-  "tabToday": "Today",
-  "tabRosary": "Rosary",
-  "tabPrayers": "Prayers",
-  "tabMe": "Me",
-  "tabOffering": "Give",
-  "displayTitle": "Text size",
-  "displaySample": "Hail Mary, full of grace, the Lord is with thee.",
-  "decreaseFont": "Make text smaller",
-  "increaseFont": "Make text larger",
-  "themeTitle": "Theme",
-  "themeLight": "Light",
-  "themeDark": "Dark",
-  "themeSepia": "Sepia",
-  "accentTitle": "Accent color",
-  "accentManto": "Default",
-  "accentRosa": "Rose",
-  "accentVerde": "Green",
-  "accentDourado": "Gold",
-  "rosaryOptionsTitle": "Rosary settings",
-  "optOferecimento": "Offering",
-  "optAbertura": "Creed and opening prayers",
-  "optOMeuJesus": "O my Jesus (after the Glory Be)",
-  "optAgradecimento": "Thanksgiving",
-  "optSalveRainha": "Hail, Holy Queen",
-  "optAppliesNext": "Takes effect from your next rosary",
-  "rosaryToday": "Today's rosary",
-  "rosaryPray": "Pray the rosary",
-  "rosaryContinue": "Continue the rosary",
-  "rosaryRestart": "Start over",
-  "rosaryOtherTitle": "Start another rosary?",
-  "rosaryOtherBody": "You are in the middle of a rosary. If you start another, you will lose your place.",
-  "rosaryOtherConfirm": "Start another",
-  "rosaryRestartTitle": "Start from the beginning?",
-  "rosaryRestartBody": "The rosary goes back to the Sign of the Cross.",
-  "cancel": "Cancel",
-  "rosaryOthers": "Other rosaries",
-  "rosaryFull": "Full Rosary",
-  "rosaryMercy": "Chaplet of Divine Mercy",
-  "tapForNext": "Tap for the next prayer",
-  "back": "Back",
-  "backOnePrayer": "Back one prayer",
-  "close": "Close",
-  "rosaryDone": "Rosary complete",
-  "rosaryDoneText": "May Our Lady intercede for you.",
-  "backHome": "Back to start",
-  "prayAgain": "Pray again",
-  "introLabel": "Opening prayers",
-  "mysteryOrdinal": "{n, select, 1{First} 2{Second} 3{Third} 4{Fourth} other{Fifth}} {set, select, gozosos{Joyful} luminosos{Luminous} dolorosos{Sorrowful} other{Glorious}} Mystery",
+  "tabToday": "Dnes",
+  "tabRosary": "Ruženec",
+  "tabPrayers": "Modlitby",
+  "tabMe": "Ja",
+  "tabOffering": "Dar",
+  "displayTitle": "Veľkosť písma",
+  "displaySample": "Zdravas, Mária, milosti plná, Pán s tebou.",
+  "decreaseFont": "Zmenšiť písmo",
+  "increaseFont": "Zväčšiť písmo",
+  "themeTitle": "Vzhľad",
+  "themeLight": "Svetlý",
+  "themeDark": "Tmavý",
+  "themeSepia": "Sépia",
+  "accentTitle": "Farba zvýraznenia",
+  "accentManto": "Predvolená",
+  "accentRosa": "Ružová",
+  "accentVerde": "Zelená",
+  "accentDourado": "Zlatá",
+  "rosaryOptionsTitle": "Nastavenia ruženca",
+  "optOferecimento": "Obetovanie",
+  "optAbertura": "Verím v Boha a úvodné modlitby",
+  "optOMeuJesus": "Ó, môj Ježiši (po Sláva Otcu)",
+  "optAgradecimento": "Poďakovanie",
+  "optSalveRainha": "Zdravas, Kráľovná",
+  "optAppliesNext": "Platí od nasledujúceho ruženca",
+  "rosaryToday": "Dnešný ruženec",
+  "rosaryPray": "Modliť sa ruženec",
+  "rosaryContinue": "Pokračovať v ruženci",
+  "rosaryRestart": "Začať odznova",
+  "rosaryOtherTitle": "Začať iný ruženec?",
+  "rosaryOtherBody": "Práve sa modlíš ruženec. Ak začneš iný, miesto, kde si teraz, sa stratí.",
+  "rosaryOtherConfirm": "Začať iný",
+  "rosaryRestartTitle": "Začať od začiatku?",
+  "rosaryRestartBody": "Ruženec sa vráti na znamenie kríža.",
+  "cancel": "Zrušiť",
+  "rosaryOthers": "Ďalšie ružence",
+  "rosaryFull": "Celý ruženec",
+  "rosaryMercy": "Korunka Božieho milosrdenstva",
+  "tapForNext": "Ťukni pre ďalšiu modlitbu",
+  "back": "Späť",
+  "backOnePrayer": "O jednu modlitbu späť",
+  "close": "Zavrieť",
+  "rosaryDone": "Ruženec dokončený",
+  "rosaryDoneText": "Nech sa za teba prihovára Panna Mária.",
+  "backHome": "Späť na začiatok",
+  "prayAgain": "Modliť sa znova",
+  "introLabel": "Úvodné modlitby",
+  "mysteryOrdinal": "{n}. {set, select, gozosos{radostné tajomstvo} luminosos{tajomstvo svetla} dolorosos{bolestné tajomstvo} other{slávnostné tajomstvo}}",
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
@@ -59,7 +59,7 @@
       }
     }
   },
-  "aveOrdinal": "Hail Mary {n}",
+  "aveOrdinal": "{n}. Zdravas, Mária",
   "@aveOrdinal": {
     "placeholders": {
       "n": {
@@ -67,7 +67,7 @@
       }
     }
   },
-  "mercyDecade": "Decade {n}",
+  "mercyDecade": "{n}. desiatok",
   "@mercyDecade": {
     "placeholders": {
       "n": {
@@ -75,7 +75,7 @@
       }
     }
   },
-  "beadOrdinal": "Bead {n}",
+  "beadOrdinal": "{n}. zrnko",
   "@beadOrdinal": {
     "placeholders": {
       "n": {
@@ -83,38 +83,38 @@
       }
     }
   },
-  "churchMode": "Church mode",
-  "audioPlay": "Pray with voice",
-  "audioPause": "Pause",
-  "voiceSection": "Voice",
-  "audioEnabled": "Pray with voice",
-  "voiceMale": "Male voice (Jon)",
-  "voiceFemale": "Female voice (Victoria)",
-  "voicePreview": "Listen",
-  "speedTitle": "Prayer speed",
-  "speedHint": "Left is slower; right is faster.",
-  "sleepMusicTitle": "Music for sleep",
-  "sleepMusicHint": "Plays softly beneath the voice, in sleep mode only.",
-  "sleepTrack1": "Gymnopédie No. 1 – Satie",
-  "sleepTrack2": "Prelude in C major – Bach",
-  "sleepTrack3": "Nocturne in E minor (posthumous) – Chopin",
-  "voicesGenerated": "The voices are computer-generated.",
-  "creditsVoices": "Rosary voices: Jon and Victoria, generated with ElevenLabs.",
-  "modeMenu": "Rosary modes",
-  "modeNormal": "Normal mode",
-  "modeCar": "Car mode",
-  "modeSleep": "Sleep mode",
-  "rankSolemnity": "Solemnity",
-  "rankFeast": "Feast",
-  "rankMemorial": "Memorial",
-  "rankOptional": "Optional Memorial",
+  "churchMode": "Režim v kostole",
+  "audioPlay": "Modliť sa s hlasom",
+  "audioPause": "Pozastaviť",
+  "voiceSection": "Hlas",
+  "audioEnabled": "Modliť sa s hlasom",
+  "voiceMale": "Mužský hlas (Dušan)",
+  "voiceFemale": "Ženský hlas (Jolana)",
+  "voicePreview": "Vypočuť",
+  "speedTitle": "Rýchlosť modlitby",
+  "speedHint": "Vľavo pomalšie, vpravo rýchlejšie.",
+  "sleepMusicTitle": "Hudba na spanie",
+  "sleepMusicHint": "Hrá potichu pod hlasom, iba v režime spánku.",
+  "sleepTrack1": "Gymnopédie č. 1 — Satie",
+  "sleepTrack2": "Prelúdium C dur — Bach",
+  "sleepTrack3": "Nokturno e mol (posmrtné) — Chopin",
+  "voicesGenerated": "Hlasy sú vytvorené počítačom.",
+  "creditsVoices": "Hlasy ruženca: Dušan a Jolana, vytvorené pomocou ElevenLabs.",
+  "modeMenu": "Režimy ruženca",
+  "modeNormal": "Bežný režim",
+  "modeCar": "Režim v aute",
+  "modeSleep": "Režim spánku",
+  "rankSolemnity": "Slávnosť",
+  "rankFeast": "Sviatok",
+  "rankMemorial": "Spomienka",
+  "rankOptional": "Ľubovoľná spomienka",
   "seasonAdvent": "Advent",
-  "seasonChristmas": "Christmas Time",
-  "seasonOrdinary": "Ordinary Time",
-  "seasonLent": "Lent",
-  "seasonTriduum": "Paschal Triduum",
-  "seasonEaster": "Easter Time",
-  "seasonWeek": "Week {n}",
+  "seasonChristmas": "Vianočné obdobie",
+  "seasonOrdinary": "Cezročné obdobie",
+  "seasonLent": "Pôstne obdobie",
+  "seasonTriduum": "Veľkonočné trojdnie",
+  "seasonEaster": "Veľkonočné obdobie",
+  "seasonWeek": "{n}. týždeň",
   "@seasonWeek": {
     "placeholders": {
       "n": {
@@ -122,7 +122,7 @@
       }
     }
   },
-  "sundayCycle": "Year {c}",
+  "sundayCycle": "Cyklus {c}",
   "@sundayCycle": {
     "placeholders": {
       "c": {
@@ -130,7 +130,7 @@
       }
     }
   },
-  "weekdayCycle": "Year {n, select, 1{I} other{II}}",
+  "weekdayCycle": "Rok {n, select, 1{I} other{II}}",
   "@weekdayCycle": {
     "placeholders": {
       "n": {
@@ -138,11 +138,11 @@
       }
     }
   },
-  "readingFirst": "First Reading",
-  "readingPsalm": "Psalm",
-  "readingSecond": "Second Reading",
-  "readingGospel": "Gospel",
-  "readingShort": "short form: {ref}",
+  "readingFirst": "1. čítanie",
+  "readingPsalm": "Žalm",
+  "readingSecond": "2. čítanie",
+  "readingGospel": "Evanjelium",
+  "readingShort": "kratšia forma: {ref}",
   "@readingShort": {
     "placeholders": {
       "ref": {
@@ -150,7 +150,7 @@
       }
     }
   },
-  "optionalMemorials": "Optional Memorial: {names}",
+  "optionalMemorials": "Ľubovoľné spomienky: {names}",
   "@optionalMemorials": {
     "placeholders": {
       "names": {
@@ -158,7 +158,7 @@
       }
     }
   },
-  "colorLabel": "Liturgical color: {color, select, green{green} red{red} purple{purple} rose{rose} other{white}}",
+  "colorLabel": "Liturgická farba: {color, select, green{zelená} red{červená} purple{fialová} rose{ružová} other{biela}}",
   "@colorLabel": {
     "placeholders": {
       "color": {
@@ -166,17 +166,17 @@
       }
     }
   },
-  "readOnCnbb": "Read the day's readings online",
-  "linkFailed": "The website could not be opened.",
-  "nextDays": "Coming days",
-  "liturgyToday": "Today's liturgy",
-  "creditsCalendar": "Calendar calculated with romcal (MIT license).",
-  "creditsReadings": "Reading references checked against malbq/lectionary and LiturgicalCalendarAPI.",
-  "searchPrayers": "Search prayers",
-  "noPrayerFound": "No prayers found.",
-  "favorites": "Favorites",
-  "prayerNotFound": "Prayer not found.",
-  "addFavorite": "Mark {title} as a favorite",
+  "readOnCnbb": "Čítania dňa na webe KBS",
+  "linkFailed": "Webovú stránku sa nepodarilo otvoriť.",
+  "nextDays": "Nasledujúce dni",
+  "liturgyToday": "Dnešná liturgia",
+  "creditsCalendar": "Kalendár vypočítaný pomocou romcal (licencia MIT).",
+  "creditsReadings": "Odkazy na čítania overené podľa malbq/lectionary a LiturgicalCalendarAPI.",
+  "searchPrayers": "Hľadať modlitbu",
+  "noPrayerFound": "Nenašla sa žiadna modlitba.",
+  "favorites": "Obľúbené",
+  "prayerNotFound": "Modlitba sa nenašla.",
+  "addFavorite": "Označiť {title} ako obľúbenú",
   "@addFavorite": {
     "placeholders": {
       "title": {
@@ -184,7 +184,7 @@
       }
     }
   },
-  "removeFavorite": "Remove {title} from favorites",
+  "removeFavorite": "Odstrániť {title} z obľúbených",
   "@removeFavorite": {
     "placeholders": {
       "title": {
@@ -192,9 +192,9 @@
       }
     }
   },
-  "novenas": "Novenas",
-  "novenaStart": "Start the novena",
-  "novenaDayOf": "Day {n} of 9",
+  "novenas": "Novény",
+  "novenaStart": "Začať novénu",
+  "novenaDayOf": "{n}. deň z 9",
   "@novenaDayOf": {
     "placeholders": {
       "n": {
@@ -202,7 +202,7 @@
       }
     }
   },
-  "novenaPrayedDay": "I prayed day {n}",
+  "novenaPrayedDay": "{n}. deň pomodlený",
   "@novenaPrayedDay": {
     "placeholders": {
       "n": {
@@ -210,9 +210,9 @@
       }
     }
   },
-  "novenaPrayedToday": "Prayed today",
-  "novenaDone": "Novena complete. God be praised!",
-  "novenaStartsOn": "Starts on {date}",
+  "novenaPrayedToday": "Dnes pomodlené",
+  "novenaDone": "Novéna je dokončená. Chvála Bohu!",
+  "novenaStartsOn": "Začína {date}",
   "@novenaStartsOn": {
     "placeholders": {
       "date": {
@@ -220,7 +220,7 @@
       }
     }
   },
-  "novenaInProgress": "In progress – day {n} of 9",
+  "novenaInProgress": "Prebieha · {n}. deň z 9",
   "@novenaInProgress": {
     "placeholders": {
       "n": {
@@ -228,7 +228,7 @@
       }
     }
   },
-  "novenaRunningNow": "In progress – today is day {n} of 9",
+  "novenaRunningNow": "Prebieha · dnes je {n}. deň z 9",
   "@novenaRunningNow": {
     "placeholders": {
       "n": {
@@ -236,7 +236,7 @@
       }
     }
   },
-  "novenaCard": "{title} – day {n} of 9",
+  "novenaCard": "{title} · {n}. deň z 9",
   "@novenaCard": {
     "placeholders": {
       "title": {
@@ -247,9 +247,9 @@
       }
     }
   },
-  "novenaPray": "Pray",
-  "novenaSwitchTitle": "Switch novenas?",
-  "novenaSwitchBody": "You are praying the {title}. If you switch, it stops at the day you have reached.",
+  "novenaPray": "Modliť sa",
+  "novenaSwitchTitle": "Zmeniť novénu?",
+  "novenaSwitchBody": "Práve sa modlíš: {title}. Ak ju zmeníš, zostane na dni, na ktorom si.",
   "@novenaSwitchBody": {
     "placeholders": {
       "title": {
@@ -257,20 +257,20 @@
       }
     }
   },
-  "novenaSwitch": "Switch",
-  "novenaOpening": "To begin",
-  "novenaClosingPrayer": "Closing prayer",
-  "novenaStop": "Stop this novena",
-  "novenaStopTitle": "Stop the novena?",
-  "novenaStopBody": "Your progress on the days already prayed will be erased.",
-  "novenaStopConfirm": "Stop",
-  "novenaNotFound": "Novena not found.",
-  "saintOfDay": "Saint of the day",
-  "readMore": "Read more",
-  "readLess": "Read less",
-  "reminders": "Reminders",
-  "reminderRosary": "Remind me to pray the rosary every day",
-  "reminderTime": "Time: {time}",
+  "novenaSwitch": "Zmeniť",
+  "novenaOpening": "Na začiatok",
+  "novenaClosingPrayer": "Záverečná modlitba",
+  "novenaStop": "Zastaviť túto novénu",
+  "novenaStopTitle": "Zastaviť novénu?",
+  "novenaStopBody": "Postup už pomodlených dní sa vymaže.",
+  "novenaStopConfirm": "Zastaviť",
+  "novenaNotFound": "Novéna sa nenašla.",
+  "saintOfDay": "Svätý dňa",
+  "readMore": "Čítať viac",
+  "readLess": "Čítať menej",
+  "reminders": "Pripomienky",
+  "reminderRosary": "Pripomínať ruženec každý deň",
+  "reminderTime": "Čas: {time}",
   "@reminderTime": {
     "placeholders": {
       "time": {
@@ -278,50 +278,50 @@
       }
     }
   },
-  "reminderAngelus": "Angelus at noon",
-  "reminderAngelusHint": "In Easter Time, the Regina Caeli.",
-  "reminderNovena": "Remind me of the novena in progress",
-  "reminderNovenaHint": "Every day, until the novena ends.",
-  "reminderNovenaStart": "Tell me when a novena begins",
-  "reminderNovenaStartHint": "At 9 a.m. on the first day of each novena.",
-  "remindersOffInPhone": "Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.",
-  "remindersAllow": "Allow notifications",
-  "remindersDenied": "To receive reminders, allow Rosario Vivo notifications in your phone settings.",
-  "reminderRosaryTitle": "Time for the rosary",
-  "reminderRosaryBody": "Shall we pray today's rosary?",
-  "reminderAngelusTitle": "Angelus",
-  "reminderReginaTitle": "Regina Caeli",
-  "reminderAngelusBody": "Noon: a moment with Our Lady.",
-  "reminderNovenaBody": "Time to pray today's day of your novena.",
-  "reminderNovenaStartTitle": "A novena begins today",
-  "notNow": "Not now",
-  "tipTitle": "Give an offering",
-  "tipIntro": "Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.",
-  "storeUnavailable": "We could not reach the store right now. Check your internet connection and try again.",
-  "offeringPending": "Payment under review. Thank you!",
-  "offeringInviteTitle": "Did Rosario Vivo help you today?",
-  "offeringInviteBody": "It is free and ad-free. An offering helps keep it that way.",
-  "offeringInviteOpen": "Give an offering",
-  "offeringLink": "💛 Give an offering",
-  "offeringInviteChristmas": "Merry and blessed Christmas! Has Rosario Vivo been with you this year?",
-  "offeringInviteEaster": "Happy Easter! Did Rosario Vivo help you this Holy Week?",
-  "offeringInviteAparecida": "Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInviteNewYear": "Happy New Year with Mary! Would you like to help Rosario Vivo?",
-  "offeringInviteNovena": "Novena complete! Did Rosario Vivo help you through these nine days?",
-  "offeringInviteRosaryDay": "Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?",
-  "offeringInviteRosaryMonth": "October, the month of the Rosary! Does Rosario Vivo help you pray?",
-  "offeringInviteFatima": "Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?",
-  "offeringInviteMothersDay": "Happy Mother's Day, with the Mother of God! Would you like to help Rosario Vivo?",
-  "offeringInviteMaryMonth": "May, the month of Mary! Does Rosario Vivo help you pray?",
-  "offeringInviteImmaculate": "Immaculate Conception, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInvitePentecost": "Come, Holy Spirit! Would you like to help Rosario Vivo?",
-  "offeringInviteAnniversary": "We have been praying together for a year! Would you like to help Rosario Vivo?",
-  "offeringInviteFullRosary": "Full rosary! What a blessing. Did Rosario Vivo help you today?",
-  "milestoneDays7": "What a blessing: 7 days of praying the rosary! 🙏",
-  "milestoneDays30": "What a blessing: 30 days of praying the rosary! 🙏",
-  "milestoneRosaries100": "What a blessing: 100 rosaries prayed! 🙏",
-  "shareApp": "Share Rosario Vivo",
-  "shareText": "I'm praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: {url}",
+  "reminderAngelus": "Anjel Pána napoludnie",
+  "reminderAngelusHint": "Vo veľkonočnom období Raduj sa, nebies Kráľovná.",
+  "reminderNovena": "Pripomínať prebiehajúcu novénu",
+  "reminderNovenaHint": "Každý deň, kým novénu nedokončíš.",
+  "reminderNovenaStart": "Upozorniť, keď sa začne novéna",
+  "reminderNovenaStartHint": "O 9:00 v prvý deň každej novény.",
+  "remindersOffInPhone": "Upozornenia Rosario Vivo sú v telefóne vypnuté, preto pripomienky nebudú chodiť.",
+  "remindersAllow": "Povoliť upozornenia",
+  "remindersDenied": "Ak chceš dostávať pripomienky, povoľ upozornenia Rosario Vivo v nastaveniach telefónu.",
+  "reminderRosaryTitle": "Čas na ruženec",
+  "reminderRosaryBody": "Pomodlíme sa dnešný ruženec?",
+  "reminderAngelusTitle": "Anjel Pána",
+  "reminderReginaTitle": "Raduj sa, nebies Kráľovná",
+  "reminderAngelusBody": "Poludnie: chvíľa s Pannou Máriou.",
+  "reminderNovenaBody": "Čas pomodliť sa deň tvojej novény.",
+  "reminderNovenaStartTitle": "Dnes sa začína novéna",
+  "notNow": "Teraz nie",
+  "tipTitle": "Dať dar",
+  "tipIntro": "Rosario Vivo je zadarmo, bez reklamy a bez registrácie, pre všetkých. Ak ti pomáha modliť sa, môžeš prispieť darom, koľkokrát chceš.",
+  "storeUnavailable": "Teraz sa nepodarilo spojiť s obchodom. Skontroluj internet a skús znova.",
+  "offeringPending": "Platba sa overuje. Ďakujeme!",
+  "offeringInviteTitle": "Pomohol ti dnes Rosario Vivo?",
+  "offeringInviteBody": "Je zadarmo a bez reklamy. Dar pomáha, aby to tak zostalo.",
+  "offeringInviteOpen": "Dať dar",
+  "offeringLink": "💛 Dať dar",
+  "offeringInviteChristmas": "Požehnané Vianoce! Sprevádzal ťa Rosario Vivo tento rok?",
+  "offeringInviteEaster": "Požehnané Veľkonočné sviatky! Pomohol ti Rosario Vivo počas Veľkého týždňa?",
+  "offeringInviteAparecida": "Dnes je sviatok Sedembolestnej Panny Márie, patrónky Slovenska. Oroduj za nás! Chceš podporiť Rosario Vivo?",
+  "offeringInviteNewYear": "Šťastný nový rok s Máriou! Chceš podporiť Rosario Vivo?",
+  "offeringInviteNovena": "Novéna je dokončená! Pomohol ti Rosario Vivo počas týchto deviatich dní?",
+  "offeringInviteRosaryDay": "Dnes je sviatok Panny Márie Ružencovej! Chceš podporiť Rosario Vivo?",
+  "offeringInviteRosaryMonth": "Október, mesiac ruženca! Pomáha ti Rosario Vivo modliť sa?",
+  "offeringInviteFatima": "Panna Mária Fatimská prosila o ruženec každý deň. Chceš podporiť Rosario Vivo?",
+  "offeringInviteMothersDay": "Šťastný Deň matiek s Božou Matkou! Chceš podporiť Rosario Vivo?",
+  "offeringInviteMaryMonth": "Máj, mesiac Márie! Pomáha ti Rosario Vivo modliť sa?",
+  "offeringInviteImmaculate": "Nepoškvrnené počatie, oroduj za nás! Chceš podporiť Rosario Vivo?",
+  "offeringInvitePentecost": "Príď, Duchu Svätý! Chceš podporiť Rosario Vivo?",
+  "offeringInviteAnniversary": "Už rok sa spolu modlíme! Chceš podporiť Rosario Vivo?",
+  "offeringInviteFullRosary": "Celý ruženec! Aké požehnanie. Pomohol ti dnes Rosario Vivo?",
+  "milestoneDays7": "Aké požehnanie: 7 dní modlitby ruženca! 🙏",
+  "milestoneDays30": "Aké požehnanie: 30 dní modlitby ruženca! 🙏",
+  "milestoneRosaries100": "Aké požehnanie: 100 pomodlených ružencov! 🙏",
+  "shareApp": "Zdieľať Rosario Vivo",
+  "shareText": "Modlím sa ruženec s aplikáciou Rosario Vivo: ruženec s hlasom, liturgia dňa a novény, zadarmo a bez reklamy. Stiahni si ju: {url}",
   "@shareText": {
     "placeholders": {
       "url": {
@@ -329,14 +329,14 @@
       }
     }
   },
-  "rateApp": "Rate the app",
-  "tipThanks": "God bless you for your offering!",
-  "reportError": "Report a problem",
-  "monthCalendarOpen": "See the whole month",
-  "monthPrevious": "Previous month",
-  "monthNext": "Next month",
-  "lifePlanTitle": "Life Plan",
-  "lifePlanRosaryDays": "{n, plural, =1{This month: 1 day with the rosary} other{This month: {n} days with the rosary}}",
+  "rateApp": "Ohodnotiť aplikáciu",
+  "tipThanks": "Pán Boh zaplať za dar!",
+  "reportError": "Nahlásiť chybu",
+  "monthCalendarOpen": "Zobraziť celý mesiac",
+  "monthPrevious": "Predchádzajúci mesiac",
+  "monthNext": "Nasledujúci mesiac",
+  "lifePlanTitle": "Plán života",
+  "lifePlanRosaryDays": "{n, plural, one{Tento mesiac: 1 deň s ružencom} few{Tento mesiac: {n} dni s ružencom} many{Tento mesiac: {n} dňa s ružencom} other{Tento mesiac: {n} dní s ružencom}}",
   "@lifePlanRosaryDays": {
     "placeholders": {
       "n": {
@@ -344,7 +344,7 @@
       }
     }
   },
-  "lifePlanNovenaDays": "{n, plural, =1{1 day of novena} other{{n} days of novena}}",
+  "lifePlanNovenaDays": "{n, plural, one{1 deň novény} few{{n} dni novény} many{{n} dňa novény} other{{n} dní novény}}",
   "@lifePlanNovenaDays": {
     "placeholders": {
       "n": {
@@ -352,23 +352,23 @@
       }
     }
   },
-  "lifePlanEmpty": "When you pray, the days will appear here.",
-  "lifePlanMarkRosary": "rosary",
-  "lifePlanMarkNovena": "novena",
-  "tryAgain": "Try again",
-  "contentError": "This content could not be opened. Try again; if it keeps happening, close and reopen the app.",
-  "termsOfUse": "Terms of use",
-  "privacyPolicy": "Privacy policy",
-  "reportErrorFallback": "Write to contato@tonetisistemas.com.br",
-  "publicDomain": "Public domain",
-  "sacredArtZoom": "Enlarge the painting",
-  "audioChannelName": "Audio rosary",
-  "remindersChannelName": "Prayer reminders",
-  "sleepMusicLicense": "Music for sleep",
-  "reportSubject": "Rosario Vivo – problem",
-  "widgetToday": "Today",
-  "languageTitle": "Language",
-  "languageAuto": "Automatic (phone language)",
+  "lifePlanEmpty": "Keď sa pomodlíš, dni sa zobrazia tu.",
+  "lifePlanMarkRosary": "ruženec",
+  "lifePlanMarkNovena": "novéna",
+  "tryAgain": "Skúsiť znova",
+  "contentError": "Tento obsah sa nepodarilo otvoriť. Skús znova; ak problém pretrváva, zavri a znova otvor aplikáciu.",
+  "termsOfUse": "Podmienky používania",
+  "privacyPolicy": "Zásady ochrany osobných údajov",
+  "reportErrorFallback": "Napíš na contato@tonetisistemas.com.br",
+  "publicDomain": "Verejná doména",
+  "sacredArtZoom": "Zväčšiť obraz",
+  "audioChannelName": "Ruženec ako zvuk",
+  "remindersChannelName": "Pripomienky modlitby",
+  "sleepMusicLicense": "Hudba na spanie",
+  "reportSubject": "Rosario Vivo – chyba",
+  "widgetToday": "Dnes",
+  "languageTitle": "Jazyk",
+  "languageAuto": "Automaticky (jazyk telefónu)",
   "languagePt": "Português (Brasil)",
   "languagePtPT": "Português (Portugal)",
   "languageEs": "Español",
@@ -385,10 +385,16 @@
   "languageHr": "Hrvatski",
   "languageSk": "Slovenčina",
   "languageLt": "Lietuvių",
-  "calendarCountryTitle": "Calendar country",
-  "calendarAuto": "Automatic",
-  "calendarBrazil": "Brazil",
-  "calendarRoman": "General Roman Calendar",
-  "calendarCountryName": "{code, select, MX{Mexico}CO{Colombia}AR{Argentina}ES{Spain}PE{Peru}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{Dominican Republic}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Puerto Rico}GQ{Equatorial Guinea}US{United States}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cape Verde}GW{Guinea-Bissau}ST{São Tomé and Príncipe}TL{Timor-Leste}PH{Philippines}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenya}CA{Canada}GB{United Kingdom}IE{Ireland}AU{Australia}NZ{New Zealand}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{South Africa}FR{France}BE{Belgium}CH{Switzerland}LU{Luxembourg}HT{Haiti}CD{DR Congo}CM{Cameroon}CI{Ivory Coast}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Congo-Brazzaville} IT{Italy}SM{San Marino}VA{Vatican City}PL{Poland}DE{Germany}AT{Austria}LI{Liechtenstein}ID{Indonesia}VN{Vietnam}KR{South Korea}HU{Hungary}NL{Netherlands}SR{Suriname}HR{Croatia}BA{Bosnia and Herzegovina}SK{Slovakia}LT{Lithuania}other{{code}}}",
-  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
+  "calendarCountryTitle": "Krajina kalendára",
+  "calendarAuto": "Automaticky",
+  "calendarBrazil": "Brazília",
+  "calendarRoman": "Všeobecný rímsky kalendár",
+  "calendarCountryName": "{code, select, MX{Mexiko}CO{Kolumbia}AR{Argentína}ES{Španielsko}PE{Peru}VE{Venezuela}EC{Ekvádor}CL{Čile}GT{Guatemala}BO{Bolívia}PY{Paraguaj}DO{Dominikánska republika}HN{Honduras}CR{Kostarika}SV{Salvádor}NI{Nikaragua}PA{Panama}UY{Uruguaj}PR{Portoriko}GQ{Rovníková Guinea}US{Spojené štáty}PT{Portugalsko}AO{Angola}MZ{Mozambik}CV{Kapverdy}GW{Guinea-Bissau}ST{Svätý Tomáš a Princov ostrov}TL{Východný Timor}PH{Filipíny}NG{Nigéria}IN{India}UG{Uganda}TZ{Tanzánia}KE{Keňa}CA{Kanada}GB{Spojené kráľovstvo}IE{Írsko}AU{Austrália}NZ{Nový Zéland}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{Južná Afrika}FR{Francúzsko}BE{Belgicko}CH{Švajčiarsko}LU{Luxembursko}HT{Haiti}CD{DR Kongo}CM{Kamerun}CI{Pobrežie Slonoviny}MG{Madagaskar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Kongo-Brazzaville}IT{Taliansko}SM{San Maríno}VA{Vatikán}PL{Poľsko}DE{Nemecko}AT{Rakúsko}LI{Lichtenštajnsko}ID{Indonézia}VN{Vietnam}KR{Južná Kórea}HU{Maďarsko}NL{Holandsko}SR{Surinam}HR{Chorvátsko}BA{Bosna a Hercegovina}SK{Slovensko}LT{Litva}other{{code}}}",
+  "@calendarCountryName": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  }
 }
