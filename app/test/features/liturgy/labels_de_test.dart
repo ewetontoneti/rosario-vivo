@@ -6,7 +6,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/liturgy/labels_de.dart';
 import 'package:rosario_vivo/features/liturgy/liturgy_providers.dart';
-import 'package:rosario_vivo/features/liturgy/calendar.dart';
 import 'package:rosario_vivo/features/liturgy/refs_de.dart';
 import 'package:rosario_vivo/features/prayers/prayers_content.dart';
 
@@ -61,7 +60,6 @@ void main() {
   final chNames = _names('assets/conteudo/calendarios/CH.de.names.json');
   final luNames = _names('assets/conteudo/calendarios/LU.de.names.json');
   final table = _readingsOf(_readingFiles);
-  final de = DeLabels(names);
   const german = ['DE', 'AT', 'LI'];
 
   /// Rótulos como o app monta: santoral mais os nomes de CH ou LU.
