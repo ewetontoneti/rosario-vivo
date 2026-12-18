@@ -10,6 +10,7 @@ import 'package:integration_test/integration_test.dart';
 import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/brightness_port.dart';
 import 'package:rosario_vivo/core/clock.dart';
+import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/core/prefs.dart';
 import 'package:rosario_vivo/core/router.dart';
 import 'package:rosario_vivo/features/home_widget/widget_sync.dart';
@@ -83,6 +84,11 @@ void main() {
       // App em alemão, com o calendário da Alemanha.
       await prefs.setString('pref.language', 'de');
       await prefs.setString('pref.calendarCountry', 'DE');
+    } else if (kIdiomasNovos[idioma] case final novo?) {
+      // Plano 13: o idioma novo com o calendário do 1º país da lista dele
+      // (idiomas/idioma_<código>.dart).
+      await prefs.setString('pref.language', idioma);
+      await prefs.setString('pref.calendarCountry', novo.countries.first);
     }
     // Plano de Vida: terço em quase todos os dias de dezembro e a novena
     // desde o dia 16.
@@ -104,6 +110,24 @@ void main() {
               'pt' => null,
               'ptPT' || 'fr' || 'it' || 'de' => FakeBilling.euroTips,
               'pl' => FakeBilling.zlotyTips,
+              // Plano 13: preços de exemplo de cada idioma novo (um por linha,
+              // com um comentário entre eles, para não dar conflito).
+              // id
+              'id' => FakeBilling.dollarTips,
+              // vi
+              'vi' => FakeBilling.dollarTips,
+              // ko
+              'ko' => FakeBilling.dollarTips,
+              // hu
+              'hu' => FakeBilling.dollarTips,
+              // nl
+              'nl' => FakeBilling.dollarTips,
+              // hr
+              'hr' => FakeBilling.dollarTips,
+              // sk
+              'sk' => FakeBilling.dollarTips,
+              // lt
+              'lt' => FakeBilling.dollarTips,
               _ => FakeBilling.dollarTips,
             },
           ),

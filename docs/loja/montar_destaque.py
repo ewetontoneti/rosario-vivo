@@ -119,6 +119,14 @@ if __name__ == "__main__":
         pasta = RAIZ / "docs/loja/saida-de"
         pasta.mkdir(parents=True, exist_ok=True)
         destaque(DESTAQUE_DE, pasta)
+    elif len(sys.argv) > 1 and (RAIZ / "docs/loja/textos" / f"{sys.argv[1]}.json").exists():
+        # Plano 13: os idiomas novos têm os textos em docs/loja/textos/<idioma>.json.
+        import json
+
+        j = json.loads((RAIZ / "docs/loja/textos" / f"{sys.argv[1]}.json").read_text(encoding="utf-8"))
+        pasta = RAIZ / f"docs/loja/saida-{sys.argv[1]}"
+        pasta.mkdir(parents=True, exist_ok=True)
+        destaque(tuple(j["destaque"]), pasta)
     else:
         SAIDA.mkdir(parents=True, exist_ok=True)
         destaque()

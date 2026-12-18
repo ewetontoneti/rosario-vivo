@@ -1,0 +1,170 @@
+{
+ "_nota": "Esqueleto do plano 13: textos das imagens da loja em hu (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
+ "selo": "Free · No ads · No sign-up",
+ "imagens": [
+  [
+   "01-hoje",
+   "Pray in peace",
+   "every day",
+   "Rosary, daily liturgy and novenas.",
+   null,
+   [
+    14,
+    27,
+    48
+   ],
+   [
+    31,
+    58,
+    95
+   ]
+  ],
+  [
+   "03-pintura",
+   "The rosary with",
+   "sacred art",
+   "Classic paintings for every mystery.",
+   [
+    "Tap to continue",
+    "Saves your place"
+   ],
+   [
+    18,
+    30,
+    54
+   ],
+   [
+    40,
+    66,
+    108
+   ]
+  ],
+  [
+   "02-terco",
+   "Every rosary",
+   "in one tap",
+   "Today's, the full Rosary and Divine Mercy.",
+   [
+    "With voice",
+    "Saves your place"
+   ],
+   [
+    12,
+    24,
+    44
+   ],
+   [
+    34,
+    56,
+    96
+   ]
+  ],
+  [
+   "04-novenas",
+   "15 novenas",
+   "with reminders",
+   "The app remembers which day you are on.",
+   [
+    "St. Anthony",
+    "St. Jude",
+    "Christmas"
+   ],
+   [
+    16,
+    28,
+    50
+   ],
+   [
+    44,
+    62,
+    104
+   ]
+  ],
+  [
+   "06-oracoes",
+   "Over 60",
+   "prayers",
+   "The traditional ones, with search.",
+   [
+    "Favorites",
+    "Large text"
+   ],
+   [
+    14,
+    26,
+    46
+   ],
+   [
+    36,
+    60,
+    100
+   ]
+  ],
+  [
+   "09-mes",
+   "The liturgy",
+   "for the whole month",
+   "The feast and color of every day.",
+   [
+    "Works offline",
+    "Your country's calendar"
+   ],
+   [
+    18,
+    30,
+    52
+   ],
+   [
+    42,
+    64,
+    106
+   ]
+  ],
+  [
+   "08-plano-de-vida",
+   "Your days",
+   "of prayer",
+   "A quiet calendar, no pressure.",
+   [
+    "Rosary",
+    "Novena"
+   ],
+   [
+    12,
+    25,
+    45
+   ],
+   [
+    32,
+    58,
+    98
+   ]
+  ],
+  [
+   "07-ofertar",
+   "Free",
+   "for everyone",
+   "Give only if you wish. It unlocks nothing.",
+   [
+    "No ads",
+    "No subscription"
+   ],
+   [
+    16,
+    27,
+    48
+   ],
+   [
+    40,
+    62,
+    102
+   ]
+  ]
+ ],
+ "destaque": [
+  "Rosario Vivo",
+  "Holy Rosary with voice, daily",
+  "liturgy and novenas",
+  "Free · No ads · No sign-up"
+ ]
+}

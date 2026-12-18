@@ -1,0 +1,21 @@
+{
+ "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em hu. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "vozes": {
+  "leo": "",
+  "elena": ""
+ },
+ "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "ordinais": [
+  "First",
+  "Second",
+  "Third",
+  "Fourth",
+  "Fifth"
+ ],
+ "adjetivos": {
+  "gozosos": "Joyful",
+  "luminosos": "Luminous",
+  "dolorosos": "Sorrowful",
+  "gloriosos": "Glorious"
+ }
+}

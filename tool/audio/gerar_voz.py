@@ -2,7 +2,7 @@
 
 Uso (fora do app; precisa de Python 3 e de um ffmpeg):
     python tool/audio/gerar_voz.py <caminho-do-ffmpeg> [--so id1,id2] [--refazer]
-        [--idioma pt|es|en|pt_PT|fr|it|pl|de]
+        [--idioma pt|es|en|pt_PT|fr|it|pl|de|id|vi|ko|hu|nl|hr|sk|lt]
     python tool/audio/gerar_voz.py --amostra <voz_id> <arquivo.mp3>
         (só a Ave María em espanhol, para ouvir uma voz candidata)
 
@@ -14,6 +14,10 @@ Uso (fora do app; precisa de Python 3 e de um ffmpeg):
 - --idioma it: idem com it/terco.json e it_<voz>/ (vozes em VOZES_IT).
 - --idioma pl: idem com pl/terco.json e pl_<voz>/ (vozes em VOZES_PL).
 - --idioma de: idem com de/terco.json e de_<voz>/ (vozes em VOZES_DE).
+- Plano 13 (--idioma id, vi, ko, hu, nl, hr, sk ou lt): tudo vem de
+  tool/audio/idiomas/<idioma>.json (vozes, frase do anúncio do mistério,
+  ordinais e adjetivos); lê <idioma>/terco.json e grava em <idioma>_<voz>/.
+  Cada idioma edita só o seu JSON.
 - --contar: só conta os caracteres (e o custo estimado), sem gastar nada.
 - Se a chave não estiver em chave/elevenlabs.txt, aponte o arquivo pela
   variável de ambiente ELEVENLABS_KEY_FILE.
@@ -46,6 +50,16 @@ CONTEUDO = {
     "pl": RAIZ / "app" / "assets" / "conteudo" / "pl" / "terco.json",
     "de": RAIZ / "app" / "assets" / "conteudo" / "de" / "terco.json",
 }
+# Plano 13: configuração de cada idioma novo, um JSON por idioma.
+IDIOMAS_NOVOS = RAIZ / "tool" / "audio" / "idiomas"
+
+
+def idioma_novo(idioma: str) -> dict | None:
+    """O JSON de tool/audio/idiomas/<idioma>.json, ou None."""
+    p = IDIOMAS_NOVOS / f"{idioma}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
 SAIDA = RAIZ / "app" / "assets" / "audio"
 BRUTO = RAIZ / "tool" / "audio" / "bruto"
 CHAVE = Path(os.environ.get("ELEVENLABS_KEY_FILE")
@@ -120,7 +134,10 @@ ADJETIVO_DE = {"gozosos": "freudenreiche", "luminosos": "lichtreiche",
 
 def falas(idioma: str = "pt") -> dict[str, str]:
     """id do arquivo -> texto falado."""
-    d = json.loads(CONTEUDO[idioma].read_text(encoding="utf-8"))
+    novo = idioma_novo(idioma)
+    caminho = CONTEUDO.get(idioma) or (
+        RAIZ / "app" / "assets" / "conteudo" / idioma / "terco.json")
+    d = json.loads(caminho.read_text(encoding="utf-8"))
     out = {}
     for o in d["oracoes"]:
         texto = o["texto"]
@@ -130,7 +147,15 @@ def falas(idioma: str = "pt") -> dict[str, str]:
     for conjunto, lista in d["misterios"].items():
         for i, m in enumerate(lista):
             titulo = m["titulo"][0].lower() + m["titulo"][1:]
-            if idioma == "en":
+            if novo is not None:
+                # Plano 13: a frase vem do JSON do idioma ({ordinal},
+                # {adjetivo}, {titulo} e {titulo_min}, o título com a
+                # inicial minúscula).
+                frase = novo["anuncio"].format(
+                    ordinal=novo["ordinais"][i],
+                    adjetivo=novo["adjetivos"][conjunto],
+                    titulo=m["titulo"], titulo_min=titulo)
+            elif idioma == "en":
                 # O título já vem em inglês com inicial maiúscula.
                 frase = (f"The {ORDINAIS_EN[i]} {ADJETIVO_EN[conjunto]} "
                          f"Mystery: {m['titulo']}.")
@@ -206,6 +231,10 @@ def main() -> None:
              "de": VOZES_DE}.get(idioma, VOZES)
     prefixo = {"es": "es_", "en": "en_", "pt_PT": "ptpt_", "fr": "fr_",
                "it": "it_", "pl": "pl_", "de": "de_"}.get(idioma, "")
+    novo = idioma_novo(idioma)
+    if novo is not None:
+        vozes = {k: v for k, v in novo["vozes"].items() if v}
+        prefixo = f"{idioma}_"
     if not vozes:
         sys.exit("nenhuma voz configurada para este idioma")
     so = None

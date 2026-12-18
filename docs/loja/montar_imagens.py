@@ -225,8 +225,23 @@ def usar_idioma(idioma):
         IMAGENS, SELO = IMAGENS_DE, SELO_DE
         SAIDA = RAIZ / "docs/loja/saida-de"
         return "-de"
+    # Plano 13: os idiomas novos têm os textos em docs/loja/textos/<idioma>.json
+    # (um arquivo por idioma; "imagens" na mesma forma de IMAGENS_EN).
+    textos = RAIZ / "docs/loja/textos" / f"{idioma}.json"
+    if textos.exists():
+        import json
+
+        j = json.loads(textos.read_text(encoding="utf-8"))
+        IMAGENS = [
+            (foto, l1, l2, sub, tags, tuple(c1), tuple(c2))
+            for foto, l1, l2, sub, tags, c1, c2 in j["imagens"]
+        ]
+        SELO = j["selo"]
+        SAIDA = RAIZ / f"docs/loja/saida-{idioma}"
+        return f"-{idioma}"
     if idioma != "pt":
-        raise SystemExit("idioma deve ser pt, es, en, pt_PT, fr, it, pl ou de")
+        raise SystemExit("idioma deve ser pt, es, en, pt_PT, fr, it, pl, de "
+                         "ou um de docs/loja/textos/")
     return ""
 
 
