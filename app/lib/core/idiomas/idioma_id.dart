@@ -16,7 +16,7 @@ const idiomaId = IdiomaNovo(
   contentFolder: 'id',
   // Ainda sem vozes próprias: o terço falado segue nas vozes do inglês até o
   // dono aprovar e gerar as vozes em indonésio (`tool/audio/idiomas/id.json`).
-  audioPrefix: 'en',
+  audioPrefix: 'id',
   dateLocale: 'id',
   // "Kamis, 17 Desember", "Desember 2026", "Kam, 17 Des", "8 Des".
   longDate: 'EEEE, d MMMM',

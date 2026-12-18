@@ -5,8 +5,6 @@
 > (com a Assunção, "Bunda Maria Diangkat ke Surga", no lugar de Aparecida), calendário litúrgico da Indonésia (Epifania e Corpus Christi no domingo, Ascensão na quinta,
 > Independência em 17/8, Bem-aventurados Dionísio e Redento em 1/12 e São Francisco Xavier como festa em 3/12), 4 ofertas (`oferta_5/10/20/50`).
 > Botão das leituras: abre o calendário litúrgico do mês com as leituras no Iman Katolik (imankatolik.or.id/kalender.php).
-> VOZES: ainda NÃO há vozes em indonésio (o dono ouve e aprova antes de gerar). Enquanto isso o terço falado usa as vozes do inglês (Jon e Victoria), e a
-> descrição diz isso. Quando as vozes indonésias forem geradas, trocar a linha marcada com (*) e a dos créditos no app.
 > O app é grátis, sem anúncios, sem conta e sem assinatura. As ofertas não liberam nada.
 > Textos da loja em indonésio; notas para o dono em português. Contagem de caracteres conferida por script.
 
@@ -34,7 +32,7 @@ Gratis, tanpa iklan, dan tanpa akun. Rosario Vivo dibuat untuk berdoa dengan ten
 • Anda memilih bagiannya sendiri: doa pembuka, Aku Percaya, doa Fatima, doa syukur, dan Salam ya Ratu.
 
 🎧 BERDOA DENGAN SUARA
-• Suara pria atau wanita, dihasilkan komputer, dengan pengatur kecepatan. (*) Saat ini suara doa masih dalam bahasa Inggris; suara bahasa Indonesia sedang disiapkan.
+• Suara pria atau wanita, dihasilkan komputer, dengan pengatur kecepatan.
 • Tetap berjalan saat layar mati dan dengan earphone.
 • Mode mobil: aplikasi berdoa sendiri, dengan huruf sangat besar dan layar tetap menyala.
 • Mode tidur: meredupkan layar, dapat memutar musik lembut (Satie, Bach, atau Chopin), dan berhenti sendiri di akhir.
@@ -133,7 +131,7 @@ ROSARIO SETIAP HARI
 • Anda memilih bagiannya sendiri: doa pembuka, Aku Percaya, doa Fatima, doa syukur, dan Salam ya Ratu.
 
 BERDOA DENGAN SUARA
-• Suara pria atau wanita, dihasilkan komputer, dengan pengatur kecepatan. (*) Saat ini suara doa masih dalam bahasa Inggris; suara bahasa Indonesia sedang disiapkan.
+• Suara pria atau wanita, dihasilkan komputer, dengan pengatur kecepatan.
 • Tetap berjalan saat layar mati dan dengan earphone.
 • Mode mobil: aplikasi berdoa sendiri, dengan huruf sangat besar dan layar tetap menyala.
 • Mode tidur: meredupkan layar, dapat memutar musik lembut (Satie, Bach, atau Chopin), dan berhenti sendiri di akhir.
@@ -186,5 +184,5 @@ The app has no login. Everything is free; offerings are voluntary consumable don
 ## A fazer na hora de enviar (não feito aqui)
 - Preços das 4 ofertas na Indonésia: sugestão acima; confirmar na Play Console / App Store Connect.
 - Páginas em indonésio em `docs/loja/site-id/` (`privasi.html`, `ketentuan.html`): publicar no site antes de enviar; o app já aponta para elas.
-- Vozes em indonésio: gerar só depois de o dono ouvir e aprovar (ver `docs/pesquisa/id/relatorio-id.md`); depois tirar a frase (*) da descrição.
+- Vozes em indonésio: geradas em 18/12 (Bram e Maya).
 - O envio às lojas NÃO faz parte deste plano.

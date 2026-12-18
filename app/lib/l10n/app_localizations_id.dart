@@ -202,10 +202,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get audioEnabled => 'Berdoa dengan suara';
 
   @override
-  String get voiceMale => 'Suara pria (Jon)';
+  String get voiceMale => 'Suara pria (Bram)';
 
   @override
-  String get voiceFemale => 'Suara wanita (Victoria)';
+  String get voiceFemale => 'Suara wanita (Maya)';
 
   @override
   String get voicePreview => 'Dengarkan';
@@ -240,7 +240,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Suara rosario: Jon dan Victoria, dihasilkan dengan ElevenLabs.';
+      'Suara rosario: Bram dan Maya, dihasilkan dengan ElevenLabs.';
 
   @override
   String get modeMenu => 'Mode rosario';
