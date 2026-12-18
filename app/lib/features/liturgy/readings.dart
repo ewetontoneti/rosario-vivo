@@ -9,9 +9,17 @@ import 'refs_de.dart';
 import 'refs_en.dart';
 import 'refs_es.dart';
 import 'refs_fr.dart';
+import 'refs_hr.dart';
+import 'refs_hu.dart';
+import 'refs_id.dart';
 import 'refs_it.dart';
+import 'refs_ko.dart';
+import 'refs_lt.dart';
+import 'refs_nl.dart';
 import 'refs_pl.dart';
 import 'refs_pt_pt.dart';
+import 'refs_sk.dart';
+import 'refs_vi.dart';
 
 /// A referência como o idioma do app a mostra (em português, a da CNBB).
 String readingRefFor(AppLanguage language, String ref) => switch (language) {
@@ -23,6 +31,15 @@ String readingRefFor(AppLanguage language, String ref) => switch (language) {
   AppLanguage.it => refIt(ref),
   AppLanguage.pl => refPl(ref),
   AppLanguage.de => refDe(ref),
+  // Plano 13: cada idioma novo tem as siglas em refs_<código>.dart.
+  AppLanguage.id => refId(ref),
+  AppLanguage.vi => refVi(ref),
+  AppLanguage.ko => refKo(ref),
+  AppLanguage.hu => refHu(ref),
+  AppLanguage.nl => refNl(ref),
+  AppLanguage.hr => refHr(ref),
+  AppLanguage.sk => refSk(ref),
+  AppLanguage.lt => refLt(ref),
 };
 
 enum ReadingKind { first, psalm, second, gospel }

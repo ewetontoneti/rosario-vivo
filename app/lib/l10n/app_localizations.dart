@@ -9,9 +9,17 @@ import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_fr.dart';
+import 'app_localizations_hr.dart';
+import 'app_localizations_hu.dart';
+import 'app_localizations_id.dart';
 import 'app_localizations_it.dart';
+import 'app_localizations_ko.dart';
+import 'app_localizations_lt.dart';
+import 'app_localizations_nl.dart';
 import 'app_localizations_pl.dart';
 import 'app_localizations_pt.dart';
+import 'app_localizations_sk.dart';
+import 'app_localizations_vi.dart';
 
 // ignore_for_file: type=lint
 
@@ -103,10 +111,18 @@ abstract class AppLocalizations {
     Locale('en'),
     Locale('es'),
     Locale('fr'),
+    Locale('hr'),
+    Locale('hu'),
+    Locale('id'),
     Locale('it'),
+    Locale('ko'),
+    Locale('lt'),
+    Locale('nl'),
     Locale('pl'),
     Locale('pt'),
     Locale('pt', 'PT'),
+    Locale('sk'),
+    Locale('vi'),
   ];
 
   /// No description provided for @appTitle.
@@ -1369,6 +1385,54 @@ abstract class AppLocalizations {
   /// **'Deutsch'**
   String get languageDe;
 
+  /// No description provided for @languageId.
+  ///
+  /// In pt, this message translates to:
+  /// **'Bahasa Indonesia'**
+  String get languageId;
+
+  /// No description provided for @languageVi.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tiếng Việt'**
+  String get languageVi;
+
+  /// No description provided for @languageKo.
+  ///
+  /// In pt, this message translates to:
+  /// **'한국어'**
+  String get languageKo;
+
+  /// No description provided for @languageHu.
+  ///
+  /// In pt, this message translates to:
+  /// **'Magyar'**
+  String get languageHu;
+
+  /// No description provided for @languageNl.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nederlands'**
+  String get languageNl;
+
+  /// No description provided for @languageHr.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hrvatski'**
+  String get languageHr;
+
+  /// No description provided for @languageSk.
+  ///
+  /// In pt, this message translates to:
+  /// **'Slovenčina'**
+  String get languageSk;
+
+  /// No description provided for @languageLt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lietuvių'**
+  String get languageLt;
+
   /// No description provided for @calendarCountryTitle.
   ///
   /// In pt, this message translates to:
@@ -1396,7 +1460,7 @@ abstract class AppLocalizations {
   /// No description provided for @calendarCountryName.
   ///
   /// In pt, this message translates to:
-  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul}FR{França}BE{Bélgica}CH{Suíça}LU{Luxemburgo}HT{Haiti}CD{RD Congo}CM{Camarões}CI{Costa do Marfim}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benim}GA{Gabão}CG{Congo-Brazzaville} IT{Itália}SM{San Marino}VA{Vaticano}PL{Polônia}DE{Alemanha}AT{Áustria}LI{Liechtenstein}other{{code}}}'**
+  /// **'{code, select, MX{México}CO{Colômbia}AR{Argentina}ES{Espanha}PE{Peru}VE{Venezuela}EC{Equador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguai}DO{República Dominicana}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicarágua}PA{Panamá}UY{Uruguai}PR{Porto Rico}GQ{Guiné Equatorial}US{Estados Unidos}PT{Portugal}AO{Angola}MZ{Moçambique}CV{Cabo Verde}GW{Guiné-Bissau}ST{São Tomé e Príncipe}TL{Timor-Leste}PH{Filipinas}NG{Nigéria}IN{Índia}UG{Uganda}TZ{Tanzânia}KE{Quênia}CA{Canadá}GB{Reino Unido}IE{Irlanda}AU{Austrália}NZ{Nova Zelândia}GH{Gana}ZM{Zâmbia}MW{Malawi}ZA{África do Sul}FR{França}BE{Bélgica}CH{Suíça}LU{Luxemburgo}HT{Haiti}CD{RD Congo}CM{Camarões}CI{Costa do Marfim}MG{Madagascar}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benim}GA{Gabão}CG{Congo-Brazzaville} IT{Itália}SM{San Marino}VA{Vaticano}PL{Polônia}DE{Alemanha}AT{Áustria}LI{Liechtenstein}ID{Indonésia}VN{Vietnã}KR{Coreia do Sul}HU{Hungria}NL{Países Baixos}SR{Suriname}HR{Croácia}BA{Bósnia e Herzegovina}SK{Eslováquia}LT{Lituânia}other{{code}}}'**
   String calendarCountryName(String code);
 }
 
@@ -1415,9 +1479,17 @@ class _AppLocalizationsDelegate
     'en',
     'es',
     'fr',
+    'hr',
+    'hu',
+    'id',
     'it',
+    'ko',
+    'lt',
+    'nl',
     'pl',
     'pt',
+    'sk',
+    'vi',
   ].contains(locale.languageCode);
 
   @override
@@ -1447,12 +1519,28 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsEs();
     case 'fr':
       return AppLocalizationsFr();
+    case 'hr':
+      return AppLocalizationsHr();
+    case 'hu':
+      return AppLocalizationsHu();
+    case 'id':
+      return AppLocalizationsId();
     case 'it':
       return AppLocalizationsIt();
+    case 'ko':
+      return AppLocalizationsKo();
+    case 'lt':
+      return AppLocalizationsLt();
+    case 'nl':
+      return AppLocalizationsNl();
     case 'pl':
       return AppLocalizationsPl();
     case 'pt':
       return AppLocalizationsPt();
+    case 'sk':
+      return AppLocalizationsSk();
+    case 'vi':
+      return AppLocalizationsVi();
   }
 
   throw FlutterError(

@@ -775,6 +775,30 @@ class AppLocalizationsFr extends AppLocalizations {
   String get languageDe => 'Deutsch';
 
   @override
+  String get languageId => 'Bahasa Indonesia';
+
+  @override
+  String get languageVi => 'Tiếng Việt';
+
+  @override
+  String get languageKo => '한국어';
+
+  @override
+  String get languageHu => 'Magyar';
+
+  @override
+  String get languageNl => 'Nederlands';
+
+  @override
+  String get languageHr => 'Hrvatski';
+
+  @override
+  String get languageSk => 'Slovenčina';
+
+  @override
+  String get languageLt => 'Lietuvių';
+
+  @override
   String get calendarCountryTitle => 'Pays du calendrier';
 
   @override
@@ -856,6 +880,16 @@ class AppLocalizationsFr extends AppLocalizations {
       'DE': 'Allemagne',
       'AT': 'Autriche',
       'LI': 'Liechtenstein',
+      'ID': 'Indonésie',
+      'VN': 'Viêt Nam',
+      'KR': 'Corée du Sud',
+      'HU': 'Hongrie',
+      'NL': 'Pays-Bas',
+      'SR': 'Suriname',
+      'HR': 'Croatie',
+      'BA': 'Bosnie-Herzégovine',
+      'SK': 'Slovaquie',
+      'LT': 'Lituanie',
       'other': '$code',
     });
     return '$_temp0';

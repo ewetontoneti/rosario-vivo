@@ -1,0 +1,10 @@
+{
+ "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
+ "codigo": "NL",
+ "epifania": "6ene",
+ "ascension_domingo": false,
+ "corpus_domingo": false,
+ "al_domingo": [],
+ "quitar": [],
+ "propio": []
+}

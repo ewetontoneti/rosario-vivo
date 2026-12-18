@@ -18,6 +18,16 @@ String _folder(RosaryVoice voice, AppLanguage lang) => switch (lang) {
   AppLanguage.it => 'it_${voice.name}',
   AppLanguage.pl => 'pl_${voice.name}',
   AppLanguage.de => 'de_${voice.name}',
+  // Plano 13: o prefixo fica em idiomas/idioma_<código>.dart (enquanto o
+  // idioma não tem vozes, as do inglês).
+  AppLanguage.id => '${idiomaId.audioPrefix}_${voice.name}',
+  AppLanguage.vi => '${idiomaVi.audioPrefix}_${voice.name}',
+  AppLanguage.ko => '${idiomaKo.audioPrefix}_${voice.name}',
+  AppLanguage.hu => '${idiomaHu.audioPrefix}_${voice.name}',
+  AppLanguage.nl => '${idiomaNl.audioPrefix}_${voice.name}',
+  AppLanguage.hr => '${idiomaHr.audioPrefix}_${voice.name}',
+  AppLanguage.sk => '${idiomaSk.audioPrefix}_${voice.name}',
+  AppLanguage.lt => '${idiomaLt.audioPrefix}_${voice.name}',
 };
 
 String clipAsset(RosaryStep step, RosaryVoice voice, AppLanguage lang) {

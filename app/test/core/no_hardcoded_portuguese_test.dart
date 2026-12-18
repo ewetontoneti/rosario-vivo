@@ -20,6 +20,31 @@ const _allowedFiles = {
   'lib/features/liturgy/refs_pl.dart',
   'lib/features/liturgy/labels_de.dart',
   'lib/features/liturgy/refs_de.dart',
+  // Plano 13: os arquivos de cada idioma novo (nomes e letras com acento).
+  'lib/core/idiomas/idioma_id.dart',
+  'lib/features/liturgy/labels_id.dart',
+  'lib/features/liturgy/refs_id.dart',
+  'lib/core/idiomas/idioma_vi.dart',
+  'lib/features/liturgy/labels_vi.dart',
+  'lib/features/liturgy/refs_vi.dart',
+  'lib/core/idiomas/idioma_ko.dart',
+  'lib/features/liturgy/labels_ko.dart',
+  'lib/features/liturgy/refs_ko.dart',
+  'lib/core/idiomas/idioma_hu.dart',
+  'lib/features/liturgy/labels_hu.dart',
+  'lib/features/liturgy/refs_hu.dart',
+  'lib/core/idiomas/idioma_nl.dart',
+  'lib/features/liturgy/labels_nl.dart',
+  'lib/features/liturgy/refs_nl.dart',
+  'lib/core/idiomas/idioma_hr.dart',
+  'lib/features/liturgy/labels_hr.dart',
+  'lib/features/liturgy/refs_hr.dart',
+  'lib/core/idiomas/idioma_sk.dart',
+  'lib/features/liturgy/labels_sk.dart',
+  'lib/features/liturgy/refs_sk.dart',
+  'lib/core/idiomas/idioma_lt.dart',
+  'lib/features/liturgy/labels_lt.dart',
+  'lib/features/liturgy/refs_lt.dart',
 };
 
 /// Uma linha com este marcador não é texto da tela (por exemplo, uma tabela
@@ -62,7 +87,8 @@ void main() {
   });
 
   test(
-    'app_es.arb, app_en.arb, app_fr.arb, app_it.arb, app_pl.arb e app_de.arb têm exatamente as chaves de app_pt.arb',
+    'app_es.arb, app_en.arb, app_fr.arb, app_it.arb, app_pl.arb, app_de.arb e os '
+    '8 do plano 13 têm exatamente as chaves de app_pt.arb',
     () {
       Set<String> keys(String name) =>
           (jsonDecode(File('lib/l10n/$name').readAsStringSync())
@@ -70,7 +96,22 @@ void main() {
               .keys
               .toSet();
       final pt = keys('app_pt.arb');
-      for (final other in ['es', 'en', 'fr', 'it', 'pl', 'de']) {
+      for (final other in [
+        'es',
+        'en',
+        'fr',
+        'it',
+        'pl',
+        'de',
+        'id',
+        'vi',
+        'ko',
+        'hu',
+        'nl',
+        'hr',
+        'sk',
+        'lt',
+      ]) {
         final k = keys('app_$other.arb');
         expect(pt.difference(k), isEmpty, reason: 'faltam em $other');
         expect(k.difference(pt), isEmpty, reason: 'sobram em $other');

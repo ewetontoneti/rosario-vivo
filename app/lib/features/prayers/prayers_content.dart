@@ -152,6 +152,12 @@ Saints parseSaints(String text) {
   });
 }
 
+/// Letras dos 8 idiomas do plano 13 (cada idioma soma as suas no próprio
+/// arquivo; repetidas entre idiomas valem a última).
+final Map<String, String> _newLanguageLetters = {
+  for (final novo in kIdiomasNovos.values) ...novo.searchLetters,
+};
+
 /// Minúsculas e sem acento, para a busca (ä, ö, ü viram a, o, u; ß vira ss).
 String normalize(String s) {
   const from =
@@ -159,6 +165,13 @@ String normalize(String s) {
   const to = 'aaaaaeeeeiiiiooooouuuucnacelnszz';
   final b = StringBuffer();
   for (final ch in s.toLowerCase().split('')) {
+    // Plano 13: letras de cada idioma novo (`searchLetters` em
+    // idiomas/idioma_<código>.dart).
+    final extra = _newLanguageLetters[ch];
+    if (extra != null) {
+      b.write(extra);
+      continue;
+    }
     if (ch == 'ß') {
       b.write('ss'); // alemão: "Gegrüßet" casa com a busca "gegrusset"
       continue;

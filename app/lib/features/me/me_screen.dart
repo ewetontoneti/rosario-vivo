@@ -293,6 +293,14 @@ class _LanguageTile extends ConsumerWidget {
       (AppLanguage.it, l.languageIt),
       (AppLanguage.pl, l.languagePl),
       (AppLanguage.de, l.languageDe),
+      (AppLanguage.id, l.languageId),
+      (AppLanguage.vi, l.languageVi),
+      (AppLanguage.ko, l.languageKo),
+      (AppLanguage.hu, l.languageHu),
+      (AppLanguage.nl, l.languageNl),
+      (AppLanguage.hr, l.languageHr),
+      (AppLanguage.sk, l.languageSk),
+      (AppLanguage.lt, l.languageLt),
     ];
     return ListTile(
       leading: const Icon(Icons.language),
@@ -328,6 +336,7 @@ class _CalendarCountryTile extends ConsumerWidget {
           ...kItalianCountries,
           ...kPolishCountries,
           ...kGermanCountries,
+          ...kNewLanguageCountries,
         }.toList()..sort(
           (a, b) => _plain(
             l.calendarCountryName(a),

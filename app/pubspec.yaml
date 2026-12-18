@@ -89,6 +89,14 @@ flutter:
     - assets/conteudo/it/
     - assets/conteudo/pl/
     - assets/conteudo/de/
+    - assets/conteudo/id/
+    - assets/conteudo/vi/
+    - assets/conteudo/ko/
+    - assets/conteudo/hu/
+    - assets/conteudo/nl/
+    - assets/conteudo/hr/
+    - assets/conteudo/sk/
+    - assets/conteudo/lt/
     - assets/conteudo/calendarios/
     - assets/arte/
     - assets/audio/leo/
@@ -107,6 +115,22 @@ flutter:
     - assets/audio/pl_elena/
     - assets/audio/de_leo/
     - assets/audio/de_elena/
+    - assets/audio/id_leo/
+    - assets/audio/id_elena/
+    - assets/audio/vi_leo/
+    - assets/audio/vi_elena/
+    - assets/audio/ko_leo/
+    - assets/audio/ko_elena/
+    - assets/audio/hu_leo/
+    - assets/audio/hu_elena/
+    - assets/audio/nl_leo/
+    - assets/audio/nl_elena/
+    - assets/audio/hr_leo/
+    - assets/audio/hr_elena/
+    - assets/audio/sk_leo/
+    - assets/audio/sk_elena/
+    - assets/audio/lt_leo/
+    - assets/audio/lt_elena/
     - assets/musica/
     - assets/fonts/OFL-Atkinson.txt
     - assets/fonts/OFL-Bricolage.txt

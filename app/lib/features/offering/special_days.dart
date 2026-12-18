@@ -134,8 +134,17 @@ final Map<String, _MothersRule> _mothersDay = {
 };
 
 /// Se [day] é o Dia das Mães em [country] (código do calendário).
-bool isMothersDay(String country, DateTime day) =>
-    _mothersDay[country]?.call(day) ?? false;
+bool isMothersDay(String country, DateTime day) {
+  final rule = _mothersDay[country];
+  if (rule != null) return rule(day);
+  // Plano 13: os países dos 8 idiomas novos têm a regra no arquivo do idioma
+  // (`mothersDay` em idiomas/idioma_<código>.dart).
+  for (final novo in kIdiomasNovos.values) {
+    final r = novo.mothersDay[country];
+    if (r != null) return r.matches(day);
+  }
+  return false;
+}
 
 /// Contexto de um dia: a data e, se já se sabe, o dia do 1º uso do app.
 typedef _Ctx = ({
@@ -164,6 +173,7 @@ final List<_Rule> _specificRules = [
         c.country == kBrazilCalendar &&
         c.language != 'pl' &&
         c.language != 'de' &&
+        !kIdiomasNovos.containsKey(c.language) &&
         c.day.month == 10 &&
         c.day.day == 12,
     message: (l) => l.offeringInviteAparecida,
@@ -183,8 +193,20 @@ final List<_Rule> _specificRules = [
     // Padroeira de língua alemã (Altötting): não há festa própria do santuário.
     // O dia é 15/8, Mariä Himmelfahrt, a grande peregrinação a Altötting (a
     // novena vai de 6 a 14/8). Só com o app em alemão, em qualquer calendário.
-    matches: (c) =>
-        c.language == 'de' && c.day.month == 8 && c.day.day == 15,
+    matches: (c) => c.language == 'de' && c.day.month == 8 && c.day.day == 15,
+    message: (l) => l.offeringInviteAparecida,
+  ),
+  (
+    // Plano 13: padroeira de cada idioma novo (`patroness` em
+    // idiomas/idioma_<código>.dart). A chave do convite nomeia a padroeira do
+    // idioma, como no polonês e no alemão.
+    matches: (c) {
+      final p = kIdiomasNovos[c.language]?.patroness;
+      return p != null &&
+          c.day.month == p.month &&
+          c.day.day == p.day &&
+          (p.countries == null || p.countries!.contains(c.country));
+    },
     message: (l) => l.offeringInviteAparecida,
   ),
   (

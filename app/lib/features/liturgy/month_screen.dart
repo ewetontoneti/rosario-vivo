@@ -76,7 +76,8 @@ class _MonthDay extends ConsumerWidget {
     final lang = ref.watch(appLanguageProvider);
     // Em inglês, d/M x M/d muda de país: usa o mês por extenso curto.
     final label = DateFormat(
-      lang == AppLanguage.en ? "EEE, MMM d" : "EEE, d/M",
+      idiomaNovo(lang)?.monthDay ??
+          (lang == AppLanguage.en ? "EEE, MMM d" : "EEE, d/M"),
       dateLocale(lang),
     ).format(DateTime.parse(dayKey));
     return ListTile(

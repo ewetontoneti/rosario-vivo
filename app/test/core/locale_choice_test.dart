@@ -37,8 +37,10 @@ void main() {
       expect(choose(Locale(lang, c)), (AppLanguage.fr, c));
     }
   });
-  test('nl, rm, lb em país francófono seguem em inglês', () {
-    for (final (lang, c) in [('nl', 'BE'), ('rm', 'CH'), ('lb', 'LU')]) {
+  test('rm e lb em país francófono seguem em inglês', () {
+    // nl_BE virou holandês com a Bélgica no plano 13
+    // (new_languages_skeleton_test.dart).
+    for (final (lang, c) in [('rm', 'CH'), ('lb', 'LU')]) {
       expect(choose(Locale(lang, c)), (AppLanguage.en, 'ROMANO'));
     }
   });
@@ -225,7 +227,8 @@ void main() {
     expect(dateLocale(AppLanguage.de), 'de');
     expect(manualLanguage('de'), AppLanguage.de);
     expect(AppLanguage.de.name, 'de');
-    expect(AppLanguage.values.last, AppLanguage.de);
+    // Plano 13: os 8 idiomas novos vêm depois do alemão.
+    expect(AppLanguage.values[7], AppLanguage.de);
     expect(contentPath('x.json', AppLanguage.de), isNotEmpty);
   });
   test('en_US vira inglês e Estados Unidos', () {

@@ -19,6 +19,18 @@ void main() {
                 )
                 as Map<String, dynamic>)
             .cast<String, String>();
+    // Plano 13: os países dos idiomas novos têm o próprio `nomes_pt.<PAIS>.json`.
+    for (final f
+        in Directory(
+          'assets/conteudo/calendarios',
+        ).listSync().whereType<File>().where(
+          (f) => RegExp(r'[/\\]nomes_pt\.[A-Z]{2}\.json$').hasMatch(f.path),
+        )) {
+      names.addAll(
+        (jsonDecode(f.readAsStringSync()) as Map<String, dynamic>)
+            .cast<String, String>(),
+      );
+    }
     var total = 0;
     for (final f
         in Directory('assets/conteudo/calendarios')

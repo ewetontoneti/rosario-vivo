@@ -737,6 +737,30 @@ class AppLocalizationsPt extends AppLocalizations {
   String get languageDe => 'Deutsch';
 
   @override
+  String get languageId => 'Bahasa Indonesia';
+
+  @override
+  String get languageVi => 'Tiếng Việt';
+
+  @override
+  String get languageKo => '한국어';
+
+  @override
+  String get languageHu => 'Magyar';
+
+  @override
+  String get languageNl => 'Nederlands';
+
+  @override
+  String get languageHr => 'Hrvatski';
+
+  @override
+  String get languageSk => 'Slovenčina';
+
+  @override
+  String get languageLt => 'Lietuvių';
+
+  @override
   String get calendarCountryTitle => 'País do calendário';
 
   @override
@@ -818,6 +842,16 @@ class AppLocalizationsPt extends AppLocalizations {
       'DE': 'Alemanha',
       'AT': 'Áustria',
       'LI': 'Liechtenstein',
+      'ID': 'Indonésia',
+      'VN': 'Vietnã',
+      'KR': 'Coreia do Sul',
+      'HU': 'Hungria',
+      'NL': 'Países Baixos',
+      'SR': 'Suriname',
+      'HR': 'Croácia',
+      'BA': 'Bósnia e Herzegovina',
+      'SK': 'Eslováquia',
+      'LT': 'Lituânia',
       'other': '$code',
     });
     return '$_temp0';
@@ -1119,6 +1153,16 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
       'DE': 'Alemanha',
       'AT': 'Áustria',
       'LI': 'Listenstaine',
+      'ID': 'Indonésia',
+      'VN': 'Vietname',
+      'KR': 'Coreia do Sul',
+      'HU': 'Hungria',
+      'NL': 'Países Baixos',
+      'SR': 'Suriname',
+      'HR': 'Croácia',
+      'BA': 'Bósnia e Herzegovina',
+      'SK': 'Eslováquia',
+      'LT': 'Lituânia',
       'other': '$code',
     });
     return '$_temp0';

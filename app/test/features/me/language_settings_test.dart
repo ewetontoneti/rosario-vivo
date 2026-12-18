@@ -382,6 +382,10 @@ void main() {
     await pumpApp(t, prefs: {'pref.language': 'de'});
     await openCountryList(t, 'Ich', 'Land des Kalenders');
     await expectCountries(t, ['Deutschland', 'Liechtenstein', 'Österreich']);
+    // Com os países do plano 13 a lista ficou mais longa: o item pode estar
+    // montado mas fora da área de toque.
+    await t.ensureVisible(find.text('Österreich').last);
+    await t.pumpAndSettle();
     await t.tap(find.text('Österreich').last);
     await t.pumpAndSettle();
     final prefs = await SharedPreferences.getInstance();

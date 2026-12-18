@@ -9,9 +9,17 @@ import 'labels_de.dart';
 import 'labels_en.dart';
 import 'labels_es.dart';
 import 'labels_fr.dart';
+import 'labels_hr.dart';
+import 'labels_hu.dart';
+import 'labels_id.dart';
 import 'labels_it.dart';
+import 'labels_ko.dart';
+import 'labels_lt.dart';
+import 'labels_nl.dart';
 import 'labels_pl.dart';
 import 'labels_pt_pt.dart';
+import 'labels_sk.dart';
+import 'labels_vi.dart';
 import 'readings.dart';
 import 'rules_loader.dart';
 
@@ -96,6 +104,18 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
       table.putIfAbsent(e.key, () => e.value);
     }
   } catch (_) {}
+  // Plano 13: leituras próprias dos 8 idiomas novos (só referências), uma por
+  // idioma em `leituras_propias.<código>.json`.
+  for (final code in kIdiomasNovos.keys) {
+    try {
+      final own = await ref.read(assetTextLoaderProvider)(
+        'assets/conteudo/leituras_propias.$code.json',
+      );
+      for (final e in parseReadings(own).entries) {
+        table.putIfAbsent(e.key, () => e.value);
+      }
+    } catch (_) {}
+  }
   return table;
 });
 
@@ -229,15 +249,31 @@ final luNamesDeProvider = FutureProvider<Map<String, String>>((ref) async {
 
 /// Nomes em português das festas próprias dos países de língua espanhola
 /// (`PAIS.id` → nome). Sem o arquivo, vale o nome em espanhol.
+///
+/// Plano 13: os países dos 8 idiomas novos têm os nomes em português no
+/// arquivo do próprio país, `calendarios/nomes_pt.<PAIS>.json` (o mesmo
+/// formato do `nomes_pt.json`: `PAIS.id` → nome), para cada idioma editar só
+/// os seus.
 final ptNamesProvider = FutureProvider<Map<String, String>>((ref) async {
+  final load = ref.read(assetTextLoaderProvider);
+  final out = <String, String>{};
   try {
-    final text = await ref.read(assetTextLoaderProvider)(
-      'assets/conteudo/calendarios/nomes_pt.json',
+    final text = await load('assets/conteudo/calendarios/nomes_pt.json');
+    out.addAll(
+      (jsonDecode(text) as Map<String, dynamic>).cast<String, String>(),
     );
-    return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
-  } catch (_) {
-    return {};
+  } catch (_) {}
+  for (final code in kNewLanguageCountries) {
+    try {
+      final text = await load(
+        'assets/conteudo/calendarios/nomes_pt.$code.json',
+      );
+      out.addAll(
+        (jsonDecode(text) as Map<String, dynamic>).cast<String, String>(),
+      );
+    } catch (_) {}
   }
+  return out;
 });
 
 /// Textos do calendário no idioma do app. Em espanhol, só vale depois que os
@@ -292,6 +328,15 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       }
       return EnLabels(names);
     }(),
+    // Plano 13: cada idioma novo tem os textos em labels_<código>.dart.
+    AppLanguage.id => idLiturgyLabels(ref),
+    AppLanguage.vi => viLiturgyLabels(ref),
+    AppLanguage.ko => koLiturgyLabels(ref),
+    AppLanguage.hu => huLiturgyLabels(ref),
+    AppLanguage.nl => nlLiturgyLabels(ref),
+    AppLanguage.hr => hrLiturgyLabels(ref),
+    AppLanguage.sk => skLiturgyLabels(ref),
+    AppLanguage.lt => ltLiturgyLabels(ref),
   },
 );
 
@@ -343,6 +388,16 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
               ref.watch(luNamesDeProvider).isLoading))) {
     return null;
   }
+  // Plano 13: em cada idioma novo, espera os nomes dele (labels_<código>.dart).
+  final lang = ref.watch(appLanguageProvider);
+  if (lang == AppLanguage.id && idLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.vi && viLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.ko && koLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.hu && huLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.nl && nlLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.hr && hrLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.sk && skLabelsLoading(ref)) return null;
+  if (lang == AppLanguage.lt && ltLabelsLoading(ref)) return null;
   // Em português de Portugal, espera os nomes de Portugal (e os do país, se o
   // calendário for de um país de língua espanhola ou inglesa).
   final code = ref.watch(calendarCountryProvider);
@@ -401,4 +456,13 @@ String readingsUrlFor(AppLanguage language, [String? country]) =>
       AppLanguage.it => ceiLiturgiaUrl,
       AppLanguage.pl => kepLiturgiaUrl,
       AppLanguage.de => schottUrl,
+      // Plano 13: o endereço fica em idiomas/idioma_<código>.dart.
+      AppLanguage.id => idiomaId.readingsUrlFor(country),
+      AppLanguage.vi => idiomaVi.readingsUrlFor(country),
+      AppLanguage.ko => idiomaKo.readingsUrlFor(country),
+      AppLanguage.hu => idiomaHu.readingsUrlFor(country),
+      AppLanguage.nl => idiomaNl.readingsUrlFor(country),
+      AppLanguage.hr => idiomaHr.readingsUrlFor(country),
+      AppLanguage.sk => idiomaSk.readingsUrlFor(country),
+      AppLanguage.lt => idiomaLt.readingsUrlFor(country),
     };

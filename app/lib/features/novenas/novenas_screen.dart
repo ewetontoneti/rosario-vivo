@@ -49,19 +49,7 @@ class NovenasScreen extends ConsumerWidget {
                           ? l.novenaInProgress(progress!.shownDay(currentDay))
                           : running[n.id] != null
                           ? l.novenaRunningNow(running[n.id]!)
-                          : l.novenaStartsOn(
-                              lang == AppLanguage.en
-                                  ? DateFormat(
-                                      'MMM d',
-                                      'en',
-                                    ).format(starts[n.id]!)
-                                  : lang == AppLanguage.de
-                                  ? DateFormat(
-                                      'd. MMMM',
-                                      'de',
-                                    ).format(starts[n.id]!)
-                                  : DateFormat('dd/MM').format(starts[n.id]!),
-                            ),
+                          : l.novenaStartsOn(_startLabel(lang, starts[n.id]!)),
                     ),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => context.go('/oracoes/novenas/${n.id}'),
@@ -70,4 +58,18 @@ class NovenasScreen extends ConsumerWidget {
             ),
     );
   }
+}
+
+/// Começo da novena na lista ("Dec 8", "8. Dezember", "08/12").
+String _startLabel(AppLanguage lang, DateTime start) {
+  // Plano 13: o formato fica em idiomas/idioma_<código>.dart.
+  final novo = idiomaNovo(lang);
+  if (novo != null) {
+    return DateFormat(novo.novenaStart, novo.dateLocale).format(start);
+  }
+  return switch (lang) {
+    AppLanguage.en => DateFormat('MMM d', 'en').format(start),
+    AppLanguage.de => DateFormat('d. MMMM', 'de').format(start),
+    _ => DateFormat('dd/MM').format(start),
+  };
 }

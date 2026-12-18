@@ -1,0 +1,1 @@
+Esqueleto do plano 13: vozes em sk (ainda vazia; o app usa as vozes do inglês). O agente do idioma põe aqui os mp3 e troca audioPrefix em lib/core/idiomas/idioma_sk.dart.
