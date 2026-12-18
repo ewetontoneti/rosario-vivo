@@ -92,7 +92,7 @@ void main() {
       expect(choose(const Locale('pl')), (AppLanguage.pl, 'ROMANO'));
     },
   );
-  test('uk_PL e de_PL viram polonês e Polônia; en_PL segue o en_IT', () {
+  test('uk_PL e tr_PL viram polonês e Polônia; en_PL segue o en_IT', () {
     expect(choose(const Locale('uk', 'PL')), (AppLanguage.pl, 'PL'));
     expect(choose(const Locale('tr', 'PL')), (AppLanguage.pl, 'PL'));
     expect(choose(const Locale('en', 'PL')), (AppLanguage.en, 'ROMANO'));

@@ -5,6 +5,7 @@ import 'dart:convert';
 
 import '../../core/locale_choice.dart';
 import 'calendar.dart';
+import 'refs_de.dart';
 import 'refs_en.dart';
 import 'refs_es.dart';
 import 'refs_fr.dart';
@@ -21,8 +22,7 @@ String readingRefFor(AppLanguage language, String ref) => switch (language) {
   AppLanguage.fr => refFr(ref),
   AppLanguage.it => refIt(ref),
   AppLanguage.pl => refPl(ref),
-  // TODO(de) Tarefa 2: referências em alemão
-  AppLanguage.de => refEn(ref),
+  AppLanguage.de => refDe(ref),
 };
 
 enum ReadingKind { first, psalm, second, gospel }

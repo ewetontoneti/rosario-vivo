@@ -38,6 +38,9 @@ Future<void> _pick(WidgetTester t, String item, String option) async {
       scrollable: find.byType(Scrollable).last,
     );
   }
+  // Com a lista mais longa, o item pode estar montado mas fora da tela.
+  await t.ensureVisible(find.text(option).last);
+  await t.pumpAndSettle();
   await t.tap(find.text(option).last);
   await t.pumpAndSettle();
 }
@@ -83,7 +86,13 @@ void main() {
     expect(find.text('Automático'), findsWidgets);
     expect(find.text('Brasil'), findsWidgets);
     double y(String s) => t.getTopLeft(find.text(s).first).dy;
-    expect(y('Argentina'), lessThan(y('Bélgica')));
+    expect(y('Alemanha'), lessThan(y('Angola')));
+    expect(y('Angola'), lessThan(y('Argentina')));
+    await t.scrollUntilVisible(
+      find.text('Bolívia'),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
     expect(y('Bélgica'), lessThan(y('Bolívia')));
     await t.scrollUntilVisible(
       find.text('Calendário Romano Geral'),

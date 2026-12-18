@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/assets.dart';
 import '../../core/locale_choice.dart';
 import 'calendar.dart';
+import 'labels_de.dart';
 import 'labels_en.dart';
 import 'labels_es.dart';
 import 'labels_fr.dart';
@@ -85,6 +86,16 @@ final readingsTableProvider = FutureProvider<Map<String, List<Reading>>>((
       table.putIfAbsent(e.key, () => e.value);
     }
   } catch (_) {}
+  // Leituras próprias da Alemanha, da Áustria e de Liechtenstein (só
+  // referências).
+  try {
+    final own = await ref.read(assetTextLoaderProvider)(
+      'assets/conteudo/leituras_propias.de.json',
+    );
+    for (final e in parseReadings(own).entries) {
+      table.putIfAbsent(e.key, () => e.value);
+    }
+  } catch (_) {}
   return table;
 });
 
@@ -148,6 +159,16 @@ final santoralNamesPlProvider = FutureProvider<Map<String, String>>((
   return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
 });
 
+/// Nomes dos santos em alemão (id → nome).
+final santoralNamesDeProvider = FutureProvider<Map<String, String>>((
+  ref,
+) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/de/santoral_names.json',
+  );
+  return (jsonDecode(text) as Map<String, dynamic>).cast<String, String>();
+});
+
 /// Nomes dos santos em português de Portugal (id → nome).
 final santoralNamesPtPtProvider = FutureProvider<Map<String, String>>((
   ref,
@@ -181,6 +202,26 @@ final caNamesFrProvider = FutureProvider<Map<String, String>>((ref) async {
 final chNamesItProvider = FutureProvider<Map<String, String>>((ref) async {
   final text = await ref.read(assetTextLoaderProvider)(
     'assets/conteudo/calendarios/CH.it.names.json',
+  );
+  final j = jsonDecode(text) as Map<String, dynamic>;
+  return (j['nomes'] as Map<String, dynamic>).cast<String, String>();
+});
+
+/// Nomes em alemão das festas da Suíça (o `CH.json` os tem em francês): a
+/// chave `nomes` de `CH.de.names.json`.
+final chNamesDeProvider = FutureProvider<Map<String, String>>((ref) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/calendarios/CH.de.names.json',
+  );
+  final j = jsonDecode(text) as Map<String, dynamic>;
+  return (j['nomes'] as Map<String, dynamic>).cast<String, String>();
+});
+
+/// Nomes em alemão das festas de Luxemburgo (o `LU.json` os tem em francês):
+/// a chave `nomes` de `LU.de.names.json`.
+final luNamesDeProvider = FutureProvider<Map<String, String>>((ref) async {
+  final text = await ref.read(assetTextLoaderProvider)(
+    'assets/conteudo/calendarios/LU.de.names.json',
   );
   final j = jsonDecode(text) as Map<String, dynamic>;
   return (j['nomes'] as Map<String, dynamic>).cast<String, String>();
@@ -236,8 +277,13 @@ final liturgyLabelsProvider = Provider<LiturgyLabels>(
       return ItLabels(names);
     }(),
     AppLanguage.pl => PlLabels({...?ref.watch(santoralNamesPlProvider).value}),
-    // TODO(de) Tarefa 2: rótulos do calendário em alemão (por ora, o inglês)
-    AppLanguage.de => EnLabels({...?ref.watch(santoralNamesEnProvider).value}),
+    AppLanguage.de => () {
+      final code = ref.watch(calendarCountryProvider);
+      final names = {...?ref.watch(santoralNamesDeProvider).value};
+      if (code == 'CH') names.addAll(ref.watch(chNamesDeProvider).value ?? {});
+      if (code == 'LU') names.addAll(ref.watch(luNamesDeProvider).value ?? {});
+      return DeLabels(names);
+    }(),
     AppLanguage.en => () {
       final code = ref.watch(calendarCountryProvider);
       final names = {...?ref.watch(santoralNamesEnProvider).value};
@@ -288,6 +334,15 @@ final liturgicalDayProvider = Provider.family<LiturgicalDay?, String>((
       ref.watch(santoralNamesPlProvider).isLoading) {
     return null;
   }
+  // Em alemão, espera os nomes em alemão (e os da Suíça ou de Luxemburgo).
+  if (ref.watch(appLanguageProvider) == AppLanguage.de &&
+      (ref.watch(santoralNamesDeProvider).isLoading ||
+          (ref.watch(calendarCountryProvider) == 'CH' &&
+              ref.watch(chNamesDeProvider).isLoading) ||
+          (ref.watch(calendarCountryProvider) == 'LU' &&
+              ref.watch(luNamesDeProvider).isLoading))) {
+    return null;
+  }
   // Em português de Portugal, espera os nomes de Portugal (e os do país, se o
   // calendário for de um país de língua espanhola ou inglesa).
   final code = ref.watch(calendarCountryProvider);
@@ -325,6 +380,7 @@ const liturgiaPtUrl = 'https://liturgia.pt/liturgiadiaria/';
 const aelfUrl = 'https://www.aelf.org/';
 const usccbUrl = 'https://bible.usccb.org/daily-bible-reading';
 const kepLiturgiaUrl = 'https://episkopat.pl/liturgia/';
+const schottUrl = 'https://schott.erzabtei-beuron.de/';
 const ceiLiturgiaUrl = 'https://www.chiesacattolica.it/liturgia-del-giorno/';
 
 /// Onde ler o texto completo das leituras do dia, por idioma. Em inglês, os
@@ -333,6 +389,8 @@ const ceiLiturgiaUrl = 'https://www.chiesacattolica.it/liturgia-del-giorno/';
 /// Em italiano, a «Liturgia del giorno» da CEI (respondeu 200 em 17/12/2026).
 /// Em polonês, a página «Liturgia» da Conferência Episcopal Polonesa
 /// (respondeu 200 em 17/12/2026; traz as leituras do dia).
+/// Em alemão, o Schott-Messbuch online da Abadia de Beuron, com as leituras
+/// do dia (respondeu 200 em 17/12/2026; vale para DE, AT, LI, CH e LU).
 String readingsUrlFor(AppLanguage language, [String? country]) =>
     switch (language) {
       AppLanguage.pt => cnbbUrl,
@@ -342,6 +400,5 @@ String readingsUrlFor(AppLanguage language, [String? country]) =>
       AppLanguage.fr => aelfUrl,
       AppLanguage.it => ceiLiturgiaUrl,
       AppLanguage.pl => kepLiturgiaUrl,
-      // TODO(de) Tarefa 2: site de leituras em alemão
-      AppLanguage.de => vaticanNewsEnUrl,
+      AppLanguage.de => schottUrl,
     };

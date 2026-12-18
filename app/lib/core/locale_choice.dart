@@ -52,11 +52,10 @@ const kPrefCalendarCountry = 'pref.calendarCountry';
 /// sozinhas: mantêm o inglês de antes. Línguas africanas locais viram fr.
 const _notFrenchFallback = {'nl', 'rm', 'lb'};
 
-/// Idioma do app. Ordem: escolha manual; celular em `pt` com país de
-/// [kPortugueseCountries] → `ptPT`; outro `pt` (inclusive sem país) → `pt`;
-/// em `es`; em `en`; em `fr`; em `it`; em `pl`; em `de`; outro idioma num país de língua inglesa;
-/// num país de língua espanhola; num país de língua francesa; num país de
-/// língua italiana; num país de língua polonesa; num país de língua alemã;
+/// Idioma do app. Ordem: escolha manual; idioma do celular (`pt` com país de
+/// [kPortugueseCountries] → `ptPT`, outro `pt` → `pt`; depois `es`, `en`, `fr`,
+/// `it`, `pl` e `de`); senão o país do celular: língua inglesa, espanhola,
+/// francesa, italiana, polonesa (PL) e alemã (DE, AT, LI), nessa ordem;
 /// qualquer outro caso, inglês.
 AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
   if (manual != null) return manual;
@@ -92,12 +91,12 @@ AppLanguage resolveLanguage({required Locale device, AppLanguage? manual}) {
 }
 
 /// País do calendário: `BR`, um código de [kSpanishCountries], de
-/// [kEnglishCountries], de [kPortugueseCountries], de [kFrenchCountries] ou de
-/// [kItalianCountries], ou `ROMANO`. Ordem: escolha manual; português → `BR`;
-/// espanhol com país do celular em [kSpanishCountries] → o país; inglês com
-/// país em [kEnglishCountries] → o país; francês com país em
-/// [kFrenchCountries] → o país; italiano com país em [kItalianCountries] ou `CH`
-/// → o país; senão `ROMANO`.
+/// [kEnglishCountries], de [kPortugueseCountries], de [kFrenchCountries], de
+/// [kItalianCountries], `PL`, DE, AT, LI ([kGermanCountries]), ou `ROMANO`.
+/// Ordem: escolha manual; português → `BR`; com o idioma do app, o país do
+/// celular se o idioma tem calendário para ele (italiano também aceita `CH`;
+/// alemão aceita DE, AT, LI, `CH` e `LU`, os dois últimos com os nomes em
+/// alemão); senão `ROMANO`.
 String resolveCalendarCountry({
   required AppLanguage lang,
   required Locale device,
@@ -196,8 +195,7 @@ String contentPath(String file, AppLanguage l) => switch (l) {
   AppLanguage.fr => 'assets/conteudo/fr/$file',
   AppLanguage.it => 'assets/conteudo/it/$file',
   AppLanguage.pl => 'assets/conteudo/pl/$file',
-  // TODO(de) Tarefa 2: conteúdo em alemão (por ora, o inglês)
-  AppLanguage.de => 'assets/conteudo/en/$file',
+  AppLanguage.de => 'assets/conteudo/de/$file',
 };
 
 const kPrefLocaleMigrated = 'migracao.idioma120';

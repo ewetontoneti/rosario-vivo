@@ -28,6 +28,13 @@ void main() {
       File('assets/conteudo/leituras_propias.pl.json').readAsStringSync(),
     ),
   };
+  // Em alemão o DE, AT e LI somam as leituras próprias (só referências).
+  final deTable = {
+    ...table,
+    ...parseReadings(
+      File('assets/conteudo/leituras_propias.de.json').readAsStringSync(),
+    ),
+  };
   final mx = rulesOf('MX');
   final co = rulesOf('CO');
   final ar = rulesOf('AR');
@@ -638,6 +645,92 @@ void main() {
     }
   });
 
+  test('german_calendars_known_days', () {
+    const s = Rank.solemnity, f = Rank.feast, m = Rank.memorial;
+    final de = rulesOf('DE'), at = rulesOf('AT'), li = rulesOf('LI');
+    final ch = rulesOf('CH'), lu = rulesOf('LU');
+    // Datas e graus de docs/pesquisa/de/calendarios/*.md (GCatholic e os
+    // Direktorien de Köln, Wien e Vaduz).
+    final cases = <(CalendarRules, int, int, int, String, Rank)>[
+      // Alemanha
+      (de, 2027, 2, 24, 'matthias_apostle', f),
+      (de, 2027, 6, 5, 'boniface_of_mainz_bishop', f),
+      (de, 2026, 7, 2, 'visitation_of_mary', f),
+      (de, 2027, 11, 19, 'elizabeth_of_hungary_religious', m),
+      (
+        de,
+        2026,
+        2,
+        14,
+        'cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop',
+        f,
+      ),
+      (de, 2027, 1, 6, 'epiphany', s),
+      (de, 2027, 5, 6, 'ascension_of_the_lord', s),
+      (de, 2027, 5, 27, 'corpus_christi', s),
+      // Áustria: Bonifácio segue memória
+      (at, 2026, 6, 5, 'boniface_of_mainz_bishop', m),
+      (at, 2026, 2, 24, 'matthias_apostle', f),
+      (at, 2026, 4, 29, 'catherine_of_siena_virgin', f),
+      (at, 2026, 5, 14, 'ascension_of_the_lord', s),
+      (at, 2026, 6, 4, 'corpus_christi', s),
+      (at, 2027, 1, 6, 'epiphany', s),
+      // Liechtenstein
+      (li, 2026, 12, 2, 'lucius_of_chur_bishop_martyr', s),
+      (li, 2026, 9, 25, 'nicholas_of_flue_hermit', s),
+      (li, 2026, 10, 5, 'dedication_of_the_cathedral_vaduz', f),
+      (li, 2026, 7, 11, 'benedict_of_nursia_abbot', f),
+      (li, 2027, 5, 6, 'ascension_of_the_lord', s),
+      (li, 2027, 5, 27, 'corpus_christi', s),
+      (li, 2027, 1, 6, 'epiphany', s),
+      // Suíça e Luxemburgo
+      (ch, 2027, 9, 25, 'nicholas_of_flue_hermit', s),
+      (ch, 2027, 1, 6, 'epiphany', s),
+      (ch, 2027, 5, 6, 'ascension_of_the_lord', s),
+      (ch, 2027, 5, 27, 'corpus_christi', s),
+      (lu, 2026, 11, 7, 'willibrord_of_utrecht_bishop', f),
+      (lu, 2027, 1, 6, 'epiphany', s),
+      (lu, 2027, 5, 6, 'ascension_of_the_lord', s),
+      // Luxemburgo: Corpus Christi no domingo
+      (lu, 2027, 5, 30, 'corpus_christi', s),
+    ];
+    for (final (r, y, mo, dd, id, rank) in cases) {
+      expectDay(r, y, mo, dd, id, rank);
+    }
+    // Quinta-feira, 27/5/2027, em Luxemburgo não é Corpus Christi.
+    expect(day(lu, 2027, 5, 27).main.id, isNot('corpus_christi'));
+    // Gertrudes sai do calendário de Liechtenstein (17/11 é do Florin).
+    for (final y in [2026, 2027, 2028]) {
+      final l = day(li, y, 11, 17);
+      expect([
+        l.main.id,
+        ...l.optional.map((c) => c.id),
+      ], isNot(contains('gertrude_the_great_virgin')));
+    }
+    expect([
+      day(de, 2026, 11, 17).main.id,
+      ...day(de, 2026, 11, 17).optional.map((c) => c.id),
+    ], contains('gertrude_the_great_virgin'));
+    // Edith Stein (9/8) não foi acrescentada (sem leituras conferidas).
+    for (final r in [de, at, li]) {
+      expect(r.proper.where((e) => e.id.contains('edith_stein')), isEmpty);
+    }
+    // Aparecida não existe nos calendários de língua alemã.
+    for (final r in [de, at, li, ch, lu]) {
+      for (final y in [2026, 2027, 2028, 2030]) {
+        final a = day(r, y, 10, 12);
+        expect(
+          [
+            a.main.id,
+            ...a.optional.map((c) => c.id),
+          ].where((i) => i.contains('aparecida')),
+          isEmpty,
+          reason: '${r.code} $y',
+        );
+      }
+    }
+  });
+
   test('us_in_english_adds_the_two_missing_memorials', () {
     final extra =
         jsonDecode(
@@ -684,6 +777,7 @@ void main() {
         ...kFrenchCountries,
         ...kItalianCountries,
         ...kPolishCountries,
+        ...kGermanCountries,
       }.followedBy(['ROMANO', 'CH.it'])) {
         // 'CH.it': a Suíça com o app em italiano (soma o próprio de Lugano).
         final italianSwiss = code == 'CH.it';
@@ -721,7 +815,14 @@ void main() {
           x = d(x.year, x.month, x.day + 1)
         ) {
           final l = dayOf(x, santoral, rules: r);
-          final t = readingsFor(l, code == 'PL' ? plTable : table);
+          final t = readingsFor(
+            l,
+            code == 'PL'
+                ? plTable
+                : kGermanCountries.contains(code)
+                ? deTable
+                : table,
+          );
           if (t == null || t.isEmpty) {
             falhas.add(
               '$code ${x.toIso8601String().substring(0, 10)} ${l.readingsKey}',
