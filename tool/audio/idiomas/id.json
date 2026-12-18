@@ -1,21 +1,21 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em id. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Indonésio. Vozes da biblioteca da ElevenLabs (língua id, sotaque padrão), escolhidas por serem calmas e de meia-idade: Bram (masculina) e Maya (feminina). Alternativas: Kang Nandar aK834gEOxQEtviMPgurT (masc.) e Serena fpsPI3vlnQ0anCTPiHk5 (fem.). AINDA NÃO GERADAS: o dono ouve e aprova antes; o app segue com as vozes do inglês (audioPrefix 'en') até lá. Modelo eleven_multilingual_v2 (tem indonésio).",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "X8n8hOy3e8VLQnHTUcc5",
+  "elena": "U3dExJoUNcmTY5H6GMuG"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "Peristiwa {adjetivo} yang {ordinal}: {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "pertama",
+  "kedua",
+  "ketiga",
+  "keempat",
+  "kelima"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "Gembira",
+  "luminosos": "Terang",
+  "dolorosos": "Sedih",
+  "gloriosos": "Mulia"
  }
 }
