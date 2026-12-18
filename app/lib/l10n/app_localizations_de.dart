@@ -560,7 +560,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get offeringInviteAparecida =>
-      'Heute ist Mariä Himmelfahrt, der große Wallfahrtstag in Altötting. Muttergottes von Altötting, bitte für uns! Möchtest du Rosario Vivo helfen?';
+      'Heute ist Mariä Himmelfahrt. Muttergottes von Altötting, bitte für uns! Möchtest du Rosario Vivo helfen?';
 
   @override
   String get offeringInviteNewYear =>

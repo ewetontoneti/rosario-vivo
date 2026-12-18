@@ -32,6 +32,7 @@ Padroeira do Brasil: só com o calendário `BR`. Nos outros países, 12/10 cai n
 | VA | sem fonte encontrada (não consta na Wikipedia): sem convite de Dia das Mães | (sem fonte) |
 | CH | já consta acima (2º domingo de maio, Wikipedia); o mecanismo é por país, não por idioma, então vale também em italiano | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PL | 26 de maio (Dzień Matki) | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day), tabela "Dates around the world" (conferido em 17/12/2026) |
+| DE, AT, LI | 2º domingo de maio (CH já consta acima; LU: 2º domingo de junho, linha acima, conferido de novo em 18/12/2026: 14/6 em 2026) | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day), tabela "Dates around the world" (conferido em 18/12/2026) |
 | ES | 1º domingo de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | MX, GT, SV | 10 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PY | 15 de maio | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |

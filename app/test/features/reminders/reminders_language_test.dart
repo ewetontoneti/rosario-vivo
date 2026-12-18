@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/app.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/core/prefs.dart';
+import 'package:rosario_vivo/l10n/app_localizations_de.dart';
 import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_it.dart';
 import 'package:rosario_vivo/l10n/app_localizations_pl.dart';
@@ -118,6 +119,20 @@ void main() {
     expect(fake.scheduled[3000]!.body, pl.reminderRosaryBody);
     expect(
       fake.scheduled.values.every((s) => s.title == pl.reminderRosaryTitle),
+      isTrue,
+    );
+  });
+
+  testWidgets('reminders_resync_on_language_change para alemão', (t) async {
+    final fake = FakeNotifier(granted: true);
+    await pumpApp(t, prefs: {'lembretes.terco': true}, notifier: fake);
+    await _container(t).read(localeChoicesProvider).setLanguage(AppLanguage.de);
+    await t.pumpAndSettle();
+    final de = AppLocalizationsDe();
+    expect(fake.scheduled[3000]!.title, de.reminderRosaryTitle);
+    expect(fake.scheduled[3000]!.body, de.reminderRosaryBody);
+    expect(
+      fake.scheduled.values.every((s) => s.title == de.reminderRosaryTitle),
       isTrue,
     );
   });

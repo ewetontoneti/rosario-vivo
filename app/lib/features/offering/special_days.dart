@@ -116,6 +116,11 @@ final Map<String, _MothersRule> _mothersDay = {
   'IT': _secondSundayOfMay,
   // Polônia: 26/5, Dzień Matki (fonte: Wikipedia, Mother's Day, tabela "Dates around the world").
   'PL': (d) => _fixed(d, 5, 26),
+  // Países de língua alemã (fonte: Wikipedia, Mother's Day): 2º domingo de maio.
+  // CH e LU já estão acima (LU: 2º domingo de junho).
+  'DE': _secondSundayOfMay,
+  'AT': _secondSundayOfMay,
+  'LI': _secondSundayOfMay,
   'AR': (d) => _nthSunday(d, 10, 3),
   'MX': (d) => _fixed(d, 5, 10),
   'GT': (d) => _fixed(d, 5, 10),

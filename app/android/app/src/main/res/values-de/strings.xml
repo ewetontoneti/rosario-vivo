@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="terco_widget_desc">Geheimnis des Tages</string>
+    <string name="terco_widget_hoje">Heute</string>
+    <string name="terco_widget_gozosos">Freudenreiche Geheimnisse</string>
+    <string name="terco_widget_luminosos">Lichtreiche Geheimnisse</string>
+    <string name="terco_widget_dolorosos">Schmerzhafte Geheimnisse</string>
+    <string name="terco_widget_gloriosos">Glorreiche Geheimnisse</string>
+</resources>

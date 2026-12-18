@@ -340,4 +340,51 @@ void main() {
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('pref.calendarCountry'), 'PL');
   });
+
+  testWidgets('escolher Deutsch muda na hora e Automático volta', (t) async {
+    await pumpApp(t);
+    await _openMe(t, 'Eu');
+    await _pick(t, 'Idioma', 'Deutsch');
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.language'), 'de');
+    expect(find.text('Heute'), findsWidgets);
+    expect(find.text('Hoje'), findsNothing);
+    await _pick(t, 'Sprache', 'Automatisch (Sprache des Handys)');
+    expect(prefs.getString('pref.language'), isNull);
+    expect(find.text('Hoje'), findsWidgets);
+  });
+
+  Future<void> openCountryList(WidgetTester t, String tab, String item) async {
+    await _openMe(t, tab);
+    await _reveal(t, item);
+    await t.tap(find.text(item));
+    await t.pumpAndSettle();
+  }
+
+  Future<void> expectCountries(WidgetTester t, List<String> names) async {
+    for (final n in names) {
+      await t.scrollUntilVisible(
+        find.text(n),
+        100,
+        scrollable: find.byType(Scrollable).last,
+      );
+      expect(find.text(n), findsWidgets, reason: n);
+    }
+  }
+
+  testWidgets('país do calendário em português lista DE, AT e LI', (t) async {
+    await pumpApp(t);
+    await openCountryList(t, 'Eu', 'País do calendário');
+    await expectCountries(t, ['Alemanha', 'Áustria', 'Liechtenstein']);
+  });
+
+  testWidgets('Kalenderland em alemão lista DE, AT e LI', (t) async {
+    await pumpApp(t, prefs: {'pref.language': 'de'});
+    await openCountryList(t, 'Ich', 'Land des Kalenders');
+    await expectCountries(t, ['Deutschland', 'Liechtenstein', 'Österreich']);
+    await t.tap(find.text('Österreich').last);
+    await t.pumpAndSettle();
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('pref.calendarCountry'), 'AT');
+  });
 }

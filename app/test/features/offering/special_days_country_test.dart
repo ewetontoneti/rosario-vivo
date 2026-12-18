@@ -236,4 +236,28 @@ void main() {
       }
     }
   });
+
+  test('Dia das Mães em DE, AT, CH e LI (2º domingo de maio) e LU (junho)', () {
+    for (final c in ['DE', 'AT', 'CH', 'LI']) {
+      expect(isMothersDay(c, DateTime(2027, 5, 9)), isTrue, reason: c);
+      expect(isMothersDay(c, DateTime(2027, 5, 16)), isFalse, reason: c);
+      expect(isMothersDay(c, DateTime(2027, 6, 13)), isFalse, reason: c);
+    }
+    expect(isMothersDay('LU', DateTime(2027, 6, 13)), isTrue);
+    expect(isMothersDay('LU', DateTime(2027, 5, 9)), isFalse);
+    final de = AppLocalizationsDe();
+    expect(
+      specialOfferMessage(DateTime(2027, 5, 9), de, country: 'DE'),
+      de.offeringInviteMothersDay,
+    );
+  });
+
+  test('convite de 15/8 em alemão: texto curto, sem alegação sem fonte', () {
+    final de = AppLocalizationsDe();
+    expect(
+      de.offeringInviteAparecida,
+      'Heute ist Mariä Himmelfahrt. Muttergottes von Altötting, bitte für uns! '
+      'Möchtest du Rosario Vivo helfen?',
+    );
+  });
 }

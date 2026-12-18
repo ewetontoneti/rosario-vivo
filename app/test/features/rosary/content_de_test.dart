@@ -91,7 +91,7 @@ void main() {
     }
   });
 
-  test('de/novenas.json: ids do pt com Częstochowa no lugar de Aparecida', () {
+  test('de/novenas.json: ids do pt com Altötting no lugar de Aparecida', () {
     final pt = ids(read('assets/conteudo/novenas.json'), 'novenas');
     final pj = read('assets/conteudo/de/novenas.json');
     expect(ids(pj, 'novenas'), [for (final i in pt) replacedDe[i] ?? i]);
