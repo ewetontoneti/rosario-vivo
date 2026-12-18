@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Dấu Thánh Giá",
+   "texto": "Nhân danh Cha và Con và Thánh Thần. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Lời dâng",
+   "texto": "Lạy Chúa Giêsu, chúng con xin dâng lên Chúa chuỗi Mân Côi chúng con sắp lần, để suy ngắm các mầu nhiệm cứu chuộc chúng con. Nhờ lời cầu bầu của Đức Trinh Nữ Maria, Mẹ Thiên Chúa và là Mẹ chúng con, xin ban cho chúng con những nhân đức cần thiết để đọc kinh cho sốt sắng, và ơn được hưởng các ơn toàn xá của việc sùng kính thánh thiện này."
+  },
+  {
+   "id": "creio",
+   "titulo": "Kinh Tin Kính",
+   "texto": "Tôi tin kính Đức Chúa Trời là Cha phép tắc vô cùng dựng nên trời đất. Tôi tin kính Đức Chúa Giêsu Kitô là Con Một Đức Chúa Cha cùng là Chúa chúng tôi; bởi phép Đức Chúa Thánh Thần mà Người xuống thai, sinh bởi bà Maria đồng trinh; chịu nạn đời quan Phongxiô Philatô, chịu đóng đinh trên cây thánh giá, chết và táng xác; xuống ngục tổ tông, ngày thứ ba bởi trong kẻ chết mà sống lại; lên trời ngự bên hữu Đức Chúa Cha phép tắc vô cùng; ngày sau bởi trời lại xuống phán xét kẻ sống và kẻ chết. Tôi tin kính Đức Chúa Thánh Thần. Tôi tin có Hội Thánh hằng có ở khắp thế này, các thánh thông công. Tôi tin phép tha tội. Tôi tin xác loài người ngày sau sống lại. Tôi tin hằng sống vậy. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Kinh Lạy Cha",
+   "texto": "Lạy Cha chúng con ở trên trời, chúng con nguyện danh Cha cả sáng, nước Cha trị đến, ý Cha thể hiện dưới đất cũng như trên trời. Xin Cha cho chúng con hôm nay lương thực hằng ngày, và tha nợ chúng con, như chúng con cũng tha kẻ có nợ chúng con, xin chớ để chúng con sa chước cám dỗ, nhưng cứu chúng con cho khỏi sự dữ. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Kinh Kính Mừng",
+   "texto": "Kính mừng Maria đầy ơn phúc, Đức Chúa Trời ở cùng Bà, Bà có phúc lạ hơn mọi người nữ, và Giêsu con lòng Bà gồm phúc lạ. Thánh Maria Đức Mẹ Chúa Trời, cầu cho chúng con là kẻ có tội, khi nay và trong giờ lâm tử. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Kinh Sáng Danh",
+   "texto": "Sáng danh Đức Chúa Cha và Đức Chúa Con và Đức Chúa Thánh Thần. Như đã có trước vô cùng và bây giờ và hằng có và đời đời chẳng cùng. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Lạy Chúa Giêsu",
+   "texto": "Lạy Chúa Giêsu, xin tha tội lỗi chúng con, xin cứu chúng con khỏi sa hỏa ngục, xin đem các linh hồn lên thiên đàng, nhất là những linh hồn cần đến lòng Chúa thương xót hơn."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Lời tạ ơn",
+   "texto": "Lạy Nữ Vương tối cao, chúng con muôn vàn cảm tạ Mẹ vì những ơn lành chúng con được nhận mỗi ngày từ bàn tay quảng đại của Mẹ. Xin Mẹ thương, từ nay và mãi mãi, đón nhận chúng con dưới sự che chở quyền năng của Mẹ; và để tỏ lòng biết ơn Mẹ hơn nữa, chúng con xin kính chào Mẹ bằng kinh Lạy Nữ Vương."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Kinh Lạy Nữ Vương",
+   "texto": "Lạy Nữ Vương, Mẹ nhân lành, làm cho chúng con được sống, được vui, được cậy. Thân lạy Mẹ, chúng con, con cháu Evà, ở chốn khách đày kêu đến cùng Bà. Chúng con ở nơi khóc lóc than thở kêu khấn Bà thương. Hỡi ôi! Bà là Chủ bầu chúng con, xin ghé mắt thương xem chúng con. Đến sau khỏi đày, xin cho chúng con được thấy Đức Chúa Giêsu, Con lòng Bà gồm phúc lạ. Ôi khoan thay, nhân thay, dịu thay, Thánh Maria trọn đời đồng trinh. Amen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Lạy Cha hằng hữu",
+   "texto": "Lạy Cha hằng hữu, con xin dâng lên Cha Mình và Máu, Linh hồn và Thiên tính của Con yêu dấu Cha, là Chúa chúng con, Đức Giêsu Kitô, để đền tội chúng con và tội của cả thế gian."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Vì cuộc Thương khó đau đớn của Người",
+   "texto": "Vì cuộc Thương khó đau đớn của Người, xin thương xót chúng con và toàn thế giới."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Lạy Thiên Chúa Thánh",
+   "texto": "Lạy Thiên Chúa Thánh, Thiên Chúa Mạnh, Thiên Chúa Bất Tử, xin thương xót chúng con và toàn thế giới."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Thiên Thần truyền tin cho Đức Bà chịu thai",
+    "referencia": "Lc 1,26-38"
+   },
+   {
+    "titulo": "Đức Bà đi viếng bà thánh Isave",
+    "referencia": "Lc 1,39-56"
+   },
+   {
+    "titulo": "Đức Bà sinh Chúa Giêsu nơi hang đá ở Bêlem",
+    "referencia": "Lc 2,1-20"
+   },
+   {
+    "titulo": "Đức Bà dâng Chúa Giêsu trong đền thánh",
+    "referencia": "Lc 2,22-38"
+   },
+   {
+    "titulo": "Đức Bà tìm được Chúa Giêsu trong đền thánh",
+    "referencia": "Lc 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Đức Chúa Giêsu chịu phép rửa tại sông Giođan",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu làm phép lạ hóa nước thành rượu tại tiệc cưới Cana",
+    "referencia": "Ga 2,1-12"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu rao giảng Nước Thiên Chúa và kêu gọi sám hối",
+    "referencia": "Mc 1,14-15"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu biến hình trên núi",
+    "referencia": "Lc 9,28-36"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu lập phép Thánh Thể",
+    "referencia": "Lc 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Đức Chúa Giêsu lo buồn, đổ mồ hôi máu trong vườn Cây Dầu",
+    "referencia": "Lc 22,39-46"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu chịu đánh đòn",
+    "referencia": "Ga 19,1"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu chịu đội mão gai",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu vác cây thánh giá lên núi Canvê",
+    "referencia": "Ga 19,16-17"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu chịu chết trên cây thánh giá",
+    "referencia": "Lc 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Đức Chúa Giêsu sống lại",
+    "referencia": "Mc 16,1-8"
+   },
+   {
+    "titulo": "Đức Chúa Giêsu lên trời",
+    "referencia": "Cv 1,6-11"
+   },
+   {
+    "titulo": "Đức Chúa Thánh Thần hiện xuống trên Đức Mẹ và các Tông đồ",
+    "referencia": "Cv 2,1-4"
+   },
+   {
+    "titulo": "Đức Chúa Trời đưa Đức Mẹ hồn xác lên trời",
+    "referencia": "Kh 12,1"
+   },
+   {
+    "titulo": "Đức Chúa Trời tôn vinh Đức Mẹ làm Nữ Vương trên trời dưới đất",
+    "referencia": "Kh 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Năm Sự Vui",
+  "luminosos": "Năm Sự Sáng",
+  "dolorosos": "Năm Sự Thương",
+  "gloriosos": "Năm Sự Mừng"
+ }
+}

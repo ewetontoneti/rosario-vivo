@@ -1,0 +1,320 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Các kinh căn bản"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Kính Đức Mẹ"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Trong ngày"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Chúa Thánh Thần và Thánh Thể"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Các thánh và thiên thần"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Kinh cầu và ca ngợi"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Thống hối và phó thác"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Cầu cho người khác"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Dấu Thánh Giá",
+   "categoria": "essenciais",
+   "texto": "Nhân danh Cha và Con và Thánh Thần. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Kinh Lạy Cha",
+   "categoria": "essenciais",
+   "texto": "Lạy Cha chúng con ở trên trời, chúng con nguyện danh Cha cả sáng, nước Cha trị đến, ý Cha thể hiện dưới đất cũng như trên trời. Xin Cha cho chúng con hôm nay lương thực hằng ngày, và tha nợ chúng con, như chúng con cũng tha kẻ có nợ chúng con, xin chớ để chúng con sa chước cám dỗ, nhưng cứu chúng con cho khỏi sự dữ. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Kinh Kính Mừng",
+   "categoria": "essenciais",
+   "texto": "Kính mừng Maria đầy ơn phúc, Đức Chúa Trời ở cùng Bà, Bà có phúc lạ hơn mọi người nữ, và Giêsu con lòng Bà gồm phúc lạ. Thánh Maria Đức Mẹ Chúa Trời, cầu cho chúng con là kẻ có tội, khi nay và trong giờ lâm tử. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Kinh Sáng Danh",
+   "categoria": "essenciais",
+   "texto": "Sáng danh Đức Chúa Cha và Đức Chúa Con và Đức Chúa Thánh Thần. Như đã có trước vô cùng và bây giờ và hằng có và đời đời chẳng cùng. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Kinh Tin Kính",
+   "categoria": "essenciais",
+   "texto": "Tôi tin kính Đức Chúa Trời là Cha phép tắc vô cùng dựng nên trời đất. Tôi tin kính Đức Chúa Giêsu Kitô là Con Một Đức Chúa Cha cùng là Chúa chúng tôi; bởi phép Đức Chúa Thánh Thần mà Người xuống thai, sinh bởi bà Maria đồng trinh; chịu nạn đời quan Phongxiô Philatô, chịu đóng đinh trên cây thánh giá, chết và táng xác; xuống ngục tổ tông, ngày thứ ba bởi trong kẻ chết mà sống lại; lên trời ngự bên hữu Đức Chúa Cha phép tắc vô cùng; ngày sau bởi trời lại xuống phán xét kẻ sống và kẻ chết. Tôi tin kính Đức Chúa Thánh Thần. Tôi tin có Hội Thánh hằng có ở khắp thế này, các thánh thông công. Tôi tin phép tha tội. Tôi tin xác loài người ngày sau sống lại. Tôi tin hằng sống vậy. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Lạy Chúa Giêsu",
+   "categoria": "essenciais",
+   "texto": "Lạy Chúa Giêsu, xin tha tội lỗi chúng con, xin cứu chúng con khỏi sa hỏa ngục, xin đem các linh hồn lên thiên đàng, nhất là những linh hồn cần đến lòng Chúa thương xót hơn."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Kinh Tin",
+   "categoria": "essenciais",
+   "texto": "Lạy Chúa, con tin thật có một Đức Chúa Trời là Đấng thưởng phạt vô cùng. Con lại tin thật Đức Chúa Trời có Ba Ngôi, mà Ngôi Thứ Hai đã xuống thế làm người chịu nạn chịu chết mà chuộc tội thiên hạ. Bấy nhiêu điều ấy cùng các điều Hội Thánh dạy thì con tin vững vàng, vì Chúa là Đấng công minh và chân thật vô cùng đã phán truyền cho Hội Thánh. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Kinh Cậy",
+   "categoria": "essenciais",
+   "texto": "Lạy Chúa, con trông cậy vững vàng vì công nghiệp Đức Chúa Giêsu thì Chúa sẽ ban ơn cho con giữ đạo nên ở đời này, cho ngày sau được lên thiên đàng xem thấy mặt Đức Chúa Trời hưởng phúc đời đời, vì Chúa là Đấng phép tắc và lòng lành vô cùng đã phán hứa sự ấy chẳng có lẽ nào sai được. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Kinh Mến",
+   "categoria": "essenciais",
+   "texto": "Lạy Chúa, con kính mến Chúa hết lòng hết sức trên hết mọi sự, vì Chúa là Đấng trọn tốt trọn lành vô cùng, lại vì Chúa thì con thương yêu người ta như mình con vậy. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Kinh Lạy Nữ Vương",
+   "categoria": "nossa_senhora",
+   "texto": "Lạy Nữ Vương, Mẹ nhân lành, làm cho chúng con được sống, được vui, được cậy. Thân lạy Mẹ, chúng con, con cháu Evà, ở chốn khách đày kêu đến cùng Bà. Chúng con ở nơi khóc lóc than thở kêu khấn Bà thương. Hỡi ôi! Bà là Chủ bầu chúng con, xin ghé mắt thương xem chúng con. Đến sau khỏi đày, xin cho chúng con được thấy Đức Chúa Giêsu, Con lòng Bà gồm phúc lạ. Ôi khoan thay, nhân thay, dịu thay, Thánh Maria trọn đời đồng trinh. Amen."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Kinh Trông Cậy",
+   "categoria": "nossa_senhora",
+   "texto": "Chúng con trông cậy rất thánh Đức Mẹ Chúa Trời, xin chớ chê chớ bỏ lời chúng con nguyện trong cơn gian nan thiếu thốn, Đức Nữ đồng trinh hiển vinh sáng láng hằng chữa chúng con cho khỏi mọi sự dữ. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Kinh Hãy Nhớ",
+   "categoria": "nossa_senhora",
+   "texto": "Lạy Thánh Nữ Đồng Trinh Maria là Mẹ rất nhân từ, xin hãy nhớ xưa nay chưa từng nghe có người nào chạy đến cùng Đức Mẹ xin bầu chữa cứu giúp mà Đức Mẹ từ bỏ chẳng nhậm lời. Nhân vì sự ấy, con hết lòng trông cậy than van chạy đến sấp mình xuống dưới chân Đức Mẹ là Nữ Đồng Trinh trên hết các kẻ đồng trinh, xin Đức Mẹ đoái đến con là kẻ tội lỗi. Lạy Mẹ là Mẹ Chúa Cứu Thế, xin chớ bỏ lời con kêu xin, một dủ lòng thương và nhậm lời con cùng. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Lời dâng",
+   "categoria": "nossa_senhora",
+   "texto": "Lạy Chúa Giêsu, chúng con xin dâng lên Chúa chuỗi Mân Côi chúng con sắp lần, để suy ngắm các mầu nhiệm cứu chuộc chúng con. Nhờ lời cầu bầu của Đức Trinh Nữ Maria, Mẹ Thiên Chúa và là Mẹ chúng con, xin ban cho chúng con những nhân đức cần thiết để đọc kinh cho sốt sắng, và ơn được hưởng các ơn toàn xá của việc sùng kính thánh thiện này."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Lời tạ ơn",
+   "categoria": "nossa_senhora",
+   "texto": "Lạy Nữ Vương tối cao, chúng con muôn vàn cảm tạ Mẹ vì những ơn lành chúng con được nhận mỗi ngày từ bàn tay quảng đại của Mẹ. Xin Mẹ thương, từ nay và mãi mãi, đón nhận chúng con dưới sự che chở quyền năng của Mẹ; và để tỏ lòng biết ơn Mẹ hơn nữa, chúng con xin kính chào Mẹ bằng kinh Lạy Nữ Vương."
+  },
+  {
+   "id": "duc_me_la_vang",
+   "titulo": "Kinh Đức Mẹ La Vang",
+   "categoria": "nossa_senhora",
+   "texto": "Lạy Đức Mẹ La Vang, Mẹ Thiên Chúa và là Mẹ của chúng con, Mẹ đã đến ủi an cha ông chúng con giữa rừng sâu trong những ngày khốn khó. Xin Mẹ đoái nhìn con cái Mẹ hôm nay. Xin dâng lên Chúa Giêsu những nhu cầu, niềm vui và nỗi đau của chúng con. Xin gìn giữ gia đình chúng con, nâng đỡ người đau yếu, an ủi người buồn khổ, và che chở những ai phải sống xa quê hương. Xin dạy chúng con làm mọi điều Con Mẹ truyền. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Khi thức dậy",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lạy Chúa, con cảm tạ Chúa vì ngày mới và giấc nghỉ ban đêm. Xin cho mọi việc con làm hôm nay đều nên vinh danh Chúa. Xin gìn giữ con khỏi tội lỗi, ban cho con lòng kiên nhẫn với mọi người, và dạy con nhận ra sự hiện diện của Chúa trong từng giây phút. Lạy Đức Mẹ là Mẹ của con, xin đồng hành với con. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Trước công việc trong ngày",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lạy Chúa, xin chúc lành cho công việc con sắp bắt đầu. Xin cho con có sức khỏe, sự chú tâm và tinh thần vui tươi, để con làm mọi việc với lòng yêu thương và ngay thẳng, và để nỗ lực của con giúp ích cho gia đình và anh chị em con. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Khi ra khỏi nhà",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lạy Chúa, xin gìn giữ con lúc đi ra và lúc trở về. Xin đồng hành với con trên đường, cứu con khỏi mọi hiểm nguy, và cho con mang bình an của Chúa đến cho những người con gặp. Lạy Thiên Thần bản mệnh, xin bảo vệ con. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Kinh Trước Bữa Ăn",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lạy Chúa, chúng con chúc tụng, tạ ơn Chúa là Đấng nhân lành giàu lòng xót thương. Xin Chúa chúc lành cho chúng con và cho của ăn chúng con sắp dùng, do lòng rộng rãi Chúa ban, nhờ công nghiệp Chúa Giêsu Kitô, Chúa chúng con. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Kinh Sau Bữa Ăn",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Chúng con cám ơn Đức Chúa Trời phép tắc vô cùng, vì mọi sự lành đã xuống cho chúng con xưa nay, và xin Chúa thương cho các linh hồn kẻ chết được nghỉ ngơi bằng yên. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Kinh Truyền Tin",
+   "categoria": "ao_longo_do_dia",
+   "texto": "X. Đức Chúa Trời sai thánh thiên thần truyền tin cho rất thánh Đức Bà Maria.\nĐ. Và Đức Bà chịu thai bởi phép Đức Chúa Thánh Thần.\nKính mừng Maria…\nX. Này tôi là tôi tá Đức Chúa Trời.\nĐ. Tôi xin vâng như lời thánh thiên thần truyền.\nKính mừng Maria…\nX. Chốc ấy Ngôi Thứ Hai xuống thế làm người.\nĐ. Và ở cùng chúng con.\nKính mừng Maria…\nX. Lạy rất thánh Đức Mẹ Chúa Trời, xin cầu cho chúng con.\nĐ. Đáng chịu lấy những sự Chúa Kitô đã hứa.\nCầu nguyện. Lạy Chúa, chúng con xin Chúa ban ơn xuống trong linh hồn chúng con, là kẻ đã nhờ lời thánh thiên thần truyền, mà biết thật Chúa Kitô là Con Chúa đã xuống thế làm người; thì xin vì công ơn Con Chúa chịu nạn chịu chết trên cây thánh giá, cho chúng con ngày sau khi sống lại được đến nơi vinh hiển, cũng vì công nghiệp Chúa Kitô là Chúa chúng con. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Lạy Nữ Vương Thiên Đàng (Regina Caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "X. Lạy Nữ Vương Thiên đàng hãy vui mừng. Alleluia.\nĐ. Vì Đấng Mẹ đã đáng cưu mang trong lòng. Alleluia.\nX. Người đã sống lại thật như lời đã phán hứa. Alleluia.\nĐ. Xin cầu cùng Chúa cho chúng con. Alleluia.\nX. Lạy Đức Nữ Đồng Trinh Maria, hãy hoan hỷ vui mừng. Alleluia.\nĐ. Vì Chúa đã sống lại thật. Alleluia.\nCầu nguyện. Lạy Chúa là Đấng đã làm cho thiên hạ được vui mừng quá bội, bởi Đức Chúa Giêsu Kitô là Con Chúa, cùng là Chúa chúng con, đã sống lại; xin vì Đức Nữ Đồng Trinh Maria là Thánh Mẫu Người nguyện cầu, cho chúng con được hưởng phúc vui vẻ hằng sống đời đời. Vì công nghiệp Chúa Kitô là Chúa chúng con. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Kinh tối",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Lạy Chúa, khi ngày này sắp hết, con cảm tạ Chúa về mọi ơn lành con đã nhận từ lòng tốt của Chúa.\nCon xin Chúa tha thứ những điều xấu con đã làm và những điều tốt con đã bỏ qua. Con thống hối hết lòng và quyết tâm, nhờ ơn Chúa, ngày mai sẽ tốt hơn.\nXin gìn giữ con trong đêm nay, và gìn giữ tất cả những người con thương mến. Xin cho người mệt mỏi được nghỉ ngơi, người đau yếu được dịu bớt, và những người đã qua đời được an nghỉ đời đời.\nLạy Chúa, con xin phó linh hồn con trong tay Chúa. Xin Đức Mẹ và Thiên Thần bản mệnh canh giữ con. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Kinh Đức Chúa Thánh Thần",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Chúng con lạy ơn Đức Chúa Thánh Thần thiêng liêng sáng láng vô cùng. Chúng con xin Đức Chúa Thánh Thần xuống, đầy lòng chúng con là kẻ tin cậy Đức Chúa Trời, và đốt lửa kính mến Đức Chúa Trời trong lòng chúng con; chúng con xin Đức Chúa Trời cho Đức Chúa Thánh Thần xuống.\nXướng: Sửa lại mọi sự trong ngoài chúng con.\nChúng con cầu cùng Đức Chúa Trời xưa đã cho Đức Chúa Thánh Thần xuống soi lòng dạy dỗ các Thánh Tông Đồ, thì rày chúng con cũng xin Đức Chúa Trời cho Đức Chúa Thánh Thần lại xuống, an ủi dạy dỗ chúng con làm những việc lành, vì công nghiệp vô cùng Đức Chúa Giêsu Kitô là Chúa chúng con. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Xin các ơn của Chúa Thánh Thần",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lạy Chúa Thánh Thần, Đấng phát xuất từ Chúa Cha và Chúa Con, xin ngự đến ở trong con. Xin ban cho con ơn khôn ngoan để chọn điều thiện, ơn hiểu biết để thấu hiểu Lời Chúa, ơn biết lo liệu khi nghi ngại, ơn sức mạnh trong thử thách, ơn thông biết để nhìn mọi sự như Chúa nhìn, ơn đạo đức để cầu nguyện với lòng mến, và ơn kính sợ Chúa để không bao giờ xa lìa Chúa. Amen."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Trước Thánh lễ",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lạy Chúa Giêsu, con sắp tham dự Thánh lễ, là việc tưởng niệm cuộc Thương khó, cái chết và sự Phục sinh của Chúa. Xin mở lòng con để con nghe Lời Chúa, hiệp nhất với hy tế của Chúa và rước Chúa với đức tin và lòng mến. Xin xua khỏi con những xao lãng, và cho con ra khỏi nhà Chúa trở nên giống Chúa hơn. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Sau khi rước lễ",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lạy Chúa Giêsu, con thờ lạy Chúa đang hiện diện trong con và cảm tạ Chúa đã đến trong lòng con. Xin ở lại với con, củng cố đức tin của con, và giúp con hôm nay sống như môn đệ của Chúa. Con xin phó dâng cuộc đời con, gia đình con và mọi ý chỉ của con cho Chúa. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Trước Mình Thánh Chúa",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Lạy Chúa Giêsu, Chúa thật sự hiện diện trong Bí tích Thánh Thể, con thờ lạy và yêu mến Chúa. Con đang ở đây trước mặt Chúa, với tất cả những gì con là và những gì con mang trong lòng. Xin đoái thương con, an ủi con và dạy con biết ở lại với Chúa. Chúc tụng Chúa đến muôn đời. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Kinh Thiên Thần Bản Mệnh",
+   "categoria": "santos_anjos",
+   "texto": "Thiên thần của Chúa là Thiên thần bản mệnh yêu dấu của con. Nơi Ngài tình yêu của Chúa được ban cho con. Mỗi ngày, xin Ngài hãy ở cạnh bên con để soi sáng và canh giữ, để điều khiển và hướng dẫn con. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Kinh Thánh Antôn",
+   "categoria": "santos_anjos",
+   "texto": "Lạy Thánh Antôn vinh hiển, bạn của người nghèo và người khốn khổ, Ngài đã hết lòng yêu mến Lời Thiên Chúa, xin cầu bầu cho chúng con trước mặt Chúa Giêsu. Xin cầu cho chúng con được ơn chúng con cần, nếu có ích cho linh hồn chúng con, và giúp chúng con tìm lại những gì đã mất, nhất là đức tin, bình an và lòng bác ái. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Kinh Thánh Giuđa Tađêô",
+   "categoria": "santos_anjos",
+   "texto": "Lạy Thánh Giuđa Tađêô, tông đồ của Chúa Giêsu, những ai đang gặp cơn khốn khó đều chạy đến cùng Ngài. Xin đoái nhìn con trong lúc khó khăn này và trình lên Thiên Chúa lời con xin. Xin cho con tin tưởng vâng theo ý Chúa Cha và không bao giờ mất hy vọng. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Kinh Thánh Biển Đức",
+   "categoria": "santos_anjos",
+   "texto": "Lạy Thánh Biển Đức vinh hiển, cha của các đan sĩ và là thầy dạy cầu nguyện, Ngài đã dạy không đặt gì trên lòng mến Đức Kitô, xin bảo vệ chúng con khỏi mưu mô của kẻ thù. Xin giải thoát nhà chúng con khỏi mọi sự dữ và dạy chúng con biết kết hợp cầu nguyện với lao động, trong bình an và khiêm nhường. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Kinh kính thánh của ngày",
+   "categoria": "santos_anjos",
+   "texto": "Lạy Thiên Chúa nhân lành, Chúa ban cho chúng con gương sáng nơi các thánh và những người bạn trên trời; con cảm tạ Chúa vì vị thánh mà hôm nay chúng con nhớ đến. Nhờ lời cầu bầu của ngài, xin cho con biết noi theo các nhân đức của ngài và trung thành bước theo Chúa Giêsu, cho đến khi về nhà Chúa, nơi các thánh ca ngợi Chúa muôn đời. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Kinh Cầu Đức Bà",
+   "categoria": "ladainhas_louvores",
+   "texto": "Đáp (Đ): Xin Chúa thương xót chúng con.\nX: Xin Chúa Kitô thương xót chúng con.\nĐ: Xin Chúa Kitô thương xót chúng con.\nX: Xin Chúa thương xót chúng con.\nĐ: Xin Chúa thương xót chúng con.\nX: Chúa Kitô nghe cho chúng con.\nĐ: Chúa Kitô nhậm lời chúng con.\nX: Đức Chúa Cha ngự trên trời là Đức Chúa Trời thật.\nĐ: Thương xót chúng con.\nX: Đức Chúa Con chuộc tội cứu thế là Đức Chúa Trời thật.\nĐ: Thương xót chúng con.\nX: Đức Chúa Thánh Thần là Đức Chúa Trời thật.\nĐ: Thương xót chúng con.\nX: Ba Ngôi cũng là một Đức Chúa Trời.\nĐ: Thương xót chúng con.\nX: Rất Thánh Đức Bà Maria.\nĐ: Cầu cho chúng con.\nX: Rất Thánh Đức Mẹ Chúa Trời.\nĐ: Cầu cho chúng con.\nX: Rất Thánh Nữ Đồng Trinh trên hết các kẻ đồng trinh.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ Chúa Kitô.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ là Mẹ Hội Thánh.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ đầy lòng thương xót.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ thông ơn Thiên Chúa.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ là lẽ cậy trông.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ cực thanh cực tịnh.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ cực tinh cực sạch.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ tuyền vẹn mọi đàng.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ chẳng vướng bợn nhơ.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ rất đáng yêu mến.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ cực mầu cực nhiệm.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ chỉ bảo đàng lành.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ sinh Chúa tạo thiên lập địa.\nĐ: Cầu cho chúng con.\nX: Đức Mẹ sinh Chúa Cứu Thế.\nĐ: Cầu cho chúng con.\nX: Đức Nữ cực khôn, cực ngoan.\nĐ: Cầu cho chúng con.\nX: Đức Nữ rất đáng kính chuộng.\nĐ: Cầu cho chúng con.\nX: Đức Nữ rất đáng ngợi khen.\nĐ: Cầu cho chúng con.\nX: Đức Nữ có tài, có phép.\nĐ: Cầu cho chúng con.\nX: Đức Nữ có lòng khoan nhân.\nĐ: Cầu cho chúng con.\nX: Đức Nữ trung tín thật thà.\nĐ: Cầu cho chúng con.\nX: Đức Bà là gương nhân đức.\nĐ: Cầu cho chúng con.\nX: Đức Bà là tòa đấng khôn ngoan.\nĐ: Cầu cho chúng con.\nX: Đức Bà làm cho chúng con vui mừng.\nĐ: Cầu cho chúng con.\nX: Đức Bà là Đấng trọng thiêng.\nĐ: Cầu cho chúng con.\nX: Đức Bà là Đấng đáng tôn trọng.\nĐ: Cầu cho chúng con.\nX: Đức Bà là Đấng sốt mến lạ lùng.\nĐ: Cầu cho chúng con.\nX: Đức Bà như hoa hường mầu nhiệm vậy.\nĐ: Cầu cho chúng con.\nX: Đức Bà như lầu đài Đa-vít vậy.\nĐ: Cầu cho chúng con.\nX: Đức Bà như tháp ngà báu vậy.\nĐ: Cầu cho chúng con.\nX: Đức Bà như đền vàng vậy.\nĐ: Cầu cho chúng con.\nX: Đức Bà như hòm bia Thiên Chúa vậy.\nĐ: Cầu cho chúng con.\nX: Đức Bà là cửa Thiên Đàng.\nĐ: Cầu cho chúng con.\nX: Đức Bà như sao mai sáng vậy.\nĐ: Cầu cho chúng con.\nX: Đức Bà cứu kẻ liệt kẻ khốn.\nĐ: Cầu cho chúng con.\nX: Đức Bà bầu chữa kẻ có tội.\nĐ: Cầu cho chúng con.\nX: Đức Bà nâng đỡ di dân.\nĐ: Cầu cho chúng con.\nX: Đức Bà yên ủi kẻ âu lo.\nĐ: Cầu cho chúng con.\nX: Đức Bà phù hộ các giáo hữu.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Thiên Thần.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Tổ Tông.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Tiên Tri.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Tông Đồ.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Tử vì Đạo.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh hiển tu.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Đồng Trinh.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các Thánh Nam cùng các Thánh Nữ.\nĐ: Cầu cho chúng con.\nX: Nữ Vương chẳng hề mắc tội tổ tông.\nĐ: Cầu cho chúng con.\nX: Nữ Vương linh hồn và xác lên trời.\nĐ: Cầu cho chúng con.\nX: Nữ Vương các gia đình.\nĐ: Cầu cho chúng con.\nX: Nữ Vương truyền phép Rất Thánh Mân Côi.\nĐ: Cầu cho chúng con.\nX: Nữ Vương ban sự bằng an.\nĐ: Cầu cho chúng con.\nX: Chúa Giêsu chuộc tội cứu thế.\nĐ: Chúa tha tội chúng con.\nX: Chúa Giêsu chuộc tội cứu thế.\nĐ: Chúa nhậm lời chúng con.\nX: Chúa Giêsu chuộc tội cứu thế.\nĐ: Chúa thương xót chúng con.\nX: Lạy Rất Thánh Đức Mẹ Chúa Trời, xin cầu cho chúng con\nĐ: Đáng chịu lấy những sự Chúa Kitô đã hứa.\nCầu nguyện.\nChúng con lạy ơn Rất Thánh Đức Mẹ Chúa Trời, chúng con trông cậy Đức Bà là chủ bầu chúng con. Xin cho chúng con biết lòng Đức Mẹ yêu dấu con mọn này còn ở dưới thế cách xa mặt Mẹ. Đức Chúa Giêsu xưa xuống thế gian, chẳng bỏ loài kẻ có tội, lại liều mình chịu nạn chịu chết vì hết cả và loài người ta. Đức Mẹ cũng một lòng theo con như vậy. Mẹ ôi, khoan thay, nhân thay, chớ trở mặt đi mà chẳng nhìn chúng con. Xin Đức Mẹ thương xem dạy dỗ yên ủi chúng con. Con cậy Mẹ có phép tắc nhiều trên hết Thiên Thần cùng trên hết các Thánh. Chúng con còn ở dưới thế nầy như kẻ đi biển cả vậy. Đức Mẹ là như ngôi sao chính ngự ở trời bên Bắc vậy. Xin Đức Mẹ dẫn đàng cho chúng con được theo, kẻo phải xiêu chìm sa hỏa ngục vô cùng. Chúng con trông Đức Mẹ cho chúng con ngày sau được vào cửa Thiên Đàng xem thấy mặt Đức Chúa Giêsu cùng mặt Đức Mẹ, được chịu muôn muôn sự phúc gồm hết mọi sự tốt lành chẳng hay hết chẳng hay cùng. Amen."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Kinh Ăn Năn Tội",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lạy Chúa con, Chúa là Đấng trọn tốt trọn lành vô cùng. Chúa đã dựng nên con, và cho Con Chúa ra đời chịu nạn chịu chết vì con, mà con đã cả lòng phản nghịch lỗi nghĩa cùng Chúa, thì con lo buồn đau đớn, cùng chê ghét mọi tội con trên hết mọi sự; con dốc lòng chừa cải, và nhờ ơn Chúa thì con sẽ lánh xa dịp tội cùng làm việc đền tội cho xứng. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Kinh Hòa Bình (Lời nguyện thánh Phanxicô)",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lạy Chúa, xin hãy dùng con như khí cụ bình an của Chúa,\nđể con đem yêu thương vào nơi oán thù,\nđem thứ tha vào nơi lăng nhục,\nđem an hòa vào nơi tranh chấp,\nđem chân lý vào chốn lỗi lầm.\nĐể con đem niềm tin vào nơi nghi nan,\nchiếu trông cậy vào nơi thất vọng,\nrọi ánh sáng vào nơi tối tăm,\nđem niềm vui đến chốn u sầu.\nLạy Chúa, xin hãy dạy con:\ntìm an ủi người hơn được người ủi an,\ntìm hiểu biết người hơn được người hiểu biết,\ntìm yêu mến người hơn được người mến yêu.\nVì chính khi hiến thân là khi được nhận lãnh,\nchính lúc quên mình là lúc gặp lại bản thân,\nchính khi thứ tha là khi được tha thứ,\nchính lúc chết đi là khi vui sống muôn đời."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Trước khi xưng tội",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lạy Chúa, Chúa không muốn kẻ có tội phải chết, nhưng muốn họ ăn năn trở lại và được sống; xin soi sáng lương tâm con để con nhận ra tội lỗi của mình. Xin ban cho con lòng thống hối thật sự, can đảm xưng tội cách thành thật và quyết tâm không phạm tội nữa. Con tin cậy vào lòng thương xót của Chúa, lớn hơn mọi lỗi lầm của con. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Kinh phó thác",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lạy Chúa, con xin phó thác mình trong tay Chúa. Chúa biết những lo lắng của con rõ hơn chính con. Khi con không hiểu đường lối của Chúa, xin cho con ơn tin tưởng; khi nỗi sợ đè nặng, xin nhắc con nhớ rằng Chúa là Cha và không bao giờ bỏ rơi con. Xin cho ý Chúa được nên trọn, hôm nay và mãi mãi. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "Trong cơn đau buồn",
+   "categoria": "arrependimento_confianca",
+   "texto": "Lạy Chúa, con đang đau buồn và lòng con nặng trĩu. Xin mau đến cứu giúp con. Xin làm dịu linh hồn con, ban sức mạnh cho con vượt qua giờ phút này và xin đừng để con mất đức tin. Lạy Đức Mẹ sầu bi, xin ở bên con. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Kinh cầu cho các linh hồn",
+   "categoria": "pelos_outros",
+   "texto": "X. Lạy Chúa, xin ban cho các linh hồn được nghỉ ngơi đời đời.\nĐ. Và chiếu soi cho họ ánh sáng muôn đời.\nX. Xin cho họ được an nghỉ.\nĐ. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Cầu cho người đã qua đời",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Chúa là Thiên Chúa của kẻ sống, chúng con xin phó thác cho Chúa những người thân đã qua đời, nhất là những người chúng con thương mến nhất. Xin tha thứ những lỗi lầm họ đã phạm vì yếu đuối con người và đón nhận họ vào ánh sáng của Chúa. Xin an ủi những ai đang khóc thương họ ra đi, và gìn giữ trong chúng con niềm hy vọng sống lại, ngày chúng con được sum họp bên Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Cầu cho gia đình",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Chúa, xin chúc lành cho gia đình chúng con. Xin làm cho nhà chúng con nên nơi bình an, tha thứ và cầu nguyện. Xin che chở những người ở gần và những người ở xa, chữa lành những vết thương giữa chúng con và ban cho chúng con lòng kiên nhẫn với nhau. Lạy Thánh Gia Nadarét, Chúa Giêsu, Đức Mẹ Maria và Thánh Giuse, xin là gương mẫu và nơi nương tựa của chúng con. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Cầu cho con cháu",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Cha trên trời, con xin phó thác con cháu của con cho Cha. Xin gìn giữ chúng khỏi mọi sự dữ, dẫn chúng đi trên đường lành và giữ vững đức tin nơi chúng. Nơi nào con không thể có mặt, xin Cha ở đó. Lạy Đức Mẹ, xin lấy áo choàng của Mẹ che phủ chúng. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Cầu cho người đau yếu",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Chúa Giêsu, Chúa đã đi khắp nơi làm điều lành và chữa lành bệnh tật, xin nhân hậu đoái nhìn những người đau yếu, nhất là những người con xin dâng lên Chúa lúc này. Xin làm dịu cơn đau, ban cho họ lòng kiên nhẫn trong đau khổ, và nếu đẹp ý Chúa, ban sức khỏe thân xác. Xin thêm sức cho những người chăm sóc họ. Lạy Đức Mẹ, sức khỏe của kẻ yếu liệt, xin cầu cho họ. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Cầu cho người cao tuổi và người sống cô đơn",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Chúa, Chúa không bao giờ bỏ rơi con cái Chúa, xin nhớ đến những người cao tuổi, những người sống cô đơn và những ai cảm thấy bị lãng quên. Xin là bạn đồng hành của họ, ban cho họ niềm vui và bình an, và đánh thức nơi chúng con lòng quan tâm và biết ơn đối với những người đã cho chúng con rất nhiều. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Cầu cho Đức Giáo Hoàng và Hội Thánh",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Chúa, xin che chở Hội Thánh của Chúa. Xin soi sáng và thêm sức cho Đức Giáo Hoàng, các giám mục, các linh mục và các phó tế, để các ngài trở nên những mục tử theo lòng Chúa. Xin kêu gọi nhiều bạn trẻ vào chức linh mục và đời sống thánh hiến, và làm cho tất cả chúng con nên môn đệ trung tín và nhà truyền giáo của tình yêu Chúa. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Cầu cho hòa bình",
+   "categoria": "pelos_outros",
+   "texto": "Lạy Chúa là Thiên Chúa bình an, xin đoái nhìn thế giới đang bị tổn thương vì bạo lực và chia rẽ. Xin hoán cải các tâm hồn, soi dẫn những người cầm quyền biết tìm kiếm công lý, và an ủi các nạn nhân của chiến tranh và xung đột. Xin cho con, trong nhà con và nơi phố con ở, trở nên người xây dựng hòa bình. Amen."
+  }
+ ]
+}

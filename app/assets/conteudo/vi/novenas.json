@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Cửu nhật Giáng Sinh",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Lạy Thiên Chúa là Cha nhân lành, trong những ngày này chúng con chuẩn bị lòng để mừng Con Chúa là Chúa Giêsu giáng sinh. Như Đức Maria và Thánh Giuse, chúng con muốn chờ đợi bằng đức tin và đón nhận trong niềm vui. Xin xua khỏi chúng con sự vội vã, ồn ào và ích kỷ làm mất ý nghĩa của lễ Giáng Sinh. Xin cho nhà chúng con trở thành một Bêlem nhỏ, nơi Chúa Giêsu tìm được chỗ và không ai cảm thấy bị bỏ ngoài. Amen.",
+   "dias": [
+    {
+     "tema": "Cuộc chờ đợi dài lâu",
+     "texto": "Qua nhiều thế kỷ, dân Israel mong đợi Đấng Cứu Thế đã được hứa. Các ngôn sứ giữ cho niềm hy vọng ấy luôn cháy sáng, ngay cả trong những ngày lưu đày và buồn khổ. Ngôn sứ Isaia loan báo: “Này đây một trinh nữ sẽ thụ thai, sinh hạ một con trai và đặt tên là Emmanuen” (Is 7,14). Thiên Chúa không quên lời hứa, dù thời gian có vẻ dài. Chúng ta cũng biết chờ đợi: chờ khỏi bệnh, chờ con trở về, chờ bình an trong gia đình bị tổn thương. Mùa Vọng dạy ta chờ mà không nản lòng. Xin Chúa cho chúng con kiên nhẫn và hy vọng."
+    },
+    {
+     "tema": "Đức Maria thưa xin vâng",
+     "texto": "Tại Nadarét, một thiếu nữ đơn sơ được thiên thần Gabriel đến thăm. Thiên Chúa xin nơi cô điều cô không thể hiểu hết: làm Mẹ Đấng Cứu Thế. Maria hỏi, suy nghĩ, rồi đáp với trọn niềm tin: “Này tôi là nữ tỳ của Chúa, xin vâng như lời sứ thần nói” (Lc 1,38). Lời “xin vâng” của một người đã mở cửa cho ơn cứu độ vào thế gian. Xin Chúa cho chúng con biết nói “xin vâng” với những điều Chúa xin nơi chúng con hôm nay."
+    },
+    {
+     "tema": "Thánh Giuse, người công chính",
+     "texto": "Giuse là thợ mộc ở Nadarét, đã đính hôn với Maria. Khi biết Maria mang thai, ông bối rối và định lặng lẽ rút lui để không làm cô mang tiếng. Nhưng trong giấc mơ, sứ thần nói với ông: “Này ông Giuse, con cháu Đavít, đừng ngại đón bà Maria vợ ông về” (Mt 1,20). Giuse đã tin và vâng lời. Xin Chúa cho chúng con, như Thánh Giuse, biết đặt lòng tin vào Chúa ngay cả khi chưa hiểu hết."
+    },
+    {
+     "tema": "Cuộc viếng thăm bà Êlisabét",
+     "texto": "Ít lâu sau lời truyền tin, Maria vội vã lên miền núi Giuđê thăm người chị họ là bà Êlisabét, tuổi đã cao mà đang mang thai. Nghe lời chào của Maria, thai nhi nhảy mừng trong lòng bà Êlisabét. Hai người phụ nữ cùng ngợi khen Chúa. Maria cho chúng ta thấy niềm vui đích thực là mang Chúa đến cho người khác, nhất là người đang cần giúp đỡ. Xin cho chúng con biết đến thăm người cô đơn quanh mình."
+    },
+    {
+     "tema": "Hành trình lên Bêlem",
+     "texto": "Theo lệnh hoàng đế, mọi người phải về nguyên quán ghi tên. Giuse thuộc dòng dõi Đavít nên từ Nadarét lên Bêlem cùng với Maria đang mang thai (Lc 2,4-5). Đó là một chuyến đi dài và mệt nhọc. Chúa đến thế gian giữa những bất tiện của đời thường. Khi hành trình của chúng con có gian nan, xin cho chúng con nhớ rằng Chúa đồng hành."
+    },
+    {
+     "tema": "Không còn chỗ trọ",
+     "texto": "Tại Bêlem, đến lúc Maria hạ sinh. Bà sinh con trai đầu lòng, lấy tã bọc con rồi đặt nằm trong máng cỏ, “vì hai ông bà không tìm được chỗ trong nhà trọ” (Lc 2,7). Chúa của vũ trụ sinh ra giữa những người nghèo. Xin cho chúng con biết mở cửa lòng và cửa nhà cho những ai đang không có chỗ nương tựa."
+    },
+    {
+     "tema": "Các mục đồng",
+     "texto": "Đêm ấy, có những người chăn chiên canh gác đàn vật ngoài đồng Bêlem. Họ là những người giản dị, ít được xã hội để ý. Thế mà họ được báo tin trước: “Tôi báo cho anh em một tin mừng trọng đại, cũng là tin mừng cho toàn dân” (Lc 2,10). Thiên Chúa yêu thích người khiêm tốn. Xin cho chúng con có tâm hồn đơn sơ để nghe tin mừng Giáng Sinh."
+    },
+    {
+     "tema": "Tiếng ca của các thiên thần",
+     "texto": "Cạnh sứ thần có muôn vàn thiên binh ca ngợi Thiên Chúa: “Vinh danh Thiên Chúa trên trời, bình an dưới thế cho loài người Chúa thương” (Lc 2,14). Sự giáng sinh của Chúa Giêsu nối liền trời và đất. Vinh quang Thiên Chúa và bình an của con người đi đôi với nhau. Xin cho chúng con là những người xây dựng bình an quanh mình."
+    },
+    {
+     "tema": "Thiên Chúa ở cùng chúng ta",
+     "texto": "Thánh Gioan tóm tắt mầu nhiệm Giáng Sinh trong một câu: “Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta” (Ga 1,14). Thiên Chúa không đứng xa nhìn xuống. Người trở nên nhỏ bé, mong manh, cần sự chăm sóc của một người mẹ. Xin cho chúng con biết đón Chúa vào nhà mình, vào gia đình mình, vào từng ngày sống."
+    }
+   ],
+   "oracaoFinal": "Lạy Hài Nhi Giêsu, Con Một hằng hữu của Chúa Cha, Chúa đã muốn sinh ra nghèo hèn ở Bêlem để ở gần chúng con, xin ngự đến ở trong lòng và trong gia đình chúng con. Xin chúc lành cho các gia đình, nhất là người đau yếu, người cao tuổi, người cô đơn và những ai phải đón lễ này xa nhà. Xin ban cho chúng con niềm vui và bình an của Chúa. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "duc_me_la_vang",
+   "titulo": "Cửu nhật kính Đức Mẹ La Vang",
+   "festa": {
+    "mes": 8,
+    "dia": 15
+   },
+   "abertura": "Lạy Đức Mẹ La Vang, Mẹ Thiên Chúa và là Mẹ chúng con, chúng con đến với Mẹ như những người con tin tưởng. Như cha ông chúng con đã tìm đến Mẹ giữa rừng sâu trong ngày khốn khó, xin Mẹ cũng đến với cuộc sống chúng con, với bao nỗi nhọc nhằn và hy vọng. Xin dạy chúng con biết lắng nghe Chúa Giêsu và thực hành những điều Người dạy. Amen.",
+   "dias": [
+    {
+     "tema": "Giữa rừng sâu La Vang",
+     "texto": "La Vang là một địa danh thuộc tỉnh Quảng Trị, miền Trung Việt Nam. Theo truyền thống của giáo dân, vào cuối thế kỷ XVIII, trong thời gian người Công giáo bị bắt bớ, nhiều tín hữu phải lánh vào rừng sâu. Họ sống đói rét, bệnh tật, nhưng vẫn họp nhau đọc kinh Mân Côi. Hôm nay chúng ta xin Chúa cho chúng con biết giữ đức tin trong những lúc khó khăn."
+    },
+    {
+     "tema": "Người Mẹ đến an ủi",
+     "texto": "Truyền thống kể rằng giữa lúc ấy, Đức Mẹ đã hiện ra bế Chúa Hài Đồng, có các thiên thần theo cùng, để an ủi và nâng đỡ những người đang đau khổ. Biến cố này được truyền lại qua nhiều thế hệ; Hội Thánh chưa có phán quyết chính thức về từng chi tiết, nhưng lòng sùng kính Đức Mẹ La Vang đã nuôi dưỡng đức tin của dân Chúa trong nhiều năm. Xin Mẹ an ủi những ai đang cô đơn và hoạn nạn."
+    },
+    {
+     "tema": "Lá vằng chữa bệnh",
+     "texto": "Theo truyền thống, Đức Mẹ chỉ cho giáo dân lấy lá cây mọc quanh đó, nấu nước uống để chữa bệnh. Cây lá ấy về sau gắn với tên gọi La Vang. Chúng ta nhớ rằng Thiên Chúa dùng những điều giản dị và gần gũi để chữa lành, và Người luôn thương người bệnh. Xin Mẹ cầu cho những người đau yếu được chữa lành và được sức mạnh."
+    },
+    {
+     "tema": "Mẹ của người bình dân",
+     "texto": "Nơi La Vang, ngay từ đầu, những người đến cầu nguyện là giáo dân bình thường, nghèo khó, trong hoàn cảnh bị loại trừ. Đức Mẹ ở bên những ai bé nhỏ. Xin cho chúng con biết nhìn người nghèo và người bị gạt ra bên lề với con mắt của Mẹ, và biết giúp đỡ họ bằng việc làm cụ thể."
+    },
+    {
+     "tema": "Kinh Mân Côi trong gia đình",
+     "texto": "Ngay trong những ngày trốn tránh, giáo dân vẫn cùng nhau lần hạt Mân Côi. Trước khi có những nhà thờ lớn, đức tin đã lớn lên nơi những gia đình quây quần đọc kinh với nhau. Xin cho gia đình chúng con giữ thói quen đọc kinh chung, để Chúa ở giữa chúng con."
+    },
+    {
+     "tema": "Hội Thánh nơi quê hương",
+     "texto": "Qua nhiều thời kỳ, người Công giáo Việt Nam đã có những chứng nhân anh dũng cho đức tin, trong đó có các thánh tử đạo Việt Nam. Hôm nay, chúng ta cảm tạ Chúa vì đức tin cha ông đã trao lại. Xin giúp chúng con sống đức tin ấy một cách trung thành trong thời đại mình."
+    },
+    {
+     "tema": "Trung tâm hành hương của dân Chúa",
+     "texto": "Từ một nơi chốn giữa rừng sâu, La Vang trở thành một thánh địa hành hương nổi tiếng của người Công giáo Việt Nam, được nâng lên hàng Vương cung thánh đường năm 1961, và được các giám mục Việt Nam nhìn nhận là trung tâm Thánh Mẫu toàn quốc. Bao người từ khắp nơi, cả người Việt ở hải ngoại, đến La Vang để cầu nguyện. Xin cho chúng con luôn biết hướng về Mẹ trong lời cầu xin."
+    },
+    {
+     "tema": "Hành hương cuộc đời",
+     "texto": "Mỗi năm, nhiều người đến La Vang, mang theo lời tạ ơn, nỗi lo âu và nước mắt. Cuộc hành hương là hình ảnh cuộc đời mình: chúng ta là những lữ khách tiến về nhà Cha. Xin Mẹ đồng hành với chúng con trên đường, nhất là với những người phải sống xa quê hương và gia đình."
+    },
+    {
+     "tema": "Hãy làm theo lời Người",
+     "texto": "Tại tiệc cưới Cana, khi hết rượu, Mẹ Maria là người nhận ra trước tiên, và Mẹ nói với những người phục vụ: “Người bảo gì, các anh cứ việc làm theo” (Ga 2,5). Đó là lời cuối cùng của Mẹ được ghi trong Tin Mừng, và là lời tóm tắt sứ điệp của Mẹ. Xin cho chúng con, nhờ gương Mẹ, nghe Chúa Giêsu và làm theo điều Người dạy."
+    }
+   ],
+   "oracaoFinal": "Lạy Đức Mẹ La Vang, Mẹ Thiên Chúa và là Mẹ chúng con, chúng con cảm tạ Mẹ vì Mẹ luôn hiện diện đầy yêu thương trong lịch sử dân tộc Việt Nam. Xin đoái nhìn gia đình, người đau yếu, người trẻ và người già của chúng con. Xin Mẹ nâng đỡ những người đang chịu thử thách, và dẫn chúng con đến với Chúa Giêsu, Con yêu dấu của Mẹ. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Cửu nhật Đức Mẹ Vô Nhiễm Nguyên Tội",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Lạy Chúa Cha giàu lòng thương xót, Chúa đã gìn giữ Đức Trinh Nữ Maria khỏi mọi vết nhơ của tội lỗi để chuẩn bị cho Con Chúa một nơi ngự xứng đáng; chúng con ngợi khen Chúa vì công trình yêu thương ấy. Trong chín ngày này, chúng con muốn chiêm ngắm vẻ đẹp của Mẹ Vô Nhiễm Nguyên Tội và học nơi Mẹ cách sống thánh thiện. Amen.",
+   "dias": [
+    {
+     "tema": "Được tuyển chọn từ muôn thuở",
+     "texto": "Trước khi thế giới hiện hữu, Thiên Chúa đã nghĩ đến mỗi người chúng ta bằng tình yêu. Thánh Phaolô viết rằng Chúa Cha đã chọn chúng ta trong Đức Kitô, trước khi tạo dựng vũ trụ, để chúng ta trở nên thánh thiện và tinh tuyền trước mặt Người (Ep 1,4). Đức Maria là mẫu gương hoàn hảo của ơn gọi ấy. Xin cho chúng con biết đáp lại tình thương Chúa."
+    },
+    {
+     "tema": "Đầy ơn phúc",
+     "texto": "Khi thiên thần Gabriel vào nhà Maria, người không gọi bà bằng tên, nhưng nói: “Mừng vui lên, hỡi Đấng đầy ân sủng, Đức Chúa ở cùng bà” (Lc 1,28). Đầy ơn phúc nghĩa là đầy tình yêu Thiên Chúa, không còn chỗ nào cho tội lỗi. Xin Chúa cho chúng con luôn mở lòng đón nhận ơn Chúa."
+    },
+    {
+     "tema": "Lời hứa đầu tiên",
+     "texto": "Sau tội đầu tiên, khi con người trốn Thiên Chúa, Chúa không bỏ rơi họ. Người loan báo sẽ có thù nghịch giữa con rắn và người phụ nữ, giữa dòng giống của nó và dòng giống người ấy (St 3,15). Hội Thánh nhìn thấy nơi đó lời hứa về Đức Kitô và Đức Maria. Xin cho chúng con tin tưởng rằng ơn cứu độ mạnh hơn tội lỗi."
+    },
+    {
+     "tema": "Đức tin của Hội Thánh",
+     "texto": "Qua nhiều thế kỷ, các Kitô hữu tin rằng Đức Maria được gìn giữ khỏi tội nguyên tổ. Ngày 8 tháng 12 năm 1854, Đức Giáo Hoàng Piô IX tuyên bố trọng thể đó là tín điều: ngay từ giây phút đầu thụ thai, Đức Maria đã được gìn giữ khỏi vết nhơ tội nguyên tổ, nhờ ơn Thiên Chúa và nhờ công nghiệp Chúa Giêsu. Xin cho chúng con vui mừng vì đức tin này."
+    },
+    {
+     "tema": "Trái tim trong sạch",
+     "texto": "Chúa Giêsu nói: “Phúc thay ai có tâm hồn trong sạch, vì họ sẽ được nhìn thấy Thiên Chúa” (Mt 5,8). Trong sạch không chỉ là tránh điều xấu, mà là có ý ngay lành, không giả dối, không giữ oán hận. Đức Maria là mẫu gương. Xin Chúa thanh tẩy lòng chúng con."
+    },
+    {
+     "tema": "Người nữ tỳ khiêm nhường",
+     "texto": "Đức Maria, tạo vật thánh thiện nhất, không bao giờ đặt mình trên người khác. Trước thiên thần, Mẹ tự nhận là nữ tỳ: “Này tôi là nữ tỳ của Chúa” (Lc 1,38). Trong bài ca ngợi khen, Mẹ nhìn nhận: “Chúa đã nhìn đến phận hèn mọn của nữ tỳ Ngài” (Lc 1,48). Xin cho chúng con học đức khiêm nhường nơi Mẹ."
+    },
+    {
+     "tema": "Evà mới",
+     "texto": "Các Giáo phụ so sánh Đức Maria với bà Evà. Evà nghe con rắn thì bất tuân Thiên Chúa; Maria nghe thiên thần thì vâng phục trong đức tin. Vì thế Đức Maria được gọi là Evà mới, mẹ của những ai sống theo Thiên Chúa. Xin Mẹ giúp chúng con biết vâng phục Thiên Chúa."
+    },
+    {
+     "tema": "Mẹ của tất cả chúng con",
+     "texto": "Từ trên thập giá, Chúa Giêsu nhìn Mẹ và người môn đệ yêu dấu, và nói: “Thưa Bà, đây là con của Bà”, rồi nói với người môn đệ: “Đây là Mẹ của anh” (Ga 19,26-27). Từ lúc ấy Đức Maria nhận tất cả các môn đệ làm con. Xin Mẹ chăm sóc chúng con như những người con."
+    },
+    {
+     "tema": "Dấu chỉ của hy vọng",
+     "texto": "Sách Khải Huyền nói về “một dấu lạ lớn xuất hiện trên trời: một người phụ nữ mình mặc mặt trời, chân đạp mặt trăng, đầu đội triều thiên mười hai ngôi sao” (Kh 12,1). Hội Thánh cũng nhìn thấy nơi người phụ nữ ấy hình ảnh Đức Maria. Mẹ là dấu chỉ hy vọng cho dân Chúa đang lữ hành. Xin giúp chúng con luôn ngước nhìn về trời."
+    }
+   ],
+   "oracaoFinal": "Lạy Đức Trinh Nữ Maria, Mẹ vô nhiễm nguyên tội, toàn mỹ và đầy ơn phúc, chúng con ngợi khen công trình kỳ diệu Thiên Chúa đã làm nơi Mẹ. Xin nhìn đến chúng con là những người nhiều lần vấp ngã rồi lại đứng lên. Xin giúp chúng con yêu sự trong sạch, tránh xa tội lỗi và tin tưởng vào lòng thương xót của Chúa. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Cửu nhật kính Thánh Antôn",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Lạy Thiên Chúa nhân lành, Chúa đã ban cho Thánh Antôn lòng mến yêu Lời Chúa và người nghèo; chúng con tạ ơn Chúa vì người bạn thánh thiện mà dân Chúa hết lòng yêu mến. Trong cửu nhật này, xin cho chúng con học nơi ngài biết tin tưởng nơi Chúa, phục vụ người túng thiếu và tìm kiếm Chúa trên hết mọi sự. Amen.",
+   "dias": [
+    {
+     "tema": "Fernando ở Lisbon",
+     "texto": "Thánh Antôn sinh tại Lisbon, Bồ Đào Nha, khoảng năm 1195, và được rửa tội với tên Fernando. Ngài xuất thân từ gia đình khá giả và theo học ở trường nhà thờ chính tòa. Khi còn trẻ, ngài cảm thấy Chúa gọi mình sống hoàn toàn cho Người. Xin Chúa cho chúng con biết lắng nghe tiếng Chúa gọi."
+    },
+    {
+     "tema": "Lòng can đảm của các vị tử đạo",
+     "texto": "Tại Coimbra, Fernando gặp một số tu sĩ dòng Phanxicô, những người nghèo mà vui tươi. Năm 1220, thi hài năm tu sĩ ấy, bị giết ở Maroc vì loan báo Tin Mừng, được đưa về Coimbra. Biến cố đó làm ngài xúc động sâu xa và quyết định theo con đường của họ, đổi tên là Antôn. Xin cho chúng con can đảm làm chứng cho Chúa."
+    },
+    {
+     "tema": "Khi kế hoạch thay đổi",
+     "texto": "Tu sĩ Antôn lên đường đi Maroc truyền giáo, nhưng đã ngã bệnh nặng và phải trở về. Trên đường về, một cơn bão đã đẩy con tàu dạt vào đảo Sicilia. Mọi sự không như ngài dự tính. Nhưng Thiên Chúa có kế hoạch khác. Xin cho chúng con biết tin vào Chúa khi kế hoạch của mình đổ vỡ."
+    },
+    {
+     "tema": "Ẩn mình và khiêm nhường",
+     "texto": "Năm 1221, ngài tham dự một cuộc họp lớn của các tu sĩ tại Assisi, nơi có cả Thánh Phanxicô. Không ai biết ngài là ai, cũng không biết ngài có học thức. Ngài được gửi đến một ẩn thất nhỏ ở Montepaolo, sống đời cầu nguyện và làm những việc nhỏ. Xin cho chúng con yêu sự khiêm nhường."
+    },
+    {
+     "tema": "Lời nói chạm đến tâm hồn",
+     "texto": "Một hôm, trong một buổi lễ truyền chức ở Forlì, thiếu người giảng, và các bề trên yêu cầu Antôn nói. Mọi người đều ngạc nhiên vì sự khôn ngoan và lòng nhiệt thành trong lời ngài. Từ đó ngài được sai đi giảng nhiều nơi. Xin cho chúng con biết dùng lời nói để xây dựng người khác."
+    },
+    {
+     "tema": "Bạn của Lời Chúa",
+     "texto": "Thánh Antôn thuộc Kinh Thánh đến mức như ghi khắc trong lòng. Chính Thánh Phanxicô đã viết thư cho phép ngài dạy thần học cho các tu sĩ, miễn là không làm tắt tinh thần cầu nguyện. Xin cho chúng con yêu mến Lời Chúa và đọc Kinh Thánh mỗi ngày."
+    },
+    {
+     "tema": "Cha của người nghèo",
+     "texto": "Thánh Antôn rất thương người nghèo. Trong các bài giảng, ngài bênh vực những người bị cho vay nặng lãi bóc lột và kêu gọi người giàu biết chia sẻ. Vì thế, qua nhiều thế kỷ, nảy sinh thói quen “bánh thánh Antôn” để giúp người nghèo. Xin cho chúng con biết chia sẻ với người thiếu thốn."
+    },
+    {
+     "tema": "Điều đã mất",
+     "texto": "Dân chúng cầu xin Thánh Antôn tìm lại những đồ vật bị mất. Nhưng có những mất mát lớn hơn: mất đức tin, mất bình an, mất tình bạn, mất niềm hy vọng. Xin ngài cầu cho chúng con tìm lại những điều quý nhất ấy nơi Chúa."
+    },
+    {
+     "tema": "Cái chết bình an",
+     "texto": "Kiệt sức vì lao nhọc và bệnh tật, Thánh Antôn qua đời gần Padova, Ý, ngày 13 tháng 6 năm 1231, khoảng 36 tuổi. Ngài được Đức Giáo Hoàng phong thánh chỉ chưa đầy một năm sau đó và sau này được tôn là tiến sĩ Hội Thánh. Xin cho chúng con biết chuẩn bị một cuộc sống tốt lành để có cái chết bình an."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh Antôn vinh hiển, linh mục và nhà giảng thuyết Tin Mừng, bạn của người nghèo và người khổ đau, chúng con tin tưởng cầu xin ngài. Ngài đã hết lòng yêu mến Lời Thiên Chúa, xin giúp chúng con sống Lời ấy mỗi ngày. Xin chăm sóc gia đình chúng con, những người đang tìm việc làm, người đau yếu và những ai đang cần được ủi an. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Cửu nhật kính Thánh Giuse",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Lạy Thánh Giuse vinh hiển, bạn trăm năm của Đức Trinh Nữ Maria và là người gìn giữ Chúa Giêsu, chúng con chọn ngài làm đấng bảo trợ gia đình chúng con. Ngài đã yêu thương săn sóc Con Thiên Chúa và Thánh Mẫu, xin cũng săn sóc chúng con. Trong cửu nhật này, chúng con muốn học nơi ngài sự thinh lặng, lao động và lòng tin tưởng vào Thiên Chúa. Amen.",
+   "dias": [
+    {
+     "tema": "Người công chính",
+     "texto": "Tin Mừng giới thiệu Thánh Giuse chỉ bằng một chữ: “Ông Giuse, chồng của bà, là người công chính” (Mt 1,19). Trong Kinh Thánh, người công chính là người sống theo ý Chúa, ngay thẳng và nhân hậu. Khi biết Maria mang thai, ông đã chọn hành động bằng lòng nhân từ. Xin cho chúng con biết cư xử nhân hậu với người khác."
+    },
+    {
+     "tema": "Vâng theo giấc mơ của Thiên Chúa",
+     "texto": "Trong giấc mơ, sứ thần của Chúa cho Giuse biết đứa trẻ Maria mang thai là do quyền năng Chúa Thánh Thần. Tin Mừng ghi: “Khi tỉnh giấc, ông Giuse làm như sứ thần Chúa dạy” (Mt 1,24). Ông không cãi lý, không trì hoãn. Xin cho chúng con biết vâng lời Chúa cách nhanh chóng."
+    },
+    {
+     "tema": "Bạn trăm năm của Đức Maria",
+     "texto": "Giuse đón Maria về nhà và sống với bà một tình yêu trong sáng, tôn trọng và chung thủy. Ngài là người đồng hành trong mọi giờ phút: niềm vui khi Chúa Giêsu sinh ra, những chuyến đi, những khó khăn và công việc hằng ngày. Xin cho các gia đình biết yêu thương và tôn trọng nhau."
+    },
+    {
+     "tema": "Người cha đón nhận ở Bêlem",
+     "texto": "Giuse đưa Maria đến Bêlem và tìm chỗ cho Chúa Giêsu chào đời. Không còn chỗ trong nhà trọ, ông đành chấp nhận một nơi trú ẩn nghèo nàn. Dù vậy, ông đã làm hết sức để bảo vệ mẹ con. Giuse đặt tên cho Chúa Giêsu và là người cha chăm sóc Người. Xin cho chúng con biết làm hết sức mình trong hoàn cảnh khó khăn."
+    },
+    {
+     "tema": "Người che chở trong cuộc trốn chạy",
+     "texto": "Khi vua Hêrôđê muốn giết Hài Nhi, sứ thần báo cho Giuse trong giấc mơ, và ông “trỗi dậy, ban đêm đưa Hài Nhi và mẹ Người trốn sang Ai Cập” (Mt 2,14). Đó là cuộc chạy trốn vội vã, đến một xứ lạ, ngôn ngữ khác. Xin Thánh Giuse bảo vệ những người tị nạn và những người phải xa xứ."
+    },
+    {
+     "tema": "Người thợ ở Nadarét",
+     "texto": "Trở về Nadarét, Giuse nuôi gia đình bằng công việc của mình. Người ta gọi Chúa Giêsu là “con bác thợ” (Mt 13,55). Với đôi bàn tay chai sạn, ngài kiếm bánh hằng ngày và dạy nghề cho Chúa Giêsu. Lao động lương thiện là cách phục vụ Thiên Chúa. Xin ngài cầu cho những người đang tìm việc làm."
+    },
+    {
+     "tema": "Tìm Chúa trong đền thờ",
+     "texto": "Khi Chúa Giêsu mười hai tuổi, gia đình lên Giêrusalem mừng lễ Vượt Qua. Trên đường về, họ nhận ra Hài Nhi không ở trong đoàn. Suốt ba ngày, Giuse và Maria đi tìm Người trong lo âu. Khi gặp lại, họ nghe Người nói rằng Người phải ở nơi Cha Người. Xin cho chúng con luôn tìm Chúa khi lạc xa Người."
+    },
+    {
+     "tema": "Sự thinh lặng của Thánh Giuse",
+     "texto": "Các sách Tin Mừng không ghi lại lời nào của Thánh Giuse. Ngài nói bằng chính cuộc sống: vâng phục, lao động, che chở, trung tín. Sự thinh lặng của ngài đầy lắng nghe và cầu nguyện. Chúng ta đang sống trong thời đại ồn ào, xin ngài dạy chúng con biết thinh lặng để nghe Chúa."
+    },
+    {
+     "tema": "Đấng bảo trợ Hội Thánh và ơn chết lành",
+     "texto": "Năm 1870, Đức Giáo Hoàng Piô IX tuyên bố Thánh Giuse là đấng bảo trợ Hội Thánh hoàn vũ. Như ngài đã che chở Chúa Giêsu và Đức Maria ở Nadarét, nay ngài che chở Mình Chúa Kitô là Hội Thánh. Dân Kitô hữu cũng cầu xin ngài cho được chết lành, vì ngài đã được Chúa Giêsu và Mẹ Maria ở bên cạnh. Xin cầu cho chúng con."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh Giuse, cha nuôi của Chúa Giêsu và là bạn trăm năm trinh khiết của Đức Maria, chúng con phó thác cuộc sống và gia đình cho ngài. Ngài đã biết nỗi nhọc nhằn lao động, nỗi lo âu của cuộc trốn chạy và niềm vui nhìn Chúa Giêsu lớn lên, nên ngài hiểu những khó khăn của chúng con. Xin bảo vệ gia đình chúng con, ban công ăn việc làm cho những người thất nghiệp và cho chúng con ơn chết lành. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Cửu nhật kính Thánh Giuđa Tađêô",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Lạy Chúa Giêsu, Chúa đã chọn Thánh Giuđa Tađêô làm một trong mười hai tông đồ; chúng con cảm tạ Chúa vì chứng tá đức tin ngài để lại. Trong cửu nhật này, xin cho chúng con học nơi ngài lòng trung thành, sự khiêm nhường và niềm hy vọng trong những lúc gian nan. Amen.",
+   "dias": [
+    {
+     "tema": "Được gọi trong nhóm Mười Hai",
+     "texto": "Chúa Giêsu đã thức suốt đêm cầu nguyện, rồi lúc rạng đông, Người chọn mười hai môn đệ để làm tông đồ. Trong số đó có ông Giuđa, con ông Giacôbê (Lc 6,16). Chúa gọi những người bình thường để thực hiện công trình của Người. Xin cho chúng con biết đáp lại tiếng Chúa gọi."
+    },
+    {
+     "tema": "Cái tên ít được nhắc đến",
+     "texto": "Trong nhiều thế kỷ, Thánh Giuđa Tađêô ít được nhớ đến, có lẽ vì tên ngài trùng với Giuđa Ítcariốt, kẻ đã phản bội Chúa Giêsu. Các sách Tin Mừng phân biệt ngài bằng cách gọi là Giuđa, không phải Ítcariốt. Xin cho chúng con biết sống đức tin thầm lặng và trung thành."
+    },
+    {
+     "tema": "Câu hỏi trong bữa tiệc ly",
+     "texto": "Trong bữa tiệc ly, Chúa Giêsu nói Người sẽ tỏ mình ra cho các môn đệ. Ông Giuđa, không phải Ítcariốt, hỏi: “Thưa Thầy, tại sao Thầy sắp tỏ mình ra cho chúng con, mà không tỏ mình ra cho thế gian?” (Ga 14,22). Câu hỏi thật thà ấy đã đem lại lời đáp quý giá. Xin cho chúng con biết đặt câu hỏi với Chúa trong cầu nguyện."
+    },
+    {
+     "tema": "Chứng nhân Phục Sinh",
+     "texto": "Sau cái chết của Chúa Giêsu, các tông đồ sợ hãi và đóng kín cửa. Nhưng Chúa Phục Sinh đã hiện ra và ban bình an cho họ. Thánh Giuđa cũng chứng kiến Chúa Phục Sinh và nhận Thánh Thần. Xin Chúa ban bình an cho những ai đang sợ hãi."
+    },
+    {
+     "tema": "Nhà truyền giáo",
+     "texto": "Sau lễ Hiện Xuống, các tông đồ lên đường loan báo Chúa Giêsu ở nhiều miền. Theo truyền thống, Thánh Giuđa Tađêô đã rao giảng Tin Mừng tại nhiều vùng ở Trung Đông. Các chi tiết không được biết chắc, nhưng ngài là một nhà truyền giáo can đảm. Xin cho chúng con can đảm làm chứng cho Chúa."
+    },
+    {
+     "tema": "Hãy ở lại trong tình yêu Thiên Chúa",
+     "texto": "Truyền thống Hội Thánh gán cho Thánh Giuđa bức thư ngắn mang tên ngài trong Tân Ước. Trong đó, tác giả khuyên các Kitô hữu: “Anh em hãy ở lại trong tình yêu của Thiên Chúa” (Gđ 21). Xin cho chúng con luôn ở lại trong tình yêu Chúa."
+    },
+    {
+     "tema": "Trung thành đến cùng",
+     "texto": "Theo truyền thống, Thánh Giuđa Tađêô đã hiến mạng sống vì Đức Kitô và chịu tử đạo. Các chi tiết không chắc chắn, nhưng Hội Thánh luôn kính nhớ ngài như một người bạn trung tín của Chúa. Xin cho chúng con trung thành với Chúa cho đến cùng."
+    },
+    {
+     "tema": "Hy vọng trong những việc khó",
+     "texto": "Qua thời gian, dân chúng bắt đầu cầu xin Thánh Giuđa Tađêô trong những việc khó khăn và những hoàn cảnh tưởng như bế tắc: bệnh nặng, gia đình tan vỡ, thất nghiệp, mất phương hướng. Điều đó nhắc chúng ta rằng với Thiên Chúa không có gì là tuyệt vọng. Xin cho chúng con luôn có hy vọng."
+    },
+    {
+     "tema": "Tạ ơn và tin tưởng",
+     "texto": "Khi kết thúc cửu nhật này, chúng ta hướng lòng về lòng biết ơn. Bao nhiêu lần Chúa đã cứu giúp chúng con! Nhiều ơn đã đến mà ta không để ý: một nguy hiểm được tránh, một người bạn xuất hiện đúng lúc. Xin cho chúng con biết tạ ơn và tin tưởng nơi Chúa."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh Giuđa Tađêô, tông đồ của Chúa Giêsu và người tôi tớ trung thành, chúng con tin tưởng cầu xin ngài. Ngài đã sống bên Chúa và làm chứng cho Người đến cùng, xin cầu bầu cho chúng con trong những lúc khó khăn. Xin Chúa nhận lời chúng con xin nếu đó là điều tốt cho chúng con, và ban cho chúng con ơn tin tưởng, bình an và hy vọng. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Cửu nhật kính Thánh nữ Rita Cascia",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Lạy Thiên Chúa, Chúa đã ban cho Thánh nữ Rita ơn yêu mến Chúa trong đời làm con, làm vợ, làm mẹ, làm góa phụ và làm nữ tu; chúng con cảm tạ Chúa vì gương kiên nhẫn và tha thứ của ngài. Trong cửu nhật này, xin cho chúng con học nơi Thánh nữ cách sống bình an giữa thử thách. Amen.",
+   "dias": [
+    {
+     "tema": "Tuổi thơ cầu nguyện",
+     "texto": "Thánh nữ Rita sinh khoảng năm 1381 tại Roccaporena, một làng nhỏ trên núi gần Cascia, nước Ý. Theo truyền thống, cha mẹ ngài đã lớn tuổi, và ngài lớn lên trong một gia đình đạo đức. Từ nhỏ, ngài đã yêu mến cầu nguyện. Xin cho gia đình chúng con biết cầu nguyện chung."
+    },
+    {
+     "tema": "Người vợ kiên nhẫn",
+     "texto": "Còn trẻ, Rita lập gia đình với ông Phaolô Mancini theo ý cha mẹ. Theo truyền thống, người chồng tính khí nóng nảy. Rita kiên nhẫn chịu đựng, dùng sự dịu dàng và cầu nguyện để cảm hóa ông. Xin cho những người sống trong hôn nhân khó khăn có sức mạnh và hy vọng."
+    },
+    {
+     "tema": "Người mẹ tận tụy",
+     "texto": "Rita và ông Phaolô có hai người con. Bà nuôi dạy con với tình thương và dạy con biết kính sợ Chúa. Như mọi người mẹ, bà đã đau buồn vì những lo âu và lỗi lầm của con. Xin ngài cầu cho các bà mẹ và các con."
+    },
+    {
+     "tema": "Sự tha thứ giải thoát",
+     "texto": "Một ngày kia, ông Phaolô bị giết do mối thù giữa các gia đình. Rita trở thành góa phụ và đau đớn khôn tả. Thời đó, phong tục là trả thù. Nhưng Rita đã tha thứ và xin Chúa cho các con không mang thù hận. Xin cho chúng con biết tha thứ."
+    },
+    {
+     "tema": "Người xây dựng hòa bình",
+     "texto": "Góa bụa, mất cả các con, Rita muốn vào tu viện các nữ tu Augustinô ở Cascia. Theo truyền thống, lúc đầu bà không được nhận, vì ngoài những lý do khác, các chị em sợ mối thù trong gia đình bà. Bà đã khiêm tốn cầu nguyện và góp phần đem lại hòa giải. Xin cho chúng con làm người xây dựng bình an."
+    },
+    {
+     "tema": "Đời sống trong tu viện",
+     "texto": "Trong tu viện, Rita sống khoảng bốn mươi năm cầu nguyện, lao động và vâng phục theo luật Thánh Augustinô. Ngài sống đơn sơ, tin cậy, và làm những việc nhỏ với tình yêu. Xin cho chúng con biết sống trung thành trong những điều nhỏ bé."
+    },
+    {
+     "tema": "Chiếc gai của thập giá",
+     "texto": "Thánh nữ Rita rất sùng kính cuộc Thương khó của Chúa Giêsu. Theo truyền thống, sau khi nghe một bài giảng về những đau khổ của Chúa, trong lúc cầu nguyện ngài nhận được một vết thương nơi trán, như chiếc gai của mão gai, và mang nó nhiều năm. Xin cho chúng con biết kết hiệp đau khổ của mình với Chúa."
+    },
+    {
+     "tema": "Đóa hồng giữa mùa đông",
+     "texto": "Theo truyền thống, trong những ngày cuối đời, lúc đang bệnh, Thánh nữ Rita nhờ một người thân hái cho mình một bông hồng và hai quả sung ở khu vườn cũ, dù đang là mùa đông. Người ấy tìm thấy chúng. Dấu hiệu nhắc rằng với Chúa không gì là không thể. Xin cho chúng con tin tưởng."
+    },
+    {
+     "tema": "Thánh nữ của những điều khó",
+     "texto": "Thánh nữ Rita qua đời ngày 22 tháng 5 năm 1457 tại tu viện Cascia. Từ đó nhiều người đến viếng mộ ngài. Ngài được Đức Giáo Hoàng Lêô XIII phong thánh năm 1900. Nhiều người cầu xin ngài trong những hoàn cảnh khó khăn. Xin cho chúng con tin cậy nơi Chúa."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh nữ Rita Cascia, người vợ, người mẹ, người góa phụ và nữ tu, ngài đã biết những niềm vui và nỗi đau của cuộc sống, chúng con tin tưởng đến với ngài. Ngài đã tha thứ và gieo bình an, xin giúp chúng con tha thứ cho người làm đau chúng con. Xin cầu cho gia đình chúng con được hòa thuận, cho người đau yếu, người đang bị thử thách và cho chúng con luôn trung thành với Chúa. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Cửu nhật kính Đức Mẹ Ban Ơn (Mề đay Nhiệm Mầu)",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "Lạy Mẹ Maria vô nhiễm nguyên tội, xin cầu cho chúng con là những người chạy đến cùng Mẹ. Lạy Mẹ Thiên Chúa và là Mẹ chúng con, Mẹ đã muốn nhắc thế giới về tình thương và sự chuyển cầu của Mẹ, xin ban cho chúng con lòng tin tưởng. Trong cửu nhật này chúng con muốn hiểu hơn dấu chỉ của Mẹ và sống theo Tin Mừng. Amen.",
+   "dias": [
+    {
+     "tema": "Cô bé mồ côi mẹ",
+     "texto": "Catherine Labouré sinh năm 1806 trong một gia đình nông dân ở nước Pháp. Khi cô lên chín, mẹ cô qua đời. Người ta kể rằng trong thời gian đau buồn ấy, cô đã nhờ Đức Mẹ làm mẹ mình. Xin Đức Mẹ là mẹ của những ai mất mẹ hoặc cảm thấy cô đơn."
+    },
+    {
+     "tema": "Người Mẹ đến gặp",
+     "texto": "Năm 1830, tại Paris, trong nhà nguyện của các nữ tử Bác Ái ở đường du Bac, nữ tu trẻ Catherine đã thấy Đức Mẹ. Theo lời kể của chị, Mẹ nói rằng Thiên Chúa muốn giao cho chị một sứ mạng. Xin cho chúng con biết đón nhận sứ mạng Chúa trao."
+    },
+    {
+     "tema": "Đôi tay đầy ân sủng",
+     "texto": "Ngày 27 tháng 11 năm 1830, theo lời kể, Thánh nữ Catherine thấy Đức Mẹ giang tay, từ đó có những tia sáng tỏa ra. Mẹ giải thích rằng những tia sáng ấy là các ơn Mẹ ban cho những ai xin. Xin cho chúng con biết xin ơn với lòng tin tưởng."
+    },
+    {
+     "tema": "Vô nhiễm nguyên tội",
+     "texto": "Quanh hình ảnh mà Catherine thấy có những chữ: “Lạy Mẹ Maria vô nhiễm nguyên tội, xin cầu cho chúng con là những người chạy đến cùng Mẹ”. Hai mươi bốn năm sau, năm 1854, Hội Thánh tuyên bố tín điều Đức Mẹ vô nhiễm nguyên tội. Xin cho chúng con yêu mến sự thánh thiện."
+    },
+    {
+     "tema": "Chiến thắng sự dữ",
+     "texto": "Trong hình ảnh trên mề đay, Đức Mẹ đứng trên quả địa cầu, chân đạp đầu con rắn. Đó là gợi nhớ lời Thiên Chúa hứa ngay từ đầu rằng sự dữ sẽ bị đánh bại. Xin cho chúng con tin vào chiến thắng của Chúa."
+    },
+    {
+     "tema": "Dưới chân thập giá",
+     "texto": "Ở mặt sau mề đay có chữ M, chữ đầu của Maria, nối liền với thập giá. Dấu này nhắc rằng Đức Mẹ luôn kết hiệp với Chúa Giêsu, từ Bêlem đến Canvê. Xin cho chúng con biết đứng bên những ai đang đau khổ."
+    },
+    {
+     "tema": "Hai trái tim",
+     "texto": "Dưới chữ M có hai trái tim: Trái Tim Chúa Giêsu bọc gai và Trái Tim Đức Maria bị gươm đâm. Đó là dấu chỉ tình yêu và đau khổ chung của Mẹ con. Xin cho chúng con biết yêu thương và chia sẻ nỗi đau của nhau."
+    },
+    {
+     "tema": "Mười hai ngôi sao",
+     "texto": "Quanh chữ M và hai trái tim có mười hai ngôi sao. Chúng gợi nhớ đến mười hai tông đồ, nền tảng của Hội Thánh, và người phụ nữ được mô tả trong sách Khải Huyền. Xin cho chúng con yêu mến Hội Thánh."
+    },
+    {
+     "tema": "Một dấu chỉ, không phải bùa hộ mệnh",
+     "texto": "Mề đay được đúc năm 1832 và nhanh chóng lan rộng trong một trận dịch nặng tại Paris. Có nhiều ơn được cho là nhờ sự chuyển cầu của Đức Mẹ. Mề đay không phải bùa phép, nhưng là dấu chỉ của đức tin và lòng tin cậy. Xin cho chúng con mang dấu ấy với lòng thành."
+    }
+   ],
+   "oracaoFinal": "Lạy Đức Mẹ Ban Ơn, Mẹ Chúa Giêsu và là Mẹ chúng con, chúng con đầy lòng tin tưởng đứng trước Mẹ. Xin giang đôi tay Mẹ trên chúng con, trên gia đình chúng con, trên người đau yếu và những ai đang gặp khó khăn. Xin cho chúng con biết cầu nguyện, sống bác ái và luôn trung thành với Chúa Giêsu. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Cửu nhật kính Đức Mẹ Núi Camêlô",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Lạy Đức Trinh Nữ Maria, Mẹ Núi Camêlô, Mẹ và chị của mọi người ao ước sống trong sự hiện diện của Thiên Chúa, chúng con đặt mình dưới sự che chở của Mẹ. Xin mặc cho chúng con tinh thần cầu nguyện và khiêm nhường của Mẹ. Amen.",
+   "dias": [
+    {
+     "tema": "Núi Camêlô",
+     "texto": "Camêlô là một ngọn núi ở Đất Thánh, gần biển, nổi tiếng trong Kinh Thánh vì vẻ đẹp và vì là nơi cầu nguyện. Tại đó, ngôn sứ Êlia đã đưa dân trở lại với Thiên Chúa. Xin cho chúng con có thời gian cầu nguyện mỗi ngày."
+    },
+    {
+     "tema": "Đám mây nhỏ",
+     "texto": "Sau một mùa hạn hán dài, Êlia lên đỉnh Camêlô và cầu nguyện, mặt úp giữa hai đầu gối. Ông sai người đầy tớ nhìn ra biển bảy lần, và lần thứ bảy thấy một đám mây nhỏ bằng bàn tay. Truyền thống thấy nơi đó hình ảnh của Đức Maria. Xin cho chúng con biết kiên trì cầu nguyện."
+    },
+    {
+     "tema": "Các ẩn sĩ Camêlô",
+     "texto": "Cuối thế kỷ XII, một số Kitô hữu đã đến lập ẩn thất trên núi Camêlô, theo gương ngôn sứ Êlia. Họ sống cầu nguyện, thinh lặng và dâng mình cho Đức Maria. Đó là khởi đầu của dòng Camêlô. Xin cho chúng con yêu mến sự thinh lặng."
+    },
+    {
+     "tema": "Đức Maria, bậc thầy cầu nguyện",
+     "texto": "Các tu sĩ Camêlô luôn nhìn Đức Maria là mẫu gương của đời cầu nguyện. Tin Mừng nói rằng Mẹ “ghi nhớ tất cả những điều ấy và suy đi nghĩ lại trong lòng” (Lc 2,19). Xin Mẹ dạy chúng con cầu nguyện."
+    },
+    {
+     "tema": "Tấm áo của Đức Mẹ",
+     "texto": "Áo đức bà là một phần y phục của các tu sĩ Camêlô, một mảnh vải khoác trên vai. Qua thời gian, Hội Thánh cho phép cả giáo dân đeo áo đức bà nhỏ như dấu chỉ lòng sùng kính Mẹ. Xin cho chúng con sống thuộc về Mẹ."
+    },
+    {
+     "tema": "Một cam kết sống",
+     "texto": "Áo đức bà là một á bí tích, nghĩa là dấu chỉ thánh được Hội Thánh chuẩn nhận, giúp ta mở lòng đón nhận ơn Chúa. Đó không phải là bùa phép, nhưng là lời nhắc sống đức tin và bác ái. Xin cho chúng con sống đúng với dấu mang."
+    },
+    {
+     "tema": "Các thánh Camêlô",
+     "texto": "Gia đình Camêlô đã cho Hội Thánh nhiều vị thánh. Thánh nữ Têrêsa Avila, thế kỷ XVI, đã cải tổ đời sống Camêlô và dạy rằng cầu nguyện là trò chuyện với Đấng ta biết là yêu thương ta. Thánh Gioan Thánh Giá và Thánh nữ Têrêsa Hài Đồng Giêsu cũng thuộc dòng. Xin cho chúng con noi gương các ngài."
+    },
+    {
+     "tema": "Hoa Camêlô",
+     "texto": "Các tu sĩ Camêlô gọi Đức Maria là Hoa Camêlô và Sao Biển. Hoa vì Mẹ là người đẹp nhất trong mọi tạo vật, hoàn toàn trong sạch và đầy ơn phúc. Sao vì Mẹ soi đường cho những ai đi biển cuộc đời. Xin Mẹ dẫn chúng con đến Chúa Giêsu."
+    },
+    {
+     "tema": "Hướng tới cuộc gặp gỡ với Thiên Chúa",
+     "texto": "Truyền thống Camêlô luôn phó thác cho Đức Maria giờ chết và việc thanh luyện các linh hồn. Các tín hữu mang áo đức bà xin Mẹ nâng đỡ khi lâm chung. Xin cho chúng con ở trong tay Mẹ lúc ấy."
+    }
+   ],
+   "oracaoFinal": "Lạy Đức Mẹ Núi Camêlô, Mẹ và Hoa Camêlô, chúng con tin cậy sự che chở của Mẹ. Mẹ đã ghi nhớ mọi sự trong lòng, xin dạy chúng con biết cầu nguyện và lắng nghe Chúa. Xin gìn giữ gia đình chúng con, xin nâng đỡ chúng con trong giờ lâm chung và xin cầu cho các linh hồn nơi luyện ngục. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Cửu nhật kính Đức Mẹ Fatima",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Lạy Đức Trinh Nữ Maria, Đức Mẹ Fatima, Nữ Vương Mân Côi, Mẹ đã đến thăm ba trẻ nhỏ đơn sơ để kêu gọi thế giới cầu nguyện và hoán cải; xin cho chúng con biết lắng nghe sứ điệp của Mẹ. Trong cửu nhật này, chúng con muốn đọc kinh Mân Côi và sống theo Tin Mừng. Amen.",
+   "dias": [
+    {
+     "tema": "Ba trẻ chăn chiên",
+     "texto": "Năm 1917, tại một làng nghèo ở Bồ Đào Nha tên là Fatima, ba đứa trẻ đang chăn cừu: Lucia mười tuổi, cùng hai người em họ là Phanxicô chín tuổi và Giaxinta bảy tuổi. Thiên Chúa chọn những người nhỏ bé để chuyển sứ điệp. Xin cho chúng con có tâm hồn thơ trẻ."
+    },
+    {
+     "tema": "Đừng sợ",
+     "texto": "Ngày 13 tháng 5 năm 1917, tại Cova da Iria, các trẻ thấy một Bà mặc áo trắng, rực rỡ hơn mặt trời. Theo lời kể của Lucia, Bà bảo các em đừng sợ và xin các em trở lại nơi ấy vào ngày 13 mỗi tháng. Xin cho chúng con vượt qua nỗi sợ nhờ tin vào Chúa."
+    },
+    {
+     "tema": "Kinh Mân Côi mỗi ngày",
+     "texto": "Trong mọi lần hiện ra, Đức Mẹ xin đọc kinh Mân Côi mỗi ngày để cầu cho hòa bình thế giới và chiến tranh chấm dứt. Hôm nay, chúng ta xin cho gia đình chúng con giữ thói quen đọc kinh Mân Côi."
+    },
+    {
+     "tema": "Hoán cải và sám hối",
+     "texto": "Sứ điệp Fatima nhắc lại lời kêu gọi của Tin Mừng: “Anh em hãy sám hối và tin vào Tin Mừng” (Mc 1,15). Đức Mẹ xin cầu nguyện và hy sinh để cầu cho người có tội. Xin cho chúng con biết hy sinh nhỏ vì người khác."
+    },
+    {
+     "tema": "Trái Tim Vô Nhiễm",
+     "texto": "Tại Fatima, Đức Mẹ nói về Trái Tim Vô Nhiễm của Mẹ và xin các tín hữu dâng mình cho Trái Tim ấy. Trái Tim Mẹ là tình yêu người mẹ, hoàn toàn thuộc về Chúa. Xin cho chúng con noi gương Mẹ."
+    },
+    {
+     "tema": "Thánh Phanxicô Marto",
+     "texto": "Phanxicô là cậu bé trầm lặng, thích cầu nguyện một mình. Sau các lần hiện ra, em muốn trên hết là an ủi Chúa, Đấng mà em thấy buồn vì tội lỗi người ta. Em qua đời năm 1919 và được Hội Thánh phong thánh năm 2017. Xin cho chúng con biết an ủi Chúa bằng việc lành."
+    },
+    {
+     "tema": "Thánh nữ Giaxinta Marto",
+     "texto": "Giaxinta là người nhỏ nhất trong ba em, vui tươi và đầy sức sống. Sau các lần hiện ra, em trở nên rất quảng đại, thương xót những người có tội và cầu nguyện nhiều cho họ. Em qua đời năm 1920 và cũng được phong thánh năm 2017. Xin cho chúng con có lòng thương xót."
+    },
+    {
+     "tema": "Lucia, lòng trung thành lâu dài",
+     "texto": "Lucia sống nhiều năm sau hai người em họ. Chị vào dòng tu, sau đó là nữ tu Camêlô ở Coimbra, nơi chị sống cầu nguyện cho đến khi qua đời năm 2005. Chị là chứng nhân của sứ điệp Fatima suốt đời. Xin cho chúng con biết trung thành lâu dài."
+    },
+    {
+     "tema": "Dấu chỉ và bình an",
+     "texto": "Ngày 13 tháng 10 năm 1917, một đám đông lớn tụ họp tại Cova da Iria trong mưa. Nhiều nhân chứng kể rằng mặt trời dường như xoay chuyển. Hội Thánh nhìn thấy trong đó một dấu chỉ để nhắc mọi người trở về với Chúa và cầu nguyện cho hòa bình. Xin cho chúng con là người xây dựng bình an."
+    }
+   ],
+   "oracaoFinal": "Lạy Đức Trinh Nữ rất thánh, Mẹ Thiên Chúa và là Mẹ chúng con, tại Fatima Mẹ đã xin chúng con cầu nguyện, sám hối và hoán cải; chúng con cảm tạ tình yêu người mẹ của Mẹ. Xin giúp chúng con lần hạt mỗi ngày, cầu cho hòa bình thế giới, cho người có tội và cho các linh hồn trong luyện ngục. Xin dẫn chúng con đến với Chúa Giêsu. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Cửu nhật kính Thánh Tâm Chúa Giêsu",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Lạy Chúa Giêsu, Chúa đã yêu thương chúng con đến cùng và tỏ cho chúng con Trái Tim rộng mở của Chúa; chúng con đứng đây trước mặt Chúa. Trong cửu nhật này, chúng con muốn hiểu thêm tình yêu của Chúa, đáp lại tình ấy bằng lòng mến và sống như Chúa dạy. Amen.",
+   "dias": [
+    {
+     "tema": "Cạnh sườn bị đâm thâu",
+     "texto": "Khi Chúa Giêsu đã chết trên thập giá, “một người lính lấy giáo đâm vào cạnh sườn Người, tức thì có máu và nước chảy ra” (Ga 19,34). Các thánh thấy nơi đó nguồn mạch ơn cứu độ và các bí tích. Trái Tim Chúa mở ra cho mọi người. Xin cho chúng con biết đến với Chúa."
+    },
+    {
+     "tema": "Hiền lành và khiêm nhường",
+     "texto": "Chúa Giêsu nói: “Anh em hãy đến với tôi, tất cả những ai đang vất vả mang gánh nặng, tôi sẽ cho nghỉ ngơi bồi dưỡng. Hãy học với tôi, vì tôi có lòng hiền lành và khiêm nhường” (Mt 11,28-29). Xin cho trái tim chúng con nên giống Trái Tim Chúa."
+    },
+    {
+     "tema": "Lòng thương xót đám đông",
+     "texto": "Tin Mừng kể rằng Chúa Giêsu thấy đám đông thì “chạnh lòng thương, vì họ bơ vơ lạc lõng như bầy chiên không người chăn” (Mt 9,36). Trái Tim Chúa luôn thương xót những ai đau khổ. Xin cho chúng con biết thương người như Chúa."
+    },
+    {
+     "tema": "Mục tử nhân lành",
+     "texto": "Chúa Giêsu giới thiệu Người là mục tử nhân lành: “Tôi là mục tử nhân lành. Mục tử nhân lành hy sinh mạng sống mình cho đàn chiên” (Ga 10,11). Người biết từng con chiên bằng tên. Xin Chúa tìm kiếm và đưa chúng con về khi lạc lối."
+    },
+    {
+     "tema": "Người Cha ra đón",
+     "texto": "Để cho thấy Trái Tim Thiên Chúa như thế nào, Chúa Giêsu kể dụ ngôn người con đi xa phung phí hết của. Khi anh trở về, “anh còn ở đằng xa, cha anh đã trông thấy, chạnh lòng thương, chạy ra ôm choàng lấy cổ anh và hôn lấy hôn để” (Lc 15,20). Xin cho chúng con tin vào lòng thương xót của Cha."
+    },
+    {
+     "tema": "Trái Tim trong Thánh Thể",
+     "texto": "Đêm bị nộp, Chúa Giêsu cầm bánh và nói: “Đây là mình Thầy, hiến tế vì anh em” (Lc 22,19). Trong Bí tích Thánh Thể, Trái Tim Chúa vẫn đập vì chúng ta. Xin cho chúng con yêu mến Thánh Thể."
+    },
+    {
+     "tema": "Thánh nữ Margarita Maria",
+     "texto": "Vào thế kỷ XVII, tại nước Pháp, Thánh nữ Margarita Maria Alacoque, nữ tu dòng Thăm Viếng, đã nhận được những mạc khải trong đó Chúa Giêsu tỏ Trái Tim Người, đầy yêu thương nhưng bị lãng quên. Từ đó lòng sùng kính Thánh Tâm lan rộng khắp Hội Thánh. Xin cho chúng con đáp lại tình Chúa."
+    },
+    {
+     "tema": "An ủi và đền tạ",
+     "texto": "Đền tạ nghĩa là dâng tình yêu ở nơi từng có sự thờ ơ, lấy điều thiện sửa lại điều ác đã làm. Khi thấy thế giới bị thương tích vì bạo lực, chúng ta xin Chúa chữa lành bằng lòng thương xót. Xin cho chúng con biết đền tạ bằng cầu nguyện và việc lành."
+    },
+    {
+     "tema": "Tin tưởng và dâng mình",
+     "texto": "Nhiều gia đình có hình Thánh Tâm Chúa Giêsu trong nhà và đã dâng mình cho Thánh Tâm. Dâng mình là nói: lạy Chúa, ngôi nhà này thuộc về Chúa, gia đình chúng con thuộc về Chúa. Xin cho gia đình chúng con thuộc về Chúa."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh Tâm Chúa Giêsu, nguồn mạch sự sống và sự thánh thiện, chúng con đặt niềm tin nơi Chúa. Chúa đón nhận những người mệt mỏi và nặng nề, xin an ủi những ai đau khổ, chữa lành người đau yếu và nối lại những gì đã bị chia cắt. Xin làm cho trái tim chúng con nên giống Trái Tim Chúa. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Cửu nhật kính Chúa Thánh Thần",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Lạy Chúa Thánh Thần, xin ngự đến, xin đổ đầy lòng các tín hữu của Chúa và nhóm lên trong họ ngọn lửa tình yêu của Chúa. Như các tông đồ hiệp nhất với Đức Maria trong nhà Tiệc Ly, trong chín ngày này chúng con muốn cầu nguyện và chờ đón Chúa. Amen.",
+   "dias": [
+    {
+     "tema": "Cùng với Đức Maria trong nhà Tiệc Ly",
+     "texto": "Sau khi Chúa Giêsu lên trời, các tông đồ trở về Giêrusalem và họp nhau ở phòng cao. “Tất cả các ông đều một lòng kiên trì cầu nguyện, cùng với mấy người phụ nữ, với bà Maria thân mẫu Đức Giêsu” (Cv 1,14). Xin cho chúng con biết cầu nguyện chung với nhau."
+    },
+    {
+     "tema": "Ơn khôn ngoan",
+     "texto": "Ngôn sứ Isaia loan báo Thánh Thần của Chúa sẽ ngự trên Đấng Mêsia: Thần khí khôn ngoan và minh mẫn, Thần khí mưu lược và dũng mãnh, Thần khí hiểu biết và kính sợ Đức Chúa (Is 11,2). Ơn khôn ngoan giúp ta nếm biết điều Chúa muốn. Xin ban cho chúng con ơn khôn ngoan."
+    },
+    {
+     "tema": "Ơn hiểu biết",
+     "texto": "Ơn hiểu biết giúp ta thấu hiểu từ bên trong các chân lý đức tin. Không phải là giải thích mọi sự, nhưng là nhận ra ý nghĩa sâu xa của Lời Chúa. Xin Chúa Thánh Thần mở trí chúng con."
+    },
+    {
+     "tema": "Ơn lo liệu",
+     "texto": "Mỗi ngày chúng ta phải quyết định những việc lớn nhỏ: nói gì, làm gì, đi đường nào. Ơn lo liệu giúp ta chọn đúng theo ý Chúa. Xin Chúa Thánh Thần soi sáng chúng con khi nghi ngại."
+    },
+    {
+     "tema": "Ơn sức mạnh",
+     "texto": "Trước lễ Hiện Xuống, các tông đồ sợ hãi. Sau khi nhận Chúa Thánh Thần, ông Phêrô đã rao giảng về Chúa Giêsu trước đám đông mà không sợ (Cv 2). Xin ban cho chúng con sức mạnh để làm chứng và vượt qua thử thách."
+    },
+    {
+     "tema": "Ơn thông biết",
+     "texto": "Ơn thông biết giúp ta nhìn các tạo vật và biến cố dưới ánh sáng của Thiên Chúa. Nó dạy ta dùng của cải thế gian cho đúng, không bị ràng buộc vào chúng. Xin cho chúng con nhìn mọi sự như Chúa nhìn."
+    },
+    {
+     "tema": "Ơn đạo đức",
+     "texto": "Ơn đạo đức đánh thức nơi chúng ta tình con thảo với Thiên Chúa. Nhờ Thánh Thần, chúng ta có thể gọi Thiên Chúa là Cha cách tin tưởng. Thánh Phaolô viết: “Thần Khí của Thiên Chúa chính là Thần Khí làm cho anh em nên nghĩa tử, và nhờ đó chúng ta kêu lên: Áp-ba, Cha ơi” (Rm 8,15). Xin cho chúng con cầu nguyện với lòng mến."
+    },
+    {
+     "tema": "Ơn kính sợ Chúa",
+     "texto": "Kính sợ Chúa không phải là sợ Chúa. Đó là lòng tôn trọng đầy yêu mến của người nhận ra sự cao cả của Chúa và không muốn xúc phạm Người, như đứa con không muốn làm buồn cha. Xin cho chúng con yêu mến và tôn kính Chúa."
+    },
+    {
+     "tema": "Hoa trái của Thánh Thần",
+     "texto": "Khi Chúa Thánh Thần ngự trong ta, đời ta sinh hoa trái. Thánh Phaolô kể: “bác ái, hoan lạc, bình an, nhẫn nhục, nhân hậu, từ tâm, trung tín, hiền hòa, tiết độ” (Gl 5,22-23). Xin cho đời chúng con sinh những hoa trái ấy."
+    }
+   ],
+   "oracaoFinal": "Lạy Chúa Thánh Thần, Tình yêu của Chúa Cha và Chúa Con, xin ngự đến trong lòng chúng con. Xin ban sự khôn ngoan để chúng con nhìn như Chúa nhìn, sức mạnh trong thử thách, sự an ủi trong đau buồn. Xin làm cho chúng con nên nhà truyền giáo can đảm và nên người xây dựng hiệp nhất. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Cửu nhật kính Thánh Micae Tổng lãnh Thiên thần",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Lạy Thiên Chúa toàn năng, Chúa đã dựng nên các thiên thần để ngợi khen Chúa và phục vụ ơn cứu độ của loài người; chúng con cảm tạ Chúa vì sự che chở của Thánh Micae Tổng lãnh Thiên thần. Xin cho chúng con, nhờ lời ngài cầu bầu, luôn trung thành với Chúa. Amen.",
+   "dias": [
+    {
+     "tema": "Ai bằng Thiên Chúa?",
+     "texto": "Tên Micae trong tiếng Do Thái có nghĩa là “Ai bằng Thiên Chúa?”. Đó vừa là câu hỏi vừa là lời tuyên xưng đức tin: không ai sánh bằng Thiên Chúa. Sự kiêu ngạo của quỷ dữ là muốn ngang hàng với Thiên Chúa. Xin cho chúng con khiêm nhường."
+    },
+    {
+     "tema": "Cuộc chiến chống sự dữ",
+     "texto": "Sách Khải Huyền mô tả một cuộc chiến trên trời: “Thánh Micae cùng các thiên sứ của ngài giao chiến với con rồng” (Kh 12,7). Con rồng tượng trưng cho ma quỷ. Xin cho chúng con can đảm chống lại cám dỗ."
+    },
+    {
+     "tema": "Đấng bảo vệ dân Chúa",
+     "texto": "Trong sách Đaniel, Thánh Micae được gọi là “vị thủ lãnh cao cả, đứng ra bênh đỡ con cái dân ngươi” (Đn 12,1). Từ Cựu Ước, ngài được xem là người bảo vệ dân Chúa. Xin ngài che chở Hội Thánh."
+    },
+    {
+     "tema": "Vững vàng mà không hận thù",
+     "texto": "Thư của Thánh Giuđa kể rằng khi tranh luận với ma quỷ, tổng lãnh thiên thần Micae không dùng lời lăng mạ, nhưng chỉ nói: “Xin Chúa quở trách ngươi!” (Gđ 9). Xin cho chúng con kiên vững trong sự thật mà không có lòng thù ghét."
+    },
+    {
+     "tema": "Những người phục vụ Thiên Chúa",
+     "texto": "Các thiên thần là những tạo vật thiêng liêng do Thiên Chúa dựng nên. Thư gửi tín hữu Do Thái nói họ là “các thần khí phục vụ, được sai đi giúp những người sẽ được hưởng ơn cứu độ” (Dt 1,14). Xin cho chúng con biết phục vụ như thiên thần."
+    },
+    {
+     "tema": "Thánh Gabriel, sứ giả",
+     "texto": "Ngày 29 tháng 9, Hội Thánh cũng mừng các tổng lãnh thiên thần Gabriel và Raphael. Gabriel là sứ giả của những tin mừng lớn của Thiên Chúa; ngài đã truyền tin cho ông Dacaria và cho Đức Maria. Xin cho chúng con biết đón nhận tin mừng."
+    },
+    {
+     "tema": "Thánh Raphael, người bạn đường",
+     "texto": "Sách Tôbia kể rằng tổng lãnh thiên thần Raphael đã đồng hành với chàng Tôbia trong một chuyến đi dài, bảo vệ, khuyên bảo và giúp chữa lành mắt cho cha chàng. Xin ngài đồng hành với chúng con trên mọi nẻo đường."
+    },
+    {
+     "tema": "Các thiên thần bản mệnh",
+     "texto": "Chúa Giêsu nói về các trẻ nhỏ: “Thiên thần của chúng trên trời luôn luôn được nhìn tận mặt Cha Thầy, Đấng ngự trên trời” (Mt 18,10). Hội Thánh dạy rằng mỗi người đều có một thiên thần bản mệnh gìn giữ. Xin cho chúng con biết biết ơn thiên thần bản mệnh."
+    },
+    {
+     "tema": "Trong giờ chúng con lâm chung",
+     "texto": "Truyền thống Hội Thánh luôn xin Thánh Micae đưa các linh hồn đến với Thiên Chúa trong giờ lâm chung. Xin ngài đồng hành với chúng con trong giờ ấy."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh Micae Tổng lãnh Thiên thần, xin bênh đỡ chúng con trong cuộc chiến đấu; xin là nơi nương náu chúng con chống lại sự độc ác và mưu chước của ma quỷ. Xin giúp chúng con luôn trung thành với Chúa, bảo vệ gia đình và Hội Thánh, và dẫn chúng con đến vinh quang đời đời. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Cửu nhật kính Thánh nữ Têrêsa Hài Đồng Giêsu",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Lạy Thiên Chúa là Cha chúng con, Chúa tỏ những điều kín nhiệm Nước Chúa cho những người bé mọn; chúng con cảm tạ Chúa vì Thánh nữ Têrêsa Hài Đồng Giêsu, người đã chỉ cho chúng con con đường thơ ấu thiêng liêng. Xin cho chúng con học nơi ngài biết yêu thương trong những việc nhỏ. Amen.",
+   "dias": [
+    {
+     "tema": "Một gia đình thánh thiện",
+     "texto": "Têrêsa Martin sinh ngày 2 tháng 1 năm 1873 tại Alençon, nước Pháp. Cô là con út trong chín người con, trong đó có năm cô con gái đến tuổi trưởng thành. Cha mẹ cô sau này được Hội Thánh tôn phong hiển thánh. Xin cho các gia đình chúng con nên nơi thánh thiện."
+    },
+    {
+     "tema": "Nỗi đau và nụ cười",
+     "texto": "Khi Têrêsa lên bốn, mẹ cô qua đời vì bệnh ung thư. Gia đình chuyển đến Lisieux, và cô bé vốn vui tươi trở nên rất nhạy cảm, hay khóc. Chúa đã dần chữa lành cô. Xin cho chúng con vượt qua những nỗi đau tuổi thơ."
+    },
+    {
+     "tema": "Ơn đêm Giáng Sinh",
+     "texto": "Têrêsa kể rằng đêm Giáng Sinh năm 1886, khi từ nhà thờ về, cô nghe cha có một lời nhận xét mệt mỏi về quà tặng. Trước đây cô sẽ khóc, nhưng lần ấy cô nén được và vui vẻ. Cô nói đó là ơn Chúa Giêsu làm cho cô mạnh mẽ. Xin cho chúng con được ơn trưởng thành."
+    },
+    {
+     "tema": "Vào Camêlô năm mười lăm tuổi",
+     "texto": "Têrêsa ao ước vào dòng Camêlô ở Lisieux, nơi đã có hai chị cô, nhưng cô còn quá trẻ. Cô cùng cha đi Rôma và trong một buổi yết kiến đã xin Đức Giáo Hoàng cho phép. Cuối cùng cô được vào dòng khi mới mười lăm tuổi. Xin cho chúng con kiên trì trong ơn gọi."
+    },
+    {
+     "tema": "Con đường nhỏ",
+     "texto": "Têrêsa cảm thấy mình quá nhỏ bé để nên thánh như các thánh lớn. Rồi cô khám phá ra điều cô gọi là con đường nhỏ: lòng tin tưởng của đứa con vào vòng tay Cha. Xin cho chúng con biết phó thác như trẻ nhỏ."
+    },
+    {
+     "tema": "Những việc nhỏ với tình yêu",
+     "texto": "Trong tu viện, đời Têrêsa đơn giản và khuất kín: cầu nguyện, làm việc, sống với các chị em. Cô tìm cách biến từng cử chỉ nhỏ thành hành động yêu thương. Xin cho chúng con làm mọi việc nhỏ với tình yêu."
+    },
+    {
+     "tema": "Bổn mạng các nhà truyền giáo",
+     "texto": "Têrêsa không bao giờ ra khỏi tu viện sau khi vào, nhưng cô có tâm hồn truyền giáo. Cô cầu nguyện và dâng hy sinh cho các nhà truyền giáo, và còn trao đổi thư từ với họ. Hội Thánh đã tôn ngài làm bổn mạng các xứ truyền giáo. Xin cho chúng con có tinh thần truyền giáo."
+    },
+    {
+     "tema": "Đêm tối của đức tin",
+     "texto": "Trong một năm rưỡi cuối đời, Têrêsa bị bệnh lao và đau đớn nhiều. Bên cạnh đó, cô trải qua một thử thách nội tâm lớn: cảm thấy tối tăm trong đức tin. Dù vậy, cô vẫn kiên trì yêu mến. Xin cho những người đang gặp tối tăm được ánh sáng."
+    },
+    {
+     "tema": "Làm điều lành trên mặt đất",
+     "texto": "Ít lâu trước khi qua đời, Têrêsa nói muốn dành thiên đàng của mình để làm điều lành trên mặt đất. Vì thế dân chúng hình dung ngài rắc những cánh hoa hồng ân sủng xuống thế gian. Ngài mất năm 1897, khi mới 24 tuổi, và về sau được tôn là tiến sĩ Hội Thánh. Xin ngài cầu bầu cho chúng con."
+    }
+   ],
+   "oracaoFinal": "Lạy Thánh nữ Têrêsa Hài Đồng Giêsu, ngài đã trở nên bé nhỏ để vào Nước Trời, chúng con tin tưởng cầu xin ngài. Ngài đã khám phá ra rằng tình yêu có thể biến mọi sự nhỏ bé thành lớn lao, xin giúp chúng con yêu mến Chúa trong những việc hằng ngày. Xin cầu cho các nhà truyền giáo, người đau yếu và những ai đang tối tăm. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Cửu nhật kính Thánh Phanxicô Assisi",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Lạy Chúa Giêsu, Chúa đã gọi Thánh Phanxicô Assisi sống Tin Mừng cách đơn sơ và vui tươi; chúng con cảm tạ Chúa vì gương nghèo khó, hòa bình và yêu thương mọi tạo vật của ngài. Trong cửu nhật này, xin cho chúng con học nơi ngài biết theo Chúa cách đơn sơ. Amen.",
+   "dias": [
+    {
+     "tema": "Chàng trai mơ ước vinh quang",
+     "texto": "Phanxicô sinh tại Assisi, nước Ý, khoảng năm 1181, con một thương gia giàu có buôn vải. Thời trẻ, ngài thích tiệc tùng, quần áo sang trọng và mơ ước trở thành hiệp sĩ vinh quang. Nhưng Chúa có kế hoạch khác. Xin cho chúng con biết để Chúa hướng dẫn ước mơ của mình."
+    },
+    {
+     "tema": "Hãy sửa lại nhà Cha",
+     "texto": "Các tiểu sử đầu tiên kể rằng khi cầu nguyện trong nhà thờ nhỏ Thánh Đamianô đang đổ nát, ngài nghe thánh giá nói: “Phanxicô, con hãy đi sửa lại nhà Cha”. Ban đầu ngài hiểu là sửa nhà thờ đổ nát, sau này hiểu là sửa chữa chính Hội Thánh. Xin cho chúng con làm việc cho Hội Thánh."
+    },
+    {
+     "tema": "Trút bỏ trước mặt giám mục",
+     "texto": "Cha của Phanxicô tức giận khi thấy ngài dùng tiền cho người nghèo và các nhà thờ, nên dẫn ngài ra trước giám mục Assisi. Trước mọi người, Phanxicô trả lại cho cha mọi thứ, kể cả áo, và nói rằng từ nay chỉ gọi Thiên Chúa là Cha. Xin cho chúng con biết từ bỏ để thuộc về Chúa."
+    },
+    {
+     "tema": "Cái ôm dành cho người phong",
+     "texto": "Trong Di chúc viết cuối đời, Phanxicô kể rằng trước đây ngài thấy người phong cùi rất cay đắng, nhưng Chúa đã dẫn ngài đến với họ và điều tưởng cay đắng đã hóa ngọt ngào. Xin cho chúng con biết gần gũi những người bị xa lánh."
+    },
+    {
+     "tema": "Anh em trong Tin Mừng",
+     "texto": "Nhiều người trẻ khác bắt đầu theo Phanxicô. Ngài không muốn lập một tổ chức lớn, nhưng muốn sống Tin Mừng đúng từng chữ, cách đơn sơ. Họ gọi nhau là anh em. Xin cho chúng con sống tình huynh đệ."
+    },
+    {
+     "tema": "Sứ giả hòa bình",
+     "texto": "Phanxicô chào mọi người bằng lời cầu chúc bình an của Chúa. Trong thời chiến tranh và thập tự chinh, năm 1219 ngài sang Ai Cập và, không mang vũ khí, đã gặp vị vua Hồi giáo. Xin cho chúng con làm người xây dựng hòa bình."
+    },
+    {
+     "tema": "Hang đá Greccio",
+     "texto": "Vào lễ Giáng Sinh năm 1223, tại làng Greccio, Phanxicô muốn nhìn thấy bằng mắt sự nghèo khó mà Chúa Giêsu đã sinh ra. Ngài dọn một máng cỏ có rơm, một con bò và một con lừa. Từ đó phát sinh thói quen làm hang đá. Xin cho chúng con mừng Giáng Sinh cách đơn sơ."
+    },
+    {
+     "tema": "Các dấu thánh của Chúa",
+     "texto": "Năm 1224, Phanxicô lên núi Alvernia cầu nguyện. Tại đó ngài nhận trên thân thể các dấu thánh của Chúa Kitô ở tay, chân và cạnh sườn. Đó là dấu chỉ kết hiệp sâu xa với Chúa chịu đóng đinh. Xin cho chúng con biết kết hợp đau khổ của mình với Chúa."
+    },
+    {
+     "tema": "Bài ca các tạo vật và Chị Chết",
+     "texto": "Khi đã bệnh nặng và gần như mù, Phanxicô sáng tác Bài ca Anh Mặt Trời, ca ngợi Chúa vì mọi tạo vật: mặt trời, mặt trăng, các vì sao, nước, lửa, đất. Ngài qua đời ngày 3 tháng 10 năm 1226, chào đón cả Chị Chết. Xin cho chúng con biết ơn tạo vật và không sợ chết."
+    }
+   ],
+   "oracaoFinal": "Lạy Chúa, xin dùng chúng con như khí cụ bình an của Chúa: ở đâu có hận thù, xin cho chúng con gieo tình thương; ở đâu có xúc phạm, xin cho gieo tha thứ; ở đâu có nghi ngờ, xin cho gieo niềm tin; ở đâu có tuyệt vọng, xin cho gieo hy vọng. Nhờ lời cầu bầu của Thánh Phanxicô, xin giúp chúng con sống đơn sơ, yêu thương mọi người và mọi tạo vật. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}
