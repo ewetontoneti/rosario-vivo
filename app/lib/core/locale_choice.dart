@@ -182,6 +182,7 @@ String monthYearPattern(AppLanguage l) => switch (l) {
 String shortDatePattern(AppLanguage l) => switch (l) {
   AppLanguage.en => 'EEEE, MMM d',
   AppLanguage.fr => 'EEEE d MMM',
+  AppLanguage.de => 'EEEE, d. MMMM',
   _ => 'EEEE, d/M',
 };
 

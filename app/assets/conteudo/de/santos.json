@@ -176,8 +176,8 @@
   "texto": "Die heilige Katharina de’ Ricci wurde 1522 in Florenz in Italien geboren. Mit dreizehn Jahren trat sie in ein Dominikanerinnenkloster in Prato ein, dessen Priorin sie mehrmals war. Sie war bekannt für ihre tiefe Betrachtung des Leidens Christi und zugleich für ihr gutes Urteil bei der Leitung des Klosters. Viele Menschen, auch Bischöfe und Kardinäle, suchten ihren Rat, und sie stand im Briefwechsel mit Heiligen ihrer Zeit, etwa dem heiligen Philipp Neri. Sie starb 1590 und wurde 1746 heiliggesprochen. Das Gebet schenke uns auch Weisheit für die praktischen Dinge des Lebens."
  },
  "0214": {
-  "nome": "Hl. Kyrill, Mönch, und hl. Methodius, Bischof",
-  "texto": "Der heilige Kyrill und der heilige Methodius waren Brüder und wurden im 9. Jahrhundert in Thessaloniki in Griechenland geboren. Sie wurden als Missionare zu den slawischen Völkern in Mähren gesandt, einer Region in der heutigen Tschechischen Republik. Um das Evangelium in der Sprache des Volkes zu verkünden, schuf Kyrill ein Alphabet, und gemeinsam übersetzten sie Bibeltexte und liturgische Texte ins Slawische. Kyrill starb 869 in Rom als Mönch. Methodius, zum Bischof geweiht, setzte die Mission trotz großen Widerstands bis zu seinem Tod im Jahr 885 fort. Beide sind Patrone Europas. Mögen wir von Gott in der Sprache derer sprechen können, die uns zuhören."
+  "nome": "Hl. Cyrill, Mönch, und hl. Methodius, Bischof",
+  "texto": "Der heilige Cyrill und der heilige Methodius waren Brüder und wurden im 9. Jahrhundert in Thessaloniki in Griechenland geboren. Sie wurden als Missionare zu den slawischen Völkern in Mähren gesandt, einer Region in der heutigen Tschechischen Republik. Um das Evangelium in der Sprache des Volkes zu verkünden, schuf Cyrill ein Alphabet, und gemeinsam übersetzten sie Bibeltexte und liturgische Texte ins Slawische. Cyrill starb 869 in Rom als Mönch. Methodius, zum Bischof geweiht, setzte die Mission trotz großen Widerstands bis zu seinem Tod im Jahr 885 fort. Beide sind Patrone Europas. Mögen wir von Gott in der Sprache derer sprechen können, die uns zuhören."
  },
  "0215": {
   "nome": "Hl. Claude de la Colombière, Priester",
@@ -1462,5 +1462,117 @@
  "1231": {
   "nome": "Hl. Silvester I., Papst",
   "texto": "Silvester war von 314 bis 335 Bischof von Rom, kurz nachdem Kaiser Konstantin den Christen die Freiheit des Gottesdienstes gegeben hatte. Nach Jahrhunderten der Verfolgung konnte die Kirche ihre ersten großen Basiliken bauen, wie die Lateranbasilika und die erste Peterskirche. Während seines Pontifikats fand 325 das Konzil von Nizäa statt, das den Glauben an Jesus als wahren Gott bekannte und zu dem der Papst Vertreter entsandte. Er starb 335 und war einer der ersten Heiligen, die verehrt wurden, ohne Märtyrer zu sein. Danke Gott am letzten Tag des Jahres für alles, was du erlebt hast."
+ },
+ "DE.matthias_apostle": {
+  "nome": "Hl. Matthias, Apostel",
+  "texto": "Nach der Himmelfahrt Jesu beschlossen die Apostel, versammelt mit Maria, den Kreis der Zwölf anstelle des Judas wieder zu vervollständigen. Petrus erklärte, es müsse jemand sein, der Jesus von der Taufe des Johannes bis zur Himmelfahrt begleitet hatte. Zwei Namen wurden vorgeschlagen, Josef, genannt Barsabbas, und Matthias. Sie beteten und warfen das Los, das auf Matthias fiel (Apg 1,15-26). So wurde er Zeuge der Auferstehung. Die Apostelgeschichte erwähnt ihn nicht weiter; alles Weitere stammt aus der Überlieferung. Denk heute daran, dass Gott auch auf dich zählt."
+ },
+ "DE.visitation_of_mary": {
+  "nome": "Heimsuchung Mariens",
+  "texto": "Nachdem Maria die Botschaft des Engels empfangen hatte, brach sie eilig in eine Stadt im Bergland von Judäa auf, um ihre Verwandte Elisabeth zu besuchen, die im hohen Alter ein Kind erwartete. Als Maria sie grüßte, hüpfte das Kind im Leib Elisabeths, und diese rief, vom Heiligen Geist erfüllt, Maria als gesegnet unter den Frauen aus. Maria antwortete mit dem Magnificat, dem Lobgesang auf den Gott, der auf die Niedrigen schaut. Sie blieb etwa drei Monate bei Elisabeth (Lk 1,39-56). Das Fest beschließt den Monat Mai. Besuche heute jemanden, der Gesellschaft braucht, oder ruf ihn an."
+ },
+ "DE.elizabeth_of_hungary_religious": {
+  "nome": "Hl. Elisabeth von Thüringen, Ordensfrau",
+  "texto": "Elisabeth wurde 1207 als Tochter des Königs von Ungarn geboren. Als Kind kam sie nach Thüringen im heutigen Deutschland und heiratete Landgraf Ludwig, mit dem sie drei Kinder hatte und eine glückliche Ehe führte. Auch als Fürstin kümmerte sie sich persönlich um die Armen und ließ ein Spital bauen. Ihr Mann starb 1227 auf dem Weg zu einem Kreuzzug; als Witwe verließ sie den Hof, trat in den Dritten Orden des heiligen Franziskus ein und gründete in Marburg ein Spital, in dem sie die Kranken pflegte. Sie starb 1231 mit nur 24 Jahren und wurde vier Jahre später heiliggesprochen. Besuche oder unterstütze heute einen Kranken."
+ },
+ "DE.peter_canisius_priest": {
+  "nome": "Hl. Petrus Canisius, Priester und Kirchenlehrer",
+  "texto": "Petrus Canisius (1521–1597), niederländischer Jesuit, lehrte den katholischen Glauben in Deutschland und in der Schweiz und starb in Freiburg. Seit 1925 ist er Kirchenlehrer."
+ },
+ "AT.matthias_apostle": {
+  "nome": "Hl. Matthias, Apostel",
+  "texto": "Nach der Himmelfahrt Jesu beschlossen die Apostel, versammelt mit Maria, den Kreis der Zwölf anstelle des Judas wieder zu vervollständigen. Petrus erklärte, es müsse jemand sein, der Jesus von der Taufe des Johannes bis zur Himmelfahrt begleitet hatte. Zwei Namen wurden vorgeschlagen, Josef, genannt Barsabbas, und Matthias. Sie beteten und warfen das Los, das auf Matthias fiel (Apg 1,15-26). So wurde er Zeuge der Auferstehung. Die Apostelgeschichte erwähnt ihn nicht weiter; alles Weitere stammt aus der Überlieferung. Denk heute daran, dass Gott auch auf dich zählt."
+ },
+ "AT.visitation_of_mary": {
+  "nome": "Heimsuchung Mariens",
+  "texto": "Nachdem Maria die Botschaft des Engels empfangen hatte, brach sie eilig in eine Stadt im Bergland von Judäa auf, um ihre Verwandte Elisabeth zu besuchen, die im hohen Alter ein Kind erwartete. Als Maria sie grüßte, hüpfte das Kind im Leib Elisabeths, und diese rief, vom Heiligen Geist erfüllt, Maria als gesegnet unter den Frauen aus. Maria antwortete mit dem Magnificat, dem Lobgesang auf den Gott, der auf die Niedrigen schaut. Sie blieb etwa drei Monate bei Elisabeth (Lk 1,39-56). Das Fest beschließt den Monat Mai. Besuche heute jemanden, der Gesellschaft braucht, oder ruf ihn an."
+ },
+ "AT.elizabeth_of_hungary_religious": {
+  "nome": "Hl. Elisabeth von Thüringen, Ordensfrau",
+  "texto": "Elisabeth wurde 1207 als Tochter des Königs von Ungarn geboren. Als Kind kam sie nach Thüringen im heutigen Deutschland und heiratete Landgraf Ludwig, mit dem sie drei Kinder hatte und eine glückliche Ehe führte. Auch als Fürstin kümmerte sie sich persönlich um die Armen und ließ ein Spital bauen. Ihr Mann starb 1227 auf dem Weg zu einem Kreuzzug; als Witwe verließ sie den Hof, trat in den Dritten Orden des heiligen Franziskus ein und gründete in Marburg ein Spital, in dem sie die Kranken pflegte. Sie starb 1231 mit nur 24 Jahren und wurde vier Jahre später heiliggesprochen. Besuche oder unterstütze heute einen Kranken."
+ },
+ "AT.peter_canisius_priest": {
+  "nome": "Hl. Petrus Canisius, Priester und Kirchenlehrer",
+  "texto": "Petrus Canisius (1521–1597), niederländischer Jesuit, lehrte den katholischen Glauben in Deutschland und in der Schweiz und starb in Freiburg. Seit 1925 ist er Kirchenlehrer."
+ },
+ "LI.matthias_apostle": {
+  "nome": "Hl. Matthias, Apostel",
+  "texto": "Nach der Himmelfahrt Jesu beschlossen die Apostel, versammelt mit Maria, den Kreis der Zwölf anstelle des Judas wieder zu vervollständigen. Petrus erklärte, es müsse jemand sein, der Jesus von der Taufe des Johannes bis zur Himmelfahrt begleitet hatte. Zwei Namen wurden vorgeschlagen, Josef, genannt Barsabbas, und Matthias. Sie beteten und warfen das Los, das auf Matthias fiel (Apg 1,15-26). So wurde er Zeuge der Auferstehung. Die Apostelgeschichte erwähnt ihn nicht weiter; alles Weitere stammt aus der Überlieferung. Denk heute daran, dass Gott auch auf dich zählt."
+ },
+ "LI.visitation_of_mary": {
+  "nome": "Heimsuchung Mariens",
+  "texto": "Nachdem Maria die Botschaft des Engels empfangen hatte, brach sie eilig in eine Stadt im Bergland von Judäa auf, um ihre Verwandte Elisabeth zu besuchen, die im hohen Alter ein Kind erwartete. Als Maria sie grüßte, hüpfte das Kind im Leib Elisabeths, und diese rief, vom Heiligen Geist erfüllt, Maria als gesegnet unter den Frauen aus. Maria antwortete mit dem Magnificat, dem Lobgesang auf den Gott, der auf die Niedrigen schaut. Sie blieb etwa drei Monate bei Elisabeth (Lk 1,39-56). Das Fest beschließt den Monat Mai. Besuche heute jemanden, der Gesellschaft braucht, oder ruf ihn an."
+ },
+ "LI.elizabeth_of_hungary_religious": {
+  "nome": "Hl. Elisabeth von Thüringen, Ordensfrau",
+  "texto": "Elisabeth wurde 1207 als Tochter des Königs von Ungarn geboren. Als Kind kam sie nach Thüringen im heutigen Deutschland und heiratete Landgraf Ludwig, mit dem sie drei Kinder hatte und eine glückliche Ehe führte. Auch als Fürstin kümmerte sie sich persönlich um die Armen und ließ ein Spital bauen. Ihr Mann starb 1227 auf dem Weg zu einem Kreuzzug; als Witwe verließ sie den Hof, trat in den Dritten Orden des heiligen Franziskus ein und gründete in Marburg ein Spital, in dem sie die Kranken pflegte. Sie starb 1231 mit nur 24 Jahren und wurde vier Jahre später heiliggesprochen. Besuche oder unterstütze heute einen Kranken."
+ },
+ "LI.peter_canisius_priest": {
+  "nome": "Hl. Petrus Canisius, Priester und Kirchenlehrer",
+  "texto": "Petrus Canisius (1521–1597), niederländischer Jesuit, lehrte den katholischen Glauben in Deutschland und in der Schweiz und starb in Freiburg. Seit 1925 ist er Kirchenlehrer."
+ },
+ "DE.gertrude_the_great_virgin": {
+  "nome": "Hl. Gertrud die Große, Jungfrau",
+  "texto": "Gertrud wurde 1256 geboren und kam mit nur fünf Jahren in die Obhut des Klosters Helfta im heutigen Deutschland. Sie studierte Latein, die Heilige Schrift und die Kirchenväter. Mit 25 Jahren erlebte sie eine tiefe Bekehrung und widmete sich ganz dem Gebet und der Betrachtung. Ihre Schriften sprechen zärtlich von der Liebe Christi und halfen mit, die Verehrung des Heiligsten Herzens Jesu vorzubereiten. Man nennt sie „die Große“. Sie starb um 1302. Sprich heute mit Jesus im Vertrauen dessen, der mit einem Freund redet."
+ },
+ "AT.gertrude_the_great_virgin": {
+  "nome": "Hl. Gertrud die Große, Jungfrau",
+  "texto": "Gertrud wurde 1256 geboren und kam mit nur fünf Jahren in die Obhut des Klosters Helfta im heutigen Deutschland. Sie studierte Latein, die Heilige Schrift und die Kirchenväter. Mit 25 Jahren erlebte sie eine tiefe Bekehrung und widmete sich ganz dem Gebet und der Betrachtung. Ihre Schriften sprechen zärtlich von der Liebe Christi und halfen mit, die Verehrung des Heiligsten Herzens Jesu vorzubereiten. Man nennt sie „die Große“. Sie starb um 1302. Sprich heute mit Jesus im Vertrauen dessen, der mit einem Freund redet."
+ },
+ "LI.nicholas_of_flue_hermit": {
+  "nome": "Hl. Niklaus von Flüe, Einsiedler",
+  "texto": "Niklaus von Flüe (1417–1487), Bauer, Ratsherr und Familienvater aus Unterwalden, zog sich später als Einsiedler in den Ranft zurück. Seine Vermittlung rettete 1481 auf der Tagsatzung zu Stans die Eidgenossenschaft. Er ist Patron der Schweiz und wurde 1947 heiliggesprochen."
+ },
+ "LI.lucius_of_chur_bishop_martyr": {
+  "nome": "Hl. Luzius von Chur, Bischof, Märtyrer",
+  "texto": "Luzius wird als erster Bischof von Chur in der Schweiz und als Apostel Rätiens verehrt; sein Leben ist vor allem aus der örtlichen Überlieferung bekannt. Er ist Landespatron Liechtensteins."
+ },
+ "LI.our_lady_of_einsiedeln": {
+  "nome": "Unsere Liebe Frau von Einsiedeln",
+  "texto": "Das Kloster Einsiedeln in der Schweiz entstand aus der Einsiedelei des heiligen Meinrad, der dort im 9. Jahrhundert von Räubern getötet wurde. Maria wird dort als Unsere Liebe Frau von Einsiedeln verehrt."
+ },
+ "LI.precious_blood_of_our_lord_jesus_christ": {
+  "nome": "Fest vom Kostbaren Blut unseres Herrn Jesus Christus",
+  "texto": "Dieses Fest erinnert an das Blut, das Christus für unser Heil vergossen hat. In Liechtenstein wird es am 1. Juli als Fest gefeiert."
+ },
+ "LI.dedication_of_the_cathedral_vaduz": {
+  "nome": "Kirchweihe der Kathedrale (Jahrestag der Weihe der Domkirche)",
+  "texto": "Am 5. Oktober feiert Liechtenstein den Jahrestag der Weihe der Kathedrale von Vaduz, der Domkirche des Erzbistums. In der Kathedrale und in Schaan ist es ein Hochfest."
+ },
+ "LI.gallus_monk": {
+  "nome": "Hl. Gallus, Mönch",
+  "texto": "Gallus (um 550 – um 645), irischer Mönch und Gefährte des Kolumban, lebte als Einsiedler am Bodensee; aus seiner Einsiedelei entstand die Abtei St. Gallen."
+ },
+ "CH.peter_canisius_priest": {
+  "nome": "Hl. Petrus Kanisius, Ordenspriester, Kirchenlehrer",
+  "texto": "Petrus Kanisius (1521–1597), niederländischer Jesuit, lehrte den katholischen Glauben in Deutschland und in der Schweiz und starb in Freiburg. Seit 1925 ist er Kirchenlehrer."
+ },
+ "CH.nicholas_of_flue_hermit": {
+  "nome": "Hl. Niklaus von Flüe, Einsiedler, Friedensstifter",
+  "texto": "Niklaus von Flüe (1417–1487), Bauer, Ratsherr und Familienvater aus Unterwalden, zog sich später als Einsiedler in den Ranft zurück. Seine Vermittlung rettete 1481 auf der Tagsatzung zu Stans die Eidgenossenschaft. Er ist Patron der Schweiz und wurde 1947 heiliggesprochen."
+ },
+ "LU.irmina_of_trier_abbess": {
+  "nome": "Hl. Irmina von Trier, Ordensfrau",
+  "texto": "Irmina (7. Jahrhundert), Tochter eines Hausmeiers, gründete zusammen mit dem heiligen Willibrord die Abtei Echternach."
+ },
+ "LU.henry_ii_emperor": {
+  "nome": "Hl. Heinrich II. und hl. Kunigunde, Kaiserpaar",
+  "texto": "Heinrich II. (973–1024), deutscher Kaiser, und seine Frau Kunigunde († 1033) unterstützten die Reform der Kirche und gründeten das Bistum Bamberg."
+ },
+ "LU.lambert_of_maastricht_bishop": {
+  "nome": "Hl. Lambert von Maastricht, Bischof, Märtyrer",
+  "texto": "Lambert (um 636 – um 705), Bischof von Maastricht, wurde in Lüttich getötet; sein Grab ist der Ursprung der Stadt Lüttich."
+ },
+ "LU.hubert_of_liege_bishop": {
+  "nome": "Hl. Hubert von Lüttich, Bischof",
+  "texto": "Hubert (um 655–727), erster Bischof von Lüttich, verkündete das Evangelium in den Ardennen. Er ist Patron der Jäger."
+ },
+ "LU.willibrord_of_utrecht_bishop": {
+  "nome": "Hl. Willibrord, Bischof",
+  "texto": "Willibrord (658–739), angelsächsischer Mönch, wurde Bischof der Friesen in Utrecht und gründete die Abtei Echternach in Luxemburg, wo er begraben ist. Er ist Patron Luxemburgs."
+ },
+ "LU.mary_consoler_of_the_afflicted": {
+  "nome": "Maria, Trösterin der Betrübten",
+  "texto": "Maria, die Trösterin der Betrübten, ist die Schutzfrau der Stadt Luxemburg."
  }
 }

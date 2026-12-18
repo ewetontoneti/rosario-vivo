@@ -134,6 +134,19 @@ void main() {
     expect(f, findsOneWidget);
   });
 
+  testWidgets('lista_em_alemão_mostra_a_data_por_extenso', (t) async {
+    await pumpApp(
+      t,
+      clock: FixedClock(DateTime(2027, 6, 1, 9)),
+      prefs: {'pref.language': 'de'},
+    );
+    await go(t, '/oracoes/novenas');
+    final f = find.textContaining(RegExp(r'^Beginnt am \d{1,2}\. [A-Za-zä]+$'));
+    expect(f, findsWidgets);
+    expect(find.textContaining('Beginnt am 0'), findsNothing);
+    expect(find.textContaining('/'), findsNothing);
+  });
+
   Future<void> tapStop(WidgetTester t) async {
     final f = find.text('Parar esta novena');
     await t.scrollUntilVisible(f, 300, scrollable: listScroll());

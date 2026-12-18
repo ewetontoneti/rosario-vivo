@@ -6,7 +6,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/liturgy/labels_de.dart';
 import 'package:rosario_vivo/features/liturgy/liturgy_providers.dart';
+import 'package:rosario_vivo/features/liturgy/calendar.dart';
 import 'package:rosario_vivo/features/liturgy/refs_de.dart';
+import 'package:rosario_vivo/features/prayers/prayers_content.dart';
 
 import '../../helpers/app_harness.dart';
 
@@ -45,7 +47,8 @@ CalendarRules _rules(String code) => rulesFromJson(
 
 /// Marcas de nomes em francês, português, inglês, italiano ou polonês.
 final _foreign = RegExp(
-  r'\b(Saint|Sainte|Notre|Dame|Bienheureux|Bienheureuse|São|Nossa|Beato|Our Lady|Blessed|Domenica|Św\.|Najświętsza)\b',
+  r'\b(Saint|Sainte|Notre|Dame|Bienheureux|Bienheureuse|São|Nossa|Beato|Our Lady|Blessed|Domenica|San|Santa(?! Maria Maggiore)|Santo|Nuestra Señora|Madonna|Najświętsza)\b|Św\.|\bSt\.(?! (Peter|Paul)\b)',
+  unicode: true,
 );
 
 void main() {
@@ -172,8 +175,8 @@ void main() {
     expect(name(d(2027, 5, 2)), '6. Sonntag der Osterzeit');
     expect(name(d(2026, 12, 30)), '6. Tag der Weihnachtsoktav');
     expect(name(d(2027, 1, 3)), '2. Sonntag nach Weihnachten');
-    expect(name(d(2027, 1, 4)), 'Montag vor Erscheinung des Herrn');
-    expect(name(d(2027, 1, 7)), 'Donnerstag nach Erscheinung des Herrn');
+    expect(name(d(2027, 1, 4)), 'Montag, 4. Januar');
+    expect(name(d(2027, 1, 7)), 'Donnerstag, 7. Januar');
     final de0 = _rules('DE');
     expect(name(d(2027, 5, 6), de0), 'Christi Himmelfahrt');
     expect(name(d(2027, 5, 27), de0), startsWith('Fronleichnam'));
@@ -389,6 +392,52 @@ void main() {
       );
     },
   );
+
+  test('de_saint_card_matches_proper_celebration_of_the_country', () async {
+    final saints = parseSaints(
+      File('assets/conteudo/de/santos.json').readAsStringSync(),
+    );
+    String head(String n) => n.split(',').first.trim();
+    for (final code in ['DE', 'AT', 'LI', 'CH', 'LU']) {
+      final c = await container('de', code);
+      final propio = {
+        for (final p
+            in (_json('assets/conteudo/calendarios/$code.json')['propio']
+                    as List)
+                .cast<Map<String, dynamic>>())
+          p['id'] as String,
+      };
+      var checked = 0;
+      for (var i = 0; i < 365; i++) {
+        final date = DateTime.utc(2027, 1, 1).add(Duration(days: i));
+        final key =
+            '2027-${date.month.toString().padLeft(2, '0')}-'
+            '${date.day.toString().padLeft(2, '0')}';
+        final main = c.read(liturgicalDayProvider(key))!.main;
+        if (main.rank == Rank.weekday ||
+            main.rank == Rank.sunday ||
+            main.rank == Rank.optionalMemorial ||
+            !propio.contains(main.id)) {
+          continue;
+        }
+        final saint = saints.forKey('$code.${main.id}') ?? saints.forDate(date);
+        final a = head(saint!.name);
+        final b = head(main.name);
+        expect(
+          a.startsWith(b) || b.startsWith(a),
+          isTrue,
+          reason: '$code $key: ${saint.name} != ${main.name}',
+        );
+        checked++;
+      }
+      expect(checked, greaterThanOrEqualTo(2), reason: code);
+    }
+  });
+
+  test('de_saint_of_day_label_is_neutral', () {
+    final arb = _json('lib/l10n/app_de.arb');
+    expect(arb['saintOfDay'], 'Heilige des Tages');
+  });
 
   test('de_calendar_picker_offers_DE_AT_LI', () {
     expect(kGermanCountries, {'DE', 'AT', 'LI'});

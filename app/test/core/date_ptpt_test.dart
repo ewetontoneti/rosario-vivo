@@ -70,6 +70,12 @@ void main() {
         DateFormat(p(AppLanguage.de), dateLocale(AppLanguage.de)).format(d);
     expect(fmt(longDatePattern), 'Donnerstag, 17. Dezember');
     expect(fmt(monthYearPattern), 'Dezember 2026');
+    expect(fmt(shortDatePattern), 'Donnerstag, 17. Dezember');
+    expect(fmt(shortDatePattern), isNot(contains('/')));
+    expect(
+      DateFormat('d. MMMM', 'de').format(DateTime(2027, 3, 10)),
+      '10. März',
+    );
     for (final s in [
       fmt(longDatePattern),
       fmt(monthYearPattern),

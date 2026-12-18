@@ -46,7 +46,7 @@ Kostenlos, ohne Werbung und ohne Konto. Rosario Vivo ist zum Beten in Ruhe gemac
 • Die nächsten Tage und der Kalender des ganzen Monats.
 
 🙏 GEBETE UND NOVENEN
-• Über 50 traditionelle Gebete auf Deutsch, mit Suche und Favoriten: Vaterunser, Gegrüßet seist du, Maria, Salve Regina, Engel des Herrn und viele andere.
+• Über 50 Gebete auf Deutsch, mit Suche und Favoriten: Vaterunser, Gegrüßet seist du, Maria, Salve Regina, Engel des Herrn und viele andere.
 • 15 Novenen: vor Weihnachten, zur Muttergottes von Altötting (vom 6. bis 14. August), zur Unbefleckten Empfängnis, zum heiligen Antonius, zum heiligen Josef, zum heiligen Judas Thaddäus, zur heiligen Rita von Cascia, zu Unserer Lieben Frau von Fatima, zur heiligen Therese vom Kinde Jesus, zum heiligen Franziskus von Assisi und weitere.
 • Die App merkt sich, an welchem Tag der Novene du bist, und kann dich jeden Tag daran erinnern.
 
@@ -56,7 +56,7 @@ Kostenlos, ohne Werbung und ohne Konto. Rosario Vivo ist zum Beten in Ruhe gemac
 🔎 FÜR BEQUEMES LESEN GEMACHT
 • Schrift, die wirklich größer wird, mit einer für müde Augen gewählten Schriftart.
 • Helles, dunkles oder Sepia-Design.
-• Verknüpfung zum Rosenkranz auf dem Startbildschirm des Telefons.
+• Widget für den Startbildschirm des Telefons.
 
 📅 LEBENSPLAN
 Ein dezenter Kalender der Tage, an denen du den Rosenkranz und die Novene gebetet hast. Ohne Druck und ohne „Serien, die nicht reißen dürfen".
@@ -154,7 +154,7 @@ TAGESLITURGIE, OHNE INTERNET
 • Die nächsten Tage und der Kalender des ganzen Monats.
 
 GEBETE UND NOVENEN
-• Über 50 traditionelle Gebete auf Deutsch, mit Suche und Favoriten: Vaterunser, Gegrüßet seist du, Maria, Salve Regina, Engel des Herrn und viele andere.
+• Über 50 Gebete auf Deutsch, mit Suche und Favoriten: Vaterunser, Gegrüßet seist du, Maria, Salve Regina, Engel des Herrn und viele andere.
 • 15 Novenen: vor Weihnachten, zur Muttergottes von Altötting (vom 6. bis 14. August), zur Unbefleckten Empfängnis, zum heiligen Antonius, zum heiligen Josef, zum heiligen Judas Thaddäus, zur heiligen Rita von Cascia, zu Unserer Lieben Frau von Fatima, zur heiligen Therese vom Kinde Jesus, zum heiligen Franziskus von Assisi und weitere.
 • Die App merkt sich, an welchem Tag der Novene du bist, und kann dich jeden Tag daran erinnern.
 

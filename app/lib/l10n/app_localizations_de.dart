@@ -451,7 +451,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get novenaNotFound => 'Novene nicht gefunden.';
 
   @override
-  String get saintOfDay => 'Heiliger des Tages';
+  String get saintOfDay => 'Heilige des Tages';
 
   @override
   String get readMore => 'Mehr lesen';
@@ -592,7 +592,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get offeringInviteImmaculate =>
-      'Unbefleckte Empfängnis, bitte für uns! Möchtest du Rosario Vivo helfen?';
+      'Maria, ohne Sünde empfangen, bitte für uns! Möchtest du Rosario Vivo helfen?';
 
   @override
   String get offeringInvitePentecost =>

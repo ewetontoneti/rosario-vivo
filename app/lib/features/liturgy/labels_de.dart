@@ -74,10 +74,10 @@ class DeLabels implements LiturgyLabels {
     if (id.startsWith('before_epiphany_')) {
       return t.weekday == 1
           ? '2. Sonntag nach Weihnachten'
-          : '$name vor Erscheinung des Herrn';
+          : '$name, ${date.day}. Januar';
     }
     if (id.startsWith('after_epiphany_')) {
-      return '$name nach Erscheinung des Herrn';
+      return '$name, ${date.day}. Januar';
     }
     if (id.startsWith('lent_')) {
       if (sunday) return '$w. Fastensonntag';

@@ -55,6 +55,11 @@ class NovenasScreen extends ConsumerWidget {
                                       'MMM d',
                                       'en',
                                     ).format(starts[n.id]!)
+                                  : lang == AppLanguage.de
+                                  ? DateFormat(
+                                      'd. MMMM',
+                                      'de',
+                                    ).format(starts[n.id]!)
                                   : DateFormat('dd/MM').format(starts[n.id]!),
                             ),
                     ),
