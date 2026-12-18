@@ -189,7 +189,7 @@ IMAGENS_DE = [
      ["Ohne Internet", "Kalender deines Landes"], (18, 30, 52), (42, 64, 106)),
     ("08-plano-de-vida", "Deine Tage", "des Gebets", "Ein dezenter Kalender, ohne Druck.",
      ["Rosenkranz", "Novene"], (12, 25, 45), (32, 58, 98)),
-    ("07-ofertar", "Kostenlos", "für alle", "Eine Spende nur, wenn du magst. Schaltet nichts frei.",
+    ("07-ofertar", "Kostenlos", "für alle", "Spende nur, wenn du magst. Schaltet nichts frei.",
      ["Ohne Werbung", "Ohne Abo"], (16, 27, 48), (40, 62, 102)),
 ]
 
