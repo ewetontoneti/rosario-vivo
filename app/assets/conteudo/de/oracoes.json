@@ -107,22 +107,10 @@
    "texto": "Gedenke, o gütigste Jungfrau Maria, es ist noch nie gehört worden, dass jemand, der zu dir seine Zuflucht nahm, deinen Beistand anrief und um deine Fürbitte flehte, von dir verlassen worden ist. Von diesem Vertrauen beseelt, nehme ich meine Zuflucht zu dir, o Jungfrau der Jungfrauen, meine Mutter, zu dir komme ich, vor dir stehe ich als ein sündiger Mensch. O Mutter des ewigen Wortes, verschmähe nicht meine Worte, sondern höre sie gnädig an und erhöre mich! Amen."
   },
   {
-   "id": "consagracao_a_nossa_senhora",
-   "titulo": "Weihe an Maria",
-   "categoria": "nossa_senhora",
-   "texto": "O meine Herrin, o meine Mutter, ich schenke mich dir ganz, und zum Zeichen meiner Hingabe an dich weihe ich dir heute meine Augen, meine Ohren, meinen Mund, mein Herz und mein ganzes Wesen. Und weil ich so ganz dir gehöre, o unvergleichliche Mutter, bewahre und beschütze mich als dein Gut und Eigentum. Amen."
-  },
-  {
    "id": "magnificat",
    "titulo": "Magnificat (Lobgesang Marias, Lk 1,46-55)",
    "categoria": "nossa_senhora",
    "texto": "Meine Seele preist die Größe des Herrn, und mein Geist jubelt über Gott, meinen Retter.\nDenn auf die Niedrigkeit seiner Magd hat er geschaut.\nSiehe, von nun an preisen mich selig alle Geschlechter!\nDenn der Mächtige hat Großes an mir getan, und sein Name ist heilig.\nEr erbarmt sich von Geschlecht zu Geschlecht über alle, die ihn fürchten.\nEr vollbringt mit seinem Arm machtvolle Taten: Er zerstreut, die im Herzen voll Hochmut sind;\ner stürzt die Mächtigen vom Thron und erhöht die Niedrigen.\nDie Hungernden beschenkt er mit seinen Gaben und lässt die Reichen leer ausgehn.\nEr nimmt sich seines Knechtes Israel an und denkt an sein Erbarmen,\ndas er unsern Vätern verheißen hat, Abraham und seinen Nachkommen auf ewig.\nEhre sei dem Vater und dem Sohn und dem Heiligen Geist. Wie im Anfang, so auch jetzt und alle Zeit und in Ewigkeit. Amen."
-  },
-  {
-   "id": "o_maria_concebida",
-   "titulo": "O Maria, ohne Sünde empfangen",
-   "categoria": "nossa_senhora",
-   "texto": "O Maria, ohne Sünde empfangen, bitte für uns, die wir zu dir unsere Zuflucht nehmen."
   },
   {
    "id": "oferecimento",
@@ -137,16 +125,10 @@
    "texto": "Unendlichen Dank sagen wir dir, erhabene Königin, für die Wohltaten, die wir jeden Tag aus deinen freigebigen Händen empfangen. Nimm uns, jetzt und für immer, unter deinen mächtigen Schutz auf, und um dir noch mehr zu danken, grüßen wir dich mit einem Salve Regina."
   },
   {
-   "id": "nossa_senhora_aparecida",
+   "id": "nossa_senhora_de_altoetting",
    "titulo": "An die Muttergottes von Altötting",
    "categoria": "nossa_senhora",
    "texto": "Sei gegrüßt, Mutter der Gnaden von Altötting! Dir, Mutter, vertraue ich die Zukunft des Glaubens in diesem alten christlichen Land an; und eingedenk der Bedrängnisse des letzten furchtbaren Krieges, der besonders den Völkern Europas so tiefe Wunden zugefügt hat, vertraue ich Dir den Frieden in der Welt an. Unter diesen Völkern möge eine neue Ordnung entstehen, die sich auf die volle Achtung der Rechte einer jeden Nation und eines jeden Menschen in seiner Nation gründet, eine wahrhaft sittliche Ordnung, in der die Völker zusammenleben können wie in einer Familie durch den gebührenden Ausgleich von Gerechtigkeit und Freiheit. Dieses Gebet richte ich an Dich, Königin des Friedens und Spiegel der Gerechtigkeit. Amen."
-  },
-  {
-   "id": "oferecimento_do_dia",
-   "titulo": "Aufopferung des Tages",
-   "categoria": "ao_longo_do_dia",
-   "texto": "Göttliches Herz Jesu, ich opfere dir durch das unbefleckte Herz Mariens die Gebete, Werke und Leiden dieses Tages auf, zur Sühne für die Beleidigungen, die dir zugefügt werden, und für alle Anliegen, für die du dich auf dem Altar unaufhörlich hingibst. Besonders opfere ich sie dir auf in den Anliegen des Heiligen Vaters. Amen."
   },
   {
    "id": "oracao_ao_acordar",
@@ -215,22 +197,10 @@
    "texto": "Seele Christi, heilige mich!\nLeib Christi, rette mich!\nBlut Christi, tränke mich!\nWasser der Seite Christi, wasche mich!\nLeiden Christi, stärke mich!\nO guter Jesus, erhöre mich!\nBirg in deinen Wunden mich!\nVon dir lass nimmer scheiden mich!\nVor dem bösen Feind beschütze mich!\nIn meiner Todesstunde rufe mich!\nZu dir zu kommen, heiße mich,\nmit deinen Heiligen zu loben dich\nin deinem Reiche ewiglich! Amen."
   },
   {
-   "id": "comunhao_espiritual",
-   "titulo": "Geistliche Kommunion",
-   "categoria": "espirito_santo_eucaristia",
-   "texto": "Mein Jesus, ich glaube, dass du im Allerheiligsten Sakrament des Altares gegenwärtig bist. Ich liebe dich über alles und verlange danach, dich in meiner Seele zu empfangen. Weil ich dich jetzt nicht sakramental empfangen kann, komm wenigstens geistlich in mein Herz. Wie wenn ich dich schon empfangen hätte, umarme ich dich und vereine mich ganz mit dir. Lass nicht zu, dass ich mich jemals von dir trenne. Amen."
-  },
-  {
    "id": "oracao_do_anjo_de_fatima",
    "titulo": "Gebet des Engels (Fatima)",
    "categoria": "espirito_santo_eucaristia",
    "texto": "Mein Gott, ich glaube an Dich, ich bete Dich an, ich hoffe auf Dich und ich liebe Dich. Ich bitte Dich um Verzeihung für jene, die an Dich nicht glauben, Dich nicht anbeten, auf Dich nicht hoffen und Dich nicht lieben."
-  },
-  {
-   "id": "gracas_e_louvores",
-   "titulo": "Dank und Lobpreis",
-   "categoria": "espirito_santo_eucaristia",
-   "texto": "Dank und Lobpreis sei allezeit dem allerheiligsten und göttlichsten Sakrament."
   },
   {
    "id": "antes_da_missa",
@@ -255,18 +225,6 @@
    "titulo": "Schutzengel",
    "categoria": "santos_anjos",
    "texto": "Engel Gottes, mein Beschützer, Gott hat dich gesandt, mich zu begleiten. Erleuchte, beschütze, leite und führe mich. Amen."
-  },
-  {
-   "id": "sao_miguel",
-   "titulo": "An den heiligen Erzengel Michael",
-   "categoria": "santos_anjos",
-   "texto": "Heiliger Erzengel Michael, verteidige uns im Kampf. Gegen die Bosheit und die Nachstellungen des Teufels sei unser Schutz. „Gott gebiete ihm“, so bitten wir flehentlich. Du aber, Fürst der himmlischen Heerscharen, stoße den Satan und die anderen bösen Geister, die in der Welt umherschleichen, um die Seelen zu verderben, durch die Kraft Gottes in die Hölle. Amen."
-  },
-  {
-   "id": "sao_jose",
-   "titulo": "An den heiligen Josef",
-   "categoria": "santos_anjos",
-   "texto": "Zu dir, heiliger Josef, nehmen wir in unserer Not unsere Zuflucht, und nachdem wir den Beistand deiner heiligsten Braut erfleht haben, bitten wir voll Vertrauen auch um deinen Schutz. Um des heiligen Bandes der Liebe willen, das dich mit der unbefleckten Jungfrau und Gottesmutter verbunden hat, und um der väterlichen Liebe willen, die du zum Jesuskind hattest, flehen wir dich an: Blicke gnädig auf das Erbe, das Jesus Christus mit seinem Blut erworben hat, und hilf uns in unseren Nöten mit deiner Macht und Stärke. Beschütze, du fürsorglicher Hüter der Heiligen Familie, das auserwählte Geschlecht Jesu Christi. Halte fern von uns, liebender Vater, die Pest des Irrtums und des Lasters. Steh uns vom Himmel aus bei, du unser starker Beschützer, im Kampf gegen die Macht der Finsternis. Und wie du einst das bedrohte Leben des Jesuskindes vor dem Tod gerettet hast, so verteidige jetzt die heilige Kirche Gottes gegen die Nachstellungen ihrer Feinde und gegen alle Widrigkeit. Nimm jeden von uns unter deinen beständigen Schutz, damit wir nach deinem Beispiel und mit deiner Hilfe tugendhaft leben, fromm sterben und im Himmel die ewige Seligkeit erlangen. Amen."
   },
   {
    "id": "santo_antonio",
@@ -305,18 +263,6 @@
    "texto": "Dich, Gott, loben wir, dich, Herr, preisen wir.\nDir, dem ewigen Vater, huldigt das Erdenrund.\nDir rufen die Engel alle, dir Himmel und Mächte insgesamt,\ndie Kerubim dir und die Serafim, mit niemals endender Stimme zu:\nHeilig, heilig, heilig der Herr, der Gott der Scharen!\nVoll sind Himmel und Erde von deiner hohen Herrlichkeit.\nDich preist der glorreiche Chor der Apostel;\ndich der Propheten lobwürdige Zahl;\ndich der Märtyrer leuchtendes Heer;\ndich preist über das Erdenrund die heilige Kirche:\ndich, den Vater unermessbarer Majestät;\ndeinen wahren und einzigen Sohn;\nund den Heiligen Fürsprecher Geist.\nDu König der Herrlichkeit, Christus.\nDu bist des Vaters allewiger Sohn.\nDu hast der Jungfrau Schoß nicht verschmäht,\nbist Mensch geworden, den Menschen zu befreien.\nDu hast bezwungen des Todes Stachel\nund denen, die glauben, die Reiche der Himmel aufgetan.\nDu sitzest zur Rechten Gottes in deines Vaters Herrlichkeit.\nAls Richter, so glauben wir, kehrst du einst wieder.\nDich bitten wir denn, komm deinen Dienern zu Hilfe,\ndie du erlöst mit kostbarem Blut.\nIn der ewigen Herrlichkeit zähle uns deinen Heiligen zu."
   },
   {
-   "id": "bendito",
-   "titulo": "Gepriesen sei das Allerheiligste",
-   "categoria": "ladainhas_louvores",
-   "texto": "Gepriesen und gelobt sei das Allerheiligste Sakrament der Eucharistie, Frucht des heiligen Leibes der reinsten Jungfrau Maria. Amen."
-  },
-  {
-   "id": "louvores_divinos",
-   "titulo": "Gotteslob (Gepriesen sei Gott)",
-   "categoria": "ladainhas_louvores",
-   "texto": "Gepriesen sei Gott.\nGepriesen sei sein heiliger Name.\nGepriesen sei Jesus Christus, wahrer Gott und wahrer Mensch.\nGepriesen sei der Name Jesu.\nGepriesen sei sein heiligstes Herz.\nGepriesen sei sein kostbarstes Blut.\nGepriesen sei Jesus im Allerheiligsten Sakrament des Altares.\nGepriesen sei der Heilige Geist, der Beistand.\nGepriesen sei die große Mutter Gottes, Maria, die Allerheiligste.\nGepriesen sei ihre heilige und unbefleckte Empfängnis.\nGepriesen sei ihre glorreiche Aufnahme in den Himmel.\nGepriesen sei der Name Mariens, der Jungfrau und Mutter.\nGepriesen sei der heilige Josef, ihr keuschester Bräutigam.\nGepriesen sei Gott in seinen Engeln und in seinen Heiligen."
-  },
-  {
    "id": "ato_de_contricao",
    "titulo": "Akt der Reue",
    "categoria": "arrependimento_confianca",
@@ -327,12 +273,6 @@
    "titulo": "Friedensgebet (zugeschrieben dem heiligen Franziskus)",
    "categoria": "arrependimento_confianca",
    "texto": "Herr, mach mich zu einem Werkzeug deines Friedens,\ndass ich liebe, wo man hasst;\ndass ich verzeihe, wo man beleidigt;\ndass ich verbinde, wo Streit ist;\ndass ich die Wahrheit sage, wo Irrtum ist;\ndass ich Glauben bringe, wo Zweifel droht;\ndass ich Hoffnung wecke, wo Verzweiflung quält;\ndass ich Licht entzünde, wo Finsternis regiert;\ndass ich Freude bringe, wo der Kummer wohnt.\nHerr, lass mich trachten,\nnicht, dass ich getröstet werde, sondern dass ich tröste;\nnicht, dass ich verstanden werde, sondern dass ich verstehe;\nnicht, dass ich geliebt werde, sondern dass ich liebe.\nDenn wer sich hingibt, der empfängt;\nwer sich selbst vergisst, der findet;\nwer verzeiht, dem wird verziehen;\nund wer stirbt, der erwacht zum ewigen Leben."
-  },
-  {
-   "id": "jesus_manso_e_humilde",
-   "titulo": "Jesus, sanft und demütig",
-   "categoria": "arrependimento_confianca",
-   "texto": "Jesus, sanft und demütig von Herzen, bilde unser Herz nach deinem Herzen."
   },
   {
    "id": "antes_da_confissao",

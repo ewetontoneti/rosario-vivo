@@ -158,6 +158,7 @@ final List<_Rule> _specificRules = [
     matches: (c) =>
         c.country == kBrazilCalendar &&
         c.language != 'pl' &&
+        c.language != 'de' &&
         c.day.month == 10 &&
         c.day.day == 12,
     message: (l) => l.offeringInviteAparecida,
@@ -171,6 +172,14 @@ final List<_Rule> _specificRules = [
         c.language == 'pl' &&
         c.day.month == 8 &&
         c.day.day == 26,
+    message: (l) => l.offeringInviteAparecida,
+  ),
+  (
+    // Padroeira de língua alemã (Altötting): não há festa própria do santuário.
+    // O dia é 15/8, Mariä Himmelfahrt, a grande peregrinação a Altötting (a
+    // novena vai de 6 a 14/8). Só com o app em alemão, em qualquer calendário.
+    matches: (c) =>
+        c.language == 'de' && c.day.month == 8 && c.day.day == 15,
     message: (l) => l.offeringInviteAparecida,
   ),
   (

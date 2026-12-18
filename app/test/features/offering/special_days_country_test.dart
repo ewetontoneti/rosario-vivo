@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rosario_vivo/features/offering/special_days.dart';
+import 'package:rosario_vivo/l10n/app_localizations_de.dart';
 import 'package:rosario_vivo/l10n/app_localizations_es.dart';
 import 'package:rosario_vivo/l10n/app_localizations_fr.dart';
 import 'package:rosario_vivo/l10n/app_localizations_it.dart';
@@ -200,6 +201,39 @@ void main() {
         isNull,
         reason: l.localeName,
       );
+    }
+  });
+
+  test('alemão: 15/8 fala da Assunção em Altötting; 12/10 sem Aparecida', () {
+    final de = AppLocalizationsDe();
+    String? m(DateTime d, String c) => specialOfferMessage(d, de, country: c);
+    for (final c in ['DE', 'AT', 'LI', 'CH', 'ROMANO']) {
+      expect(m(DateTime(2027, 8, 15), c), de.offeringInviteAparecida, reason: c);
+    }
+    expect(de.offeringInviteAparecida, contains('Himmelfahrt'));
+    expect(de.offeringInviteAparecida, contains('Altötting'));
+    // Altötting não tem festa própria: 15/8 não é "a festa de Altötting".
+    expect(de.offeringInviteAparecida, isNot(contains('Fest')));
+    expect(m(DateTime(2027, 10, 12), 'BR'), isNot(de.offeringInviteAparecida));
+    expect(m(DateTime(2027, 10, 12), 'DE'), isNot(de.offeringInviteAparecida));
+    expect(m(DateTime(2027, 8, 26), 'DE'), isNot(de.offeringInviteAparecida));
+  });
+
+  test('convite de 15/8 só em alemão (nos outros idiomas não aparece)', () {
+    final de = AppLocalizationsDe();
+    for (final l in [pt, es, AppLocalizationsPl()]) {
+      for (final c in ['BR', 'DE', 'PL', 'ES']) {
+        expect(
+          specialOfferMessage(DateTime(2027, 8, 15), l, country: c),
+          isNot(de.offeringInviteAparecida),
+          reason: '${l.localeName} $c',
+        );
+        expect(
+          specialOfferMessage(DateTime(2027, 8, 15), l, country: c),
+          isNot(l.offeringInviteAparecida),
+          reason: '${l.localeName} $c',
+        );
+      }
     }
   });
 }

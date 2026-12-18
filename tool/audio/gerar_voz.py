@@ -2,7 +2,7 @@
 
 Uso (fora do app; precisa de Python 3 e de um ffmpeg):
     python tool/audio/gerar_voz.py <caminho-do-ffmpeg> [--so id1,id2] [--refazer]
-        [--idioma pt|es|en|pt_PT|fr|it|pl]
+        [--idioma pt|es|en|pt_PT|fr|it|pl|de]
     python tool/audio/gerar_voz.py --amostra <voz_id> <arquivo.mp3>
         (só a Ave María em espanhol, para ouvir uma voz candidata)
 
@@ -13,6 +13,8 @@ Uso (fora do app; precisa de Python 3 e de um ffmpeg):
 - --idioma fr: idem com fr/terco.json e fr_<voz>/ (vozes em VOZES_FR).
 - --idioma it: idem com it/terco.json e it_<voz>/ (vozes em VOZES_IT).
 - --idioma pl: idem com pl/terco.json e pl_<voz>/ (vozes em VOZES_PL).
+- --idioma de: idem com de/terco.json e de_<voz>/ (vozes em VOZES_DE).
+- --contar: só conta os caracteres (e o custo estimado), sem gastar nada.
 - Se a chave não estiver em chave/elevenlabs.txt, aponte o arquivo pela
   variável de ambiente ELEVENLABS_KEY_FILE.
 
@@ -42,6 +44,7 @@ CONTEUDO = {
     "fr": RAIZ / "app" / "assets" / "conteudo" / "fr" / "terco.json",
     "it": RAIZ / "app" / "assets" / "conteudo" / "it" / "terco.json",
     "pl": RAIZ / "app" / "assets" / "conteudo" / "pl" / "terco.json",
+    "de": RAIZ / "app" / "assets" / "conteudo" / "de" / "terco.json",
 }
 SAIDA = RAIZ / "app" / "assets" / "audio"
 BRUTO = RAIZ / "tool" / "audio" / "bruto"
@@ -82,6 +85,11 @@ VOZES_PL = {
     "leo": "bNwTHNehsVFANP3oAi0z",  # Tomasz - Deep and Thoughtful (masculina)
     "elena": "rOk6tNRlYkN5FHUSM4ct",  # Anna Kus - Polish Audiobook, calma (feminina)
 }
+# Vozes em alemão (Alemanha, alemão padrão; da biblioteca da ElevenLabs).
+VOZES_DE = {
+    "leo": "wDgTLNrmbt5WPHB96NMA",  # Kian - Warm & Articulate (masculina, calma)
+    "elena": "P2ygBICzuOljdRNfs7RT",  # Kerstin - Friendly and Lucid (feminina, calma)
+}
 MODELO = "eleven_multilingual_v2"
 AJUSTES = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.0,
            "use_speaker_boost": True}
@@ -104,6 +112,10 @@ ADJETIVO_IT = {"gozosos": "gaudioso", "luminosos": "luminoso",
 ORDINAIS_PL = ["Pierwsza", "Druga", "Trzecia", "Czwarta", "Piąta"]
 ADJETIVO_PL = {"gozosos": "radosna", "luminosos": "światła",
                "dolorosos": "bolesna", "gloriosos": "chwalebna"}
+ORDINAIS_DE = ["Das erste", "Das zweite", "Das dritte", "Das vierte",
+               "Das fünfte"]
+ADJETIVO_DE = {"gozosos": "freudenreiche", "luminosos": "lichtreiche",
+               "dolorosos": "schmerzhafte", "gloriosos": "glorreiche"}
 
 
 def falas(idioma: str = "pt") -> dict[str, str]:
@@ -130,6 +142,9 @@ def falas(idioma: str = "pt") -> dict[str, str]:
                          f"contempliamo {titulo}.")
             elif idioma == "pl":
                 frase = (f"{ORDINAIS_PL[i]} tajemnica {ADJETIVO_PL[conjunto]}: "
+                         f"{m['titulo']}.")
+            elif idioma == "de":
+                frase = (f"{ORDINAIS_DE[i]} {ADJETIVO_DE[conjunto]} Geheimnis: "
                          f"{m['titulo']}.")
             elif idioma == "es":
                 frase = (f"En el {ORDINAIS_ES[i]} Misterio "
@@ -187,14 +202,20 @@ def main() -> None:
     ffmpeg = args[0]
     idioma = args[args.index("--idioma") + 1] if "--idioma" in args else "pt"
     vozes = {"es": VOZES_ES, "en": VOZES_EN, "pt_PT": VOZES_PTPT,
-             "fr": VOZES_FR, "it": VOZES_IT, "pl": VOZES_PL}.get(idioma, VOZES)
+             "fr": VOZES_FR, "it": VOZES_IT, "pl": VOZES_PL,
+             "de": VOZES_DE}.get(idioma, VOZES)
     prefixo = {"es": "es_", "en": "en_", "pt_PT": "ptpt_", "fr": "fr_",
-               "it": "it_", "pl": "pl_"}.get(idioma, "")
+               "it": "it_", "pl": "pl_", "de": "de_"}.get(idioma, "")
     if not vozes:
         sys.exit("nenhuma voz configurada para este idioma")
     so = None
     if "--so" in args:
         so = set(args[args.index("--so") + 1].split(","))
+    if "--contar" in args:
+        textos = falas(idioma)
+        total = sum(len(t) for t in textos.values()) * len(vozes)
+        print(f"{len(textos)} trechos x {len(vozes)} vozes = {total} caracteres")
+        return
     refazer = "--refazer" in args
     chave = CHAVE.read_text(encoding="utf-8").strip()
     textos = falas(idioma)

@@ -149,6 +149,26 @@ void main() {
     ]);
   });
 
+  testWidgets('termos_e_privacidade_em_alemao_abrem_as_paginas_de', (t) async {
+    final link = FakeLinkPort();
+    await pumpApp(
+      t,
+      prefs: {'pref.language': 'de'},
+      billing: FakeBilling(),
+      extra: [linkPortProvider.overrideWithValue(link)],
+    );
+    await open(t);
+    await t.scrollUntilVisible(find.text("Nutzungsbedingungen"), 300);
+    await t.tap(find.text("Nutzungsbedingungen"));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Datenschutzerklärung'));
+    await t.pumpAndSettle();
+    expect(link.opened, [
+      Uri.parse('$kSiteUrl/nutzungsbedingungen.html'),
+      Uri.parse('$kSiteUrl/datenschutz.html'),
+    ]);
+  });
+
   testWidgets('letra_grande_rola_sem_estourar', (t) async {
     await pumpApp(t, prefs: {'display.textScale': 2.0}, billing: FakeBilling());
     await open(t);

@@ -152,13 +152,17 @@ Saints parseSaints(String text) {
   });
 }
 
-/// Minúsculas e sem acento, para a busca.
+/// Minúsculas e sem acento, para a busca (ä, ö, ü viram a, o, u; ß vira ss).
 String normalize(String s) {
   const from =
       'áàâãäéèêëíìîïóòôõöúùûüçñąćęłńśźż'; // l10n-ignore: tabela de letras, não é texto da tela
   const to = 'aaaaaeeeeiiiiooooouuuucnacelnszz';
   final b = StringBuffer();
   for (final ch in s.toLowerCase().split('')) {
+    if (ch == 'ß') {
+      b.write('ss'); // alemão: "Gegrüßet" casa com a busca "gegrusset"
+      continue;
+    }
     final i = from.indexOf(ch);
     b.write(i < 0 ? ch : to[i]);
   }

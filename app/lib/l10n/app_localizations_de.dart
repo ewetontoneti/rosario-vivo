@@ -198,10 +198,10 @@ class AppLocalizationsDe extends AppLocalizations {
   String get audioEnabled => 'Mit Stimme beten';
 
   @override
-  String get voiceMale => 'Männliche Stimme (Leo)';
+  String get voiceMale => 'Männliche Stimme (Kian)';
 
   @override
-  String get voiceFemale => 'Weibliche Stimme (Elena)';
+  String get voiceFemale => 'Weibliche Stimme (Kerstin)';
 
   @override
   String get voicePreview => 'Anhören';
@@ -236,7 +236,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Stimmen des Rosenkranzes: Leo Antonio und Elena Vinter, erzeugt mit ElevenLabs.';
+      'Stimmen des Rosenkranzes: Kian und Kerstin, erzeugt mit ElevenLabs.';
 
   @override
   String get modeMenu => 'Modi des Rosenkranzes';
@@ -560,7 +560,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get offeringInviteAparecida =>
-      'Muttergottes von Altötting, bitte für uns! Möchtest du Rosario Vivo helfen?';
+      'Heute ist Mariä Himmelfahrt, der große Wallfahrtstag in Altötting. Muttergottes von Altötting, bitte für uns! Möchtest du Rosario Vivo helfen?';
 
   @override
   String get offeringInviteNewYear =>
