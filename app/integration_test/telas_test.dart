@@ -26,7 +26,7 @@ import '../test/helpers/fake_home_widget.dart';
 import '../test/helpers/fake_notifier.dart';
 import '../test/helpers/fixed_clock.dart';
 
-/// Idioma das fotos: `pt` (padrão), `es`, `en`, `ptPT`, `fr`, `it` ou `pl`. Vem de --dart-define=IDIOMA=es.
+/// Idioma das fotos: `pt` (padrão), `es`, `en`, `ptPT`, `fr`, `it`, `pl` ou `de`. Vem de --dart-define=IDIOMA=es.
 const idioma = String.fromEnvironment('IDIOMA', defaultValue: 'pt');
 
 late final IntegrationTestWidgetsFlutterBinding binding;
@@ -79,6 +79,10 @@ void main() {
       // App em polonês, com o calendário da Polônia.
       await prefs.setString('pref.language', 'pl');
       await prefs.setString('pref.calendarCountry', 'PL');
+    } else if (idioma == 'de') {
+      // App em alemão, com o calendário da Alemanha.
+      await prefs.setString('pref.language', 'de');
+      await prefs.setString('pref.calendarCountry', 'DE');
     }
     // Plano de Vida: terço em quase todos os dias de dezembro e a novena
     // desde o dia 16.
@@ -98,7 +102,7 @@ void main() {
           FakeBilling(
             tipList: switch (idioma) {
               'pt' => null,
-              'ptPT' || 'fr' || 'it' => FakeBilling.euroTips,
+              'ptPT' || 'fr' || 'it' || 'de' => FakeBilling.euroTips,
               'pl' => FakeBilling.zlotyTips,
               _ => FakeBilling.dollarTips,
             },
