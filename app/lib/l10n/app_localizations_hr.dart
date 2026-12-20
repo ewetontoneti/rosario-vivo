@@ -12,654 +12,647 @@ class AppLocalizationsHr extends AppLocalizations {
   String get appTitle => 'Rosario Vivo';
 
   @override
-  String get tabToday => 'Today';
+  String get tabToday => 'Danas';
 
   @override
-  String get tabRosary => 'Rosary';
+  String get tabRosary => 'Krunica';
 
   @override
-  String get tabPrayers => 'Prayers';
+  String get tabPrayers => 'Molitve';
 
   @override
-  String get tabMe => 'Me';
+  String get tabMe => 'Ja';
 
   @override
-  String get tabOffering => 'Give';
+  String get tabOffering => 'Dar';
 
   @override
-  String get displayTitle => 'Text size';
+  String get displayTitle => 'Veličina slova';
 
   @override
-  String get displaySample =>
-      'Hail Mary, full of grace, the Lord is with thee.';
+  String get displaySample => 'Zdravo, Marijo, milosti puna, Gospodin s tobom.';
 
   @override
-  String get decreaseFont => 'Make text smaller';
+  String get decreaseFont => 'Smanji slova';
 
   @override
-  String get increaseFont => 'Make text larger';
+  String get increaseFont => 'Povećaj slova';
 
   @override
-  String get themeTitle => 'Theme';
+  String get themeTitle => 'Tema';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Svijetla';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Tamna';
 
   @override
-  String get themeSepia => 'Sepia';
+  String get themeSepia => 'Sepija';
 
   @override
-  String get accentTitle => 'Accent color';
+  String get accentTitle => 'Boja isticanja';
 
   @override
-  String get accentManto => 'Default';
+  String get accentManto => 'Zadano';
 
   @override
-  String get accentRosa => 'Rose';
+  String get accentRosa => 'Ružičasta';
 
   @override
-  String get accentVerde => 'Green';
+  String get accentVerde => 'Zelena';
 
   @override
-  String get accentDourado => 'Gold';
+  String get accentDourado => 'Zlatna';
 
   @override
-  String get rosaryOptionsTitle => 'Rosary settings';
+  String get rosaryOptionsTitle => 'Postavke krunice';
 
   @override
-  String get optOferecimento => 'Offering';
+  String get optOferecimento => 'Prinos';
 
   @override
-  String get optAbertura => 'Creed and opening prayers';
+  String get optAbertura => 'Vjerovanje i uvodne molitve';
 
   @override
-  String get optOMeuJesus => 'O my Jesus (after the Glory Be)';
+  String get optOMeuJesus => 'O moj Isuse (nakon Slava Ocu)';
 
   @override
-  String get optAgradecimento => 'Thanksgiving';
+  String get optAgradecimento => 'Zahvala';
 
   @override
-  String get optSalveRainha => 'Hail, Holy Queen';
+  String get optSalveRainha => 'Zdravo, Kraljice';
 
   @override
-  String get optAppliesNext => 'Takes effect from your next rosary';
+  String get optAppliesNext => 'Vrijedi od sljedeće krunice';
 
   @override
-  String get rosaryToday => 'Today\'s rosary';
+  String get rosaryToday => 'Današnja krunica';
 
   @override
-  String get rosaryPray => 'Pray the rosary';
+  String get rosaryPray => 'Moli krunicu';
 
   @override
-  String get rosaryContinue => 'Continue the rosary';
+  String get rosaryContinue => 'Nastavi krunicu';
 
   @override
-  String get rosaryRestart => 'Start over';
+  String get rosaryRestart => 'Počni ispočetka';
 
   @override
-  String get rosaryOtherTitle => 'Start another rosary?';
+  String get rosaryOtherTitle => 'Započeti drugu krunicu?';
 
   @override
   String get rosaryOtherBody =>
-      'You are in the middle of a rosary. If you start another, you will lose your place.';
+      'Usred si krunice. Ako počneš drugu, trenutačno mjesto bit će izgubljeno.';
 
   @override
-  String get rosaryOtherConfirm => 'Start another';
+  String get rosaryOtherConfirm => 'Počni drugu';
 
   @override
-  String get rosaryRestartTitle => 'Start from the beginning?';
+  String get rosaryRestartTitle => 'Početi ispočetka?';
 
   @override
-  String get rosaryRestartBody =>
-      'The rosary goes back to the Sign of the Cross.';
+  String get rosaryRestartBody => 'Krunica se vraća na znak križa.';
 
   @override
-  String get cancel => 'Cancel';
+  String get cancel => 'Odustani';
 
   @override
-  String get rosaryOthers => 'Other rosaries';
+  String get rosaryOthers => 'Druge krunice';
 
   @override
-  String get rosaryFull => 'Full Rosary';
+  String get rosaryFull => 'Cijela krunica';
 
   @override
-  String get rosaryMercy => 'Chaplet of Divine Mercy';
+  String get rosaryMercy => 'Krunica Božjeg milosrđa';
 
   @override
-  String get tapForNext => 'Tap for the next prayer';
+  String get tapForNext => 'Dodirni za sljedeću molitvu';
 
   @override
-  String get back => 'Back';
+  String get back => 'Natrag';
 
   @override
-  String get backOnePrayer => 'Back one prayer';
+  String get backOnePrayer => 'Natrag jednu molitvu';
 
   @override
-  String get close => 'Close';
+  String get close => 'Zatvori';
 
   @override
-  String get rosaryDone => 'Rosary complete';
+  String get rosaryDone => 'Krunica završena';
 
   @override
-  String get rosaryDoneText => 'May Our Lady intercede for you.';
+  String get rosaryDoneText => 'Neka te Majka Božja prati svojim zagovorom.';
 
   @override
-  String get backHome => 'Back to start';
+  String get backHome => 'Natrag na početak';
 
   @override
-  String get prayAgain => 'Pray again';
+  String get prayAgain => 'Moli ponovno';
 
   @override
-  String get introLabel => 'Opening prayers';
+  String get introLabel => 'Uvodne molitve';
 
   @override
   String mysteryOrdinal(String n, String set) {
-    String _temp0 = intl.Intl.selectLogic(n, {
-      '1': 'First',
-      '2': 'Second',
-      '3': 'Third',
-      '4': 'Fourth',
-      'other': 'Fifth',
+    String _temp0 = intl.Intl.selectLogic(set, {
+      'gozosos': 'radosno',
+      'luminosos': 'svjetlosno',
+      'dolorosos': 'žalosno',
+      'other': 'slavno',
     });
-    String _temp1 = intl.Intl.selectLogic(set, {
-      'gozosos': 'Joyful',
-      'luminosos': 'Luminous',
-      'dolorosos': 'Sorrowful',
-      'other': 'Glorious',
-    });
-    return '$_temp0 $_temp1 Mystery';
+    return '$n. $_temp0 otajstvo';
   }
 
   @override
   String aveOrdinal(int n) {
-    return 'Hail Mary $n';
+    return '$n. Zdravo, Marijo';
   }
 
   @override
   String mercyDecade(int n) {
-    return 'Decade $n';
+    return '$n. desetica';
   }
 
   @override
   String beadOrdinal(int n) {
-    return 'Bead $n';
+    return '$n. zrno';
   }
 
   @override
-  String get churchMode => 'Church mode';
+  String get churchMode => 'Način za crkvu';
 
   @override
-  String get audioPlay => 'Pray with voice';
+  String get audioPlay => 'Moli s glasom';
 
   @override
-  String get audioPause => 'Pause';
+  String get audioPause => 'Pauziraj';
 
   @override
-  String get voiceSection => 'Voice';
+  String get voiceSection => 'Glas';
 
   @override
-  String get audioEnabled => 'Pray with voice';
+  String get audioEnabled => 'Moli s glasom';
 
   @override
-  String get voiceMale => 'Male voice (Jon)';
+  String get voiceMale => 'Muški glas (Jon)';
 
   @override
-  String get voiceFemale => 'Female voice (Victoria)';
+  String get voiceFemale => 'Ženski glas (Victoria)';
 
   @override
-  String get voicePreview => 'Listen';
+  String get voicePreview => 'Poslušaj';
 
   @override
-  String get speedTitle => 'Prayer speed';
+  String get speedTitle => 'Brzina molitve';
 
   @override
-  String get speedHint => 'Left is slower; right is faster.';
+  String get speedHint => 'Ulijevo sporije, udesno brže.';
 
   @override
-  String get sleepMusicTitle => 'Music for sleep';
+  String get sleepMusicTitle => 'Glazba za spavanje';
 
   @override
   String get sleepMusicHint =>
-      'Plays softly beneath the voice, in sleep mode only.';
+      'Svira tiho ispod glasa, samo u načinu za spavanje.';
 
   @override
-  String get sleepTrack1 => 'Gymnopédie No. 1 – Satie';
+  String get sleepTrack1 => 'Gymnopédie br. 1 — Satie';
 
   @override
-  String get sleepTrack2 => 'Prelude in C major – Bach';
+  String get sleepTrack2 => 'Preludij u C-duru — Bach';
 
   @override
-  String get sleepTrack3 => 'Nocturne in E minor (posthumous) – Chopin';
+  String get sleepTrack3 => 'Nokturno u e-molu (posthumni) — Chopin';
 
   @override
-  String get voicesGenerated => 'The voices are computer-generated.';
+  String get voicesGenerated => 'Glasove je generiralo računalo.';
 
   @override
-  String get widgetToday => 'Today';
+  String get widgetToday => 'Danas';
 
   @override
   String get creditsVoices =>
-      'Rosary voices: Jon and Victoria, generated with ElevenLabs.';
+      'Glasovi krunice: Jon i Victoria, generirani pomoću ElevenLabs.';
 
   @override
-  String get modeMenu => 'Rosary modes';
+  String get modeMenu => 'Načini krunice';
 
   @override
-  String get modeNormal => 'Normal mode';
+  String get modeNormal => 'Uobičajeni način';
 
   @override
-  String get modeCar => 'Car mode';
+  String get modeCar => 'Način za auto';
 
   @override
-  String get modeSleep => 'Sleep mode';
+  String get modeSleep => 'Način za spavanje';
 
   @override
-  String get rankSolemnity => 'Solemnity';
+  String get rankSolemnity => 'Svetkovina';
 
   @override
-  String get rankFeast => 'Feast';
+  String get rankFeast => 'Blagdan';
 
   @override
-  String get rankMemorial => 'Memorial';
+  String get rankMemorial => 'Spomendan';
 
   @override
-  String get rankOptional => 'Optional Memorial';
+  String get rankOptional => 'Neobvezni spomendan';
 
   @override
-  String get seasonAdvent => 'Advent';
+  String get seasonAdvent => 'Došašće';
 
   @override
-  String get seasonChristmas => 'Christmas Time';
+  String get seasonChristmas => 'Božićno vrijeme';
 
   @override
-  String get seasonOrdinary => 'Ordinary Time';
+  String get seasonOrdinary => 'Kroz godinu';
 
   @override
-  String get seasonLent => 'Lent';
+  String get seasonLent => 'Korizma';
 
   @override
-  String get seasonTriduum => 'Paschal Triduum';
+  String get seasonTriduum => 'Vazmeno trodnevlje';
 
   @override
-  String get seasonEaster => 'Easter Time';
+  String get seasonEaster => 'Vazmeno vrijeme';
 
   @override
   String seasonWeek(int n) {
-    return 'Week $n';
+    return '$n. tjedan';
   }
 
   @override
   String sundayCycle(String c) {
-    return 'Year $c';
+    return 'Godina $c';
   }
 
   @override
   String weekdayCycle(String n) {
     String _temp0 = intl.Intl.selectLogic(n, {'1': 'I', 'other': 'II'});
-    return 'Year $_temp0';
+    return 'Godina $_temp0';
   }
 
   @override
-  String get readingFirst => 'First Reading';
+  String get readingFirst => '1. čitanje';
 
   @override
-  String get readingPsalm => 'Psalm';
+  String get readingPsalm => 'Psalam';
 
   @override
-  String get readingSecond => 'Second Reading';
+  String get readingSecond => '2. čitanje';
 
   @override
-  String get readingGospel => 'Gospel';
+  String get readingGospel => 'Evanđelje';
 
   @override
   String readingShort(String ref) {
-    return 'short form: $ref';
+    return 'kraća verzija: $ref';
   }
 
   @override
   String optionalMemorials(String names) {
-    return 'Optional Memorial: $names';
+    return 'Neobvezni spomendan: $names';
   }
 
   @override
   String colorLabel(String color) {
     String _temp0 = intl.Intl.selectLogic(color, {
-      'green': 'green',
-      'red': 'red',
-      'purple': 'purple',
-      'rose': 'rose',
-      'other': 'white',
+      'green': 'zelena',
+      'red': 'crvena',
+      'purple': 'ljubičasta',
+      'rose': 'ružičasta',
+      'other': 'bijela',
     });
-    return 'Liturgical color: $_temp0';
+    return 'Liturgijska boja: $_temp0';
   }
 
   @override
-  String get readOnCnbb => 'Read the day\'s readings online';
+  String get readOnCnbb => 'Čitanja dana na internetu';
 
   @override
-  String get linkFailed => 'The website could not be opened.';
+  String get linkFailed => 'Nije moguće otvoriti stranicu.';
 
   @override
-  String get nextDays => 'Coming days';
+  String get nextDays => 'Sljedeći dani';
 
   @override
-  String get liturgyToday => 'Today\'s liturgy';
+  String get liturgyToday => 'Današnja liturgija';
 
   @override
   String get creditsCalendar =>
-      'Calendar calculated with romcal (MIT license).';
+      'Kalendar izračunan na temelju romcala (licenca MIT).';
 
   @override
   String get creditsReadings =>
-      'Reading references checked against malbq/lectionary and LiturgicalCalendarAPI.';
+      'Navodi čitanja provjereni prema malbq/lectionary i LiturgicalCalendarAPI.';
 
   @override
-  String get searchPrayers => 'Search prayers';
+  String get searchPrayers => 'Traži molitvu';
 
   @override
-  String get noPrayerFound => 'No prayers found.';
+  String get noPrayerFound => 'Nije pronađena nijedna molitva.';
 
   @override
-  String get favorites => 'Favorites';
+  String get favorites => 'Omiljene';
 
   @override
-  String get prayerNotFound => 'Prayer not found.';
+  String get prayerNotFound => 'Molitva nije pronađena.';
 
   @override
   String addFavorite(String title) {
-    return 'Mark $title as a favorite';
+    return 'Označi $title kao omiljenu';
   }
 
   @override
   String removeFavorite(String title) {
-    return 'Remove $title from favorites';
+    return 'Ukloni $title iz omiljenih';
   }
 
   @override
-  String get novenas => 'Novenas';
+  String get novenas => 'Devetnice';
 
   @override
-  String get novenaStart => 'Start the novena';
+  String get novenaStart => 'Započni devetnicu';
 
   @override
   String novenaDayOf(int n) {
-    return 'Day $n of 9';
+    return '$n. dan od 9';
   }
 
   @override
   String novenaPrayedDay(int n) {
-    return 'I prayed day $n';
+    return '$n. dan pomoljen';
   }
 
   @override
-  String get novenaPrayedToday => 'Prayed today';
+  String get novenaPrayedToday => 'Danas pomoljeno';
 
   @override
-  String get novenaDone => 'Novena complete. God be praised!';
+  String get novenaDone => 'Devetnica završena. Hvala Bogu!';
 
   @override
   String novenaStartsOn(String date) {
-    return 'Starts on $date';
+    return 'Počinje $date';
   }
 
   @override
   String novenaInProgress(int n) {
-    return 'In progress – day $n of 9';
+    return 'U tijeku · $n. dan od 9';
   }
 
   @override
   String novenaRunningNow(int n) {
-    return 'In progress – today is day $n of 9';
+    return 'U tijeku · danas je $n. dan od 9';
   }
 
   @override
   String novenaCard(String title, int n) {
-    return '$title – day $n of 9';
+    return '$title · $n. dan od 9';
   }
 
   @override
-  String get novenaPray => 'Pray';
+  String get novenaPray => 'Moli';
 
   @override
-  String get novenaSwitchTitle => 'Switch novenas?';
+  String get novenaSwitchTitle => 'Promijeniti devetnicu?';
 
   @override
   String novenaSwitchBody(String title) {
-    return 'You are praying the $title. If you switch, it stops at the day you have reached.';
+    return 'Moliš: $title. Ako je promijeniš, ona ostaje na danu do kojeg je stigla.';
   }
 
   @override
-  String get novenaSwitch => 'Switch';
+  String get novenaSwitch => 'Promijeni';
 
   @override
-  String get novenaOpening => 'To begin';
+  String get novenaOpening => 'Za početak';
 
   @override
-  String get novenaClosingPrayer => 'Closing prayer';
+  String get novenaClosingPrayer => 'Završna molitva';
 
   @override
-  String get novenaStop => 'Stop this novena';
+  String get novenaStop => 'Prekini ovu devetnicu';
 
   @override
-  String get novenaStopTitle => 'Stop the novena?';
+  String get novenaStopTitle => 'Prekinuti devetnicu?';
 
   @override
-  String get novenaStopBody =>
-      'Your progress on the days already prayed will be erased.';
+  String get novenaStopBody => 'Zabilježeni pomoljeni dani bit će izbrisani.';
 
   @override
-  String get novenaStopConfirm => 'Stop';
+  String get novenaStopConfirm => 'Prekini';
 
   @override
-  String get novenaNotFound => 'Novena not found.';
+  String get novenaNotFound => 'Devetnica nije pronađena.';
 
   @override
-  String get saintOfDay => 'Saint of the day';
+  String get saintOfDay => 'Svetac dana';
 
   @override
-  String get readMore => 'Read more';
+  String get readMore => 'Pročitaj više';
 
   @override
-  String get readLess => 'Read less';
+  String get readLess => 'Prikaži manje';
 
   @override
-  String get reminders => 'Reminders';
+  String get reminders => 'Podsjetnici';
 
   @override
-  String get reminderRosary => 'Remind me to pray the rosary every day';
+  String get reminderRosary => 'Podsjeti me na krunicu svaki dan';
 
   @override
   String reminderTime(String time) {
-    return 'Time: $time';
+    return 'Vrijeme: $time';
   }
 
   @override
-  String get reminderAngelus => 'Angelus at noon';
+  String get reminderAngelus => 'Anđeo Gospodnji u podne';
 
   @override
-  String get reminderAngelusHint => 'In Easter Time, the Regina Caeli.';
+  String get reminderAngelusHint =>
+      'U vazmeno vrijeme, Raduj se, Kraljice neba.';
 
   @override
-  String get reminderNovena => 'Remind me of the novena in progress';
+  String get reminderNovena => 'Podsjeti me na devetnicu u tijeku';
 
   @override
-  String get reminderNovenaHint => 'Every day, until the novena ends.';
+  String get reminderNovenaHint => 'Svaki dan, dok devetnica ne završi.';
 
   @override
-  String get reminderNovenaStart => 'Tell me when a novena begins';
+  String get reminderNovenaStart => 'Obavijesti me kad počne devetnica';
 
   @override
   String get reminderNovenaStartHint =>
-      'At 9 a.m. on the first day of each novena.';
+      'U 9 sati, prvoga dana svake devetnice.';
 
   @override
   String get remindersOffInPhone =>
-      'Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.';
+      'Obavijesti aplikacije Rosario Vivo isključene su na telefonu pa podsjetnici neće stizati.';
 
   @override
-  String get remindersAllow => 'Allow notifications';
+  String get remindersAllow => 'Dopusti obavijesti';
 
   @override
   String get remindersDenied =>
-      'To receive reminders, allow Rosario Vivo notifications in your phone settings.';
+      'Za podsjetnike dopusti obavijesti aplikacije Rosario Vivo u postavkama telefona.';
 
   @override
-  String get reminderRosaryTitle => 'Time for the rosary';
+  String get reminderRosaryTitle => 'Vrijeme za krunicu';
 
   @override
-  String get reminderRosaryBody => 'Shall we pray today\'s rosary?';
+  String get reminderRosaryBody => 'Hoćemo li moliti današnju krunicu?';
 
   @override
-  String get reminderAngelusTitle => 'Angelus';
+  String get reminderAngelusTitle => 'Anđeo Gospodnji';
 
   @override
-  String get reminderReginaTitle => 'Regina Caeli';
+  String get reminderReginaTitle => 'Raduj se, Kraljice neba';
 
   @override
-  String get reminderAngelusBody => 'Noon: a moment with Our Lady.';
+  String get reminderAngelusBody => 'Podne: trenutak s Majkom Božjom.';
 
   @override
-  String get reminderNovenaBody => 'Time to pray today\'s day of your novena.';
+  String get reminderNovenaBody =>
+      'Vrijeme je za molitvu dana tvoje devetnice.';
 
   @override
-  String get reminderNovenaStartTitle => 'A novena begins today';
+  String get reminderNovenaStartTitle => 'Danas počinje devetnica';
 
   @override
-  String get notNow => 'Not now';
+  String get notNow => 'Ne sada';
 
   @override
-  String get tipTitle => 'Give an offering';
+  String get tipTitle => 'Dati dar';
 
   @override
   String get tipIntro =>
-      'Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.';
+      'Rosario Vivo besplatna je aplikacija za sve, bez oglasa i bez registracije. Ako ti pomaže u molitvi, možeš pomoći darom, koliko god puta želiš.';
 
   @override
   String get storeUnavailable =>
-      'We could not reach the store right now. Check your internet connection and try again.';
+      'Trenutno se ne možemo povezati s trgovinom. Provjeri internet i pokušaj ponovno.';
 
   @override
-  String get offeringPending => 'Payment under review. Thank you!';
+  String get offeringPending => 'Plaćanje se provjerava. Hvala ti!';
 
   @override
-  String get offeringInviteTitle => 'Did Rosario Vivo help you today?';
+  String get offeringInviteTitle =>
+      'Je li ti Rosario Vivo danas pomogao u molitvi?';
 
   @override
   String get offeringInviteBody =>
-      'It is free and ad-free. An offering helps keep it that way.';
+      'Aplikacija je besplatna i bez oglasa. Tvoj dar pomaže da tako i ostane.';
 
   @override
-  String get offeringInviteOpen => 'Give an offering';
+  String get offeringInviteOpen => 'Dati dar';
 
   @override
-  String get offeringLink => '💛 Give an offering';
+  String get offeringLink => '💛 Dati dar';
 
   @override
   String get offeringInviteChristmas =>
-      'Merry and blessed Christmas! Has Rosario Vivo been with you this year?';
+      'Sretan i blagoslovljen Božić! Je li te Rosario Vivo pratio ove godine?';
 
   @override
   String get offeringInviteEaster =>
-      'Happy Easter! Did Rosario Vivo help you this Holy Week?';
+      'Sretan Uskrs! Je li ti Rosario Vivo pomogao u Velikom tjednu?';
 
   @override
   String get offeringInviteAparecida =>
-      'Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?';
+      'Danas je spomendan Majke Božje Bistričke. Kraljice Hrvata, moli za nas! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteNewYear =>
-      'Happy New Year with Mary! Would you like to help Rosario Vivo?';
+      'Sretna Nova godina s Marijom! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteNovena =>
-      'Novena complete! Did Rosario Vivo help you through these nine days?';
+      'Devetnica je završena! Je li ti Rosario Vivo pomogao ovih devet dana?';
 
   @override
   String get offeringInviteRosaryDay =>
-      'Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?';
+      'Danas je spomendan Blažene Djevice Marije od Krunice! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteRosaryMonth =>
-      'October, the month of the Rosary! Does Rosario Vivo help you pray?';
+      'Listopad, mjesec krunice! Pomaže li ti Rosario Vivo u molitvi?';
 
   @override
   String get offeringInviteFatima =>
-      'Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?';
+      'Gospa Fatimska tražila je da se krunica moli svaki dan. Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteMothersDay =>
-      'Happy Mother\'s Day, with the Mother of God! Would you like to help Rosario Vivo?';
+      'Sretan Majčin dan, s Majkom Božjom! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteMaryMonth =>
-      'May, the month of Mary! Does Rosario Vivo help you pray?';
+      'Svibanj, Marijin mjesec! Pomaže li ti Rosario Vivo u molitvi?';
 
   @override
   String get offeringInviteImmaculate =>
-      'Immaculate Conception, pray for us! Would you like to help Rosario Vivo?';
+      'Bezgrješno začeta, moli za nas! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInvitePentecost =>
-      'Come, Holy Spirit! Would you like to help Rosario Vivo?';
+      'Dođi, Duše Sveti! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteAnniversary =>
-      'We have been praying together for a year! Would you like to help Rosario Vivo?';
+      'Već godinu dana molimo zajedno! Želiš li pomoći aplikaciji Rosario Vivo?';
 
   @override
   String get offeringInviteFullRosary =>
-      'Full rosary! What a blessing. Did Rosario Vivo help you today?';
+      'Cijela krunica! Kakav blagoslov. Je li ti Rosario Vivo danas pomogao?';
 
   @override
-  String get milestoneDays7 =>
-      'What a blessing: 7 days of praying the rosary! 🙏';
+  String get milestoneDays7 => 'Kakav blagoslov: 7 dana molitve krunice! 🙏';
 
   @override
-  String get milestoneDays30 =>
-      'What a blessing: 30 days of praying the rosary! 🙏';
+  String get milestoneDays30 => 'Kakav blagoslov: 30 dana molitve krunice! 🙏';
 
   @override
-  String get milestoneRosaries100 => 'What a blessing: 100 rosaries prayed! 🙏';
+  String get milestoneRosaries100 =>
+      'Kakav blagoslov: 100 izmoljenih krunica! 🙏';
 
   @override
-  String get shareApp => 'Share Rosario Vivo';
+  String get shareApp => 'Podijeli aplikaciju Rosario Vivo';
 
   @override
   String shareText(String url) {
-    return 'I\'m praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: $url';
+    return 'Molim krunicu s aplikacijom Rosario Vivo: krunica s glasom, liturgija dana i devetnice, besplatno i bez oglasa. Preuzmi je: $url';
   }
 
   @override
-  String get rateApp => 'Rate the app';
+  String get rateApp => 'Ocijeni aplikaciju';
 
   @override
-  String get tipThanks => 'God bless you for your offering!';
+  String get tipThanks => 'Bog ti platio za dar!';
 
   @override
-  String get reportError => 'Report a problem';
+  String get reportError => 'Prijavi grešku';
 
   @override
-  String get monthCalendarOpen => 'See the whole month';
+  String get monthCalendarOpen => 'Prikaži cijeli mjesec';
 
   @override
-  String get monthPrevious => 'Previous month';
+  String get monthPrevious => 'Prethodni mjesec';
 
   @override
-  String get monthNext => 'Next month';
+  String get monthNext => 'Sljedeći mjesec';
 
   @override
-  String get lifePlanTitle => 'Life Plan';
+  String get lifePlanTitle => 'Plan života';
 
   @override
   String lifePlanRosaryDays(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'This month: $n days with the rosary',
-      one: 'This month: 1 day with the rosary',
+      other: 'Ovaj mjesec: $n dana s krunicom',
+      few: 'Ovaj mjesec: $n dana s krunicom',
+      one: 'Ovaj mjesec: $n dan s krunicom',
     );
     return '$_temp0';
   }
@@ -669,60 +662,61 @@ class AppLocalizationsHr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: '$n days of novena',
-      one: '1 day of novena',
+      other: '$n dana devetnice',
+      few: '$n dana devetnice',
+      one: '$n dan devetnice',
     );
     return '$_temp0';
   }
 
   @override
-  String get lifePlanEmpty => 'When you pray, the days will appear here.';
+  String get lifePlanEmpty => 'Kad počneš moliti, dani će se pojaviti ovdje.';
 
   @override
-  String get lifePlanMarkRosary => 'rosary';
+  String get lifePlanMarkRosary => 'krunica';
 
   @override
-  String get lifePlanMarkNovena => 'novena';
+  String get lifePlanMarkNovena => 'devetnica';
 
   @override
-  String get tryAgain => 'Try again';
+  String get tryAgain => 'Pokušaj ponovno';
 
   @override
   String get contentError =>
-      'This content could not be opened. Try again; if it keeps happening, close and reopen the app.';
+      'Ovaj se sadržaj ne može otvoriti. Pokušaj ponovno; ako se ponovi, zatvori i ponovno otvori aplikaciju.';
 
   @override
-  String get termsOfUse => 'Terms of use';
+  String get termsOfUse => 'Uvjeti korištenja';
 
   @override
-  String get privacyPolicy => 'Privacy policy';
+  String get privacyPolicy => 'Pravila privatnosti';
 
   @override
-  String get reportErrorFallback => 'Write to contato@tonetisistemas.com.br';
+  String get reportErrorFallback => 'Piši na contato@tonetisistemas.com.br';
 
   @override
-  String get publicDomain => 'Public domain';
+  String get publicDomain => 'Javno dobro';
 
   @override
-  String get sacredArtZoom => 'Enlarge the painting';
+  String get sacredArtZoom => 'Povećaj sliku';
 
   @override
-  String get audioChannelName => 'Audio rosary';
+  String get audioChannelName => 'Krunica u zvuku';
 
   @override
-  String get remindersChannelName => 'Prayer reminders';
+  String get remindersChannelName => 'Podsjetnici za molitvu';
 
   @override
-  String get sleepMusicLicense => 'Music for sleep';
+  String get sleepMusicLicense => 'Glazba za spavanje';
 
   @override
-  String get reportSubject => 'Rosario Vivo – problem';
+  String get reportSubject => 'Rosario Vivo – greška';
 
   @override
-  String get languageTitle => 'Language';
+  String get languageTitle => 'Jezik';
 
   @override
-  String get languageAuto => 'Automatic (phone language)';
+  String get languageAuto => 'Automatski (jezik telefona)';
 
   @override
   String get languagePt => 'Português (Brasil)';
@@ -773,97 +767,97 @@ class AppLocalizationsHr extends AppLocalizations {
   String get languageLt => 'Lietuvių';
 
   @override
-  String get calendarCountryTitle => 'Calendar country';
+  String get calendarCountryTitle => 'Zemlja kalendara';
 
   @override
-  String get calendarAuto => 'Automatic';
+  String get calendarAuto => 'Automatski';
 
   @override
   String get calendarBrazil => 'Brazil';
 
   @override
-  String get calendarRoman => 'General Roman Calendar';
+  String get calendarRoman => 'Opći rimski kalendar';
 
   @override
   String calendarCountryName(String code) {
     String _temp0 = intl.Intl.selectLogic(code, {
-      'MX': 'Mexico',
-      'CO': 'Colombia',
+      'MX': 'Meksiko',
+      'CO': 'Kolumbija',
       'AR': 'Argentina',
-      'ES': 'Spain',
+      'ES': 'Španjolska',
       'PE': 'Peru',
       'VE': 'Venezuela',
-      'EC': 'Ecuador',
-      'CL': 'Chile',
-      'GT': 'Guatemala',
-      'BO': 'Bolivia',
-      'PY': 'Paraguay',
-      'DO': 'Dominican Republic',
+      'EC': 'Ekvador',
+      'CL': 'Čile',
+      'GT': 'Gvatemala',
+      'BO': 'Bolivija',
+      'PY': 'Paragvaj',
+      'DO': 'Dominikanska Republika',
       'HN': 'Honduras',
-      'CR': 'Costa Rica',
-      'SV': 'El Salvador',
-      'NI': 'Nicaragua',
+      'CR': 'Kostarika',
+      'SV': 'Salvador',
+      'NI': 'Nikaragva',
       'PA': 'Panama',
-      'UY': 'Uruguay',
-      'PR': 'Puerto Rico',
-      'GQ': 'Equatorial Guinea',
-      'US': 'United States',
+      'UY': 'Urugvaj',
+      'PR': 'Portoriko',
+      'GQ': 'Ekvatorska Gvineja',
+      'US': 'Sjedinjene Američke Države',
       'PT': 'Portugal',
       'AO': 'Angola',
-      'MZ': 'Mozambique',
-      'CV': 'Cape Verde',
-      'GW': 'Guinea-Bissau',
-      'ST': 'São Tomé and Príncipe',
-      'TL': 'Timor-Leste',
-      'PH': 'Philippines',
-      'NG': 'Nigeria',
-      'IN': 'India',
+      'MZ': 'Mozambik',
+      'CV': 'Zelenortska Republika',
+      'GW': 'Gvineja Bisau',
+      'ST': 'Sveti Toma i Princip',
+      'TL': 'Istočni Timor',
+      'PH': 'Filipini',
+      'NG': 'Nigerija',
+      'IN': 'Indija',
       'UG': 'Uganda',
-      'TZ': 'Tanzania',
-      'KE': 'Kenya',
-      'CA': 'Canada',
-      'GB': 'United Kingdom',
-      'IE': 'Ireland',
-      'AU': 'Australia',
-      'NZ': 'New Zealand',
-      'GH': 'Ghana',
-      'ZM': 'Zambia',
-      'MW': 'Malawi',
-      'ZA': 'South Africa',
-      'FR': 'France',
-      'BE': 'Belgium',
-      'CH': 'Switzerland',
-      'LU': 'Luxembourg',
+      'TZ': 'Tanzanija',
+      'KE': 'Kenija',
+      'CA': 'Kanada',
+      'GB': 'Ujedinjeno Kraljevstvo',
+      'IE': 'Irska',
+      'AU': 'Australija',
+      'NZ': 'Novi Zeland',
+      'GH': 'Gana',
+      'ZM': 'Zambija',
+      'MW': 'Malavi',
+      'ZA': 'Južnoafrička Republika',
+      'FR': 'Francuska',
+      'BE': 'Belgija',
+      'CH': 'Švicarska',
+      'LU': 'Luksemburg',
       'HT': 'Haiti',
-      'CD': 'DR Congo',
-      'CM': 'Cameroon',
-      'CI': 'Ivory Coast',
-      'MG': 'Madagascar',
+      'CD': 'DR Kongo',
+      'CM': 'Kamerun',
+      'CI': 'Obala Bjelokosti',
+      'MG': 'Madagaskar',
       'BI': 'Burundi',
-      'RW': 'Rwanda',
+      'RW': 'Ruanda',
       'BF': 'Burkina Faso',
       'SN': 'Senegal',
       'TG': 'Togo',
       'BJ': 'Benin',
       'GA': 'Gabon',
-      'CG': 'Congo-Brazzaville',
-      'IT': 'Italy',
+      'CG': 'Kongo-Brazzaville',
+      'IT': 'Italija',
       'SM': 'San Marino',
-      'VA': 'Vatican City',
-      'PL': 'Poland',
-      'DE': 'Germany',
-      'AT': 'Austria',
-      'LI': 'Liechtenstein',
-      'ID': 'Indonesia',
-      'VN': 'Vietnam',
-      'KR': 'South Korea',
-      'HU': 'Hungary',
-      'NL': 'Netherlands',
-      'SR': 'Suriname',
-      'HR': 'Croatia',
-      'BA': 'Bosnia and Herzegovina',
-      'SK': 'Slovakia',
-      'LT': 'Lithuania',
+      'VA': 'Vatikan',
+      'PL': 'Poljska',
+      'DE': 'Njemačka',
+      'AT': 'Austrija',
+      'LI': 'Lihtenštajn',
+      'ID': 'Indonezija',
+      'VN': 'Vijetnam',
+      'KR': 'Južna Koreja',
+      'HU': 'Mađarska',
+      'NL': 'Nizozemska',
+      'SR': 'Surinam',
+      'HR': 'Hrvatska',
+      'BA': 'Bosna i Hercegovina',
+      'SK': 'Slovačka',
+      'LT': 'Litva',
       'other': '$code',
     });
     return '$_temp0';
