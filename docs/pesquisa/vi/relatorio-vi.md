@@ -100,6 +100,15 @@ os mesmos ids — conferir com o livreto vietnamita da Lòng Chúa Thương Xót
   os nomes das vozes no ARB (`voiceMale`, `voiceFemale`, `creditsVoices`) e as
   frases "(VOZ)" da ficha.
 
+## Fotos da loja
+Fluxo `telas-loja.yml` (run 50643619167, sucesso) com `idioma=vi`. As fotos do
+app estão em vietnamita, sem corte. Os scripts de montagem usam a Atkinson
+Hyperlegible, que não tem as letras vietnamitas (saíam quadradinhos nos
+subtítulos e etiquetas): montei com `montar_imagens_vi.py` trocando só essa
+fonte pela Be Vietnam Pro (pedido 7). Conferidas: `saida-vi/03-terco.png`,
+`destaque-1024x500.png`, `saida-iphone-vi/05-oracoes.png`. Os preços da tela
+Ofertar aparecem em dólar (pedido 2).
+
 ## Telas e textos longos
 O teste em 320×640 com letra 1,3 passa em todas as rotas (hoje, mês, terço,
 rezar, concluído, ajustes, orações, novenas, Ave-Maria, ofertar, eu, lembretes,
@@ -120,4 +129,5 @@ plano de vida). O vietnamita tem palavras curtas; não houve corte.
 Ver `pedidos-ao-coordenador.md`: (1) modelo da ElevenLabs por idioma em
 `gerar_voz.py`; (2) `dongTips` nas fotos; (3) aviso sobre as marcas soltas
 somadas no `normalize` (nada a mudar); (4) missas do Tết (opcional);
-(5) novidades da 1.8.0 nos outros idiomas; (6) juntar os dias especiais.
+(5) novidades da 1.8.0 nos outros idiomas; (6) juntar os dias especiais;
+(7) fonte com letras vietnamitas nos scripts das imagens da loja.

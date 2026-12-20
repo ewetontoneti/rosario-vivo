@@ -46,4 +46,16 @@ Mudanças em arquivos comuns que o vietnamita precisaria, mas que não fiz
 6. **Dias especiais.** Fonte da padroeira (Đức Mẹ La Vang, 15/8) e da decisão
    de não ter Dia das Mães no Vietnã em `docs/pesquisa/vi/dias-especiais-vi.md`
    (juntar em `docs/pesquisa/dias-especiais.md`).
-7. Nenhuma chave nova no ARB e nenhum país em comum com outra lista.
+7. **Fonte das imagens da loja sem letras vietnamitas.** A Atkinson
+   Hyperlegible (`app/assets/fonts/`, usada nos subtítulos, etiquetas e selo
+   de `montar_imagens.py`, `montar_imagens_iphone.py` e `montar_destaque.py`)
+   não tem ễ, ụ, ả, ầ, ư, ơ... (saíam quadradinhos; a Atkinson Hyperlegible
+   Next também não tem). O título (Bricolage) está bom. As imagens em
+   `saida-vi/` e `saida-iphone-vi/` foram montadas com
+   `docs/pesquisa/vi/montar_imagens_vi.py`, que troca só a fonte pela
+   **Be Vietnam Pro** (OFL) sem mexer nos scripts. Proposta: nos 3 scripts,
+   uma fonte por idioma (ex.: campo `"fonte_texto"` em
+   `docs/loja/textos/<idioma>.json`) e a Be Vietnam Pro em `docs/loja/fontes/`.
+   No app não há problema (o Flutter cai na fonte do sistema; as fotos do
+   app saíram certas).
+8. Nenhuma chave nova no ARB e nenhum país em comum com outra lista.
