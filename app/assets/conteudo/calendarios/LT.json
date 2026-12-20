@@ -1,10 +1,203 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
  "codigo": "LT",
  "epifania": "6ene",
- "ascension_domingo": false,
- "corpus_domingo": false,
+ "ascension_domingo": true,
+ "corpus_domingo": true,
  "al_domingo": [],
- "quitar": [],
- "propio": []
+ "quitar": [
+  "peter_of_alcantara_priest"
+ ],
+ "propio": [
+  {
+   "id": "jurgis_matulaitis_bishop",
+   "nombre": "Pal. Jurgis Matulaitis, vyskupas",
+   "mes": 1,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "angela_merici_virgin",
+   "nombre": "Šv. Angelė Meriči, mergelė",
+   "mes": 1,
+   "dia": 29,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Šv. Kirilas, vienuolis, ir Metodijus, vyskupas, Europos globėjai",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "casimir_of_poland",
+   "nombre": "Šv. Kazimieras, Lietuvos globėjas",
+   "mes": 3,
+   "dia": 4,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "bruno_of_querfurt_bishop_martyr",
+   "nombre": "Šv. Bonifacas (Brunonas) Kverfurtietis, vyskupas, kankinys",
+   "mes": 3,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "frances_of_rome_religious",
+   "nombre": "Šv. Pranciška Romietė, vienuolė",
+   "mes": 3,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "george_of_lydda_martyr",
+   "nombre": "Šv. Jurgis, kankinys, antrasis Lietuvos globėjas",
+   "mes": 4,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "adalbert_of_prague_bishop",
+   "nombre": "Šv. Adalbertas (Vaitiekus), vyskupas, kankinys",
+   "mes": 4,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "fidelis_of_sigmaringen_priest",
+   "nombre": "Šv. Fidelis Sigmaringietis, kunigas, kankinys",
+   "mes": 4,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Šv. Kotryna Sienietė, mergelė, Bažnyčios mokytoja, Europos globėja",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "andrew_bobola_priest_martyr",
+   "nombre": "Šv. Andriejus Bobola, kunigas, kankinys",
+   "mes": 5,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "teofilius_matulionis_bishop_martyr",
+   "nombre": "Pal. Teofilius Matulionis, vyskupas, kankinys",
+   "mes": 6,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "jesus_christ_eternal_high_priest",
+   "nombre": "Mūsų Viešpats Jėzus Kristus, Aukščiausiasis ir Amžinasis Kunigas",
+   "pascua": 53,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_queen_of_families",
+   "nombre": "Švč. Mergelė Marija, Šeimų Karalienė",
+   "mes": 7,
+   "dia": 2,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Šv. Benediktas, abatas, Europos globėjas",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Šv. Brigita, vienuolė, Europos globėja",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Šv. Kryžiaus Teresė Benedikta, mergelė, kankinė, Europos globėja",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "hyacinth_odrowaz_priest",
+   "nombre": "Šv. Hiacintas, kunigas",
+   "mes": 8,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "nativity_of_the_blessed_virgin_mary",
+   "nombre": "Švč. Mergelės Marijos Gimimas (Šilinė)",
+   "mes": 9,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "faustina_kowalska_virgin",
+   "nombre": "Šv. Faustina Kovalska, vienuolė",
+   "mes": 10,
+   "dia": 5,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "margaret_of_scotland",
+   "nombre": "Šv. Margarita Škotė",
+   "mes": 11,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gertrude_the_great_virgin",
+   "nombre": "Šv. Gertrūda, mergelė",
+   "mes": 11,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_mother_of_mercy",
+   "nombre": "Švč. Mergelė Marija, Gailestingumo Motina",
+   "mes": 11,
+   "dia": 16,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "rafal_kalinowski",
+   "nombre": "Šv. Rapolas Kalinauskas, vienuolis",
+   "mes": 11,
+   "dia": 20,
+   "grau": "memoria",
+   "cor": "white"
+  }
+ ]
 }
