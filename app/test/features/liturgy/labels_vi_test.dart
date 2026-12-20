@@ -91,10 +91,7 @@ void main() {
   test('refVi: salmos na numeração grega do lecionário vietnamita', () {
     // Vatican News (vi), 24/11/2026: "Tv 125,1-2ab.2cd-3.4-5.6"; 17/5/2026:
     // "Tv 46,2-3.6-7.8-9". A CNBB escreve "Sl 125(126)": fica o 1º número.
-    expect(
-      refVi('Sl 125(126),1-2ab.2cd-3.4-5.6'),
-      'Tv 125,1-2ab.2cd-3.4-5.6',
-    );
+    expect(refVi('Sl 125(126),1-2ab.2cd-3.4-5.6'), 'Tv 125,1-2ab.2cd-3.4-5.6');
     expect(
       refVi('Sl 71(72),1-2.3-4.7-8.17 (R. 7)'),
       'Tv 71,1-2.3-4.7-8.17 (Đ. 7)',
@@ -111,9 +108,9 @@ void main() {
         for (final ref in [r.ref, ?r.shortRef]) {
           final out = refVi(ref);
           n++;
-          final book = RegExp(
-            r'^(\d )?[A-ZĐÔ][A-Za-zđô]*',
-          ).firstMatch(out.replaceFirst(RegExp(r'^(hoặc|x\.)\s+'), ''))?.group(0);
+          final book = RegExp(r'^(\d )?[A-ZĐÔ][A-Za-zđô]*')
+              .firstMatch(out.replaceFirst(RegExp(r'^(hoặc|x\.)\s+'), ''))
+              ?.group(0);
           if (!vietnameseBookAbbreviations.contains(book) ||
               RegExp(r'\d[(\[]\d|\bSl\b|\bou\b|\(R\.').hasMatch(out)) {
             bad.add('${e.key}: $ref -> $out');
@@ -239,8 +236,8 @@ void main() {
 
   test('cada próprio do VN tem nome em português', () {
     final pt = _json('assets/conteudo/calendarios/nomes_pt.VN.json');
-    for (final e in _json('assets/conteudo/calendarios/VN.json')['propio']
-        as List) {
+    for (final e
+        in _json('assets/conteudo/calendarios/VN.json')['propio'] as List) {
       expect(pt['VN.${e['id']}'], isNotNull, reason: e['id'] as String);
     }
   });
@@ -292,7 +289,8 @@ void main() {
     final saints = parseSaints(
       File('assets/conteudo/vi/santos.json').readAsStringSync(),
     );
-    final s = saints.forKey('VN.andrew_dung_lac_priest_and_companions_martyrs') ??
+    final s =
+        saints.forKey('VN.andrew_dung_lac_priest_and_companions_martyrs') ??
         saints.forDate(DateTime.utc(2027, 11, 24));
     expect(s!.name, startsWith('Thánh Anrê Dũng Lạc'));
   });

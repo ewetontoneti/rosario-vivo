@@ -100,9 +100,7 @@ class ViLabels implements LiturgyLabels {
       return sunday ? 'Chúa Nhật $w Phục Sinh' : '$name Tuần $w Phục Sinh';
     }
     if (id.startsWith('ordinary_')) {
-      return sunday
-          ? 'Chúa Nhật $w Thường Niên'
-          : '$name Tuần $w Thường Niên';
+      return sunday ? 'Chúa Nhật $w Thường Niên' : '$name Tuần $w Thường Niên';
     }
     throw StateError('Celebração do Tempo sem nome: $id');
   }
