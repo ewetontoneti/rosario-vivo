@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Karácsonyi novéna",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Urunk, Istenünk, jóságos Atyánk, ezekben a napokban szívünket készítjük, hogy megünnepeljük Fiad, Jézus születését. Mária és József példájára hittel akarunk várni és örömmel befogadni. Távolítsd el tőlünk a sietséget, a zajt és az önzést, amelyek elveszik a karácsony értelmét. Legyen otthonunk egy kis Betlehem, ahol Jézusnak helye van, és ahol senki sem érzi magát kívülállónak. Ámen.",
+   "dias": [
+    {
+     "tema": "A hosszú várakozás",
+     "texto": "Évszázadokon át várta Izrael népe az ígért Megváltót. A próféták élesztették a reményt a száműzetés és a szomorúság idején is. Izajás ezt hirdette: „Íme, a szűz méhében fogan, fiút szül, és Emmánuelnek nevezi” (Iz 7,14). Isten nem felejti el ígéreteit, még ha az idő hosszúnak is tűnik. Mi is ismerjük a várakozást: betegségből való gyógyulásra, a gyermek hazatérésére, békére egy megsebzett családban várunk. Az advent arra tanít, hogy csüggedés nélkül várjunk, mint aki égve tartja a lámpását. Aki Istenben remél, nem remél hiába. Kérjük ma: Uram, adj türelmet és reményt a várakozásainkban. A késlekedés ne oltsa ki hitünket, és fölismerjük érkezésedet a mindennapok kis jeleiben."
+    },
+    {
+     "tema": "Mária igent mond",
+     "texto": "Názáretben egy egyszerű lányhoz látogatott el Gábor angyal. Isten olyasmit kért tőle, amit nem érthetett meg egészen: hogy a Megváltó anyja legyen. Mária kérdezett, gondolkodott, majd teljes bizalommal válaszolt: „Íme, az Úr szolgálóleánya, legyen nekem igéd szerint” (Lk 1,38). Ez az igen nyitotta meg a világ kapuját Jézus előtt. Isten tőlünk is kér gyakran olyat, amit nem értünk: elfogadni egy változást, gondoskodni valakiről, újrakezdeni egy veszteség után. Mária megmutatja, hogy a bizalom nem azt jelenti, hogy mindent tudunk, hanem hogy átadjuk magunkat annak, aki szeret minket. Kérjük ma: Szűz Mária, taníts meg igent mondani Istennek a mindennapokban, még ha nem is világos az út, és szívünkben őrizni az ő igéjét."
+    },
+    {
+     "tema": "József, az igaz ember",
+     "texto": "József názáreti ács volt, Mária jegyese. Amikor megtudta, hogy Mária gyermeket vár, megrendült, és titokban el akarta hagyni, hogy ne tegye ki szégyennek. De álmában az angyal ezt mondta neki: „József, Dávid fia, ne félj magadhoz venni Máriát, a feleségedet” (Mt 1,20). József fölébredt, és megtette, amit Isten kért. Nem hagyott írott szavakat, de példát hagyott: védeni, gondoskodni, vállalni. Ő a példaképe az apáknak, a nagyszülőknek, mindazoknak, akik csendes munkával tartanak el egy családot. Kérjük ma: Szent József, taníts meg Isten szavát hallgatni és bátran teljesíteni kötelességünket. Oltalmazd családjainkat, és adj erőt mindazoknak, akik elismerést nem várva gondoskodnak másokról."
+    },
+    {
+     "tema": "Látogatás Erzsébetnél",
+     "texto": "Az angyali üdvözlet után Mária sietve elindult Júdea hegyei közé, hogy meglátogassa rokonát, Erzsébetet, aki idős korában gyermeket várt. Amikor Erzsébet meghallotta Mária köszöntését, a gyermek az ő méhében megmozdult örömében, és Erzsébet felkiáltott: „Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse” (Lk 1,42). Mária Jézust vitte egy házba, és örömmel töltötte el. A karácsony is látogatásra hív: felhívni, aki egyedül van, meglátogatni egy beteget, kibékülni egy rokonnal. Néha egy látogatás többet ér sok ajándéknál. Kérjük ma: Uram, tégy minket örömöd hordozóivá. Ezekben a napokban tudjunk kilépni önmagunkból, és szeretetet vinni azoknak, akiknek társaságra van szükségük."
+    },
+    {
+     "tema": "Az út Betlehembe",
+     "texto": "A császár parancsára mindenkinek be kellett iratkoznia a származási városában. József, aki Dávid házából való volt, fölment Názáretből Betlehembe Máriával, aki gyermeket várt (Lk 2,4-5). Hosszú és fárasztó utazás volt, nehéz utakon. Isten Fia a hatalmasok döntései és a köznép kényelmetlenségei közepette akart a világra jönni. Ismeri az utazásainkat: a költözéseket, a sorban állást, a kórházakat, a fárasztó oda-vissza utakat. Egyik sem marad kívül tekintetén. Isten velünk jár, még ha az út nehéz is. Kérjük ma: Uram, kísérj mindenkit, aki úton van, a vándorokat, akik azért utaznak, hogy viszontlássák családjukat, és azokat, akik élete végéhez közelednek. Adj nekik erőt és békés megérkezést."
+    },
+    {
+     "tema": "Nem jutott hely",
+     "texto": "Betlehemben elérkezett Mária szülésének ideje. Megszülte elsőszülött fiát, bepólyálta, és jászolba fektette, „mert nem jutott hely számukra a szálláson” (Lk 2,7). A világegyetem Ura állatok között született, messze a kényelemtől. Kezdettől fogva Jézus a szegények mellé állt, azok mellé, akiknek nincs helyük. Ez kérdés számunkra: van-e hely Jézusnak az életünkben? Van-e hely a rászoruló testvérnek az asztalunknál és az időnkben? Néha a ház tele van dolgokkal, a szív pedig gondokkal. Kérjük ma: Kis Jézus, kinyitjuk előtted otthonunk ajtaját. Taníts meg befogadni a szegényeket, az elfeledetteket és azokat, akik elutasítottnak érzik magukat, mert mindegyikükben te vagy jelen."
+    },
+    {
+     "tema": "A pásztorok",
+     "texto": "Azon az éjszakán pásztorok őrizték nyájukat Betlehem mezőin. Egyszerű emberek voltak, a társadalomban kevéssé becsültek. Nekik hirdette először az angyal: „Nagy örömet hirdetek nektek, amely az egész népé lesz: ma született nektek a Megváltó” (Lk 2,10-11). A pásztorok nem maradtak tétlenül; sietve elmentek, és megtalálták Máriát, Józsefet és a jászolban fekvő gyermeket. Aztán dicsőítve Istent tértek vissza. Isten szívesen nyilatkoztatja ki magát az alázatosaknak, azoknak, akik éjjel dolgoznak, akiknek nincsenek címeik. Elég egy nyitott szív. Kérjük ma: Uram, add nekünk a pásztorok egyszerűségét. Ne halogassuk a találkozást veled, és mint ők, tudjuk másoknak elmondani a Megváltóra találás örömét."
+    },
+    {
+     "tema": "Az angyalok éneke",
+     "texto": "Az angyal mellett megjelent a mennyei seregek sokasága, és dicsérte Istent: „Dicsőség a magasságban Istennek, és a földön békesség az embereknek, akiket szeret” (Lk 2,14). Jézus születése összeköti az eget és a földet. Isten dicsősége és az emberek békéje együtt jár. Ezt az éneket minden szentmisén elmondjuk, hogy emlékeztessen: az igazi béke Istentől fakad. Hány család él régi sérelmekkel a karácsonyban, hány országot sújt a háború! A béke kicsiben kezdődik: egy szelíd szó, egy felajánlott bocsánat, egy hallgatás, amely elkerüli a veszekedést. Kérjük ma: A béke Fejedelme, árasszd békédet a világra, a háborúban álló nemzetekre és otthonainkra. Tégy minket kiengesztelődés eszközévé ezen a karácsonyon."
+    },
+    {
+     "tema": "Velünk az Isten",
+     "texto": "Szent János egyetlen mondatban foglalja össze a karácsony misztériumát: „Az Ige testté lett, és közöttünk lakott” (Jn 1,14). Isten nem maradt távol, nem nézett messziről. Kicsivé, törékennyé lett, egy anya gondoskodására szorulva. Ő az Emmánuel, a velünk lévő Isten, aki belülről ismeri az éhséget, a hideget, a fáradtságot, az emberi örömöt és fájdalmat. Ezért semmilyen helyzetünk nem idegen számára. A betlehemi jászolnál megtanuljuk, hogy Isten nagysága a közeledő szeretet. Karácsony előestéjén tegyük félre, ami csak dísz, és maradjunk a lényegnél: Jézus velünk van. Kérjük ma: Uram, Jézus, aki közülünk valóvá lettél, újítsd meg hitünket. Legyen ez a karácsony családunk számára igazi találkozás veled, amely az ünnep után is megmarad."
+    }
+   ],
+   "oracaoFinal": "Kis Jézus, az Atya örök Fia, aki szegényen akartál születni Betlehemben, hogy közel legyél hozzánk, jöjj, és lakj a szívünkben és az otthonunkban. Áldd meg családjainkat, különösen a betegeket, az időseket, az egyedül élőket és azokat, akik ezt a karácsonyt hiányérzettel töltik. Adj kenyeret az éhezőknek és békét azoknak, akik háborúban élnek. Mária, a te Anyád, és József, a te őrződ tanítsanak meg minket egyszerűséggel befogadni téged. Fogadd el kérésünket, amelyet ma elétek viszünk, ha javunkra válik. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "magyarok_nagyasszonya",
+   "titulo": "Magyarok Nagyasszonya novénája",
+   "festa": {
+    "mes": 10,
+    "dia": 8
+   },
+   "abertura": "Magyarok Nagyasszonya, Isten Anyja és a mi Anyánk, aki századok óta a magyar nép oltalmazója vagy, e kilenc napon tekintetedre bízzuk magunkat. Szent István király, első királyunk példájára rád bízzuk hazánkat, családjainkat és életünket. Taníts meg Fiadat, Jézust követni, és vidd elé kéréseinket. Ámen.",
+   "dias": [
+    {
+     "tema": "Szent István felajánlása",
+     "texto": "Szent István, Magyarország első királya, az ezredforduló körül megalapította a keresztény Magyarországot. A hagyomány szerint országát a Boldogságos Szűz Máriának ajánlotta fel, és Mária oltalmába helyezte. Ezért nevezik hazánkat a Mária országának (Regnum Marianum), Máriát pedig Magyarok Nagyasszonyának, latinul Patrona Hungariae. István nem csupán uralkodni akart, hanem szolgálni: hitet, békét és igazságot akart építeni népe számára. Kérjük ma: Magyarok Nagyasszonya, Szent István felajánlására tekintve fogadd el ma a mi felajánlásunkat is. Áldd meg vezetőinket, hogy igazságosan és szolgálatkészen kormányozzanak, és tégy minket a béke és a közjó építőivé."
+    },
+    {
+     "tema": "Boldogasszony anyánk",
+     "texto": "A magyar nép régóta Boldogasszonynak nevezi Szűz Máriát. Ez a név a nép hitének és szeretetének jele: Mária számunkra nem távoli királynő, hanem anya, akihez bizalommal fordulunk. A régi magyar énekek is Boldogasszony Anyánknak szólítják, és kérik oltalmát országunkra. Anya, aki ismeri gyermekei örömeit és fájdalmait. A hívő családokban nemzedékről nemzedékre öröklődött a Szűzanya szeretete. Kérjük ma: Boldogasszony Anyánk, tartsd meg bennünk a gyermeki bizalmat. Taníts úgy szeretni Istent és egymást, ahogy te szeretted Fiadat, és add át a hitet gyermekeinknek és unokáinknak."
+    },
+    {
+     "tema": "A magyar szentek Anyja",
+     "texto": "Magyarország szentjei Mária szeretetében nőttek fel. Szent István fia, Szent Imre herceg a tisztaság példája volt. Szent László király lovagi bátorsággal és igazságossággal uralkodott. Árpád-házi Szent Erzsébet a szegények és betegek szolgálatának élt, Árpád-házi Szent Margit pedig imádságban és vezeklésben töltötte életét a Nyulak-szigetén. Mindannyian példát adtak arra, hogyan lehet a hitet a szeretet tetteivé váltani. Mária az ő anyjuk is, és a mienk is. Kérjük ma: Magyarok Nagyasszonya, a magyar szentek Anyja, taníts minket szentül élni a hétköznapokban. Add, hogy példájukat követve az irgalmasság és az imádság embereivé váljunk."
+    },
+    {
+     "tema": "Máriapócs könnyei",
+     "texto": "Máriapócson, a görögkatolikus templomban egy Szűz Mária-ikon őrzi a hívők szeretetét. A hagyomány szerint e kép 1696-ban és 1715-ben könnyezett, és ez az esemény mélyen megrendítette az embereket. A máriapócsi kegykép nemcsak a görögkatolikusoknak, hanem minden magyar katolikusnak zarándokhelye lett. A Szűzanya könnyei emlékeztetnek, hogy ő osztozik gyermekei szenvedésében. Aki sír, annak ő vigasztaló Anyja. Kérjük ma: Magyarok Nagyasszonya, vigasztald azokat, akik sírnak. Vedd észre a betegeket, a gyászolókat és a magányosokat, és ne hagyj minket szenvedésünkben egyedül."
+    },
+    {
+     "tema": "Zarándokhelyeink",
+     "texto": "Magyarországon sok Mária-kegyhely van, ahová a hívők évszázadok óta zarándokolnak: Máriapócs, Mátraverebély-Szentkút, Gyöngyös, Celldömölk, Kisjászfalu és sok más. Az erdélyi Csíksomlyó is, ahol minden évben pünkösd szombatján tömegek gyűlnek össze, magyarok a Kárpát-medence minden tájáról. A zarándoklat a hit útja: fáradság, imádság, közösség és kiengesztelődés. Aki zarándokol, az jelzi, hogy életünk is út Isten felé. Kérjük ma: Magyarok Nagyasszonya, kísérd zarándokainkat. Aki nem tud elmenni kegyhelyre, számára is legyen otthona zarándokhely, ahol az imádság és a béke lakik."
+    },
+    {
+     "tema": "A magyar családok Anyja",
+     "texto": "A család a társadalom alapja és a hit első iskolája. Mária Názáretben családban élt Józseffel és Jézussal, és ismeri a családi élet örömeit és gondjait. Sok magyar család küzd ma nehézségekkel: megélhetési gondok, szakadékok a nemzedékek között, a hit továbbadásának nehézsége, a házasságok sérülései. Mária mellettük áll. Kérjük ma: Magyarok Nagyasszonya, oltalmazd a magyar családokat. Áldd meg a házaspárokat, add, hogy hűségesek legyenek egymáshoz, segítsd a szülőket gyermekeik nevelésében, és vigasztald azokat, akik egyedül maradtak. Légy a családok békéje."
+    },
+    {
+     "tema": "Szenvedő népek mellett",
+     "texto": "Magyarország történetében voltak nagy megpróbáltatások: háborúk, megszállások, üldöztetések, kitelepítések és kényszerű elvándorlások. Sokan ezekben az időkben Máriához folyamodtak, és az ő oltalmába ajánlották magukat. A hit sokaknak erőt adott a nehézségekben. Ma is vannak népek, amelyek háborúban és szenvedésben élnek. Mária, aki ott állt a kereszt alatt, megérti a szenvedők fájdalmát. Kérjük ma: Magyarok Nagyasszonya, aki ismered a kereszt fájdalmát, légy közel azokhoz, akik üldözést, háborút és menekülést szenvednek. Adj reményt nekik, és tégy minket szolidárissá velük."
+    },
+    {
+     "tema": "A határokon túli magyarokért",
+     "texto": "A magyar nyelvű katolikus közösségek ma nemcsak Magyarországon, hanem a szomszédos országokban is élnek: Erdélyben, a Felvidéken, a Vajdaságban, Kárpátalján és szerte a világon. Imádkozunk értük, hogy megtarthassák hitüket, nyelvüket és közösségüket. Mária anyai szeretete átível a határokon. Az Egyház közössége nem ismer határokat: egy Urunk, egy hitünk, egy keresztségünk van. Kérjük ma: Magyarok Nagyasszonya, óvd a határokon túl élő magyarokat. Tartsd meg közöttünk a testvéri szeretetet, és segíts, hogy mindenhol, ahol a magyar szó imádságban hangzik, Isten békéje uralkodjék."
+    },
+    {
+     "tema": "Béke és megújított felajánlás",
+     "texto": "E novéna utolsó napján megújítjuk felajánlásunkat. Szent István Máriának ajánlotta országát; mi is rábízzuk magunkat: életünket, családunkat, hazánkat és az egész Egyházat. A béke Isten ajándéka, de felelősségünk is: kicsiben kezdődik, otthonunkban, munkahelyünkön, szavainkban és tetteinkben. Kérjük ma: Magyarok Nagyasszonya, a Béke Királynéja, vidd Isten elé e novéna kérését, akarata szerint. Segíts, hogy a békét építsük, a szegényeket segítsük, és Fiad, Jézus útján járjunk. Ments meg minket mindattól, ami elválaszt Istentől és egymástól."
+    }
+   ],
+   "oracaoFinal": "Magyarok Nagyasszonya, Szűz Mária, Isten Anyja és a mi Anyánk, Szent István király példájára rád bízzuk hazánkat, családjainkat és életünket. Tekints jóságosan a betegekre, a szegényekre, a magányosokra, a határokon túl élő testvéreinkre és mindazokra, akik békét keresnek. Erősítsd hitünket, őrizd meg közöttünk a szeretetet, és vezess minket Fiadhoz, Jézushoz. Vidd elé a kérést, amelyet e novénában rád bíztunk, ha javunkra válik. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "A Szeplőtelen Fogantatás novénája",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Irgalmas Atyánk, te méltó hajlékot készítettél Fiadnak, amikor a Szűz Máriát megóvtad a bűn minden foltjától; magasztalunk ezért szeretetednek e művéért. E novéna alatt a Szeplőtelen Mária szépségét akarjuk szemlélni, és tőle tanulni, hogyan éljünk kegyelmedben. Tisztítsd meg szívünket, és fogadd el imánkat. Ámen.",
+   "dias": [
+    {
+     "tema": "Öröktől fogva kiválasztva",
+     "texto": "Mielőtt a világ létezett, Isten már szeretettel gondolt mindannyiunkra. Szent Pál írja, hogy az Atya „kiválasztott minket Krisztusban a világ teremtése előtt, hogy szentek és feddhetetlenek legyünk előtte” (Ef 1,4). Mária különleges módon kiválasztatott, hogy Fiának anyja legyen, és élete első pillanatától ennek a küldetésnek a szolgálatára készült. A Szeplőtelen Fogantatás arra emlékeztet, hogy senki sincs véletlenül a világon. Mindenkinek helye van Isten szívében és feladata, még időskorban vagy betegségben is. Kérjük ma: Uram, aki Máriát ily szeretettel kiválasztottad, segíts felismernünk, hogy minket is szeretsz és hívsz. Fedezzük fel életünk minden szakaszában, mit vársz tőlünk."
+    },
+    {
+     "tema": "Kegyelemmel teljes",
+     "texto": "Amikor Gábor angyal belépett Mária házába, nem nevén szólította, hanem így: „Üdvözlégy, kegyelemmel teljes, az Úr veled van” (Lk 1,28). Kegyelemmel teljes: Isten szeretetével teljes, úgy, hogy a bűnnek nem maradt üres hely. Mária mindent ajándékként kapott; nem érdeme volt, hanem az Úr ajándéka, és hűségesen megőrizte. Mi is megkaptuk a kegyelmet a keresztségben. Nő, ha imádkozunk, áldozunk, szeretetet gyakorlunk, és elvész, ha eltávolodunk Istentől. Kérjük ma: Mária, kegyelemmel teljes, taníts meg értékelni bennünk az isteni életet. Segíts ápolni imádsággal és szentségekkel, és gyorsan visszatérni Istenhez, valahányszor elesünk."
+    },
+    {
+     "tema": "Az első ígéret",
+     "texto": "Rögtön az első bűn után, amikor az ember elrejtőzött Isten elől, az Úr nem hagyta el. Azt hirdette, hogy ellenségeskedés lesz a kígyó és az asszony, az ő ivadéka és a kígyó ivadéka között (Ter 3,15). Az Egyház ebben a helyben látja Krisztus győzelmének első hirdetését a gonosz fölött, amelyben Máriának különleges része van. Isten kezdettől fogva üdvösségtervet tartott. Még ha vétkezünk is, nem mond le rólunk. A Szeplőtelen annak jele, hogy a gonosznak nincs végső szava. Kérjük ma: Uram, aki a bűn után sem hagytad el az emberiséget, adj bizalmat irgalmadban. Mária közbenjárására ments meg a kísértésektől, és erősítsd azokat, akik szenvedélyekkel és rossz szokásokkal küzdenek."
+    },
+    {
+     "tema": "Az Egyház hite",
+     "texto": "Évszázadokon át a keresztények hitték, hogy Mária meg volt óvva az áteredő bűntől. 1854. december 8-án IX. Piusz pápa ünnepélyesen kihirdette, hogy ez hittétel: Máriát fogantatása első pillanatától, Isten különleges kegyelméből és Jézus Krisztus érdemeire való tekintettel megóvták az áteredő bűn minden foltjától. Négy évvel később Lourdes-ban Szent Bernadett hallotta, hogy az Asszony Szeplőtelen Fogantatásként mutatkozik be. Fontos emlékeznünk: Máriát is Jézus váltotta meg, előre és tökéletesen. Egész nagysága a Fiútól való. Kérjük ma: Uram, növeld hitünket és szeretetünket az Egyház iránt. Fogadjuk alázattal, amit tanít, és Mária vezessen mindig közelebb Jézushoz."
+    },
+    {
+     "tema": "Tiszta szív",
+     "texto": "Jézus mondta: „Boldogok a tiszta szívűek, mert ők meglátják az Istent” (Mt 5,8). A szív tisztasága nem csupán a tisztátalanságok elkerülése; tiszta szándék, hamisság, hátsó gondolat és eltett harag nélkül. Mária így élt: mindent Istenért és másokért tett. A mai világ sok mindennel tölti meg szemünket és fülünket, nem mindig jóval. Néha a szív nehéz az ítélkezéstől, irigységtől és sérelmektől. A Szeplőtelen belső megtisztulásra hív: imádsággal, gyónással és bocsánattal. Kérjük ma: Legtisztább Szűz, tisztítsd meg tekintetünket, szavainkat és gondolatainkat. Oltalmazd a gyermekeket és fiatalokat mindattól, ami ártatlanságukat sebezheti, és adj nekünk őszinte szívet."
+    },
+    {
+     "tema": "Az alázatos szolgáló",
+     "texto": "Mária, a legszentebb teremtmény, soha nem helyezte magát mások fölé. Az angyal előtt szolgálónak nevezte magát: „Íme, az Úr szolgálóleánya” (Lk 1,38). Magasztaló énekében így vallotta: „Rátekintett szolgálóleánya alázatosságára” (Lk 1,48). Minél kegyelemmel teljesebb, annál alázatosabb. Az igazi szentség nem büszkévé tesz, hanem egyszerűvé és készségessé. Mária életének nagy részét Názáretben töltötte, rejtetten, házimunkában, tapsok nélkül. A mi hétköznapi életünk is, a kis teendőkkel, lehet szent. Kérjük ma: Mária, az Úr alázatos szolgálója, ments meg a büszkeségtől és hiúságtól. Taníts meg dicséret nélkül szolgálni, és meglátni a szeretettel végzett kis dolgok értékét."
+    },
+    {
+     "tema": "Az új Éva",
+     "texto": "Az ókor egyházatyái Máriát Évához hasonlították. Éva a kígyóra hallgatva engedetlen volt Istennel szemben; Mária az angyalra hallgatva hittel engedelmeskedett. Ezért hívjuk Máriát új Évának, az Isten szerint élők anyjának. Ahol bizalmatlanság volt, ő bizalmat hozott; ahol nem volt, ő igent mondott. Mária engedelmessége nem szomorú behódolás volt, hanem annak szabadsága, aki bízik Isten szeretetében. Mi is minden nap választunk Isten hangja és az önzés hangja között. Minden Istennek mondott igen egy kicsit helyrehozza a világot. Kérjük ma: Szűz Mária, új Éva, segíts mindig a jót választani. Amikor a kísértés erősnek tűnik, emlékeztess, hogy Isten akarata az élet és az igazi öröm útja."
+    },
+    {
+     "tema": "Mindnyájunk Anyja",
+     "texto": "A kereszt tetejéről Jézus ránézett Anyjára és a szeretett tanítványra, és így szólt: „Asszony, íme, a fiad”, majd a tanítványnak: „Íme, az anyád” (Jn 19,26-27). Abban a pillanatban Mária fiaként fogadta Jézus minden tanítványát, minket is. A Szeplőtelen nem távoli alak egy magas oltáron, hanem Anya, aki ismeri gyermekei fájdalmát, mert ott állt a kereszt alatt. Tudja, mi a veszteség, a várakozás, a néma szenvedés. Gondjainkat rábízhatjuk, mint gyermek az anyjára. Kérjük ma: Szeplőtelen Anya, fogadj minket gyermekeidnek. Gondozd a betegeket, a gyászolókat, azokat, akik egyedül érzik magukat, és ne engedd, hogy bárki is elvesszen Jézus útjáról."
+    },
+    {
+     "tema": "A remény jele",
+     "texto": "A Jelenések könyvében „nagy jel tűnt fel az égen: egy napba öltözött asszony, lába alatt a hold, fején tizenkét csillagból korona” (Jel 12,1). Az Egyház ebben az asszonyban Mária alakját is látja. Ő a remény jele: amit Isten benne megtett, bennünk is be akarja teljesíteni. A Szeplőtelen Mária az új teremtés kezdete, bizonyíték, hogy Isten szeretete erősebb a bűnnél. E novéna végén úgy tekintsünk rá, mint az ember a kikötőre az út végén. Kérjük ma: Szeplőtelen Szűz, a remény jele, kísérj minket életünk végéig. Segíts Isten kegyelmében élni, és fogadd el a kérést, amelyet szívünkben hordozunk, az Atya akarata szerint."
+    }
+   ],
+   "oracaoFinal": "Bűn nélkül fogantatott, egészen szép és kegyelemmel teljes Szűz Mária, magasztalunk téged a csodás műért, amelyet Isten benned végbevitt. Tekints jóságosan ránk, akik oly gyakran elesünk és fölkelünk. Segíts szeretni a tisztaságot, kerülni a bűnt és bízni Fiad irgalmában. Oltalmazd családjainkat, az Egyházat és Magyarországot. Fogadd el a kérést, amelyet e novénában rád bízunk, és vidd Isten elé, aki mindent javunkra fordít. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Páduai Szent Antal novénája",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Jóságos Isten, te Szent Antalnak nagy szeretetet adtál igéd és a szegények iránt; hálát adunk neked ezért a barátért, akit a nép annyira szeret. E novénában tőle akarunk tanulni: bízni benned, szolgálni a rászorulókat, és mindenekelőtt a te országodat keresni. Közbenjárására fogadd el imánkat. Ámen.",
+   "dias": [
+    {
+     "tema": "Lisszaboni Ferdinánd",
+     "texto": "Szent Antal 1195 körül született Lisszabonban, Portugáliában, és a keresztségben a Ferdinánd nevet kapta. Jó körülmények közötti családból származott, és a székesegyházi iskolában tanult. Fiatalon érezte, hogy Isten egészen neki szentelt életre hívja, és belépett Szent Ágoston reguláris kanonokjai közé, először Lisszabonban, majd Coimbrában. Ott éveket szentelt a Szentírás tanulmányozásának és az imádságnak. Ez a rejtett idő készítette elő a későbbi nagy prédikátort. Isten soha nem pazarolja el a felkészülés éveit. Kérjük ma: Szent Antal, segíts meghallanunk Isten hívását életünk minden szakaszában. Áldd meg a fiatalokat, akik útjukat keresik, és adj nekik nagylelkűséget, hogy válaszoljanak az Úrnak."
+    },
+    {
+     "tema": "A vértanúk bátorsága",
+     "texto": "Coimbrában Ferdinánd megismert néhány ferences testvért, szegény és vidám embereket. 1220-ban megérkezett Coimbrába öt testvér holtteste, akiket Marokkóban öltek meg, mert hirdették az Evangéliumot. Ez az esemény mélyen megérintette a fiatal kanonokot. Ő is Krisztusért akarta adni életét. Kérte, hogy fölvegyék Szent Ferenc rendjébe, és az Antal nevet kapta. Elhagyta biztonságát, hogy egyszerű és missziós életet éljen. Néha egy hitpélda fölébreszt és újragondoltatja velünk előbbrevalóságainkat. Kérjük ma: Szent Antal, adj bátorságot, hogy félelem nélkül éljük hitünket. Erősítsd az üldözött keresztényeket világszerte, és segíts félretenni, ami akadályoz, hogy teljes szívvel kövessük Jézust."
+    },
+    {
+     "tema": "Amikor a tervek megváltoznak",
+     "texto": "Antal testvér misszionáriusként indult Marokkóba, de ott súlyosan megbetegedett, és vissza kellett térnie. Hazafelé a vihar elsodorta a hajót, és Szicíliába, Dél-Itáliába vetődött. Semmi nem a tervei szerint alakult. De éppen ezen a váratlan úton vezette Isten Szent Ferenc közelébe és a küldetésre, amelyet számára szánt. Hányszor meghiúsulnak terveink: betegség, költözés, veszteség. Úgy tűnik, minden rosszul sült el. Szent Antal arra tanít, hogy Isten az általunk nem választott utakon is egyenesen tud írni. Kérjük ma: Szent Antal, segíts békével elfogadni a váratlan változásokat. Adj bizalmat, hogy Isten vezeti életünket, még ha a szél szembe fúj is."
+    },
+    {
+     "tema": "Rejtve és alázatosan",
+     "texto": "1221-ben Antal részt vett a testvérek nagy gyűlésén Assisiben, ahol Szent Ferenc is jelen volt. Senki sem tudta, ki ő, és tanultságát sem ismerték. Egy kis montepaolói remetelakba küldték, ahol imádságban élt és egyszerű szolgálatokat végzett, anélkül, hogy bárkinek elmondta volna, mennyit tanult. Körülbelül egy évet töltött ott csendben. Antal nem akart kitűnni; inkább ott szolgált, ahová helyezték. Az alázat minden erény alapja, mert helyet ad Isten működésének. Kérjük ma: Szent Antal, szabadíts meg a feltűnés és a dicséret vágyától. Taníts meg örömmel jól végezni a kis feladatokat, és hagyni, hogy Isten a maga idejében megmutassa a nekünk adott ajándékokat."
+    },
+    {
+     "tema": "A szó, amely megérint",
+     "texto": "Egyszer Forlìban egy szentelésen nem akadt, aki prédikáljon, és az elöljárók Antalt kérték meg, hogy szóljon. Mindenki ámulva hallgatta szavainak bölcsességét és tüzét. Ettől kezdve Itáliában és Dél-Franciaországban prédikált. Tömegek jöttek meghallgatni; sokan megtértek, visszaadták, amit elloptak, és kibékültek ellenségeikkel. Antal élete által prédikált, mielőtt szájával tette volna. Prédikációiban azt mondta, hogy a szónak ereje van, ha a tettek is beszélnek. Kérjük ma: Szent Antal, szavaink legyenek igazak, tetteink összhangban a hitünkkel. Áldd meg a papokat, hitoktatókat és mindazokat, akik az Evangéliumot hirdetik, hogy a szíveket megérintsék."
+    },
+    {
+     "tema": "Isten igéjének barátja",
+     "texto": "Szent Antal annyira ismerte a Bibliát, hogy úgy tűnt, szívében hordozza az egészet. Szent Ferenc maga is levelet írt neki, amelyben megengedte, hogy teológiát tanítson a testvéreknek, feltéve, hogy nem oltja ki bennük az imádság lelkét. 1946-ban XII. Piusz pápa az Egyház tanítójává nyilvánította, az Evangéliumi Doktor címmel. Nagy szerelme Isten igéje volt, olvasva, elmélkedve és megélve. A zsoltáros így imádkozik: „Lábam lámpása a te igéd, világosság ösvényemen” (Zsolt 119,105). Kérjük ma: Szent Antal, ébreszd bennünk a szeretetet a Szentírás iránt. Segíts naponta olvasni egy kicsit az Evangéliumból, hagyni, hogy megvilágítsa döntéseinket, és szívünkben őrizni, mint kincset."
+    },
+    {
+     "tema": "A szegények atyja",
+     "texto": "Szent Antal nagy együttérzéssel viseltetett a szegények iránt. Prédikációiban védte az uzsorások és igazságtalan behajtók kizsákmányolta embereket, és osztozásra kérte a gazdagokat. Ezért alakult ki az évszázadok során a Szent Antal kenyere szokás: élelmet adni a rászorulóknak egy kapott kegyelemért való hálából. Szép áhítat, mert a hálát szeretetté változtatja. Jézus mondta: „Amit e legkisebb testvéreim közül eggyel tettetek, velem tettétek” (Mt 25,40). Kérjük ma: Szent Antal, a szegények barátja, nyisd meg szívünket az éhezők előtt. Ne engedd, hogy kenyér hiányozzon otthonainkban, és taníts megosztani, amink van, azokkal, akiknek kevesebb jutott."
+    },
+    {
+     "tema": "Ami elveszett",
+     "texto": "A nép Szent Antalt az elveszett tárgyak megtalálásáért hívja. A hagyomány szerint egy újonc engedély nélkül elvitte a szent zsoltároskönyvét, és az ő imádsága után késztetést érzett, hogy visszavigye. De nagyobb veszteségek is vannak a tárgyaknál: a kihűlt hit, az elveszett béke, az eltávolodott gyermek, az elszállt remény. Szent Antal, aki annyit fáradozott az emberek megtéréséért, közbenjáró abban is, hogy újra megtaláljuk, ami a legfontosabb. A nép a jegyesek és családok védelmezőjének is tiszteli. Kérjük ma: Szent Antal, segíts megtalálni, amit elvesztettünk, főként a hitet, a békét és a szeretetet. Oltalmazd a házaspárokat, jegyeseket és családokat, és vezesd vissza Istenhez azokat, akik eltávolodtak."
+    },
+    {
+     "tema": "Békés halál",
+     "texto": "A munkától és betegségtől kimerülve Szent Antal Padova közelében halt meg Itáliában, 1231. június 13-án, mintegy 36 évesen. A hagyomány szerint a vég közelében azt mondta a testvéreknek, hogy látja Urát. Szentsége annyira ismert volt, hogy kevesebb mint egy évvel később, 1232-ben szentté avatták. Keveset élt, de nagy intenzitással élt Istenért. Az életet nem csak években mérik, hanem a szeretettel, amelyet belehelyezünk. E novéna végén azt kérjük, hogy jól éljük meg Isten adta napjainkat, és nyugodtan készüljünk a vele való találkozásra. Kérjük ma: Szent Antal, eszközölj ki számunkra hűséges életet és békés halált. Vidd Isten elé a kérést, amelyet rád bízunk."
+    }
+   ],
+   "oracaoFinal": "Dicsőséges Szent Antal, az Evangélium papja és hirdetője, a szegények és szenvedők barátja, bizalommal folyamodunk közbenjárásodhoz. Te, aki annyira szeretted Isten igéjét, segíts, hogy megéljük a mindennapokban. Tekints családjainkra, a munkát keresőkre, a betegekre és azokra, akik elvesztették a reményt. Vidd Jézus elé a kérést, amelyet szívünkben hordozunk, és eszközöld ki, hogy elfogadjuk Isten akaratát. Példád nyomán legyünk nagylelkűek a rászorulókkal. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Szent József novénája",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Dicsőséges Szent József, a Szűz Mária jegyese és Jézus őrzője, téged választunk családunk védőjéül. Te, aki szeretettel gondoztad Isten Fiát és Anyját, gondozz minket is. E novénában szeretnénk tanulni hallgatásodból, munkádból és hitedből. Fogadd el kéréseinket, és vidd Isten elé. Ámen.",
+   "dias": [
+    {
+     "tema": "Az igaz ember",
+     "texto": "Az Evangélium egyetlen szóval mutatja be Szent Józsefet: „József, a férje, igaz ember volt” (Mt 1,19). A Bibliában igaz az, aki Isten akarata szerint él, egyenesen és jóságosan. Amikor József megtudta, hogy Mária gyermeket vár, és még nem értette a titkot, nem akarta szégyennek kitenni. Igazsága irgalommal volt tele. Nem haragból és nem a mások szavától tartva cselekedett, hanem Mária javát kereste. Milyen szép lecke ez nekünk, akik oly gyakran gyorsan ítélkezünk. Igaznak lenni nem keménynek lenni, hanem hűségesnek Istenhez és jónak a felebarát iránt. Kérjük ma: Szent József, igaz ember, taníts becsületesen és irgalmasan cselekedni. Szabadíts meg az elhamarkodott ítéletektől, és adj egyenes szívet."
+    },
+    {
+     "tema": "Engedelmes Isten álmának",
+     "texto": "Álmában az Úr angyala kinyilatkoztatta Józsefnek, hogy a gyermek, akit Mária vár, a Szentlélektől van. Az Evangélium így folytatja: „Amikor József fölébredt, úgy tett, ahogy az Úr angyala megparancsolta” (Mt 1,24). József nem vitatkozott, nem halogatott, nem kért újabb bizonyítékot. Hitt, és cselekedett. Gyakran tudjuk, mit kér Isten, de későbbre hagyjuk: a bocsánatot, amelyet meg kell adnunk, a gyónást, amelyet halogatunk, a látogatást, amelyet elmulasztottunk. József a készséges engedelmességre tanít, amely a bizalomból fakad. Aki engedelmeskedik Istennek, nem veszíti el szabadságát; megtalálja a helyes utat. Kérjük ma: Szent József, segíts meghallani Isten hangját a lelkiismeretünkben, és késedelem nélkül megtenni, amit kér."
+    },
+    {
+     "tema": "Mária jegyese",
+     "texto": "József befogadta Máriát otthonába, és tiszta, tisztelettudó és hűséges szeretetben élt vele. Minden órában társa volt: Jézus születésének örömében, az utakon, a nehézségekben és a mindennapi munkában. Kettejük között bizalom, párbeszéd és ugyanaz az Isten iránti szeretet volt. A Szent Család példa a mai házaspárok számára. A házasság nem csak nagy pillanatokból áll, hanem apró figyelmességekből, türelemből és megújított bocsánatból. Sok házaspár évtizedek óta együtt van, és ismeri e hűség értékét. Kérjük ma: Szent József, hű jegyes, áldd meg a házaspárokat. Adj nekik türelmet a nehéz időkben, újítsd meg a fáradtak szeretetét, és vigasztald az özvegyeket, akik a távozott után vágyakoznak."
+    },
+    {
+     "tema": "A betlehemi apa",
+     "texto": "József vezette Máriát Betlehembe, és ő keresett helyet Jézus születéséhez. Nem talált szállást, és be kellett érnie egy szegényes menedékkel. Mégis megtett mindent, hogy megvédje az anyát és a gyermeket. Józsefnek adta Jézus a nevét, ahogy az angyal kérte, és vállalta az apa küldetését. Nem testi apja volt, de valóban apa volt a szeretetben, a gondoskodásban és a felelősségben. Ő emlékeztet mindazokra, akik nem általuk nemzett gyermekeket nevelnek: mostohaapákra, nagyszülőkre, nagybácsikra, örökbefogadó szülőkre. Kérjük ma: Szent József, Jézus gyermekkorának őrzője, áldd meg az apákat és mindazokat, akik gyermekekről gondoskodnak. Segíts nekik a legjobbat tenni abból, amijük van, anélkül, hogy a szegénység vagy a zárt ajtók elkedvetlenítenék őket."
+    },
+    {
+     "tema": "Oltalmazó a menekülésben",
+     "texto": "Amikor Heródes király meg akarta ölni a gyermeket, az angyal álmában figyelmeztette Józsefet, aki „éjjel fölkelt, magához vette a gyermeket és anyját, és elindult Egyiptomba” (Mt 2,14). Sietős menekülés volt, idegen földre, más nyelvre és szokásokra. József migránssá lett, hogy megmentse Isten Fia életét. Ismeri annak szorongását, akinek mindent maga mögött kell hagynia. Ma oly sok család menekül háború, erőszak és éhség elől. József mindannyiuk védelmezője. Kérjük ma: Szent József, oltalmazd a menekülni kényszerülő családokat, a menekülteket és a migránsokat. Oltalmazd családunkat is a test és lélek veszélyeitől, és adj bátorságot a szükséges döntésekhez."
+    },
+    {
+     "tema": "A názáreti munkás",
+     "texto": "Názáretbe visszatérve József munkájával tartotta el a családot. Az emberek Jézust „az ács fiának” nevezték (Mt 13,55). Megkérgesedett kezével kereste meg a mindennapi kenyeret, és a mesterségre megtanította Jézust. A becsületes munkának nagy méltósága van, mert együttműködik Isten művével és fenntartja az életet. Szent József a munkások védőszentje, és az Egyház május 1-jén is megünnepli. Ő emlékeztet azokra, akik egész életükben dolgoztak, a nyugdíjasokra, akik a legjobbat adták, és azokra, akik ma munkát keresnek. Kérjük ma: Szent József, munkás, áldd meg kezünk munkáját. Adj állást annak, aki rászorul, igazságos bért annak, aki dolgozik, és megérdemelt pihenést annak, aki már sokat dolgozott."
+    },
+    {
+     "tema": "A templomi keresés",
+     "texto": "Amikor Jézus tizenkét éves volt, a család fölment Jeruzsálembe a húsvéti ünnepre. Hazafelé észrevették, hogy a gyermek nincs velük. Három napig aggódva keresték. Amikor megtalálták a templomban, Mária így szólt: „Apád és én fájdalommal kerestünk” (Lk 2,48). József megismerte annak szorongását, aki nem tudja, hol a fia. Hány szülő és nagyszülő él ma ezzel a fájdalommal, mert gyermekei eltávolodtak, szenvedélyekbe estek vagy távol vannak a hittől. Kérjük ma: Szent József, aki annyi aggodalommal kerested Jézust, vigasztald azokat a szülőket és nagyszülőket, akik gyermekeikért, unokáikért szenvednek. Segíts, hogy szeretettel és imádsággal ne mondjunk le a keresésükről, és vezesd vissza őket Isten útjára."
+    },
+    {
+     "tema": "József csendje",
+     "texto": "Az Evangéliumok egyetlen szót sem jegyeztek fel Szent Józseftől. Ő élete által beszélt: engedelmességgel, munkával, oltalommal, hűséggel. Csendje nem üres volt; tele volt hallgatással és imádsággal. Sok zajjal, sok véleménnyel, egész nap bekapcsolt tévével és telefonnal élünk. Hiányzik a csend, hogy Istent és az embereket meghallgassuk. Néha egy elhallgatott szó elkerül egy veszekedést, és egy csendes pillanat Isten előtt több békét hoz, mint hosszú beszélgetések. Kérjük ma: Szent József, a csend embere, taníts hallgatni. Adj elmélyülés pillanatait az imádsághoz, és segíts kevesebbet beszélni másokról és többet Istennel."
+    },
+    {
+     "tema": "Az Egyház és a jó halál patrónusa",
+     "texto": "1870-ben IX. Piusz pápa Szent Józsefet az egyetemes Egyház patrónusává nyilvánította. Ahogy Názáretben védte Jézust és Máriát, ma Krisztus testét, az Egyházat oltalmazza. A keresztény nép a jó halál védőszentjeként is hívja, mert a hagyomány szerint Jézus és Mária jelenlétében halt meg. Nincs jobb társ az utolsó órában. E novéna végén arra kérjük Szent Józsefet, hogy gondoskodjon az Egyházról, a pápáról, a püspökökről és mindannyiunkról utunk végéig. Kérjük ma: Szent József, az Egyház védelmezője, őrizz meg a hitben. Amikor eljön az óránk, eszközöld ki, hogy békében távozzunk, Jézussal és Máriával oldalunkon. Vidd Isten elé kérésünket."
+    }
+   ],
+   "oracaoFinal": "Szent József, Jézus nevelőatyja és Mária legtisztább jegyese, rád bízzuk életünket és családunkat. Te, aki ismerted a munka fáradtságát, a menekülés szorongását és Jézus növekedésének örömét, megérted küzdelmeinket. Oltalmazd otthonainkat, adj munkát annak, aki rászorul, támogasd a betegeket és kísérd a haldoklókat. Vidd Jézus elé a bizalommal kért kérésünket, és segíts elfogadni az Atya akaratát, ahogyan te mindig elfogadtad. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Szent Júdás Tádé novénája",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Urunk, Jézus, aki Szent Júdás Tádét a tizenkét apostol egyikének választottad, hálát adunk neked a hitről tett tanúságáért. E novénában tőle akarunk tanulni kitartani a reményben a nehéz helyzetekben is. Közbenjárására tekints szükségeinkre, és erősítsd bizalmunkat benned. Ámen.",
+   "dias": [
+    {
+     "tema": "A tizenkettő közé hívva",
+     "texto": "Jézus egy egész éjszakát töltött imádságban, majd reggel kiválasztott tizenkét tanítványt, hogy apostolai legyenek. Köztük volt Júdás, Jakab fia (Lk 6,16), akit Máté evangéliuma Tádénak nevez (Mt 10,3). Nem azért választotta, mert fontos vagy tanult volt, hanem mert Jézus így akarta. A Mesterrel élt, hallgatta szavát, látta csodáit, és megtanult úgy szeretni, mint ő. Minket is tanítványságra hívott a keresztség. Nem számít kor vagy helyzet: Jézus ma is név szerint hív mindenkit. Kérjük ma: Szent Júdás Tádé, segíts felismerni, hogy Jézus kiválasztott és szeret minket. Legyünk hű tanítványok, akik hallgatják a Mestert, és minden nap követik."
+    },
+    {
+     "tema": "A név, amely nem tündökölt",
+     "texto": "Szent Júdás Tádéról sokáig keveset emlékeztek, talán mert neve megegyezett Iskarióti Júdáséval, aki elárulta Jézust. Az evangélisták ügyeltek, hogy megkülönböztessék őket. Tádé mégis árnyékban élt, nagy hírnév nélkül. De hűsége nem függött az elismeréstől. Sok jó embert összetévesztenek, félreértenek vagy elfelejtenek. Vannak, akik mások hírét viselik, hibájukon kívül. Isten azonban látja a szívet, és nem téved. Az számít, hogy hűek vagyunk előtte. Kérjük ma: Szent Júdás Tádé, vigasztald az igazságtalanságot szenvedőket, a rágalmazottakat és az elfeledetteket. Segíts, hogy ne a tapsot keressük, hanem hűek legyünk Istenhez ott, ahol vagyunk."
+    },
+    {
+     "tema": "A kérdés a vacsorán",
+     "texto": "Az utolsó vacsorán Jézus azt mondta, hogy kinyilatkoztatja magát tanítványainak. Júdás, nem az Iskarióti, megkérdezte: „Uram, miért csak nekünk akarod kinyilatkoztatni magad, és nem a világnak?” (Jn 14,22). Jézus válaszolt: „Ha valaki szeret engem, megtartja az én igémet, és az én Atyám is szeretni fogja, és hozzá megyünk, és lakást veszünk nála” (Jn 14,23). Szent Júdás kérdése értékes választ hozott: Isten bennünk akar lakni. Nem kell félni kérdezni Istent; az őszinte imádság kételyekből is áll. Kérjük ma: Szent Júdás Tádé, taníts őszintén beszélgetni Jézussal. Segíts megtartani igéjét, hogy az Atya és a Fiú lakást vegyen szívünkben és otthonunkban."
+    },
+    {
+     "tema": "A feltámadás tanúja",
+     "texto": "Jézus halála után az apostolok félelemmel bezárkóztak. De a feltámadt Úr megjelent nekik, és békét adott. Szent Júdás Tádé azok között volt, akik élni látták Jézust. Később Máriával és a többi tanítvánnyal együtt kitartott az imádságban a felsőteremben (ApCsel 1,13-14), és pünkösdkor megkapta a Szentlelket. A félelem helyét a bátorság vette át. Mi is átélünk olyan pillanatokat, amikor félelemből bezárkózunk: betegségtől, jövőtől, magánytól. A feltámadt Jézus becsukott ajtókon át is belép, és békét hoz. Kérjük ma: Szent Júdás Tádé, a feltámadás tanúja, segíts legyőzni a félelmet. A Szentlélek adjon bátorságot és örömet, hogy éljük és hirdessük: Jézus él."
+    },
+    {
+     "tema": "Az Evangélium missziósa",
+     "texto": "Pünkösd után az apostolok szétszéledtek, hogy sok földön hirdessék Jézust. A hagyomány szerint Szent Júdás Tádé keleti vidékeken hirdette az Evangéliumot, gyakran Szent Simonnal együtt, akivel az Egyház ugyanazon a napon ünnepli. Sok részletet nem ismerünk, de tudjuk, hogy elhagyta hazáját, hogy másoknak elvigye a kapott jó hírt. A hitet nem arra kapjuk, hogy csak magunknak őrizzük; megosztva nő. Mindenki lehet misszionárius otthon, a környéken, a munkahelyen, a remény szavával vagy a szeretet tettével. Kérjük ma: Szent Júdás Tádé, ébreszd bennünk a vágyat Jézus hirdetésére. Áldd meg a misszionáriusokat, és adj bátorságot, hogy egyszerűen beszéljünk Istenről."
+    },
+    {
+     "tema": "Maradjatok meg Isten szeretetében",
+     "texto": "Az Egyház hagyománya Szent Júdásnak tulajdonítja az Újszövetségben a nevét viselő rövid levelet. Ebben a szerző arra buzdítja a keresztényeket, hogy szilárdan álljanak a kapott hitben: „Maradjatok meg Isten szeretetében, várva Urunk, Jézus Krisztus irgalmát az örök életre” (Júd 21). Azt is kéri, hogy könyörüljenek a kételkedőkön (Júd 22). Ezek nagyon időszerű tanácsok. A zűrzavar és a sok vélemény idején szilárdság kell a hitben, de keménység nélkül azokkal szemben, akik kételkednek. Kérjük ma: Szent Júdás Tádé, segíts megmaradni Isten szeretetében. Erősítsd hitünket, amikor ingadozik, és adj türelmet és jóságot azokkal szemben, akik zavarodottak vagy eltávolodtak."
+    },
+    {
+     "tema": "Hű a végsőkig",
+     "texto": "A hagyomány szerint Szent Júdás Tádé vértanúként adta életét Krisztusért. A részleteket nem tudjuk biztosan, de az Egyház mindig a végsőkig hű apostolként tisztelte. Jézust nem csak a szép napokon követte, hanem a kereszten is. A hűség olyan erény, amely napról napra épül, a kis dolgokban, míg a nagy próbákig eljut. Sokan ismerjük ezt a hűséget: házasságban eltöltött évek, munka, imádság, beteg gondozása. Kérjük ma: Szent Júdás Tádé, eszközöld ki a kitartás kegyelmét. Ne csüggedjünk a jó úton, még ha nehéz is, és maradjunk hűek Jézushoz élete utolsó napjáig."
+    },
+    {
+     "tema": "Remény a nehéz ügyekben",
+     "texto": "Az idők folyamán a nép Szent Júdás Tádét a nehéz ügyekben és a kilátástalannak tűnő helyzetekben kezdte hívni. Súlyos betegségek, adósságok, családi gondok, álmatlanná tévő szorongások. Ez az áhítat abból a hitből fakad, hogy Istennek semmi sem lehetetlen (Lk 1,37). Ez nem azt jelenti, hogy minden úgy lesz, ahogy akarjuk, hanem hogy Isten sosem hagy el, és mindig nyithat utat, olykor másmilyet, mint gondoltuk. A keresztény remény nem naiv optimizmus; bizalom abban, aki szeret minket. Kérjük ma: Szent Júdás Tádé, közbenjáró a nehéz órákban, tekints a minket gyötrő helyzetekre. Vidd Isten elé szorongásainkat, és eszközölj ki erőt, békét és azt a kegyelmet, amelyre a legnagyobb szükségünk van."
+    },
+    {
+     "tema": "Hála és bizalom",
+     "texto": "E novéna végén szívünket a hála felé fordítjuk. Hányszor segített már nekünk Isten! Sok kegyelem észrevétlen maradt: egy elkerült veszély, a pontosan jókor érkező segítség, valaki, aki felénk nyújtotta a kezét. A hála növeli bizalmunkat, mert emlékeztet, hogy az Úr hű volt a múltban, és hű marad. Szent Pál ajánlja: „Mindenért mondjatok hálát” (1Tessz 5,18). Még amikor választ várunk, hálát adhatunk azért, amit már kaptunk. Kérjük ma: Szent Júdás Tádé, taníts hálásnak lenni. Fogadd el a kérést, amelyet e napokban rád bíztunk, és vidd Jézus elé. Békével fogadjuk el Isten akaratát."
+    }
+   ],
+   "oracaoFinal": "Szent Júdás Tádé, Jézus apostola és hű szolgája, bizalommal hívunk téged. Te, aki együtt éltél az Úrral és a végsőkig tanúságot tettél róla, tekints szorongásainkra és nehézségeinkre. Járj közben értünk Istennél, hogy a szorongás óráiban se veszítsük el hitünket és reményünket. Segíts a nehéz ügyekben, de mindenekelőtt abban, hogy szeressük Jézust és éljük szavát. Vidd elé kérésünket, és eszközöld ki, hogy elfogadjuk szent akaratát. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Casciai Szent Rita novénája",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Urunk, Istenünk, aki Szent Ritának megadtad a kegyelmet, hogy leányként, feleségként, anyaként, özvegyként és szerzetesnőként szeress téged, hálát adunk türelmének és megbocsátásának példájáért. E novénában tőle akarunk tanulni szeretettel hordozni a keresztet és bízni benned a legnehezebb órákban. Közbenjárására fogadd el imánkat. Ámen.",
+   "dias": [
+    {
+     "tema": "Az imádság gyermekkora",
+     "texto": "Szent Rita 1381 körül született Roccaporenában, egy kis hegyi faluban Cascia mellett, Itáliában. A hagyomány szerint szülei már idősek voltak, amikor megszületett, és Isten ajándékaként fogadták. Hívő emberek voltak, akik ismertek a szomszédi viszályok elsimításáról. Rita egyszerű otthonban nőtt fel, ahol megtanult imádkozni és szeretni a megfeszített Jézust. A gyermekkorban kapott hit mag, amely egész életen át teremhet. Kérjük ma: Szent Rita, áldd meg a gyermekeket és a családokat. Segítsd a szülőket és nagyszülőket, hogy példával adják át a hitet, és növeld bennünk az imádság magját, amelyet kicsiként kaptunk."
+    },
+    {
+     "tema": "A türelmes feleség",
+     "texto": "Rita fiatalon, a kor szokása szerint, szülei akaratából férjhez ment Paolo Manciniéhez. A hagyomány szerint férje nehéz természetű és olykor erőszakos volt. Rita türelemmel, imádsággal és jósággal válaszolt, és idővel férje megváltoztatta életét. Ez nem azt jelenti, hogy az erőszakot szó nélkül el kell fogadni; ma tudjuk, hogy védeni kell a bántalmazottakat. De Rita példája megmutatja az imádság és a szelídség erejét a szívek átalakításában. Kérjük ma: Szent Rita, járj közben a nehézségekkel küzdő házaspárokért. Oltalmazd az asszonyokat és mindazokat, akik otthon erőszakot szenvednek, adj nekik bátorságot segítséget keresni, és téríts meg a haragtól megkeményedett szíveket."
+    },
+    {
+     "tema": "Odaadó édesanya",
+     "texto": "Ritának és Paolónak két fia született. Szeretettel nevelte őket, és igyekezett megtanítani nekik az istenfélelmet. Mint minden anya, szenvedett a gyermekeit körülvevő gondoktól és veszélyektől, különösen a családok közötti viszályok korában. Rita tudta, hogy nem irányíthat mindent, ezért sokat imádkozott értük. Egy anya és nagymama imájának nagy értéke van Isten előtt. Szent Mónika, aki szintén az ágostonos családhoz kötődik, éveken át imádkozott fiáért, Ágostonért. Kérjük ma: Szent Rita, tekints azokra az anyákra és nagymamákra, akik gyermekeikért és unokáikért sírnak. Adj nekik kitartást az imában és reményt a szívben, és oltalmazd a fiatalokat a szenvedélyektől, az erőszaktól és minden rossztól."
+    },
+    {
+     "tema": "A megbocsátás, amely felszabadít",
+     "texto": "Egy napon Paolót meggyilkolták a családok közötti viszálykodás áldozataként. Rita özvegy lett, és óriási fájdalmat szenvedett. Akkoriban a bosszú volt a szokás. De Rita megbocsátott férje gyilkosainak, és félt, hogy fiai bosszút akarnak állni apjukért. Nem sokkal később mindkét fia is meghalt, még fiatalon. Rita megismerte a legmélyebb gyászt. Mégsem hagyta, hogy a gyűlölet eluralkodjon rajta. A megbocsátás nem törli a fájdalmat, de megakadályozza, hogy méreggé váljon. Jézus megtanított imádkozni: „Bocsásd meg vétkeinket, miképpen mi is megbocsátunk az ellenünk vétkezőknek.” Kérjük ma: Szent Rita, vigasztald azokat, akik erőszakosan veszítették el szeretteiket. Segíts megbocsátani, még ha nagyon nehéz is, és szabadíts meg a haragtól."
+    },
+    {
+     "tema": "A béke építője",
+     "texto": "Özvegyen és gyermekek nélkül Rita be akart lépni a cascai Mária Magdolna ágostonos nővérek kolostorába. A hagyomány szerint eleinte nem fogadták be, és az egyik ok az ő családja és Paolo gyilkosainak családja közötti ellenségeskedés volt. Rita a családok kibékítésén fáradozott, és csak azután vették föl a kolostorba. Mielőtt a saját békéjét kereste volna, másoknak kereste a békét. Jézus mondta: „Boldogok, akik békét szereznek, mert Isten fiainak fogják őket hívni” (Mt 5,9). Kérjük ma: Szent Rita, tégy minket a béke építőivé. Segíts kibékíteni a testvéreket, akik nem beszélnek egymással, az örökség és régi viszályok miatt megosztott családokat és a viszályban élő szomszédokat."
+    },
+    {
+     "tema": "Élet a kolostorban",
+     "texto": "A kolostorban Rita mintegy negyven évet töltött imádságban, munkában és engedelmességben, Szent Ágoston regulája szerint. A hagyomány szerint a főnöknő engedelmességének próbájául megparancsolta, hogy naponta öntözzön egy száraz fatuskót, és ő egyszerűen megtette. Fontosabb az elbeszélésnél, amit tanít: hűség a mindennapi feladatokban, még ha nem látjuk az eredményt. Rita alázatos volt, szolgálta a nővéreket, és gondozta a betegeket. A szerzetesi élet emlékeztet, hogy Isten megérdemli időnket és egész szívünket. Kérjük ma: Szent Rita, áldd meg a szerzeteseket és szerzetesnőket. Taníts kitartani az imádságban és a szolgálatban, még azokon a napokon is, amikor úgy tűnik, semmi sem virágzik."
+    },
+    {
+     "tema": "A kereszt töviskoszorúja",
+     "texto": "Szent Rita mély áhítattal tisztelte Jézus kínszenvedését. A hagyomány szerint, miután prédikációt hallott az Úr szenvedéseiről, a feszület előtt imádkozva sebet kapott a homlokára, mintha Krisztus töviskoronájának egy tövise lett volna. Ezt a sebet mintegy tizenöt évig hordozta türelemmel. Rita egyesítette fájdalmait Jézus fájdalmaival. Mi is hordozunk tövist: betegséget, krónikus fájdalmat, el nem múló szomorúságot. Ha szeretettel felajánljuk Istennek, nem haszontalanok; egyesítenek Krisztussal, aki értünk szenvedett. Szent Pál írja: „Testemben kiegészítem, ami hiányzik Krisztus szenvedéseiből, az ő testéért, az Egyházért” (Kol 1,24). Kérjük ma: Szent Rita, segíts a betegeknek és szenvedőknek fájdalmaikat Jézus fájdalmaival egyesíteni, türelemmel és reménnyel."
+    },
+    {
+     "tema": "A rózsa télen",
+     "texto": "A hagyomány szerint Szent Rita, életének utolsó idejében betegen, megkért egy rokonát, hozzon neki egy rózsát régi roccaporenai kertjéből. Tél volt, és a rokon mégis virágzó rózsát talált volna. Ezért lett a rózsa Szent Rita jelképe, és sok templomban megáldanak rózsákat az ünnepén. A téli rózsa a reményről beszél: Isten virágzásra tudja bírni az életet történetünk leghidegebb évszakaiban is. Az öregkor, a betegség vagy a gyász nem a szépség vége. Kérjük ma: Szent Rita, virágoztasd a reményt a teleinkben. Vigasztald az elfeledettnek érzett időseket, és mutasd meg, hogy Isten még tartogat nekünk virágokat."
+    },
+    {
+     "tema": "A lehetetlen ügyek szentje",
+     "texto": "Szent Rita 1457. május 22-én halt meg a cascai kolostorban. Azóta tömegek keresik fel sírját. 1900-ban XIII. Leó pápa szentté avatta. A nép a lehetetlen ügyek szentjének nevezi, mert ő maga is kilátástalannak tűnő helyzeteket élt át: nehéz házasság, erőszak, gyász, a kolostor zárt ajtaja. Mindegyikben Istenre bízta magát. Emlékezünk az angyal Máriához intézett szavaira: „Istennek semmi sem lehetetlen” (Lk 1,37). Ez nem ígéret arra, hogy minden úgy lesz, ahogy mi akarjuk, hanem bizonyosság, hogy Isten soha nem hagy el. Kérjük ma: Szent Rita, vidd Isten elé a kérést, amelyet e novénában rád bíztunk. Eszközölj ki számunkra hitet, türelmet és békét, hogy elfogadjuk akaratát."
+    }
+   ],
+   "oracaoFinal": "Casciai Szent Rita, feleség, anya, özvegy és szerzetesnő, aki ismerted az élet örömeit és fájdalmait, bizalommal folyamodunk hozzád. Te, aki szívből megbocsátottál és a békén fáradoztál, segíts legyőzni a haragot és kiengesztelődést építeni családjainkban. Tekints a betegségben, erőszakban és gyászban szenvedőkre. Vidd a megfeszített Jézus elé a kérést, amelyet hordozunk, még ha nehéznek tűnik is, és eszközölj ki számunkra azt a kegyelmet, hogy bízzunk akaratában. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "A Csodás Érem Szűzanyjának (Kegyelmek Királynőjének) novénája",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "Ó, Mária, bűn nélkül fogantatott, könyörögj érettünk, akik hozzád folyamodunk. Isten Anyja és a mi Anyánk, aki emlékeztetni akartad a világot szeretetedre és közbenjárásodra, tekintetedre bízzuk magunkat. E novénában segíts megnyitni szívünket Isten kegyelmei előtt, és igazi gyermekekként élni. Vidd Jézus elé szükségeinket. Ámen.",
+   "dias": [
+    {
+     "tema": "Anya nélküli kislány",
+     "texto": "Labouré Katalin 1806-ban született egy franciaországi földműves családban. Kilencéves volt, amikor édesanyja meghalt. Úgy mesélik, hogy ebben a fájdalmas időben a kis Katalin fölvett egy Szűz Mária-képet, és megkérte, hogy legyen az anyja. Otthon és testvérei gondozásában nőtt fel, sokat dolgozott és csendben imádkozott. Később belépett a Szeretet Leányai közé, amelyet Páli Szent Vince alapított. Mária soha nem hagyja válasz nélkül egy egyszerű szív bizalmát. Kérjük ma: Kegyelmek Szűzanyja, légy az árvák, az elhagyott gyermekek és mindazok anyja, akik elhunyt anyjukat hiányolják. Fogadj gyermekeidnek, és gondozz minket szeretettel."
+    },
+    {
+     "tema": "Az Anya, aki eléd jön",
+     "texto": "1830-ban Párizsban, a rue du Bac-i Szeretet Leányai kápolnájában Katalin nővér látta a Szűzanyát. Elbeszélése szerint Mária jósággal szólt hozzá, és megbízta egy küldetéssel. Az Egyház elismerte e jelenéseket, és Katalint 1947-ben szentté avatták. Mária nem új Evangéliumot hozott, hanem emlékeztetni jött arra, amit Jézus már adott, és hogy megmutassa anyai gondoskodását. Mint Kánában, közel jön szükségeinkhez. A zűrzavar és válság idején hív, hogy térjünk vissza az oltárhoz, az imádsághoz és a szentségekhez. Kérjük ma: Szűz Mária, aki eljöttél egy alázatos leányhoz, jöjj hozzánk is. Segíts nyitott szívvel visszatérni Jézushoz."
+    },
+    {
+     "tema": "Kegyelmekkel teli kezek",
+     "texto": "1830. november 27-én Szent Katalin látta a Szűzanyát kinyújtott kezekkel, amelyekből fénysugarak áradtak. Elbeszélése szerint Mária elmondta, hogy e sugarak azok a kegyelmek, amelyeket azoknak szerez, akik kérik. Katalin észrevette, hogy Mária gyűrűinek néhány köve nem ragyogott; ezek elbeszélése szerint azok a kegyelmek voltak, amelyeket senki sem kért. Ez arra tanít, hogy bizalommal és alázattal imádkozzunk. Isten sokkal többet akar adni, mint gondolnánk, de tiszteletben tartja szabadságunkat, és várja, hogy kérjünk. Jézus mondta: „Kérjetek, és adatik nektek” (Mt 7,7). Kérjük ma: Kegyelmek Szűzanyja, taníts kérni azokat a kegyelmeket, amelyekre igazán szükségünk van: hitet, türelmet, bocsánatot, megtérést. Ne hagyd, hogy imádság híján kialudjanak."
+    },
+    {
+     "tema": "Bűn nélkül fogantatott",
+     "texto": "A kép körül, amelyet Katalin látott, ezek a szavak álltak: „Ó, Mária, bűn nélkül fogantatott, könyörögj érettünk, akik hozzád folyamodunk.” Huszonnégy évvel később, 1854-ben az Egyház kihirdette a Szeplőtelen Fogantatás dogmáját. Ez a kis ima bejárta a világot, és sok keresztényt segített a Szeplőtelen Mária iránti szeretetben nőni. Őt Isten kegyelme óvta meg az áteredő bűntől, Jézus érdemeire való tekintettel. Ezért egészen tiszta és egészen Istené. És ezért hatalmas közbenjáró is: semmi sincs benne, ami Isten szeretetével szemben állna. Kérjük ma: Bűn nélkül fogantatott Szűz, könyörögj érettünk. Segíts legyőzni a bűnt, keresni a gyónást és Isten kegyelmében élni, tiszta és őszinte szívvel."
+    },
+    {
+     "tema": "A legyőzött gonosz",
+     "texto": "Az érem képén a Szűzanya a földgömbön áll, és szétzúzza egy kígyó fejét. Ez emlékeztet Isten ígéretére a történelem elején, amikor ellenségeskedést hirdetett a kígyó és az asszony között (Ter 3,15). A gonosz fölötti győzelem Krisztusé, és Mária első megváltottként részesül benne. A földgömb azt jelzi, hogy Mária az egész világért és minden egyes emberért közbenjár. Nem kell félelemben élnünk a rossztól; a hit fegyvereivel kell harcolnunk ellene: imádsággal, szentségekkel, szeretettel. Kérjük ma: Kegyelmek Szűzanyja, oltalmazd a világot a fenyegető bajoktól: háború, erőszak, hazugság, szenvedélyek. Erősíts a kísértésekben, és őrizd családjainkat."
+    },
+    {
+     "tema": "A kereszt alatt",
+     "texto": "Az érem hátoldalán az M betű látható, Mária kezdőbetűje, kereszttel egyesítve. Ez a jel emlékeztet, hogy Mária mindig egyesült volt Jézussal, különösen a Kálvárián. Az Evangélium mondja: „Jézus keresztje mellett állt az anyja” (Jn 19,25). Nem menekült a Fiú fájdalma elől; mellette maradt. Nekünk is vannak keresztjeink, és Mária mellettünk marad bennük. A kereszt és az M betű emlékeztet: nincs üdvösség kereszt nélkül, és a kereszten nem vagyunk egyedül. Kérjük ma: Fájdalmas Anya, aki ott álltál a kereszt alatt, maradj mellettünk a szenvedés óráiban. Támogasd a betegeket, a kórházakban fekvőket és azokat, akik éjjel őrzik szeretteiket."
+    },
+    {
+     "tema": "A két szív",
+     "texto": "Az M betű alatt az éremen két szív látható: Jézus töviskoszorúzott Szíve és Mária kardtól átjárt Szíve. A kard emlékeztet az öreg Simeon jövendölésére: „Tőr járja át a lelkedet” (Lk 2,35). A két szív ugyanabban a szeretet ritmusában dobog értünk. Jézus Szíve végsőkig szeret, Mária Szíve pedig hozzá vezet. E szívek szemlélése megtanít gyengéden és bátran szeretni, annyira, hogy szenvedjünk másokért. Kérjük ma: Jézus Szent Szíve és Mária Szeplőtelen Szíve, tedd szívünket a tiétekhez hasonlóvá. Szabadíts meg a keménységtől és közönytől, és taníts szeretni a szenvedőket."
+    },
+    {
+     "tema": "Tizenkét csillag",
+     "texto": "Az M betű és a két szív körül tizenkét csillag áll. Emlékeztetnek a tizenkét apostolra, az Egyház alapjaira, és a Jelenések könyvében leírt asszonyra, akinek tizenkét csillagból korona van a fején (Jel 12,1). Mária az Egyház Anyja. Az apostolokkal együtt imádkozott a felsőteremben, a Szentlélekre várva. Ma is kíséri a zarándok Egyházat örömeivel és sebeivel. Máriát szeretni annyit jelent, mint az Egyházat is szeretni, a pápáért, püspökökért, papokért és közösségekért imádkozni. Kérjük ma: Kegyelmek Szűzanyja, az Egyház Anyja, oltalmazd a pápát, a püspököket és a papokat. Adj hivatásokat Isten szolgálatára és egységet plébániáinknak. Legyünk testvérek Egyháza."
+    },
+    {
+     "tema": "Jel, nem amulett",
+     "texto": "Az érmet 1832-ben verték, és egy súlyos párizsi járvány idején gyorsan elterjedt. Annyi kegyelmet tulajdonítottak Mária közbenjárásának, hogy a nép Csodás Éremnek kezdte nevezni. Szent Katalin a titkot megőrizte, és évtizedekig rejtetten szolgálta az időseket egy menhelyen. Az érem nem amulett, nem varázstárgy. Jel, amely Mária szeretetére emlékeztet, és imára és bizalomra hív. A hordozó hite és keresztény élete számít. Kérjük ma: Kegyelmek Szűzanyja, e novéna végén vidd Isten elé a kérést, amelyet rád bíztunk. Segíts hittel, alázattal és szeretettel élni, mint Szent Katalin."
+    }
+   ],
+   "oracaoFinal": "Szűz Mária, Kegyelmek Szűzanyja, Jézus Anyja és a mi Anyánk, bizalommal állunk előtted. Terjeszd ki ránk kezeidet, amelyek közbenjárnak Istennél minden gyermekedért. Eszközöld ki számunkra azokat a kegyelmeket, amelyekre testünk és lelkünk számára a legnagyobb szükségünk van, mindenekelőtt szilárd hitet, élő reményt és őszinte szeretetet. Tekints a betegekre, a bűnösökre és azokra, akik távol vannak Istentől. Vidd elé kérésünket Fiadnak, akarata szerint. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "A Kármelhegyi Boldogasszony novénája",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Szűz Mária, a Kármel-hegy Asszonya, mindazok anyja és testvére, akik Isten jelenlétében akarnak élni, oltalmad alá helyezzük magunkat. Öltöztess minket jóságodba, és taníts az imádság és a csend útjára. E novénában vidd Jézus elé kéréseinket, és segíts hűségesen követni Fiadat. Ámen.",
+   "dias": [
+    {
+     "tema": "A Kármel-hegy",
+     "texto": "A Kármel a Szentföldön egy tenger melletti hegy, amelyet a Biblia szépségéről és imádság helyeként ismer. Itt védte Illés próféta az egy igaz Isten hitét, amikor a nép az Úr és a hamis istenek között ingadozott. Illés megkérdezte: „Meddig sántikáltok még két oldalra?” (1Kir 18,21). Mi is élhetünk megosztottan, egyik lábunkkal a hitben, a másikkal azokban a dolgokban, amelyek eltávolítanak Istentől. A Kármel világos döntésre hív: az Úr a mi Istenünk. Kérjük ma: Kármelhegyi Boldogasszony, segíts egész szívvel Istent választani. Szabadíts meg a mai bálványoktól, mint a pénz, a hatalom és a hiúság, és erősítsd hitünket az egyetlen Úrban."
+    },
+    {
+     "tema": "A kis felhő",
+     "texto": "Hosszú szárazság után Illés fölment a Kármel csúcsára, és imádkozott, arcát térde közé hajtva. Szolgáját hétszer küldte a tengerre nézni. A hetedik alkalommal a szolga „kis felhőt látott fölszállni a tengerből, akkorát, mint egy tenyér” (1Kir 18,44). Hamarosan jött az eső, amely visszaadta a földnek az életet. Ókori keresztény szerzők e kis felhőben Mária előképét látták, aki alázatos és rejtett, és általa jött a világra Jézus, a kegyelem esője. Illés imája kitartásra is tanít. Kérjük ma: Kármelhegyi Boldogasszony, amikor életünk száraz és reménytelen, taníts kitartóan imádkozni. Lássuk meg Isten kis jeleit, amelyek kegyelme esőjét hirdetik."
+    },
+    {
+     "tema": "A Kármel remetéi",
+     "texto": "A tizenkettedik század végén néhány keresztény Illés példáján felbuzdulva remeteként a Kármel-hegyre költözött. Imádságban éltek, éjjel-nappal az Úr törvényén elmélkedtek. Egy kis kápolnát építettek ott Szűz Mária tiszteletére. Ebből a csoportból született a Kármel-rend, a karmeliták, akik elterjedtek Európában, majd az egész világon. A Boldogságos Szűz Mária Kármelhegyi testvéreinek nevezték magukat. Életük egyszerű volt: imádság, munka, testvéri élet. Kérjük ma: Kármelhegyi Boldogasszony, áldd meg a karmelitákat és minden Istennek szentelt személyt. Taníts a nap feladatai közepette is időt szakítani arra, hogy egyedül legyünk Istennel."
+    },
+    {
+     "tema": "Mária, az imádság tanítómestere",
+     "texto": "A karmeliták mindig Máriában látták az imádságos élet példaképét. Az Evangélium mondja, hogy „mindezeket a dolgokat megőrizte szívében, és elgondolkodott rajtuk” (Lk 2,19). Mária nem értett meg mindent azonnal, de megőrizte, gondolkodott, imádkozott. Az imádság ez: Istennel lenni, hagyni, hogy szava elmélyüljön bennünk. Nem kellenek nehéz szavak. Elég egy őszinte szív és egy kis csend. Sokan már nem sietünk, mint régen; ez az idő ajándék lehet a több imádkozásra. Kérjük ma: Kármelhegyi Szűz, taníts imádkozni. Segíts szívünkben őrizni Isten igéjét, és egyszerűen beszélgetni vele, mint gyermekek az Atyával."
+    },
+    {
+     "tema": "Mária ruhája",
+     "texto": "A skapulárét a karmeliták ruhájának része, a vállon átvetett köpeny. Idővel az Egyház megengedte, hogy a világi hívek is viseljék kicsi változatban, a Kármel családjához való tartozás jeléül. A hagyomány szerint a tizenharmadik században a Szűzanya megjelent Stock Szent Simonnak, a karmeliták elöljárójának, és átadta neki a skapulárét oltalma jeléül. A skapulár olyan ruha, amelyet Mária ad nekünk, emlékeztetve, hogy gyermekei vagyunk, és gondoskodik rólunk. Kérjük ma: Kármelhegyi Boldogasszony, öltöztess oltalmadba. A skapulár emlékeztessen naponta, hogy hozzád tartozunk, és Isten igazi gyermekeiként kell élnünk."
+    },
+    {
+     "tema": "Életvállalás",
+     "texto": "A skapulár szentelmény, vagyis az Egyház által jóváhagyott szent jel, amely felkészít Isten kegyelmének befogadására. Nem amulett, és nem automatikus üdvösséggarancia. Aki viseli, vállalja, hogy keresztényként él: imádkozik, részt vesz a szentmisén, szeretetet gyakorol, megtartja a parancsolatokat, követi Mária erényeit. A skapulár ereje a viselő hitében és életében, valamint Mária anyai közbenjárásában rejlik. Jézus mondta: „Nem mindenki, aki azt mondja nekem: Uram, Uram, megy be a mennyek országába, hanem az, aki mennyei Atyám akaratát teljesíti” (Mt 7,21). Kérjük ma: Kármelhegyi Szűz, segíts úgy élni, ahogy vallunk. Áhítatunk legyen őszinte, és váljon a szeretet tetteivé."
+    },
+    {
+     "tema": "A Kármel szentjei",
+     "texto": "A Kármel családja nagy szenteket adott az Egyháznak. Avilai Szent Teréz a tizenhatodik században megújította a karmelita életet, és azt tanította, hogy az imádság baráti beszélgetés azzal, akiről tudjuk, hogy szeret. Keresztes Szent János a sötét éjszakáról beszélt, amikor úgy tűnik, Isten távol van, valójában azonban tisztít és vezet. Mindketten az Egyház tanítói. Emlékeztetnek, hogy a szentség nehézségeken, az imádság szárazságán és próbákon át vezet, de az Istennel való egyesülésben végződik. Kérjük ma: Kármelhegyi Boldogasszony, a szent karmeliták Anyja, add nekünk Szent Teréz kitartását és Keresztes Szent János hitét. Életünk sötét éjszakáiban támogass abban a bizalomban, hogy Isten jelen van."
+    },
+    {
+     "tema": "A Kármel virága",
+     "texto": "A karmeliták Máriát a Kármel Virágának és a Tenger Csillagának nevezik. Virág, mert minden teremtmény közül a legszebb, egészen tiszta és kegyelemmel teljes. Tenger Csillaga, mert éjjel vezeti a hajósokat, és segít kikötőbe érni. A Kármel-hegy a tenger partján áll, és aki hajón volt, a hegyet útjelzőnek látta. Ilyen Mária számunkra: fénypont az élet viharaiban. Amikor az élet tengere háborog betegséggel, gondokkal és veszteségekkel, a csillagra tekintünk, és Máriát hívjuk. Kérjük ma: Tenger Csillaga, vezess a viharokban. Ne hagyd, hogy a csüggedés elsüllyesszen, és biztonságosan vezess Fiad, Jézus kikötőjébe."
+    },
+    {
+     "tema": "Az Istennel való találkozás felé",
+     "texto": "A Kármel hagyománya mindig Máriára bízta a halál óráját és a lelkek megtisztulását. A skapulárét viselők kérik, hogy kísérje őket a végsőkig, és mutassa be őket Fiának. Az Egyház arra tanít, hogy imádkozzunk az elhunytakért, és nyugodtan és reménnyel készüljünk a halálra, Isten irgalmában bízva. Aki hittel élt, számára a halál nem a vég, hanem átmenet az Atya házába. Kérjük ma: Kármelhegyi Boldogasszony, e novéna végén megemlékezünk elhunytjainkról, és rád bízzuk őket. Könyörögj érettünk most és halálunk óráján. Vidd Isten elé kérésünket, és fogadj minket egykor a mennyben."
+    }
+   ],
+   "oracaoFinal": "Kármel-hegyi Szűz, a szépség Virága és a Tenger Csillaga, Anyja és oltalmazója mindazoknak, akik neked szentelik magukat, kérünk: öltöztess minket oltalmad palástjába. Taníts szívvel imádkozni, csendben keresni Istent és megélni parancsolatait. Segíts a test és a lélek veszélyeiben, vigasztald a szenvedőket, és kísérd a halálhoz közeledőket. Vidd Jézus elé kérésünket, és segíts elfogadni Isten akaratát. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "A Fatimai Szűzanya novénája",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Szűz Mária, Fatimai Szűzanya, Rózsafüzér Királynéja, aki meglátogattál három egyszerű gyermeket, hogy a világot imádságra és megtérésre hívd, bizalommal állunk előtted. E novénában taníts szeretettel imádkozni a rózsafüzért, bűneinkért vezekelni és békét kérni a világnak. Vidd Jézus elé kéréseinket. Ámen.",
+   "dias": [
+    {
+     "tema": "Három kis pásztor",
+     "texto": "1917-ben, Portugália egy szegény falujában, Fatimában három gyermek őrizte a juhokat: a tízéves Lúcia és unokatestvérei, a kilencéves Ferenc és a hétéves Jácinta. Nem tudtak írni-olvasni, szegény földműves családokból származtak. Ezeknek a gyermekeknek akart megjelenni a Szűzanya. Jézus mondta: „Dicsőítelek, Atyám, ég és föld Ura, hogy elrejtetted ezeket a bölcsek és értelmesek előtt, és kinyilatkoztattad a kicsinyeknek” (Mt 11,25). Isten nem fontos embereket keres, hanem készséges szíveket. Kérjük ma: Fatimai Szűzanya, adj nekünk a kis pásztorokhoz hasonló egyszerű szívet. Áldd meg a gyermekeket, a gondjukat viselő nagyszülőket és a falusi családokat. Taníts a kicsinyek bizalmával befogadni Istent."
+    },
+    {
+     "tema": "Ne féljetek",
+     "texto": "1917. május 13-án a Cova da Iriában a gyermekek egy fehér ruhás Asszonyt láttak, a napnál fényesebbet. Lúcia elbeszélése szerint első szavai megnyugtatók voltak: ne féljenek, mert nem fog nekik rosszat tenni. Így kezdődik a Bibliában sok Istennel való találkozás. Az angyal mondta Máriának: „Ne félj” (Lk 1,30). Háború, éhség és bizonytalanság ideje volt Európában. A Szűzanya reményt hozott. Nekünk is sok félelmünk van: a betegségtől, az erőszaktól, a jövőtől, a magánytól. Mária bizalomra hív. Kérjük ma: Fatimai Szűzanya, távolítsd el szívünkből a megbénító félelmet. Add Isten békéjét és bátorságot, hogy hittel nézzünk szembe minden nappal."
+    },
+    {
+     "tema": "A mindennapi rózsafüzér",
+     "texto": "Minden jelenésen a Szűzanya kérte, hogy minden nap imádkozzák a rózsafüzért a világ békéjéért és a háború végéért. Októberben a Rózsafüzér Királynéjaként mutatkozott be. A rózsafüzér egyszerű ima, amelyet mindenki imádkozhat: otthon, a buszon, a kórházban, ágyban elalvás előtt. Az Üdvözlégy ismétlésével Jézus életének titkait szemléljük Anyja szemével. Sok idős ember évtizedek óta imádkozza a rózsafüzért, és tudja, mennyi békét hoz. Összekapcsolja a családokat és fenntartja a hitet. Kérjük ma: Rózsafüzér Királynéja, segíts hűségesen és figyelmesen imádkozni a rózsafüzért. Legyen számunkra találkozás Jézussal és ima az egész világ békéjéért."
+    },
+    {
+     "tema": "Megtérés és vezeklés",
+     "texto": "Fatima üzenete megismétli az Evangélium hívását: „Térjetek meg, és higgyetek az Evangéliumban” (Mk 1,15). A Szűzanya imádságot és áldozatot kért a bűnösök megtéréséért, és hogy ne bántsák többé Istent. A vezeklés nem szomorúság vagy büntetés; életváltoztatás, Istenhez fordulás, a nehézségek szeretettel való elfogadása és kis lemondások felajánlása mások javára. A kis pásztorok egyszerű dolgokat ajánlottak fel: egy szegénynek adott uzsonnát, panasz nélkül elviselt szomjúságot. A gyónás a megtérés nagy jele. Kérjük ma: Fatimai Szűzanya, segíts felismerni bűneinket és keresni Isten irgalmát. Taníts a nap kis keresztjeit felajánlani azok megtéréséért, akik távol vannak Istentől."
+    },
+    {
+     "tema": "A Szeplőtelen Szív",
+     "texto": "Fatimában a Szűzanya Szeplőtelen Szívéről beszélt, és kérte, hogy a hívek neki szenteljék magukat. Mária Szíve az ő anyai szeretete, amely teljesen Istennek adott és gyermekei iránt gyengédséggel teli. A Szeplőtelen Szívnek szentelni magunkat annyi, mint Máriára bízni magunkat, hogy Jézushoz vezessen. Több pápa a világot Mária Szívének szentelte, békét kérve. Lúcia elmondta, hogy a Szűzanya hirdette: „Végül Szeplőtelen Szívem győzni fog.” Ez reménnyel tölt el: a szeretet erősebb a rossznál. Kérjük ma: Mária Szeplőtelen Szíve, rád bízzuk életünket és családunkat. Légy menedékünk a szorongásokban és az út, amely Istenhez vezet."
+    },
+    {
+     "tema": "Marto Szent Ferenc",
+     "texto": "Ferenc csendes fiú volt, aki szeretett egyedül imádkozni. A jelenések után mindenekelőtt az Urat akarta vigasztalni, akit a világ bűnei miatt szomorúnak látott. Órákat töltött a falu templomában az Oltáriszentség előtt, társaságot nyújtva a rejtett Jézusnak, ahogy mondta. Egy influenzajárvány idején megbetegedett, és 1919-ben meghalt, mindössze tízévesen, nyugodtan és bizakodva. 2017-ben Ferenc pápa szentté avatta. Ferenc arra tanít, hogy Jézust önmagáért szeressük, ne csak azért, amit ad. Kérjük ma: Marto Szent Ferenc, taníts társaságot nyújtani Jézusnak az Eucharisztiában. Tudjuk meglátogatni, imádni és szeretetünkkel vigasztalni, és templomi látogatásaink legyenek a barátság találkozásai."
+    },
+    {
+     "tema": "Marto Szent Jácinta",
+     "texto": "Jácinta volt a három közül a legfiatalabb, vidám és életerős. A jelenések után nagyon nagylelkű lett. Nagy együttérzéssel viseltetett a bűnösök iránt, és imádkozott és áldozatokat hozott az üdvösségükért. Sokat imádkozott a Szentatyáért, a pápáért is. Súlyosan megbetegedett, sokat szenvedett, és 1920-ban halt meg egy lisszaboni kórházban, családjától távol, kilencévesen. Testvérével együtt avatták szentté. Jácinta arra tanít, hogy semmilyen szenvedés nem hiábavaló, ha szeretettel ajánljuk fel, és hogy másoknak segíthetünk imánkkal akár egy kórházi ágyból is. Kérjük ma: Szent Jácinta, járj közben a beteg gyermekekért és az egyedül szenvedőkért a kórházakban. Segíts nagylelkűen imádkozni a bűnösökért és a pápáért."
+    },
+    {
+     "tema": "Lúcia, a hosszú hűség",
+     "texto": "Lúcia sokáig élt unokatestvérei után. Szerzetesnő, majd karmelita nővér lett Coimbrában, ahol imádságban élt egészen 2005-ben bekövetkezett haláláig, majdnem kilencvennyolc évesen. Engedelmességből megírta emlékiratait, amelyekben elmondja, mit látott és hallott Fatimában. Élete hosszú és rejtett volt, a mindennapi hűség jellemezte. Lúcia emlékezteti az öregedőket, hogy a küldetés nem ér véget a korral: az idősek imája fenntartja az Egyházat és a világot. A hitben megélt hosszú élet nagy tanúságtétel. Kérjük ma: Fatimai Szűzanya, áldd meg az időseket. Adj nekik egészséget, türelmet és örömöt, és segíts felismerni imádságuk értékét. Éljük hűségesen minden évet, amelyet Isten ad."
+    },
+    {
+     "tema": "A jel és a béke",
+     "texto": "1917. október 13-án nagy tömeg gyűlt össze a Cova da Iriában, esőben. Sok tanú beszámolt arról, hogy a nap mintha forgott és mozgott volna az égen, olyan jelenség volt ez, amely hívőket és hitetleneket egyaránt megdöbbentett. 1930-ban a leiriai püspök hitelesnek ismerte el a jelenéseket. A jeleknél fontosabb azonban az üzenet: imádság, megtérés, béke. Azóta zarándokok milliói járnak Fatimába imádkozni. Szent II. János Pál pápa, miután május 13-án merényletet szenvedett el, oda ment hálát adni Mária oltalmáért. Kérjük ma: Fatimai Szűzanya, a Béke Királynéja, eszközölj ki békét a világnak és családjainknak. Vidd Isten elé e novéna kérését, akarata szerint."
+    }
+   ],
+   "oracaoFinal": "Fatimai Szűzanya, Rózsafüzér Királynéja, aki imádságot és vezeklést kértél a kis pásztoroktól, rád bízzuk életünket. Taníts szeretettel imádkozni a rózsafüzért, és naponta megváltoztatni az életünket. Téríts meg a bűnösöket, vigasztald a szenvedőket, oltalmazd a gyermekeket és időseket, és add a világnak a békét, amelyet csak Isten adhat. Mária Szeplőtelen Szíve, légy menedékünk és az út, amely Jézushoz vezet. Vidd elé kérésünket, ha Isten dicsőségére és javunkra válik. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Jézus Szentséges Szíve novénája",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Urunk, Jézus, aki a végsőkig szerettél minket, és megmutattad megnyílt Szívedet, itt vagyunk előtted. E novénában jobban meg akarjuk ismerni szeretetedet, hálát adni irgalmadért és jóvátenni szeretetlenségeinket. Tedd szívünket a tiedhez hasonlóvá, szelíddé és alázatossá. Fogadd el kéréseinket és családjainkat. Ámen.",
+   "dias": [
+    {
+     "tema": "A megnyílt oldal",
+     "texto": "Amikor Jézus már meghalt a kereszten, „az egyik katona lándzsával átszúrta oldalát, és azonnal vér és víz jött ki belőle” (Jn 19,34). Az Egyház szentjei ebben a megnyílt oldalban a szentségek forrását látták: a keresztség vizét és az Eucharisztia vérét. Jézus lándzsa által megnyitott Szíve annak bizonyítéka, hogy a végsőkig szeretett minket, semmit sem tartva meg magának. A Szent Szív tisztelete nem érzelgősség; a testté lett isteni szeretetet szemléljük, amely értünk szenvedett. Kérjük ma: Jézus Szíve, a kereszten megnyitott, moss meg minket szereteted vizével, és táplálj vereddel. Segíts megérteni, mennyire szeretsz minket."
+    },
+    {
+     "tema": "Szelíd és alázatos",
+     "texto": "Jézus mondta: „Jöjjetek hozzám mindnyájan, akik elfáradtatok és meg vagytok terhelve, és én felüdítelek titeket. Tanuljatok tőlem, mert szelíd vagyok és alázatos szívű” (Mt 11,28-29). Ez az egyetlen hely az Evangéliumokban, ahol Jézus a saját szívéről beszél. És amit tanulnunk kell tőle, az a szelídség és az alázat. A szelídség azt jelenti, hogy nem válaszolunk erőszakkal, türelmesek vagyunk, nyugodtan beszélünk. Az alázat annak elismerése, hogy minden Istentől van, és hogy nem helyezzük magunkat mások fölé. Annyi ingerültség között e két erény orvosság. Kérjük ma: Jézus, szelíd és alázatos szívű, alakítsd szívünket a tiedhez hasonlóvá. Adj pihenést a fáradtaknak, és segíts másokkal türelemmel és jósággal bánni."
+    },
+    {
+     "tema": "Együttérzés a tömegekkel",
+     "texto": "Az Evangélium elmondja, hogy Jézus, amikor meglátta a tömegeket, „megesett rajtuk a szíve, mert elgyötörtek és elesettek voltak, mint a pásztor nélküli juhok” (Mt 9,36). Jézus Szíve megindul az emberi szenvedés láttán. Meggyógyította a betegeket, enni adott az éhezőknek, sírt barátja, Lázár sírjánál, befogadta a gyermekeket és bűnösöket. Semmi, ami velünk történik, nem közömbös neki. Látja könnyeinket, ismeri fájdalmainkat, és együttérez. És azt kéri, hogy mi is együtt érezzünk egymással. Kérjük ma: Jézus együttérző Szíve, tekints a szenvedőkre: a betegekre, éhezőkre, hajléktalanokra, csüggedtekre. Adj a felebarát fájdalma iránt érzékeny szívet és segítésre kész kezet."
+    },
+    {
+     "tema": "A Jó Pásztor",
+     "texto": "Jézus a Jó Pásztorként mutatkozott be: „Én vagyok a jó pásztor. A jó pásztor életét adja juhaiért” (Jn 10,11). Minden juhot néven ismer, megkeresi az elveszettet, és vállán hozza haza. Jézus Szíve nem fárad bele abba, hogy megkeresse az eltávolodót. Gondolunk gyermekeinkre, unokáinkra, barátainkra, akik elhagyták a hitet vagy szenvedélyekben és szomorúságban elvesztek. Jézus jobban szereti őket, mint mi, és megállás nélkül keresi őket. Imánk elkísérheti ezt a keresést. Kérjük ma: Jó Pásztor, Jézus Szent Szíve, keresd meg azokat, akik elvesztek nyájadból. Vezesd vissza a hitre szeretteinket, és tarts mindig közel magadhoz."
+    },
+    {
+     "tema": "Az Atya, aki elébe fut",
+     "texto": "Hogy megmutassa Isten szívét, Jézus elmondta a példabeszédet a fiúról, aki elhagyta az otthonát, és mindent elpazarolt. Amikor visszatért, „még távol volt, amikor apja meglátta, megesett rajta a szíve, elébe futott, nyakába borult, és megcsókolta” (Lk 15,20). Az apa nem követelt magyarázatot; ünnepet rendezett. Ez Isten Szíve, amelyet Jézus kinyilatkoztatott. Nincs bűn, amely nagyobb lenne irgalmánál. Gyakran szégyelljük a visszatérést, azt hisszük, nem érdemlünk bocsánatot. De Isten vár ránk. Kérjük ma: Jézus irgalmas Szíve, adj bátorságot, hogy a gyónás által visszatérjünk hozzád. Segíts nekünk is megbocsátani és befogadni azokat, akik megbántottak, ahogyan az Atya fogadta fiát."
+    },
+    {
+     "tema": "A Szív az Eucharisztiában",
+     "texto": "Azon az éjszakán, amikor elárulták, Jézus kenyeret vett, és ezt mondta: „Ez az én testem, amely értetek adatik” (Lk 22,19). Az Eucharisztiában Jézus Szíve minden nap tovább ajándékozza magát. Valóságosan jelen van az Oltáriszentségben, az oltáron és a tabernákulumban. Minden szentmise találkozás szeretetével. Aki kora vagy betegsége miatt nem tud templomba menni, otthon is kaphat áldozást a szolgálattevők által, és végezhet lelki áldozást is, vágyva Jézus befogadására szívében. Kérjük ma: Jézus, az Eucharisztiában jelenlévő, növeld hitünket a kenyérben rejtett szeretetedben. Áldd meg a betegeket, akik nem mehetnek misére, és a szolgálattevőket, akik nekik viszik az áldozást."
+    },
+    {
+     "tema": "Alacoque Szent Margit Mária",
+     "texto": "A tizenhetedik században Franciaországban Alacoque Szent Margit Mária, a Látogatás Rendjének nővére olyan kinyilatkoztatásokat kapott, amelyekben Jézus megmutatta neki Szívét, amely lángol az emberek iránti szeretettől, és oly kevéssé szeretik viszonzásul. Az Egyház elismerte e tapasztalat hitelességét, és 1920-ban szentté avatta. E kinyilatkoztatásokból született a hónap első péntekeinek szokása szentáldozással és engesztelő imával, és elterjedt a Szent Szív ünnepe, amelyet 1856-ban az egész Egyházra kiterjesztettek. Margit Mária félreértést szenvedett, de alázatos és hű maradt. Kérjük ma: Szent Margit Mária, taníts viszonozni Jézus szeretetét. Áhítatunk ne csak szavakból, hanem életből álljon, és szeressük azt, aki oly nagyon szeretett minket."
+    },
+    {
+     "tema": "Vigasztalni és jóvátenni",
+     "texto": "Jóvátenni azt jelenti, hogy szeretetet ajánlunk fel ott, ahol közöny volt, és jóval javítjuk ki, amit a rossz elrontott. Amikor látjuk a világot oly sok erőszaktól, az élet megvetésétől és Isten elfeledésétől sebzettnek, válaszolhatunk imádsággal, jóság tetteivel és hűséggel. Egy jól végzett áldozás, egy bűnösökért elimádkozott rózsafüzér, egy beteg meglátogatása, egy megadott bocsánat: mindez vigasztalja Jézus Szívét. A türelemmel elfogadott szenvedések is felajánlhatók jóvátételül. Senki sem túl kicsi az együttműködéshez. Kérjük ma: Jézus Szent Szíve, fogadd el szegényes szeretetajándékunkat. Bocsásd meg vétkeinket és az egész világét, és tégy minket jóságod jeleivé egy olyan időben, amelynek oly nagy szüksége van gyengédségre."
+    },
+    {
+     "tema": "Bizalom és szentelés",
+     "texto": "Sok magyar családnak van otthon Jézus Szíve-képe, és neki szentelte magát. Szentelni magunkat azt jelenti: Uram, e ház a tiéd, mi a tieid vagyunk. Nem varázsgesztus, hanem döntés, hogy Jézus legyen otthonunk középpontja: együtt imádkozunk, megbocsátunk egymásnak és megosztozunk. 1899-ben XIII. Leó pápa az egész emberiséget a Szent Szívnek szentelte. E novéna végén megújíthatjuk ezt az átadást egy egyszerű és bizalmas imával: Jézus Szent Szíve, bízom benned. Kérjük ma: Jézus Szíve, uralkodj családunkban. Áldd meg mindazokat, akik otthonunkban élnek, és azokat, akik távol vannak. Fogadd el a kérést, amelyet rád bízunk, és segíts békével elfogadni akaratodat."
+    }
+   ],
+   "oracaoFinal": "Jézus Szentséges Szíve, az élet és a szentség forrása, imádunk, és hálát adunk a mérhetetlen szeretetért, amellyel szerettél minket. Bocsásd meg hálátlanságunkat és szeretetlenségünket. Fogadd szívedbe családjainkat, a betegeket, a szenvedőket, azokat, akik eltávolodtak tőled, és azokat, akik ma meghalnak. Adj szelíd és alázatos szívet, mint a tied, amely képes megbocsátani és szolgálni. Fogadd el a kérést, amelyet elétek viszünk, mert benned bízunk. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "A Szentlélek novénája",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Jöjj el, Szentlélek Úristen, töltsd be híveid szívét, és lobbantsd fel bennük szereteted tüzét. Mint az apostolok, akik Máriával együtt a felsőteremben összegyűltek, mi is e kilenc napon imádságban várjuk érkezésedet. Újítsd meg hitünket, világosítsd meg értelmünket, erősítsd akaratunkat. Áraszd ránk és az Egyházra ajándékaidat. Ámen.",
+   "dias": [
+    {
+     "tema": "Máriával a felsőteremben",
+     "texto": "Miután Jézus a mennybe ment, az apostolok visszatértek Jeruzsálembe, és összegyűltek a felsőteremben. „Mindnyájan egy szívvel-lélekkel kitartóan imádkoztak az asszonyokkal és Máriával, Jézus anyjával együtt” (ApCsel 1,14). Együtt várták imádságban az Atya ígéretét. Ez volt az Egyház első novénája: a mennybemenetel és pünkösd közötti napok. Mária ott volt, mint anya, segítve őket hittel várni. Mi is úgy készülünk pünkösdre, hogy együtt imádkozunk, az Egyházzal egyesülve. Kérjük ma: Szentlélek Úristen, aki Máriával egybegyűlt apostolokra szálltál, szállj ránk is. Egyesítsd családunkat és közösségünket az imában, és készítsd szívünket ajándékaid befogadására."
+    },
+    {
+     "tema": "A bölcsesség ajándéka",
+     "texto": "Izajás próféta hirdette, hogy a Messiáson az Úr Lelke nyugszik, a bölcsesség és az értelem lelke, a tanács és az erő lelke, a tudás és az Úr félelmének lelke (Iz 11,2). Az Egyház hagyománya ebben a szakaszban a Szentlélek hét ajándékát látja. Az első a bölcsesség. Nem sok tanulást jelent, hanem Isten dolgainak ízlelését, az élet látását az ő szemével, a valóban fontos dolgok értékelését. Sok iskolázatlan nagymama bölcs, mert Istenhez közel él. Kérjük ma: Szentlélek, add a bölcsesség ajándékát. Taníts Istent az első helyre tenni, és az élet dolgait szeretete szerint ítélni, nem a látszat szerint."
+    },
+    {
+     "tema": "Az értelem ajándéka",
+     "texto": "Az értelem ajándéka segít belülről megérteni a hit igazságait. Nem arról van szó, hogy mindent megmagyarázzunk, hanem hogy észrevegyük Isten igéjének, a szentségeknek és az eseményeknek mély értelmét. Az emmauszi tanítványok Jézussal mentek, anélkül hogy felismerték volna, míg ő meg nem magyarázta az Írásokat, és meg nem törte a kenyeret. Akkor mondták: „Nemde lángolt a szívünk, amikor útközben beszélt hozzánk?” (Lk 24,32). A Lélek megnyitja értelmünket és felmelegíti szívünket. Kérjük ma: Szentlélek, add az értelem ajándékát. Amikor a Bibliát olvassuk vagy a homíliát hallgatjuk, világosítsd meg elménket, hogy Isten igéje szívünket lángra lobbantsa és életünket átalakítsa."
+    },
+    {
+     "tema": "A tanács ajándéka",
+     "texto": "Mindennap döntéseket hozunk, kicsiket és nagyokat: mit mondjunk, hogyan cselekedjünk, merre menjünk. A tanács ajándéka segít jól választani, Isten akarata szerint. Olyan, mint egy belső hang, amely irányít. Képessé tesz arra is, hogy bölcsen és jóságosan tanácsot adjunk másoknak. Sokan, az élet tapasztalatával, gyermekeink, unokáink és barátaink keresnek meg tanácsért. Szép küldetés ez, amelyhez a Szentlélek világossága kell. Kérjük ma: Szentlélek, add a tanács ajándékát. A nehéz döntésekben mutasd meg a helyes utat. És amikor valaki tanácsot kér, add ajkunkra az igazság, a béke és a remény szavait."
+    },
+    {
+     "tema": "Az erő ajándéka",
+     "texto": "Pünkösd előtt az apostolok féltek. Miután megkapták a Szentlelket, Péter félelem nélkül hirdette Jézust a tömeg előtt (ApCsel 2,14). Az erő ajándéka bátorságot ad a jót tenni és a nehézségeket csüggedés nélkül elviselni. Nem testi, hanem belső erő. Ez tartja a beteget a hosszú betegségben, az édesanyát, aki fogyatékos gyermekét gondozza, az özvegyet, aki megtanul egyedül élni, az idős embert, aki nyugodtan viseli korlátait. Kérjük ma: Szentlélek, add az erő ajándékát. Támogasd a küzdelemben elfáradtakat, a betegeket és gondozóikat. Adj bátorságot a hit tanúságtételére és a jóban való kitartásra a végsőkig."
+    },
+    {
+     "tema": "A tudás ajándéka",
+     "texto": "A tudás ajándéka segít látni a teremtményeket és az eseményeket Isten fényében. Megtanít jól használni a világ dolgait, anélkül hogy hozzájuk ragaszkodnánk, mintha minden lenne. A természet, a pénz, a munka, az egészség: minden Isten ajándéka, de egyik sem veheti át helyét. Akinek megvan ez az ajándék, csodálja a teremtés szépségét, és dicséri a Teremtőt, de tudja azt is, hogy minden elmúlik. Jézus mondta: „Ahol a kincsed, ott a szíved is” (Mt 6,21). Kérjük ma: Szentlélek, add a tudás ajándékát. Segíts bölcsen és nagylelkűen használni a föld javait, gondozni a teremtést, és sosem elfelejteni, hogy igazi kincsünk Isten."
+    },
+    {
+     "tema": "A jámborság ajándéka",
+     "texto": "A jámborság ajándéka gyermeki szeretetet ébreszt bennünk Isten iránt. A Lélek által bizalommal nevezhetjük Istent Atyának. Szent Pál írja: „A fogadott fiúság lelkét kaptátok, amelyben azt kiáltjuk: Abbá, Atyám!” (Róm 8,15). A jámborság nem csak sok imádkozás, hanem szeretettel imádkozni, mint a gyermek, aki apjával beszélget. Arra is késztet, hogy másokkal testvérként bánjunk, tisztelettel és gyengédséggel, különösen a leggyengébbekkel. Kérjük ma: Szentlélek, add a jámborság ajándékát. Imánk ne legyen hideg vagy kapkodó, hanem gyermeki bizalommal teli. Segíts minden emberben testvért látni, ugyanazon Atya gyermekét, és jósággal bánni vele."
+    },
+    {
+     "tema": "Az istenfélelem ajándéka",
+     "texto": "Az istenfélelem nem Isten félelme. Annak szeretetteljes tisztelete, aki felismeri az Úr nagyságát, és nem akarja megbántani, mint a gyermek, aki nem akarja elszomorítani a szeretett apját. A Biblia mondja: „Az Úr félelme a bölcsesség kezdete” (Zsolt 111,10). Ez az ajándék segít vigyázni a bűnre, komolyan venni Istent és alázatban élni. Megszabadít attól az arroganciától, hogy azt hisszük, senkire sincs szükségünk. Aki féli Istent, semmitől sem fél. Kérjük ma: Szentlélek, add az istenfélelem ajándékát. Éljünk jelenlétedben tisztelettel és szeretettel, kerülve mindent, ami megbánt téged, és mindig bízva irgalmadban."
+    },
+    {
+     "tema": "A Lélek gyümölcsei",
+     "texto": "Amikor a Szentlélek bennünk lakik, életünk gyümölcsöt terem. Szent Pál felsorolja őket: „szeretet, öröm, békesség, béketűrés, szívesség, jóság, hűség, szelídség, önmegtartóztatás” (Gal 5,22-23). A gyümölcsről ismerni meg a fát. Nem elég azt mondani, hogy hiszünk; ez megmutatkozik abban, ahogyan az emberekkel bánunk, a békében, amelyet viszünk, a türelemben mások és saját korlátainkkal szemben. E novéna végén kérjük, hogy a Lélek érlelje ezeket a gyümölcsöket bennünk és családunkban. Kérjük ma: Szentlélek, újítsd meg a föld színét és szívünket. Növeld bennünk gyümölcseidet, és fogadd el a kérést, amelyet eléd viszünk, az Atya akarata szerint."
+    }
+   ],
+   "oracaoFinal": "Szentlélek, az Atya és a Fiú Szeretete, a szívek világossága és a szenvedők vigasztalója, imádunk, és kérünk: jöjj, és lakj bennünk. Világosítsd meg értelmünket, melegítsd fel szívünket és erősítsd akaratunkat. Áraszd hét ajándékodat az Egyházra, a pápára és a püspökökre, családjainkra és mindannyiunkra. Vigasztald a sírókat, és adj békét a háborúban élőknek. Fogadd el kérésünket az Atya akarata szerint. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Szent Mihály arkangyal novénája",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Mindenható Isten, aki az angyalokat dicsőítésedre és az emberek üdvösségének szolgálatára teremtetted, hálát adunk Szent Mihály és a szent arkangyalok oltalmáért. E novénában tőlük akarunk tanulni hűséget, alázatot és bátorságot. Védj meg minden rossztól, és vezess a jó úton. Fogadd el imánkat. Ámen.",
+   "dias": [
+    {
+     "tema": "Ki olyan, mint Isten?",
+     "texto": "A Mihály név héberül azt jelenti: „Ki olyan, mint Isten?” Ez kérdés és egyúttal hitvallás: senki sem egyenlő Istennel. A büszkeség az, hogy Isten helyére akarunk lépni, egyedül akarunk dönteni arról, mi jó és mi rossz. Szent Mihály emlékeztet, hogy az igazi nagyság abban áll, hogy elismerjük: Isten Isten, mi pedig az ő szeretett teremtményei vagyunk. Ez az alázat nem kisebbít, hanem békét ad, mert nem kell vállunkon vinnünk a világot. Kérjük ma: Szent Mihály arkangyal, szabadíts meg a büszkeségtől és az önelégültségtől. Taníts Istent az első helyre tenni életünkben, és jobban bízni benne, mint saját erőnkben."
+    },
+    {
+     "tema": "A harc a gonosz ellen",
+     "texto": "A Jelenések könyve mennyei csatát ír le: „Mihály és angyalai hadat viseltek a sárkány ellen” (Jel 12,7). A sárkány a sátánt jelképezi, Isten és az emberiség ellenségét. Az Egyház azt tanítja, hogy a rossz létezik, és életünkben lelki harc folyik. De nem szabad félelemben élnünk: Krisztus kereszthalálával és feltámadásával már legyőzte a rosszat. A keresztény fegyverei az imádság, Isten igéje, a szentségek és a szeretet. Szent Mihály Isten e győzelmének jelképe. Kérjük ma: Szent Mihály arkangyal, védj meg minket a gonosz elleni harcban. Oltalmazz a kísértésektől, hazugságoktól és megosztottságtól, és erősíts a hitben, hogy mindig Isten oldalán maradjunk."
+    },
+    {
+     "tema": "Isten népének védelmezője",
+     "texto": "Dániel könyvében Szent Mihályt „a nagy fejedelemnek, aki népednek fiait védelmezi” nevezik (Dán 12,1). Már az Ószövetségtől fogva Isten népének védőjét látják benne a szorongatás idején. Ezért az Egyház mindig oltalmazójaként hívta. Az üldözés, válság és zűrzavar idején a keresztények Szent Mihályhoz folyamodtak. Ma is küzd az Egyház kívülről nehézségekkel és belülről sebekkel. Oltalomra és megtérésre van szükségünk. Kérjük ma: Szent Mihály arkangyal, Isten népének védelmezője, óvd az Egyházat. Őrizd a pápát, a püspököket, a papokat és minden hívőt. Oltalmazd az üldözött keresztényeket a világban, és segíts szent és egységes Egyházzá válnunk."
+    },
+    {
+     "tema": "Szilárdság gyűlölet nélkül",
+     "texto": "Szent Júdás levele elmondja, hogy Mihály arkangyal, amikor az ördöggel szembeszállt, nem használt sértő szavakat, hanem csak ennyit mondott: „Dorgáljon meg téged az Úr” (Júd 9). Milyen lecke ez nekünk! A rossz elleni harcban is Szent Mihály nem engedett a haragnak. Az ítéletet Istenre hagyta. Gyakran az igazságtalanság vagy bántó emberek láttán szidalmazással és gyűlölettel akarunk válaszolni. De a rosszat nem győzzük le még több rosszal. Lehetünk szilárdak az igazságban a szelídség elvesztése nélkül. Kérjük ma: Szent Mihály arkangyal, taníts szilárdan és gyűlölet nélkül szembenézni a nehézségekkel. Őrizd nyelvünket a sértésektől, és bízd Istenre az ítéletet arról, amit mi nem tudunk megoldani."
+    },
+    {
+     "tema": "Isten szolgái",
+     "texto": "Az angyalok szellemi teremtmények, Isten teremtményei. A Zsidókhoz írt levél mondja, hogy „szolgáló lelkek, akiket azért küldenek, hogy szolgáljanak azoknak, akik az üdvösséget öröklik” (Zsid 1,14). Szüntelenül imádják Istent, és gondoskodnak rólunk. Szent Mihály, az Egyház tiszteletében közülük az első, a hű szolgálat példája. Az angyalok emlékeztetnek, hogy a világ nagyobb annál, amit látunk, és hogy Isten sokféleképpen működik segítségünkre. Mi is szolgálatra vagyunk hívva, mindenki a kapott ajándékokkal. Kérjük ma: Szent Mihály és minden szent angyal, taníts örömmel imádni Istent és nagylelkűen szolgálni testvéreinket. Ne hiányozzon belőlünk a készség a jóra."
+    },
+    {
+     "tema": "Szent Gábor, a küldött",
+     "texto": "Szeptember 29-én az Egyház Gábor és Rafael arkangyalt is ünnepli. Gábor Isten nagy híreinek hírnöke. Ő hirdette Zakariásnak Keresztelő János születését, mondván: „Én vagyok Gábor, aki Isten színe előtt állok” (Lk 1,19). És elküldték Názáretbe, hogy hirdesse Máriának, hogy a Megváltó anyja lesz (Lk 1,26-27). Gábor emlékeztet, hogy Isten szól, hogy van szava hozzánk, és hogy ez a szó jó hír. Figyelnünk kell, hogy meghalljuk: a Bibliában, az imában, az Egyház szavában. Kérjük ma: Szent Gábor arkangyal, segíts hallgatni Isten igéjét és Máriához hasonlóan befogadni. Legyünk mi is jó hírek és remény hírnökei mások számára."
+    },
+    {
+     "tema": "Szent Rafael, a kísérő",
+     "texto": "Tóbiás könyve elmondja, hogyan kísérte Rafael arkangyal a fiatal Tóbiást hosszú útján, védve, tanácsolva, és segítve apja, Tóbit vakságának gyógyítását. A végén kinyilatkoztatta: „Én Rafael vagyok, a hét angyal egyike, akik az Úr színe előtt állnak” (Tób 12,15). A Rafael név azt jelenti: „Isten gyógyít”. Ezért hívják a betegek, az utazók és a jó házasságot keresők. Rafael diszkréten jár velünk, mint egy barát. Kérjük ma: Szent Rafael arkangyal, kísérd az utazókat és oltalmazd őket az utakon. Járj közben a betegekért, orvosokért és ápolókért. Áldd meg a jegyeseket és házaspárokat, és gyógyítsd testünk és szívünk sebeit, ha Isten akarata."
+    },
+    {
+     "tema": "Az őrangyalok",
+     "texto": "Jézus mondta a gyermekekről: „Angyalaik a mennyben szüntelenül látják mennyei Atyám arcát” (Mt 18,10). Az Egyház azt tanítja, hogy minden embernek van angyala, aki életében oltalmazza és vezeti. Sokan gyerekkorunkban megtanultunk imádkozni az Őrangyalhoz. Szép újra felvenni ezt az imát érett korban, és rábízni napjainkat. Az őrangyal nem veszi el szabadságunkat, hanem a jóra sugall, megóv a veszélyektől és kísér a végéig. Kérjük ma: Őrangyalunk, köszönjük, hogy születésünk óta gondoskodsz rólunk. Óvj éjjel-nappal, őrizd gyermekeinket és időseinket, és vezess mindig Isten útján."
+    },
+    {
+     "tema": "Halálunk óráján",
+     "texto": "Az Egyház hagyománya mindig kérte Szent Mihályt, hogy kísérje a lelkeket a halál órájában, és mutassa be őket Istennek. A régi halotti liturgiában azt kérték, hogy a zászlóvivő Szent Mihály vezesse a lelkeket a szent világosságba. A halál az élet legfontosabb pillanata, átmenet az Úrral való végleges találkozásra. Nem kell félnünk tőle, ha Isten kegyelmében élünk és irgalmában bízunk. Az angyalok ebben az órában is kísérnek. Kérjük ma: Szent Mihály arkangyal, légy mellettünk halálunk óráján. Kísérd a ma haldoklókat és azokat, akik egyedül halnak meg. Imádkozunk elhunytjainkért is. E novéna végén vidd Isten elé kérésünket, akarata szerint."
+    }
+   ],
+   "oracaoFinal": "Szent Mihály arkangyal, a mennyei seregek fejedelme, Isten népének védelmezője, oltalmadhoz folyamodunk. Védj meg minket a gonosz elleni harcban, őrizd családjainkat és az Egyházat, és távolíts el tőlünk mindent, ami elválaszt Istentől. Szent Gábor, segíts befogadni az igét; Szent Rafael, gyógyítsd és kísérd lépteinket; Őrangyalunk, oltalmazz éjjel-nappal. Vidd Isten elé a kérést, amelyet hordozunk, és légy mellettünk halálunk óráján. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "A Gyermek Jézusról nevezett Kis Szent Teréz novénája",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Istenünk, mennyei Atyánk, aki országod titkait a kicsinyeknek nyilatkoztatod ki, hálát adunk neked a Gyermek Jézusról nevezett Kis Szent Térézért, aki a bizalom és a szeretet útjára tanított. E novénában tőle akarunk tanulni nagy szeretettel végezni a kis dolgokat, és gyermekként rád bízni magunkat. Közbenjárására fogadd el imánkat. Ámen.",
+   "dias": [
+    {
+     "tema": "Egy szent család",
+     "texto": "Martin Teréz 1873. január 2-án született Alençonban, Franciaországban. Kilenc gyermek közül a legkisebb volt, akik közül öt leány érte meg a felnőttkort. Szülei, Martin Lajos és Zélia, buzgó keresztények, szorgalmasak és jószívűek voltak; 2015-ben avatták őket szentté. Otthon együtt imádkoztak, misére jártak és segítették a szegényeket. Teréz szeretetben és hitben nőtt fel. Szentsége az otthonban kezdődött, szülei példájában. Sokan egy ilyen egyszerű és kegyes családnak köszönhetjük hitünket. Kérjük ma: Kis Szent Teréz, áldd meg családjainkat. Segítsd a szülőket és nagyszülőket, hogy örömmel éljék a hitet, és tedd otthonainkat az imádság, a becsületes munka és a szeretet helyévé."
+    },
+    {
+     "tema": "A fájdalom és a mosoly",
+     "texto": "Amikor Teréz négyéves volt, édesanyja rákban meghalt. A család Lisieux-be költözött, és a korábban vidám kislány nagyon érzékeny és síró lett. Tízéves korában súlyosan megbetegedett. Később maga mesélte, hogy akkor gyógyult meg, amikor a szobájában álló Szűz Mária-szobor mintha rámosolygott volna. Teréz korán megismerte a veszteség fájdalmát. Mi is hordozunk gyászokat, néha gyermekkorunk óta. Mária anyai mosolyával vigasztal és visszaadja a reményt. Kérjük ma: Kis Szent Teréz, aki ismerted az anya elvesztésének fájdalmát, vigasztald az árvákat és a gyászolókat. Segíts érezni Mária gyengédségét a szomorúság óráiban és újra megtalálni az élet örömét."
+    },
+    {
+     "tema": "A karácsony kegyelme",
+     "texto": "Teréz elmondta, hogy 1886 karácsonyának éjszakáján, miközben hazatért a misétől, hallotta apját fáradt megjegyzést tenni ajándékairól. Korábban sírt volna. De azon az éjszakán visszatartotta könnyeit, és örömmel fogadta ajándékait, apjára gondolva. Megértette, hogy Jézus erőt adott neki, hogy legyőzze önmagát, és másokért kezdjen élni. Ezt a pillanatot megtérésének nevezte. A szentség így kezdődik: kis győzelmekkel önzésünk és megsebzett érzékenységünk fölött. Kérjük ma: Kis Szent Teréz, eszközöld ki számunkra azt a kegyelmet, hogy legyőzzük önszeretetünket. Ne hagyjuk, hogy a kis sérelmek uralkodjanak rajtunk, és tudjunk előbb mások boldogságára gondolni."
+    },
+    {
+     "tema": "Kármel tizenöt évesen",
+     "texto": "Teréz be akart lépni a lisieux-i Kármelbe, ahol már két nővére volt, de nagyon fiatal volt. Apjával Rómába utazott, és egy kihallgatáson XIII. Leó pápától kérte az engedélyt. A pápa azt felelte, hogy belép, ha Isten akarata. Nem sokkal később, tizenöt évesen, 1888 áprilisában fölvették, és a Gyermek Jézusról és a Szent Arcról nevezett Teréz nevet kapta. Teréz kitartást mutatott, de azt is elfogadta, hogy vár. Néha Isten kitartást kér tőlünk, máskor türelmet. Kérjük ma: Kis Szent Teréz, segíts a fiataloknak, akik Isten hívását érzik. Adj kitartást jó vágyainkban és türelmet, hogy várjunk Isten idejére, amely mindig a legjobb."
+    },
+    {
+     "tema": "A kis út",
+     "texto": "Teréz túl kicsinek érezte magát ahhoz, hogy a nagy szentekhez hasonlóan szent legyen. Ekkor fedezte fel azt, amit kis útnak nevezett: a gyermek bizalmát apja karjában. Nem kellett egyedül fölmásznia a szentség lajtorjáján; Jézus karjába veszi. A Bibliában megtalálta a mondatot: „Aki kicsiny, jöjjön hozzám” (Péld 9,4). És megértette, hogy Isten szereti a gyengeséget, amely átadja magát neki. Ez az út mindenkié, különösen azoké, akik gyengének, betegnek vagy tehetetlennek érzik magukat. Kérjük ma: Kis Szent Teréz, taníts a kis utadra. Ne csüggedjünk korlátainktól, hanem bízzuk magunkat Istenre a gyermek bizalmával, aki tudja, hogy szeretik."
+    },
+    {
+     "tema": "Kis dolgok szeretettel",
+     "texto": "A kolostorban Teréz élete egyszerű és rejtett volt: imádság, munka, együttélés a nővérekkel. Igyekezett minden kis mozdulatot a szeretet tettévé alakítani: mosolyogni egy nővérre, aki bosszantotta, panasz nélkül elfogadni egy fárasztó munkát, nem mentegetőzni, amikor igazságtalanul vádolták. Azt mondta, hogy nem a tettek nagysága számít, hanem a szeretet, amellyel végzik. Életünk is kis dolgokból áll: mosogatás, az unoka gondozása, a gyógyszer idejében bevétele, valakinek türelmes meghallgatása. Mindent fel lehet ajánlani Istennek. Kérjük ma: Kis Szent Teréz, taníts a kis dolgokat nagy szeretettel végezni. Segíts türelmesnek lenni a nehéz emberekkel, és mosolyogni akkor is, ha nehéz."
+    },
+    {
+     "tema": "A missziók védőszentje",
+     "texto": "Teréz belépése után soha nem hagyta el a kolostort, de missziós szíve volt. Imádkozott és áldozatokat ajánlott fel a misszionáriusokért, és levelezett két távoli földön dolgozó pappal, lelki nővérükként támogatva őket. Felfedezte, hogy hivatása a szeretet, amely az Egyház szíve. Ezért 1927-ben XI. Piusz pápa a missziók védőszentjévé nyilvánította Xavéri Szent Ferenccel együtt. Ez megmutatja, hogy otthonról való kilépés nélkül is lehetünk misszionáriusok imával és felajánlással. Kérjük ma: Kis Szent Teréz, a missziók védőszentje, áldd meg a misszionáriusokat. Segíts imádkozni értük, és fájdalmainkat és korlátainkat felajánlani a világ evangelizálásáért."
+    },
+    {
+     "tema": "A hit éjszakája",
+     "texto": "Élete utolsó másfél évében Teréz tuberkulózisban szenvedett, sok fájdalommal. Ezen felül nagy belső próbát élt át: sötétséget érzett a hitben, mintha az ég zárva lett volna. Mégis folytatta a hit és szeretet tetteit, vigasz nélkül is. Megmutatja, hogy a hit nem érzelmektől függ. Sok beteg és idős átél sötét éjszakákat, amikor az imádság üresnek tűnik. Teréz arra tanít, hogy ennek ellenére is tovább mondjuk Jézusnak, hogy szeretjük. 1897. szeptember 30-án halt meg, huszonnégy évesen. Utolsó szavai: „Istenem, szeretlek téged.” Kérjük ma: Kis Szent Teréz, támogasd azokat, akik a hitben szenvednek. Adj nekik kitartást és bizalmat, még a sötétségben is."
+    },
+    {
+     "tema": "Jót tenni a földön",
+     "texto": "Röviddel halála előtt Teréz azt mondta, hogy mennyországát a földön való jótevéssel akarja tölteni. Ezért képzeli a nép, hogy rózsaesőt, azaz kegyelmeket hint a világra. Írásai, amelyek A lélek története című könyvben jelentek meg, bejárták a világot, és emberek millióit érintették meg. 1925-ben avatták szentté, és 1997-ben II. János Pál pápa az Egyház tanítójává nyilvánította. A rózsa szeretetének és közbenjárásának jele, nem feltétele annak, hogy Isten meghallgasson. E novéna végén rábízzuk kérésünket. Kérjük ma: Kis Szent Teréz, vidd Isten elé, amit szívünkben hordozunk. Eszközöld ki, hogy bizalommal szeressük Jézust és békével elfogadjuk akaratát."
+    }
+   ],
+   "oracaoFinal": "A Gyermek Jézusról és a Szent Arcról nevezett Kis Szent Teréz, aki oly nagy bizalommal éltél Isten szeretetében, taníts a kis utadra. Segíts a mindennapi egyszerű dolgokat nagy szeretettel végezni, elfogadni gyengeségeinket és gyermekként Istenre bízni magunkat. Támogasd a betegeket, a hitben szenvedőket és a misszionáriusokat. Te, aki megígérted, hogy jót teszel a földön, vidd Jézus elé kérésünket, akarata szerint. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Assisi Szent Ferenc novénája",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Urunk, Jézus, aki Assisi Szent Ferencet hívtad, hogy egyszerűen és örömmel kövesse Evangéliumodat, hálát adunk szegénységének, békéjének és minden teremtmény iránti szeretetének példájáért. E novénában tőle akarunk tanulni megszabadulni attól, ami terhel, és testvérekként élni. Közbenjárására fogadd el imánkat. Ámen.",
+   "dias": [
+    {
+     "tema": "A dicsőségről álmodó fiatalember",
+     "texto": "Ferenc Assisiben, Itáliában született 1181 körül egy gazdag posztókereskedő fiaként. Fiatalon szerette az ünnepeket, a szép ruhákat és a barátokat. Lovag akart lenni és hírnevet szerezni. Részt vett Assisi és Perugia háborújában, fogságba esett, és körülbelül egy évet töltött börtönben. Aztán megbetegedett. Ebben a gyengeségben kezdte észrevenni, hogy a világ dicsősége nem tölti be szívét. Gyakran vereségben és betegségben szól Isten legvilágosabban. Kérjük ma: Szent Ferenc, segíts felfedezni, mi ad igazán értelmet az életnek. Gyengeségeink és csalódásaink legyenek alkalmak Isten megtalálására, és ne saját dicsőségünket keressük, hanem az övét."
+    },
+    {
+     "tema": "Építsd újjá házamat",
+     "texto": "Szent Ferenc első életrajzírói szerint a romos Szent Damján-templomban imádkozva hallotta, hogy a feszület ezt mondja neki: „Ferenc, menj és állítsd helyre házamat.” Először szó szerint értette, és saját kezével kezdte újjáépíteni azt a templomot és más kápolnákat. Csak később értette meg, hogy Isten az egész Egyház megújítására hívja az Evangélium tanúságtételével. Mindannyian helyreállíthatjuk Isten házát: családban, plébánián, környékünkön, imával, bocsánattal és szolgálattal. Kérjük ma: Szent Ferenc, segíts szeretni az Egyházat és érte dolgozni. Legyünk élő kövek, készek újjáépíteni, ami megsebzett közösségeinkben."
+    },
+    {
+     "tema": "Megfosztva a püspök előtt",
+     "texto": "Ferenc apja dühös lett, amikor látta, hogy pénzt költ a szegényekre és templomokra, és az assisi püspök elé vitte. Mindenki előtt Ferenc visszaadta apjának a pénzt, sőt a ruháit is, mondván, hogy ezentúl csak Istent, a mennyben lévőt nevezi Atyának. A püspök betakarta palástjával. Ez radikális bizalmi gesztus volt Istenben. Nem mindenkit hívnak úgy, hogy mindent elhagyjon, mint Ferenc, de mindnyájunkat hívnak, hogy ne legyünk a javak rabjai. Jézus mondta: „Nem szolgálhattok Istennek és a pénznek” (Mt 6,24). Kérjük ma: Szent Ferenc, szabadíts meg a pénzhez és a dolgokhoz való ragaszkodástól. Taníts bízni az Atya gondviselésében és megosztani azzal, aki rászorul."
+    },
+    {
+     "tema": "Az ölelés a leprásnak",
+     "texto": "Végrendeletében, élete végén, Ferenc elmondja, hogy korábban nagyon keserűnek tűnt a leprásokat látni, de az Úr hozzájuk vezette, és irgalmat gyakorolt; és ami korábban keserű volt, a lélek és a test édességévé változott. A leprásokat kizárták a társadalomból. Ferenc legyőzte az undort, megölelte és gondozta őket. Ott találkozott Krisztussal. Mindannyiunknak megvannak a magunk leprásai: emberek, akiket kerülünk, akik kényelmetlenséget okoznak, akiket inkább nem látunk. Kérjük ma: Szent Ferenc, segíts legyőzni az undort és az előítéletet. Adj bátorságot közeledni a betegekhez, az utcán élőkhöz és a kirekesztettekhez, és felismerni bennük Jézus arcát."
+    },
+    {
+     "tema": "Testvérek az Evangéliumban",
+     "texto": "Más fiatalok is követni kezdték Ferencet. Nem akart nagy intézményt alapítani, hanem szó szerint, egyszerűen élni az Evangéliumot. 1209 körül Rómába ment az első társakkal, és III. Ince pápa szóban jóváhagyta életmódjukat. Így születtek a Kisebb Testvérek. Nem sokkal később Szent Klára is mindent elhagyott, hogy ezt az utat kövesse, és megalapította a Klarissza nővéreket. Ferenc mindenkit testvérnek nevezett, és azt akarta, hogy örömmel éljenek, anélkül hogy egymáson uralkodnának. Kérjük ma: Szent Ferenc, áldd meg a testvéreket, nővéreket és mindazokat, akik utadat követik. Segíts testvérekként élni családjainkban és közösségeinkben, büszkeség nélkül és örömmel."
+    },
+    {
+     "tema": "A béke hírnöke",
+     "texto": "Ferenc úgy köszöntötte az embereket, hogy az Úr békéjét kívánta nekik. A háborúk és keresztes hadjáratok korában 1219-ben Egyiptomba ment, és fegyvertelenül találkozott al-Kámil szultánnal, a muszlim vezetővel, hogy Krisztusról beszéljen. Tisztelettel fogadták, és békében tért vissza. Ez a találkozó mutatja bátorságát és vágyát, hogy az Evangéliumot párbeszéddel és tanúságtétellel hirdesse, nem erőszakkal. Jézus mondta: „Boldogok, akik békét szereznek” (Mt 5,9). A mi, oly agresszióval teli napjainkban, még a közösségi hálón és a családi beszélgetésekben is, békés emberekre van szükségünk. Kérjük ma: Szent Ferenc, tégy minket a béke hírnökeivé. Segíts tisztelettel beszélgetni, kerülni a vitákat és jót kívánni még annak is, aki másként gondolkodik."
+    },
+    {
+     "tema": "A greccioi jászol",
+     "texto": "1223 karácsonyán, Greccio faluban Ferenc a saját szemével akarta látni a szegénységet, amelyben Jézus született. Jászolt készített szénával, egy ökörrel és egy szamárral, és ott, egy barlangban, ünnepelték a karácsony éjféli misét, összegyűlt néppel. Ferenc nagy gyengédséggel prédikált a betlehemi Gyermekről. Innen terjedt el a betlehem állításának szokása. Ferenc szerette Isten alázatát, aki kicsivé lett értünk, és Jézus alázatát az Eucharisztiában. Kérjük ma: Szent Ferenc, taníts szemlélni a gyermekké lett Isten szeretetét. Otthonaink betlehemje emlékeztessen az egyszerűségre, és a szentmise legyen mindig találkozás az alázatos Jézussal."
+    },
+    {
+     "tema": "Krisztus sebei",
+     "texto": "1224-ben Ferenc visszavonult imádkozni az Alverna-hegyre. Ott testén megkapta Krisztus sebeit, kezén, lábán és oldalán, ahogy társai tanúsították. Ez volt a megfeszített Jézus iránti szeretetének jele, akihez mindenben hasonlítani akart. Élete utolsó éveiben Ferenc sokat szenvedett szem- és testi betegségekkel. Mégis megőrizte örömét. Szent Pál írja: „Testemen hordom Jézus sebhelyeit” (Gal 6,17). Kérjük ma: Szent Ferenc, segíts szeretni a megfeszített Jézust. Fájdalmaink és betegségeink, Krisztus keresztjével egyesülve, ne vegyék el örömünket és hitünket. Vigasztald a betegeket és az állandó fájdalmakat szenvedőket."
+    },
+    {
+     "tema": "A Teremtmények éneke és Halál testvér",
+     "texto": "Már betegen és majdnem vakon Ferenc megkomponálta a Napének-et, Isten dicséretét minden teremtményért: a napért, a holdért, a csillagokért, a szélért, a vízért, a tűzért, a földért. Mindet testvérnek és nővérnek nevezte. A végén hozzátett egy dicséretet a testi halál nővérért. A teremtést Isten ajándékának látta, amelyet tisztelettel kell gondozni. 1226. október 3-án halt meg, a Porciunkula kápolna mellett, a földön fekve, szegénységben. Két évvel később szentté avatták. Kérjük ma: Szent Ferenc, taníts Istent dicsérni a teremtés szépségéért és gondozni azt. Segíts nyugodtan fogadni a halál nővért, amikor eljön az óra. Vidd Isten elé e novéna kérését."
+    }
+   ],
+   "oracaoFinal": "Dicsőséges Assisi Szent Ferenc, Jézus szegény és alázatos követője, aki egész szívvel szeretted Istent és minden teremtményben testvért láttál, járj közben értünk. Segíts egyszerűen élni, megosztozni a szegényekkel, gondozni a teremtést és békét vinni, ahová megyünk. Szabadíts meg a dolgokhoz való ragaszkodástól és a büszkeségtől. Vigasztald a betegeket és a szenvedőket. Vidd Jézus elé a kérést, amelyet szívünkben hordozunk, és eszközöld ki, hogy elfogadjuk az Atya akaratát. Ámen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}
