@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Keresztvetés",
+   "texto": "Az Atya, a Fiú és a Szentlélek nevében. Ámen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Felajánlás",
+   "texto": "Isteni Jézus, felajánljuk neked ezt a rózsafüzért, amelyet most imádkozunk, megváltásunk titkairól elmélkedve. Add meg nekünk Szűz Mária, Isten Anyja és a mi Anyánk közbenjárására azokat az erényeket, amelyek a jó imádkozáshoz szükségesek, és ennek a szent ájtatosságnak a kegyelmét."
+  },
+  {
+   "id": "creio",
+   "titulo": "Hiszekegy (Apostoli hitvallás)",
+   "texto": "Hiszek egy Istenben, mindenható Atyában, mennynek és földnek Teremtőjében. És Jézus Krisztusban, az ő egyszülött Fiában, a mi Urunkban; aki fogantatott Szentlélektől, született Szűz Máriától; szenvedett Poncius Pilátus alatt; megfeszítették, meghalt és eltemették. Alászállt a poklokra, harmadnapon feltámadt a halottak közül; fölment a mennybe, ott ül a mindenható Atyaisten jobbján; onnan jön el ítélni élőket és holtakat. Hiszek Szentlélekben. Hiszem a katolikus Anyaszentegyházat; a szentek közösségét, a bűnök bocsánatát; a test feltámadását és az örök életet. Ámen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Mi Atyánk",
+   "texto": "Mi Atyánk, aki a mennyekben vagy, szenteltessék meg a te neved; jöjjön el a te országod; legyen meg a te akaratod, amint a mennyben, úgy a földön is. Mindennapi kenyerünket add meg nekünk ma; és bocsásd meg vétkeinket, miképpen mi is megbocsátunk az ellenünk vétkezőknek; és ne vígy minket kísértésbe, de szabadíts meg a gonosztól. Ámen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Üdvözlégy, Mária",
+   "texto": "Üdvözlégy, Mária, kegyelemmel teljes, az Úr van teveled. Áldott vagy te az asszonyok között, és áldott a te méhednek gyümölcse, Jézus. Asszonyunk, Szűz Mária, Istennek szent Anyja, imádkozzál érettünk, bűnösökért, most és halálunk óráján. Ámen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Dicsőség az Atyának",
+   "texto": "Dicsőség az Atyának, a Fiúnak és a Szentléleknek, miképpen kezdetben, most és mindörökké. Ámen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "Ó, Jézusom (fatimai fohász)",
+   "texto": "Ó, Jézusom, bocsásd meg bűneinket, ments meg minket a pokol tüzétől, és vidd a mennybe a lelkeket, különösen azokat, akik legjobban rászorulnak irgalmadra!"
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Hálaadás",
+   "texto": "Végtelen hálát adunk neked, hatalmas Királynő, a jótéteményekért, amelyeket minden nap kapunk kezedből. Méltóztass most és mindörökké erős oltalmad alá fogadni minket, és hogy még inkább lekötelezzünk, köszöntünk téged a Salve Reginával."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Salve Regina (Mennyországnak királynéja)",
+   "texto": "Mennyországnak királynéja, irgalmasságnak szent Anyja. Élet, édesség, reménység, üdvözlégy, szép Szűz Mária. Évának árva fiai, számkivetett maradéki, siralminak örökösi, sok nyavalyáknak hajléki. E siralomnak völgyében kik kesergünk nagy ínségben, hozzád sóhajtunk mennyégbe, hol vagy örök dicsőségben. Azért, Szószólónk, szemedet fordítsd hozzánk kegyelmedet, és a te bűnös népedet oltalmazzad híveidet. Ó, édes Szűz, irgalmadat mutasd meg kegyes voltodat, holtunk után Szent Fiadat mutasd meg boldogságodat.\nV. Imádkozzál érettünk, Istennek szent Anyja.\nR. Hogy méltók lehessünk Krisztus ígéreteire. Ámen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Örök Atya",
+   "texto": "Örök Atyám, felajánlom neked szeretett Fiadnak, a mi Urunknak, Jézus Krisztusnak testét és vérét, lelkét és istenségét bűneink és az egész világ bűnei engeszteléséül."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Fájdalmas kínszenvedéséért",
+   "texto": "Fájdalmas kínszenvedéséért irgalmazz nekünk és az egész világnak."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Szent Isten",
+   "texto": "Szent Isten, Szent Erős, Szent Halhatatlan, irgalmazz nekünk és az egész világnak."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Az angyali üdvözlet",
+    "referencia": "Lk 1,26-38"
+   },
+   {
+    "titulo": "Mária látogatása Erzsébetnél",
+    "referencia": "Lk 1,39-56"
+   },
+   {
+    "titulo": "Jézus születése Betlehemben",
+    "referencia": "Lk 2,1-20"
+   },
+   {
+    "titulo": "Jézus bemutatása a templomban",
+    "referencia": "Lk 2,22-38"
+   },
+   {
+    "titulo": "A tizenkét éves Jézus megtalálása a templomban",
+    "referencia": "Lk 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Jézus megkeresztelkedése a Jordán folyóban",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Jézus önkinyilatkoztatása a kánai menyegzőn",
+    "referencia": "Jn 2,1-12"
+   },
+   {
+    "titulo": "Isten országának hirdetése és a megtérésre hívás",
+    "referencia": "Mk 1,14-15"
+   },
+   {
+    "titulo": "Jézus színeváltozása",
+    "referencia": "Lk 9,28-36"
+   },
+   {
+    "titulo": "Az Eucharisztia szerzése",
+    "referencia": "Lk 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Jézus vérrel verítékezik az Olajfák hegyén",
+    "referencia": "Lk 22,39-46"
+   },
+   {
+    "titulo": "Jézus megostorozása",
+    "referencia": "Jn 19,1"
+   },
+   {
+    "titulo": "A töviskoronázás",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Jézus a keresztet hordozza a Kálváriára",
+    "referencia": "Jn 19,16-17"
+   },
+   {
+    "titulo": "Jézus keresztre feszítése és halála",
+    "referencia": "Lk 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Jézus feltámadása",
+    "referencia": "Mk 16,1-8"
+   },
+   {
+    "titulo": "Jézus mennybemenetele",
+    "referencia": "ApCsel 1,6-11"
+   },
+   {
+    "titulo": "A Szentlélek eljövetele Máriára és az apostolokra",
+    "referencia": "ApCsel 2,1-4"
+   },
+   {
+    "titulo": "Mária mennybevétele",
+    "referencia": "Jel 12,1"
+   },
+   {
+    "titulo": "Mária megkoronázása mennyek és föld királynőjévé",
+    "referencia": "Jel 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Örvendetes titkok",
+  "luminosos": "Világosság titkai",
+  "dolorosos": "Fájdalmas titkok",
+  "gloriosos": "Dicsőséges titkok"
+ }
+}

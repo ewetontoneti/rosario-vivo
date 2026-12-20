@@ -1,21 +1,22 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em hu. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Húngaro (plano 13). Vozes da biblioteca da ElevenLabs (língua hu, sotaque padrão), escolhidas pela descrição: calmas, claras, de meia-idade. leo = Erik - Deep Hungarian Baritone (masculina, grave, calma, 'clear, controlled'); elena = Réka - Polished and Assured (feminina, meia-idade, tom medido e calmo). Alternativas: Balázs - Calm, Rich and Confident xQ7QVYmweeFQQ6autam7 (masc.) e Noémi - Calm and Educational 3w3wekuD5gl2p2VY6XPZ (fem.). ATENÇÃO AO MODELO: o eleven_multilingual_v2 (fixo em gerar_voz.py) NÃO tem húngaro (conferido na API /v1/models em 20/12/2026: 29 línguas, sem hu); o eleven_flash_v2_5 / eleven_turbo_v2_5 têm, e as duas vozes são verificadas em húngaro nesses modelos (o eleven_v3 também tem hu). Antes de gerar, gerar_voz.py precisa ler o campo 'modelo' abaixo (mesmo pedido do vietnamita; ver docs/pesquisa/hu/pedidos-ao-coordenador.md). Anúncio do mistério: 'Az örvendetes rózsafüzér első titka: Az angyali üdvözlet.' / 'A világosság első titka: ...'. AINDA NÃO GERADAS: o dono ouve e aprova antes; o app segue com as vozes do inglês (audioPrefix 'en') até lá.",
+ "modelo": "eleven_flash_v2_5",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "A9fIUjJSvi6o6ft9W7Eh",
+  "elena": "E8fGKK3OUNrGTdmkyRdt"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "{adjetivo} {ordinal} titka: {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "első",
+  "második",
+  "harmadik",
+  "negyedik",
+  "ötödik"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "Az örvendetes rózsafüzér",
+  "luminosos": "A világosság",
+  "dolorosos": "A fájdalmas rózsafüzér",
+  "gloriosos": "A dicsőséges rózsafüzér"
  }
 }

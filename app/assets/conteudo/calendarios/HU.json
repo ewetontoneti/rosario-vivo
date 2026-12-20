@@ -1,10 +1,459 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
  "codigo": "HU",
  "epifania": "6ene",
- "ascension_domingo": false,
- "corpus_domingo": false,
+ "ascension_domingo": true,
+ "corpus_domingo": true,
  "al_domingo": [],
  "quitar": [],
- "propio": []
+ "propio": [
+  {
+   "id": "paul_the_first_hermit",
+   "nombre": "Remete Szent Pál",
+   "mes": 1,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "margaret_of_hungary_virgin",
+   "nombre": "Árpád-házi Szent Margit szűz",
+   "mes": 1,
+   "dia": 18,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "eusebius_of_esztergom_priest",
+   "nombre": "Boldog Özséb áldozópap",
+   "mes": 1,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "laszlo_batthyany_strattmann",
+   "nombre": "Boldog Batthyány-Strattmann László családapa",
+   "mes": 1,
+   "dia": 22,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Szent Cirill szerzetes és Szent Metód püspök, Európa társvédőszentjei",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "francis_and_jacinta_marto",
+   "nombre": "Szent Marto Ferenc és Szent Marto Jácinta",
+   "mes": 2,
+   "dia": 20,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "matthias_apostle",
+   "nombre": "Szent Mátyás apostol",
+   "mes": 2,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "red",
+   "clave": "0514"
+  },
+  {
+   "id": "zoltan_meszlenyi_bishop_martyr",
+   "nombre": "Boldog Meszlényi Zoltán püspök és vértanú",
+   "mes": 3,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "bernadette_soubirous_virgin",
+   "nombre": "Soubirous Szent Bernadett szűz",
+   "mes": 4,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "adalbert_of_prague_bishop",
+   "nombre": "Szent Adalbert püspök és vértanú",
+   "mes": 4,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "george_of_lydda_martyr",
+   "nombre": "Szent György vértanú",
+   "mes": 4,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Sienai Szent Katalin szűz, egyháztanító, Európa társvédőszentje",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "ceferino_gimenez_malla_martyr",
+   "nombre": "Boldog Giménez Malla Ceferino vértanú",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "florian_martyr",
+   "nombre": "Szent Flórián vértanú",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "gisela_of_hungary",
+   "nombre": "Boldog Gizella királyné",
+   "mes": 5,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "sara_salkahazi_virgin_martyr",
+   "nombre": "Boldog Salkaházi Sára szűz és vértanú",
+   "mes": 5,
+   "dia": 11,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_nepomucene_priest_martyr",
+   "nombre": "Nepomuki Szent János áldozópap és vértanú",
+   "mes": 5,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_scheffler_bishop_martyr",
+   "nombre": "Boldog Scheffler János püspök és vértanú",
+   "mes": 5,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "jesus_christ_eternal_high_priest",
+   "nombre": "A mi Urunk, Jézus Krisztus, az örök Főpap",
+   "pascua": 53,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "vilmos_apor_bishop_martyr",
+   "nombre": "Boldog Apor Vilmos püspök és vértanú",
+   "mes": 5,
+   "dia": 23,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_help_of_christians",
+   "nombre": "Szűz Mária, a keresztények segítsége",
+   "mes": 5,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "translation_of_relics_of_stephen_of_hungary",
+   "nombre": "Szent István király ereklyéinek átvitele",
+   "mes": 5,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "istvan_sandor_martyr",
+   "nombre": "Boldog Sándor István vértanú",
+   "mes": 6,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "agnes_of_bohemia_virgin",
+   "nombre": "Prágai Szent Ágnes szűz",
+   "mes": 6,
+   "dia": 8,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "jolenta_of_hungary_religious",
+   "nombre": "Árpád-házi Boldog Jolán szerzetesnő",
+   "mes": 6,
+   "dia": 15,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_of_alexandria_bishop",
+   "nombre": "Alexandriai Szent Cirill püspök és egyháztanító",
+   "mes": 6,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "josemaria_escriva_priest",
+   "nombre": "Szent Josemaría Escrivá de Balaguer áldozópap",
+   "mes": 6,
+   "dia": 26,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "ladislaus_of_hungary_king",
+   "nombre": "Szent László király",
+   "mes": 6,
+   "dia": 27,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "visitation_of_mary",
+   "nombre": "Sarlós Boldogasszony (Szűz Mária látogatása Erzsébetnél)",
+   "mes": 7,
+   "dia": 2,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0531"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Nursiai Szent Benedek apát, Európa fővédőszentje",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "pavel_gojdic_bishop_martyr",
+   "nombre": "Boldog Gojdics Pál püspök és vértanú",
+   "mes": 7,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "andrew_zoerard_and_benedict_hermits",
+   "nombre": "Szent Zoerard-András és Szent Benedek remeték",
+   "mes": 7,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "hedwig_queen_of_poland",
+   "nombre": "Szent Hedvig királynő",
+   "mes": 7,
+   "dia": 18,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Svéd Szent Brigitta szerzetesnő, Európa társvédőszentje",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "kinga_of_poland",
+   "nombre": "Árpád-házi Szent Kinga szűz",
+   "mes": 7,
+   "dia": 24,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "sharbel_makhluf_priest",
+   "nombre": "Szent Charbel Makhlouf áldozópap",
+   "mes": 7,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Keresztről nevezett Szent Teréz Benedikta szűz és vértanú, Európa társvédőszentje",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "innocent_xi_pope",
+   "nombre": "Boldog XI. Ince pápa",
+   "mes": 8,
+   "dia": 13,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "pontian_i_pope_and_hippolytus_of_rome_priest",
+   "nombre": "Szent Ponciánusz pápa és Szent Hippolitusz áldozópap, vértanúk",
+   "mes": 8,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_eudes_priest",
+   "nombre": "Eudes Szent János áldozópap",
+   "mes": 8,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "bernard_of_clairvaux_abbot",
+   "nombre": "Szent Bernát apát és egyháztanító",
+   "mes": 8,
+   "dia": 19,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "stephen_i_of_hungary",
+   "nombre": "Szent István király, Magyarország fővédőszentje",
+   "mes": 8,
+   "dia": 20,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "martyrs_of_kosice",
+   "nombre": "Szent Márk, Szent István és Szent Menyhért áldozópapok, kassai vértanúk",
+   "mes": 9,
+   "dia": 7,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "most_holy_name_of_mary",
+   "nombre": "Szűz Mária szent neve",
+   "mes": 9,
+   "dia": 12,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "gerard_sagredo_bishop_martyr",
+   "nombre": "Szent Gellért püspök és vértanú",
+   "mes": 9,
+   "dia": 24,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "szilard_bogdanffy_bishop_martyr",
+   "nombre": "Boldog Bogdánffy Szilárd püspök és vértanú",
+   "mes": 10,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_hungary",
+   "nombre": "Szűz Mária, Magyarok Nagyasszonya, Magyarország főpátrónája",
+   "mes": 10,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "charles_of_austria",
+   "nombre": "Boldog IV. Károly király",
+   "mes": 10,
+   "dia": 21,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "john_of_capistrano_priest",
+   "nombre": "Kapisztrán Szent János áldozópap",
+   "mes": 10,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "maurus_of_pecs_bishop",
+   "nombre": "Szent Mór püspök",
+   "mes": 10,
+   "dia": 25,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "theodore_romzha_bishop_martyr",
+   "nombre": "Boldog Romzsa Tódor püspök és vértanú",
+   "mes": 10,
+   "dia": 31,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "emeric_of_hungary",
+   "nombre": "Szent Imre herceg",
+   "mes": 11,
+   "dia": 5,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "all_saints_of_hungary",
+   "nombre": "Magyar szentek és boldogok",
+   "mes": 11,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "gertrude_the_great_virgin",
+   "nombre": "Nagy Szent Gertrúd szűz",
+   "mes": 11,
+   "dia": 17,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "elizabeth_of_hungary_religious",
+   "nombre": "Árpád-házi Szent Erzsébet",
+   "mes": 11,
+   "dia": 19,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "janos_brenner_priest_martyr",
+   "nombre": "Boldog Brenner János áldozópap és vértanú",
+   "mes": 12,
+   "dia": 15,
+   "grau": "facultativa",
+   "cor": "red"
+  }
+ ]
 }

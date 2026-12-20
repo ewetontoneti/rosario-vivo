@@ -1,54 +1,54 @@
 {
   "@@locale": "hu",
   "appTitle": "Rosario Vivo",
-  "tabToday": "Today",
-  "tabRosary": "Rosary",
-  "tabPrayers": "Prayers",
-  "tabMe": "Me",
-  "tabOffering": "Give",
-  "displayTitle": "Text size",
-  "displaySample": "Hail Mary, full of grace, the Lord is with thee.",
-  "decreaseFont": "Make text smaller",
-  "increaseFont": "Make text larger",
-  "themeTitle": "Theme",
-  "themeLight": "Light",
-  "themeDark": "Dark",
-  "themeSepia": "Sepia",
-  "accentTitle": "Accent color",
-  "accentManto": "Default",
-  "accentRosa": "Rose",
-  "accentVerde": "Green",
-  "accentDourado": "Gold",
-  "rosaryOptionsTitle": "Rosary settings",
-  "optOferecimento": "Offering",
-  "optAbertura": "Creed and opening prayers",
-  "optOMeuJesus": "O my Jesus (after the Glory Be)",
-  "optAgradecimento": "Thanksgiving",
-  "optSalveRainha": "Hail, Holy Queen",
-  "optAppliesNext": "Takes effect from your next rosary",
-  "rosaryToday": "Today's rosary",
-  "rosaryPray": "Pray the rosary",
-  "rosaryContinue": "Continue the rosary",
-  "rosaryRestart": "Start over",
-  "rosaryOtherTitle": "Start another rosary?",
-  "rosaryOtherBody": "You are in the middle of a rosary. If you start another, you will lose your place.",
-  "rosaryOtherConfirm": "Start another",
-  "rosaryRestartTitle": "Start from the beginning?",
-  "rosaryRestartBody": "The rosary goes back to the Sign of the Cross.",
-  "cancel": "Cancel",
-  "rosaryOthers": "Other rosaries",
-  "rosaryFull": "Full Rosary",
-  "rosaryMercy": "Chaplet of Divine Mercy",
-  "tapForNext": "Tap for the next prayer",
-  "back": "Back",
-  "backOnePrayer": "Back one prayer",
-  "close": "Close",
-  "rosaryDone": "Rosary complete",
-  "rosaryDoneText": "May Our Lady intercede for you.",
-  "backHome": "Back to start",
-  "prayAgain": "Pray again",
-  "introLabel": "Opening prayers",
-  "mysteryOrdinal": "{n, select, 1{First} 2{Second} 3{Third} 4{Fourth} other{Fifth}} {set, select, gozosos{Joyful} luminosos{Luminous} dolorosos{Sorrowful} other{Glorious}} Mystery",
+  "tabToday": "Ma",
+  "tabRosary": "Rózsafüzér",
+  "tabPrayers": "Imák",
+  "tabMe": "Én",
+  "tabOffering": "Adomány",
+  "displayTitle": "Betűméret",
+  "displaySample": "Üdvözlégy, Mária, kegyelemmel teljes, az Úr van teveled.",
+  "decreaseFont": "Betű kisebbítése",
+  "increaseFont": "Betű nagyobbítása",
+  "themeTitle": "Téma",
+  "themeLight": "Világos",
+  "themeDark": "Sötét",
+  "themeSepia": "Szépia",
+  "accentTitle": "Kiemelő szín",
+  "accentManto": "Alapértelmezett",
+  "accentRosa": "Rózsaszín",
+  "accentVerde": "Zöld",
+  "accentDourado": "Arany",
+  "rosaryOptionsTitle": "A rózsafüzér beállításai",
+  "optOferecimento": "Felajánlás",
+  "optAbertura": "Hiszekegy és nyitó imák",
+  "optOMeuJesus": "Ó Jézusom (a Dicsőség után)",
+  "optAgradecimento": "Hálaadás",
+  "optSalveRainha": "Salve Regina",
+  "optAppliesNext": "A következő rózsafüzértől érvényes",
+  "rosaryToday": "A mai rózsafüzér",
+  "rosaryPray": "Rózsafüzér imádkozása",
+  "rosaryContinue": "A rózsafüzér folytatása",
+  "rosaryRestart": "Újrakezdés",
+  "rosaryOtherTitle": "Másik rózsafüzért kezdesz?",
+  "rosaryOtherBody": "Egy rózsafüzér közepén tartasz. Ha újat kezdesz, elvész az a hely, ahol abbahagytad.",
+  "rosaryOtherConfirm": "Újat kezdek",
+  "rosaryRestartTitle": "Elölről kezded?",
+  "rosaryRestartBody": "A rózsafüzér visszatér a keresztvetéshez.",
+  "cancel": "Mégse",
+  "rosaryOthers": "Más rózsafüzérek",
+  "rosaryFull": "Teljes rózsafüzér",
+  "rosaryMercy": "Isteni Irgalmasság rózsafüzére",
+  "tapForNext": "Érintsd meg a következő imához",
+  "back": "Vissza",
+  "backOnePrayer": "Vissza egy imát",
+  "close": "Bezár",
+  "rosaryDone": "A rózsafüzér véget ért",
+  "rosaryDoneText": "Szűz Mária járjon közbe érted.",
+  "backHome": "Vissza a kezdőlapra",
+  "prayAgain": "Újra imádkozom",
+  "introLabel": "Nyitó imák",
+  "mysteryOrdinal": "{set, select, gozosos{{n}. örvendetes titok} luminosos{A világosság {n}. titka} dolorosos{{n}. fájdalmas titok} other{{n}. dicsőséges titok}}",
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
@@ -59,7 +59,7 @@
       }
     }
   },
-  "aveOrdinal": "Hail Mary {n}",
+  "aveOrdinal": "{n}. Üdvözlégy",
   "@aveOrdinal": {
     "placeholders": {
       "n": {
@@ -67,7 +67,7 @@
       }
     }
   },
-  "mercyDecade": "Decade {n}",
+  "mercyDecade": "{n}. tized",
   "@mercyDecade": {
     "placeholders": {
       "n": {
@@ -75,7 +75,7 @@
       }
     }
   },
-  "beadOrdinal": "Bead {n}",
+  "beadOrdinal": "{n}. szem",
   "@beadOrdinal": {
     "placeholders": {
       "n": {
@@ -83,38 +83,38 @@
       }
     }
   },
-  "churchMode": "Church mode",
-  "audioPlay": "Pray with voice",
-  "audioPause": "Pause",
-  "voiceSection": "Voice",
-  "audioEnabled": "Pray with voice",
-  "voiceMale": "Male voice (Jon)",
-  "voiceFemale": "Female voice (Victoria)",
-  "voicePreview": "Listen",
-  "speedTitle": "Prayer speed",
-  "speedHint": "Left is slower; right is faster.",
-  "sleepMusicTitle": "Music for sleep",
-  "sleepMusicHint": "Plays softly beneath the voice, in sleep mode only.",
-  "sleepTrack1": "Gymnopédie No. 1 – Satie",
-  "sleepTrack2": "Prelude in C major – Bach",
-  "sleepTrack3": "Nocturne in E minor (posthumous) – Chopin",
-  "voicesGenerated": "The voices are computer-generated.",
-  "creditsVoices": "Rosary voices: Jon and Victoria, generated with ElevenLabs.",
-  "modeMenu": "Rosary modes",
-  "modeNormal": "Normal mode",
-  "modeCar": "Car mode",
-  "modeSleep": "Sleep mode",
-  "rankSolemnity": "Solemnity",
-  "rankFeast": "Feast",
-  "rankMemorial": "Memorial",
-  "rankOptional": "Optional Memorial",
+  "churchMode": "Templom mód",
+  "audioPlay": "Imádkozás hanggal",
+  "audioPause": "Szünet",
+  "voiceSection": "Hang",
+  "audioEnabled": "Imádkozás hanggal",
+  "voiceMale": "Férfihang (Erik)",
+  "voiceFemale": "Női hang (Réka)",
+  "voicePreview": "Meghallgatom",
+  "speedTitle": "Az imádkozás sebessége",
+  "speedHint": "Balra lassabb, jobbra gyorsabb.",
+  "sleepMusicTitle": "Altatózene",
+  "sleepMusicHint": "Halkan szól a hang alatt, csak alvó módban.",
+  "sleepTrack1": "Gymnopédie 1. sz. — Satie",
+  "sleepTrack2": "C-dúr prelúdium — Bach",
+  "sleepTrack3": "e-moll nocturne (posztumusz) — Chopin",
+  "voicesGenerated": "A hangokat számítógép állítja elő.",
+  "creditsVoices": "A rózsafüzér hangjai: Erik és Réka, ElevenLabs segítségével előállítva.",
+  "modeMenu": "A rózsafüzér módjai",
+  "modeNormal": "Normál mód",
+  "modeCar": "Autós mód",
+  "modeSleep": "Alvó mód",
+  "rankSolemnity": "Főünnep",
+  "rankFeast": "Ünnep",
+  "rankMemorial": "Emléknap",
+  "rankOptional": "Szabadon választható emléknap",
   "seasonAdvent": "Advent",
-  "seasonChristmas": "Christmas Time",
-  "seasonOrdinary": "Ordinary Time",
-  "seasonLent": "Lent",
-  "seasonTriduum": "Paschal Triduum",
-  "seasonEaster": "Easter Time",
-  "seasonWeek": "Week {n}",
+  "seasonChristmas": "Karácsonyi idő",
+  "seasonOrdinary": "Évközi idő",
+  "seasonLent": "Nagyböjt",
+  "seasonTriduum": "Szent Három Nap",
+  "seasonEaster": "Húsvéti idő",
+  "seasonWeek": "{n}. hét",
   "@seasonWeek": {
     "placeholders": {
       "n": {
@@ -122,7 +122,7 @@
       }
     }
   },
-  "sundayCycle": "Year {c}",
+  "sundayCycle": "{c} év",
   "@sundayCycle": {
     "placeholders": {
       "c": {
@@ -130,7 +130,7 @@
       }
     }
   },
-  "weekdayCycle": "Year {n, select, 1{I} other{II}}",
+  "weekdayCycle": "{n, select, 1{I} other{II}}. év",
   "@weekdayCycle": {
     "placeholders": {
       "n": {
@@ -138,11 +138,11 @@
       }
     }
   },
-  "readingFirst": "First Reading",
-  "readingPsalm": "Psalm",
-  "readingSecond": "Second Reading",
-  "readingGospel": "Gospel",
-  "readingShort": "short form: {ref}",
+  "readingFirst": "1. olvasmány",
+  "readingPsalm": "Zsoltár",
+  "readingSecond": "2. olvasmány",
+  "readingGospel": "Evangélium",
+  "readingShort": "rövidebb forma: {ref}",
   "@readingShort": {
     "placeholders": {
       "ref": {
@@ -150,7 +150,7 @@
       }
     }
   },
-  "optionalMemorials": "Optional Memorial: {names}",
+  "optionalMemorials": "Szabadon választható emléknap: {names}",
   "@optionalMemorials": {
     "placeholders": {
       "names": {
@@ -158,7 +158,7 @@
       }
     }
   },
-  "colorLabel": "Liturgical color: {color, select, green{green} red{red} purple{purple} rose{rose} other{white}}",
+  "colorLabel": "Liturgikus szín: {color, select, green{zöld} red{piros} purple{lila} rose{rózsaszín} other{fehér}}",
   "@colorLabel": {
     "placeholders": {
       "color": {
@@ -166,17 +166,17 @@
       }
     }
   },
-  "readOnCnbb": "Read the day's readings online",
-  "linkFailed": "The website could not be opened.",
-  "nextDays": "Coming days",
-  "liturgyToday": "Today's liturgy",
-  "creditsCalendar": "Calendar calculated with romcal (MIT license).",
-  "creditsReadings": "Reading references checked against malbq/lectionary and LiturgicalCalendarAPI.",
-  "searchPrayers": "Search prayers",
-  "noPrayerFound": "No prayers found.",
-  "favorites": "Favorites",
-  "prayerNotFound": "Prayer not found.",
-  "addFavorite": "Mark {title} as a favorite",
+  "readOnCnbb": "A mai olvasmányok online",
+  "linkFailed": "Nem sikerült megnyitni az oldalt.",
+  "nextDays": "Következő napok",
+  "liturgyToday": "A mai liturgia",
+  "creditsCalendar": "A naptár a romcal (MIT licenc) alapján készült.",
+  "creditsReadings": "Az olvasmányok hivatkozásait a malbq/lectionary és a LiturgicalCalendarAPI alapján ellenőriztük.",
+  "searchPrayers": "Ima keresése",
+  "noPrayerFound": "Nem található ima.",
+  "favorites": "Kedvencek",
+  "prayerNotFound": "Az ima nem található.",
+  "addFavorite": "{title} megjelölése kedvencként",
   "@addFavorite": {
     "placeholders": {
       "title": {
@@ -184,7 +184,7 @@
       }
     }
   },
-  "removeFavorite": "Remove {title} from favorites",
+  "removeFavorite": "{title} törlése a kedvencek közül",
   "@removeFavorite": {
     "placeholders": {
       "title": {
@@ -192,9 +192,9 @@
       }
     }
   },
-  "novenas": "Novenas",
-  "novenaStart": "Start the novena",
-  "novenaDayOf": "Day {n} of 9",
+  "novenas": "Novénák",
+  "novenaStart": "A novéna kezdése",
+  "novenaDayOf": "{n}. nap a 9-ből",
   "@novenaDayOf": {
     "placeholders": {
       "n": {
@@ -202,7 +202,7 @@
       }
     }
   },
-  "novenaPrayedDay": "I prayed day {n}",
+  "novenaPrayedDay": "A(z) {n}. napot elimádkoztam",
   "@novenaPrayedDay": {
     "placeholders": {
       "n": {
@@ -210,9 +210,9 @@
       }
     }
   },
-  "novenaPrayedToday": "Prayed today",
-  "novenaDone": "Novena complete. God be praised!",
-  "novenaStartsOn": "Starts on {date}",
+  "novenaPrayedToday": "Ma elimádkoztam",
+  "novenaDone": "A novéna véget ért. Legyen áldott az Isten!",
+  "novenaStartsOn": "Kezdődik: {date}",
   "@novenaStartsOn": {
     "placeholders": {
       "date": {
@@ -220,7 +220,7 @@
       }
     }
   },
-  "novenaInProgress": "In progress – day {n} of 9",
+  "novenaInProgress": "Folyamatban · {n}. nap a 9-ből",
   "@novenaInProgress": {
     "placeholders": {
       "n": {
@@ -228,7 +228,7 @@
       }
     }
   },
-  "novenaRunningNow": "In progress – today is day {n} of 9",
+  "novenaRunningNow": "Folyamatban · ma a(z) {n}. nap a 9-ből",
   "@novenaRunningNow": {
     "placeholders": {
       "n": {
@@ -236,7 +236,7 @@
       }
     }
   },
-  "novenaCard": "{title} – day {n} of 9",
+  "novenaCard": "{title} · {n}. nap a 9-ből",
   "@novenaCard": {
     "placeholders": {
       "title": {
@@ -247,9 +247,9 @@
       }
     }
   },
-  "novenaPray": "Pray",
-  "novenaSwitchTitle": "Switch novenas?",
-  "novenaSwitchBody": "You are praying the {title}. If you switch, it stops at the day you have reached.",
+  "novenaPray": "Imádkozom",
+  "novenaSwitchTitle": "Másik novénát kezdesz?",
+  "novenaSwitchBody": "Most ezt a novénát imádkozod: {title}. Ha váltasz, ez megáll azon a napon, ahol tart.",
   "@novenaSwitchBody": {
     "placeholders": {
       "title": {
@@ -257,20 +257,20 @@
       }
     }
   },
-  "novenaSwitch": "Switch",
-  "novenaOpening": "To begin",
-  "novenaClosingPrayer": "Closing prayer",
-  "novenaStop": "Stop this novena",
-  "novenaStopTitle": "Stop the novena?",
-  "novenaStopBody": "Your progress on the days already prayed will be erased.",
-  "novenaStopConfirm": "Stop",
-  "novenaNotFound": "Novena not found.",
-  "saintOfDay": "Saint of the day",
-  "readMore": "Read more",
-  "readLess": "Read less",
-  "reminders": "Reminders",
-  "reminderRosary": "Remind me to pray the rosary every day",
-  "reminderTime": "Time: {time}",
+  "novenaSwitch": "Váltok",
+  "novenaOpening": "Kezdésül",
+  "novenaClosingPrayer": "Záró ima",
+  "novenaStop": "A novéna abbahagyása",
+  "novenaStopTitle": "Abbahagyod a novénát?",
+  "novenaStopBody": "Az eddig elimádkozott napok haladása törlődik.",
+  "novenaStopConfirm": "Abbahagyom",
+  "novenaNotFound": "A novéna nem található.",
+  "saintOfDay": "A nap szentje",
+  "readMore": "Tovább olvasom",
+  "readLess": "Kevesebb",
+  "reminders": "Emlékeztetők",
+  "reminderRosary": "Emlékeztető a rózsafüzérre minden nap",
+  "reminderTime": "Időpont: {time}",
   "@reminderTime": {
     "placeholders": {
       "time": {
@@ -278,50 +278,50 @@
       }
     }
   },
-  "reminderAngelus": "Angelus at noon",
-  "reminderAngelusHint": "In Easter Time, the Regina Caeli.",
-  "reminderNovena": "Remind me of the novena in progress",
-  "reminderNovenaHint": "Every day, until the novena ends.",
-  "reminderNovenaStart": "Tell me when a novena begins",
-  "reminderNovenaStartHint": "At 9 a.m. on the first day of each novena.",
-  "remindersOffInPhone": "Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.",
-  "remindersAllow": "Allow notifications",
-  "remindersDenied": "To receive reminders, allow Rosario Vivo notifications in your phone settings.",
-  "reminderRosaryTitle": "Time for the rosary",
-  "reminderRosaryBody": "Shall we pray today's rosary?",
-  "reminderAngelusTitle": "Angelus",
-  "reminderReginaTitle": "Regina Caeli",
-  "reminderAngelusBody": "Noon: a moment with Our Lady.",
-  "reminderNovenaBody": "Time to pray today's day of your novena.",
-  "reminderNovenaStartTitle": "A novena begins today",
-  "notNow": "Not now",
-  "tipTitle": "Give an offering",
-  "tipIntro": "Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.",
-  "storeUnavailable": "We could not reach the store right now. Check your internet connection and try again.",
-  "offeringPending": "Payment under review. Thank you!",
-  "offeringInviteTitle": "Did Rosario Vivo help you today?",
-  "offeringInviteBody": "It is free and ad-free. An offering helps keep it that way.",
-  "offeringInviteOpen": "Give an offering",
-  "offeringLink": "💛 Give an offering",
-  "offeringInviteChristmas": "Merry and blessed Christmas! Has Rosario Vivo been with you this year?",
-  "offeringInviteEaster": "Happy Easter! Did Rosario Vivo help you this Holy Week?",
-  "offeringInviteAparecida": "Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInviteNewYear": "Happy New Year with Mary! Would you like to help Rosario Vivo?",
-  "offeringInviteNovena": "Novena complete! Did Rosario Vivo help you through these nine days?",
-  "offeringInviteRosaryDay": "Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?",
-  "offeringInviteRosaryMonth": "October, the month of the Rosary! Does Rosario Vivo help you pray?",
-  "offeringInviteFatima": "Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?",
-  "offeringInviteMothersDay": "Happy Mother's Day, with the Mother of God! Would you like to help Rosario Vivo?",
-  "offeringInviteMaryMonth": "May, the month of Mary! Does Rosario Vivo help you pray?",
-  "offeringInviteImmaculate": "Immaculate Conception, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInvitePentecost": "Come, Holy Spirit! Would you like to help Rosario Vivo?",
-  "offeringInviteAnniversary": "We have been praying together for a year! Would you like to help Rosario Vivo?",
-  "offeringInviteFullRosary": "Full rosary! What a blessing. Did Rosario Vivo help you today?",
-  "milestoneDays7": "What a blessing: 7 days of praying the rosary! 🙏",
-  "milestoneDays30": "What a blessing: 30 days of praying the rosary! 🙏",
-  "milestoneRosaries100": "What a blessing: 100 rosaries prayed! 🙏",
-  "shareApp": "Share Rosario Vivo",
-  "shareText": "I'm praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: {url}",
+  "reminderAngelus": "Úrangyala délben",
+  "reminderAngelusHint": "Húsvéti időben a Mennynek Királyné asszonya.",
+  "reminderNovena": "Emlékeztető a folyamatban lévő novénára",
+  "reminderNovenaHint": "Minden nap, a novéna végéig.",
+  "reminderNovenaStart": "Értesítés novéna kezdetekor",
+  "reminderNovenaStartHint": "Minden novéna első napján reggel 9-kor.",
+  "remindersOffInPhone": "A Rosario Vivo értesítései ki vannak kapcsolva a telefonon, ezért az emlékeztetők nem érkeznek meg.",
+  "remindersAllow": "Értesítések engedélyezése",
+  "remindersDenied": "Az emlékeztetők fogadásához engedélyezd a Rosario Vivo értesítéseit a telefon beállításaiban.",
+  "reminderRosaryTitle": "A rózsafüzér ideje",
+  "reminderRosaryBody": "Imádkozzuk el a mai rózsafüzért?",
+  "reminderAngelusTitle": "Úrangyala",
+  "reminderReginaTitle": "Mennynek Királyné asszonya",
+  "reminderAngelusBody": "Dél van: egy pillanat Szűz Máriával.",
+  "reminderNovenaBody": "Ideje elimádkozni a novéna mai napját.",
+  "reminderNovenaStartTitle": "Ma kezdődik egy novéna",
+  "notNow": "Most nem",
+  "tipTitle": "Adomány",
+  "tipIntro": "A Rosario Vivo ingyenes, reklámmentes és regisztráció nélkül mindenki számára elérhető. Ha segít az imádkozásban, adománnyal támogathatod, ahányszor csak szeretnéd.",
+  "storeUnavailable": "Jelenleg nem sikerült elérni az áruházat. Ellenőrizd az internetkapcsolatot, és próbáld újra.",
+  "offeringPending": "A fizetés feldolgozás alatt van. Köszönjük!",
+  "offeringInviteTitle": "Segített ma a Rosario Vivo?",
+  "offeringInviteBody": "Ingyenes és reklámmentes. Egy adomány segít, hogy így maradjon.",
+  "offeringInviteOpen": "Adományozok",
+  "offeringLink": "💛 Adományozok",
+  "offeringInviteChristmas": "Áldott, szent karácsonyt! Elkísért idén a Rosario Vivo?",
+  "offeringInviteEaster": "Boldog húsvétot! Segített a Rosario Vivo a nagyhéten?",
+  "offeringInviteAparecida": "Ma Magyarok Nagyasszonya ünnepe van. Boldogasszony, könyörögj érettünk! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteNewYear": "Boldog új évet Máriával! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteNovena": "A novéna véget ért! Segített a Rosario Vivo ebben a kilenc napban?",
+  "offeringInviteRosaryDay": "Ma a Rózsafüzér Királynéjának ünnepe van! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteRosaryMonth": "Október, a rózsafüzér hónapja! Segít a Rosario Vivo az imádkozásban?",
+  "offeringInviteFatima": "Fatimai Szűzanya azt kérte, hogy minden nap imádkozzuk a rózsafüzért. Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteMothersDay": "Boldog anyák napját, Isten Anyjával! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteMaryMonth": "Május, Mária hónapja! Segít a Rosario Vivo az imádkozásban?",
+  "offeringInviteImmaculate": "Szeplőtelen Fogantatás, könyörögj érettünk! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInvitePentecost": "Jöjj, Szentlélek Úristen! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteAnniversary": "Már egy éve együtt imádkozunk! Szeretnél segíteni a Rosario Vivónak?",
+  "offeringInviteFullRosary": "Teljes rózsafüzér! Milyen áldás. Segített ma a Rosario Vivo?",
+  "milestoneDays7": "Áldás: 7 napja imádkozod a rózsafüzért! 🙏",
+  "milestoneDays30": "Áldás: 30 napja imádkozod a rózsafüzért! 🙏",
+  "milestoneRosaries100": "Áldás: 100 rózsafüzért imádkoztál el! 🙏",
+  "shareApp": "A Rosario Vivo megosztása",
+  "shareText": "A Rosario Vivóval imádkozom a rózsafüzért: hangos rózsafüzér, a nap liturgiája és novénák, ingyen és reklám nélkül. Töltsd le: {url}",
   "@shareText": {
     "placeholders": {
       "url": {
@@ -329,14 +329,14 @@
       }
     }
   },
-  "rateApp": "Rate the app",
-  "tipThanks": "God bless you for your offering!",
-  "reportError": "Report a problem",
-  "monthCalendarOpen": "See the whole month",
-  "monthPrevious": "Previous month",
-  "monthNext": "Next month",
-  "lifePlanTitle": "Life Plan",
-  "lifePlanRosaryDays": "{n, plural, =1{This month: 1 day with the rosary} other{This month: {n} days with the rosary}}",
+  "rateApp": "Az app értékelése",
+  "tipThanks": "Isten fizesse meg az adományt!",
+  "reportError": "Hiba bejelentése",
+  "monthCalendarOpen": "A teljes hónap megtekintése",
+  "monthPrevious": "Előző hónap",
+  "monthNext": "Következő hónap",
+  "lifePlanTitle": "Életterv",
+  "lifePlanRosaryDays": "{n, plural, one{Ebben a hónapban: 1 nap rózsafüzérrel} other{Ebben a hónapban: {n} nap rózsafüzérrel}}",
   "@lifePlanRosaryDays": {
     "placeholders": {
       "n": {
@@ -344,7 +344,7 @@
       }
     }
   },
-  "lifePlanNovenaDays": "{n, plural, =1{1 day of novena} other{{n} days of novena}}",
+  "lifePlanNovenaDays": "{n, plural, one{1 nap novéna} other{{n} nap novéna}}",
   "@lifePlanNovenaDays": {
     "placeholders": {
       "n": {
@@ -352,23 +352,23 @@
       }
     }
   },
-  "lifePlanEmpty": "When you pray, the days will appear here.",
-  "lifePlanMarkRosary": "rosary",
-  "lifePlanMarkNovena": "novena",
-  "tryAgain": "Try again",
-  "contentError": "This content could not be opened. Try again; if it keeps happening, close and reopen the app.",
-  "termsOfUse": "Terms of use",
-  "privacyPolicy": "Privacy policy",
-  "reportErrorFallback": "Write to contato@tonetisistemas.com.br",
-  "publicDomain": "Public domain",
-  "sacredArtZoom": "Enlarge the painting",
-  "audioChannelName": "Audio rosary",
-  "remindersChannelName": "Prayer reminders",
-  "sleepMusicLicense": "Music for sleep",
-  "reportSubject": "Rosario Vivo – problem",
-  "widgetToday": "Today",
-  "languageTitle": "Language",
-  "languageAuto": "Automatic (phone language)",
+  "lifePlanEmpty": "Ha imádkozol, a napok itt jelennek meg.",
+  "lifePlanMarkRosary": "rózsafüzér",
+  "lifePlanMarkNovena": "novéna",
+  "tryAgain": "Újra",
+  "contentError": "A tartalmat nem sikerült megnyitni. Próbáld újra; ha továbbra sem megy, zárd be és nyisd meg újra az appot.",
+  "termsOfUse": "Felhasználási feltételek",
+  "privacyPolicy": "Adatvédelmi irányelvek",
+  "reportErrorFallback": "Írj a contato@tonetisistemas.com.br címre",
+  "publicDomain": "Közkincs",
+  "sacredArtZoom": "A festmény nagyítása",
+  "audioChannelName": "Hangos rózsafüzér",
+  "remindersChannelName": "Imaemlékeztetők",
+  "sleepMusicLicense": "Altatózenék",
+  "reportSubject": "Rosario Vivo – hiba",
+  "widgetToday": "Ma",
+  "languageTitle": "Nyelv",
+  "languageAuto": "Automatikus (a telefon nyelve)",
   "languagePt": "Português (Brasil)",
   "languagePtPT": "Português (Portugal)",
   "languageEs": "Español",
@@ -385,10 +385,16 @@
   "languageHr": "Hrvatski",
   "languageSk": "Slovenčina",
   "languageLt": "Lietuvių",
-  "calendarCountryTitle": "Calendar country",
-  "calendarAuto": "Automatic",
-  "calendarBrazil": "Brazil",
-  "calendarRoman": "General Roman Calendar",
-  "calendarCountryName": "{code, select, MX{Mexico}CO{Colombia}AR{Argentina}ES{Spain}PE{Peru}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{Dominican Republic}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Puerto Rico}GQ{Equatorial Guinea}US{United States}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cape Verde}GW{Guinea-Bissau}ST{São Tomé and Príncipe}TL{Timor-Leste}PH{Philippines}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenya}CA{Canada}GB{United Kingdom}IE{Ireland}AU{Australia}NZ{New Zealand}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{South Africa}FR{France}BE{Belgium}CH{Switzerland}LU{Luxembourg}HT{Haiti}CD{DR Congo}CM{Cameroon}CI{Ivory Coast}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Congo-Brazzaville} IT{Italy}SM{San Marino}VA{Vatican City}PL{Poland}DE{Germany}AT{Austria}LI{Liechtenstein}ID{Indonesia}VN{Vietnam}KR{South Korea}HU{Hungary}NL{Netherlands}SR{Suriname}HR{Croatia}BA{Bosnia and Herzegovina}SK{Slovakia}LT{Lithuania}other{{code}}}",
-  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
+  "calendarCountryTitle": "A naptár országa",
+  "calendarAuto": "Automatikus",
+  "calendarBrazil": "Brazília",
+  "calendarRoman": "Általános római naptár",
+  "calendarCountryName": "{code, select, MX{Mexikó}CO{Kolumbia}AR{Argentína}ES{Spanyolország}PE{Peru}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolívia}PY{Paraguay}DO{Dominikai Köztársaság}HN{Honduras}CR{Costa Rica}SV{Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Puerto Rico}GQ{Egyenlítői-Guinea}US{Egyesült Államok}PT{Portugália}AO{Angola}MZ{Mozambik}CV{Zöld-foki Köztársaság}GW{Bissau-Guinea}ST{São Tomé és Príncipe}TL{Kelet-Timor}PH{Fülöp-szigetek}NG{Nigéria}IN{India}UG{Uganda}TZ{Tanzánia}KE{Kenya}CA{Kanada}GB{Egyesült Királyság}IE{Írország}AU{Ausztrália}NZ{Új-Zéland}GH{Ghána}ZM{Zambia}MW{Malawi}ZA{Dél-afrikai Köztársaság}FR{Franciaország}BE{Belgium}CH{Svájc}LU{Luxemburg}HT{Haiti}CD{Kongói Demokratikus Köztársaság}CM{Kamerun}CI{Elefántcsontpart}MG{Madagaszkár}BI{Burundi}RW{Ruanda}BF{Burkina Faso}SN{Szenegál}TG{Togo}BJ{Benin}GA{Gabon}CG{Kongói Köztársaság}IT{Olaszország}SM{San Marino}VA{Vatikán}PL{Lengyelország}DE{Németország}AT{Ausztria}LI{Liechtenstein}ID{Indonézia}VN{Vietnám}KR{Dél-Korea}HU{Magyarország}NL{Hollandia}SR{Suriname}HR{Horvátország}BA{Bosznia-Hercegovina}SK{Szlovákia}LT{Litvánia}other{{code}}}",
+  "@calendarCountryName": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  }
 }

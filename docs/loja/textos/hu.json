@@ -1,12 +1,12 @@
 {
- "_nota": "Esqueleto do plano 13: textos das imagens da loja em hu (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
- "selo": "Free · No ads · No sign-up",
+ "_nota": "Textos das imagens da loja em húngaro (selo, imagens, destaque).",
+ "selo": "Ingyenes · Reklám nélkül · Regisztráció nélkül",
  "imagens": [
   [
    "01-hoje",
-   "Pray in peace",
-   "every day",
-   "Rosary, daily liturgy and novenas.",
+   "Imádkozz nyugodtan",
+   "minden nap",
+   "Rózsafüzér, a nap liturgiája és novénák.",
    null,
    [
     14,
@@ -21,12 +21,12 @@
   ],
   [
    "03-pintura",
-   "The rosary with",
-   "sacred art",
-   "Classic paintings for every mystery.",
+   "Rózsafüzér",
+   "szent képekkel",
+   "Klasszikus festmények minden titokhoz.",
    [
-    "Tap to continue",
-    "Saves your place"
+    "Koppints a folytatáshoz",
+    "Megjegyzi, hol tartasz"
    ],
    [
     18,
@@ -41,12 +41,12 @@
   ],
   [
    "02-terco",
-   "Every rosary",
-   "in one tap",
-   "Today's, the full Rosary and Divine Mercy.",
+   "Minden rózsafüzér",
+   "egy koppintással",
+   "Mai, teljes és az Isteni irgalmasság.",
    [
-    "With voice",
-    "Saves your place"
+    "Nagy betűk",
+    "Megjegyzi, hol tartasz"
    ],
    [
     12,
@@ -61,13 +61,13 @@
   ],
   [
    "04-novenas",
-   "15 novenas",
-   "with reminders",
-   "The app remembers which day you are on.",
+   "15 novéna",
+   "emlékeztetővel",
+   "Megjegyzi, hányadik napnál tartasz.",
    [
-    "St. Anthony",
-    "St. Jude",
-    "Christmas"
+    "Magyarok Nagyasszonya",
+    "Szent Antal",
+    "Karácsony"
    ],
    [
     16,
@@ -82,12 +82,12 @@
   ],
   [
    "06-oracoes",
-   "Over 60",
-   "prayers",
-   "The traditional ones, with search.",
+   "Több mint 45",
+   "ima",
+   "Hagyományos imák, kereséssel.",
    [
-    "Favorites",
-    "Large text"
+    "Kedvencek",
+    "Nagy betűk"
    ],
    [
     14,
@@ -102,12 +102,12 @@
   ],
   [
    "09-mes",
-   "The liturgy",
-   "for the whole month",
-   "The feast and color of every day.",
+   "Liturgia",
+   "az egész hónapra",
+   "Minden nap ünnepe és színe.",
    [
-    "Works offline",
-    "Your country's calendar"
+    "Internet nélkül",
+    "Magyar naptár"
    ],
    [
     18,
@@ -122,12 +122,12 @@
   ],
   [
    "08-plano-de-vida",
-   "Your days",
-   "of prayer",
-   "A quiet calendar, no pressure.",
+   "Az imádság",
+   "napjai",
+   "Diszkrét naptár, nyomás nélkül.",
    [
-    "Rosary",
-    "Novena"
+    "Rózsafüzér",
+    "Novéna"
    ],
    [
     12,
@@ -142,12 +142,12 @@
   ],
   [
    "07-ofertar",
-   "Free",
-   "for everyone",
-   "Give only if you wish. It unlocks nothing.",
+   "Ingyenes",
+   "mindenkinek",
+   "Csak ha szeretnél adni. Semmit sem old fel.",
    [
-    "No ads",
-    "No subscription"
+    "Reklám nélkül",
+    "Előfizetés nélkül"
    ],
    [
     16,
@@ -163,8 +163,8 @@
  ],
  "destaque": [
   "Rosario Vivo",
-  "Holy Rosary with voice, daily",
-  "liturgy and novenas",
-  "Free · No ads · No sign-up"
+  "Rózsafüzér, a nap",
+  "liturgiája és novénák",
+  "Ingyenes · Reklám nélkül · Regisztráció nélkül"
  ]
 }
