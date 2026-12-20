@@ -179,7 +179,10 @@ void main() {
     addTearDown(c.dispose);
     final novenas = await c.read(novenasProvider.future);
     expect(novenas.map((n) => n.id), contains('majka_bozja_bistricka'));
-    expect(novenas.map((n) => n.id), isNot(contains('nossa_senhora_aparecida')));
+    expect(
+      novenas.map((n) => n.id),
+      isNot(contains('nossa_senhora_aparecida')),
+    );
   });
 
   test('o terço em croata monta com buildRosary nos 3 tipos', () async {

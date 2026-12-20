@@ -1,7 +1,6 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:rosario_vivo/core/idiomas/idioma_hr.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/audio/audio_prefs.dart';
 import 'package:rosario_vivo/features/audio/clips.dart';

@@ -32,7 +32,10 @@ void main() {
         isTrue,
       );
     }
-    expect(m(DateTime(2027, 7, 13), 'ROMANO'), isNot(hr.offeringInviteAparecida));
+    expect(
+      m(DateTime(2027, 7, 13), 'ROMANO'),
+      isNot(hr.offeringInviteAparecida),
+    );
     expect(hr.offeringInviteAparecida, contains('Bistričk'));
     // 12/10 sem Aparecida em croata.
     for (final c in ['BR', 'HR', 'BA']) {

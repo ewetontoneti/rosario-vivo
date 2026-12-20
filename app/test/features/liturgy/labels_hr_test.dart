@@ -88,7 +88,10 @@ void main() {
       'Ps 72,1-2.12-13.18-19 (Pripj. 7)',
     );
     expect(refHr('Sl 113A(114),1-2.3-4'), 'Ps 114,1-2.3-4');
-    expect(refHr('Sl 116(117),1-2 (R. Mc 16,15)'), 'Ps 117,1-2 (Pripj. Mk 16,15)');
+    expect(
+      refHr('Sl 116(117),1-2 (R. Mc 16,15)'),
+      'Ps 117,1-2 (Pripj. Mk 16,15)',
+    );
   });
 
   test('refHr_handles_odd_spellings_of_the_data', () {
@@ -180,7 +183,10 @@ void main() {
       expect(main(code, d(2026, 2, 10)), 'aloysius_stepinac_bishop_martyr');
       // Sv. Skolastika passa para 9/2 (gcatholic HR e BA 2026).
       expect(main(code, d(2026, 2, 9)), 'scholastica_of_nursia_virgin');
-      expect(all(code, d(2026, 2, 10)), isNot(contains('scholastica_of_nursia_virgin')));
+      expect(
+        all(code, d(2026, 2, 10)),
+        isNot(contains('scholastica_of_nursia_virgin')),
+      );
       expect(main(code, d(2026, 5, 12)), 'leopold_mandic_priest');
       expect(main(code, d(2026, 9, 7)), 'mark_of_krizevci_priest_martyr');
       expect(main(code, d(2026, 11, 14)), 'nicholas_tavelic_priest_martyr');
@@ -194,7 +200,10 @@ void main() {
         isEmpty,
       );
       // Bistrička 13/7 (neobvezni spomendan).
-      expect(all(code, d(2026, 7, 13)), contains('our_lady_of_marija_bistrica'));
+      expect(
+        all(code, d(2026, 7, 13)),
+        contains('our_lady_of_marija_bistrica'),
+      );
       // Padroeiros da Europa como blagdan.
       expect(main(code, d(2026, 4, 29)), 'catherine_of_siena_virgin');
       expect(
@@ -209,7 +218,10 @@ void main() {
     expect(all('HR', d(2026, 12, 15)), isNot(contains('drina_martyrs')));
     expect(main('BA', d(2026, 7, 20)), 'elijah_prophet');
     expect(all('HR', d(2026, 7, 20)), isNot(contains('elijah_prophet')));
-    expect(all('BA', d(2027, 7, 27)), contains('clement_of_ohrid_gorazd_and_companions'));
+    expect(
+      all('BA', d(2027, 7, 27)),
+      contains('clement_of_ohrid_gorazd_and_companions'),
+    );
     // Ivan Merz 10/5 (neobvezni) nos dois países.
     expect(all('HR', d(2027, 5, 10)), contains('ivan_merz'));
     expect(all('BA', d(2027, 5, 10)), contains('ivan_merz'));
@@ -337,7 +349,10 @@ void main() {
 
   test('croatian_readings_url_and_refs', () {
     for (final c in ['HR', 'BA', 'ROMANO', null]) {
-      expect(readingsUrlFor(AppLanguage.hr, c), 'https://hilp.hr/liturgija-dana/');
+      expect(
+        readingsUrlFor(AppLanguage.hr, c),
+        'https://hilp.hr/liturgija-dana/',
+      );
     }
     expect(readingRefFor(AppLanguage.hr, 'Jo 3,16-18'), 'Iv 3,16-18');
   });
