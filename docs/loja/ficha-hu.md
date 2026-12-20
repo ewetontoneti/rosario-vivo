@@ -5,8 +5,7 @@
 > (com a Magyarok Nagyasszonya no lugar de Aparecida, novena de 29/9 a 7/10), calendário litúrgico da Hungria (Epifania em 6/1; Ascensão e Corpus Christi no
 > domingo; Santo Estêvão em 20/8 e Magyarok Nagyasszonya em 8/10 como solenidades), 4 ofertas (`oferta_5/10/20/50`).
 > Botão das leituras: abre o Igenaptár da Conferência dos Bispos da Hungria (igenaptar.katolikus.hu).
-> **Vozes:** em húngaro o terço falado ainda usa as vozes do inglês (Jon e Victoria), até o dono aprovar o gasto das vozes húngaras. Por isso o texto
-> abaixo NÃO promete voz em húngaro ("egyelőre angol nyelvű"). Quando as vozes húngaras entrarem, trocar as frases marcadas com (VOZ).
+> **Vozes:** áudio em húngaro gerado em 20/12/2026 (Erik e Réka, `tool/audio/idiomas/hu.json`).
 > O app é grátis, sem anúncios, sem conta e sem assinatura. As ofertas não liberam nada.
 > Textos da loja em húngaro; notas para o dono em português. Contagem de caracteres conferida por script.
 
@@ -34,7 +33,7 @@ Ingyenes, reklám nélkül, regisztráció nélkül. A Rosario Vivo a nyugodt im
 • Te döntöd el, mi legyen benne: nyitó imák, Hiszekegy, fatimai fohász, záró ima és Salve Regina.
 
 🎧 IMÁDKOZZ HANGGAL
-• Férfi- vagy női hang, számítógéppel előállítva, sebességszabályzóval. (VOZ) A hang egyelőre angol nyelvű; a magyar hangok egy későbbi frissítésben érkeznek.
+• Férfi- vagy női hang, számítógéppel előállítva, sebességszabályzóval.
 • Kikapcsolt képernyővel és fülhallgatóval is működik.
 • Autós mód: az alkalmazás magától imádkozik, nagyon nagy betűkkel, a képernyő végig bekapcsolva marad.
 • Alvó mód: elsötétíti a képernyőt, halk háttérzenét játszhat (Satie, Bach vagy Chopin), és a végén magától leáll.
@@ -133,7 +132,7 @@ RÓZSAFÜZÉR MINDEN NAPRA
 • Te döntöd el, mi legyen benne: nyitó imák, Hiszekegy, fatimai fohász, záró ima és Salve Regina.
 
 IMÁDKOZZ HANGGAL
-• Férfi- vagy női hang, számítógéppel előállítva, sebességszabályzóval. (VOZ) A hang egyelőre angol nyelvű; a magyar hangok egy későbbi frissítésben érkeznek.
+• Férfi- vagy női hang, számítógéppel előállítva, sebességszabályzóval.
 • Kikapcsolt képernyővel és fülhallgatóval is működik.
 • Autós mód: az alkalmazás magától imádkozik, nagyon nagy betűkkel, a képernyő végig bekapcsolva marad.
 • Alvó mód: elsötétíti a képernyőt, halk háttérzenét játszhat (Satie, Bach vagy Chopin), és a végén magától leáll.
@@ -186,5 +185,4 @@ The app has no login. Everything is free; offerings are voluntary consumable don
 ## A fazer na hora de enviar (não feito aqui)
 - Preços das 4 ofertas na Hungria: sugestão acima; confirmar na Play Console / App Store Connect.
 - Páginas em húngaro em `docs/loja/site-hu/` (`adatvedelem.html`, `felhasznalasi-feltetelek.html`): publicar no site antes de enviar; o app já aponta para elas.
-- Vozes em húngaro: escolhidas (ver `tool/audio/idiomas/hu.json`), NÃO geradas. Quando entrarem, tirar as frases (VOZ) acima.
 - O envio às lojas NÃO faz parte deste plano.

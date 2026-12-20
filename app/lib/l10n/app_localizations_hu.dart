@@ -196,10 +196,10 @@ class AppLocalizationsHu extends AppLocalizations {
   String get audioEnabled => 'Imádkozás hanggal';
 
   @override
-  String get voiceMale => 'Férfihang (Jon)';
+  String get voiceMale => 'Férfihang (Erik)';
 
   @override
-  String get voiceFemale => 'Női hang (Victoria)';
+  String get voiceFemale => 'Női hang (Réka)';
 
   @override
   String get voicePreview => 'Meghallgatom';
@@ -233,7 +233,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'A rózsafüzér hangjai: Jon és Victoria (angol nyelven), ElevenLabs segítségével előállítva.';
+      'A rózsafüzér hangjai: Erik és Réka, ElevenLabs segítségével előállítva.';
 
   @override
   String get modeMenu => 'A rózsafüzér módjai';

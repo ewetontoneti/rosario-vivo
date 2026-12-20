@@ -14,9 +14,9 @@ const idiomaHu = IdiomaNovo(
   code: 'hu',
   countries: kHungarianCountries,
   contentFolder: 'hu',
-  // As vozes em húngaro ainda não foram geradas (o dono não decidiu o gasto
-  // na ElevenLabs): o terço com voz continua em inglês até lá.
-  audioPrefix: 'en',
+  // Vozes em húngaro (Erik e Réka, ElevenLabs), geradas em 20/12/2026 a
+  // partir de `tool/audio/idiomas/hu.json`.
+  audioPrefix: 'hu',
   dateLocale: 'hu',
   // "december 17., csütörtök" e "2026. december": a ordem húngara (mês antes
   // do dia, ano antes do mês, ponto depois do número).

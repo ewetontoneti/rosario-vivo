@@ -6,18 +6,16 @@ import 'package:rosario_vivo/features/audio/audio_prefs.dart';
 import 'package:rosario_vivo/features/audio/clips.dart';
 import 'package:rosario_vivo/features/rosary/rosary_script.dart';
 
-/// Ainda sem vozes em húngaro: o áudio do terço em húngaro usa as gravações
-/// em inglês (`audioPrefix: 'en'` em idioma_hu.dart) até as vozes húngaras
-/// serem geradas (tool/audio/idiomas/hu.json).
+/// Em húngaro o áudio fica nas pastas hu_leo e hu_elena (`audioPrefix: 'hu'`).
 void main() {
-  test('clip_asset_hu: por enquanto aponta para a pasta en_', () {
+  test('clip_asset_hu: aponta para a pasta hu_', () {
     expect(
       clipAsset(
         const RosaryStep('ave_maria', bead: 4),
         RosaryVoice.leo,
         AppLanguage.hu,
       ),
-      'assets/audio/en_leo/ave_maria.mp3',
+      'assets/audio/hu_leo/ave_maria.mp3',
     );
   });
 
