@@ -47,12 +47,13 @@ class SkLabels implements LiturgyLabels {
     'baptism_of_the_lord': 'Krst Pána',
     'holy_family': 'Svätej rodiny – Ježiša, Márie a Jozefa',
     'ash_wednesday': 'Popolcová streda',
-    'palm_sunday': 'Kvetná nedeľa – Nedeľa utrpenia Pána',
+    'palm_sunday': 'Palmová (Kvetná) nedeľa – Nedeľa utrpenia Pána',
     'holy_thursday': 'Zelený štvrtok',
     'good_friday': 'Veľký piatok – Piatok utrpenia Pána',
     'holy_saturday': 'Biela sobota',
     'easter_sunday': 'Veľkonočná nedeľa Pánovho zmŕtvychvstania',
-    'divine_mercy_sunday': '2. veľkonočná nedeľa (Nedeľa Božieho milosrdenstva)',
+    'divine_mercy_sunday':
+        '2. veľkonočná nedeľa alebo Nedeľa Božieho milosrdenstva',
     'ascension_of_the_lord': 'Nanebovstúpenie Pána',
     'pentecost_sunday': 'Zoslanie Ducha Svätého',
     'most_holy_trinity': 'Najsvätejšej Trojice',
@@ -80,17 +81,17 @@ class SkLabels implements LiturgyLabels {
     }
     if (id.startsWith('advent_')) {
       if (sunday) return '$w. adventná nedeľa';
-      return date.month == 12 && date.day >= 17
-          ? '$name, ${date.day}. decembra'
-          : '$name po $w. adventnej nedeli';
+      // O lc.kbs.sk escreve assim também de 17 a 24/12 ("Štvrtok po 3.
+      // adventnej nedeli"), sem a data.
+      return '$name po $w. adventnej nedeli';
     }
     if (id.startsWith('christmas_octave_')) {
       final n = _octaveDays[date.day - 24] ?? '${date.day - 24}.';
-      return '$n deň v oktáve Narodenia Pána';
+      return '$n deň v oktáve narodenia Pána';
     }
     if (id.startsWith('before_epiphany_')) {
       return t.weekday == 1
-          ? '2. nedeľa po Narodení Pána'
+          ? '2. nedeľa po narodení Pána'
           : '$name vo Vianočnom období';
     }
     if (id.startsWith('after_epiphany_')) {

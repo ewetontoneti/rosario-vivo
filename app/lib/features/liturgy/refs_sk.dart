@@ -59,7 +59,21 @@ String refSk(String refPt) {
   r = r.replaceAllMapped(_psalmNumber, (m) => m[1]!);
   r = r.replaceAll(RegExp(r'\bou\b'), 'alebo');
   r = r.replaceAllMapped(RegExp(r'(?<=[\da-d]) e (?=\d)'), (_) => '+');
-  r = r.replaceAll(RegExp(r'cf\.\s*'), 'porov. ');
+  // O refrão: "(R. 7)" e as variantes dos dados "(R 33a)", "(R:.1)",
+  // "(R . 1)" → "(Odp.: 7)", como o lecionário eslovaco ("Odp.: porov. 11").
+  r = r.replaceAllMapped(RegExp(r'\(R(?=[\s.:])[\s.:]*'), (_) => '(Odp.: ');
+  // "cf.", "Cf." e "cf" sem ponto → "porov." ("(R. cf.18a)" →
+  // "(Odp.: porov. 18a)").
+  r = r.replaceAllMapped(
+    RegExp(r'(?<![A-Za-z])[Cc]f(?![A-Za-z])\.?\s*'),
+    (_) => 'porov. ',
+  );
+  // Numeração grega ou hebraica entre parênteses (Eclo, Sb, Gn, Jó):
+  // "(gr. 1-11)" → "(gr. 1-11)" fica; "(hebr. 22-33)" também. Só o espaço.
+  r = r.replaceAllMapped(RegExp(r'\(gr\.\s*'), (_) => '(gr. ');
+  r = r.replaceAllMapped(RegExp(r'\(hebr\.\s*'), (_) => '(hebr. ');
+  // Erro de digitação nos dados: "Sl 23(24),l-2" (letra l no lugar de 1).
+  r = r.replaceAll(',l-', ',1-');
   // Espaços do estilo eslovaco: "3,16" → "3, 16" e "2.8" → "2. 8".
   r = r.replaceAllMapped(RegExp(r'(?<=\d),(?=\d)'), (_) => ', ');
   r = r.replaceAllMapped(RegExp(r'(?<=[\da-z])\.(?=\d)'), (_) => '. ');
