@@ -425,6 +425,7 @@ void main() {
       final first = w.isEmpty ? n : w.first;
       return first.length < 3 ? first : first.substring(0, 3);
     }
+
     for (final code in slovak) {
       final c = await container('sk', code);
       final propio = {

@@ -88,22 +88,25 @@ void main() {
     }
   });
 
-  test('sk/novenas.json: ids do pt com a Sedembolestná no lugar de Aparecida', () {
-    final pt = ids(read('assets/conteudo/novenas.json'), 'novenas');
-    final hj = read('assets/conteudo/sk/novenas.json');
-    expect(ids(hj, 'novenas'), [for (final i in pt) replacedSk[i] ?? i]);
-    for (final n in (hj['novenas'] as List)) {
-      expect((n['dias'] as List).length, 9, reason: n['id'] as String);
-      expect((n['abertura'] as String).trim(), isNotEmpty);
-      expect((n['oracaoFinal'] as String).trim(), isNotEmpty);
-    }
-    final b = (hj['novenas'] as List).firstWhere(
-      (n) => n['id'] == 'nossa_senhora_das_dores',
-    );
-    // A novena termina na véspera de 15/9 (Sedembolestná Panna Mária).
-    expect(b['festa'], {'mes': 9, 'dia': 15});
-    expect(b['titulo'], contains('Sedembolestn'));
-  });
+  test(
+    'sk/novenas.json: ids do pt com a Sedembolestná no lugar de Aparecida',
+    () {
+      final pt = ids(read('assets/conteudo/novenas.json'), 'novenas');
+      final hj = read('assets/conteudo/sk/novenas.json');
+      expect(ids(hj, 'novenas'), [for (final i in pt) replacedSk[i] ?? i]);
+      for (final n in (hj['novenas'] as List)) {
+        expect((n['dias'] as List).length, 9, reason: n['id'] as String);
+        expect((n['abertura'] as String).trim(), isNotEmpty);
+        expect((n['oracaoFinal'] as String).trim(), isNotEmpty);
+      }
+      final b = (hj['novenas'] as List).firstWhere(
+        (n) => n['id'] == 'nossa_senhora_das_dores',
+      );
+      // A novena termina na véspera de 15/9 (Sedembolestná Panna Mária).
+      expect(b['festa'], {'mes': 9, 'dia': 15});
+      expect(b['titulo'], contains('Sedembolestn'));
+    },
+  );
 
   test('sk/santos.json: 366 chaves MMDD, próprios de SK, nada vazio', () {
     final pt = read('assets/conteudo/santos.json');
@@ -172,21 +175,24 @@ void main() {
     expect(arb['creditsVoices'], contains('ElevenLabs'));
   });
 
-  test('a novena da Sedembolestná aparece em eslovaco com o calendário SK', () async {
-    final c = ProviderContainer(
-      overrides: [
-        ...await testOverrides(prefs: {kPrefCalendarCountry: 'SK'}),
-        appLanguageProvider.overrideWithValue(AppLanguage.sk),
-      ],
-    );
-    addTearDown(c.dispose);
-    final novenas = await c.read(novenasProvider.future);
-    expect(novenas.map((n) => n.id), contains('nossa_senhora_das_dores'));
-    expect(
-      novenas.map((n) => n.id),
-      isNot(contains('nossa_senhora_aparecida')),
-    );
-  });
+  test(
+    'a novena da Sedembolestná aparece em eslovaco com o calendário SK',
+    () async {
+      final c = ProviderContainer(
+        overrides: [
+          ...await testOverrides(prefs: {kPrefCalendarCountry: 'SK'}),
+          appLanguageProvider.overrideWithValue(AppLanguage.sk),
+        ],
+      );
+      addTearDown(c.dispose);
+      final novenas = await c.read(novenasProvider.future);
+      expect(novenas.map((n) => n.id), contains('nossa_senhora_das_dores'));
+      expect(
+        novenas.map((n) => n.id),
+        isNot(contains('nossa_senhora_aparecida')),
+      );
+    },
+  );
 
   test('o terço em eslovaco monta com buildRosary nos 3 tipos', () async {
     final c = ProviderContainer(
