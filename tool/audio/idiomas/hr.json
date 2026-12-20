@@ -1,21 +1,22 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em hr. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Croata (plano 13). Vozes da biblioteca da ElevenLabs (língua hr), escolhidas pela descrição: calmas, claras, de meia-idade, sotaque croata padrão. leo = Fran - Calm, Narrative (masculina, Zagreb, 'medium-to-deep, warm, and calm... mature, steady delivery'); elena = Nina - Calm, Warm & Resonant (feminina, 'clear, stable, and natural... Croatian accent'). Alternativas: Tomislav - Calm, Clear and Narrative O9XgmQnaZveORWl6mTHm (masc.) e Zlata - Calm, Narrative and Relaxed V5O4WAcdw7w3Ccfvma8Z (fem.). MODELO: o eleven_multilingual_v2 TEM croata (conferido na API /v1/models em 20/12/2026: 'hr' entre as 29 línguas), e as duas vozes são verificadas em hr no eleven_multilingual_v2 (também no flash/turbo v2.5). Anúncio do mistério: 'Prvo radosno otajstvo: ...' (ordinal e adjetivo no neutro, concordando com 'otajstvo'). AINDA NÃO GERADAS: o dono ouve e aprova antes; o app segue com as vozes do inglês (audioPrefix 'en') até lá.",
+ "modelo": "eleven_multilingual_v2",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "TRnNlYQWHAJwo9K75wNE",
+  "elena": "FXlzTee7Zx2caYKIAwBF"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "{ordinal} {adjetivo} otajstvo: {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "Prvo",
+  "Drugo",
+  "Treće",
+  "Četvrto",
+  "Peto"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "radosno",
+  "luminosos": "svjetlosno",
+  "dolorosos": "žalosno",
+  "gloriosos": "slavno"
  }
 }

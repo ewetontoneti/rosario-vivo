@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Znak križa",
+   "texto": "U ime Oca i Sina i Duha Svetoga. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Prikazanje krunice",
+   "texto": "Božanski Isuse, prinosimo ti ovu krunicu koju ćemo moliti razmatrajući otajstva našega otkupljenja. Po zagovoru Blažene Djevice Marije, Majke Božje i naše Majke, udijeli nam sabranost i pobožnost potrebnu da je dobro molimo te milost da zadobijemo oproste kojima je Crkva obogatila ovu svetu pobožnost. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Vjerovanje",
+   "texto": "Vjerujem u Boga, Oca svemogućega, Stvoritelja neba i zemlje. I u Isusa Krista, Sina njegova jedinoga, Gospodina našega, koji je začet po Duhu Svetom, rođen od Marije Djevice, mučen pod Poncijem Pilatom, raspet, umro i pokopan; sašao nad pakao, treći dan uskrsnuo od mrtvih; uzašao na nebesa, sjedi o desnu Boga Oca svemogućega; odonud će doći suditi žive i mrtve. Vjerujem u Duha Svetoga, svetu Crkvu katoličku, općinstvo svetih, oproštenje grijeha, uskrsnuće tijela i život vječni. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Oče naš",
+   "texto": "Oče naš, koji jesi na nebesima, sveti se ime tvoje, dođi kraljevstvo tvoje, budi volja tvoja, kako na nebu tako i na zemlji. Kruh naš svagdanji daj nam danas. I otpusti nam duge naše, kako i mi otpuštamo dužnicima našim. I ne uvedi nas u napast, nego izbavi nas od zla. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Zdravo, Marijo",
+   "texto": "Zdravo Marijo, milosti puna, Gospodin s tobom! Blagoslovljena ti među ženama i blagoslovljen plod utrobe tvoje, Isus. Sveta Marijo, Majko Božja, moli za nas grješnike sada i na času smrti naše. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Slava Ocu",
+   "texto": "Slava Ocu i Sinu i Duhu Svetomu. Kako bijaše na početku tako i sada i vazda i u vijeke vjekova. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O moj Isuse",
+   "texto": "O moj Isuse, oprosti nam naše grijehe, očuvaj nas od paklenoga ognja, dovedi u nebo sve duše, osobito one kojima je najpotrebnije tvoje milosrđe."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Zahvala nakon krunice",
+   "texto": "Neizmjerno ti zahvaljujemo, uzvišena Kraljice, za dobročinstva koja svakoga dana primamo iz tvojih darežljivih ruku. Udostoj se uzeti nas sada i uvijek pod svoju moćnu zaštitu, a da ti još više iskažemo svoju ljubav, pozdravljamo te: Zdravo Kraljice."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Zdravo, Kraljice",
+   "texto": "Zdravo Kraljice, majko milosrđa, živote, slasti i ufanje naše, zdravo! K tebi vapijemo prognani sinovi Evini. K tebi uzdišemo tugujući i plačući u ovoj suznoj dolini. Svrni dakle, odvjetnice naša, one svoje milostive oči na nas te nam poslije ovoga progona pokaži Isusa, blagoslovljeni plod utrobe svoje. O blaga, o mila, o slatka Djevice Marijo!\nV. Moli za nas, sveta Bogorodice.\nR. Da dostojni postanemo obećanja Kristovih."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Vječni Oče",
+   "texto": "Vječni Oče, prikazujem ti Tijelo i Krv, Dušu i Božanstvo tvoga preljubljenoga Sina, Gospodina našega Isusa Krista, za otpuštenje naših grijeha i grijeha cijeloga svijeta."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Po njegovoj bolnoj muci",
+   "texto": "Po njegovoj bolnoj muci smiluj se nama i cijelomu svijetu."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Sveti Bože",
+   "texto": "Sveti Bože, Sveti Jaki, Sveti Besmrtni, smiluj se nama i cijelomu svijetu."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Navještenje anđela Gabrijela Mariji",
+    "referencia": "Lk 1,26-38"
+   },
+   {
+    "titulo": "Marijin pohod rođakinji Elizabeti",
+    "referencia": "Lk 1,39-56"
+   },
+   {
+    "titulo": "Rođenje Isusovo u Betlehemu",
+    "referencia": "Lk 2,1-20"
+   },
+   {
+    "titulo": "Prikazanje Djeteta Isusa u hramu",
+    "referencia": "Lk 2,22-38"
+   },
+   {
+    "titulo": "Pronalazak Isusa u hramu",
+    "referencia": "Lk 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Isusovo krštenje u rijeci Jordanu",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "Isusovo očitovanje na svadbi u Kani",
+    "referencia": "Iv 2,1-12"
+   },
+   {
+    "titulo": "Naviještanje Kraljevstva Božjega i poziv na obraćenje",
+    "referencia": "Mk 1,14-15"
+   },
+   {
+    "titulo": "Isusovo preobraženje",
+    "referencia": "Lk 9,28-36"
+   },
+   {
+    "titulo": "Ustanovljenje Euharistije",
+    "referencia": "Lk 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Isusova smrtna borba u Getsemanskom vrtu",
+    "referencia": "Lk 22,39-46"
+   },
+   {
+    "titulo": "Bičevanje Isusovo",
+    "referencia": "Iv 19,1"
+   },
+   {
+    "titulo": "Krunjenje Isusa trnovom krunom",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Isus nosi križ na Kalvariju",
+    "referencia": "Iv 19,16-17"
+   },
+   {
+    "titulo": "Raspeće i smrt Isusova",
+    "referencia": "Lk 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Uskrsnuće Isusovo",
+    "referencia": "Mk 16,1-8"
+   },
+   {
+    "titulo": "Uzašašće Isusovo na nebo",
+    "referencia": "Dj 1,6-11"
+   },
+   {
+    "titulo": "Silazak Duha Svetoga na Mariju i apostole",
+    "referencia": "Dj 2,1-4"
+   },
+   {
+    "titulo": "Uznesenje Marijino na nebo",
+    "referencia": "Otk 12,1"
+   },
+   {
+    "titulo": "Krunjenje Marije za Kraljicu neba i zemlje",
+    "referencia": "Otk 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Radosna otajstva",
+  "luminosos": "Svjetlosna otajstva",
+  "dolorosos": "Žalosna otajstva",
+  "gloriosos": "Slavna otajstva"
+ }
+}

@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Božićna devetnica",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Gospodine Bože, Oče dobrote, ovih dana pripravljamo srce za slavlje rođenja tvoga Sina Isusa. Kao Marija i Josip, želimo čekati s vjerom i primiti s radošću. Udalji od nas žurbu, buku i sebičnost koje kradu smisao Božića. Neka naš dom postane mali Betlehem u kojem Isus nalazi mjesta i u kojem se nitko ne osjeća isključenim. Amen.",
+   "dias": [
+    {
+     "tema": "Dugo čekanje",
+     "texto": "Stoljećima je Izrael čekao obećanoga Spasitelja. Proroci su održavali tu nadu i u vrijeme progonstva i žalosti. Izaija je navijestio: „Evo, Djevica će začeti i roditi sina i nadjenut će mu ime Emanuel“ (Iz 7,14). Bog ne zaboravlja svoja obećanja, makar vrijeme izgledalo dugo. Zamolimo danas strpljivu i budnu vjeru."
+    },
+    {
+     "tema": "Marija kaže da",
+     "texto": "U Nazaretu je jednostavna djevojka primila posjet anđela Gabrijela. Bog joj je tražio nešto što nije mogla u potpunosti shvatiti: da bude majka Spasitelja. Marija je pitala, razmislila i odgovorila punim pouzdanjem: „Evo službenice Gospodnje, neka mi bude po riječi tvojoj“ (Lk 1,38). Taj je da otvorio svijetu vrata za Isusa. Zamolimo da i mi znamo reći da Božjem planu."
+    },
+    {
+     "tema": "Josip, pravednik",
+     "texto": "Josip je bio stolar iz Nazareta, Marijin zaručnik. Kad je saznao da ona očekuje dijete, bio je uznemiren i mislio ju je potajno otpustiti da je ne izloži sramoti. No anđeo mu je u snu rekao: „Josipe, sine Davidov, ne boj se uzeti k sebi Mariju, ženu svoju“ (Mt 1,20). Josip se probudio i učinio što je Bog tražio. Zamolimo za pravednost ispunjenu milosrđem."
+    },
+    {
+     "tema": "Pohod Elizabeti",
+     "texto": "Odmah nakon navještenja Marija je žurno otišla u brdovitu Judeju posjetiti rođakinju Elizabetu, koja je u starosti očekivala sina. Kad je čula Marijin pozdrav, dijete je zaigralo u Elizabetinoj utrobi, a ona je uskliknula: „Blagoslovljena ti među ženama i blagoslovljen plod utrobe tvoje!“ (Lk 1,42). Zamolimo da znamo posjećivati i tješiti one koji nas trebaju."
+    },
+    {
+     "tema": "Put u Betlehem",
+     "texto": "Po zapovijedi cara svi su se morali upisati u rodnom gradu. Josip, iz Davidova roda, uputio se iz Nazareta u Betlehem s Marijom koja je bila trudna (Lk 2,4-5). Bio je to dug i naporan put. Sin Božji htio je doći na svijet usred odluka moćnika i neugodnosti običnih ljudi. Zamolimo mir u naporima ovih dana."
+    },
+    {
+     "tema": "Nije bilo mjesta",
+     "texto": "U Betlehemu je Mariji došlo vrijeme da rodi. Rodila je prvorođenca svoga, povila ga i položila u jasle, „jer za njih nije bilo mjesta u svratištu“ (Lk 2,7). Gospodar svemira rodio se među životinjama, daleko od udobnosti. Od početka je Isus stao uz siromahe i one koji nigdje ne nalaze mjesta. Zamolimo da naša srca i domovi imaju mjesta za druge."
+    },
+    {
+     "tema": "Pastiri",
+     "texto": "Te su noći pastiri čuvali stada u betlehemskim poljima. Bili su jednostavni ljudi, malo cijenjeni u društvu. Njima je anđeo prvima navijestio: „Javljam vam radost veliku, radost za sav narod: danas vam se u Davidovu gradu rodio Spasitelj“ (Lk 2,10-11). Pastiri nisu ostali mirovati, nego su požurili i našli Dijete. Zamolimo radosnu pohitnost k Isusu."
+    },
+    {
+     "tema": "Pjesma anđela",
+     "texto": "Uz anđela se pojavilo mnoštvo nebeske vojske koja je slavila Boga: „Slava Bogu na visini, a na zemlji mir ljudima miloga mu srca!“ (Lk 2,14). Isusovo rođenje povezuje nebo i zemlju. Slava Božja i mir među ljudima idu zajedno. Ta se pjesma ponavlja u svakoj misi da nas podsjeti da pravi mir dolazi od Boga. Zamolimo mir za svijet, za naš dom i za naše srce."
+    },
+    {
+     "tema": "Bog s nama",
+     "texto": "Ivan sažima otajstvo Božića u jednoj rečenici: „I Riječ je tijelom postala i nastanila se među nama“ (Iv 1,14). Bog nije ostao daleko; postao je malen, krhak, ovisan o brizi majke. On je Emanuel, Bog s nama, koji iznutra poznaje glad, hladnoću, umor, radost i bol čovjeka. Zato se nitko ne mora osjećati sam. Zahvalimo mu za dar njegove blizine."
+    }
+   ],
+   "oracaoFinal": "Djetešce Isuse, vječni Sine Očev, koji si htio roditi se siromašan u Betlehemu da budeš blizu nama, dođi prebivati u naše srce i u naš dom. Blagoslovi naše obitelji, osobito bolesne, starije, one koji su sami i one koji će ovaj Božić provesti u čežnji. Daj kruha gladnima i mir onima koji žive usred rata. Neka nas Marija, tvoja Majka, i sveti Josip, tvoj čuvar, nauče da te primimo jednostavno. Primi molbu koju ti danas iznosimo, ako je na naše dobro. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "majka_bozja_bistricka",
+   "titulo": "Devetnica Majci Božjoj Bistričkoj",
+   "festa": {
+    "mes": 7,
+    "dia": 13
+   },
+   "abertura": "Majko Božja Bistrička, Majko Božja i majko naša, evo nas, djece koja ti se pouzdaju. Kao što si stoljećima primala hodočasnike u Mariji Bistrici, dođi ususret našem životu s njegovim borbama i nadama. Nauči nas slušati Isusa, svoga Sina, i činiti sve što nam kaže. Primi ovu devetnicu i iznesi Bogu naše molbe. Amen.",
+   "dias": [
+    {
+     "tema": "Svetište u Zagorju",
+     "texto": "Marija Bistrica je mjesto u Hrvatskom zagorju, sjeverno od Zagreba, u kojemu se nalazi hrvatsko nacionalno svetište Majke Božje Bistričke. Ondje stoljećima dolaze hodočasnici iz svih krajeva zemlje. Mjesto je poznato po drvenom kipu Marije s Djetetom. Hodočašće je slika našega života: put, umor, nada i susret. Zamolimo da svaki naš put vodi k Bogu."
+    },
+    {
+     "tema": "Skrivena u zidu",
+     "texto": "Predaja kaže da su 1650. godine, kad je prijetila opasnost od osmanlijskih četa, mještani sakrili kip Majke Božje u zid župne crkve. S vremenom se zaboravilo gdje je. I u nama ima stvari koje smo sakrili i zaboravili: vjere, nade i dobrote koje čekaju da ih Bog ponovno otkrije. Zamolimo da ne izgubimo ono najdragocjenije."
+    },
+    {
+     "tema": "Pronađena u svjetlu",
+     "texto": "Prema predaji, 1684. godine kip je ponovno pronađen kad su mještani u crkvi primijetili svjetlo kod zida u kojem je bio skriven. Vijest se brzo proširila, a ljudi su počeli dolaziti u crkvu moliti se pred kipom. Bog ne ostavlja ništa zauvijek skriveno. Zamolimo da nam Marija pomogne prepoznati svjetlo koje nas vodi k Isusu."
+    },
+    {
+     "tema": "Marija s Djetetom",
+     "texto": "Kip prikazuje Mariju s Djetetom Isusom u naručju. Marija nikada ne pokazuje samo na sebe, nego nam uvijek nosi Isusa. U Kani je rekla slugama: „Činite što god vam rekne“ (Iv 2,5). To je njezina jedina preporuka. Zamolimo milost da pozorno slušamo Isusa i činimo ono što nam kaže."
+    },
+    {
+     "tema": "Hodočasnici",
+     "texto": "Danas u Mariju Bistricu dolaze mnoga hodočašća, pješice, autobusima i obiteljski, posebno na Veliku i Malu Gospu. Neki dolaze zahvaliti, drugi moliti, treći tražiti mir. Svi se vraćaju kući s novom snagom. Hodočasnik ne ide sam: hodočasti sa svojom Majkom i s cijelom Crkvom. Zamolimo za sve koji su danas na putu."
+    },
+    {
+     "tema": "Majka u nevolji",
+     "texto": "Kroz stoljeća su hrvatski vjernici u nevolji, u ratu, bolesti i oskudici, pribjegavali Majci Božjoj. Ona nas ne oslobađa uvijek odmah patnje, ali stoji uz nas, kao što je stajala pod križem (Iv 19,25). Zamolimo je za sve koji danas pate zbog rata, bolesti, samoće ili siromaštva."
+    },
+    {
+     "tema": "Majka obitelji",
+     "texto": "Marija je u Nazaretu živjela običan obiteljski život, s Josipom i Isusom. Znala je što je rad, briga, strah i radost. Zato su joj bliske naše kuće. Hodočasnici joj u Mariji Bistrici najčešće povjeravaju svoje najmilije. Zamolimo da naše obitelji budu mjesta mira, oproštenja i molitve."
+    },
+    {
+     "tema": "Majka Isusova i naša",
+     "texto": "S križa je Isus rekao učeniku: „Evo ti majke!“ (Iv 19,27). Od toga časa Marija je majka svih koji vjeruju u njezina Sina. Ona se ne umara slušati, ne umara se zagovarati. Zamolimo je da nas uči pouzdanju kakvo ima dijete prema majci."
+    },
+    {
+     "tema": "Nada koja vodi dalje",
+     "texto": "Papa Ivan Pavao II. beatificirao je 1998. godine u Mariji Bistrici zagrebačkoga nadbiskupa Alojzija Stepinca. Time je ovo svetište još jednom postalo mjesto zahvalnosti i nade za hrvatski narod. Marija nas uči da je Bog vjeran i da ni najteži trenuci nisu zadnji. Zahvalimo na ovoj devetnici i povjerimo se Majci Božjoj Bistričkoj."
+    }
+   ],
+   "oracaoFinal": "Majko Božja Bistrička, zaštitnice onih koji ti hodočaste, hvala ti što nas primaš kao svoju djecu. Čuvaj naše obitelji, osobito bolesne, starije i one koji su sami. Utješi one koji nose teške terete i vrati nadu onima koji su je izgubili. Daj da, kao toliki hodočasnici prije nas, nađemo u tebi put k Isusu. Predstavi Bogu molbu koju ti danas povjeravamo i isprosi nam milost da prihvatimo njegovu volju. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Devetnica Bezgrješnom začeću",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Bože, Oče milosrđa, ti si svome Sinu pripravio dostojno prebivalište čuvajući Djevicu Mariju od svake mrlje grijeha; hvalimo te za ovo djelo tvoje ljubavi. Tijekom ove devetnice želimo promatrati ljepotu Marije Bezgrješne i učiti od nje živjeti u tvojoj milosti. Očisti naše srce i primi našu molitvu. Amen.",
+   "dias": [
+    {
+     "tema": "Izabrana od vijeka",
+     "texto": "Prije nego što je svijet postojao, Bog je već mislio na svakoga od nas s ljubavlju. Pavao piše da nas je Otac „izabrao u Kristu prije postanka svijeta da budemo sveti i besprijekorni pred njim“ (Ef 1,4). Na poseban način Bog je izabrao Mariju za majku svoga Sina i pripremio je za to poslanje od prvoga trenutka. Zamolimo da shvatimo koliko nas Bog voli."
+    },
+    {
+     "tema": "Milosti puna",
+     "texto": "Kad je anđeo Gabrijel ušao k Mariji, nije je oslovio imenom, nego je rekao: „Raduj se, milosti puna, Gospodin je s tobom!“ (Lk 1,28). Milosti puna znači puna Božje ljubavi, bez ijednoga mjesta zauzetoga grijehom. Marija je sve primila kao dar; to nije njezina zasluga, nego Gospodinov poklon, a ona ga je znala čuvati. Zamolimo srce otvoreno za Božje darove."
+    },
+    {
+     "tema": "Prvo obećanje",
+     "texto": "Odmah nakon prvoga grijeha, kad se čovjek sakrio od Boga, Gospodin ga nije napustio. Navijestio je neprijateljstvo između zmije i žene, između njezina potomstva i potomstva zmije (Post 3,15). Crkva u tom ulomku vidi prvu najavu Kristove pobjede nad zlom, u kojoj Marija ima posebno mjesto. Zamolimo nadu u Božju pobjedu."
+    },
+    {
+     "tema": "Vjera Crkve",
+     "texto": "Stoljećima su kršćani vjerovali da je Marija sačuvana od istočnoga grijeha. Dana 8. prosinca 1854. papa Pio IX. svečano je proglasio da je to istina vjere: Marija je od prvoga trenutka svoga začeća, osobitom milošću Božjom i s obzirom na zasluge Isusa Krista, sačuvana od svake mrlje istočnoga grijeha. Zahvalimo Bogu na tom daru Crkvi."
+    },
+    {
+     "tema": "Čisto srce",
+     "texto": "Isus je rekao: „Blago čistima srcem, oni će Boga gledati“ (Mt 5,8). Čistoća srca nije samo izbjegavanje nečistoga; to su i čiste nakane, bez lažnosti, bez zadnjih misli, bez zadržane zlovolje. Tako je živjela Marija: sve što je činila bilo je za Boga i za druge. Zamolimo čisto srce usred svijeta koji nam pune oči i uši mnogim stvarima."
+    },
+    {
+     "tema": "Ponizna službenica",
+     "texto": "Marija, najsvetije stvorenje, nikada se nije stavila iznad drugih. Pred anđelom je sebe nazvala službenicom: „Evo službenice Gospodnje“ (Lk 1,38). U svojoj pjesmi hvale priznala je: „Pogleda na neznatnost službenice svoje“ (Lk 1,48). Što je više milosti, to je više poniznosti. Prava svetost ne uzdiže čovjeka. Zamolimo poniznost."
+    },
+    {
+     "tema": "Nova Eva",
+     "texto": "Drevni crkveni oci uspoređivali su Mariju s Evom. Eva je, slušajući zmiju, neposlušala Boga; Marija je, slušajući anđela, poslušala u vjeri. Zato se Marija zove nova Eva, majka onih koji žive po Bogu. Gdje je bilo nepovjerenja, ona je stavila pouzdanje; gdje je bilo ne, ona je rekla da. Zamolimo pouzdanu poslušnost Bogu."
+    },
+    {
+     "tema": "Majka svih nas",
+     "texto": "S križa je Isus pogledao svoju Majku i ljubljenoga učenika i rekao: „Ženo, evo sina tvoga“; a učeniku: „Evo majke tvoje“ (Iv 19,26-27). U tom je trenutku Marija primila kao djecu sve Isusove učenike, i nas. Bezgrješna nije daleki lik na visokom oltaru; ona je majka koja poznaje naše boli. Zamolimo da joj se pouzdano utječemo."
+    },
+    {
+     "tema": "Znak nade",
+     "texto": "U Knjizi Otkrivenja pojavljuje se „velik znak na nebu: Žena odjevena suncem, mjesec joj pod nogama, a na glavi vijenac od dvanaest zvijezda“ (Otk 12,1). Crkva u toj Ženi vidi i lik Marije. Ona je znak nade: što je Bog učinio u njoj, želi dovršiti i u nama. Marija Bezgrješna početak je novoga stvorenja. Zahvalimo i zamolimo nadu."
+    }
+   ],
+   "oracaoFinal": "Djevice Marijo, bez grijeha začeta, sva lijepa i milosti puna, hvalimo te za čudesno djelo koje je Bog u tebi učinio. Pogledaj dobrostivo nas, koji tako često padamo i ustajemo. Pomozi nam ljubiti čistoću, bježati od grijeha i pouzdati se u milosrđe tvoga Sina. Čuvaj naše obitelji, Crkvu i našu domovinu. Primi molbu koju ti povjeravamo u ovoj devetnici i iznesi je Bogu koji sve upravlja na naše dobro. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Devetnica svetom Antunu Padovanskom",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Dobri Bože, koji si svetomu Antunu dao veliku ljubav prema svojoj Riječi i prema siromasima, zahvaljujemo ti za ovoga prijatelja kojega narod toliko voli. U ovoj devetnici želimo od njega učiti pouzdati se u tebe, služiti potrebnima i tražiti prije svega tvoje Kraljevstvo. Po njegovu zagovoru primi našu molitvu. Amen.",
+   "dias": [
+    {
+     "tema": "Fernando iz Lisabona",
+     "texto": "Sveti Antun rodio se u Lisabonu, u Portugalu, oko 1195. godine, a na krštenju je dobio ime Fernando. Potjecao je iz imućne obitelji i školovao se pri katedrali. Kao mladić osjetio je da ga Bog zove na život posve posvećen njemu i stupio je među augustinske kanonike. Zamolimo da znamo čuti Božji poziv."
+    },
+    {
+     "tema": "Hrabrost mučenika",
+     "texto": "U Coimbri je Fernando upoznao nekoliko franjevaca, siromašnih i radosnih ljudi. Godine 1220. u Coimbru su stigla tijela petorice braće ubijenih u Maroku zbog navještaja Evanđelja. Taj događaj duboko je dirnuo mladoga kanonika i poželio je dati život za Krista. Zatražio je da uđe u Franjin red i uzeo ime Antun. Zamolimo hrabrost vjere."
+    },
+    {
+     "tema": "Kad se planovi promijene",
+     "texto": "Brat Antun otputovao je u Maroko kao misionar, ali je ondje teško oboljeo i morao se vratiti. Na povratku je oluja skrenula brod na Siciliju. Ništa nije bilo kako je planirao. Ali upravo tim neočekivanim putem Bog ga je doveo u blizinu svetoga Franje. Zamolimo pouzdanje kad nam se planovi ruše."
+    },
+    {
+     "tema": "Skriven i ponizan",
+     "texto": "Godine 1221. Antun je sudjelovao na velikom skupu franjevaca u Asizu, gdje je bio i sveti Franjo. Nitko nije znao tko je on niti kakvo školovanje ima. Poslan je u mali pustinjački samostan u Montepaoloju, gdje je živio u molitvi i obavljao jednostavne poslove, ne govoreći nikome koliko je učen. Zamolimo poniznost."
+    },
+    {
+     "tema": "Riječ koja dira",
+     "texto": "Jednoga dana, na jednom ređenju u Forlìju, nije bilo nikoga za propovijed pa su poglavari zamolili Antuna da govori. Svi su se začudili mudrosti i žaru njegovih riječi. Od tada je slan propovijedati po Italiji i južnoj Francuskoj. Mnoštva su dolazila slušati ga, mnogi su se obraćali. Zamolimo za propovjednike Evanđelja."
+    },
+    {
+     "tema": "Prijatelj Božje riječi",
+     "texto": "Sveti Antun poznavao je Bibliju tako dobro da se činilo da je cijelu nosi u srcu. Sam sveti Franjo napisao mu je pismo kojim mu dopušta poučavati braću bogosloviju, samo da u njima ne ugasi duh molitve. Papa Pio XII. proglasio ga je 1946. crkvenim naučiteljem. Zamolimo ljubav prema Svetom pismu."
+    },
+    {
+     "tema": "Otac siromaha",
+     "texto": "Sveti Antun imao je veliko suosjećanje prema siromasima. U propovijedima je branio one koje su iskorištavali lihvari i nepravedni ubirači te molio bogate da dijele. Zato je tijekom stoljeća nastao običaj Antunova kruha: davati hranu potrebnima kao zahvalu za primljenu milost. Zamolimo velikodušnost prema siromasima."
+    },
+    {
+     "tema": "Ono što je izgubljeno",
+     "texto": "Narod zaziva svetoga Antuna za pronalazak izgubljenih stvari. No postoje veći gubici od predmeta: vjera koja je ohladnjela, mir koji je nestao, dijete koje se udaljilo, nada koja je otišla. Zamolimo Antuna da nam isprosi ponovni pronalazak onoga što je najvažnije."
+    },
+    {
+     "tema": "Spokojna smrt",
+     "texto": "Iscrpljen radom i bolešću, sveti Antun umro je kraj Padove, u Italiji, 13. lipnja 1231., u dobi od oko 36 godina. Predaja kaže da je pred kraj rekao braći da vidi svoga Gospodina. Kanoniziran je manje od godinu dana poslije, 1232. Živio je kratko, ali intenzivno za Boga. Zahvalimo i zamolimo dobru smrt."
+    }
+   ],
+   "oracaoFinal": "Slavni sveti Antune, svećeniče i propovjedniče Evanđelja, prijatelju siromaha i potlačenih, utječemo se tvojem zagovoru s pouzdanjem. Ti koji si toliko ljubio Božju riječ, pomozi nam živjeti je iz dana u dan. Čuvaj naše obitelji, one koji traže posao, bolesnike i one koji su izgubili nadu. Predstavi Isusu molbu koju nosimo u srcu i isprosi nam milost da prihvatimo Božju volju. Neka smo po tvom primjeru velikodušni prema potrebnima. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Devetnica svetom Josipu",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Slavni sveti Josipe, zaručniče Djevice Marije i čuvaru Isusov, biramo te za zaštitnika naše obitelji. Ti koji si s ljubavlju skrbio za Sina Božjega i njegovu Majku, brini i za nas. U ovoj devetnici želimo učiti od tvoje šutnje, tvoga rada i tvoje vjere. Primi naše molbe i iznesi ih Bogu. Amen.",
+   "dias": [
+    {
+     "tema": "Pravedan čovjek",
+     "texto": "Evanđelje predstavlja svetoga Josipa jednom jedinom riječju: „Josip, muž njezin, bijaše pravedan“ (Mt 1,19). U Bibliji je pravedan onaj tko živi po Božjoj volji, ispravno i dobro. Kad je Josip saznao da Marija očekuje dijete, a nije još razumio otajstvo, nije je htio izložiti sramoti. Njegova pravednost bila je puna milosrđa. Zamolimo pravednost bez tvrdoće."
+    },
+    {
+     "tema": "Poslušan Božjem snu",
+     "texto": "U snu je anđeo Gospodnji objavio Josipu da dijete koje Marija očekuje potječe od Duha Svetoga. Evanđelje kaže: „Ustavši iz sna, Josip učini kako mu je naredio anđeo Gospodnji“ (Mt 1,24). Josip nije raspravljao, odgađao ni tražio dokaza. Povjerovao je i djelovao. Zamolimo brzinu u činjenju onoga što Bog traži."
+    },
+    {
+     "tema": "Marijin zaručnik",
+     "texto": "Josip je primio Mariju u svoju kuću i živio s njom čistu, poštovanja punu i vjernu ljubav. Bio je njezin pratitelj u svakom času: u radosti Isusova rođenja, na putovanjima, u teškoćama i u svakodnevnom radu. Među njima je bilo povjerenja, razgovora i iste ljubavi prema Bogu. Sveta obitelj uzor je današnjim supružnicima. Zamolimo za sve bračne parove."
+    },
+    {
+     "tema": "Otac koji prima u Betlehemu",
+     "texto": "Josip je odveo Mariju u Betlehem i tražio mjesto za Isusovo rođenje. Nije našao svratište i morao se zadovoljiti siromašnim skloništem. Ipak je činio što je mogao da zaštiti majku i dijete. Josip je Isusu dao ime, kako je anđeo tražio, i preuzeo poslanje oca. Nije mu bio biološki otac, ali je bio pravi otac. Zamolimo za očeve."
+    },
+    {
+     "tema": "Zaštitnik u bijegu",
+     "texto": "Kad je kralj Herod htio ubiti dijete, anđeo je u snu upozorio Josipa, a on je „ustao noću, uzeo dijete i majku njegovu i otišao u Egipat“ (Mt 2,14). Bio je to žurni bijeg u stranu zemlju, s drukčijim jezikom i običajima. Josip je postao izbjeglica da spasi život Sina Božjega. Zamolimo za sve prognane i izbjeglice."
+    },
+    {
+     "tema": "Radnik iz Nazareta",
+     "texto": "Vrativši se u Nazaret, Josip je radom uzdržavao obitelj. Ljudi su Isusa zvali „sinom drvodjeljinim“ (Mt 13,55). Žuljevitim rukama Josip je zarađivao svagdašnji kruh i naučio Isusa zanatu. Pošten rad ima veliko dostojanstvo jer surađuje u Božjem djelu i uzdržava život. Zamolimo posla za nezaposlene i blagoslov rada."
+    },
+    {
+     "tema": "Traženje u hramu",
+     "texto": "Kad je Isus imao dvanaest godina, obitelj je otišla u Jeruzalem na blagdan Pashe. Na povratku su primijetili da dječaka nema s njima. Tri dana su ga Josip i Marija tražili s tjeskobom. Kad su ga našli u hramu, Marija je rekla: „Sine, zašto nam to učini? Evo, otac tvoj i ja žalosni smo te tražili“ (Lk 2,48). Josip je poznavao tjeskobu zbog izgubljenoga djeteta. Zamolimo za roditelje."
+    },
+    {
+     "tema": "Josipova šutnja",
+     "texto": "Evanđelja ne bilježe nijednu riječ svetoga Josipa. Govorio je životom: poslušnošću, radom, zaštitom, vjernošću. Njegova šutnja nije bila prazna; bila je puna slušanja i molitve. Živimo u vrijeme puno buke, mnogo mišljenja, televizije i mobitela uključenih cijeli dan. Nedostaje nam tišine da čujemo Boga. Zamolimo tišinu koja sluša."
+    },
+    {
+     "tema": "Zaštitnik Crkve i dobre smrti",
+     "texto": "Godine 1870. papa Pio IX. proglasio je svetoga Josipa zaštitnikom opće Crkve. Kao što je štitio Isusa i Mariju u Nazaretu, tako sada štiti Kristovo tijelo, Crkvu. Kršćanski ga narod zaziva i kao zaštitnika dobre smrti, jer je, prema predaji, umro uz Isusa i Mariju. Nema bolje družbe za posljednji čas. Zamolimo mirnu smrt."
+    }
+   ],
+   "oracaoFinal": "Sveti Josipe, poočime Isusov i prečisti zaručniče Marijin, tebi povjeravamo svoj život i svoju obitelj. Ti koji si poznavao umor rada, tjeskobu bijega i radost gledanja kako Isus raste, razumiješ naše borbe. Čuvaj naše domove, daj posla onima kojima treba, podupri bolesnike i prati one koji su blizu smrti. Predstavi Isusu molbu koju ti s pouzdanjem iznosimo i pomozi nam prihvatiti volju Očevu, kao što si je ti uvijek prihvaćao. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Devetnica svetom Judi Tadeju",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Gospodine Isuse, koji si izabrao svetoga Judu Tadeja da bude jedan od dvanaestorice apostola, zahvaljujemo ti za svjedočanstvo vjere koje nam je ostavio. U ovoj devetnici želimo od njega učiti ustrajati u nadi i u teškim situacijama. Po njegovu zagovoru pogledaj naše potrebe i ojačaj naše pouzdanje u tebe. Amen.",
+   "dias": [
+    {
+     "tema": "Pozvan među dvanaestoricu",
+     "texto": "Isus je proveo noć u molitvi, a kad je svanulo, izabrao je dvanaestoricu učenika za apostole. Među njima bio je Juda, sin Jakovljev (Lk 6,16), kojega Matej zove Tadej (Mt 10,3). Nije izabran zato što je bio važan ili učen, nego zato što ga je Isus htio. Živio je s Učiteljem i slušao njegove riječi. Zamolimo da se osjetimo izabranima bez vlastite zasluge."
+    },
+    {
+     "tema": "Ime koje nije sjalo",
+     "texto": "Dugo je sveti Juda Tadej bio malo spominjan, možda zato što mu je ime bilo isto kao ime Jude Iškariotskoga, koji je izdao Isusa. Evanđelisti su pazili da ih razlikuju. Ipak je Tadej živio u sjeni, bez velike slave. Ali njegova vjernost nije ovisila o tome hoće li biti prepoznat. Zamolimo vjernost u skrovitosti."
+    },
+    {
+     "tema": "Pitanje na Večeri",
+     "texto": "Na posljednjoj večeri Isus je rekao da će se očitovati svojim učenicima. Juda, ne Iškariotski, upitao je: „Gospodine, što je to da ćeš se nama očitovati, a ne svijetu?“ (Iv 14,22). Isus je odgovorio: „Ako me tko ljubi, riječ će moju čuvati; i Otac će ga moj ljubiti, i k njemu ćemo doći i kod njega se nastaniti“ (Iv 14,23). Zamolimo ljubav koja čuva Riječ."
+    },
+    {
+     "tema": "Svjedok uskrsnuća",
+     "texto": "Poslije Isusove smrti apostoli su se uplašeni zatvorili. Ali im se Uskrsli ukazao i darovao im mir. Sveti Juda Tadej bio je među onima koji su vidjeli živoga Isusa. Zatim je, zajedno s Marijom i ostalim učenicima, ustrajao u molitvi u dvorani posljednje večere (Dj 1,13-14) i primio Duha Svetoga o Duhovima. Zamolimo hrabrost pred strahom."
+    },
+    {
+     "tema": "Misionar Evanđelja",
+     "texto": "Nakon Duhova apostoli su krenuli naviještati Isusa u mnoge zemlje. Predaja kaže da je sveti Juda Tadej propovijedao Evanđelje u istočnim krajevima, često zajedno sa svetim Šimunom, s kojim ga Crkva slavi istoga dana. Nemamo mnogo pojedinosti, ali znamo da je napustio svoju zemlju da bi drugima donio dobru vijest. Zamolimo misionarski žar."
+    },
+    {
+     "tema": "Ostanite u ljubavi Božjoj",
+     "texto": "Crkvena predaja svetomu Judi pripisuje kratku Poslanicu koja nosi njegovo ime u Novom zavjetu. U njoj autor potiče kršćane da ostanu postojani u primljenoj vjeri i kaže: „U ljubavi Božjoj sebe čuvajte iščekujući milosrđe Gospodina našega Isusa Krista za život vječni“ (Jud 21). Zamolimo ustrajnost u ljubavi."
+    },
+    {
+     "tema": "Vjeran do kraja",
+     "texto": "Predaja kaže da je sveti Juda Tadej dao život za Krista kao mučenik. Pojedinosti se ne znaju sa sigurnošću, ali ga je Crkva uvijek štovala kao apostola vjernoga do kraja. Slijedio je Isusa ne samo u lijepim danima nego i na križu. Vjernost je krepost koja se gradi iz dana u dan, u malim stvarima. Zamolimo vjernost do kraja."
+    },
+    {
+     "tema": "Nada u teškim slučajevima",
+     "texto": "Tijekom vremena narod je počeo zazivati svetoga Judu Tadeja u teškim slučajevima i u situacijama koje izgledaju bez izlaza. Teške bolesti, dugovi, obiteljski problemi, tjeskoba koja ne da spavati. Ta pobožnost proizlazi iz vjere da Bogu ništa nije nemoguće (Lk 1,37). To ne znači da će sve ići kako mi želimo, nego da nikada nismo sami. Zamolimo nadu."
+    },
+    {
+     "tema": "Zahvalnost i pouzdanje",
+     "texto": "Na kraju ove devetnice okrećemo srce zahvalnosti. Koliko nam je puta Bog već pomogao! Mnoge su milosti prošle neopaženo: izbjegnuta opasnost, pomoć koja je stigla u pravi čas, osoba koja nam je pružila ruku. Zahvalnost jača pouzdanje jer nas podsjeća da je Gospodin bio vjeran u prošlosti i bit će i dalje. Zahvalimo."
+    }
+   ],
+   "oracaoFinal": "Sveti Judo Tadeju, apostole Isusov i vjerni slugo, zazivamo te s pouzdanjem. Ti koji si živio s Gospodinom i svjedočio za njega do kraja, pogledaj naše nevolje i teškoće. Zauzmi se za nas kod Boga da u časovima tjeskobe ne izgubimo vjeru ni nadu. Pomozi nam u teškim stvarima, ali ponajprije nam pomozi ljubiti Isusa i živjeti njegovu riječ. Predstavi mu našu molbu i isprosi nam milost da prihvatimo njegovu svetu volju. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Devetnica svetoj Riti iz Cascije",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Gospodine Bože, koji si svetoj Riti dao milost da te ljubi kao kći, supruga, majka, udovica i redovnica, zahvaljujemo ti za njezin primjer strpljivosti i oproštenja. U ovoj devetnici želimo od nje učiti ljubavlju nositi križ i pouzdati se u tebe u najtežim časovima. Po njezinu zagovoru primi našu molitvu. Amen.",
+   "dias": [
+    {
+     "tema": "Djetinjstvo u molitvi",
+     "texto": "Sveta Rita rodila se oko 1381. u Roccaporeni, malom mjestu u planinama kraj Cascije u Italiji. Predaja kaže da su joj roditelji bili u poodmakloj dobi kad se rodila i da su je primili kao dar od Boga. Bili su ljudi vjere, poznati po tome što su pomagali pomiriti susjede u zavadi. Zamolimo da naši domovi budu škole molitve."
+    },
+    {
+     "tema": "Strpljiva supruga",
+     "texto": "Još mlada, Rita se udala za Paola Mancinija, po običaju toga doba, po volji roditelja. Predaja kaže da je muž bio težak i ponekad nasilan. Rita je odgovarala strpljenjem, molitvom i dobrotom i s vremenom se on promijenio. To ne znači da nasilje treba šutke podnositi; danas znamo da je potrebno potražiti pomoć i zaštitu. Zamolimo mir u brakovima."
+    },
+    {
+     "tema": "Predana majka",
+     "texto": "Rita i Paolo imali su dva sina. Odgajala ih je s ljubavlju i nastojala ih poučiti strahu Božjemu. Kao i svaka majka, patila je zbog briga i opasnosti koje su okruživale sinove, osobito u vrijeme čestih sukoba među obiteljima. Rita je znala da ne može sve nadzirati pa je mnogo molila za njih. Zamolimo za majke."
+    },
+    {
+     "tema": "Oproštenje koje oslobađa",
+     "texto": "Jednoga dana Paolo je ubijen, žrtva zavada među obiteljima. Rita je ostala udovica i trpjela golemu bol. U ono vrijeme običaj je bio osveta. No Rita je oprostila ubojicama svoga muža i bojala se da sinovi ne požele osvetiti oca. Ubrzo su i oba sina umrla, još mladi. Rita je upoznala najbolniju žalost. Zamolimo milost oproštenja."
+    },
+    {
+     "tema": "Graditeljica mira",
+     "texto": "Udovica i bez sinova, Rita je poželjela ući u samostan augustinki svete Marije Magdalene u Cascii. Predaja kaže da isprva nije bila primljena, a jedan od razloga bilo je neprijateljstvo između njezine obitelji i obitelji ubojica. Rita se založila za pomirenje obitelji i tek je tada primljena. Zamolimo da budemo graditelji mira."
+    },
+    {
+     "tema": "Život u samostanu",
+     "texto": "U samostanu je Rita živjela oko četrdeset godina u molitvi, radu i poslušnosti, slijedeći Augustinovo pravilo. Predaja kaže da joj je poglavarica, da iskuša njezinu poslušnost, naložila da svaki dan zalijeva suho deblo, a ona je to činila jednostavno. Važnije od te priče je ono što uči: vjernost u malom. Zamolimo poslušnost iz ljubavi."
+    },
+    {
+     "tema": "Trn križa",
+     "texto": "Sveta Rita imala je duboku pobožnost prema Isusovoj muci. Predaja kaže da je, nakon propovijedi o Gospodinovim patnjama, dok se molila pred raspelom, na čelu primila ranu kao od trna iz Kristove krune. Nosila ju je oko petnaest godina, strpljivo. Rita je svoje boli sjedinila s Isusovima. Zamolimo da svoje boli sjedinimo s Kristovima."
+    },
+    {
+     "tema": "Ruža u zimi",
+     "texto": "Predaja kaže da je sveta Rita, već bolesna pred kraj života, zamolila rođakinju da joj donese ružu iz vrta njezine nekadašnje kuće u Roccaporeni. Bila je zima, a rođakinja je ipak našla cvjetnu ružu. Zato je ruža postala znak svete Rite i u mnogim se crkvama na njezin dan blagoslivljaju ruže. Zamolimo znakove nade usred zime."
+    },
+    {
+     "tema": "Svetica nemogućih slučajeva",
+     "texto": "Sveta Rita umrla je 22. svibnja 1457. u samostanu u Cascii. Od tada mnoštva dolaze na njezin grob. Kanonizirao ju je 1900. papa Lav XIII. Narod je zove svetica nemogućih slučajeva jer je i sama proživjela situacije koje su izgledale bez izlaza: težak brak, nasilje, žalost, zatvorena vrata samostana. Zahvalimo i zamolimo pouzdanje."
+    }
+   ],
+   "oracaoFinal": "Sveta Rito iz Cascije, supruga, majko, udovice i redovnice, ti koja si upoznala radosti i boli života, utječemo ti se s pouzdanjem. Ti koja si od srca oprostila i radila za mir, pomozi nam svladati zlopamćenje i graditi pomirenje u svojim obiteljima. Pogledaj one koji trpe bolest, nasilje i žalost. Predstavi raspetomu Isusu molbu koju nosimo, makar izgledala teška, i isprosi nam milost da se pouzdamo u njegovu volju. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Devetnica Gospi od Čudotvorne medalje",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "O Marijo, bez grijeha začeta, moli za nas koji se tebi utječemo. Majko Božja i majko naša, koja si htjela svijetu dozvati u pamet svoju ljubav i svoj zagovor, stavljamo se pod tvoj pogled. U ovoj devetnici pomozi nam otvoriti srce Božjim milostima i živjeti kao pravi sinovi i kćeri. Predstavi Isusu naše potrebe. Amen.",
+   "dias": [
+    {
+     "tema": "Djevojčica bez majke",
+     "texto": "Katarina Labouré rodila se 1806. u obitelji ratara u Francuskoj. Kad je imala devet godina, umrla joj je majka. Priča se da je u toj boli mala Katarina uzela kipić Gospe i zamolila je da joj bude majka. Odrasla je brinući se za kuću i braću, mnogo radeći i šutke moleći. Poslije je stupila u družbu Kćeri ljubavi. Zamolimo za one koji su ostali bez majke."
+    },
+    {
+     "tema": "Majka koja ide ususret",
+     "texto": "Godine 1830., u Parizu, u kapeli Kćeri ljubavi u ulici du Bac, mlada sestra Katarina vidjela je Gospu. Prema njezinu izvještaju, Marija joj je dobrostivo govorila i povjerila joj poslanje. Crkva je priznala ta ukazanja, a Katarina je proglašena svetom 1947. Marija nije došla donijeti novo Evanđelje, nego podsjetiti na ono što nam je Isus već rekao. Zamolimo da je slušamo."
+    },
+    {
+     "tema": "Ruke pune milosti",
+     "texto": "Dana 27. studenoga 1830. sveta Katarina vidjela je Gospu raširenih ruku iz kojih su izlazile zrake svjetla. Prema njezinu izvještaju, Marija je objasnila da su te zrake milosti koje ona isprosi osobama koje ih traže. Katarina je primijetila da neki dragulji na Marijinim prstenima ne sjaje; to su, prema izvještaju, milosti za koje nitko ne moli. Zamolimo da znamo moliti."
+    },
+    {
+     "tema": "Bez grijeha začeta",
+     "texto": "Oko slike koju je Katarina vidjela bile su napisane riječi: „O Marijo, bez grijeha začeta, moli za nas koji se tebi utječemo.“ Dvadeset i četiri godine poslije, 1854., Crkva je proglasila dogmu o Bezgrješnom začeću. Ta se kratka molitva proširila svijetom i pomogla mnogim kršćanima rasti u ljubavi prema Mariji Bezgrješnoj. Zamolimo čistoću srca."
+    },
+    {
+     "tema": "Svladano zlo",
+     "texto": "Na slici medalje Gospa stoji na kugli i gazi glavu zmiji. To je podsjetnik na Božje obećanje na početku povijesti, kad je navijestio neprijateljstvo između zmije i žene (Post 3,15). Pobjeda nad zlom pripada Kristu, a Marija u njoj sudjeluje kao prva otkupljena. Kugla podsjeća na cijeli svijet. Zamolimo pobjedu dobra nad zlom."
+    },
+    {
+     "tema": "Pod križem",
+     "texto": "Na poleđini medalje vidi se slovo M, početno slovo Marijina imena, združeno s križem. Taj znak podsjeća da je Marija uvijek bila sjedinjena s Isusom, osobito na Kalvariji. Evanđelje kaže: „A uz križ Isusov stajala je majka njegova“ (Iv 19,25). Nije pobjegla od boli svoga Sina; ostala je uz njega. Zamolimo da znamo ostati uz one koji pate."
+    },
+    {
+     "tema": "Dva srca",
+     "texto": "Ispod slova M na medalji nalaze se dva srca: Isusovo, okruženo trnjem, i Marijino, probodeno mačem. Mač podsjeća na proročanstvo starca Šimuna: „A i tebi će samoj mač probosti dušu“ (Lk 2,35). Dva srca kucaju u istom ritmu ljubavi prema nama. Isusovo nas srce ljubi do kraja, a Marijino nas prati majčinskom nježnošću. Zamolimo srce veliko u ljubavi."
+    },
+    {
+     "tema": "Dvanaest zvijezda",
+     "texto": "Oko slova M i dvaju srca nalazi se dvanaest zvijezda. One podsjećaju na dvanaestoricu apostola, temelj Crkve, i na ženu iz Otkrivenja s vijencem od dvanaest zvijezda (Otk 12,1). Marija je Majka Crkve. Bila je s apostolima u molitvi u dvorani, čekajući Duha Svetoga. I danas prati Crkvu na njezinu putu. Zamolimo za Crkvu."
+    },
+    {
+     "tema": "Znak, a ne amajlija",
+     "texto": "Medalja je kovana 1832. i ubrzo se proširila za vrijeme teške epidemije u Parizu. Toliko se milosti pripisivalo Marijinu zagovoru da je narod počeo zvati medalju čudotvornom. Sveta Katarina je pak čuvala tajnu i desetljećima živjela skriveno, služeći starije u staračkom domu. Medalja nije amajlija; ona je znak koji nas vodi k Isusu. Zahvalimo i zamolimo vjeru."
+    }
+   ],
+   "oracaoFinal": "Djevice Marijo, Gospo od Čudotvorne medalje, majko Isusova i naša, puni pouzdanja stajemo pred tebe. Pruži nad nama svoje ruke koje se zauzimaju kod Boga za svu svoju djecu. Isprosi nam milosti koje najviše trebamo za tijelo i dušu, osobito čvrstu vjeru, živu nadu i iskrenu ljubav. Pogledaj bolesne, grješnike i one koji su daleko od Boga. Iznesi našu molbu svome Sinu, po njegovoj volji. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Devetnica Gospi Karmelskoj",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Djevice Marijo, Gospo Karmelska, majko i sestro svih koji žele živjeti u Božjoj prisutnosti, stavljamo se pod tvoju zaštitu. Obuci nas svojom dobrotom i nauči nas putu molitve i šutnje. U ovoj devetnici predstavi Isusu naše molbe i pomozi nam vjerno slijediti tvoga Sina. Amen.",
+   "dias": [
+    {
+     "tema": "Gora Karmel",
+     "texto": "Karmel je gora u Svetoj zemlji, blizu mora, poznata u Bibliji po ljepoti i kao mjesto molitve. Ondje je prorok Ilija branio vjeru u jedinoga pravoga Boga kad je narod kolebao između Gospodina i lažnih bogova. Ilija je pitao: „Dokle ćete šepati na obje strane?“ (1 Kr 18,21). I mi se možemo kolebati. Zamolimo odlučnu vjeru."
+    },
+    {
+     "tema": "Mali oblak",
+     "texto": "Nakon duge suše Ilija se popeo na vrh Karmela i molio, lica među koljenima. Poslao je slugu da sedam puta pogleda prema moru. Sedmi put sluga je ugledao „mali oblak, kao čovječji dlan, kako se diže iz mora“ (1 Kr 18,44). Uskoro je došla kiša koja je vratila život zemlji. Drevni kršćanski pisci u tom su oblaku vidjeli sliku Marije. Zamolimo kišu milosti."
+    },
+    {
+     "tema": "Karmelski pustinjaci",
+     "texto": "Krajem dvanaestoga stoljeća neki su kršćani otišli živjeti na goru Karmel kao pustinjaci, nadahnuti Ilijinim primjerom. Živjeli su u molitvi, danju i noću razmatrajući zakon Gospodnji. Ondje su sagradili malu kapelu posvećenu Gospi. Iz te zajednice nastao je Karmelski red, karmelićani, koji se proširio Europom, a zatim svijetom. Zamolimo ljubav prema molitvi."
+    },
+    {
+     "tema": "Marija, učiteljica molitve",
+     "texto": "Karmelićani su u Mariji uvijek vidjeli uzor molitvenoga života. Evanđelje kaže da je ona „čuvala sve te riječi premišljajući ih u srcu svome“ (Lk 2,19). Marija nije odmah sve razumjela, ali je čuvala, razmišljala, molila. Molitva je upravo to: biti s Bogom i pustiti da se njegova riječ produbi u nama. Nisu potrebne mnoge riječi. Zamolimo molitvu srca."
+    },
+    {
+     "tema": "Marijina haljina",
+     "texto": "Škapular je dio karmelićanskoga habita, vrsta pregača preko ramena. S vremenom je Crkva dopustila da ga i vjernici laici nose u maloj veličini, kao znak pripadnosti karmelskoj obitelji. Predaja kaže da se u trinaestom stoljeću Gospa ukazala svetom Šimunu Stocku, poglavaru karmelićana. Škapular je znak Marijine zaštite. Zamolimo zaštitu."
+    },
+    {
+     "tema": "Obveza života",
+     "texto": "Škapular je sakramentalija, to jest sveti znak koji je Crkva odobrila i koji nas raspolaže primiti Božju milost. Nije amajlija ni automatsko jamstvo spasenja. Tko ga nosi, preuzima obvezu živjeti kao kršćanin: moliti, sudjelovati u misi, činiti ljubav, držati zapovijedi, nasljedovati Marijine kreposti. Zamolimo dosljednost u životu."
+    },
+    {
+     "tema": "Sveci Karmela",
+     "texto": "Karmelska obitelj dala je Crkvi velike svece. Sveta Terezija Avilska u šesnaestom je stoljeću obnovila karmelski život i učila da je molitva razgovor prijateljstva s onim za koga znamo da nas ljubi. Sveti Ivan od Križa govorio je o mračnoj noći, kad se čini da je Bog daleko, a zapravo nas čisti i vodi. Zamolimo da slijedimo njihove stope."
+    },
+    {
+     "tema": "Cvijet Karmela",
+     "texto": "Karmelićani zovu Mariju Cvijetom Karmela i Zvijezdom mora. Cvijet, jer je najljepše od svih stvorenja, sva čista i puna milosti. Zvijezda mora, jer vodi mornare u noći i pomaže im stići u luku. Gora Karmel je uz more i tko je bio u brodu gledao je goru kao orijentir. Tako je Marija za nas. Zamolimo da nas vodi."
+    },
+    {
+     "tema": "Prema susretu s Bogom",
+     "texto": "Karmelska predaja uvijek je Mariji povjeravala čas smrti i čišćenje duša. Vjernici koji nose škapular mole da ih ona prati do kraja i predstavi svome Sinu. Crkva nas uči moliti za pokojne i pripremati se za smrt spokojno i s nadom, pouzdajući se u Božje milosrđe. Zamolimo milost dobre smrti za sve."
+    }
+   ],
+   "oracaoFinal": "O Djevice Karmelska, cvijete ljepote i Zvijezdo mora, majko i zaštitnice onih koji ti se posvete, molimo te: obuci nas plaštem svoje zaštite. Nauči nas moliti srcem, tražiti Boga u tišini i živjeti njegove zapovijedi. Pomozi nam u opasnostima tijela i duše, utješi žalosne i prati one koji su blizu smrti. Predstavi Isusu molbu koju ti povjeravamo i pomozi nam prihvatiti Božju volju. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Devetnica Gospi Fatimskoj",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Djevice Marijo, Gospo Fatimska, Gospo od Krunice, koja si posjetila troje jednostavne djece da pozoveš svijet na molitvu i obraćenje, s pouzdanjem stajemo pred tebe. U ovoj devetnici nauči nas moliti krunicu s ljubavlju, činiti pokoru za svoje grijehe i moliti mir za svijet. Predstavi Isusu naše molbe. Amen.",
+   "dias": [
+    {
+     "tema": "Troje pastirčića",
+     "texto": "Godine 1917. u siromašnom selu u Portugalu zvanom Fatima troje je djece čuvalo ovce: desetogodišnja Lucija i njezini rođaci Franjo, od devet godina, i Jacinta, od sedam. Nisu znali čitati, nisu imali školovanja i potjecali su iz jednostavnih ratarskih obitelji. Tim se djeci Gospa htjela ukazati. Isus je rekao: „Hvalim te, Oče, Gospodaru neba i zemlje, što si ovo sakrio od mudrih i umnih, a objavio malenima“ (Mt 11,25). Zamolimo srce maloga."
+    },
+    {
+     "tema": "Ne bojte se",
+     "texto": "Dana 13. svibnja 1917., u Cova da Iria, djeca su ugledala Gospu u bijelom, svjetliju od sunca. Prema Lucijinu izvještaju, prve riječi bile su riječi smirenja: da se ne boje jer im neće učiniti ništa nažao. Tako počinje mnogo susreta s Bogom u Bibliji. Anđeo je rekao Mariji: „Ne boj se, Marijo“ (Lk 1,30). Zamolimo da nas strah ne spriječi poći ususret Bogu."
+    },
+    {
+     "tema": "Krunica svaki dan",
+     "texto": "U svim ukazanjima Gospa je tražila da se svaki dan moli krunica za mir u svijetu i za kraj rata. U listopadu se predstavila kao Gospa od Krunice. Krunica je jednostavna molitva koju svatko može moliti: kod kuće, u autobusu, u bolnici, u krevetu prije spavanja. Ponavljajući Zdravo, Marijo, promatramo Isusov život. Zamolimo vjernost krunici."
+    },
+    {
+     "tema": "Obraćenje i pokora",
+     "texto": "Poruka iz Fatime ponavlja poziv Evanđelja: „Obratite se i vjerujte u Evanđelje!“ (Mk 1,15). Gospa je tražila molitvu i žrtve za obraćenje grješnika i da se Bog više ne vrijeđa. Pokora nije žalost ni kazna; to je promjena života, okretanje Bogu, ljubavno prihvaćanje teškoća i prinošenje za druge. Zamolimo istinsko obraćenje."
+    },
+    {
+     "tema": "Bezgrješno Srce",
+     "texto": "U Fatimi je Gospa govorila o svome Bezgrješnom Srcu i zatražila da vjernici sebe posvete njemu. Marijino Srce je njezina majčinska ljubav, posve predana Bogu i puna nježnosti prema djeci. Posvetiti se Bezgrješnom Srcu znači predati se Mariji da nas vodi k Isusu. Nekoliko je papa posvetilo svijet Marijinu Srcu. Zamolimo da se i mi posvetimo."
+    },
+    {
+     "tema": "Sveti Franjo Marto",
+     "texto": "Franjo je bio miran dječak koji je volio moliti sam. Nakon ukazanja želio je ponajprije tješiti Gospodina, kojega je vidio žalosna zbog grijeha svijeta. Provodio je sate pred Presvetim oltarskim sakramentom u seoskoj crkvi, praveći društvo skrivenomu Isusu, kako je govorio. Oboljevši u epidemiji gripe, umro je 1919. Zamolimo ljubav prema Euharistiji."
+    },
+    {
+     "tema": "Sveta Jacinta Marto",
+     "texto": "Jacinta je bila najmlađa od troje, vesela i puna života. Nakon ukazanja postala je vrlo velikodušna. Imala je veliko suosjećanje prema grješnicima te je molila i prinosila žrtve da se spase. Mnogo je molila i za Svetoga Oca, papu. Teško je oboljela, mnogo trpjela i umrla 1920. u bolnici u Lisabonu, daleko od svoga sela. Zamolimo suosjećanje s grješnicima."
+    },
+    {
+     "tema": "Lucija, duga vjernost",
+     "texto": "Lucija je živjela mnogo godina nakon svojih rođaka. Postala je redovnica, a poslije karmelićanka u Coimbri, gdje je živjela u molitvi do smrti 2005., u gotovo devedeset i osmoj godini. Iz poslušnosti napisala je svoje uspomene u kojima pripovijeda što je vidjela i čula u Fatimi. Njezin je život bio dug i skriven, obilježen vjernošću svakoga dana. Zamolimo ustrajnost."
+    },
+    {
+     "tema": "Znak i mir",
+     "texto": "Dana 13. listopada 1917. veliko se mnoštvo okupilo u Cova da Iria, po kiši. Mnogi svjedoci izvijestili su da se sunce činilo kao da se vrti i pomiče na nebu, a taj je događaj ostavio dojam na vjernike i nevjernike. Biskup Leirije priznao je 1930. ukazanja dostojnima vjere. Važnija od znakova je poruka: moliti, obratiti se i ljubiti. Zahvalimo i zamolimo mir."
+    }
+   ],
+   "oracaoFinal": "Gospo Fatimska, Gospo od Krunice, koja si od pastirčića tražila molitvu i pokoru, predajemo ti svoj život. Nauči nas moliti krunicu s ljubavlju i svaki dan se mijenjati. Obrati grješnike, utješi one koji pate, čuvaj djecu i starije i daj svijetu mir koji samo Bog može dati. Bezgrješno Srce Marijino, budi nam utočište i put koji nas vodi k Isusu. Predstavi mu našu molbu, ako je na slavu Božju i naše dobro. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Devetnica Presvetom Srcu Isusovu",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Gospodine Isuse, koji si nas ljubio do kraja i pokazao nam svoje otvoreno Srce, evo nas pred tobom. U ovoj devetnici želimo bolje upoznati tvoju ljubav, zahvaliti za tvoje milosrđe i nadoknaditi svoje nedostatke u ljubavi. Učini naše srce slično svome, blagim i poniznim. Primi naše molbe i naše obitelji. Amen.",
+   "dias": [
+    {
+     "tema": "Otvoreni bok",
+     "texto": "Kad je Isus već umro na križu, „jedan od vojnika kopljem mu probode bok, i odmah poteče krv i voda“ (Iv 19,34). Sveci Crkve u tom otvorenom boku vidjeli su izvor sakramenata: vodu krštenja i krv Euharistije. Isusovo Srce, otvoreno kopljem, dokaz je da nas je ljubio do kraja. Zahvalimo na toj ljubavi."
+    },
+    {
+     "tema": "Blag i ponizan",
+     "texto": "Isus je rekao: „Dođite k meni svi koji ste izmoreni i opterećeni i ja ću vas odmoriti. Učite se od mene jer sam krotka i ponizna srca“ (Mt 11,28-29). To je jedino mjesto u Evanđeljima gdje Isus govori o svome srcu. I ono što želi da naučimo jest blagost i poniznost. Blagost je ne odgovarati nasiljem. Zamolimo blagost."
+    },
+    {
+     "tema": "Sućut prema mnoštvima",
+     "texto": "Evanđelje pripovijeda da je Isus, vidjevši mnoštva, „sažalio se nad njima jer bijahu izmučena i izbezumljena kao ovce bez pastira“ (Mt 9,36). Isusovo Srce dirnuto je pred ljudskom patnjom. Liječio je bolesne, davao jelo gladnima, plakao pred grobom prijatelja Lazara, primao djecu i grješnike. Ništa ljudsko nije mu strano. Zamolimo suosjećajno srce."
+    },
+    {
+     "tema": "Dobri Pastir",
+     "texto": "Isus se predstavio kao Dobri Pastir: „Ja sam pastir dobri. Pastir dobri život svoj daje za ovce“ (Iv 10,11). Poznaje svaku ovcu po imenu, traži onu koja se izgubila i nosi je na ramenima. Isusovo Srce se ne umara tražeći onoga koji se udaljio. Mislimo na svoju djecu, unuke, prijatelje koji su napustili vjeru. Zamolimo ustrajnu ljubav."
+    },
+    {
+     "tema": "Otac koji trči ususret",
+     "texto": "Da pokaže kakvo je Božje srce, Isus je ispripovijedao prispodobu o sinu koji je otišao od kuće i potrošio sve. Kad se vratio, „još daleko, ugleda ga otac i sažali se; potrča, pade mu oko vrata i izljubi ga“ (Lk 15,20). Otac nije tražio objašnjenja; priredio je gozbu. To je Božje Srce otkriveno u Isusu. Zamolimo da se vratimo."
+    },
+    {
+     "tema": "Srce u Euharistiji",
+     "texto": "One noći kad je bio predan Isus je uzeo kruh i rekao: „Ovo je tijelo moje koje se za vas predaje“ (Lk 22,19). U Euharistiji se Isusovo Srce svaki dan nastavlja darivati. Doista je prisutan u Presvetom sakramentu, na oltaru i u svetohraništu. Svaka misa je susret s njegovom ljubavlju. Zamolimo ljubav prema Euharistiji."
+    },
+    {
+     "tema": "Sveta Margareta Marija",
+     "texto": "U sedamnaestom stoljeću, u Francuskoj, sveta Margareta Marija Alacoque, redovnica Reda pohoda Marijina, primila je objave u kojima joj je Isus pokazao svoje Srce koje gori ljubavlju prema ljudima, a tako je malo ljubljeno zauzvrat. Crkva je priznala vjerodostojnost tog iskustva i kanonizirala ju 1920. Zamolimo ljubav prema Srcu Isusovu."
+    },
+    {
+     "tema": "Tješiti i nadoknaditi",
+     "texto": "Nadoknaditi znači nuditi ljubav gdje je bilo ravnodušnosti, popraviti dobrom ono što je zlo pokvarilo. Kad vidimo svijet ranjen nasiljem, preziranjem života i zaboravom Boga, možemo odgovoriti molitvom, djelima dobrote i vjernošću. Dobra pričest, krunica za grješnike, posjet bolesniku - sve to tješi Isusovo Srce. Zamolimo ljubav koja nadoknađuje."
+    },
+    {
+     "tema": "Pouzdanje i posveta",
+     "texto": "Mnoge obitelji imaju kod kuće sliku Presvetoga Srca Isusova i posvetile su mu se. Posvetiti se znači reći: Gospodine, ovaj dom je tvoj, mi smo tvoji. To nije čarobna gesta, nego odluka da se živi s Isusom u središtu doma, moleći zajedno, opraštajući i dijeleći. Godine 1899. papa Lav XIII. posvetio je cijeli ljudski rod Srcu Isusovu. Posvetimo se."
+    }
+   ],
+   "oracaoFinal": "Presveto Srce Isusovo, izvore života i svetosti, klanjamo ti se i zahvaljujemo na bezmjernoj ljubavi kojom si nas ljubio. Oprosti naše nezahvalnosti i nedostatke u ljubavi. Primi u svoje Srce naše obitelji, bolesne, one koji pate, one koji su se udaljili od tebe i one koji će danas umrijeti. Daj nam srce blago i ponizno kao tvoje, sposobno oprostiti i služiti. Primi molbu koju ti iznosimo, jer se u tebe pouzdajemo. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Devetnica Duhu Svetomu",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Dođi, Duše Sveti, napuni srca vjernika svojih i u njima zapali oganj svoje ljubavi. Kao apostoli okupljeni s Marijom u dvorani, želimo ovih devet dana u molitvi čekati tvoj dolazak. Obnovi našu vjeru, prosvijetli naš um i ojačaj našu volju. Izlij na nas i na Crkvu svoje darove. Amen.",
+   "dias": [
+    {
+     "tema": "S Marijom u dvorani",
+     "texto": "Nakon što je Isus uzašao na nebo, apostoli su se vratili u Jeruzalem i okupili u gornjoj sobi. „Svi su oni jednodušno ustrajali u molitvi zajedno sa ženama i s Marijom, majkom Isusovom“ (Dj 1,14). Zajedno su, u molitvi, čekali Očevo obećanje. To je bila prva devetnica Crkve: dani između Uzašašća i Duhova. Zamolimo ustrajnu molitvu."
+    },
+    {
+     "tema": "Dar mudrosti",
+     "texto": "Prorok Izaija navijestio je da će na Mesiji počivati Duh Gospodnji, duh mudrosti i razuma, duh savjeta i jakosti, duh znanja i straha Gospodnjega (Iz 11,2). Crkvena predaja u tom ulomku vidi sedam darova Duha Svetoga. Prvi je mudrost. To nije mnogo učenja, nego okusiti stvari Božje i vidjeti život njegovim očima. Zamolimo dar mudrosti."
+    },
+    {
+     "tema": "Dar razuma",
+     "texto": "Dar razuma pomaže nam iznutra shvatiti istine vjere. Ne radi se o objašnjavanju svega, nego o uočavanju dubljega smisla Božje riječi, sakramenata i događaja. Emausovi učenici hodali su s Isusom ne prepoznajući ga, dok im nije protumačio Pisma i razlomio kruh. Tada su rekli: „Nije li gorjelo srce naše?“ Zamolimo dar razuma."
+    },
+    {
+     "tema": "Dar savjeta",
+     "texto": "Svaki dan donosimo odluke, male i velike: što reći, kako postupiti, kojim putem ići. Dar savjeta pomaže nam dobro birati, u skladu s Božjom voljom. To je kao unutarnji glas koji nas usmjerava. Čini nas sposobnima i druge savjetovati razborito i dobrohotno. Mnogi od nas, s iskustvom života, mogu pomoći mlađima. Zamolimo dar savjeta."
+    },
+    {
+     "tema": "Dar jakosti",
+     "texto": "Prije Duhova apostoli su se bojali. Nakon što su primili Duha Svetoga, Petar je bez ikakva straha navijestio Isusa pred mnoštvom (Dj 2,14). Dar jakosti daje nam hrabrost da činimo dobro i da podnosimo teškoće ne gubeći volju. To nije tjelesna snaga, nego unutarnja. Ona podupire bolesnika u dugoj bolesti. Zamolimo dar jakosti."
+    },
+    {
+     "tema": "Dar znanja",
+     "texto": "Dar znanja pomaže nam gledati stvorenja i događaje u Božjem svjetlu. Uči nas dobro se služiti stvarima svijeta, a da se ne vežemo uz njih kao da su sve. Priroda, novac, rad, zdravlje, sve je dar Božji, ali ništa od toga ne može zauzeti njegovo mjesto. Tko ima taj dar, divi se ljepoti stvaranja i slavi Stvoritelja. Zamolimo dar znanja."
+    },
+    {
+     "tema": "Dar pobožnosti",
+     "texto": "Dar pobožnosti budi u nama sinovsku nježnost prema Bogu. Po Duhu možemo Boga s pouzdanjem zvati Ocem. Pavao piše: „Primili ste duha posinstva u kojem kličemo: Abba, Oče!“ (Rim 8,15). Pobožnost nije samo mnogo moliti, nego moliti s ljubavlju, kao dijete koje razgovara s ocem. Zamolimo dar pobožnosti."
+    },
+    {
+     "tema": "Dar straha Božjega",
+     "texto": "Strah Božji nije strah od Boga. To je ljubavno poštovanje onoga tko priznaje veličinu Gospodina i ne želi ga uvrijediti, kao dijete koje ne želi rastužiti oca kojega voli. Biblija kaže da je „strah Gospodnji početak mudrosti“ (Ps 111,10). Taj dar pomaže nam paziti na grijeh, ozbiljno uzimati Boga i živjeti u poniznosti. Zamolimo dar straha Božjega."
+    },
+    {
+     "tema": "Plodovi Duha",
+     "texto": "Kad Duh Sveti prebiva u nama, naš život donosi plodove. Pavao ih nabraja: „ljubav, radost, mir, strpljivost, uslužnost, dobrota, vjernost, krotkost, uzdržljivost“ (Gal 5,22-23). Po plodovima se prepoznaje stablo. Nije dovoljno reći da imamo vjeru; ona se vidi po tome kako postupamo s ljudima, po miru koji nosimo. Zamolimo plodove Duha."
+    }
+   ],
+   "oracaoFinal": "Duše Sveti, Ljubavi Oca i Sina, svjetlo srdaca i tješitelju žalosnih, klanjamo ti se i molimo te: dođi prebivati u nama. Prosvijetli naš um, zagrij naše srce i ojačaj našu volju. Izlij svojih sedam darova na Crkvu, na papu i biskupe, na naše obitelji i na svakoga od nas. Utješi one koji plaču i daj mir onima koji žive u ratu. Primi našu molbu po volji Očevoj. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Devetnica svetom Mihaelu arkanđelu",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Svemogući Bože, koji si stvorio anđele da te slave i služe spasenju ljudi, zahvaljujemo ti za zaštitu svetoga Mihaela i svetih arkanđela. U ovoj devetnici želimo od njih učiti vjernost, poniznost i hrabrost. Brani nas od svakoga zla i vodi nas putem dobra. Primi našu molitvu. Amen.",
+   "dias": [
+    {
+     "tema": "Tko je kao Bog?",
+     "texto": "Ime Mihael na hebrejskom znači „Tko je kao Bog?“. To je pitanje i ujedno ispovijed vjere: nitko nije jednak Bogu. Oholost je htjeti zauzeti Božje mjesto, sam odlučivati što je dobro, a što zlo. Sveti Mihael nas podsjeća da je prava veličina u priznanju da je Bog Bog, a mi njegova stvorenja. Zamolimo poniznost."
+    },
+    {
+     "tema": "Borba protiv zla",
+     "texto": "Knjiga Otkrivenja opisuje bitku na nebu: „Mihael i njegovi anđeli zaratiše sa Zmajem“ (Otk 12,7). Zmaj predstavlja đavla, neprijatelja Boga i čovječanstva. Crkva uči da zlo postoji i da u našem životu postoji duhovna borba. No ne moramo živjeti u strahu: Krist je već pobijedio zlo svojim križem i uskrsnućem. Zamolimo pouzdanje u Kristovu pobjedu."
+    },
+    {
+     "tema": "Zaštitnik Božjega naroda",
+     "texto": "U Knjizi proroka Daniela sveti Mihael zove se „knez veliki, branitelj sinova naroda tvojega“ (Dn 12,1). Još od Staroga zavjeta smatra se braniteljem Božjega naroda u časovima tjeskobe. Zato ga je Crkva uvijek zazivala kao zaštitnika. U vrijeme progona, krize i zbrke kršćani su mu se utjecali. Zamolimo zaštitu za Crkvu."
+    },
+    {
+     "tema": "Čvrstoća bez mržnje",
+     "texto": "Poslanica svetoga Jude pripovijeda da arkanđeo Mihael, suočen s đavlom, nije upotrijebio riječi uvrede, nego je rekao samo: „Neka te ukori Gospodin!“ (Jd 9). Kakva pouka za nas! Čak ni u borbi protiv zla sveti Mihael nije dopustio da ga ponese srdžba. Sud je prepustio Bogu. Često se pred nepravdama možemo ponašati tako. Zamolimo čvrstoću bez mržnje."
+    },
+    {
+     "tema": "Služitelji Božji",
+     "texto": "Anđeli su duhovna stvorenja koja je stvorio Bog. Poslanica Hebrejima kaže da su „duhovi na službu poslani da služe onima koji imaju baštiniti spasenje“ (Heb 1,14). Oni neprestano slave Boga i brinu se za nas. Sveti Mihael, prvi među njima u pobožnosti Crkve, uzor je vjerne službe. Zamolimo duh službe."
+    },
+    {
+     "tema": "Sveti Gabrijel, glasnik",
+     "texto": "Dana 29. rujna Crkva slavi i arkanđele Gabrijela i Rafaela. Gabrijel je glasnik velikih Božjih vijesti. Navijestio je Zahariji rođenje Ivana Krstitelja govoreći: „Ja sam Gabrijel koji stojim pred Bogom“ (Lk 1,19). I poslan je u Nazaret da Mariji navijesti da će biti majka Spasitelja (Lk 1,26-38). Zamolimo da znamo slušati Božju riječ."
+    },
+    {
+     "tema": "Sveti Rafael, pratitelj",
+     "texto": "Knjiga o Tobiji pripovijeda kako je arkanđeo Rafael pratio mladoga Tobiju na dugom putovanju, štiteći ga, savjetujući i pomažući izliječiti sljepoću njegova oca Tobita. Na kraju je otkrio: „Ja sam Rafael, jedan od sedmorice anđela koji stoje pred Gospodinom“ (Tob 12,15). Ime Rafael znači „Bog liječi“. Zato ga zazivaju bolesnici i putnici. Zamolimo zdravlje i siguran put."
+    },
+    {
+     "tema": "Anđeli čuvari",
+     "texto": "Isus je rekao govoreći o djeci: „Njihovi anđeli na nebesima neprestano gledaju lice Oca moga“ (Mt 18,10). Crkva uči da svaka osoba ima anđela koji je štiti i vodi tijekom života. Mnogi smo u djetinjstvu naučili moliti Anđelu čuvaru. Lijepo je tu molitvu ponovno uzeti u zreloj dobi i povjeriti mu svoje najmilije. Zamolimo da prepoznamo njihovu zaštitu."
+    },
+    {
+     "tema": "U času naše smrti",
+     "texto": "Crkvena predaja oduvijek je molila svetoga Mihaela da prati duše u času smrti i predstavi ih Bogu. U staroj liturgiji za pokojne molilo se da barjaktar sveti Mihael povede duše u sveto svjetlo. Smrt je najvažniji trenutak života, prijelaz u konačni susret s Gospodinom. Ne treba je se bojati. Zamolimo dobru smrt za sve."
+    }
+   ],
+   "oracaoFinal": "Sveti Mihaele arkanđele, vojvodo nebeskih vojski, braniču Božjega naroda, utječemo se tvojoj zaštiti. Brani nas u borbi protiv zla, čuvaj naše obitelji i Crkvu i udalji od nas sve što nas odvaja od Boga. Sveti Gabrijele, pomozi nam primiti Riječ; sveti Rafaele, liječi i prati naše korake; Anđele čuvaru, štiti nas danju i noću. Predstavi Bogu molbu koju nosimo i budi uz nas u času naše smrti. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Devetnica svetoj Maloj Tereziji",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Bože, Oče naš, koji malenima otkrivaš tajne svoga Kraljevstva, zahvaljujemo ti za svetu Tereziju od Djeteta Isusa, koja nas je naučila putu pouzdanja i ljubavi. U ovoj devetnici želimo od nje učiti male stvari činiti s velikom ljubavlju i predati ti se kao djeca. Po njezinu zagovoru primi našu molitvu. Amen.",
+   "dias": [
+    {
+     "tema": "Sveta obitelj",
+     "texto": "Terezija Martin rodila se 2. siječnja 1873. u Alençonu, u Francuskoj. Bila je najmlađa od devetero djece, od kojih je pet djevojčica dočekalo odraslu dob. Njezini roditelji, Luj i Zélie Martin, bili su revni kršćani, radišni i milosrdni; proglašeni su svetima 2015. U kući se zajedno molilo, išlo na misu i pomagalo siromasima. Zamolimo da naše obitelji budu svete."
+    },
+    {
+     "tema": "Bol i osmijeh",
+     "texto": "Kad je Terezija imala četiri godine, majka joj je umrla od raka. Obitelj se preselila u Lisieux, a djevojčica, nekad vesela, postala je vrlo osjetljiva i plačljiva. U desetoj godini teško je oboljela. Sama je poslije pripovijedala da je ozdravila kad joj se učinilo da joj se osmjehnula slika Gospe u njezinoj sobi. Terezija je upoznala bol i Marijinu nježnost. Zamolimo utjehu u boli."
+    },
+    {
+     "tema": "Milost Božića",
+     "texto": "Terezija je pripovijedala da je na Božić 1886., vraćajući se s mise, čula oca kako umorno komentira njezine darove. Prije bi zaplakala. No te noći suspregnula je suze i darove primila radosno, misleći na oca. Shvatila je da joj je Isus dao snagu da svlada samu sebe i počne trčati putem. Zamolimo snagu da svladamo sebe."
+    },
+    {
+     "tema": "Karmel s petnaest godina",
+     "texto": "Terezija je željela ući u karmel u Lisieuxu, gdje su već bile dvije njezine sestre, ali je bila premlada. Otišla je s ocem u Rim i na audijenciji zamolila papu Lava XIII. za dopuštenje. Papa je odgovorio da će ući ako je to Božja volja. Malo poslije, s petnaest godina, primljena je u travnju 1888. Zamolimo da znamo čekati i pouzdati se."
+    },
+    {
+     "tema": "Mali put",
+     "texto": "Terezija se osjećala premalom da bude sveta kao veliki sveci. Tada je otkrila ono što je nazvala malim putem: pouzdanje djeteta u očevim rukama. Nije joj trebalo samoj uspinjati se stubama svetosti; Isus će je nositi u naručju. U Bibliji je našla rečenicu: „Tko je malen, neka dođe k meni“ (Izr 9,4). Zamolimo malenost srca."
+    },
+    {
+     "tema": "Male stvari s ljubavlju",
+     "texto": "U samostanu je Terezijin život bio jednostavan i skriven: molitva, rad, zajednički život sa sestrama. Nastojala je svaku malu gestu pretvoriti u čin ljubavi: osmjehnuti se sestri koja ju je živcirala, bez prigovora prihvatiti naporan posao, ne opravdavati se kad je nepravedno optužena. Govorila je da nije važna veličina djela, nego ljubav. Zamolimo ljubav u malom."
+    },
+    {
+     "tema": "Zaštitnica misija",
+     "texto": "Terezija nikada nije izišla iz samostana nakon ulaska, a imala je misionarsko srce. Molila je i prinosila žrtve za misionare te se dopisivala s dvojicom svećenika koji su radili u dalekim zemljama, podupirući ih kao duhovna sestra. Otkrila je da je njezin poziv ljubav, srce Crkve. Zato ju je 1927. papa Pio XI. proglasio zaštitnicom misija. Zamolimo za misionare."
+    },
+    {
+     "tema": "Noć vjere",
+     "texto": "U posljednjih godinu i pol dana života Terezija je bolovala od tuberkuloze, uz mnoge boli. Osim toga, prošla je kroz veliku unutarnju kušnju: osjećala je tamu u vjeri, kao da je nebo zatvoreno. Ipak je nastavila činiti čine vjere i ljubavi, čak i bez osjećaja utjehe. Pokazuje da vjera ne ovisi o osjećajima. Zamolimo za bolesnike i one u mraku."
+    },
+    {
+     "tema": "Činiti dobro na zemlji",
+     "texto": "Malo prije smrti Terezija je rekla da želi svoje nebo provesti čineći dobro na zemlji. Zato je narod zamišlja kako na svijet prosipa kišu ruža, to jest milosti. Njezini spisi, sabrani u knjizi Povijest jedne duše, proširili su se svijetom i dirnuli milijune ljudi. Kanonizirana je 1925., a 1997. papa Ivan Pavao II. proglasio ju je crkvenom naučiteljicom. Zahvalimo."
+    }
+   ],
+   "oracaoFinal": "Sveta Terezijo od Djeteta Isusa i Svetoga Lica, koja si živjela s tolikim pouzdanjem u Božju ljubav, nauči nas svome malom putu. Pomozi nam jednostavne svakodnevne stvari činiti s velikom ljubavlju, prihvaćati svoje slabosti i predati se Bogu kao djeca. Podupri bolesnike, one koji trpe u vjeri i misionare. Ti koja si obećala činiti dobro na zemlji, predstavi Isusu molbu koju ti povjeravamo, po njegovoj volji. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Devetnica svetom Franji Asiškom",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Gospodine Isuse, koji si pozvao svetoga Franju Asiškoga da slijedi tvoje Evanđelje jednostavno i radosno, zahvaljujemo ti za njegov primjer siromaštva, mira i ljubavi prema svim stvorenjima. U ovoj devetnici želimo od njega učiti odbaciti ono što nas opterećuje i živjeti kao braća. Po njegovu zagovoru primi našu molitvu. Amen.",
+   "dias": [
+    {
+     "tema": "Mladić koji je sanjao o slavi",
+     "texto": "Franjo se rodio u Asizu, u Italiji, oko 1181., kao sin bogatoga trgovca tkaninama. U mladosti je volio zabave, lijepu odjeću i prijatelje. Sanjao je da postane vitez i stekne slavu. Sudjelovao je u ratu između Asiza i Perugie, zarobljen je i oko godinu dana ostao u zatvoru. Zatim je oboljeo. U toj nevolji počeo se mijenjati. Zamolimo da slušamo Boga u nevolji."
+    },
+    {
+     "tema": "Popravi moju kuću",
+     "texto": "Prvi životopisci svetoga Franje pripovijedaju da je, moleći se u maloj crkvi svetoga Damjana, koja je bila u ruševinama, čuo kako mu raspelo govori: „Franjo, idi i popravi moju kuću.“ Isprva je to shvatio doslovno i vlastitim rukama počeo obnavljati tu crkvu i druge kapele. Tek je poslije shvatio da je riječ o Crkvi ljudi. Zamolimo da shvatimo što Bog od nas traži."
+    },
+    {
+     "tema": "Svučen pred biskupom",
+     "texto": "Franjin otac se razbjesnio vidjevši da troši novac na siromahe i crkve pa ga je odveo pred asiškoga biskupa. Pred svima je Franjo ocu vratio novac pa i odjeću koju je nosio, rekavši da će odsad samo Boga na nebesima zvati Ocem. Biskup ga je pokrio svojim plaštem. Bio je to radikalan čin pouzdanja. Zamolimo slobodu od vezanosti uz dobra."
+    },
+    {
+     "tema": "Zagrljaj gubavca",
+     "texto": "U svojoj Oporuci, napisanoj pri kraju života, Franjo pripovijeda da mu je prije bilo vrlo gorko vidjeti gubavce, ali da ga je Gospodin odveo k njima i da je iskazao milosrđe; i ono što je bilo gorko pretvorilo se u slast duši i tijelu. Gubavci su bili isključeni iz društva. Franjo je svladao odvratnost. Zamolimo da prihvatimo odbačene."
+    },
+    {
+     "tema": "Braća u Evanđelju",
+     "texto": "Drugi mladići počeli su slijediti Franju. On nije htio osnovati veliku ustanovu, nego doslovno i jednostavno živjeti Evanđelje. Oko 1209. otišao je u Rim s prvim drugovima, a papa Inocent III. usmeno je odobrio njihov način života. Tako je nastao Red manje braće. Malo poslije sveta Klara slijedila je isti put. Zamolimo bratstvo među ljudima."
+    },
+    {
+     "tema": "Glasnik mira",
+     "texto": "Franjo je ljude pozdravljao želeći im mir Gospodnji. U vrijeme ratova i križarskih pohoda, 1219., otišao je u Egipat i nenaoružan susreo se sa sultanom al-Kamilom, muslimanskim vladarom, da govori o Kristu. Primljen je s poštovanjem i vratio se u miru. Taj susret pokazuje njegovu hrabrost i želju da Evanđelje navijesti mirnim putem. Zamolimo mir među narodima."
+    },
+    {
+     "tema": "Jaslice u Grecciu",
+     "texto": "Na Božić 1223., u mjestu Greccio, Franjo je htio očima vidjeti siromaštvo u kojem se Isus rodio. Pripremio je jasle sa sijenom, vola i magarca, i ondje, u špilji, služena je ponoćka uz okupljeni narod. Franjo je s velikom nježnošću propovijedao o Djetetu iz Betlehema. Odatle se proširio običaj postavljanja jaslica. Zamolimo radost Božića."
+    },
+    {
+     "tema": "Kristove rane",
+     "texto": "Godine 1224. Franjo se povukao na goru Alverniju da se moli. Ondje je na tijelu primio Kristove rane, na rukama, nogama i boku, kako su posvjedočili njegovi drugovi. To je bio biljeg njegove ljubavi prema raspetom Isusu, kojemu je htio postati sličan u svemu. U posljednjim godinama života Franjo je mnogo trpio, s bolestima očiju i tijela. Zamolimo da sjedinimo svoje boli s Kristovima."
+    },
+    {
+     "tema": "Pjesma stvorenja i sestra smrt",
+     "texto": "Već bolestan i gotovo slijep, Franjo je skladao Pjesmu brata Sunca, hvalu Bogu za sva stvorenja: sunce, mjesec, zvijezde, vjetar, vodu, vatru, zemlju. Sva je zvao braćom i sestrama. Na kraju je dodao hvalu za sestru tjelesnu smrt. Stvorenje je vidio kao dar Božji koji treba čuvati s poštovanjem. Umro je 1226. Zahvalimo i zamolimo mirnu smrt."
+    }
+   ],
+   "oracaoFinal": "Slavni sveti Franjo Asiški, siromašni i ponizni slijedbeniče Isusov, koji si ljubio Boga svim srcem i u svakom stvorenju vidio brata, zauzmi se za nas. Pomozi nam živjeti jednostavno, dijeliti sa siromasima, čuvati stvorenje i nositi mir kamo god prođemo. Oslobodi nas vezanosti uz stvari i oholosti. Utješi bolesne i one koji pate. Predstavi Isusu molbu koju nosimo u srcu i isprosi nam milost da prihvatimo volju Očevu. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}

@@ -1,1 +1,189 @@
-{}
+{
+ "HR.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Sv. Ćiril, monah, i sv. Metod, biskup, zaštitnici Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1-2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "HR.catherine_of_siena_virgin": {
+  "titulo": "Sv. Katarina Sijenska, djevica i crkvena naučiteljica, suzaštitnica Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "HR.benedict_of_nursia_abbot": {
+  "titulo": "Sv. Benedikt, opat, zaštitnik Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "HR.bridget_of_sweden_religious": {
+  "titulo": "Sv. Brigita, redovnica, suzaštitnica Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "HR.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Sv. Terezija Benedikta od Križa, djevica i mučenica, suzaštitnica Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Os 2,16b.17b.21-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-17"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "BA.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Sv. Ćiril, monah, i sv. Metod, biskup, zaštitnici Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1-2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "BA.catherine_of_siena_virgin": {
+  "titulo": "Sv. Katarina Sijenska, djevica i crkvena naučiteljica, suzaštitnica Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "BA.benedict_of_nursia_abbot": {
+  "titulo": "Sv. Benedikt, opat, zaštitnik Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "BA.bridget_of_sweden_religious": {
+  "titulo": "Sv. Brigita, redovnica, suzaštitnica Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "BA.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Sv. Terezija Benedikta od Križa, djevica i mučenica, suzaštitnica Europe",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Os 2,16b.17b.21-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-17"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "BA.elijah_prophet": {
+  "titulo": "Sv. Ilija, prorok",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Rs 19,9a.11-16"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 26(27),7-8a.8b-9abc.13-14 (R. 8b)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,28b-36"
+   }
+  ]
+ }
+}

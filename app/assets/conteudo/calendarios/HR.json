@@ -1,10 +1,132 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
  "codigo": "HR",
  "epifania": "6ene",
  "ascension_domingo": false,
  "corpus_domingo": false,
  "al_domingo": [],
- "quitar": [],
- "propio": []
+ "quitar": [
+  "scholastica_of_nursia_virgin"
+ ],
+ "propio": [
+  {
+   "id": "scholastica_of_nursia_virgin",
+   "nombre": "Sv. Skolastika, djevica",
+   "mes": 2,
+   "dia": 9,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "aloysius_stepinac_bishop_martyr",
+   "nombre": "Bl. Alojzije Stepinac, biskup i mučenik",
+   "mes": 2,
+   "dia": 10,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "osanna_of_cattaro_virgin",
+   "nombre": "Bl. Ozana Kotorska, djevica",
+   "mes": 4,
+   "dia": 27,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Sv. Katarina Sijenska, djevica i crkvena naučiteljica, suzaštitnica Europe",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "ivan_merz",
+   "nombre": "Bl. Ivan Merz",
+   "mes": 5,
+   "dia": 10,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "leopold_mandic_priest",
+   "nombre": "Sv. Leopold Bogdan Mandić, prezbiter",
+   "mes": 5,
+   "dia": 12,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Sv. Ćiril, monah, i sv. Metod, biskup, zaštitnici Europe",
+   "mes": 7,
+   "dia": 5,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "maria_petkovic_virgin",
+   "nombre": "Bl. Marija Propetoga Isusa Petković, djevica",
+   "mes": 7,
+   "dia": 9,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Sv. Benedikt, opat, zaštitnik Europe",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lady_of_marija_bistrica",
+   "nombre": "Blažena Djevica Marija Bistrička",
+   "mes": 7,
+   "dia": 13,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Sv. Brigita, redovnica, suzaštitnica Europe",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "augustin_kazotic_bishop",
+   "nombre": "Bl. Augustin Kažotić, biskup",
+   "mes": 8,
+   "dia": 3,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Sv. Terezija Benedikta od Križa, djevica i mučenica, suzaštitnica Europe",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "mark_of_krizevci_priest_martyr",
+   "nombre": "Sv. Marko Križevčanin, prezbiter i mučenik",
+   "mes": 9,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "nicholas_tavelic_priest_martyr",
+   "nombre": "Sv. Nikola Tavelić, prezbiter i mučenik",
+   "mes": 11,
+   "dia": 14,
+   "grau": "memoria",
+   "cor": "red"
+  }
+ ]
 }
