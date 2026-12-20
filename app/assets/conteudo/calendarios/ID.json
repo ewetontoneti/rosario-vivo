@@ -1,10 +1,35 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
+ "_nota": "Indonésia (KWI). Fontes: gcatholic.org/calendar/2026/ID-id e anos 2025-2030; imankatolik.or.id/kalender.php. Epifania no domingo entre 2 e 8 de janeiro, Ascensão na quinta-feira, Corpus Christi no domingo. Ver docs/pesquisa/id/calendario-id.md.",
  "codigo": "ID",
- "epifania": "6ene",
+ "epifania": "domingo",
  "ascension_domingo": false,
- "corpus_domingo": false,
+ "corpus_domingo": true,
  "al_domingo": [],
  "quitar": [],
- "propio": []
+ "propio": [
+  {
+   "id": "indonesia_independence_day",
+   "nombre": "Hari Raya Kemerdekaan Republik Indonesia",
+   "mes": 8,
+   "dia": 17,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "dionysius_and_redemptus_martyrs",
+   "nombre": "Beato Dionisius dan Redemptus, biarawan dan martir",
+   "mes": 12,
+   "dia": 1,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "francis_xavier_priest",
+   "nombre": "Santo Fransiskus Xaverius, imam",
+   "mes": 12,
+   "dia": 3,
+   "grau": "festa",
+   "cor": "white"
+  }
+ ]
 }

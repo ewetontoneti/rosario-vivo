@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="terco_widget_desc">Mystery of the day</string>
-    <string name="terco_widget_hoje">Today</string>
-    <string name="terco_widget_gozosos">Joyful Mysteries</string>
-    <string name="terco_widget_luminosos">Luminous Mysteries</string>
-    <string name="terco_widget_dolorosos">Sorrowful Mysteries</string>
-    <string name="terco_widget_gloriosos">Glorious Mysteries</string>
+    <string name="terco_widget_desc">Peristiwa hari ini</string>
+    <string name="terco_widget_hoje">Hari Ini</string>
+    <string name="terco_widget_gozosos">Peristiwa Gembira</string>
+    <string name="terco_widget_luminosos">Peristiwa Terang</string>
+    <string name="terco_widget_dolorosos">Peristiwa Sedih</string>
+    <string name="terco_widget_gloriosos">Peristiwa Mulia</string>
 </resources>

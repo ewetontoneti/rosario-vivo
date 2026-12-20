@@ -1,54 +1,54 @@
 {
   "@@locale": "id",
   "appTitle": "Rosario Vivo",
-  "tabToday": "Today",
-  "tabRosary": "Rosary",
-  "tabPrayers": "Prayers",
-  "tabMe": "Me",
-  "tabOffering": "Give",
-  "displayTitle": "Text size",
-  "displaySample": "Hail Mary, full of grace, the Lord is with thee.",
-  "decreaseFont": "Make text smaller",
-  "increaseFont": "Make text larger",
-  "themeTitle": "Theme",
-  "themeLight": "Light",
-  "themeDark": "Dark",
+  "tabToday": "Hari Ini",
+  "tabRosary": "Rosario",
+  "tabPrayers": "Doa",
+  "tabMe": "Saya",
+  "tabOffering": "Persembahan",
+  "displayTitle": "Ukuran huruf",
+  "displaySample": "Salam Maria, penuh rahmat, Tuhan sertamu.",
+  "decreaseFont": "Perkecil huruf",
+  "increaseFont": "Perbesar huruf",
+  "themeTitle": "Tema",
+  "themeLight": "Terang",
+  "themeDark": "Gelap",
   "themeSepia": "Sepia",
-  "accentTitle": "Accent color",
-  "accentManto": "Default",
-  "accentRosa": "Rose",
-  "accentVerde": "Green",
-  "accentDourado": "Gold",
-  "rosaryOptionsTitle": "Rosary settings",
-  "optOferecimento": "Offering",
-  "optAbertura": "Creed and opening prayers",
-  "optOMeuJesus": "O my Jesus (after the Glory Be)",
-  "optAgradecimento": "Thanksgiving",
-  "optSalveRainha": "Hail, Holy Queen",
-  "optAppliesNext": "Takes effect from your next rosary",
-  "rosaryToday": "Today's rosary",
-  "rosaryPray": "Pray the rosary",
-  "rosaryContinue": "Continue the rosary",
-  "rosaryRestart": "Start over",
-  "rosaryOtherTitle": "Start another rosary?",
-  "rosaryOtherBody": "You are in the middle of a rosary. If you start another, you will lose your place.",
-  "rosaryOtherConfirm": "Start another",
-  "rosaryRestartTitle": "Start from the beginning?",
-  "rosaryRestartBody": "The rosary goes back to the Sign of the Cross.",
-  "cancel": "Cancel",
-  "rosaryOthers": "Other rosaries",
-  "rosaryFull": "Full Rosary",
-  "rosaryMercy": "Chaplet of Divine Mercy",
-  "tapForNext": "Tap for the next prayer",
-  "back": "Back",
-  "backOnePrayer": "Back one prayer",
-  "close": "Close",
-  "rosaryDone": "Rosary complete",
-  "rosaryDoneText": "May Our Lady intercede for you.",
-  "backHome": "Back to start",
-  "prayAgain": "Pray again",
-  "introLabel": "Opening prayers",
-  "mysteryOrdinal": "{n, select, 1{First} 2{Second} 3{Third} 4{Fourth} other{Fifth}} {set, select, gozosos{Joyful} luminosos{Luminous} dolorosos{Sorrowful} other{Glorious}} Mystery",
+  "accentTitle": "Warna aksen",
+  "accentManto": "Standar",
+  "accentRosa": "Merah muda",
+  "accentVerde": "Hijau",
+  "accentDourado": "Emas",
+  "rosaryOptionsTitle": "Pengaturan rosario",
+  "optOferecimento": "Doa persembahan",
+  "optAbertura": "Aku Percaya dan doa pembuka",
+  "optOMeuJesus": "Ya Yesus yang baik (setelah Kemuliaan)",
+  "optAgradecimento": "Doa syukur",
+  "optSalveRainha": "Salam Ya Ratu",
+  "optAppliesNext": "Berlaku mulai rosario berikutnya",
+  "rosaryToday": "Rosario hari ini",
+  "rosaryPray": "Berdoa rosario",
+  "rosaryContinue": "Lanjutkan rosario",
+  "rosaryRestart": "Mulai dari awal",
+  "rosaryOtherTitle": "Mulai rosario lain?",
+  "rosaryOtherBody": "Anda sedang di tengah rosario. Jika memulai yang lain, tempat Anda berhenti akan hilang.",
+  "rosaryOtherConfirm": "Mulai yang lain",
+  "rosaryRestartTitle": "Mulai dari awal?",
+  "rosaryRestartBody": "Rosario kembali ke Tanda Salib.",
+  "cancel": "Batal",
+  "rosaryOthers": "Rosario lainnya",
+  "rosaryFull": "Rosario lengkap",
+  "rosaryMercy": "Koronka Kerahiman Ilahi",
+  "tapForNext": "Ketuk untuk doa berikutnya",
+  "back": "Kembali",
+  "backOnePrayer": "Kembali satu doa",
+  "close": "Tutup",
+  "rosaryDone": "Rosario selesai",
+  "rosaryDoneText": "Semoga Bunda Maria mendoakan Anda.",
+  "backHome": "Kembali ke awal",
+  "prayAgain": "Berdoa lagi",
+  "introLabel": "Doa pembuka",
+  "mysteryOrdinal": "Peristiwa {set, select, gozosos{Gembira} luminosos{Terang} dolorosos{Sedih} other{Mulia}} {n, select, 1{Pertama} 2{Kedua} 3{Ketiga} 4{Keempat} other{Kelima}}",
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
@@ -59,7 +59,7 @@
       }
     }
   },
-  "aveOrdinal": "Hail Mary {n}",
+  "aveOrdinal": "Salam Maria ke-{n}",
   "@aveOrdinal": {
     "placeholders": {
       "n": {
@@ -67,7 +67,7 @@
       }
     }
   },
-  "mercyDecade": "Decade {n}",
+  "mercyDecade": "Puluhan ke-{n}",
   "@mercyDecade": {
     "placeholders": {
       "n": {
@@ -75,7 +75,7 @@
       }
     }
   },
-  "beadOrdinal": "Bead {n}",
+  "beadOrdinal": "Manik ke-{n}",
   "@beadOrdinal": {
     "placeholders": {
       "n": {
@@ -83,38 +83,38 @@
       }
     }
   },
-  "churchMode": "Church mode",
-  "audioPlay": "Pray with voice",
-  "audioPause": "Pause",
-  "voiceSection": "Voice",
-  "audioEnabled": "Pray with voice",
-  "voiceMale": "Male voice (Jon)",
-  "voiceFemale": "Female voice (Victoria)",
-  "voicePreview": "Listen",
-  "speedTitle": "Prayer speed",
-  "speedHint": "Left is slower; right is faster.",
-  "sleepMusicTitle": "Music for sleep",
-  "sleepMusicHint": "Plays softly beneath the voice, in sleep mode only.",
-  "sleepTrack1": "Gymnopédie No. 1 – Satie",
-  "sleepTrack2": "Prelude in C major – Bach",
-  "sleepTrack3": "Nocturne in E minor (posthumous) – Chopin",
-  "voicesGenerated": "The voices are computer-generated.",
-  "creditsVoices": "Rosary voices: Jon and Victoria, generated with ElevenLabs.",
-  "modeMenu": "Rosary modes",
-  "modeNormal": "Normal mode",
-  "modeCar": "Car mode",
-  "modeSleep": "Sleep mode",
-  "rankSolemnity": "Solemnity",
-  "rankFeast": "Feast",
-  "rankMemorial": "Memorial",
-  "rankOptional": "Optional Memorial",
-  "seasonAdvent": "Advent",
-  "seasonChristmas": "Christmas Time",
-  "seasonOrdinary": "Ordinary Time",
-  "seasonLent": "Lent",
-  "seasonTriduum": "Paschal Triduum",
-  "seasonEaster": "Easter Time",
-  "seasonWeek": "Week {n}",
+  "churchMode": "Mode gereja",
+  "audioPlay": "Berdoa dengan suara",
+  "audioPause": "Jeda",
+  "voiceSection": "Suara",
+  "audioEnabled": "Berdoa dengan suara",
+  "voiceMale": "Suara pria (Bram)",
+  "voiceFemale": "Suara wanita (Maya)",
+  "voicePreview": "Dengarkan",
+  "speedTitle": "Kecepatan doa",
+  "speedHint": "Ke kiri lebih lambat, ke kanan lebih cepat.",
+  "sleepMusicTitle": "Musik pengantar tidur",
+  "sleepMusicHint": "Dimainkan pelan di bawah suara doa, hanya pada mode tidur.",
+  "sleepTrack1": "Gymnopédie No. 1 — Satie",
+  "sleepTrack2": "Prelude dalam C mayor — Bach",
+  "sleepTrack3": "Nocturne dalam E minor (anumerta) — Chopin",
+  "voicesGenerated": "Suara dihasilkan oleh komputer.",
+  "creditsVoices": "Suara rosario: Bram dan Maya, dihasilkan dengan ElevenLabs.",
+  "modeMenu": "Mode rosario",
+  "modeNormal": "Mode biasa",
+  "modeCar": "Mode mobil",
+  "modeSleep": "Mode tidur",
+  "rankSolemnity": "Hari Raya",
+  "rankFeast": "Pesta",
+  "rankMemorial": "Peringatan Wajib",
+  "rankOptional": "Peringatan Fakultatif",
+  "seasonAdvent": "Masa Adven",
+  "seasonChristmas": "Masa Natal",
+  "seasonOrdinary": "Masa Biasa",
+  "seasonLent": "Masa Prapaskah",
+  "seasonTriduum": "Trihari Suci Paskah",
+  "seasonEaster": "Masa Paskah",
+  "seasonWeek": "Pekan ke-{n}",
   "@seasonWeek": {
     "placeholders": {
       "n": {
@@ -122,7 +122,7 @@
       }
     }
   },
-  "sundayCycle": "Year {c}",
+  "sundayCycle": "Tahun {c}",
   "@sundayCycle": {
     "placeholders": {
       "c": {
@@ -130,7 +130,7 @@
       }
     }
   },
-  "weekdayCycle": "Year {n, select, 1{I} other{II}}",
+  "weekdayCycle": "Tahun {n, select, 1{I} other{II}}",
   "@weekdayCycle": {
     "placeholders": {
       "n": {
@@ -138,11 +138,11 @@
       }
     }
   },
-  "readingFirst": "First Reading",
-  "readingPsalm": "Psalm",
-  "readingSecond": "Second Reading",
-  "readingGospel": "Gospel",
-  "readingShort": "short form: {ref}",
+  "readingFirst": "Bacaan pertama",
+  "readingPsalm": "Mazmur",
+  "readingSecond": "Bacaan kedua",
+  "readingGospel": "Injil",
+  "readingShort": "bentuk singkat: {ref}",
   "@readingShort": {
     "placeholders": {
       "ref": {
@@ -150,7 +150,7 @@
       }
     }
   },
-  "optionalMemorials": "Optional Memorial: {names}",
+  "optionalMemorials": "Peringatan fakultatif: {names}",
   "@optionalMemorials": {
     "placeholders": {
       "names": {
@@ -158,7 +158,7 @@
       }
     }
   },
-  "colorLabel": "Liturgical color: {color, select, green{green} red{red} purple{purple} rose{rose} other{white}}",
+  "colorLabel": "Warna liturgi: {color, select, green{hijau} red{merah} purple{ungu} rose{merah muda} other{putih}}",
   "@colorLabel": {
     "placeholders": {
       "color": {
@@ -166,17 +166,17 @@
       }
     }
   },
-  "readOnCnbb": "Read the day's readings online",
-  "linkFailed": "The website could not be opened.",
-  "nextDays": "Coming days",
-  "liturgyToday": "Today's liturgy",
-  "creditsCalendar": "Calendar calculated with romcal (MIT license).",
-  "creditsReadings": "Reading references checked against malbq/lectionary and LiturgicalCalendarAPI.",
-  "searchPrayers": "Search prayers",
-  "noPrayerFound": "No prayers found.",
-  "favorites": "Favorites",
-  "prayerNotFound": "Prayer not found.",
-  "addFavorite": "Mark {title} as a favorite",
+  "readOnCnbb": "Lihat bacaan hari ini di internet",
+  "linkFailed": "Situs tidak dapat dibuka.",
+  "nextDays": "Hari-hari berikutnya",
+  "liturgyToday": "Liturgi hari ini",
+  "creditsCalendar": "Kalender dihitung berdasarkan romcal (lisensi MIT).",
+  "creditsReadings": "Rujukan bacaan dicocokkan dengan malbq/lectionary dan LiturgicalCalendarAPI.",
+  "searchPrayers": "Cari doa",
+  "noPrayerFound": "Tidak ada doa yang ditemukan.",
+  "favorites": "Favorit",
+  "prayerNotFound": "Doa tidak ditemukan.",
+  "addFavorite": "Tandai {title} sebagai favorit",
   "@addFavorite": {
     "placeholders": {
       "title": {
@@ -184,7 +184,7 @@
       }
     }
   },
-  "removeFavorite": "Remove {title} from favorites",
+  "removeFavorite": "Hapus {title} dari favorit",
   "@removeFavorite": {
     "placeholders": {
       "title": {
@@ -192,9 +192,9 @@
       }
     }
   },
-  "novenas": "Novenas",
-  "novenaStart": "Start the novena",
-  "novenaDayOf": "Day {n} of 9",
+  "novenas": "Novena",
+  "novenaStart": "Mulai novena",
+  "novenaDayOf": "Hari ke-{n} dari 9",
   "@novenaDayOf": {
     "placeholders": {
       "n": {
@@ -202,7 +202,7 @@
       }
     }
   },
-  "novenaPrayedDay": "I prayed day {n}",
+  "novenaPrayedDay": "Saya sudah berdoa hari ke-{n}",
   "@novenaPrayedDay": {
     "placeholders": {
       "n": {
@@ -210,9 +210,9 @@
       }
     }
   },
-  "novenaPrayedToday": "Prayed today",
-  "novenaDone": "Novena complete. God be praised!",
-  "novenaStartsOn": "Starts on {date}",
+  "novenaPrayedToday": "Sudah didoakan hari ini",
+  "novenaDone": "Novena selesai. Terpujilah Allah!",
+  "novenaStartsOn": "Mulai {date}",
   "@novenaStartsOn": {
     "placeholders": {
       "date": {
@@ -220,7 +220,7 @@
       }
     }
   },
-  "novenaInProgress": "In progress – day {n} of 9",
+  "novenaInProgress": "Sedang berjalan · hari ke-{n} dari 9",
   "@novenaInProgress": {
     "placeholders": {
       "n": {
@@ -228,7 +228,7 @@
       }
     }
   },
-  "novenaRunningNow": "In progress – today is day {n} of 9",
+  "novenaRunningNow": "Sedang berjalan · hari ini hari ke-{n} dari 9",
   "@novenaRunningNow": {
     "placeholders": {
       "n": {
@@ -236,7 +236,7 @@
       }
     }
   },
-  "novenaCard": "{title} – day {n} of 9",
+  "novenaCard": "{title} · hari ke-{n} dari 9",
   "@novenaCard": {
     "placeholders": {
       "title": {
@@ -247,9 +247,9 @@
       }
     }
   },
-  "novenaPray": "Pray",
-  "novenaSwitchTitle": "Switch novenas?",
-  "novenaSwitchBody": "You are praying the {title}. If you switch, it stops at the day you have reached.",
+  "novenaPray": "Berdoa",
+  "novenaSwitchTitle": "Ganti novena?",
+  "novenaSwitchBody": "Anda sedang berdoa {title}. Jika diganti, novena itu berhenti di hari yang sudah Anda capai.",
   "@novenaSwitchBody": {
     "placeholders": {
       "title": {
@@ -257,20 +257,20 @@
       }
     }
   },
-  "novenaSwitch": "Switch",
-  "novenaOpening": "To begin",
-  "novenaClosingPrayer": "Closing prayer",
-  "novenaStop": "Stop this novena",
-  "novenaStopTitle": "Stop the novena?",
-  "novenaStopBody": "Your progress on the days already prayed will be erased.",
-  "novenaStopConfirm": "Stop",
-  "novenaNotFound": "Novena not found.",
-  "saintOfDay": "Saint of the day",
-  "readMore": "Read more",
-  "readLess": "Read less",
-  "reminders": "Reminders",
-  "reminderRosary": "Remind me to pray the rosary every day",
-  "reminderTime": "Time: {time}",
+  "novenaSwitch": "Ganti",
+  "novenaOpening": "Untuk memulai",
+  "novenaClosingPrayer": "Doa penutup",
+  "novenaStop": "Hentikan novena ini",
+  "novenaStopTitle": "Hentikan novena?",
+  "novenaStopBody": "Kemajuan hari-hari yang sudah didoakan akan dihapus.",
+  "novenaStopConfirm": "Hentikan",
+  "novenaNotFound": "Novena tidak ditemukan.",
+  "saintOfDay": "Orang kudus hari ini",
+  "readMore": "Baca selengkapnya",
+  "readLess": "Baca lebih sedikit",
+  "reminders": "Pengingat",
+  "reminderRosary": "Ingatkan rosario setiap hari",
+  "reminderTime": "Waktu: {time}",
   "@reminderTime": {
     "placeholders": {
       "time": {
@@ -278,50 +278,50 @@
       }
     }
   },
-  "reminderAngelus": "Angelus at noon",
-  "reminderAngelusHint": "In Easter Time, the Regina Caeli.",
-  "reminderNovena": "Remind me of the novena in progress",
-  "reminderNovenaHint": "Every day, until the novena ends.",
-  "reminderNovenaStart": "Tell me when a novena begins",
-  "reminderNovenaStartHint": "At 9 a.m. on the first day of each novena.",
-  "remindersOffInPhone": "Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.",
-  "remindersAllow": "Allow notifications",
-  "remindersDenied": "To receive reminders, allow Rosario Vivo notifications in your phone settings.",
-  "reminderRosaryTitle": "Time for the rosary",
-  "reminderRosaryBody": "Shall we pray today's rosary?",
-  "reminderAngelusTitle": "Angelus",
-  "reminderReginaTitle": "Regina Caeli",
-  "reminderAngelusBody": "Noon: a moment with Our Lady.",
-  "reminderNovenaBody": "Time to pray today's day of your novena.",
-  "reminderNovenaStartTitle": "A novena begins today",
-  "notNow": "Not now",
-  "tipTitle": "Give an offering",
-  "tipIntro": "Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.",
-  "storeUnavailable": "We could not reach the store right now. Check your internet connection and try again.",
-  "offeringPending": "Payment under review. Thank you!",
-  "offeringInviteTitle": "Did Rosario Vivo help you today?",
-  "offeringInviteBody": "It is free and ad-free. An offering helps keep it that way.",
-  "offeringInviteOpen": "Give an offering",
-  "offeringLink": "💛 Give an offering",
-  "offeringInviteChristmas": "Merry and blessed Christmas! Has Rosario Vivo been with you this year?",
-  "offeringInviteEaster": "Happy Easter! Did Rosario Vivo help you this Holy Week?",
-  "offeringInviteAparecida": "Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInviteNewYear": "Happy New Year with Mary! Would you like to help Rosario Vivo?",
-  "offeringInviteNovena": "Novena complete! Did Rosario Vivo help you through these nine days?",
-  "offeringInviteRosaryDay": "Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?",
-  "offeringInviteRosaryMonth": "October, the month of the Rosary! Does Rosario Vivo help you pray?",
-  "offeringInviteFatima": "Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?",
-  "offeringInviteMothersDay": "Happy Mother's Day, with the Mother of God! Would you like to help Rosario Vivo?",
-  "offeringInviteMaryMonth": "May, the month of Mary! Does Rosario Vivo help you pray?",
-  "offeringInviteImmaculate": "Immaculate Conception, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInvitePentecost": "Come, Holy Spirit! Would you like to help Rosario Vivo?",
-  "offeringInviteAnniversary": "We have been praying together for a year! Would you like to help Rosario Vivo?",
-  "offeringInviteFullRosary": "Full rosary! What a blessing. Did Rosario Vivo help you today?",
-  "milestoneDays7": "What a blessing: 7 days of praying the rosary! 🙏",
-  "milestoneDays30": "What a blessing: 30 days of praying the rosary! 🙏",
-  "milestoneRosaries100": "What a blessing: 100 rosaries prayed! 🙏",
-  "shareApp": "Share Rosario Vivo",
-  "shareText": "I'm praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: {url}",
+  "reminderAngelus": "Malaikat Tuhan pada tengah hari",
+  "reminderAngelusHint": "Pada Masa Paskah, Ratu Surga.",
+  "reminderNovena": "Ingatkan novena yang sedang berjalan",
+  "reminderNovenaHint": "Setiap hari, sampai novena selesai.",
+  "reminderNovenaStart": "Beri tahu saat novena dimulai",
+  "reminderNovenaStartHint": "Pukul 9 pagi pada hari pertama setiap novena.",
+  "remindersOffInPhone": "Pemberitahuan Rosario Vivo dimatikan di ponsel, sehingga pengingat tidak akan sampai.",
+  "remindersAllow": "Izinkan pemberitahuan",
+  "remindersDenied": "Untuk menerima pengingat, izinkan notifikasi Rosario Vivo di pengaturan ponsel.",
+  "reminderRosaryTitle": "Waktunya rosario",
+  "reminderRosaryBody": "Mari berdoa rosario hari ini?",
+  "reminderAngelusTitle": "Malaikat Tuhan",
+  "reminderReginaTitle": "Ratu Surga",
+  "reminderAngelusBody": "Tengah hari: sejenak bersama Bunda Maria.",
+  "reminderNovenaBody": "Saatnya berdoa hari novena Anda.",
+  "reminderNovenaStartTitle": "Hari ini novena dimulai",
+  "notNow": "Nanti saja",
+  "tipTitle": "Memberi persembahan",
+  "tipIntro": "Rosario Vivo gratis, tanpa iklan, dan tanpa pendaftaran, untuk semua orang. Jika aplikasi ini membantu Anda berdoa, Anda dapat membantu dengan persembahan, sebanyak yang Anda mau.",
+  "storeUnavailable": "Tidak dapat terhubung ke toko saat ini. Periksa internet dan coba lagi.",
+  "offeringPending": "Pembayaran sedang diproses. Terima kasih!",
+  "offeringInviteTitle": "Apakah Rosario Vivo membantu Anda hari ini?",
+  "offeringInviteBody": "Aplikasi ini gratis dan tanpa iklan. Sebuah persembahan membantu menjaganya tetap begitu.",
+  "offeringInviteOpen": "Memberi persembahan",
+  "offeringLink": "💛 Memberi persembahan",
+  "offeringInviteChristmas": "Selamat Natal yang kudus! Apakah Rosario Vivo menemani Anda tahun ini?",
+  "offeringInviteEaster": "Selamat Paskah! Apakah Rosario Vivo membantu Anda di Pekan Suci ini?",
+  "offeringInviteAparecida": "Santa Maria yang diangkat ke surga, doakanlah kami! Mau membantu Rosario Vivo?",
+  "offeringInviteNewYear": "Selamat Tahun Baru bersama Maria! Mau membantu Rosario Vivo?",
+  "offeringInviteNovena": "Novena selesai! Apakah Rosario Vivo membantu Anda selama sembilan hari ini?",
+  "offeringInviteRosaryDay": "Hari ini pesta Santa Perawan Maria Ratu Rosario! Mau membantu Rosario Vivo?",
+  "offeringInviteRosaryMonth": "Oktober, bulan Rosario! Apakah Rosario Vivo membantu Anda berdoa?",
+  "offeringInviteFatima": "Bunda Maria dari Fatima meminta rosario setiap hari. Mau membantu Rosario Vivo?",
+  "offeringInviteMothersDay": "Selamat Hari Ibu, bersama Bunda Allah! Mau membantu Rosario Vivo?",
+  "offeringInviteMaryMonth": "Mei, bulan Maria! Apakah Rosario Vivo membantu Anda berdoa?",
+  "offeringInviteImmaculate": "Maria Dikandung Tanpa Noda, doakanlah kami! Mau membantu Rosario Vivo?",
+  "offeringInvitePentecost": "Datanglah, Roh Kudus! Mau membantu Rosario Vivo?",
+  "offeringInviteAnniversary": "Sudah setahun kita berdoa bersama! Mau membantu Rosario Vivo?",
+  "offeringInviteFullRosary": "Rosario lengkap! Sungguh berkat. Apakah Rosario Vivo membantu Anda hari ini?",
+  "milestoneDays7": "Sungguh berkat: 7 hari berdoa rosario! 🙏",
+  "milestoneDays30": "Sungguh berkat: 30 hari berdoa rosario! 🙏",
+  "milestoneRosaries100": "Sungguh berkat: 100 rosario telah didoakan! 🙏",
+  "shareApp": "Bagikan Rosario Vivo",
+  "shareText": "Saya berdoa rosario dengan Rosario Vivo: rosario dengan suara, liturgi hari ini, dan novena, gratis dan tanpa iklan. Unduh: {url}",
   "@shareText": {
     "placeholders": {
       "url": {
@@ -329,14 +329,14 @@
       }
     }
   },
-  "rateApp": "Rate the app",
-  "tipThanks": "God bless you for your offering!",
-  "reportError": "Report a problem",
-  "monthCalendarOpen": "See the whole month",
-  "monthPrevious": "Previous month",
-  "monthNext": "Next month",
-  "lifePlanTitle": "Life Plan",
-  "lifePlanRosaryDays": "{n, plural, =1{This month: 1 day with the rosary} other{This month: {n} days with the rosary}}",
+  "rateApp": "Beri nilai aplikasi",
+  "tipThanks": "Tuhan memberkati Anda atas persembahan ini!",
+  "reportError": "Laporkan kesalahan",
+  "monthCalendarOpen": "Lihat sebulan penuh",
+  "monthPrevious": "Bulan sebelumnya",
+  "monthNext": "Bulan berikutnya",
+  "lifePlanTitle": "Rencana Hidup Rohani",
+  "lifePlanRosaryDays": "{n, plural, =1{Bulan ini: 1 hari berdoa rosario} other{Bulan ini: {n} hari berdoa rosario}}",
   "@lifePlanRosaryDays": {
     "placeholders": {
       "n": {
@@ -344,7 +344,7 @@
       }
     }
   },
-  "lifePlanNovenaDays": "{n, plural, =1{1 day of novena} other{{n} days of novena}}",
+  "lifePlanNovenaDays": "{n, plural, =1{1 hari novena} other{{n} hari novena}}",
   "@lifePlanNovenaDays": {
     "placeholders": {
       "n": {
@@ -352,23 +352,23 @@
       }
     }
   },
-  "lifePlanEmpty": "When you pray, the days will appear here.",
-  "lifePlanMarkRosary": "rosary",
+  "lifePlanEmpty": "Saat Anda berdoa, hari-harinya akan muncul di sini.",
+  "lifePlanMarkRosary": "rosario",
   "lifePlanMarkNovena": "novena",
-  "tryAgain": "Try again",
-  "contentError": "This content could not be opened. Try again; if it keeps happening, close and reopen the app.",
-  "termsOfUse": "Terms of use",
-  "privacyPolicy": "Privacy policy",
-  "reportErrorFallback": "Write to contato@tonetisistemas.com.br",
-  "publicDomain": "Public domain",
-  "sacredArtZoom": "Enlarge the painting",
-  "audioChannelName": "Audio rosary",
-  "remindersChannelName": "Prayer reminders",
-  "sleepMusicLicense": "Music for sleep",
-  "reportSubject": "Rosario Vivo – problem",
-  "widgetToday": "Today",
-  "languageTitle": "Language",
-  "languageAuto": "Automatic (phone language)",
+  "tryAgain": "Coba lagi",
+  "contentError": "Isi ini tidak dapat dibuka. Coba lagi; jika terus terjadi, tutup dan buka kembali aplikasi.",
+  "termsOfUse": "Ketentuan penggunaan",
+  "privacyPolicy": "Kebijakan privasi",
+  "reportErrorFallback": "Tulis ke contato@tonetisistemas.com.br",
+  "publicDomain": "Domain publik",
+  "sacredArtZoom": "Perbesar lukisan",
+  "audioChannelName": "Rosario audio",
+  "remindersChannelName": "Pengingat doa",
+  "sleepMusicLicense": "Musik pengantar tidur",
+  "reportSubject": "Rosario Vivo – kesalahan",
+  "widgetToday": "Hari Ini",
+  "languageTitle": "Bahasa",
+  "languageAuto": "Otomatis (bahasa ponsel)",
   "languagePt": "Português (Brasil)",
   "languagePtPT": "Português (Portugal)",
   "languageEs": "Español",
@@ -385,10 +385,16 @@
   "languageHr": "Hrvatski",
   "languageSk": "Slovenčina",
   "languageLt": "Lietuvių",
-  "calendarCountryTitle": "Calendar country",
-  "calendarAuto": "Automatic",
-  "calendarBrazil": "Brazil",
-  "calendarRoman": "General Roman Calendar",
-  "calendarCountryName": "{code, select, MX{Mexico}CO{Colombia}AR{Argentina}ES{Spain}PE{Peru}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{Dominican Republic}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Puerto Rico}GQ{Equatorial Guinea}US{United States}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cape Verde}GW{Guinea-Bissau}ST{São Tomé and Príncipe}TL{Timor-Leste}PH{Philippines}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenya}CA{Canada}GB{United Kingdom}IE{Ireland}AU{Australia}NZ{New Zealand}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{South Africa}FR{France}BE{Belgium}CH{Switzerland}LU{Luxembourg}HT{Haiti}CD{DR Congo}CM{Cameroon}CI{Ivory Coast}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Congo-Brazzaville} IT{Italy}SM{San Marino}VA{Vatican City}PL{Poland}DE{Germany}AT{Austria}LI{Liechtenstein}ID{Indonesia}VN{Vietnam}KR{South Korea}HU{Hungary}NL{Netherlands}SR{Suriname}HR{Croatia}BA{Bosnia and Herzegovina}SK{Slovakia}LT{Lithuania}other{{code}}}",
-  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
+  "calendarCountryTitle": "Kalender negara",
+  "calendarAuto": "Otomatis",
+  "calendarBrazil": "Brasil",
+  "calendarRoman": "Kalender Romawi Umum",
+  "calendarCountryName": "{code, select, MX{Meksiko}CO{Kolombia}AR{Argentina}ES{Spanyol}PE{Peru}VE{Venezuela}EC{Ekuador}CL{Chili}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{Republik Dominika}HN{Honduras}CR{Kosta Rika}SV{El Salvador}NI{Nikaragua}PA{Panama}UY{Uruguay}PR{Puerto Riko}GQ{Guinea Khatulistiwa}US{Amerika Serikat}PT{Portugal}AO{Angola}MZ{Mozambik}CV{Tanjung Verde}GW{Guinea-Bissau}ST{Sao Tome dan Principe}TL{Timor Leste}PH{Filipina}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenya}CA{Kanada}GB{Britania Raya}IE{Irlandia}AU{Australia}NZ{Selandia Baru}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{Afrika Selatan}FR{Prancis}BE{Belgia}CH{Swiss}LU{Luksemburg}HT{Haiti}CD{RD Kongo}CM{Kamerun}CI{Pantai Gading}MG{Madagaskar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Kongo-Brazzaville}IT{Italia}SM{San Marino}VA{Vatikan}PL{Polandia}DE{Jerman}AT{Austria}LI{Liechtenstein}ID{Indonesia}VN{Vietnam}KR{Korea Selatan}HU{Hungaria}NL{Belanda}SR{Suriname}HR{Kroasia}BA{Bosnia dan Herzegovina}SK{Slowakia}LT{Lituania}other{{code}}}",
+  "@calendarCountryName": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  }
 }
