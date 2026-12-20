@@ -1,0 +1,350 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Osnovne molitve"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Blažena Djevica Marija"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Kroz dan"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Duh Sveti i Euharistija"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Sveci i anđeli"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litanije i hvalospjevi"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Kajanje i pouzdanje"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Za druge"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Znak križa",
+   "categoria": "essenciais",
+   "texto": "U ime Oca i Sina i Duha Svetoga. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Oče naš",
+   "categoria": "essenciais",
+   "texto": "Oče naš, koji jesi na nebesima, sveti se ime tvoje, dođi kraljevstvo tvoje, budi volja tvoja, kako na nebu tako i na zemlji. Kruh naš svagdanji daj nam danas. I otpusti nam duge naše, kako i mi otpuštamo dužnicima našim. I ne uvedi nas u napast, nego izbavi nas od zla. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Zdravo Marijo",
+   "categoria": "essenciais",
+   "texto": "Zdravo Marijo, milosti puna, Gospodin s tobom! Blagoslovljena ti među ženama i blagoslovljen plod utrobe tvoje, Isus. Sveta Marijo, Majko Božja, moli za nas grješnike sada i na času smrti naše. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Slava Ocu",
+   "categoria": "essenciais",
+   "texto": "Slava Ocu i Sinu i Duhu Svetomu. Kako bijaše na početku tako i sada i vazda i u vijeke vjekova. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Vjerovanje",
+   "categoria": "essenciais",
+   "texto": "Vjerujem u Boga, Oca svemogućega, Stvoritelja neba i zemlje. I u Isusa Krista, Sina njegova jedinoga, Gospodina našega, koji je začet po Duhu Svetom, rođen od Marije Djevice, mučen pod Poncijem Pilatom, raspet, umro i pokopan; sašao nad pakao, treći dan uskrsnuo od mrtvih; uzašao na nebesa, sjedi o desnu Boga Oca svemogućega; odonud će doći suditi žive i mrtve. Vjerujem u Duha Svetoga, svetu Crkvu katoličku, općinstvo svetih, oproštenje grijeha, uskrsnuće tijela i život vječni. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O moj Isuse",
+   "categoria": "essenciais",
+   "texto": "O moj Isuse, oprosti nam naše grijehe, očuvaj nas od paklenoga ognja, dovedi u nebo sve duše, osobito one kojima je najpotrebnije tvoje milosrđe."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Čin vjere",
+   "categoria": "essenciais",
+   "texto": "Vjerujem čvrsto da je jedan Bog u tri osobe uistinu različite: Otac, Sin i Duh Sveti. Vjerujem da je Sin Božji postao čovjekom, trpio i umro na križu da nas spasi i da je trećega dana uskrsnuo. Vjerujem sve ostalo što vjeruje i uči sveta Crkva katolička, jer je to Bog, nepogrešiva istina, objavio. U toj vjeri želim živjeti i umrijeti. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Čin ufanja",
+   "categoria": "essenciais",
+   "texto": "Ufam se, Bože moj, čvrsto da ćeš mi po zaslugama Gospodina našega Isusa Krista dati vječno spasenje i milosti potrebne da ga postignem, jer si ti, vrhovno dobar i svemoguć, to obećao onomu tko vjerno vrši tvoje zapovijedi, kao što i ja namjeravam uz tvoju pomoć. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Čin ljubavi",
+   "categoria": "essenciais",
+   "texto": "Ljubim te, Bože moj, svim srcem svojim i nadasve, jer si beskrajno dobar i ljubavi dostojan; i radije bih sve izgubio nego te uvrijedio. Tebe radi ljubim i bližnjega svoga kao samoga sebe. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Zdravo Kraljice",
+   "categoria": "nossa_senhora",
+   "texto": "Zdravo Kraljice, majko milosrđa, živote, slasti i ufanje naše, zdravo! K tebi vapijemo prognani sinovi Evini. K tebi uzdišemo tugujući i plačući u ovoj suznoj dolini. Svrni dakle, odvjetnice naša, one svoje milostive oči na nas te nam poslije ovoga progona pokaži Isusa, blagoslovljeni plod utrobe svoje. O blaga, o mila, o slatka Djevice Marijo!\nV. Moli za nas, sveta Bogorodice.\nR. Da dostojni postanemo obećanja Kristovih."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Pod obranu se tvoju",
+   "categoria": "nossa_senhora",
+   "texto": "Pod obranu se tvoju utječemo, sveta Bogorodice. Ne odbij nam molbe u potrebama našim, nego nas od svih pogibli vazda oslobodi, Djevice slavna i blagoslovljena. Gospođo naša, Posrednice naša, Zagovornice naša! Sa svojim nas Sinom pomiri, svojemu nas Sinu preporuči, svojemu nas Sinu izruči. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Spomeni se",
+   "categoria": "nossa_senhora",
+   "texto": "Spomeni se, o premila Djevice Marijo, da se nikada nije čulo da bi bio ostavljen itko tko se tvojoj obrani utekao, tvoju pomoć zazivao i tvoj zagovor tražio. Ovim pouzdanjem potaknut, utječem se k tebi, o Majko, Djevice djevica; k tebi dolazim, pred tobom stojim grješan i žalostan. Majko utjelovljene Riječi, ne odbij mojih riječi, nego ih milostivo poslušaj i usliši. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Veliča (Marijin hvalospjev, Lk 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Veliča duša moja Gospodina\ni raduje se duh moj u Bogu, Spasitelju mojemu,\njer pogleda na poniznost službenice svoje:\nevo, odsad će me blaženom zvati svi naraštaji.\nJer velika mi djela učini Svemogući,\nsveto je ime njegovo,\ni milosrđe je njegovo od koljena do koljena\nnad onima koji ga se boje.\nPokaza snagu mišice svoje,\nrasprši one koji su oholi u mislima srca svoga.\nSilne zbaci s prijestolja\ni uzvisi ponizne.\nGladne napuni dobrima,\na bogate otpusti prazne.\nPrihvati Izraela, slugu svoga,\nspominjući se milosrđa svoga,\nkao što obeća ocima našim,\nAbrahamu i potomstvu njegovu zauvijek.\nSlava Ocu i Sinu i Duhu Svetomu. Kako bijaše na početku tako i sada i vazda i u vijeke vjekova. Amen."
+  },
+  {
+   "id": "o_maria_concebida",
+   "titulo": "O Marijo, bez grijeha začeta",
+   "categoria": "nossa_senhora",
+   "texto": "O Marijo, bez grijeha začeta, moli za nas koji se tebi utječemo."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Prikazanje krunice",
+   "categoria": "nossa_senhora",
+   "texto": "Božanski Isuse, prinosimo ti ovu krunicu koju ćemo moliti razmatrajući otajstva našega otkupljenja. Po zagovoru Blažene Djevice Marije, Majke Božje i naše Majke, udijeli nam sabranost i pobožnost potrebnu da je dobro molimo te milost da zadobijemo oproste kojima je Crkva obogatila ovu svetu pobožnost. Amen."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Zahvala nakon krunice",
+   "categoria": "nossa_senhora",
+   "texto": "Neizmjerno ti zahvaljujemo, uzvišena Kraljice, za dobročinstva koja svakoga dana primamo iz tvojih darežljivih ruku. Udostoj se uzeti nas sada i uvijek pod svoju moćnu zaštitu, a da ti još više iskažemo svoju ljubav, pozdravljamo te: Zdravo Kraljice."
+  },
+  {
+   "id": "majka_bozja_bistricka",
+   "titulo": "Majci Božjoj Bistričkoj",
+   "categoria": "nossa_senhora",
+   "texto": "Majko Božja Bistrička, Majko Božja i Majko naša, kojoj tvoj narod već stoljećima hodočasti u Mariju Bistricu, pogledaj dobrostivo svoju djecu. Iznesi Isusu naše potrebe, naše radosti i naše boli. Čuvaj naše obitelji, utješi one koji pate i nauči nas činiti sve što nam tvoj Sin kaže. Amen."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Pri buđenju",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Bože moj, zahvaljujem ti na ovom novom danu i na noćnom odmoru. Neka sve što danas učinim bude na tvoju slavu. Čuvaj me od grijeha, daj mi strpljivosti prema svima i nauči me prepoznati tvoju prisutnost u svakom trenutku. Gospo, majko moja, prati me. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Prije dnevnih poslova",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Gospodine, blagoslovi posao i dužnosti koje počinjem. Daj mi volju, pozornost i dobro raspoloženje da sve činim s ljubavlju i poštenjem i da moj trud služi dobru moje obitelji i moje braće. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Pri odlasku od kuće",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Gospodine, čuvaj moj izlazak i moj povratak. Prati me na putu, izbavi me od svake pogibli i daj da tvoj mir donesem svima koje susretnem. Anđele čuvaru, štiti me. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Prije jela",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Blagoslovi nas, Gospodine, i ove darove koje ćemo primiti od tvoje dobrote. Po Kristu Gospodinu našem. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Poslije jela",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Zahvaljujemo ti, svemogući Bože, za sva tvoja dobročinstva, ti koji živiš i kraljuješ u vijeke vjekova. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Anđeo Gospodnji",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Anđeo Gospodnji navijestio Mariji,\nR. i ona je začela po Duhu Svetomu.\nZdravo Marijo…\nV. Evo službenice Gospodnje,\nR. neka mi bude po riječi tvojoj.\nZdravo Marijo…\nV. I Riječ je tijelom postala\nR. i prebivala među nama.\nZdravo Marijo…\nV. Moli za nas, sveta Bogorodice,\nR. da dostojni postanemo obećanja Kristovih.\nPomolimo se. Milost svoju, molimo te, Gospodine, ulij u duše naše, da mi, koji smo po anđelovu navještenju spoznali utjelovljenje Krista, Sina tvoga, po muci njegovoj i križu k slavi uskrsnuća privedeni budemo. Po istom Kristu Gospodinu našem. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Kraljice neba, raduj se (Regina caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Kraljice neba, raduj se, aleluja!\nR. Jer koga si dostojna bila nositi, aleluja,\nV. uskrsnu kako reče, aleluja.\nR. Moli za nas Boga, aleluja.\nV. Raduj se i veseli, Djevice Marijo, aleluja.\nR. Jer uskrsnu Gospodin uistinu, aleluja.\nPomolimo se. Bože, koji si uskrsnućem Sina svoga, Gospodina našega Isusa Krista, svijet razveselio, daj, molimo, da po njegovoj Majci, Djevici Mariji, postignemo radosti vječnoga života. Po istom Kristu Gospodinu našem. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Večernja molitva",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Bože moj, na završetku ovoga dana zahvaljujem ti za sva dobročinstva koja sam primio od tvoje dobrote.\nTražim oproštenje za zlo koje sam učinio i za dobro koje sam propustio. Svim srcem se kajem i s tvojom milošću nakanjujem sutra biti bolji.\nČuvaj me ove noći, mene i sve koje ljubim. Daj odmor umornima, olakšanje bolesnima i vječni pokoj preminulima.\nU tvoje ruke, Gospodine, predajem duh svoj. Neka Gospa i moj anđeo čuvar bdiju nada mnom. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Dođi, Duše Sveti",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Dođi, Duše Sveti, napuni srca svojih vjernika i oganj svoje ljubavi u njima zapali.\nV. Pošalji Duha svoga i sve će biti stvoreno.\nR. I obnovit ćeš lice zemlje.\nPomolimo se. Bože, koji si srca vjernih prosvijetlio svjetlom Duha Svetoga, daj nam da u tom Duhu spoznamo što je pravo i da se njegovom utjehom vazda radujemo. Po Kristu Gospodinu našem. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Molitva za darove Duha Svetoga",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Duše Sveti, koji izlaziš od Oca i Sina, dođi i prebivaj u meni. Daj mi mudrosti da biram dobro, razumnosti da shvatim Riječ Božju, savjeta u sumnjama, jakosti u kušnjama, znanja da gledam stvari onako kako ih gleda Bog, pobožnosti da molim s ljubavlju i straha Božjega da se nikada od njega ne odvojim. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Dušo Kristova",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Dušo Kristova, posveti me.\nTijelo Kristovo, spasi me.\nKrvi Kristova, opoji me.\nVodo iz boka Kristova, operi me.\nMuko Kristova, okrijepi me.\nO dobri Isuse, usliši me.\nU rane svoje sakrij me.\nNe daj da se odijelim od tebe.\nOd zlobnog neprijatelja brani me.\nNa času smrti moje zovni me\ni reci mi da dođem k tebi,\nda te sa svetima tvojim hvalim\nu vijeke vjekova. Amen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Anđelova molitva (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Bože moj, vjerujem u te, klanjam ti se, ufam se u te i ljubim te. Molim te za oproštenje za one koji ne vjeruju, ne klanjaju se, ne ufaju se i ne ljube te."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Prije mise",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Gospodine Isuse, idem sudjelovati na svetoj misi, spomen-činu tvoje muke, smrti i uskrsnuća. Otvori moje srce da čuje tvoju Riječ, da se sjedini s tvojom žrtvom i da te primi s vjerom i ljubavlju. Odagnaj od mene rastresenost i učini da iz tvoga doma izađem sličniji tebi. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Poslije pričesti",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Gospodine Isuse, klanjam ti se prisutnomu u meni i zahvaljujem ti što si došao u moje srce. Ostani sa mnom, ojačaj moju vjeru i pomozi mi da danas živim kao tvoj učenik. Predajem ti svoj život, svoju obitelj i sve svoje nakane. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Pred Presvetim",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Gospodine Isuse, uistinu prisutan u Euharistiji, klanjam ti se i ljubim te. Evo me pred tobom, onakva kakav jesam i s onim što nosim u srcu. Pogledaj me, utješi me i nauči me ostati s tobom. Budi blagoslovljen dovijeka. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Anđele Božji, čuvaru moj",
+   "categoria": "santos_anjos",
+   "texto": "Anđele Božji, čuvaru moj, mene tebi povjerena odozgor prosvijetli, čuvaj, uzdrži i upravljaj. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Svetom Antunu",
+   "categoria": "santos_anjos",
+   "texto": "Slavni sveti Antune, prijatelju siromaha i potlačenih, ti koji si toliko ljubio Božju riječ, zauzmi se za nas kod Isusa. Isprosi nam milost koja nam je potrebna, ako je na dobro naše duše, i pomozi nam ponovno pronaći ono što smo izgubili, a osobito vjeru, mir i ljubav. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Svetom Judi Tadeju",
+   "categoria": "santos_anjos",
+   "texto": "Sveti Judo Tadeju, apostole Isusov, tebi se utječu oni koji su u velikoj nevolji. Pogledaj me u ovom teškom trenutku i iznesi Bogu moju molbu. Daj da s pouzdanjem prihvatim volju Očevu i da nikada ne izgubim nadu. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Svetom Benediktu",
+   "categoria": "santos_anjos",
+   "texto": "Slavni sveti Benedikte, oče redovnika i učitelju molitve, ti koji si učio da se ništa ne stavlja ispred ljubavi prema Kristu, čuvaj nas od zasjeda neprijatelja. Izbavi naš dom od svakoga zla i nauči nas združivati molitvu i rad, u miru i poniznosti. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Svecu dana",
+   "categoria": "santos_anjos",
+   "texto": "Dobri Bože, koji nam u svecima daješ primjere života i prijatelje na nebu, zahvaljujem ti za sveca kojega danas slavimo. Po njegovu zagovoru daj mi nasljedovati njegove kreposti i vjerno slijediti Isusa sve dok ne stignem u tvoj dom, gdje te svi sveti hvale u vijeke. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Litanije Blažene Djevice Marije",
+   "categoria": "ladainhas_louvores",
+   "texto": "Gospodine, smiluj se.\nKriste, smiluj se.\nGospodine, smiluj se.\nKriste, čuj nas.\nKriste, usliši nas.\nOče nebeski, Bože, smiluj nam se.\nSine, Otkupitelju svijeta, Bože, smiluj nam se.\nDuše Sveti, Bože, smiluj nam se.\nSveto Trojstvo, jedan Bože, smiluj nam se.\nSveta Marijo, moli za nas.\nSveta Bogorodice,\nSveta Djevo djevica,\nMajko Kristova,\nMajko Crkve,\nMajko milosrđa,\nMajko milosti Božje,\nMajko nade,\nMajko prečista,\nMajko neoskvrnjena,\nMajko nepovrijeđena,\nMajko neokaljana,\nMajko ljubezna,\nMajko divna,\nMajko dobroga savjeta,\nMajko Stvoriteljeva,\nMajko Spasiteljeva,\nDjevice razborita,\nDjevice časna,\nDjevice hvalevrijedna,\nDjevice moćna,\nDjevice milostiva,\nDjevice vjerna,\nOgledalo pravde,\nPrijestolje mudrosti,\nUzroče naše radosti,\nPosudo duhovna,\nPosudo poštovana,\nPosudo uzorna pobožnosti,\nRužo otajstvena,\nTornju Davidov,\nTornju bjelokosni,\nKućo zlatna,\nŠkrinjo zavjetna,\nVrata nebeska,\nZvijezdo jutarnja,\nZdravlje bolesnih,\nUtočište grješnika,\nUtjeho migranata,\nUtjeho žalosnih,\nPomoćnice kršćana,\nKraljice anđela,\nKraljice patrijarha,\nKraljice proroka,\nKraljice apostola,\nKraljice mučenika,\nKraljice priznavalaca,\nKraljice djevica,\nKraljice svih svetih,\nKraljice bez istočnoga grijeha začeta,\nKraljice na nebo uznesena,\nKraljice presvete krunice,\nKraljice obitelji,\nKraljice mira,\nJaganjče Božji, koji oduzimaš grijehe svijeta, oprosti nam, Gospodine.\nJaganjče Božji, koji oduzimaš grijehe svijeta, usliši nas, Gospodine.\nJaganjče Božji, koji oduzimaš grijehe svijeta, smiluj nam se.\nV. Moli za nas, sveta Bogorodice.\nR. Da dostojni postanemo obećanja Kristovih.\nPomolimo se. Daj nam, molimo, Gospodine Bože, da mi, sluge tvoje, uživamo trajno zdravlje duše i tijela te da po slavnom zagovoru Blažene Marije vazda Djevice budemo oslobođeni sadašnje žalosti i uživamo vječnu radost. Po Kristu Gospodinu našemu. Amen."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Čin pokajanja",
+   "categoria": "arrependimento_confianca",
+   "texto": "Gospodine moj Isuse Kriste, pravi Bože i čovječe, Stvoritelju i Otkupitelju moj, jer si ti to što jesi, vrhovno dobar i dostojan da te nadasve ljubim, i jer te ljubim i cijenim, žao mi je, Gospodine, svim srcem što sam te uvrijedio; žao mi je i što sam izgubio nebo i zaslužio pakao; i čvrsto odlučujem, uz pomoć tvoje božanske milosti, popraviti se i nikada te više ne uvrijediti, i ufam se da ću postići oproštenje svojih krivnji po tvom beskrajnom milosrđu. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Molitva za mir (pripisuje se svetom Franji)",
+   "categoria": "arrependimento_confianca",
+   "texto": "Gospodine, učini me oruđem svoga mira:\ngdje je mržnja, da donosim ljubav;\ngdje je uvreda, da donosim praštanje;\ngdje je nesloga, da donosim slogu;\ngdje je sumnja, da donosim vjeru;\ngdje je zabluda, da donosim istinu;\ngdje je očaj, da donosim nadu;\ngdje je žalost, da donosim radost;\ngdje je tama, da donosim svjetlo.\nO Učitelju, daj da ne tražim toliko\nda me tješe, koliko da tješim;\nda me razumiju, koliko da razumijem;\nda me ljube, koliko da ljubim.\nJer dajući primamo,\npraštajući bivamo oprošteni,\na umirući rađamo se za život vječni. Amen."
+  },
+  {
+   "id": "jesus_manso_e_humilde",
+   "titulo": "Isuse, blaga i ponizna srca",
+   "categoria": "arrependimento_confianca",
+   "texto": "Isuse, blaga i ponizna srca, učini srce naše po srcu svome."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Prije ispovijedi",
+   "categoria": "arrependimento_confianca",
+   "texto": "Gospodine, ti koji ne želiš smrt grješnika, nego da se obrati i živi, prosvijetli moju savjest da prepoznam svoje grijehe. Daj mi istinsko kajanje, hrabrost da ih iskreno ispovjedim i čvrstu odluku da više ne griješim. Pouzdajem se u tvoje milosrđe, veće od svih mojih pogrešaka. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Molitva pouzdanja",
+   "categoria": "arrependimento_confianca",
+   "texto": "Gospodine, predajem se u tvoje ruke. Ti poznaješ moje brige bolje od mene. Kad ne razumijem tvoje putove, daj mi milost da se pouzdam; kad me strah stegne, podsjeti me da si Otac i da me nikada ne ostavljaš. Neka bude volja tvoja, danas i uvijek. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "U času tjeskobe",
+   "categoria": "arrependimento_confianca",
+   "texto": "Gospodine, tjeskobno mi je i srce mi je teško. Dođi mi u pomoć, pohiti da mi pomogneš. Smiri moju dušu, daj mi snage da prebrodim ovaj čas i ne dopusti da izgubim vjeru. Majko žalosna, ostani uza me. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Vječni pokoj",
+   "categoria": "pelos_outros",
+   "texto": "V. Pokoj vječni daruj im, Gospodine,\nR. i svjetlost vječna svijetlila njima.\nV. Počivali u miru.\nR. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Za preminule",
+   "categoria": "pelos_outros",
+   "texto": "Gospodine, Bože živih, preporučujemo ti naše preminule, osobito one koji su nam bili najdraži. Oprosti im pogreške koje su učinili iz ljudske slabosti i primi ih u svoje svjetlo. Utješi one koji oplakuju njihov odlazak i čuvaj u nama nadu u uskrsnuće, kada ćemo svi biti okupljeni s tobom. Po Kristu Gospodinu našem. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Za obitelj",
+   "categoria": "pelos_outros",
+   "texto": "Gospodine, blagoslovi našu obitelj. Učini naš dom mjestom mira, oproštenja i molitve. Čuvaj one koji su blizu i one koji su daleko, iscijeli rane među nama i daj nam strpljivosti jedni s drugima. Sveta obitelji nazaretska, Isuse, Marijo i Josipe, budite nam uzor i zaštita. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Za djecu i unuke",
+   "categoria": "pelos_outros",
+   "texto": "Oče nebeski, predajem ti svoju djecu i unuke. Čuvaj ih od svakoga zla, vodi ih putem dobra i čuvaj u njima vjeru. Gdje ja ne mogu biti, budi ti. Gospo, zaogrni ih svojim plaštem. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Za bolesnike",
+   "categoria": "pelos_outros",
+   "texto": "Gospodine Isuse, koji si prošao svijetom čineći dobro i liječeći bolesne, pogledaj dobrostivo bolesnike, osobito one koje ti sada preporučujem. Daj im olakšanje u boli, strpljivost u patnji i, ako je tvoja volja, zdravlje tijela. Ojačaj one koji se brinu za njih. Gospo, zdravlje bolesnih, moli za njih. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Za starije i one koji žive sami",
+   "categoria": "pelos_outros",
+   "texto": "Gospodine, koji nikada ne ostavljaš svoju djecu, sjeti se starijih, onih koji žive sami i onih koji se osjećaju zaboravljenima. Budi im društvo, daj im hrabrosti i mir i probudi u nama brigu i zahvalnost prema onima koji su nam toliko dali. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Za papu i Crkvu",
+   "categoria": "pelos_outros",
+   "texto": "Gospodine, čuvaj svoju Crkvu. Prosvijetli i ojačaj papu, biskupe, svećenike i đakone da budu pastiri po tvom srcu. Pozovi mnoge mlade u svećeništvo i posvećeni život i učini sve nas vjernim učenicima i misionarima tvoje ljubavi. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Za mir",
+   "categoria": "pelos_outros",
+   "texto": "Gospodine, Bože mira, pogledaj svijet ranjen nasiljem i podjelama. Obrati srca, nadahni vladare da traže pravdu i utješi žrtve ratova i sukoba. Učini da ja, u svome domu i u svojoj ulici, budem netko tko gradi mir. Amen."
+  }
+ ]
+}
