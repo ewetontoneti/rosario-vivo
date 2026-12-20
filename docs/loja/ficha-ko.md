@@ -4,8 +4,7 @@
 > Fatos conferidos no código (ramo plano-13-ko): 48 orações (12 fórmulas tradicionais sem texto coreano estabelecido foram escondidas, e a oração de Aparecida saiu; ver `docs/pesquisa/ko/oracoes-ko.md`), 15 novenas
 > (com a novena dos Santos Mártires da Coreia no lugar de Aparecida, de 11 a 19 de setembro, e a da Imaculada Conceição como padroeira da Igreja na Coreia),
 > calendário litúrgico da Coreia (KR), 4 ofertas (`oferta_5/10/20/50`).
-> **Vozes: o áudio em coreano AINDA NÃO foi gerado.** O app em coreano toca as vozes em inglês (Jon e Victoria); a ficha diz isso com clareza.
-> Quando o áudio coreano existir (vozes escolhidas em `tool/audio/idiomas/ko.json`), trocar o parágrafo das vozes.
+> **Vozes:** áudio em coreano gerado em 20/12/2026 (Jason e Sunny, `tool/audio/idiomas/ko.json`).
 > Botão das leituras: abre o 매일미사 da Conferência Episcopal da Coreia (missa.cbck.or.kr/DailyMissa).
 > O app é grátis, sem anúncios, sem conta e sem assinatura. A oferta não libera nada.
 > Contagem de caracteres conferida por script (Python `len`).
@@ -34,7 +33,7 @@ Rosario Vivo: 묵주기도
 • 시작 기도, 사도 신경, 구원을 비는 기도, 마침 기도와 성모 찬송 가운데 바칠 부분을 직접 고를 수 있습니다.
 
 🎧 음성으로 함께 기도하기
-• 지금은 음성 기도가 영어로 나옵니다(남성 Jon, 여성 Victoria). 컴퓨터로 만든 목소리이며 속도를 조절할 수 있습니다. 한국어 음성은 준비 중입니다.
+• 한국어 남성 또는 여성 목소리. 컴퓨터로 만든 목소리이며 속도를 조절할 수 있습니다.
 • 화면이 꺼져 있을 때도, 이어폰으로도 들을 수 있습니다.
 • 운전 모드: 앱이 스스로 기도를 이어 가며, 글씨가 아주 크고 화면이 계속 켜져 있습니다.
 • 잠자기 모드: 화면을 어둡게 하고, 잔잔한 배경 음악(사티, 바흐, 쇼팽)을 틀 수 있으며, 끝나면 저절로 꺼집니다.
@@ -133,7 +132,7 @@ Sem repetir palavras do nome e do subtítulo.
 • 시작 기도, 사도 신경, 구원을 비는 기도, 마침 기도와 성모 찬송 가운데 바칠 부분을 직접 고를 수 있습니다.
 
 음성으로 함께 기도하기
-• 지금은 음성 기도가 영어로 나옵니다(남성 Jon, 여성 Victoria). 컴퓨터로 만든 목소리이며 속도를 조절할 수 있습니다. 한국어 음성은 준비 중입니다.
+• 한국어 남성 또는 여성 목소리. 컴퓨터로 만든 목소리이며 속도를 조절할 수 있습니다.
 • 화면이 꺼져 있을 때도, 이어폰으로도 들을 수 있습니다.
 • 운전 모드: 앱이 스스로 기도를 이어 가며, 글씨가 아주 크고 화면이 계속 켜져 있습니다.
 • 잠자기 모드: 화면을 어둡게 하고, 잔잔한 배경 음악(사티, 바흐, 쇼팽)을 틀 수 있으며, 끝나면 저절로 꺼집니다.
@@ -186,5 +185,4 @@ The app has no login. Everything is free; offerings are voluntary consumable don
 ## A fazer no envio (não feito aqui)
 - Preços das 4 ofertas na Coreia: ₩1,200 / ₩2,500 / ₩5,500 / ₩13,000 (sugestão); definir na Play Console / App Store Connect.
 - Páginas coreanas em `docs/loja/site-ko/` (`gaein-jeongbo.html`, `iyong-yakgwan.html`): publicar no site antes do envio; o app já aponta para elas.
-- Gerar o áudio em coreano (vozes em `tool/audio/idiomas/ko.json`, 3.942 caracteres) e então trocar o parágrafo das vozes nesta ficha.
 - O envio às lojas NÃO faz parte deste plano.

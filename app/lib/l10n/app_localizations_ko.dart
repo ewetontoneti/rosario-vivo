@@ -194,10 +194,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get audioEnabled => '목소리로 기도하기';
 
   @override
-  String get voiceMale => '남성 목소리 (Jon)';
+  String get voiceMale => '남성 목소리 (Jason)';
 
   @override
-  String get voiceFemale => '여성 목소리 (Victoria)';
+  String get voiceFemale => '여성 목소리 (Sunny)';
 
   @override
   String get voicePreview => '들어 보기';
@@ -230,8 +230,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get widgetToday => '오늘';
 
   @override
-  String get creditsVoices =>
-      '묵주기도 목소리: Jon과 Victoria(영어), ElevenLabs로 만들었습니다.';
+  String get creditsVoices => '묵주기도 목소리: Jason과 Sunny, ElevenLabs로 만들었습니다.';
 
   @override
   String get modeMenu => '묵주기도 모드';

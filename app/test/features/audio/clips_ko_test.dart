@@ -6,11 +6,9 @@ import 'package:rosario_vivo/features/audio/audio_prefs.dart';
 import 'package:rosario_vivo/features/audio/clips.dart';
 import 'package:rosario_vivo/features/rosary/rosary_script.dart';
 
-// As vozes em coreano ainda não foram geradas: enquanto isso o coreano
-// toca o áudio em inglês (audioPrefix 'en' em idioma_ko.dart). Quando as
-// vozes ko chegarem, trocar 'en_' por 'ko_' aqui.
+// Em coreano o áudio fica nas pastas ko_leo e ko_elena (audioPrefix 'ko').
 void main() {
-  test('clip_asset_ko_names: em coreano usa a pasta do áudio em inglês', () {
+  test('clip_asset_ko_names: em coreano a pasta é ko_leo e ko_elena', () {
     expect(
       clipAsset(
         const RosaryStep(
@@ -22,7 +20,7 @@ void main() {
         RosaryVoice.elena,
         AppLanguage.ko,
       ),
-      'assets/audio/en_elena/misterio_gloriosos_2.mp3',
+      'assets/audio/ko_elena/misterio_gloriosos_2.mp3',
     );
     expect(
       clipAsset(
@@ -30,7 +28,7 @@ void main() {
         RosaryVoice.leo,
         AppLanguage.ko,
       ),
-      'assets/audio/en_leo/ave_maria.mp3',
+      'assets/audio/ko_leo/ave_maria.mp3',
     );
   });
 
@@ -55,7 +53,7 @@ void main() {
   test('amostra de voz em coreano: arquivo existe', () {
     for (final v in RosaryVoice.values) {
       final pp = voiceSampleAsset(v, AppLanguage.ko);
-      expect(pp, 'assets/audio/en_${v.name}/gloria.mp3');
+      expect(pp, 'assets/audio/ko_${v.name}/gloria.mp3');
       expect(File(pp).existsSync(), isTrue);
     }
   });

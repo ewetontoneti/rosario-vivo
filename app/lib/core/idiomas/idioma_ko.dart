@@ -10,13 +10,13 @@ import 'idioma_novo.dart';
 /// Países de língua coreana que o app atende.
 const kKoreanCountries = {'KR'};
 
-/// As vozes em coreano ainda não foram geradas (o dono não decidiu o gasto na
-/// ElevenLabs): o áudio continua o do inglês (`audioPrefix` padrão). As
-/// vozes escolhidas estão em `tool/audio/idiomas/ko.json`.
+/// Vozes em coreano (Jason e Sunny, ElevenLabs), geradas em 20/12/2026 a
+/// partir de `tool/audio/idiomas/ko.json`.
 const idiomaKo = IdiomaNovo(
   code: 'ko',
   countries: kKoreanCountries,
   contentFolder: 'ko',
+  audioPrefix: 'ko',
   dateLocale: 'ko',
   // "12월 17일 목요일", "2026년 12월", "12월 17일 (목)".
   longDate: 'M월 d일 EEEE',
