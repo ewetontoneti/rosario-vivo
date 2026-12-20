@@ -127,7 +127,7 @@ void main() {
               // sk
               'sk' => FakeBilling.euroTips,
               // lt
-              'lt' => FakeBilling.dollarTips,
+              'lt' => FakeBilling.euroTips,
               _ => FakeBilling.dollarTips,
             },
           ),

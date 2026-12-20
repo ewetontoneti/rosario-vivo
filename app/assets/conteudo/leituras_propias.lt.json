@@ -1,1 +1,202 @@
-{}
+{
+ "LT.jurgis_matulaitis_bishop": {
+  "titulo": "Bem-aventurado Jorge Matulaitis, bispo",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Cl 1,24-28"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 39(40),2.4ab.7-8a.8b-9.10 (R. 8a.9a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-12.17-20"
+   }
+  ]
+ },
+ "LT.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "São Cirilo e São Metódio, padroeiros da Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "LT.casimir_of_poland": {
+  "titulo": "São Casimiro, padroeiro da Lituânia",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Lv 19,1-2.17-19a"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 14(15),2-3a.3bc-4ab.5 (R. 1)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Fl 3,8-14"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,9-17"
+   }
+  ]
+ },
+ "LT.catherine_of_siena_virgin": {
+  "titulo": "Santa Catarina de Sena, padroeira da Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "LT.jesus_christ_eternal_high_priest": {
+  "titulo": "Nosso Senhor Jesus Cristo, Sumo e Eterno Sacerdote",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 22,9-18 ou Hb 10,4-10"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 39(40),7-8a.8b-9.10.11 (R. 8a.9a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 26,36-42"
+   }
+  ]
+ },
+ "LT.our_lady_queen_of_families": {
+  "titulo": "Bem-aventurada Virgem Maria, Rainha das Famílias",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 61,9-11"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "1Sm 2,4-8 (R. Lc 1,47)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 2,41-52"
+   }
+  ]
+ },
+ "LT.benedict_of_nursia_abbot": {
+  "titulo": "São Bento, padroeiro da Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4.6.9.12.14-15 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "LT.bridget_of_sweden_religious": {
+  "titulo": "Santa Brígida, padroeira da Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 15(16),1-2.5.7-8.11 (R. 5a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "LT.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Santa Teresa Benedita da Cruz, padroeira da Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Os 2,16b.17b.21-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17 (R. Mt 25,6)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "LT.nativity_of_the_blessed_virgin_mary": {
+  "titulo": "Natividade da Bem-aventurada Virgem Maria (Šilinė)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Mq 5,1-4a"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 12(13),6ab.6cd (R. Is 61,10)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 8,28-30"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 1,1-16.18-23",
+    "refBreve": "Mt 1,18-23"
+   }
+  ]
+ },
+ "LT.our_lady_mother_of_mercy": {
+  "titulo": "Bem-aventurada Virgem Maria, Mãe da Misericórdia",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 9,1-3.5-6"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 112(113),1-2.3-4.5-6.7-8 (R. 2)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Gl 4,4-7"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 19,25-27"
+   }
+  ]
+ }
+}

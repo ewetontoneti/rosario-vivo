@@ -1,0 +1,802 @@
+{
+ "novenas": [
+  {
+   "id": "natal",
+   "titulo": "Kalėdų novena",
+   "festa": {
+    "mes": 12,
+    "dia": 25
+   },
+   "abertura": "Gerasis Dieve ir Tėve, šiomis dienomis ruošiame savo širdis tavo Sūnaus Jėzaus gimimui. Kaip Marija ir Juozapas, norime laukti su tikėjimu ir priimti su džiaugsmu. Atimk iš mūsų skubėjimą, triukšmą ir savimeilę, kurie užstoja tikrąją Kalėdų prasmę. Tegul mūsų namai tampa mažu Betliejumi, kuriame Jėzui atsiras vietos ir niekas neliks už durų. Amen.",
+   "dias": [
+    {
+     "tema": "Ilgas laukimas",
+     "texto": "Ištisus šimtmečius Izraelio tauta laukė pažadėtojo Gelbėtojo. Pranašai palaikė šią viltį gyvą net tremties ir gedulo metais. Izaijas skelbė, kad mergelė pagimdys sūnų ir jį vadins Emanueliu (Iz 7, 14). Dievas nepamiršta savo pažadų, net jei laukti tenka ilgai. Ir mes pažįstame laukimą: pasveikimo, vaiko sugrįžimo namo, ramybės sužeistoje šeimoje. Adventas moko nenusiminti ir laikyti žiburį degantį. Melskimės: Viešpatie, duok mums kantrybės ir vilties laukiant ir padėk atpažinti tavo atėjimą mažuose kiekvienos dienos ženkluose."
+    },
+    {
+     "tema": "Marija sako „taip“",
+     "texto": "Nazarete angelas Gabrielius aplankė paprastą jauną moterį. Dievas paprašė jos to, ko ji negalėjo iki galo suprasti: tapti Atpirkėjo Motina. Marija paklausė, apmąstė ir atsakė su pasitikėjimu: „Štai aš Viešpaties tarnaitė, tebūna man, kaip tu pasakei“ (Lk 1, 38). Šis „taip“ atvėrė Jėzui duris į pasaulį. Dievas kartais ir mūsų prašo to, ko nesuprantame: priimti permainą, rūpintis kitu žmogumi, pradėti iš naujo po netekties. Pasitikėti nereiškia viską žinoti, bet atsiduoti Tam, kuris mus myli. Melskimės: Marija, išmokyk mus kasdienybėje sakyti Dievui „taip“, net kai kelias neaiškus."
+    },
+    {
+     "tema": "Juozapas, teisus vyras",
+     "texto": "Juozapas buvo dailidė iš Nazareto, susižadėjęs su Marija. Sužinojęs, kad ji laukiasi, jis sutriko ir norėjo slapta su ja išsiskirti, kad jos neapjuodintų. Sapne angelas jam tarė, kad nebijotų parsivesti Marijos kaip savo žmonos (Mt 1, 20). Pabudęs Juozapas padarė, ko Dievas norėjo. Jis nepaliko nė vieno žodžio, bet paliko pavyzdį: saugoti, rūpintis, prisiimti atsakomybę. Jis yra pavyzdys tėvams, seneliams ir visiems, kurie ištikimai neša šeimos naštą. Melskimės: Šventasis Juozapai, padėk mums priimti Dievo planą net tada, kai jis sujaukia mūsų pačių planus."
+    },
+    {
+     "tema": "Apsilankymas pas Elzbietą",
+     "texto": "Vos išgirdusi angelo žinią, Marija iškeliavo pas savo giminaitę Elzbietą, gyvenusią Judėjos kalnuose (Lk 1, 39–56). Ji ėjo ne tam, kad ją pagerbtų, bet kad padėtų. Kai abi moterys susitiko, kūdikis Elzbietos įsčiose šoktelėjo iš džiaugsmo, o Marija užgiedojo „Didina mano siela Viešpatį“. Kur ateina Jėzus, ten gimsta džiaugsmas, o kur žmonės vieni kitiems tarnauja, ten jis yra šalia. Galbūt kas nors netoliese laukia mūsų apsilankymo, skambučio ar gero žodžio. Melskimės: Viešpatie, padaryk mus pasirengusius eiti kitų link ir dalytis tavo džiaugsmu."
+    },
+    {
+     "tema": "Kelias į Betliejų",
+     "texto": "Ciesoriaus Augusto įsakymas privertė Juozapą ir nėščią Mariją keliauti iš Nazareto į Betliejų užsirašyti (Lk 2, 1–5). Tai buvo sunkus kelių dienų kelias, be jokio užtikrintumo, kur jie apsistos. Dievas net galinguosius padarė savo plano įrankiais: Gelbėtojas gimė ten, kur buvo išpranašavęs pranašas Michėjas. Ir mūsų keliai dažnai krypsta ne taip, kaip planavome, tačiau Dievas vis tiek mus lydi. Melskimės: Viešpatie, būk su visais, kuriems tenka leistis į kelią: su keliautojais, pabėgėliais ir ieškančiais pastogės."
+    },
+    {
+     "tema": "Užeigoje nebuvo vietos",
+     "texto": "Betliejuje Marija ir Juozapas nerado vietos užeigoje (Lk 2, 7). Dievo Sūnus gimė skurde ir buvo paguldytas ėdžiose. Nuo pat pradžių Jėzus stoja šalia tų, kuriems nėra vietos: vargšų, svetimšalių, nepastebimų. Kalėdos mūsų klausia, ar mūsų širdyje ir namuose dar yra jam vietos, dažnai pagalbos reikalingo žmogaus pavidalu. Melskimės: Viešpatie Jėzau, praplėsk mūsų širdis, kad nė vienas, besibeldžiantis į mūsų duris, nebūtų atstumtas."
+    },
+    {
+     "tema": "Piemenys",
+     "texto": "Pirmieji, kuriems buvo paskelbta apie Jėzaus gimimą, buvo piemenys, paprasti žmonės, naktį laukuose saugoję savo bandas (Lk 2, 8–20). Angelas jiems tarė: nebijokite, šiandien jums gimė Gelbėtojas. Jie nedelsdami išsiruošė, rado kūdikį ėdžiose ir visiems pasakojo, ką buvo girdėję. Dievas mielai apsireiškia mažiesiems ir atviriems. Ir mes galime ateiti tokie, kokie esame, ir pasakoti kitiems, ką patyrėme. Melskimės: Viešpatie, duok mums širdį, kuri greitai klauso tavo žodžio ir dalijasi gėriu."
+    },
+    {
+     "tema": "Angelų giesmė",
+     "texto": "Šventąją naktį angelai giedojo: „Garbė Dievui aukštybėse, o žemėje ramybė jo mylimiems žmonėms“ (Lk 2, 14). Nuo tada Bažnyčia šią giesmę gieda per kiekvienas Mišias. Ramybė, kurią skelbia angelai, yra Dievo dovana, tačiau jai reikia žmonių, kurie ja gyventų: šeimoje, darbe, kaimynystėje. Kalėdos kviečia mus baigti ginčus ir žengti pirmą žingsnį į susitaikymą. Melskimės: Viešpatie, tegul tavo ramybė prasideda mumyse, kad taptume ramybės pasiuntiniais kitiems."
+    },
+    {
+     "tema": "Dievas su mumis",
+     "texto": "Vardas Emanuelis reiškia „Dievas su mumis“ (Mt 1, 23). Ėdžiose apsireiškia Dievas, kuris nelieka toli, bet tampa žmogumi: mažas, pažeidžiamas ir artimas. Jis dalijosi mūsų džiaugsmu ir vargu, mūsų alkiu, nuovargiu ir mirtimi. Todėl mes niekada nesame vieni. Baigdami šią noveną dėkojame už Įsikūnijimo dovaną ir prašome, kad Jėzus gimtų mūsų namuose, šeimose ir širdyse. Melskimės: Viešpatie Jėzau, tu esi Dievas su mumis, pasilik su mumis šiandien ir per amžius."
+    }
+   ],
+   "oracaoFinal": "Kūdikėli Jėzau, amžinasis Tėvo Sūnau, tu panorai gimti neturtingas Betliejuje, kad būtum mums artimas. Ateik ir apsigyvenk mūsų širdyse ir mūsų namuose. Laimink mūsų šeimas, ypač ligonius, senelius, vienišus ir visus, kurie šias Kalėdas sutinka su ilgesiu. Duok duonos alkstantiems ir ramybės gyvenantiems kare. Tavo Motina Marija ir tavo globėjas Juozapas tegul išmoko mus priimti tave paprastai ir nuoširdžiai. Priimk prašymą, kurį šiandien tau patikime, jei jis tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_da_porta_da_aurora",
+   "titulo": "Novena Aušros Vartų Gailestingumo Motinai",
+   "festa": {
+    "mes": 11,
+    "dia": 16
+   },
+   "abertura": "Dieve, gailestingasis Tėve, ateiname pas tave kartu su Marija, Aušros Vartų Gailestingumo Motina, kurią mūsų tauta myli ir gerbia jau daugiau kaip tris šimtmečius. Kaip piligrimai, sustojantys prie Vilniaus vartų, sustojame ir mes prie jos atvaizdo su savo džiaugsmais ir rūpesčiais. Padėk mums šias devynias dienas melstis su ja, atverti širdis tavo gailestingumui ir būti gailestingiems kitiems. Laimink mūsų šeimas, mūsų kraštą ir Bažnyčią. Amen.",
+   "dias": [
+    {
+     "tema": "Vartai, pro kuriuos einama",
+     "texto": "Vilniaus miesto sienoje stovi Aušros Vartai, o koplyčioje virš jų nuo XVII amžiaus kabo Švč. Mergelės Marijos paveikslas. Vartai yra vieta, pro kurią įeinama ir išeinama, kur sutinkami atvykstantys ir išlydimi išvykstantys. Marija stovi virš vartų tarsi motina, laukianti savo vaikų prie namų slenksčio. Jėzus sako: „Aš esu vartai; kas įeis pro mane, bus išgelbėtas“ (Jn 10, 9). Marija veda mus prie Jo. Melskimės: Gailestingumo Motina, būk su mumis kiekvieno mūsų kelio pradžioje ir pabaigoje ir vesk mus pas savo Sūnų."
+    },
+    {
+     "tema": "Gailestingumo Motina",
+     "texto": "Aušros Vartų Marija vadinama Gailestingumo Motina. Visas gailestingumas kyla iš Dievo, kuris „turtingas gailestingumu“ (Ef 2, 4). Marija, pagimdžiusi mums Jėzų, geriau už visus supranta, ką reiškia būti mylimam nepelnytai. Ji nežiūri į mus kaip teisėja, bet kaip motina, kuri žino mūsų silpnumą ir vis tiek tiki mumis. Melskimės: Marija, Gailestingumo Motina, išmelsk mums malonę patirti Dievo atleidimą ir mokėti atleisti kitiems."
+    },
+    {
+     "tema": "Sukryžiuotos rankos",
+     "texto": "Aušros Vartų paveiksle Marija pavaizduota be Kūdikio, nulenkta galva, rankas sukryžiavusi ant krūtinės. Tai nuolankumo, maldos ir visiško atsidavimo Dievui ženklas. Tokia buvo Marija, kai atsakė angelui: „Štai aš Viešpaties tarnaitė“ (Lk 1, 38). Ji nieko nelaiko sau, viską priima ir saugo širdyje. Melskimės: Marija, išmokyk mus tylos ir maldos, kad, kaip tu, priimtume Dievo valią ramia ir nuolankia širdimi."
+    },
+    {
+     "tema": "Piligrimų keliai",
+     "texto": "Per šimtmečius į Aušros Vartus ėjo ir tebeina piligrimai: vieni iš toli, kiti tiesiog pakeliui į darbą ar namo. Daugelis, eidami pro vartus, sustoja, pakelia akis į paveikslą ir sukalba trumpą maldą. Paveikslu rūpinasi karmelitai prie šalia esančios Šv. Teresės bažnyčios. Gyvenimas yra kelionė, o malda yra poilsis kelyje. Melskimės: Viešpatie, lydėk visus keliaujančius ir duok, kad mūsų gyvenimo kelias vestų pas tave."
+    },
+    {
+     "tema": "Tautos istorija ir išbandymai",
+     "texto": "Aušros Vartų Marija matė daug mūsų krašto išbandymų: karų, okupacijų, tremčių ir persekiojimų. Net sunkiausiais metais žmonės ateidavo čia melstis, kartais slapta, ir prašydavo stiprybės bei laisvės. 1927 metais paveikslas buvo vainikuotas kaip ženklas, kad tauta Marijai patiki save. Dievas neapleidžia savo vaikų, net kai atrodo, kad tamsa nesibaigia. Melskimės: Gailestingumo Motina, dėkojame tau už tavo globą per mūsų istoriją; saugok mūsų kraštą laisvėje, tiesoje ir santarvėje."
+    },
+    {
+     "tema": "Popiežių maldos",
+     "texto": "1993 metais šventasis Jonas Paulius II meldėsi Aušros Vartuose prie Gailestingumo Motinos paveikslo. 2018 metais čia meldėsi popiežius Pranciškus. Jų malda primena, kad Aušros Vartų Marija yra ne tik vienos tautos, bet visos Bažnyčios Motina. Kur meldžiasi Bažnyčios ganytojai, ten meldžiasi kartu ir visa Dievo tauta. Melskimės: Marija, globok popiežių, vyskupus ir kunigus ir padėk jiems būti gailestingais ganytojais."
+    },
+    {
+     "tema": "Šeimos po Marijos globa",
+     "texto": "Daugelis šeimų iš kartos į kartą perduoda meilę Aušros Vartų Marijai: namuose kabo jos paveikslėlis, vaikai mokomi prie jo melstis. Šeima yra pirmoji tikėjimo mokykla. Joje mokomės mylėti, atleisti, dalytis ir kartu melstis. Kanos vestuvėse Marija pastebėjo šeimos rūpestį ir tarė Jėzui: „Jie nebeturi vyno“ (Jn 2, 3). Melskimės: Gailestingumo Motina, pastebėk ir mūsų šeimų rūpesčius ir išmelsk joms vienybės, meilės ir tikėjimo."
+    },
+    {
+     "tema": "Ligoniai ir kenčiantys",
+     "texto": "Prie Aušros Vartų ateina ir tie, kurie neša sunkią naštą: ligoniai, sielvartaujantys, vieniši, netekę artimųjų. Marija pati stovėjo po kryžiumi (Jn 19, 25) ir žino, kas yra skausmas. Ji neatima kiekvieno kryžiaus, bet padeda jį nešti ir neprarasti vilties. Melskimės: Marija, paguoda kenčiančiųjų, būk šalia visų ligonių, jų šeimų ir slaugytojų; suteik jiems stiprybės, ramybės ir, jei Dievo valia, pasveikimo."
+    },
+    {
+     "tema": "Aušra po nakties",
+     "texto": "Aušra yra naujos dienos pradžia, kai naktis traukiasi ir ateina šviesa. Marija, Aušros Vartų Motina, primena, kad po kiekvienos nakties ateina rytas, nes Kristus nugalėjo tamsą. Baigdami šią noveną dėkojame už jos motinišką globą ir kartu su ja giedame: „Didina mano siela Viešpatį“ (Lk 1, 46). Melskimės: Gailestingumo Motina, padėk mums visada laukti aušros ir nešti Dievo gailestingumo šviesą kitiems."
+    }
+   ],
+   "oracaoFinal": "Aušros Vartų Gailestingumo Motina, Jėzaus Motina ir mūsų Motina, stovime prieš tave su savo džiaugsmais ir rūpesčiais. Pristatyk mūsų prašymus savo Sūnui. Globok mūsų šeimas, paguosk ligonius ir vienišus, sustiprink jaunimą tikėjime, saugok mūsų tėvynę ir suteik Bažnyčiai bei pasauliui ramybę. Išmokyk mus pasitikėti Dievo gailestingumu ir patiems būti gailestingiems. Priimk šią noveną ir išmelsk mums tai, kas tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "imaculada_conceicao",
+   "titulo": "Novena Švč. Mergelės Marijos Nekaltajam Prasidėjimui",
+   "festa": {
+    "mes": 12,
+    "dia": 8
+   },
+   "abertura": "Dieve, gailestingasis Tėve, tu paruošei savo Sūnui vertą buveinę ir nuo pat pradžios apsaugojai Mariją nuo bet kokios nuodėmės. Dėkojame tau už šią dovaną. Pažvelk į mus, gyvenančius su savo silpnumais, ir padėk mums, Marijos užtariamiems, žengti šventumo keliu. Amen.",
+   "dias": [
+    {
+     "tema": "Išrinkta nuo pradžios",
+     "texto": "Dar prieš pasaulio sukūrimą Dievas galvojo apie kiekvieną iš mūsų. Laiškas efeziečiams sako, kad Dievas išsirinko mus Kristuje, kad būtume šventi ir nepeiktini jo akivaizdoje (Ef 1, 4). Marija yra gražiausias šio išrinkimo pavyzdys. Dievas iš meilės panorėjo ir tavęs, ir manęs, su vardu ir su keliu. Melskimės: Viešpatie, padėk mums suprasti, kad esame trokštami ir mylimi, ir paruošk mus gyventi savo pašaukimu."
+    },
+    {
+     "tema": "Malonės pilnoji",
+     "texto": "Atėjęs pas Mariją, angelas Gabrielius pavadino ją ne vardu, bet tarė: „Sveika, malonėmis apdovanotoji, Viešpats su tavimi“ (Lk 1, 28). Būti malonės pilnai reiškia būti visiškai pripildytai Dievo meilės, be vietos nuodėmei. Šią pilnatvę Marija turi ne iš savęs, bet kaip Dievo dovaną dėl savo Sūnaus nuopelnų. Melskimės: Marija, malonės pilnoji, melski už mus, kad ir mūsų gyvenimas būtų pripildytas Dievo malonės."
+    },
+    {
+     "tema": "Pirmasis pažadas",
+     "texto": "Po pirmosios nuodėmės Dievas nepaliko žmogaus. Jis paskelbė, kad bus priešiškumas tarp žalčio ir moters, tarp jų palikuonių, ir kad jos palikuonis sutrins jam galvą (Pr 3, 15). Bažnyčia jau seniai šiuose žodžiuose įžvelgė pažadą apie Atpirkėją ir jo Motiną. Dievo gailestingumas senesnis už mūsų kaltę. Melskimės: Viešpatie, ačiū, kad niekada mūsų neatsisakai; padėk mums pasitikėti tavo pažadais."
+    },
+    {
+     "tema": "Bažnyčios tikėjimas",
+     "texto": "Šimtmečiais krikščionys tikėjo, kad Marija nuo pirmos savo buvimo akimirkos buvo apsaugota nuo gimtosios nuodėmės. 1854 metų gruodžio 8 dieną popiežius Pijus IX iškilmingai paskelbė tai tikėjimo tiesa. Marijos tyrumas nėra jos pačios nuopelnas, bet Dievo dovana dėl Jėzaus Kristaus, jos Atpirkėjo. Ji parodo, ką Dievo malonė gali nuveikti žmoguje. Melskimės: Viešpatie, dėkojame tau už šią paslaptį; tegul ji įkvepia mus tikėti tavo malonės galia."
+    },
+    {
+     "tema": "Tyra širdis",
+     "texto": "Jėzus sako: „Palaiminti tyraširdžiai: jie regės Dievą“ (Mt 5, 8). Tyra širdis reiškia daugiau nei vengti to, kas netyra: tai širdis su skaidriais ketinimais, be veidmainystės, be užsilikusios nuoskaudos. Tokią širdį turi Marija. Kas seka jos pavyzdžiu, mokosi tiesumo, atlaidumo ir tarnystės. Melskimės: Marija, melski už mus, kad Dievas sukurtų mumyse tyrą širdį ir kad jau dabar atpažintume jį žmonėse."
+    },
+    {
+     "tema": "Nuolanki tarnaitė",
+     "texto": "Marija, švenčiausia iš visų kūrinių, niekada neiškėlė savęs aukščiau kitų. Prieš angelą ji pasivadino „Viešpaties tarnaite“ (Lk 1, 38), o savo giesmėje išpažino, kad Dievas pažvelgė į savo tarnaitės menkumą (Lk 1, 48). Tikroji didybė pasirodo tarnaujant. Melskimės: Marija, išmokyk mus nuolankumo, kad be pavydo ir puikybės tarnautume artimui ir garbę atiduotume Dievui."
+    },
+    {
+     "tema": "Naujoji Ieva",
+     "texto": "Bažnyčios tėvai lygino Mariją su Ieva. Ieva paklausė žalčio ir atsisakė paklusti Dievui; Marija paklausė angelo ir tikėjimu atsakė „taip“. Todėl Marija vadinama naująja Ieva, Motina visų, kurie gyvena iš Dievo. Kur Ieva atnešė sumaištį, ten Marija atvėrė kelią į gyvenimą. Melskimės: Viešpatie, padėk mums kaip Marijai priimti tavo žodį ir nešti tave žmonėms."
+    },
+    {
+     "tema": "Mūsų visų Motina",
+     "texto": "Nuo kryžiaus Jėzus pamatė savo Motiną ir mylimąjį mokinį ir tarė jam: „Štai tavo motina“ (Jn 19, 27). Tą akimirką Marija priėmė visus Jėzaus mokinius kaip savo vaikus. Jos motiniška meilė neišnyko, ji ir toliau mumis rūpinasi. Kas turi motiną, tas niekada nėra vienas. Melskimės: Marija, mūsų Motina, priimk mus savo globon, ypač apleistuosius, ligonius ir visus, kurie nebeturi motinos."
+    },
+    {
+     "tema": "Vilties ženklas",
+     "texto": "Apreiškimas Jonui kalba apie didį ženklą danguje: moterį, apsisiautusią saule, su mėnuliu po kojomis ir dvylikos žvaigždžių vainiku ant galvos (Apr 12, 1). Bažnyčia šioje moteryje mato ir Marijos paveikslą. Ji yra vilties ženklas: ką Dievas padarė jai, tą jis nori užbaigti mumyse visuose. Melskimės: Nekaltai Pradėtoji, lydėk mus mūsų kelyje ir padėk pasiekti tikslą pas tavo Sūnų."
+    }
+   ],
+   "oracaoFinal": "Nekaltai pradėtoji Mergele Marija, Dievo Motina ir mūsų Motina, dėkojame tau už tavo „taip“ ir už tavo pavyzdį. Padėk mums vengti nuodėmės, rinktis gėrį ir ištikimai sekti Jėzų. Saugok mūsų šeimas, stiprink silpnuosius ir vesk mus į tikslą, kurį Dievas mums paruošė. Priimk prašymus, kuriuos tau patikime šioje novenoje, jei jie tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Novena šv. Antanui Paduviečiui",
+   "festa": {
+    "mes": 6,
+    "dia": 13
+   },
+   "abertura": "Gerasis Dieve, tu davei šventajam Antanui didelę meilę tavo žodžiui ir vargšams. Dėkojame tau už jo pavyzdį. Šias devynias dienas pažvelk į mūsų reikmes ir padėk mums, kaip jis, klausytis tavo žodžio, tarnauti vargšams ir likti ištikimiems tikėjime. Amen.",
+   "dias": [
+    {
+     "tema": "Fernandas iš Lisabonos",
+     "texto": "Antanas gimė apie 1195 metus Lisabonoje, Portugalijoje, ir per Krikštą gavo Fernando vardą. Jis kilo iš pasiturinčios šeimos ir mokėsi katedros mokykloje. Jau jaunas jis pajuto, kad Dievas jį šaukia ne turtingam ir garbingam gyvenimui, ir įstojo į augustinų kanauninkų vienuolyną. Dievas šaukia kiekvieną iš mūsų kasdienybės viduryje. Melskimės: Viešpatie, atverk mūsų širdis, kad išgirstume tavo kvietimą ir juo sektume."
+    },
+    {
+     "tema": "Kankinių drąsa",
+     "texto": "Koimbroje Fernandas susipažino su keliais pranciškonų broliais, neturtingais ir džiugiais vyrais. 1220 metais į Koimbrą buvo parvežti penkių tokių brolių kūnai; jie buvo nužudyti Maroke, nes skelbė Evangeliją. Jų liudijimas sukrėtė Fernandą. Jis paprašė priimti jį į ordiną ir pasirinko Antano vardą. Kitų pavyzdys gali suteikti drąsos, kurios patys neturėtume. Melskimės: Viešpatie, tegul šventųjų liudijimas sustiprina mūsų tikėjimą."
+    },
+    {
+     "tema": "Kai planai pasikeičia",
+     "texto": "Brolis Antanas išvyko misionieriumi į Maroką, bet ten sunkiai susirgo ir turėjo grįžti. Grįžtant audra nubloškė laivą į Siciliją. Niekas nevyko taip, kaip jis planavo. Tačiau būtent ten prasidėjo kelias, kuriuo Dievas norėjo jį vesti. Kartais mūsų sužlugę planai tampa Dievo plano pradžia. Melskimės: Viešpatie, duok mums ramybės, kai viskas klostosi ne taip, kaip norėjome, ir pasitikėjimo, kad tu vis tiek mus vedi."
+    },
+    {
+     "tema": "Paslėptas ir nuolankus",
+     "texto": "1221 metais Antanas dalyvavo dideliame brolių susirinkime Asyžiuje, kuriame buvo ir Pranciškus. Niekas jo nepažinojo ir nežinojo, ko jis buvo išmokęs. Jis buvo pasiųstas į mažą atsiskyrėlių namelį prie Montepaolo, kur meldėsi ir dirbo paprastus darbus. Paslėpti metai nėra prarasti metai. Melskimės: Viešpatie, išmokyk mus būti ištikimiems mažuose dalykuose, net jei niekas to nemato."
+    },
+    {
+     "tema": "Žodis, kuris paliečia",
+     "texto": "Per kunigystės šventimus Forli mieste trūko pamokslininko, ir vyresnieji paprašė Antaną prabilti. Visi stebėjosi jo žodžių išmintimi ir karštumu. Nuo tada jis buvo siunčiamas pamokslauti Italijoje ir Prancūzijoje, ir daugelis per jį sugrįžo į tikėjimą. Žodžiai, kylantys iš besimeldžiančios širdies, pasiekia žmones. Melskimės: Viešpatie, duok mums tiesos ir paguodos žodžių, kai kalbame apie tave."
+    },
+    {
+     "tema": "Dievo žodžio bičiulis",
+     "texto": "Antanas taip gerai pažinojo Bibliją, kad atrodė nešiojąs ją visą širdyje. Pats Pranciškus parašė jam laišką ir leido mokyti brolius teologijos, jei tik neužgestų maldos dvasia. Žinojimas be maldos lieka šaltas, malda be žinojimo gali suklysti. Todėl Bažnyčia jį gerbia kaip Bažnyčios mokytoją. Melskimės: Viešpatie, padėk mums skaityti tavo žodį ir juo gyventi, kad jis mumyse neštų vaisių."
+    },
+    {
+     "tema": "Vargšų tėvas",
+     "texto": "Antanas labai užjautė vargšus. Savo pamoksluose jis gynė žmones, kuriuos išnaudojo lupikautojai ir neteisingi rinkėjai, ir kvietė turtinguosius dalytis. Todėl netrukus atsirado „šv. Antano duonos“ paprotys, kuriuo daugelis parapijų padeda stokojantiems. Kas dalijasi, netampa vargingesnis, bet turtingesnis. Melskimės: Viešpatie, padaryk mus jautrius artimųjų vargui ir dosnius padedant."
+    },
+    {
+     "tema": "Kas buvo prarasta",
+     "texto": "Žmonės šaukiasi šventojo Antano, kad rastų pamestus daiktus. Pasakojama, kad vienas naujokas be leidimo pasiėmė šventojo psalmyną ir po jo maldos buvo paskatintas jį grąžinti. Tačiau būna ir gilesnių netekčių: tikėjimo, ramybės, vilties, pasitikėjimo. Melskimės: Šventasis Antanai, padėk mums atrasti tai, ką praradome, ypač artumą su Dievu ir su žmonėmis."
+    },
+    {
+     "tema": "Rami mirtis",
+     "texto": "Išsekintas darbo ir ligos, Antanas mirė 1231 metų birželio 13 dieną netoli Paduvos, būdamas maždaug 36 metų. Pasakojama, kad prieš pat mirtį jis tarė broliams, jog regi savo Viešpatį. Jau po metų jis buvo paskelbtas šventuoju. Šventojo mirtis nėra pabaiga, bet sugrįžimas namo. Melskimės: Viešpatie, duok mums gyvenimą, kuris priklauso tau, ir mirtį tavo ramybėje."
+    }
+   ],
+   "oracaoFinal": "Šventasis Antanai, vargšų bičiuli ir Dievo žodžio skelbėjau, tu vedei žmones pas Kristų. Melski už mus Dievą. Padėk mums klausytis jo žodžio, matyti artimųjų vargą ir atrasti tai, kas prarasta. Pristatyk mūsų prašymą Viešpačiui, jei jis tarnauja mūsų sielos išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_jose",
+   "titulo": "Novena šv. Juozapui",
+   "festa": {
+    "mes": 3,
+    "dia": 19
+   },
+   "abertura": "Šventasis Juozapai, Mergelės Marijos sužadėtini ir Jėzaus globėjau, renkamės tave savo šeimos globėju. Tu tarnavai Dievui tyliai ir ištikimai. Išmokyk mus pasitikėti Dievo planu, sąžiningai dirbti savo darbą ir rūpintis vieni kitais. Prašome tavo užtarimo. Amen.",
+   "dias": [
+    {
+     "tema": "Teisus vyras",
+     "texto": "Evangelija Juozapą apibūdina vienu žodžiu: jis buvo „teisus“ (Mt 1, 19). Biblijoje teisus yra tas, kuris gyvena pagal Dievo valią, nuoširdžiai ir gerai. Sužinojęs, kad Marija laukiasi, Juozapas nenorėjo jos viešai apjuodinti ir sumanė slapta su ja išsiskirti. Teisingumas be gerumo būtų buvęs kietas, o jis pasirinko gailestingumo kelią. Melskimės: Šventasis Juozapai, padėk mums būti teisingiems ir švelniems, ypač su tais, kurie mus nuvilia."
+    },
+    {
+     "tema": "Klusnumas Dievo sapnui",
+     "texto": "Sapne Viešpaties angelas pasakė Juozapui, kad kūdikis, kurio laukiasi Marija, yra iš Šventosios Dvasios. Pabudęs Juozapas padarė, kaip angelas jam buvo liepęs (Mt 1, 24). Jis nesiginčijo ir nekėlė sąlygų. Jo klusnumas buvo pasitikėjimas. Mums sunku paleisti savo planus, tačiau Dievas žino daugiau nei mes. Melskimės: Šventasis Juozapai, išmokyk mus pastebėti Dievo ženklus ir noriai į juos atsiliepti."
+    },
+    {
+     "tema": "Marijos sužadėtinis",
+     "texto": "Juozapas priėmė Mariją į savo namus ir gyveno su ja tyra, pagarbia ir ištikima meile. Jis buvo jos palydovas visomis valandomis: džiaugdamasis Jėzaus gimimu, keliaudamas, sunkumuose ir kasdieniame darbe. Santuoka ir kiekvienas ryšys gyvuoja ištikimybe, pagarba ir abipuse tarnyste. Melskimės: Šventasis Juozapai, laimink visas sutuoktinių poras ir šeimas ir padėk joms su meile palaikyti vieniems kitus."
+    },
+    {
+     "tema": "Tėvas Betliejuje",
+     "texto": "Juozapas atvedė Mariją į Betliejų ir ieškojo vietos Jėzaus gimimui. Jis nerado užeigos ir turėjo pasitenkinti vargana pastoge. Vis dėlto jis darė, ką galėjo, kad apsaugotų motiną ir kūdikį. Geras tėvas sukuria saugumą net sunkiomis aplinkybėmis. Melskimės: Šventasis Juozapai, melski už visus tėvus, kad galėtų suteikti vaikams apsaugą ir meilę, ir už visus, kurie neturi pastogės."
+    },
+    {
+     "tema": "Globėjas pabėgimo kelyje",
+     "texto": "Kai karalius Erodas norėjo nužudyti kūdikį, angelas sapne perspėjo Juozapą. Jis „atsikėlė, naktį pasiėmė kūdikį bei jo motiną ir pasitraukė į Egiptą“ (Mt 2, 14). Tai buvo bėgimas į svetimą kraštą, neaiškus ir pavojingas. Ir šiandien milijonai žmonių turi palikti savo tėvynę. Melskimės: Šventasis Juozapai, globok pabėgėlius ir išvarytuosius, atverk jiems duris ir širdis tų, kurie juos priima."
+    },
+    {
+     "tema": "Nazareto darbininkas",
+     "texto": "Grįžęs į Nazaretą, Juozapas savo darbu išlaikė šeimą. Žmonės Jėzų vadino „dailidės sūnumi“ (Mt 13, 55). Savo rankomis jis uždirbdavo kasdienę duoną ir mokė Jėzų amato. Darbas nėra prakeiksmas, bet mūsų orumo dalis, kai jis vyksta teisingai. Melskimės: Šventasis Juozapai, melski už visus dirbančiuosius ir už bedarbius ir padėk mums kiekvieną triūsą atlikti iš meilės."
+    },
+    {
+     "tema": "Paieškos šventykloje",
+     "texto": "Kai Jėzui buvo dvylika metų, šeima keliavo į Jeruzalę Paschos šventės. Grįždami jie pastebėjo, kad berniuko su jais nėra. Tris dienas Juozapas ir Marija su nerimu jo ieškojo ir rado jį šventykloje (Lk 2, 41–52). Net geri tėvai patiria baimę dėl savo vaikų. Melskimės: Šventasis Juozapai, padėk visiems, kurie nerimauja dėl vaiko ar yra netekę artimo žmogaus, ir neleisk mums niekada išleisti Jėzaus iš akių."
+    },
+    {
+     "tema": "Juozapo tyla",
+     "texto": "Evangelijos neužrašė nė vieno šventojo Juozapo žodžio. Jis kalbėjo savo gyvenimu: klusnumu, darbu, globa ir ištikimybe. Jo tyla nebuvo tuščia, bet pilna klausymosi ir maldos. Triukšmingame pasaulyje reikia tylos, kad išgirstume Dievo balsą. Melskimės: Šventasis Juozapai, išmokyk mus tylėti, klausytis ir daryti tai, ko Dievas nori."
+    },
+    {
+     "tema": "Bažnyčios ir geros mirties globėjas",
+     "texto": "1870 metais popiežius Pijus IX paskelbė šventąjį Juozapą visuotinės Bažnyčios globėju. Kaip jis saugojo Jėzų ir Mariją Nazarete, taip šiandien saugo Kristaus Kūną, Bažnyčią. Tikintieji jo šaukiasi ir kaip geros mirties globėjo, nes, pasak tradicijos, jis mirė Jėzaus ir Marijos akivaizdoje. Melskimės: Šventasis Juozapai, lydėk mus gyvenime ir mūsų mirties valandą."
+    }
+   ],
+   "oracaoFinal": "Šventasis Juozapai, teisus ir ištikimas vyre, tu globojai Jėzų ir Mariją. Globok ir mūsų šeimas, mūsų darbą ir Bažnyčią. Melski už visus, kurie vargsta, už ligonius ir mirštančiuosius. Pristatyk mūsų reikmes Dievui, kad, kaip tu, gyventume ištikimai ir mirtume ramybėje. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Novena šv. Judui Tadui",
+   "festa": {
+    "mes": 10,
+    "dia": 28
+   },
+   "abertura": "Viešpatie Jėzau, tu išsirinkai šventąjį Judą Tadą vienu iš dvylikos apaštalų. Dėkojame tau už jo liudijimą. Šias devynias dienas padėk mums, kaip jam, likti tvirtiems tikėjime, nenusiminti sunkumuose ir pasilikti tavo meilėje. Amen.",
+   "dias": [
+    {
+     "tema": "Pašauktas tarp Dvylikos",
+     "texto": "Jėzus visą naktį praleido maldoje, o rytą išsirinko dvylika mokinių apaštalais. Tarp jų buvo Judas, Jokūbo sūnus (Lk 6, 16), kurį Matas vadina Tadu (Mt 10, 3). Jėzus šaukia ne tik didžius ir žinomus, bet paprastus žmones tokius, kokie jie yra. Ir mes esame pašaukti. Melskimės: Viešpatie, padėk mums atsiliepti į tavo kvietimą, kaip atsiliepė apaštalai."
+    },
+    {
+     "tema": "Vardas be spindesio",
+     "texto": "Ilgą laiką šventajam Judui Tadui buvo skiriama mažai dėmesio, galbūt dėl to, kad jo vardas primena išdaviką Judą Iskarijotą. Evangelistai stengėsi juos atskirti. Vis dėlto Tadas buvo ištikimas Jėzaus draugas. Dievas matuoja ne garsumu, bet ištikimybe. Melskimės: Viešpatie, padėk mums daryti gera be plojimų ir saugok mus nuo pavydo ir tuštybės."
+    },
+    {
+     "tema": "Klausimas per Paskutinę vakarienę",
+     "texto": "Per Paskutinę vakarienę Jėzus pasakė, kad apsireikš savo mokiniams. Judas, ne Iskarijotas, paklausė: „Viešpatie, kodėl nori apsireikšti mums, o ne pasauliui?“ (Jn 14, 22). Jėzus atsakė: kas mane myli, laikysis mano žodžio, ir mano Tėvas jį mylės; mes ateisime pas jį ir apsigyvensime pas jį. Dievas gyvena ten, kur jis mylimas. Melskimės: Viešpatie, padaryk mūsų širdis savo buveine."
+    },
+    {
+     "tema": "Prisikėlimo liudytojas",
+     "texto": "Po Jėzaus mirties apaštalai iš baimės užsidarė. Tačiau Prisikėlęs jiems pasirodė ir dovanojo ramybę. Judas Tadas buvo tarp tų, kurie matė Jėzų gyvą. Su Marija ir kitais jis ištvermingai meldėsi ir gavo Šventąją Dvasią. Kas sutiko Prisikėlusįjį, iš abejojančiojo tampa liudytoju. Melskimės: Viešpatie, sustiprink mūsų tikėjimą prisikėlimu."
+    },
+    {
+     "tema": "Evangelijos pasiuntinys",
+     "texto": "Po Sekminių apaštalai išėjo skelbti Jėzaus. Pasak tradicijos, Judas Tadas pamokslavo Rytų kraštuose, dažnai kartu su šventuoju Simonu, su kuriuo Bažnyčia jį mini spalio 28 dieną. Būti misionieriumi reiškia ne tik keliauti, bet liudyti ten, kur gyveni. Melskimės: Viešpatie, padaryk mus savo meilės pasiuntiniais šeimoje, darbe ir kaimynystėje."
+    },
+    {
+     "tema": "Pasilikite Dievo meilėje",
+     "texto": "Bažnyčia šventajam Judui priskiria trumpą Naujojo Testamento laišką, pavadintą jo vardu. Jame autorius ragina krikščionis laikytis perduoto tikėjimo ir sako: „Laikykitės Dievo meilėje“ (Jud 21). Audringais laikais tikėjimas suteikia atramą. Melskimės: Viešpatie, padėk mums pasilikti tavo meilėje, kai ateina abejonės ar nuovargis."
+    },
+    {
+     "tema": "Ištikimas iki galo",
+     "texto": "Pasak tradicijos, šventasis Judas Tadas atidavė gyvybę už Kristų kaip kankinys. Smulkmenos tiksliai nežinomos, tačiau Bažnyčia visada jį gerbė kaip ištikimą apaštalą. Jis sekė Jėzų ne tik geromis dienomis, bet iki pat galo. Melskimės: Viešpatie, duok mums ištvermės likti tavo kelyje, net kai tampa sunku."
+    },
+    {
+     "tema": "Viltis sunkiose bėdose",
+     "texto": "Bėgant laikui žmonės ėmė šauktis šventojo Judo Tado beviltiškose padėtyse: sunkiai sergant, įklimpus į skolas, kilus rūpesčiams šeimoje, per bemieges naktis. Šis pamaldumas moko mus viltis net tamsoje, ne todėl, kad viskas baigsis gerai, bet todėl, kad Dievas mus laiko. Melskimės: Šventasis Judai Tadai, padėk mums neprarasti vilties ir nešk mūsų rūpesčius Dievui."
+    },
+    {
+     "tema": "Padėka ir pasitikėjimas",
+     "texto": "Baigdami šią noveną nukreipiame širdį į padėką. Kiek kartų Dievas mums jau padėjo! Daug kas lieka nepastebėta: išvengtas pavojus, laiku atėjusi pagalba, šalia buvęs žmogus. Kas dėkoja, tas pasitiki ir rytojumi. Melskimės: Viešpatie, dėkojame tau už visa, kas gera. Suteik mums malonę bet kokioje padėtyje tavimi pasitikėti."
+    }
+   ],
+   "oracaoFinal": "Šventasis Judai Tadai, apaštale ir ištikimas Jėzaus drauge, melski už mus, kurie vargo valandą ateiname pas tave. Padėk mums priimti Tėvo valią, pasilikti Dievo meilėje ir niekada neprarasti vilties. Pristatyk mūsų prašymus Dievui ir išmelsk mums ramybę. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_rita",
+   "titulo": "Novena šv. Ritai Kasietei",
+   "festa": {
+    "mes": 5,
+    "dia": 22
+   },
+   "abertura": "Dieve, tu suteikei šventajai Ritai malonę mylėti tave kaip dukrai, žmonai, motinai, našlei ir vienuolei. Dėkojame tau už jos pavyzdį. Šias devynias dienas padėk mums, kaip jai, atleisti, kurti taiką ir kančioje pasitikėti tavimi. Amen.",
+   "dias": [
+    {
+     "tema": "Vaikystė maldoje",
+     "texto": "Rita gimė apie 1381 metus Rokaporenoje, mažame kalnų kaime netoli Kasijos, Italijoje. Pasakojama, kad jos tėvai jau buvo pagyvenę ir priėmė ją kaip Dievo dovaną. Nuo mažens ji mėgo melstis. Pirmieji metai formuoja visą mūsų gyvenimą. Melskimės: Viešpatie, laimink vaikus ir visus, kurie juos augina tikėjime."
+    },
+    {
+     "tema": "Kantri žmona",
+     "texto": "Jauna Rita, to meto papročiu ir tėvų noru, ištekėjo už Paolo Mancini. Pasakojama, kad jos vyras buvo ūmus ir kartais smurtaujantis. Rita atsakė kantrybe, malda ir gerumu, ir ilgainiui jis pasikeitė. Bažnyčia niekam nepataria kęsti smurto; kam gresia pavojus, tas turi ieškoti pagalbos. Vis dėlto Ritos gerumas parodo meilės galią. Melskimės: Viešpatie, suteik visiems sutuoktiniams ramybės, kantrybės ir gyvenimo be smurto."
+    },
+    {
+     "tema": "Atsidavusi motina",
+     "texto": "Rita ir Paolo turėjo du sūnus. Ji augino juos su meile ir mokė gerbti Dievą. Kaip kiekviena motina, ji nerimavo dėl pavojų, supusių jos vaikus, ypač smurto laikais. Motinos ir tėvai neša savo vaikus maldoje. Melskimės: Viešpatie, saugok visus vaikus ir suteik tėvams išminties ir stiprybės."
+    },
+    {
+     "tema": "Išlaisvinantis atleidimas",
+     "texto": "Vieną dieną Paolo buvo nužudytas, tapęs giminių nesantaikos auka. Rita tapo našle ir be galo kentėjo. Tais laikais kerštas buvo įprastas, tačiau Rita atleido savo vyro žudikams ir bijojo, kad jos sūnūs gali keršyti. Atleidimas išlaisvina ir tą, kuris atleidžia. Melskimės: Viešpatie, duok mums jėgų atleisti ten, kur sunku, ir išgydyk mūsų žaizdas."
+    },
+    {
+     "tema": "Taikdarė",
+     "texto": "Likusi našle ir be sūnų, Rita norėjo įstoti į augustinių seserų Šv. Marijos Magdalietės vienuolyną Kasijoje. Pasakojama, kad iš pradžių ji buvo atstumta, be kita ko, dėl jos giminės priešiškumo. Ji ėmėsi taikinti, ir tada buvo priimta. Taikos kūrimas kainuoja pastangų, tačiau tai Jėzaus pavedimas. Melskimės: Viešpatie, padaryk mus žmonėmis, kurie gesina nesantaiką."
+    },
+    {
+     "tema": "Gyvenimas vienuolyne",
+     "texto": "Vienuolyne Rita apie keturiasdešimt metų gyveno maldoje, darbe ir klusnume pagal šventojo Augustino regulą. Pasakojama, kad vyresnioji norėjo ją išbandyti ir liepė laistyti sausą lazdą, ką ji ir darė be prieštaravimų. Kas kantriai paklūsta, laimi vidinę laisvę. Melskimės: Viešpatie, išmokyk mus būti ištikimiems mažuose dalykuose, net kai jie atrodo beprasmiai."
+    },
+    {
+     "tema": "Kryžiaus dyglys",
+     "texto": "Rita ypač gerbė Jėzaus kančią. Pasakojama, kad po pamokslo apie Kristaus kančią, melsdamasi prieš Nukryžiuotąjį, ji gavo žaizdą kaktoje, tarsi nuo erškėčių vainiko dyglio, ir ilgai nuo jos kentėjo. Kas susivienijęs su Nukryžiuotuoju, tas randa prasmę skausme. Melskimės: Viešpatie Jėzau, padėk mums nešti savo kryžių su pasitikėjimu ir rasti paguodą pas tave."
+    },
+    {
+     "tema": "Rožė žiemą",
+     "texto": "Pasakojama, kad Rita, jau sirgdama, paprašė giminaitės atnešti jai rožę iš tėvų namų sodo Rokaporenoje. Buvo žiema, ir vis dėlto giminaitė rado žydinčią rožę. Šis vaizdas primena, kad Dievas šaltuoju metu dovanoja vilties ženklų. Melskimės: Viešpatie, padėk mums sunkiais laikais atpažinti tavo artumo ženklus."
+    },
+    {
+     "tema": "Beviltiškų reikalų šventoji",
+     "texto": "Rita mirė 1457 metų gegužės 22 dieną Kasijos vienuolyne. Nuo tada daugelis keliauja prie jos kapo. 1900 metais popiežius Leonas XIII ją paskelbė šventąja. Žmonės ją vadina beviltiškų reikalų šventąja, nes ji pati patyrė kančią, atleidimą ir taiką. Melskimės: Šventoji Rita, melski už mus ir nešk mūsų rūpesčius Dievui, kuris visa gali."
+    }
+   ],
+   "oracaoFinal": "Šventoji Rita, žmonos, motinos, našlės ir vienuolės pavyzdy, tu atleidai ir kūrei taiką. Melski už mus Dievą, kad vargo valandą nenusimintume. Pristatyk jam mūsų reikmes, ypač tas, kurios atrodo beviltiškos, ir išmelsk mums stiprybės ir pasitikėjimo. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "nossa_senhora_das_gracas",
+   "titulo": "Novena Stebuklingojo medalikėlio Marijai",
+   "festa": {
+    "mes": 11,
+    "dia": 27
+   },
+   "abertura": "O Marija, be nuodėmės pradėtoji, melsk už mus, kurie šaukiamės tavęs. Dievo Motina ir mūsų Motina, tu patikėjai šv. Kotrynai Labouré Stebuklingąjį medalikėlį. Ateiname pas tave su savo prašymais ir padėkomis. Vesk mus pas Jėzų. Amen.",
+   "dias": [
+    {
+     "tema": "Mergaitė be motinos",
+     "texto": "Kotryna Labouré gimė 1806 metais Prancūzijoje, ūkininkų šeimoje. Kai jai buvo devyneri, mirė jos mama. Pasak pasakojimo, skausmo valandą mergaitė paėmė Marijos paveikslą ir paprašė jos būti jai motina. Kas turi Mariją už motiną, niekada nėra našlaitis. Melskimės: Marija, būk motina visiems, kurie gedi mylimo žmogaus."
+    },
+    {
+     "tema": "Motina ateina pasitikti",
+     "texto": "1830 metais jauna sesuo Kotryna Paryžiuje, Gailestingosios meilės seserų koplyčioje Bac gatvėje, regėjo Dievo Motiną. Pasak jos pasakojimo, Marija su ja kalbėjo gerumu ir patikėjo jai užduotį. Bažnyčia šiuos apsireiškimus pripažino. Dievas leidžiasi surandamas mažiesiems. Melskimės: Marija, ateik pasitikti mūsų gyvenimo ir mokyk mus pasitikėti."
+    },
+    {
+     "tema": "Rankos, pilnos malonių",
+     "texto": "1830 metų lapkričio 27 dieną šv. Kotryna regėjo Mariją ištiestomis rankomis, iš kurių sklido šviesos spinduliai. Pasak jos pasakojimo, Marija paaiškino, kad tie spinduliai yra malonės, kurias ji išprašo žmonėms, kurie jų prašo. Visa malonė ateina iš Dievo, o Marija ją perduoda savo užtarimu. Melskimės: Marija, išprašyk mums malonių, kurių labiausiai reikia."
+    },
+    {
+     "tema": "Be nuodėmės pradėtoji",
+     "texto": "Aplink Kotrynos regėtą paveikslą buvo užrašyti žodžiai: „O Marija, be nuodėmės pradėtoji, melsk už mus, kurie šaukiamės tavęs.“ Po dvidešimt ketverių metų, 1854-aisiais, Bažnyčia paskelbė Nekaltojo Prasidėjimo dogmą. Medalikėlio malda šį tikėjimą išreiškė iš anksto. Melskimės: Marija, Nekaltoji, melsk už mus, kurie ateiname pas tave."
+    },
+    {
+     "tema": "Blogis nugalėtas",
+     "texto": "Medalikėlio atvaizde Marija stovi ant žemės rutulio ir traiško gyvatės galvą. Tai primena Dievo pažadą istorijos pradžioje, kai jis paskelbė priešiškumą tarp žalčio ir moters (Pr 3, 15). Blogis stiprus, bet Kristus jį nugalėjo. Melskimės: Viešpatie, saugok mus nuo pikto ir stiprink kiekvienoje pagundoje."
+    },
+    {
+     "tema": "Prie kryžiaus",
+     "texto": "Kitoje medalikėlio pusėje yra raidė M, Marijos vardo pirmoji raidė, sujungta su kryžiumi. Šis ženklas primena, kad Marija visada buvo glaudžiai susijusi su Jėzumi, ypač Golgotoje. Evangelija sako, kad prie Jėzaus kryžiaus stovėjo jo motina (Jn 19, 25). Melskimės: Marija, padėk mums kentėjimuose likti su Jėzumi."
+    },
+    {
+     "tema": "Dvi širdys",
+     "texto": "Po raide M medalikėlyje matyti dvi širdys: Jėzaus Širdis, apjuosta erškėčiais, ir Marijos širdis, perverta kalaviju. Kalavijas primena senelio Simeono pranašystę, kad kalavijas pervers jos sielą (Lk 2, 35). Abi širdys plaka iš meilės mums. Melskimės: Jėzaus Širdie ir Marijos širdie, pasigailėkite mūsų."
+    },
+    {
+     "tema": "Dvylika žvaigždžių",
+     "texto": "Aplink raidę M ir dvi širdis yra dvylika žvaigždžių. Jos primena dvylika apaštalų, Bažnyčios pamatą, ir Apreiškimo knygos moterį su dvylikos žvaigždžių vainiku (Apr 12, 1). Marija yra Bažnyčios Motina. Melskimės: Marija, Bažnyčios Motina, globok visus, kurie seka Jėzų, ir vesk mus į vienybę."
+    },
+    {
+     "tema": "Ženklas, ne talismanas",
+     "texto": "Medalikėlis buvo nukaldintas 1832 metais ir greitai paplito per sunkią epidemiją Paryžiuje. Kadangi daug malonių buvo priskiriama Marijos užtarimui, žmonės jį pavadino Stebuklinguoju medalikėliu. Tai sakramentalija, šventas ženklas, kviečiantis melstis ir pasitikėti, o ne laimės amuletas. Kas jį nešioja, nori sekti Marija. Melskimės: Marija, padėk mums tavo ženklą gyventi pasitikėjimu ir darbais."
+    }
+   ],
+   "oracaoFinal": "O Marija, be nuodėmės pradėtoji, malonių Motina, tu mums davei savo meilės ženklą. Melsk už mus pas savo Sūnų. Globok mūsų šeimas, gydyk ligonius ir guosk nuliūdusius. Išprašyk mums malonių, kurių prašome šioje novenoje, jei jos tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_do_carmo",
+   "titulo": "Novena Karmelio kalno Mergelei Marijai",
+   "festa": {
+    "mes": 7,
+    "dia": 16
+   },
+   "abertura": "Mergele Marija, Karmelio kalno Mergele Marija, Motina ir Sese visų, kurie nori gyventi Dievo artumoje, ateiname pas tave. Mokyk mus, kaip tu, saugoti Dievo žodį širdyje ir būti ištikimiems maldoje. Lydėk mus šias devynias dienas pas savo Sūnų. Amen.",
+   "dias": [
+    {
+     "tema": "Karmelio kalnas",
+     "texto": "Karmelis yra kalnų virtinė Šventojoje Žemėje prie jūros, Biblijoje garsi savo grožiu ir kaip maldos vieta. Ten pranašas Elijas gynė tikėjimą vieninteliu tikruoju Dievu, kai tauta svyravo tarp Dievo ir stabų (1 Kar 18). Karmelis mums primena, kad mums reikia tylos ir tikėjimo vietų. Melskimės: Viešpatie, padėk mums kasdienybės skubėjime rasti vietos maldai."
+    },
+    {
+     "tema": "Mažas debesėlis",
+     "texto": "Po ilgos sausros Elijas užkopė į Karmelio viršūnę ir meldėsi, palenkęs veidą tarp kelių. Jis septynis kartus siuntė tarną pažiūrėti į jūrą. Septintą kartą tarnas pamatė iš jūros kylantį debesėlį, mažą kaip žmogaus delnas (1 Kar 18, 44), ir netrukus prapliupo lietus. Tradicija šiame debesėlyje mato Marijos, per kurią ateina Atpirkėjas, paveikslą. Melskimės: Marija, mažasis vilties debesėli, atnešk ir mums Dievo palaimą."
+    },
+    {
+     "tema": "Karmelio atsiskyrėliai",
+     "texto": "XII amžiaus pabaigoje krikščionys, įkvėpti Elijo pavyzdžio, apsigyveno Karmelio kalne kaip atsiskyrėliai. Jie gyveno maldoje ir dieną naktį apmąstė Viešpaties įstatymą. Ten jie pastatė mažą koplyčią Marijos garbei. Taip gimė karmelitų ordinas, ypatingai gerbiantis Mariją. Melskimės: Viešpatie, padėk mums likti įsišaknijusiems maldoje, kad ir kur gyventume."
+    },
+    {
+     "tema": "Marija, maldos mokytoja",
+     "texto": "Karmelitai Marijoje visada matė maldos gyvenimo pavyzdį. Evangelija sako, kad ji visa tai, kas įvyko, saugojo širdyje ir apmąstė (Lk 2, 19). Marija ne viską suprato iš karto, bet saugojo ir nešė prieš Dievą. Melstis reiškia apmąstyti Dievo veikimą gyvenime. Melskimės: Marija, mokyk mus melstis taip, kaip tu meldeisi."
+    },
+    {
+     "tema": "Marijos rūbas",
+     "texto": "Škaplierius yra karmelitų vienuolių rūbo dalis, per pečius nešiojama medžiaga. Laikui bėgant Bažnyčia leido ir pasauliečiams nešioti jį mažu pavidalu, kaip priklausymo Marijos šeimai ženklą. Pasak tradicijos, tai jos globos ženklas. Melskimės: Marija, apgaubk mus savo globa ir padėk mums sekti Jėzų."
+    },
+    {
+     "tema": "Viso gyvenimo įsipareigojimas",
+     "texto": "Škaplierius yra sakramentalija, Bažnyčios patvirtintas šventas ženklas, kuris parengia mus priimti Dievo malonę. Tai nėra amuletas ir ne automatinė išganymo garantija. Kas jį nešioja, įsipareigoja gyventi krikščionišką gyvenimą, melstis ir sekti Marija. Melskimės: Viešpatie, tegul ženklas, kurį nešiojame, tampa mūsų gyvenimo išraiška."
+    },
+    {
+     "tema": "Karmelio šventieji",
+     "texto": "Karmelio šeima padovanojo Bažnyčiai didžių šventųjų. Šv. Teresė Avilietė XVI amžiuje atnaujino karmelitų gyvenimą ir mokė, kad malda yra draugiškas pokalbis su tuo, kuris, kaip žinome, mus myli. Šv. Kryžiaus Jonas parodė kelią į vidinę vienybę su Dievu. Šv. Kūdikėlio Jėzaus Teresė pasirinko mažąjį pasitikėjimo kelią. Melskimės: Viešpatie, padėk mums iš Karmelio šventųjų išmokti melstis."
+    },
+    {
+     "tema": "Karmelio žiedas",
+     "texto": "Karmelitai Mariją vadina „Karmelio žiedu“ ir „Jūrų žvaigžde“. Žiedu, nes ji gražiausia iš visų kūrinių, visiškai tyra ir pilna malonės. Jūrų žvaigžde, nes naktį ji rodo kelią jūrininkams ir padeda pasiekti uostą. Ir mums reikia krypties gyvenimo jūroje. Melskimės: Jūrų žvaigžde, saugiai vesk mus pas Jėzų."
+    },
+    {
+     "tema": "Link tikslo",
+     "texto": "Karmelio tradicija visada patikėdavo Marijai mirties valandą ir sielų apsivalymą. Tikintieji, kurie nešioja škaplierių, prašo jos lydėti juos iki galo ir atiduoti jos Sūnui. Bažnyčia moko mus melstis ir už mirusiuosius. Melskimės: Marija, lydėk mus mirties valandą, vesk mus pas Dievą ir užtark mūsų mirusiuosius."
+    }
+   ],
+   "oracaoFinal": "Karmelio kalno Mergele Marija, Karmelio žiede ir Jūrų žvaigžde, dėkojame tau už tavo artumą. Mokyk mus melstis, globok mūsų šeimas ir vesk mus pas Jėzų. Melsk už mus ir už mūsų mirusiuosius ir išprašyk mums malonių, kurių prašome šioje novenoje, jei jos tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "nossa_senhora_de_fatima",
+   "titulo": "Novena Fatimos Mergelei Marijai",
+   "festa": {
+    "mes": 5,
+    "dia": 13
+   },
+   "abertura": "Mergele Marija, Fatimos Mergele Marija, Rožinio Karaliene, tu aplankei tris paprastus vaikus, kad pašauktum pasaulį maldai ir atsivertimui. Ateiname pas tave su savo rūpesčiais ir padėka. Mokyk mus kalbėti Rožinį ir vesk mus pas Jėzų. Amen.",
+   "dias": [
+    {
+     "tema": "Trys piemenėliai",
+     "texto": "1917 metais neturtingame Portugalijos kaime, vadinamame Fatima, avis ganė trys vaikai: dešimtmetė Liucija ir jos pusbrolis Pranciškus, devynerių, bei pusseserė Jacinta, septynerių metų. Jie nemokėjo skaityti ir buvo kilę iš paprastų šeimų. Dievas dažnai išsirenka mažuosius. Melskimės: Viešpatie, padaryk mūsų širdį paprastą, kad ji galėtų priimti tavo žinią."
+    },
+    {
+     "tema": "Nebijokite",
+     "texto": "1917 metų gegužės 13 dieną vaikai Iria slėnyje (Cova da Iria) pamatė baltai apsirengusią Moterį, šviesesnę už saulę. Pasak Liucijos pasakojimo, pirmieji jos žodžiai buvo raminantys: nebijokite. Dievo Motina pakvietė juos sugrįžti ir prašė maldos. Kas sutinka Dievą, pirmiausia patiria ramybę. Melskimės: Viešpatie, atimk iš mūsų baimes ir padėk tavimi pasitikėti."
+    },
+    {
+     "tema": "Rožinis kasdien",
+     "texto": "Per visus apsireiškimus Dievo Motina prašė kasdien kalbėti Rožinį už taiką pasaulyje ir karo pabaigą. Spalį ji prisistatė kaip Rožinio Mergelė. Rožinis yra paprasta malda, kurioje kartu su Marija apmąstome Jėzaus gyvenimą. Melskimės: Marija, mokyk mus kalbėti Rožinį iš širdies."
+    },
+    {
+     "tema": "Atsivertimas ir atgaila",
+     "texto": "Fatimos žinia kartoja Evangelijos kvietimą: atsiverskite ir tikėkite Evangelija (Mk 1, 15). Marija prašė maldos ir aukų už nusidėjėlių atsivertimą ir kad žmonės daugiau neįžeidinėtų Dievo. Atgaila reiškia vėl nukreipti širdį į Dievą ir mažomis aukomis rodyti meilę. Melskimės: Viešpatie, duok mums drąsos atsiversti ir pasiryžimo daryti gera."
+    },
+    {
+     "tema": "Nekaltoji Širdis",
+     "texto": "Fatimoje Dievo Motina kalbėjo apie savo Nekaltąją Širdį ir prašė tikinčiųjų jai pasiaukoti. Marijos širdis yra jos motiniška meilė, visiškai atsidavusi Dievui ir kupina švelnumo savo vaikams. Pasiaukoti jai reiškia patikėti save jos vadovavimui, kad ji nuvestų mus pas Jėzų. Melskimės: Marija, priimk mus į savo širdį ir vesk pas savo Sūnų."
+    },
+    {
+     "tema": "Šv. Pranciškus Marto",
+     "texto": "Pranciškus buvo ramus berniukas, mėgęs melstis vienas. Po apsireiškimų jis labiausiai norėjo paguosti Viešpatį, kurį regėjo nuliūdusį dėl pasaulio nuodėmių. Jis praleisdavo valandas prie tabernakulio. Mirė 1919 metais nuo ligos, būdamas dešimties. 2017 metais popiežius Pranciškus jį paskelbė šventuoju. Melskimės: Viešpatie, padėk mums tave guosti, kaip guodė Pranciškus, adoracija ir meile."
+    },
+    {
+     "tema": "Šv. Jacinta Marto",
+     "texto": "Jacinta buvo jauniausia iš trijų, linksma ir gyvybinga. Po apsireiškimų ji tapo labai dosni. Ji jautė gilią užuojautą nusidėjėliams, meldėsi ir aukojo už jų išgelbėjimą. Meldėsi ir už popiežių. Mirė 1920 metais, būdama devynerių, po sunkios ligos ir 2017 metais kartu su broliu buvo paskelbta šventąja. Melskimės: Viešpatie, duok mums plačią širdį visiems žmonėms."
+    },
+    {
+     "tema": "Liucija, ilga ištikimybė",
+     "texto": "Liucija gyveno daug ilgiau už savo pusbrolį ir pusseserę. Ji tapo vienuole, vėliau karmelite Koimbroje, kur gyveno maldoje iki mirties 2005 metais, sulaukusi beveik 98 metų. Iš klusnumo ji užrašė savo prisiminimus apie apsireiškimus. Ištikimybė yra ilgas kelias, einamas diena po dienos. Melskimės: Viešpatie, duok mums tvirtumo tikėjime iki galo."
+    },
+    {
+     "tema": "Ženklas ir taika",
+     "texto": "1917 metų spalio 13 dieną Iria slėnyje lyjant susirinko didžiulė minia. Daugelis liudininkų pasakojo, kad saulė tarsi sukosi ir judėjo danguje; šis įvykis sukrėtė ir tikinčiuosius, ir abejojančius. Bažnyčia apsireiškimus pripažino vertais tikėjimo, bet neįpareigoja jų priimti. Svarbiausia yra žinia: malda, atsivertimas ir taika. Melskimės: Marija, Taikos Karaliene, melsk už pasaulį."
+    }
+   ],
+   "oracaoFinal": "Fatimos Mergele Marija, Rožinio Karaliene, tu mus pašaukei maldai ir atsivertimui. Melsk už mus pas Dievą. Padėk mums kasdien kalbėti Rožinį, ieškoti taikos ir sekti tavo Sūnumi. Išprašyk mums malonių, kurių prašome šioje novenoje, jei jos tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria",
+    "salve_rainha"
+   ]
+  },
+  {
+   "id": "sagrado_coracao",
+   "titulo": "Novena Švč. Jėzaus Širdžiai",
+   "festa": {
+    "movel": "sagradoCoracao"
+   },
+   "abertura": "Viešpatie Jėzau, tu mus pamilai iki galo ir parodei mums savo atvertą Širdį. Štai mes prieš tave. Atnešame tau savo nuovargį, rūpesčius ir padėką. Mokyk mus mylėti tavo Širdimi ir padaryk mūsų širdį romią ir nuolankią kaip tavoji. Amen.",
+   "dias": [
+    {
+     "tema": "Atvertas šonas",
+     "texto": "Kai Jėzus jau buvo miręs ant kryžiaus, vienas kareivis ietimi perdūrė jam šoną, ir tuojau ištekėjo kraujo ir vandens (Jn 19, 34). Bažnyčios šventieji atvertame šone matė sakramentų šaltinį: Krikšto vandenį ir Eucharistijos kraują. Jėzaus Širdis yra jo meilės iki galo ženklas. Melskimės: Jėzaus Širdie, gyvenimo šaltini, pasigailėk mūsų."
+    },
+    {
+     "tema": "Romus ir nuolankus",
+     "texto": "Jėzus sako: ateikite pas mane visi, kurie vargstate ir esate prislėgti, ir aš jus atgaivinsiu; mokykitės iš manęs, nes aš romus ir nuolankios širdies (Mt 11, 28–29). Tai vienintelė Evangelijos vieta, kur Jėzus pats apibūdina savo Širdį: romią ir nuolankią. Pas jį galime pailsėti. Melskimės: Jėzau, romus ir nuolankios širdies, padaryk mūsų širdį panašią į tavo Širdį."
+    },
+    {
+     "tema": "Užuojauta žmonėms",
+     "texto": "Evangelija pasakoja, kad Jėzus, pamatęs minias, jų pagailo, nes jie buvo išvargę ir apleisti kaip avys be piemens (Mt 9, 36). Jėzaus Širdį jaudina žmonių kančia. Jis gydė ligonius, guodė liūdinčius ir priėmė nusidėjėlius. Melskimės: Jėzaus Širdie, pažvelk į pavargusius ir apleistuosius ir padaryk mus savo užuojautos įrankiais."
+    },
+    {
+     "tema": "Gerasis Ganytojas",
+     "texto": "Jėzus pristatė save kaip gerąjį ganytoją: gerasis ganytojas guldo gyvybę už avis (Jn 10, 11). Jis pažįsta kiekvieną avį vardu, ieško paklydusios ir neša ją ant pečių. Jėzaus Širdis plaka kiekvienam iš mūsų. Melskimės: Gerasis Ganytojau, ieškok mūsų, kai paklystame, ir parvesk namo."
+    },
+    {
+     "tema": "Tėvas, kuris bėga pasitikti",
+     "texto": "Norėdamas parodyti, kokia yra Dievo širdis, Jėzus papasakojo apie sūnų, kuris paliko namus ir viską iššvaistė. Kai jis grįžo, tėvas jį pamatė dar iš tolo, pasigailėjo, pribėgo, puolė ant kaklo ir išbučiavo (Lk 15, 20). Dievas laukia ne su priekaištais, o išskėstomis rankomis. Melskimės: Tėve, ačiū už tavo gailestingumą. Leisk mums visada sugrįžti namo."
+    },
+    {
+     "tema": "Širdis Eucharistijoje",
+     "texto": "Tą naktį, kai buvo išduotas, Jėzus paėmė duoną ir tarė: tai mano kūnas, kuris už jus atiduodamas (Lk 22, 19). Eucharistijoje Jėzaus Širdis kasdien vis iš naujo save dovanoja. Jis tikrai yra čia ir laukia tabernakulyje. Melskimės: Viešpatie Jėzau, padėk mums su meile tave priimti ir garbinti Eucharistijoje."
+    },
+    {
+     "tema": "Šv. Margarita Marija",
+     "texto": "XVII amžiuje šv. Margarita Marija Alacoque, Aplankymo seserų vienuolė Paray-le-Monial mieste Prancūzijoje, gavo apreiškimų, kuriuose Jėzus jai parodė savo Širdį, liepsnojančią meile žmonėms ir taip mažai jų mylimą. Iš to išaugo Jėzaus Širdies garbinimas, kurį Bažnyčia paskleidė. Melskimės: Viešpatie, padėk mums atsakyti į tavo meilę ir ją liudyti."
+    },
+    {
+     "tema": "Paguosti ir atlyginti",
+     "texto": "Atlyginti reiškia dovanoti meilę ten, kur buvo abejingumas, ir gerumu atstatyti tai, ką sugriovė blogis. Kai matome pasaulį, sužeistą smurto, gyvybės niekinimo ir Dievo užmiršimo, galime atsakyti malda, adoracija ir gerais darbais. Melskimės: Jėzaus Širdie, priimk mūsų mažas aukas ir padaryk jas paguoda ir išgydymu."
+    },
+    {
+     "tema": "Pasitikėjimas ir pasiaukojimas",
+     "texto": "Daug šeimų namuose turi Jėzaus Širdies paveikslą ir yra jai pasiaukojusios. Pasiaukoti reiškia sakyti: Viešpatie, šie namai tavo, mes tavo. Tai ne magiškas veiksmas, o sprendimas gyventi pagal Evangeliją. Šios novenos pabaigoje patikime save Jėzaus Širdžiai. Melskimės: Jėzau, pasitikiu tavimi."
+    }
+   ],
+   "oracaoFinal": "Švenčiausioji Jėzaus Širdie, pilna gerumo ir meilės, dėkojame tau už tavo artumą. Priimk į savo Širdį mūsų šeimas, mūsų ligonius ir visus, kurie mums patikėti. Duok mums pasitikėjimo, ramybės ir drąsos tave sekti ir išklausyk prašymus, kuriuos tau nešame šioje novenoje, jei jie tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "espirito_santo",
+   "titulo": "Novena Šventajai Dvasiai",
+   "festa": {
+    "movel": "pentecostes"
+   },
+   "abertura": "Ateik, Šventoji Dvasia, pripildyk savo tikinčiųjų širdis ir uždek jose savo meilės ugnį. Kaip apaštalai su Marija aukštutiniame kambaryje, šias devynias dienas norime vieningai melstis ir laukti tavo dovanų. Atnaujink mus ir žemės veidą. Amen.",
+   "dias": [
+    {
+     "tema": "Su Marija aukštutiniame kambaryje",
+     "texto": "Po Jėzaus žengimo į dangų apaštalai grįžo į Jeruzalę ir susirinko aukštutiniame kambaryje. Jie visi vieningai atsidėjo maldai kartu su moterimis ir Jėzaus motina Marija (Apd 1, 14). Taip prasidėjo pirmoji Bažnyčios novena. Kas laukia Dvasios, meldžiasi kartu ir pasitiki. Melskimės: Šventoji Dvasia, paruošk mus kaip Mariją tavo atėjimui."
+    },
+    {
+     "tema": "Išminties dovana",
+     "texto": "Pranašas Izaijas skelbė, kad ant Mesijo ilsėsis Viešpaties Dvasia: išminties ir supratimo, patarimo ir tvirtumo, pažinimo ir Dievo baimės Dvasia (Iz 11, 2). Bažnyčios tradicija kalba apie septynias Šventosios Dvasios dovanas. Išmintis padeda matyti dalykus Dievo akimis ir rinktis tai, kas svarbiausia. Melskimės: Šventoji Dvasia, duok mums išminties atpažinti ir pasirinkti gėrį."
+    },
+    {
+     "tema": "Supratimo dovana",
+     "texto": "Supratimo dovana padeda suprasti tikėjimo tiesas iš vidaus. Tai ne viską paaiškinti, bet suvokti gilią Dievo žodžio, sakramentų ir įvykių prasmę. Emauso mokiniai suprato Jėzų tik tada, kai jis jiems atvėrė Raštus. Melskimės: Šventoji Dvasia, atverk mūsų protą ir širdį Dievo žodžiui."
+    },
+    {
+     "tema": "Patarimo dovana",
+     "texto": "Kasdien priimame sprendimus, mažus ir didelius: ką sakyti, kaip elgtis, kokiu keliu eiti. Patarimo dovana padeda rinktis pagal Dievo valią. Ji tarsi vidinis balsas, kuris mus veda, jei jo neužgožiame. Melskimės: Šventoji Dvasia, būk mūsų patarėja abejonėse ir sprendimuose."
+    },
+    {
+     "tema": "Tvirtumo dovana",
+     "texto": "Prieš Sekmines apaštalai bijojo. Gavęs Šventąją Dvasią, Petras be baimės skelbė Jėzų miniai (Apd 2, 14). Tvirtumo dovana suteikia drąsos daryti gera, net kai tai kainuoja, ir ištverti pasipriešinimą bei išbandymus. Melskimės: Šventoji Dvasia, padaryk mus tvirtus tikėjime ir drąsius liudijime."
+    },
+    {
+     "tema": "Pažinimo dovana",
+     "texto": "Pažinimo dovana padeda matyti kūrinius ir įvykius Dievo šviesoje. Ji moko gerai naudotis pasaulio dalykais, neprisirišant prie jų, tarsi jie būtų viskas. Gamta, pinigai, darbas, sveikata yra dovanos, kurios turi vesti pas Dievą. Melskimės: Šventoji Dvasia, padėk mums matyti pasaulį kaip Dievo dovaną."
+    },
+    {
+     "tema": "Maldingumo dovana",
+     "texto": "Maldingumo dovana pažadina mumyse vaikišką meilę Dievui. Per Dvasią galime Dievą su pasitikėjimu vadinti Tėvu. Paulius rašo, kad gavome įvaikinimo Dvasią, kurioje šaukiame: Abba, Tėve! (Rom 8, 15). Melskimės: Šventoji Dvasia, mokyk mus melstis su meile ir patirti Dievą kaip Tėvą."
+    },
+    {
+     "tema": "Dievo baimės dovana",
+     "texto": "Dievo baimė nėra Dievo bijojimas. Tai mylinti pagarba to, kuris pažįsta Dievo didybę ir nenori jo įžeisti, kaip vaikas, kuris nenori nuliūdinti mylimo tėvo. Biblija sako, kad Viešpaties baimė yra išminties pradžia (Pat 9, 10). Melskimės: Šventoji Dvasia, duok mums pagarbos Dievui ir padėk jam patikti."
+    },
+    {
+     "tema": "Dvasios vaisiai",
+     "texto": "Kai mumyse gyvena Šventoji Dvasia, mūsų gyvenimas neša vaisių. Paulius juos išvardija: meilė, džiaugsmas, taika, kantrybė, malonumas, gerumas, ištikimybė, romumas, susivaldymas (Gal 5, 22–23). Iš vaisių pažįstama, ar Dvasia veikia. Šios novenos pabaigoje prašome Sekminių mūsų gyvenimui. Melskimės: Šventoji Dvasia, atnaujink mus ir leisk mumyse augti tavo vaisiams."
+    }
+   ],
+   "oracaoFinal": "Ateik, Šventoji Dvasia, tiesos Dvasia, meilės Dvasia. Pripildyk mus savo dovanų, sustiprink mūsų tikėjimą ir duok savo Bažnyčiai vienybės ir drąsos. Atnaujink mūsų šeimas, mūsų parapijas ir pasaulį. Išklausyk prašymus, kuriuos tau nešame šioje novenoje, jei jie tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_miguel",
+   "titulo": "Novena šv. arkangelui Mykolui",
+   "festa": {
+    "mes": 9,
+    "dia": 29
+   },
+   "abertura": "Visagali Dieve, tu sukūrei angelus, kad jie tave šlovintų ir tarnautų žmonių išganymui. Dėkojame tau už šv. arkangelą Mykolą ir už visus angelus, kurie mus saugo. Padėk mums šias devynias dienas likti tvirtiems kovoje su blogiu ir ištikimai tau tarnauti. Amen.",
+   "dias": [
+    {
+     "tema": "Kas kaip Dievas?",
+     "texto": "Vardas Mykolas hebrajiškai reiškia „Kas kaip Dievas?“. Tai klausimas ir kartu tikėjimo išpažinimas: niekas neprilygsta Dievui. Puikybė reiškia norėti užimti Dievo vietą ir pačiam spręsti, kas gera ir kas bloga. Nuolankumas reiškia pripažinti Dievą Dievu. Melskimės: Viešpatie, mokyk mus tave statyti aukščiau visko."
+    },
+    {
+     "tema": "Kova su blogiu",
+     "texto": "Apreiškimo knyga aprašo kovą danguje: Mykolas ir jo angelai stojo į kovą su slibinu (Apr 12, 7). Slibinas reiškia velnią, Dievo ir žmonių priešą. Bažnyčia moko, kad blogis yra tikras, bet Kristus jį nugalėjo. Melskimės: Šventasis Mykolai, padėk mums kovoti su pagunda ir sustiprink mūsų pasitikėjimą Kristumi."
+    },
+    {
+     "tema": "Dievo tautos gynėjas",
+     "texto": "Danieliaus knygoje Mykolas vadinamas didžiuoju kunigaikščiu, kuris stoja už tavo tautos vaikus (Dan 12, 1). Nuo Senojo Testamento laikų jis laikomas Dievo tautos gynėju nelaimių metu. Todėl Bažnyčia jo šaukiasi sunkią valandą. Melskimės: Šventasis Mykolai, globok Bažnyčią ir visus persekiojamuosius."
+    },
+    {
+     "tema": "Tvirtas be neapykantos",
+     "texto": "Judo laiškas pasakoja, kad arkangelas Mykolas, ginčydamasis su velniu, neištarė įžeidžiančio teismo, bet tik pasakė: tegul Viešpats tave sudraudžia (Jud 9). Kokia pamoka mums: net kovodamas su blogiu Mykolas lieka ramus ir teismą palieka Dievui. Melskimės: Viešpatie, padėk mums kovoti su blogiu, nekenčiant žmonių."
+    },
+    {
+     "tema": "Dievo tarnai",
+     "texto": "Angelai yra Dievo sukurtos dvasinės būtybės. Laiškas hebrajams juos vadina tarnaujančiomis dvasiomis, siunčiamomis padėti tiems, kurie paveldės išganymą (Hbr 1, 14). Jie nepaliaujamai garbina Dievą ir vykdo jo valią. Kas tarnauja Dievui, randa laisvę. Melskimės: Viešpatie, padėk mums tau tarnauti su angelų pasiryžimu."
+    },
+    {
+     "tema": "Šv. Gabrielius, pasiuntinys",
+     "texto": "Rugsėjo 29 dieną Bažnyčia švenčia ir arkangelus Gabrielių bei Rapolą. Gabrielius yra didžiųjų Dievo naujienų pasiuntinys. Jis paskelbė Zacharijui Jono Krikštytojo gimimą, sakydamas: aš esu Gabrielius, stovintis Dievo akivaizdoje (Lk 1, 19), o Marijai – Jėzaus gimimą. Melskimės: Šventasis Gabrieliau, padėk mums išgirsti Dievo žinią ir ją perduoti kitiems."
+    },
+    {
+     "tema": "Šv. Rapolas, palydovas",
+     "texto": "Tobito knyga pasakoja, kaip arkangelas Rapolas lydėjo jaunąjį Tobiją ilgoje kelionėje, jį saugojo, patarė ir padėjo išgydyti jo tėvo Tobito aklumą. Pabaigoje jis atskleidė: aš esu Rapolas, vienas iš septynių angelų, stovinčių prieš Dievą (Tob 12, 15). Dievas mums siunčia palydovų. Melskimės: Šventasis Rapolai, lydėk mus mūsų keliuose ir gydyk mūsų žaizdas."
+    },
+    {
+     "tema": "Angelai sargai",
+     "texto": "Jėzus sako apie vaikus: jų angelai danguje nuolat regi mano Tėvo veidą (Mt 18, 10). Bažnyčia moko, kad kiekvienas žmogus turi angelą, kuris jį saugo ir veda per gyvenimą. Daugelis iš mūsų vaikystėje išmokome maldą Angelui sargui. Melskimės: Šventasis Angele sarge, būk su manimi, saugok mane ir vesk pas Dievą."
+    },
+    {
+     "tema": "Mūsų mirties valandą",
+     "texto": "Bažnyčios tradicija visada prašė šv. Mykolo lydėti sielas mirties valandą ir nuvesti jas pas Dievą. Senojoje mirusiųjų liturgijoje buvo prašoma, kad šv. Mykolas, vėliavnešys, įvestų sielas į šventąją šviesą. Melskimės: Šventasis Mykolai, lydėk mus mirties valandą ir užtark mūsų mirusiuosius."
+    }
+   ],
+   "oracaoFinal": "Šventasis arkangele Mykolai, Dievo kovotojau ir jo tautos gynėjau, melsk už mus. Gink mus kovoje su blogiu, stiprink pagundose ir vesk pas Dievą. Šventieji angelai, Gabrieliau ir Rapolai, angelai sargai, lydėkite mus kelyje. Išklausykite šios novenos prašymus, jei jie tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "santa_teresinha",
+   "titulo": "Novena šv. Kūdikėlio Jėzaus Teresei",
+   "festa": {
+    "mes": 10,
+    "dia": 1
+   },
+   "abertura": "Dieve, mūsų Tėve, tu atskleidi mažiesiems savo karalystės paslaptis. Dėkojame tau už šv. Kūdikėlio Jėzaus Teresę. Per ją mokyk mus artintis prie tavęs su vaikišku pasitikėjimu ir iš meilės daryti mažus dienos darbus. Amen.",
+   "dias": [
+    {
+     "tema": "Šventa šeima",
+     "texto": "Teresė Martin gimė 1873 metų sausio 2 dieną Alansone, Prancūzijoje, jauniausia iš devynių vaikų, iš kurių suaugusio amžiaus sulaukė penkios mergaitės. Jos tėvai Liudvikas ir Zelija Martin buvo tikintys, darbštūs krikščionys ir vėliau patys paskelbti šventaisiais. Tikinčioje šeimoje auga tikėjimas. Melskimės: Viešpatie, laimink mūsų šeimas ir padėk perduoti tikėjimą."
+    },
+    {
+     "tema": "Skausmas ir šypsena",
+     "texto": "Kai Teresei buvo ketveri, jos mama mirė nuo vėžio. Šeima persikėlė į Lizjė, ir anksčiau linksma mergaitė tapo labai jautri ir verksminga. Dešimties metų ji sunkiai susirgo. Vėliau ji pati pasakojo, kad ją išgydė Marijos statulos šypsena. Marija guodžia bėdoje. Melskimės: Marija, Motina, gydyk mūsų žaizdas ir vėl dovanok mums džiaugsmą."
+    },
+    {
+     "tema": "Kalėdų malonė",
+     "texto": "Teresė pasakojo, kad 1886 metų Kalėdų naktį po Mišių išgirdo pavargusio tėvo pastabą apie jos dovanas. Anksčiau ji būtų verkusi. Tą naktį ji sulaikė ašaras ir linksmai priėmė dovanas. Tai ji pavadino savo atsivertimo malone. Dievas gali mus pakeisti per akimirką. Melskimės: Viešpatie, duok mums jėgų pakilti virš savo įsižeidimų."
+    },
+    {
+     "tema": "Penkiolikos į Karmelį",
+     "texto": "Teresė norėjo įstoti į Lizjė Karmelį, kur jau buvo dvi jos seserys, bet buvo per jauna. Su tėvu ji nukeliavo į Romą ir audiencijos metu paprašė popiežiaus Leono XIII leidimo. Popiežius atsakė, kad ji įstos, jei to norės Dievas. 1888 metais ji buvo priimta, būdama penkiolikos. Atkakliai prašyti yra tikėjimas. Melskimės: Viešpatie, duok mums drąsos ir kantrybės siekti norų, kurie tau patinka."
+    },
+    {
+     "tema": "Mažasis kelias",
+     "texto": "Teresė jautėsi per maža, kad taptų šventa kaip didieji šventieji. Ji atrado tai, ką pavadino „mažuoju keliu“: vaiko pasitikėjimą Tėvo glėbyje. Jai nereikėjo vienai kopti tobulumo laiptais, nes Jėzus ją pakels lyg keltuvas. Šventumas pasiekiamas visiems. Melskimės: Viešpatie, nešk mus meilės keliu, net kai esame silpni."
+    },
+    {
+     "tema": "Maži dalykai su meile",
+     "texto": "Vienuolyne Teresės gyvenimas buvo paprastas ir paslėptas: malda, darbas, bendras gyvenimas su seserimis. Ji stengėsi kiekvieną mažą gestą paversti meilės aktu: nusišypsoti ją erzinusiai seseriai, be skundo priimti tai, kas buvo nemalonu. Didelių darbų pasitaiko retai, o mažų progų būna kasdien. Melskimės: Viešpatie, mokyk mus kasdienybėje elgtis iš meilės."
+    },
+    {
+     "tema": "Misijų globėja",
+     "texto": "Įstojusi Teresė niekada nebepaliko vienuolyno, bet turėjo misionierišką širdį. Ji meldėsi ir aukojo už misionierius ir susirašinėjo su dviem kunigais tolimuose kraštuose, kuriuos rėmė malda. 1927 metais popiežius Pijus XI paskelbė ją misijų globėja. Misija vyksta ir per maldą. Melskimės: Šventoji Terese, padėk visiems, kurie skelbia Evangeliją."
+    },
+    {
+     "tema": "Tikėjimo naktis",
+     "texto": "Paskutinius pusantrų gyvenimo metų Teresė sirgo tuberkulioze ir kentė stiprius skausmus. Prie to prisidėjo didelis vidinis išbandymas: ji jautė tamsą tikėjime, tarsi dangus būtų užvertas. Vis dėlto ji pasitikėjo Dievu. Tikėjimas ne visada yra jausmas, bet ištikimybė. Melskimės: Viešpatie, būk su mumis tamsoje ir sustiprink mūsų pasitikėjimą."
+    },
+    {
+     "tema": "Daryti gera žemėje",
+     "texto": "Neilgai prieš mirtį, 1897 metų rugsėjo 30 dieną, Teresė sakė norinti savo dangų praleisti darydama gera žemėje. Todėl įsivaizduojama, kad ji beria rožių lietų, tai yra malones, ant pasaulio. Jos užrašai, išleisti knygoje „Sielos istorija“, ją išgarsino visame pasaulyje. 1925 metais ji paskelbta šventąja, 1997 metais – Bažnyčios mokytoja. Melskimės: Šventoji Terese, išberk ant mūsų rožių lietų ir vesk mus pas Dievą."
+    }
+   ],
+   "oracaoFinal": "Šventoji Kūdikėlio Jėzaus Terese, tu mokei mažojo pasitikėjimo kelio. Melsk už mus pas Dievą. Mokyk mus iš meilės daryti mažus dalykus, kentėjimus nešti su pasitikėjimu ir likti ištikimiems tikėjime. Išprašyk mums šios novenos malonių, jei jos tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  },
+  {
+   "id": "sao_francisco",
+   "titulo": "Novena šv. Pranciškui Asyžiečiui",
+   "festa": {
+    "mes": 10,
+    "dia": 4
+   },
+   "abertura": "Viešpatie Jėzau, tu pašaukei šv. Pranciškų Asyžietį sekti tavo Evangelija paprastai ir su džiaugsmu. Dėkojame tau už jo pavyzdį. Šias devynias dienas mokyk mus mylėti neturtą, kurti taiką ir gerbti visus kūrinius kaip tavo meilės dovanas. Amen.",
+   "dias": [
+    {
+     "tema": "Jaunuolis, svajojęs apie šlovę",
+     "texto": "Pranciškus gimė apie 1181 metus Asyžiuje, Italijoje, turtingo audinių pirklio šeimoje. Jaunystėje jis mėgo šventes, gražius drabužius ir draugus. Svajojo tapti riteriu ir pelnyti šlovę. Tačiau Dievas jam turėjo kitų planų. Melskimės: Viešpatie, parodyk mums, kas mūsų gyvenime iš tiesų svarbu."
+    },
+    {
+     "tema": "Atstatyk mano namus",
+     "texto": "Pirmieji gyvenimo aprašytojai pasakoja, kad Pranciškui besimeldžiant apgriuvusioje Šv. Damiano bažnytėlėje, kryžius jam prabilo: „Pranciškau, eik ir atstatyk mano namus.“ Iš pradžių jis tai suprato pažodžiui ir taisė bažnyčias. Vėliau suvokė, kad Dievo Bažnyčią sudaro gyvi žmonės. Melskimės: Viešpatie, panaudok mus savo Bažnyčiai atnaujinti."
+    },
+    {
+     "tema": "Nusirengęs prieš vyskupą",
+     "texto": "Pranciškaus tėvas įtūžo, pamatęs, kad sūnus leidžia pinigus vargšams ir bažnyčioms, ir atvedė jį pas Asyžiaus vyskupą. Visų akivaizdoje Pranciškus grąžino tėvui pinigus ir net drabužius ir pareiškė, kad nuo šiol jo Tėvas yra Dievas. Jis pasirinko neturto gyvenimą. Melskimės: Viešpatie, išlaisvink mus nuo to, kas mus pririša."
+    },
+    {
+     "tema": "Raupsuotojo apkabinimas",
+     "texto": "Savo testamente Pranciškus pasakoja, kad anksčiau jam buvo karti matyti raupsuotuosius, bet Viešpats jį nuvedė pas juos, ir jis parodė jiems gailestingumą; tai, kas atrodė karti, virto sielos ir kūno saldumu. Jis apkabino raupsuotąjį. Kas atsigręžia į kenčiančius, sutinka Kristų. Melskimės: Viešpatie, atverk mūsų akis ir širdį atstumtiesiems."
+    },
+    {
+     "tema": "Broliai Evangelijoje",
+     "texto": "Pranciškų ėmė sekti kiti jaunuoliai. Jis nenorėjo kurti didelės įstaigos, bet gyventi Evangeliją pažodžiui ir paprastai. Apie 1209 metus su pirmaisiais draugais jis nuvyko į Romą, ir popiežius Inocentas III žodžiu patvirtino jų gyvenimo būdą. Taip prasidėjo Mažesniųjų brolių ordinas. Melskimės: Viešpatie, padėk mums gyventi Evangeliją paprastai ir su džiaugsmu."
+    },
+    {
+     "tema": "Taikos pasiuntinys",
+     "texto": "Pranciškus sveikindavo žmones linkėdamas Viešpaties ramybės. Karų ir kryžiaus žygių laikais, 1219 metais, jis nuvyko į Egiptą ir beginklis susitiko su sultonu al Kamilu, kad kalbėtų apie Kristų. Gerai žinoma „Taikos malda“ jam priskiriama, bet atsirado vėliau. Taika prasideda širdyje. Melskimės: Viešpatie, padaryk mus savo taikos įrankiais."
+    },
+    {
+     "tema": "Grečio prakartėlė",
+     "texto": "1223 metų Kalėdoms Pranciškus Grečio kaime norėjo savo akimis pamatyti, kokiame skurde gimė Jėzus. Jis liepė parengti ėdžias su šienu, atvesti jautį ir asilą, o oloje buvo švenčiamos Bernelių Mišios. Taip gimė Kalėdų prakartėlės paprotys. Melskimės: Viešpatie Jėzau, padėk mums prakartėlės neturte atpažinti tavo meilę."
+    },
+    {
+     "tema": "Kristaus žaizdos",
+     "texto": "1224 metais Pranciškus pasitraukė melstis į La Vernos kalną. Ten, kaip liudijo jo draugai, jis gavo savo kūne Kristaus žaizdas: rankose, kojose ir šone. Tai buvo jo meilės Nukryžiuotajam ženklas. Melskimės: Viešpatie, padėk mums mylėti ir nešti tavo kryžių."
+    },
+    {
+     "tema": "Saulės giesmė ir sesuo mirtis",
+     "texto": "Jau sirgdamas ir beveik aklas, Pranciškus sukūrė Saulės giesmę, Dievo šlovinimą už visus kūrinius: saulę, mėnulį, žvaigždes, vėją, vandenį, ugnį, žemę. Jis juos vadino broliais ir seserimis. Pabaigoje pridėjo posmą apie „seserį mirtį“. Pranciškus mirė 1226 metų spalio 3 dieną prie Asyžiaus ir jau 1228 metais buvo paskelbtas šventuoju. Melskimės: Būk pagarbintas, Viešpatie, už visus kūrinius ir už gyvenimą, kurį mums dovanojai."
+    }
+   ],
+   "oracaoFinal": "Šventasis Pranciškau, visų kūrinių broli ir taikos pasiuntiny, tu sekei Kristumi neturte ir džiaugsme. Melsk už mus pas Dievą. Padėk mums gyventi paprastai, mylėti vargšus, saugoti kūriniją ir kurti taiką. Išprašyk mums šios novenos malonių, jei jos tarnauja mūsų išganymui. Amen.",
+   "encerramento": [
+    "pai_nosso",
+    "ave_maria",
+    "gloria"
+   ]
+  }
+ ]
+}

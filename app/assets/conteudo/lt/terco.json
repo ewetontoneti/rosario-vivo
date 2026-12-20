@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Kryžiaus ženklas",
+   "texto": "✠ Vardan Dievo – Tėvo ir Sūnaus, ir Šventosios Dvasios. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Rožinio aukojimas",
+   "texto": "Dieviškasis Jėzau, aukojame Tau šį rožinį, kurį pradedame melsti, apmąstydami mūsų atpirkimo slėpinius. Suteik mums, užtariant Mergelei Marijai, Dievo Motinai ir mūsų Motinai, dorybių, reikalingų gerai jį sukalbėti, ir malonę pelnyti šios šventos pamaldos atlaidus."
+  },
+  {
+   "id": "creio",
+   "titulo": "Tikėjimo išpažinimas",
+   "texto": "Tikiu Dievą Tėvą visagalį, dangaus ir žemės Sutvėrėją; ir į Jėzų Kristų, vienatinį jo Sūnų, mūsų Viešpatį, kuris prasidėjo iš Šventosios Dvasios, gimė iš Mergelės Marijos, kentėjo prie Poncijaus Piloto, buvo prikaltas prie kryžiaus, numiręs ir palaidotas; nužengė į pragarus; trečiąją dieną kėlėsi iš numirusių; įžengė į dangų, sėdi visagalio Dievo Tėvo dešinėje, iš ten ateis gyvųjų ir mirusiųjų teisti. Tikiu į Šventąją Dvasią, šventąją visuotinę Bažnyčią, šventųjų bendravimą, nuodėmių atleidimą, kūno iš numirusių prisikėlimą ir amžinąjį gyvenimą. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Tėve mūsų",
+   "texto": "Tėve mūsų, kuris esi danguje! Teesie šventas Tavo vardas, teateinie Tavo Karalystė, teesie Tavo valia, kaip danguje, taip ir žemėje. Kasdienės mūsų duonos duok mums šiandien ir atleisk mums mūsų kaltes, kaip ir mes atleidžiame savo kaltininkams. Ir neleisk mūsų gundyti, bet gelbėk mus nuo pikto. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Sveika, Marija",
+   "texto": "Sveika, Marija, malonės pilnoji! Viešpats su tavimi. Tu pagirta tarp moterų ir pagirtas tavo Sūnus Jėzus. Šventoji Marija, Dievo Motina, melsk už mus, nusidėjėlius, dabar ir mūsų mirties valandą. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Garbė Dievui",
+   "texto": "Garbė Dievui – Tėvui ir Sūnui, ir Šventajai Dvasiai. Kaip buvo pradžioje, dabar ir visados, ir per amžius. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mano Jėzau",
+   "texto": "O mano Jėzau, atleisk mums mūsų nuodėmes, apsaugok mus nuo pragaro ugnies, nuvesk į dangų visas sielas ir ypač tas, kurioms labiausiai reikia Tavo gailestingumo."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Padėka",
+   "texto": "Be galo dėkojame Tau, galingoji Karaliene, už gėrybes, kurias kasdien gauname iš Tavo dosnių rankų. Teikis ir toliau, ir per amžius globoti mus savo galinga apsauga, o kad dar labiau Tave pagerbtume, sveikiname Tave malda „Sveika, Karaliene“."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Sveika, Karaliene",
+   "texto": "Sveika, Karaliene, gailestingumo Motina, mūsų gyvybe, paguoda ir viltie, sveika! Tavęs šaukiamės, ištremtieji Ievos vaikai, tavęs ilgimės, verkdami ir vaitodami šiame ašarų klonyje. Todėl tu, mūsų Užtarėja, savo gailestingas akis į mus atkreipki ir Jėzų, garbingą mylimąjį Sūnų, mums po šios tremties parodyk. O geroji, o malonioji, o mieliausioji Mergele Marija!\nK. Melsk už mus, šventoji Dievo Gimdytoja!\nA. Kad taptume verti Kristaus pažadų!"
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Amžinasis Tėve",
+   "texto": "Amžinasis Tėve, aukoju Tau mieliausiojo Tavo Sūnaus, mūsų Viešpaties Jėzaus Kristaus, Kūną ir Kraują, Sielą ir Dievystę permaldauti už mūsų ir viso pasaulio nuodėmes."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Dėl skaudžios Jėzaus kančios",
+   "texto": "Dėl skaudžios Jėzaus kančios būk gailestingas mums ir visam pasauliui."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Šventas Dieve",
+   "texto": "Šventas Dieve, šventas Galingasis, šventas Amžinasis, pasigailėk mūsų ir viso pasaulio."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "Angelas apreiškia Švč. Mergelei Marijai Dievo Sūnaus įsikūnijimą",
+    "referencia": "Lk 1, 26–38"
+   },
+   {
+    "titulo": "Švč. Mergelė Marija aplanko šv. Elzbietą",
+    "referencia": "Lk 1, 39–56"
+   },
+   {
+    "titulo": "Jėzus gimsta Betliejuje",
+    "referencia": "Lk 2, 1–20"
+   },
+   {
+    "titulo": "Jėzus paaukojamas šventykloje",
+    "referencia": "Lk 2, 22–38"
+   },
+   {
+    "titulo": "Dvylikametis Jėzus randamas šventykloje",
+    "referencia": "Lk 2, 41–52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "Jėzus pakrikštijamas Jordane",
+    "referencia": "Mt 3, 13–17"
+   },
+   {
+    "titulo": "Jėzus apsireiškia Kanos vestuvėse",
+    "referencia": "Jn 2, 1–12"
+   },
+   {
+    "titulo": "Jėzus skelbia Dievo karalystę ir kviečia atsiversti",
+    "referencia": "Mk 1, 14–15"
+   },
+   {
+    "titulo": "Jėzus atsimaino ant kalno",
+    "referencia": "Lk 9, 28–36"
+   },
+   {
+    "titulo": "Jėzus įsteigia Eucharistiją",
+    "referencia": "Lk 22, 14–20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "Jėzus meldžiasi Alyvų sode",
+    "referencia": "Lk 22, 39–46"
+   },
+   {
+    "titulo": "Jėzus nuplakamas",
+    "referencia": "Jn 19, 1"
+   },
+   {
+    "titulo": "Jėzus vainikuojamas erškėčiais",
+    "referencia": "Mt 27, 27–31"
+   },
+   {
+    "titulo": "Jėzus neša kryžių į Golgotą",
+    "referencia": "Jn 19, 16–17"
+   },
+   {
+    "titulo": "Jėzus nukryžiuojamas ir miršta ant kryžiaus",
+    "referencia": "Lk 23, 33–46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "Jėzus prisikelia iš numirusių",
+    "referencia": "Mk 16, 1–8"
+   },
+   {
+    "titulo": "Jėzus įžengia į dangų",
+    "referencia": "Apd 1, 6–11"
+   },
+   {
+    "titulo": "Šventoji Dvasia nužengia ant Marijos ir apaštalų",
+    "referencia": "Apd 2, 1–4"
+   },
+   {
+    "titulo": "Švč. Mergelė Marija paimama į dangų",
+    "referencia": "Apr 12, 1"
+   },
+   {
+    "titulo": "Švč. Mergelė Marija vainikuojama dangaus ir žemės Karaliene",
+    "referencia": "Apr 12, 1–6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Džiaugsmo slėpiniai",
+  "luminosos": "Šviesos slėpiniai",
+  "dolorosos": "Kančios slėpiniai",
+  "gloriosos": "Garbės slėpiniai"
+ }
+}
