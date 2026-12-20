@@ -42,6 +42,14 @@ Padroeira do Brasil: só com o calendário `BR`. Nos outros países, 12/10 cai n
 | AR | 3º domingo de outubro | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | CR | 15 de agosto (Assunção) | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
 | PA | 8 de dezembro (Imaculada Conceição): sem convite próprio, o da Imaculada já cobre | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
+| ID | 22 de dezembro (Hari Ibu, data fixa; Decreto Presidencial nº 316/1959) | `docs/pesquisa/id/dias-especiais-id.md` |
+| VN | sem Dia das Mães civil único (8/3, 20/10 e Vu Lan lunar): sem convite de Dia das Mães | [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day); `docs/pesquisa/vi/dias-especiais-vi.md` |
+| KR | 8 de maio (어버이날, dia dos pais e das mães, data fixa oficial desde 1973) | `docs/pesquisa/ko/dias-especiais-ko.md` |
+| HU | 1º domingo de maio (Anyák napja, desde 1925) | Wikipédia em húngaro, "Anyák napja"; `docs/pesquisa/hu/dias-especiais-hu.md` |
+| NL, SR | 2º domingo de maio (BE já consta acima) | [Wikipedia NL, Moederdag](https://nl.wikipedia.org/wiki/Moederdag); SR: [Wikipedia, Mother's Day](https://en.wikipedia.org/wiki/Mother%27s_Day) |
+| HR, BA | 2º domingo de maio (BA: costume dos croatas católicos, sem fonte oficial) | [hr.wikipedia, Majčin dan](https://hr.wikipedia.org/wiki/Majčin_dan) |
+| SK | 2º domingo de maio (Deň matiek) | [teraz.sk](https://www.teraz.sk/slovensko/socialne-druha-majova-nedela-ponu/259320-clanok.html), [noviny.sk](https://www.noviny.sk/slovensko/791309-druha-majova-nedela-patri-v-kalendari-uz-viac-ako-100-rokov-dnu-matiek) |
+| LT | 1º domingo de maio (Motinos diena, lei das datas memoráveis) | Atmintinų dienų įstatymas; `docs/pesquisa/lt/dias-especiais-lt.md` |
 | GQ, ROMANO | sem data conferida: sem convite de Dia das Mães | (Wikipedia cita 2º domingo de maio para GQ; não confirmei em segunda fonte) |
 
 Pendências de conferência: GT ("só mães trabalhadoras" na Wikipedia, 10/5 é a data popular), e as fontes da Wikipedia (quase todas) deveriam ser reconfirmadas antes de uma segunda rodada de países.
@@ -52,3 +60,22 @@ Pendências de conferência: GT ("só mães trabalhadoras" na Wikipedia, 10/5 é
 ## Padroeira da Polônia (26/8)
 
 Nossa Senhora de Częstochowa (festa em 26 de agosto): convite só com o calendário `PL`, reaproveitando a mensagem da padroeira (`offeringInviteAparecida`, que em polonês já fala de Częstochowa). Em 12/10 o PL não mostra Aparecida.
+
+## Padroeiras dos 8 idiomas novos (plano 13, versão 1.8.0)
+
+Todas usam a mensagem `offeringInviteAparecida` do ARB do idioma (que já fala
+da padroeira certa) e trocam a novena e a oração de Aparecida. Detalhes e
+fontes completas em `docs/pesquisa/<código>/dias-especiais-<código>.md`.
+
+| Idioma | Padroeira | Data | Onde vale | Fonte |
+|---|---|---|---|---|
+| id | Assunção de Nossa Senhora (escolha nossa: a Indonésia não tem padroeira mariana oficial) | 15/8 | app em indonésio | decisão do projeto; o dono pode trocar |
+| vi | Đức Mẹ La Vang (sem festa litúrgica própria; peregrinação nacional na Assunção) | 15/8 | app em vietnamita, qualquer calendário | santuário nacional de La Vang; GCatholic e Vatican News vi |
+| ko | Imaculada Conceição, "한국 교회의 수호자" (nesse dia toma o lugar do convite geral da Imaculada) | 8/12 | app em coreano | missa.cbck.or.kr/DailyMissa/20261208 |
+| hu | Magyarok Nagyasszonya (Patrona Hungariae), solenidade | 8/10 | app em húngaro | Igenaptár da MKPK |
+| nl | Onze Lieve Vrouw ter Nood, Heiloo (dia de peregrinação) | 15/8 | só calendário NL | [olvternood.nl](https://www.olvternood.nl); bisdom Haarlem-Amsterdam |
+| hr | Majka Božja Bistrička, memória facultativa | 13/7 | calendários HR e BA | gcatholic.org (calendários da HBK e da BK BiH) |
+| sk | Sedembolestná Panna Mária, patrónka Slovenska, solenidade | 15/9 | app em eslovaco | [lc.kbs.sk](https://lc.kbs.sk/?den=20260915) |
+| lt | Aušros Vartų Gailestingumo Motina, solenidade | 16/11 | app em lituano | [lk.katalikai.lt](https://lk.katalikai.lt/2026/11/16) |
+
+Em nenhum desses idiomas aparece Aparecida em 12/10.
