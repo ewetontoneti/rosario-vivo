@@ -3,7 +3,6 @@ import 'dart:ui';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
-import 'package:rosario_vivo/core/idiomas/idioma_vi.dart';
 import 'package:rosario_vivo/core/locale_choice.dart';
 import 'package:rosario_vivo/features/offering/special_days.dart';
 import 'package:rosario_vivo/l10n/app_localizations_en.dart';
