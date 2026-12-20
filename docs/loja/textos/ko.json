@@ -1,12 +1,12 @@
 {
- "_nota": "Esqueleto do plano 13: textos das imagens da loja em ko (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
- "selo": "Free · No ads · No sign-up",
+ "_nota": "Coreano (plano 13): textos das imagens da loja. 'Mais de 40 orações' porque em coreano há 48 (12 escondidas e Aparecida fora); 15 novenas.",
+ "selo": "무료 · 광고 없음 · 가입 없음",
  "imagens": [
   [
    "01-hoje",
-   "Pray in peace",
-   "every day",
-   "Rosary, daily liturgy and novenas.",
+   "평화롭게 기도하세요",
+   "날마다",
+   "묵주기도, 매일 전례, 구일기도.",
    null,
    [
     14,
@@ -21,12 +21,12 @@
   ],
   [
    "03-pintura",
-   "The rosary with",
-   "sacred art",
-   "Classic paintings for every mystery.",
+   "성화와 함께 바치는",
+   "묵주기도",
+   "신비마다 고전 명화가 함께합니다.",
    [
-    "Tap to continue",
-    "Saves your place"
+    "눌러서 다음으로",
+    "멈춘 곳 기억"
    ],
    [
     18,
@@ -41,12 +41,12 @@
   ],
   [
    "02-terco",
-   "Every rosary",
-   "in one tap",
-   "Today's, the full Rosary and Divine Mercy.",
+   "모든 묵주기도를",
+   "한 번에",
+   "오늘의 신비, 전체 묵주기도, 자비의 기도.",
    [
-    "With voice",
-    "Saves your place"
+    "음성 기도",
+    "멈춘 곳 기억"
    ],
    [
     12,
@@ -61,13 +61,13 @@
   ],
   [
    "04-novenas",
-   "15 novenas",
-   "with reminders",
-   "The app remembers which day you are on.",
+   "구일기도 15가지",
+   "알림과 함께",
+   "몇째 날인지 앱이 기억합니다.",
    [
-    "St. Anthony",
-    "St. Jude",
-    "Christmas"
+    "성 안토니오",
+    "성 유다 타대오",
+    "성탄"
    ],
    [
     16,
@@ -82,12 +82,12 @@
   ],
   [
    "06-oracoes",
-   "Over 60",
-   "prayers",
-   "The traditional ones, with search.",
+   "40가지가 넘는",
+   "기도문",
+   "전통 기도문을 검색할 수 있습니다.",
    [
-    "Favorites",
-    "Large text"
+    "즐겨찾기",
+    "큰 글씨"
    ],
    [
     14,
@@ -102,12 +102,12 @@
   ],
   [
    "09-mes",
-   "The liturgy",
-   "for the whole month",
-   "The feast and color of every day.",
+   "한 달 전체의",
+   "전례",
+   "날마다 축일과 전례 색.",
    [
-    "Works offline",
-    "Your country's calendar"
+    "인터넷 없이",
+    "우리나라 전례력"
    ],
    [
     18,
@@ -122,12 +122,12 @@
   ],
   [
    "08-plano-de-vida",
-   "Your days",
-   "of prayer",
-   "A quiet calendar, no pressure.",
+   "기도로 채운",
+   "나의 날들",
+   "부담 없는 조용한 달력.",
    [
-    "Rosary",
-    "Novena"
+    "묵주기도",
+    "구일기도"
    ],
    [
     12,
@@ -142,12 +142,12 @@
   ],
   [
    "07-ofertar",
-   "Free",
-   "for everyone",
-   "Give only if you wish. It unlocks nothing.",
+   "모두에게",
+   "무료",
+   "원할 때만 후원하세요. 잠긴 기능은 없습니다.",
    [
-    "No ads",
-    "No subscription"
+    "광고 없음",
+    "구독 없음"
    ],
    [
     16,
@@ -163,8 +163,8 @@
  ],
  "destaque": [
   "Rosario Vivo",
-  "Holy Rosary with voice, daily",
-  "liturgy and novenas",
-  "Free · No ads · No sign-up"
+  "음성으로 바치는 묵주기도,",
+  "매일 전례와 구일기도",
+  "무료 · 광고 없음 · 가입 없음"
  ]
 }

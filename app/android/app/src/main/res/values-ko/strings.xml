@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="terco_widget_desc">Mystery of the day</string>
-    <string name="terco_widget_hoje">Today</string>
-    <string name="terco_widget_gozosos">Joyful Mysteries</string>
-    <string name="terco_widget_luminosos">Luminous Mysteries</string>
-    <string name="terco_widget_dolorosos">Sorrowful Mysteries</string>
-    <string name="terco_widget_gloriosos">Glorious Mysteries</string>
+    <string name="terco_widget_desc">오늘의 신비</string>
+    <string name="terco_widget_hoje">오늘</string>
+    <string name="terco_widget_gozosos">환희의 신비</string>
+    <string name="terco_widget_luminosos">빛의 신비</string>
+    <string name="terco_widget_dolorosos">고통의 신비</string>
+    <string name="terco_widget_gloriosos">영광의 신비</string>
 </resources>

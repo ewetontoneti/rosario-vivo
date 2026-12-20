@@ -1,54 +1,54 @@
 {
   "@@locale": "ko",
   "appTitle": "Rosario Vivo",
-  "tabToday": "Today",
-  "tabRosary": "Rosary",
-  "tabPrayers": "Prayers",
-  "tabMe": "Me",
-  "tabOffering": "Give",
-  "displayTitle": "Text size",
-  "displaySample": "Hail Mary, full of grace, the Lord is with thee.",
-  "decreaseFont": "Make text smaller",
-  "increaseFont": "Make text larger",
-  "themeTitle": "Theme",
-  "themeLight": "Light",
-  "themeDark": "Dark",
-  "themeSepia": "Sepia",
-  "accentTitle": "Accent color",
-  "accentManto": "Default",
-  "accentRosa": "Rose",
-  "accentVerde": "Green",
-  "accentDourado": "Gold",
-  "rosaryOptionsTitle": "Rosary settings",
-  "optOferecimento": "Offering",
-  "optAbertura": "Creed and opening prayers",
-  "optOMeuJesus": "O my Jesus (after the Glory Be)",
-  "optAgradecimento": "Thanksgiving",
-  "optSalveRainha": "Hail, Holy Queen",
-  "optAppliesNext": "Takes effect from your next rosary",
-  "rosaryToday": "Today's rosary",
-  "rosaryPray": "Pray the rosary",
-  "rosaryContinue": "Continue the rosary",
-  "rosaryRestart": "Start over",
-  "rosaryOtherTitle": "Start another rosary?",
-  "rosaryOtherBody": "You are in the middle of a rosary. If you start another, you will lose your place.",
-  "rosaryOtherConfirm": "Start another",
-  "rosaryRestartTitle": "Start from the beginning?",
-  "rosaryRestartBody": "The rosary goes back to the Sign of the Cross.",
-  "cancel": "Cancel",
-  "rosaryOthers": "Other rosaries",
-  "rosaryFull": "Full Rosary",
-  "rosaryMercy": "Chaplet of Divine Mercy",
-  "tapForNext": "Tap for the next prayer",
-  "back": "Back",
-  "backOnePrayer": "Back one prayer",
-  "close": "Close",
-  "rosaryDone": "Rosary complete",
-  "rosaryDoneText": "May Our Lady intercede for you.",
-  "backHome": "Back to start",
-  "prayAgain": "Pray again",
-  "introLabel": "Opening prayers",
-  "mysteryOrdinal": "{n, select, 1{First} 2{Second} 3{Third} 4{Fourth} other{Fifth}} {set, select, gozosos{Joyful} luminosos{Luminous} dolorosos{Sorrowful} other{Glorious}} Mystery",
+  "tabToday": "오늘",
+  "tabRosary": "묵주기도",
+  "tabPrayers": "기도문",
+  "tabMe": "나",
+  "tabOffering": "후원",
+  "displayTitle": "글자 크기",
+  "displaySample": "은총이 가득하신 마리아님, 기뻐하소서! 주님께서 함께 계시니.",
+  "decreaseFont": "글자 작게",
+  "increaseFont": "글자 크게",
+  "themeTitle": "화면 색",
+  "themeLight": "밝게",
+  "themeDark": "어둡게",
+  "themeSepia": "세피아",
+  "accentTitle": "강조 색",
+  "accentManto": "기본",
+  "accentRosa": "분홍",
+  "accentVerde": "초록",
+  "accentDourado": "금색",
+  "rosaryOptionsTitle": "묵주기도 설정",
+  "optOferecimento": "봉헌 기도",
+  "optAbertura": "사도 신경과 시작 기도",
+  "optOMeuJesus": "구원을 비는 기도 (영광송 다음)",
+  "optAgradecimento": "감사 기도",
+  "optSalveRainha": "성모 찬송",
+  "optAppliesNext": "다음 묵주기도부터 적용됩니다",
+  "rosaryToday": "오늘의 묵주기도",
+  "rosaryPray": "묵주기도 바치기",
+  "rosaryContinue": "묵주기도 이어서 하기",
+  "rosaryRestart": "처음부터 다시",
+  "rosaryOtherTitle": "다른 묵주기도를 시작할까요?",
+  "rosaryOtherBody": "지금 묵주기도를 하고 계십니다. 다른 묵주기도를 시작하면 멈춘 자리가 사라집니다.",
+  "rosaryOtherConfirm": "다른 것 시작",
+  "rosaryRestartTitle": "처음부터 다시 시작할까요?",
+  "rosaryRestartBody": "묵주기도가 성호경부터 다시 시작됩니다.",
+  "cancel": "취소",
+  "rosaryOthers": "다른 묵주기도",
+  "rosaryFull": "묵주기도 전체",
+  "rosaryMercy": "하느님 자비의 묵주기도",
+  "tapForNext": "다음 기도로 넘어가려면 화면을 누르세요",
+  "back": "뒤로",
+  "backOnePrayer": "한 기도 뒤로",
+  "close": "닫기",
+  "rosaryDone": "묵주기도를 마쳤습니다",
+  "rosaryDoneText": "성모님께서 당신을 위하여 빌어 주소서.",
+  "backHome": "처음으로",
+  "prayAgain": "다시 바치기",
+  "introLabel": "시작 기도",
+  "mysteryOrdinal": "{set, select, gozosos{환희} luminosos{빛} dolorosos{고통} other{영광}}의 신비 {n}단",
   "@mysteryOrdinal": {
     "placeholders": {
       "n": {
@@ -59,7 +59,7 @@
       }
     }
   },
-  "aveOrdinal": "Hail Mary {n}",
+  "aveOrdinal": "성모송 {n}번째",
   "@aveOrdinal": {
     "placeholders": {
       "n": {
@@ -67,7 +67,7 @@
       }
     }
   },
-  "mercyDecade": "Decade {n}",
+  "mercyDecade": "{n}단",
   "@mercyDecade": {
     "placeholders": {
       "n": {
@@ -75,7 +75,7 @@
       }
     }
   },
-  "beadOrdinal": "Bead {n}",
+  "beadOrdinal": "{n}번째 알",
   "@beadOrdinal": {
     "placeholders": {
       "n": {
@@ -83,38 +83,38 @@
       }
     }
   },
-  "churchMode": "Church mode",
-  "audioPlay": "Pray with voice",
-  "audioPause": "Pause",
-  "voiceSection": "Voice",
-  "audioEnabled": "Pray with voice",
-  "voiceMale": "Male voice (Jon)",
-  "voiceFemale": "Female voice (Victoria)",
-  "voicePreview": "Listen",
-  "speedTitle": "Prayer speed",
-  "speedHint": "Left is slower; right is faster.",
-  "sleepMusicTitle": "Music for sleep",
-  "sleepMusicHint": "Plays softly beneath the voice, in sleep mode only.",
-  "sleepTrack1": "Gymnopédie No. 1 – Satie",
-  "sleepTrack2": "Prelude in C major – Bach",
-  "sleepTrack3": "Nocturne in E minor (posthumous) – Chopin",
-  "voicesGenerated": "The voices are computer-generated.",
-  "creditsVoices": "Rosary voices: Jon and Victoria, generated with ElevenLabs.",
-  "modeMenu": "Rosary modes",
-  "modeNormal": "Normal mode",
-  "modeCar": "Car mode",
-  "modeSleep": "Sleep mode",
-  "rankSolemnity": "Solemnity",
-  "rankFeast": "Feast",
-  "rankMemorial": "Memorial",
-  "rankOptional": "Optional Memorial",
-  "seasonAdvent": "Advent",
-  "seasonChristmas": "Christmas Time",
-  "seasonOrdinary": "Ordinary Time",
-  "seasonLent": "Lent",
-  "seasonTriduum": "Paschal Triduum",
-  "seasonEaster": "Easter Time",
-  "seasonWeek": "Week {n}",
+  "churchMode": "성당 모드",
+  "audioPlay": "목소리로 기도하기",
+  "audioPause": "일시 정지",
+  "voiceSection": "목소리",
+  "audioEnabled": "목소리로 기도하기",
+  "voiceMale": "남성 목소리 (Jason)",
+  "voiceFemale": "여성 목소리 (Sunny)",
+  "voicePreview": "들어 보기",
+  "speedTitle": "기도 속도",
+  "speedHint": "왼쪽은 느리게, 오른쪽은 빠르게.",
+  "sleepMusicTitle": "잠들 때 음악",
+  "sleepMusicHint": "목소리 아래에서 잔잔하게 흐르며, 잠자기 모드에서만 나옵니다.",
+  "sleepTrack1": "짐노페디 1번 — 사티",
+  "sleepTrack2": "전주곡 다장조 — 바흐",
+  "sleepTrack3": "야상곡 마단조 (유작) — 쇼팽",
+  "voicesGenerated": "목소리는 컴퓨터로 만든 것입니다.",
+  "creditsVoices": "묵주기도 목소리: Jason과 Sunny, ElevenLabs로 만들었습니다.",
+  "modeMenu": "묵주기도 모드",
+  "modeNormal": "일반 모드",
+  "modeCar": "운전 모드",
+  "modeSleep": "잠자기 모드",
+  "rankSolemnity": "대축일",
+  "rankFeast": "축일",
+  "rankMemorial": "기념일",
+  "rankOptional": "선택 기념일",
+  "seasonAdvent": "대림 시기",
+  "seasonChristmas": "성탄 시기",
+  "seasonOrdinary": "연중 시기",
+  "seasonLent": "사순 시기",
+  "seasonTriduum": "파스카 성삼일",
+  "seasonEaster": "부활 시기",
+  "seasonWeek": "{n}주간",
   "@seasonWeek": {
     "placeholders": {
       "n": {
@@ -122,7 +122,7 @@
       }
     }
   },
-  "sundayCycle": "Year {c}",
+  "sundayCycle": "{c, select, A{가} B{나} C{다} other{다}}해",
   "@sundayCycle": {
     "placeholders": {
       "c": {
@@ -130,7 +130,7 @@
       }
     }
   },
-  "weekdayCycle": "Year {n, select, 1{I} other{II}}",
+  "weekdayCycle": "{n, select, 1{홀수} other{짝수}}해",
   "@weekdayCycle": {
     "placeholders": {
       "n": {
@@ -138,11 +138,11 @@
       }
     }
   },
-  "readingFirst": "First Reading",
-  "readingPsalm": "Psalm",
-  "readingSecond": "Second Reading",
-  "readingGospel": "Gospel",
-  "readingShort": "short form: {ref}",
+  "readingFirst": "제1독서",
+  "readingPsalm": "화답 시편",
+  "readingSecond": "제2독서",
+  "readingGospel": "복음",
+  "readingShort": "짧은 형식: {ref}",
   "@readingShort": {
     "placeholders": {
       "ref": {
@@ -150,7 +150,7 @@
       }
     }
   },
-  "optionalMemorials": "Optional Memorial: {names}",
+  "optionalMemorials": "선택 기념일: {names}",
   "@optionalMemorials": {
     "placeholders": {
       "names": {
@@ -158,7 +158,7 @@
       }
     }
   },
-  "colorLabel": "Liturgical color: {color, select, green{green} red{red} purple{purple} rose{rose} other{white}}",
+  "colorLabel": "전례 색깔: {color, select, green{녹색} red{홍색} purple{보라색} rose{장미색} other{백색}}",
   "@colorLabel": {
     "placeholders": {
       "color": {
@@ -166,17 +166,17 @@
       }
     }
   },
-  "readOnCnbb": "Read the day's readings online",
-  "linkFailed": "The website could not be opened.",
-  "nextDays": "Coming days",
-  "liturgyToday": "Today's liturgy",
-  "creditsCalendar": "Calendar calculated with romcal (MIT license).",
-  "creditsReadings": "Reading references checked against malbq/lectionary and LiturgicalCalendarAPI.",
-  "searchPrayers": "Search prayers",
-  "noPrayerFound": "No prayers found.",
-  "favorites": "Favorites",
-  "prayerNotFound": "Prayer not found.",
-  "addFavorite": "Mark {title} as a favorite",
+  "readOnCnbb": "매일미사에서 독서 읽기",
+  "linkFailed": "사이트를 열 수 없습니다.",
+  "nextDays": "다음 날들",
+  "liturgyToday": "오늘의 전례",
+  "creditsCalendar": "전례력은 romcal(MIT 라이선스)을 바탕으로 계산했습니다.",
+  "creditsReadings": "독서 구절은 malbq/lectionary와 LiturgicalCalendarAPI로 대조했습니다.",
+  "searchPrayers": "기도문 찾기",
+  "noPrayerFound": "찾는 기도문이 없습니다.",
+  "favorites": "즐겨찾기",
+  "prayerNotFound": "기도문을 찾을 수 없습니다.",
+  "addFavorite": "{title}을(를) 즐겨찾기에 추가",
   "@addFavorite": {
     "placeholders": {
       "title": {
@@ -184,7 +184,7 @@
       }
     }
   },
-  "removeFavorite": "Remove {title} from favorites",
+  "removeFavorite": "{title}을(를) 즐겨찾기에서 빼기",
   "@removeFavorite": {
     "placeholders": {
       "title": {
@@ -192,9 +192,9 @@
       }
     }
   },
-  "novenas": "Novenas",
-  "novenaStart": "Start the novena",
-  "novenaDayOf": "Day {n} of 9",
+  "novenas": "구일기도",
+  "novenaStart": "구일기도 시작하기",
+  "novenaDayOf": "{n}일째 (9일 중)",
   "@novenaDayOf": {
     "placeholders": {
       "n": {
@@ -202,7 +202,7 @@
       }
     }
   },
-  "novenaPrayedDay": "I prayed day {n}",
+  "novenaPrayedDay": "{n}일째 기도를 바쳤습니다",
   "@novenaPrayedDay": {
     "placeholders": {
       "n": {
@@ -210,9 +210,9 @@
       }
     }
   },
-  "novenaPrayedToday": "Prayed today",
-  "novenaDone": "Novena complete. God be praised!",
-  "novenaStartsOn": "Starts on {date}",
+  "novenaPrayedToday": "오늘 바쳤습니다",
+  "novenaDone": "구일기도를 마쳤습니다. 하느님, 찬미받으소서!",
+  "novenaStartsOn": "{date}에 시작합니다",
   "@novenaStartsOn": {
     "placeholders": {
       "date": {
@@ -220,7 +220,7 @@
       }
     }
   },
-  "novenaInProgress": "In progress – day {n} of 9",
+  "novenaInProgress": "진행 중 · 9일 중 {n}일째",
   "@novenaInProgress": {
     "placeholders": {
       "n": {
@@ -228,7 +228,7 @@
       }
     }
   },
-  "novenaRunningNow": "In progress – today is day {n} of 9",
+  "novenaRunningNow": "진행 중 · 오늘은 9일 중 {n}일째",
   "@novenaRunningNow": {
     "placeholders": {
       "n": {
@@ -236,7 +236,7 @@
       }
     }
   },
-  "novenaCard": "{title} – day {n} of 9",
+  "novenaCard": "{title} · 9일 중 {n}일째",
   "@novenaCard": {
     "placeholders": {
       "title": {
@@ -247,9 +247,9 @@
       }
     }
   },
-  "novenaPray": "Pray",
-  "novenaSwitchTitle": "Switch novenas?",
-  "novenaSwitchBody": "You are praying the {title}. If you switch, it stops at the day you have reached.",
+  "novenaPray": "기도하기",
+  "novenaSwitchTitle": "다른 구일기도로 바꿀까요?",
+  "novenaSwitchBody": "지금 {title}을(를) 바치고 있습니다. 바꾸면 지금 날짜에서 멈춥니다.",
   "@novenaSwitchBody": {
     "placeholders": {
       "title": {
@@ -257,20 +257,20 @@
       }
     }
   },
-  "novenaSwitch": "Switch",
-  "novenaOpening": "To begin",
-  "novenaClosingPrayer": "Closing prayer",
-  "novenaStop": "Stop this novena",
-  "novenaStopTitle": "Stop the novena?",
-  "novenaStopBody": "Your progress on the days already prayed will be erased.",
-  "novenaStopConfirm": "Stop",
-  "novenaNotFound": "Novena not found.",
-  "saintOfDay": "Saint of the day",
-  "readMore": "Read more",
-  "readLess": "Read less",
-  "reminders": "Reminders",
-  "reminderRosary": "Remind me to pray the rosary every day",
-  "reminderTime": "Time: {time}",
+  "novenaSwitch": "바꾸기",
+  "novenaOpening": "시작 기도",
+  "novenaClosingPrayer": "마침 기도",
+  "novenaStop": "이 구일기도 그만두기",
+  "novenaStopTitle": "구일기도를 그만둘까요?",
+  "novenaStopBody": "이미 바친 날의 기록이 지워집니다.",
+  "novenaStopConfirm": "그만두기",
+  "novenaNotFound": "구일기도를 찾을 수 없습니다.",
+  "saintOfDay": "오늘의 성인",
+  "readMore": "더 보기",
+  "readLess": "접기",
+  "reminders": "알림",
+  "reminderRosary": "날마다 묵주기도 알림",
+  "reminderTime": "시간: {time}",
   "@reminderTime": {
     "placeholders": {
       "time": {
@@ -278,50 +278,50 @@
       }
     }
   },
-  "reminderAngelus": "Angelus at noon",
-  "reminderAngelusHint": "In Easter Time, the Regina Caeli.",
-  "reminderNovena": "Remind me of the novena in progress",
-  "reminderNovenaHint": "Every day, until the novena ends.",
-  "reminderNovenaStart": "Tell me when a novena begins",
-  "reminderNovenaStartHint": "At 9 a.m. on the first day of each novena.",
-  "remindersOffInPhone": "Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.",
-  "remindersAllow": "Allow notifications",
-  "remindersDenied": "To receive reminders, allow Rosario Vivo notifications in your phone settings.",
-  "reminderRosaryTitle": "Time for the rosary",
-  "reminderRosaryBody": "Shall we pray today's rosary?",
-  "reminderAngelusTitle": "Angelus",
-  "reminderReginaTitle": "Regina Caeli",
-  "reminderAngelusBody": "Noon: a moment with Our Lady.",
-  "reminderNovenaBody": "Time to pray today's day of your novena.",
-  "reminderNovenaStartTitle": "A novena begins today",
-  "notNow": "Not now",
-  "tipTitle": "Give an offering",
-  "tipIntro": "Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.",
-  "storeUnavailable": "We could not reach the store right now. Check your internet connection and try again.",
-  "offeringPending": "Payment under review. Thank you!",
-  "offeringInviteTitle": "Did Rosario Vivo help you today?",
-  "offeringInviteBody": "It is free and ad-free. An offering helps keep it that way.",
-  "offeringInviteOpen": "Give an offering",
-  "offeringLink": "💛 Give an offering",
-  "offeringInviteChristmas": "Merry and blessed Christmas! Has Rosario Vivo been with you this year?",
-  "offeringInviteEaster": "Happy Easter! Did Rosario Vivo help you this Holy Week?",
-  "offeringInviteAparecida": "Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInviteNewYear": "Happy New Year with Mary! Would you like to help Rosario Vivo?",
-  "offeringInviteNovena": "Novena complete! Did Rosario Vivo help you through these nine days?",
-  "offeringInviteRosaryDay": "Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?",
-  "offeringInviteRosaryMonth": "October, the month of the Rosary! Does Rosario Vivo help you pray?",
-  "offeringInviteFatima": "Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?",
-  "offeringInviteMothersDay": "Happy Mother's Day, with the Mother of God! Would you like to help Rosario Vivo?",
-  "offeringInviteMaryMonth": "May, the month of Mary! Does Rosario Vivo help you pray?",
-  "offeringInviteImmaculate": "Immaculate Conception, pray for us! Would you like to help Rosario Vivo?",
-  "offeringInvitePentecost": "Come, Holy Spirit! Would you like to help Rosario Vivo?",
-  "offeringInviteAnniversary": "We have been praying together for a year! Would you like to help Rosario Vivo?",
-  "offeringInviteFullRosary": "Full rosary! What a blessing. Did Rosario Vivo help you today?",
-  "milestoneDays7": "What a blessing: 7 days of praying the rosary! 🙏",
-  "milestoneDays30": "What a blessing: 30 days of praying the rosary! 🙏",
-  "milestoneRosaries100": "What a blessing: 100 rosaries prayed! 🙏",
-  "shareApp": "Share Rosario Vivo",
-  "shareText": "I'm praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: {url}",
+  "reminderAngelus": "정오 삼종 기도",
+  "reminderAngelusHint": "부활 시기에는 하늘의 모후 기도를 바칩니다.",
+  "reminderNovena": "진행 중인 구일기도 알림",
+  "reminderNovenaHint": "구일기도가 끝날 때까지 날마다 알려 드립니다.",
+  "reminderNovenaStart": "구일기도 시작 알림",
+  "reminderNovenaStartHint": "구일기도 첫날 오전 9시에 알려 드립니다.",
+  "remindersOffInPhone": "휴대전화에서 Rosario Vivo의 알림이 꺼져 있어 알림이 도착하지 않습니다.",
+  "remindersAllow": "알림 허용",
+  "remindersDenied": "알림을 받으려면 휴대전화 설정에서 Rosario Vivo의 알림을 허용해 주세요.",
+  "reminderRosaryTitle": "묵주기도 시간",
+  "reminderRosaryBody": "오늘의 묵주기도를 바칠까요?",
+  "reminderAngelusTitle": "삼종 기도",
+  "reminderReginaTitle": "하늘의 모후",
+  "reminderAngelusBody": "정오입니다. 성모님과 함께하는 잠깐의 시간.",
+  "reminderNovenaBody": "구일기도를 바칠 시간입니다.",
+  "reminderNovenaStartTitle": "오늘 구일기도가 시작됩니다",
+  "notNow": "나중에",
+  "tipTitle": "후원하기",
+  "tipIntro": "Rosario Vivo는 광고도 가입도 없이 모두에게 무료입니다. 기도에 도움이 되셨다면 원하실 때마다 후원으로 함께해 주세요.",
+  "storeUnavailable": "지금은 스토어에 연결할 수 없습니다. 인터넷을 확인하고 다시 시도해 주세요.",
+  "offeringPending": "결제를 확인하고 있습니다. 감사합니다!",
+  "offeringInviteTitle": "오늘 Rosario Vivo가 도움이 되셨나요?",
+  "offeringInviteBody": "무료이고 광고도 없습니다. 후원이 이를 이어 가게 합니다.",
+  "offeringInviteOpen": "후원하기",
+  "offeringLink": "💛 후원하기",
+  "offeringInviteChristmas": "즐거운 성탄 되세요! 올해 Rosario Vivo가 함께했나요?",
+  "offeringInviteEaster": "주님 부활 축하드립니다! 이번 성주간에 Rosario Vivo가 도움이 되셨나요?",
+  "offeringInviteAparecida": "오늘은 한국 교회의 수호자, 원죄 없이 잉태되신 성모 마리아 대축일입니다. 저희를 위하여 빌어 주소서! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteNewYear": "마리아와 함께하는 새해 되세요! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteNovena": "구일기도를 마쳤습니다! 9일 동안 Rosario Vivo가 도움이 되셨나요?",
+  "offeringInviteRosaryDay": "오늘은 묵주기도의 성모 마리아 기념일입니다! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteRosaryMonth": "10월, 묵주기도 성월입니다! Rosario Vivo가 기도에 도움이 되나요?",
+  "offeringInviteFatima": "파티마의 성모님은 날마다 묵주기도를 바치라고 하셨습니다. Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteMothersDay": "어버이날, 하느님의 어머니와 함께하세요! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteMaryMonth": "5월, 성모 성월입니다! Rosario Vivo가 기도에 도움이 되나요?",
+  "offeringInviteImmaculate": "원죄 없이 잉태되신 마리아님, 저희를 위하여 빌어 주소서! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInvitePentecost": "오소서, 성령님! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteAnniversary": "함께 기도한 지 어느새 한 해입니다! Rosario Vivo를 후원해 주시겠어요?",
+  "offeringInviteFullRosary": "묵주기도 전체를 바치셨습니다! 큰 축복입니다. 오늘 Rosario Vivo가 도움이 되셨나요?",
+  "milestoneDays7": "큰 축복입니다. 7일 동안 묵주기도를 바치셨습니다! 🙏",
+  "milestoneDays30": "큰 축복입니다. 30일 동안 묵주기도를 바치셨습니다! 🙏",
+  "milestoneRosaries100": "큰 축복입니다. 묵주기도를 100번 바치셨습니다! 🙏",
+  "shareApp": "Rosario Vivo 공유하기",
+  "shareText": "저는 Rosario Vivo로 묵주기도를 바치고 있어요. 목소리 묵주기도, 오늘의 전례, 구일기도까지 무료에 광고도 없습니다. 내려받기: {url}",
   "@shareText": {
     "placeholders": {
       "url": {
@@ -329,14 +329,14 @@
       }
     }
   },
-  "rateApp": "Rate the app",
-  "tipThanks": "God bless you for your offering!",
-  "reportError": "Report a problem",
-  "monthCalendarOpen": "See the whole month",
-  "monthPrevious": "Previous month",
-  "monthNext": "Next month",
-  "lifePlanTitle": "Life Plan",
-  "lifePlanRosaryDays": "{n, plural, =1{This month: 1 day with the rosary} other{This month: {n} days with the rosary}}",
+  "rateApp": "앱 평가하기",
+  "tipThanks": "후원해 주셔서 감사합니다. 하느님께서 갚아 주시기를 빕니다!",
+  "reportError": "오류 신고하기",
+  "monthCalendarOpen": "한 달 전체 보기",
+  "monthPrevious": "지난달",
+  "monthNext": "다음 달",
+  "lifePlanTitle": "기도 생활 기록",
+  "lifePlanRosaryDays": "{n, plural, =1{이번 달: 묵주기도 1일} other{이번 달: 묵주기도 {n}일}}",
   "@lifePlanRosaryDays": {
     "placeholders": {
       "n": {
@@ -344,7 +344,7 @@
       }
     }
   },
-  "lifePlanNovenaDays": "{n, plural, =1{1 day of novena} other{{n} days of novena}}",
+  "lifePlanNovenaDays": "{n, plural, =1{구일기도 1일} other{구일기도 {n}일}}",
   "@lifePlanNovenaDays": {
     "placeholders": {
       "n": {
@@ -352,23 +352,23 @@
       }
     }
   },
-  "lifePlanEmpty": "When you pray, the days will appear here.",
-  "lifePlanMarkRosary": "rosary",
-  "lifePlanMarkNovena": "novena",
-  "tryAgain": "Try again",
-  "contentError": "This content could not be opened. Try again; if it keeps happening, close and reopen the app.",
-  "termsOfUse": "Terms of use",
-  "privacyPolicy": "Privacy policy",
-  "reportErrorFallback": "Write to contato@tonetisistemas.com.br",
-  "publicDomain": "Public domain",
-  "sacredArtZoom": "Enlarge the painting",
-  "audioChannelName": "Audio rosary",
-  "remindersChannelName": "Prayer reminders",
-  "sleepMusicLicense": "Music for sleep",
-  "reportSubject": "Rosario Vivo – problem",
-  "widgetToday": "Today",
-  "languageTitle": "Language",
-  "languageAuto": "Automatic (phone language)",
+  "lifePlanEmpty": "기도를 바치면 날짜가 여기에 나타납니다.",
+  "lifePlanMarkRosary": "묵주기도",
+  "lifePlanMarkNovena": "구일기도",
+  "tryAgain": "다시 시도",
+  "contentError": "내용을 열 수 없습니다. 다시 시도하고, 계속되면 앱을 닫았다가 다시 열어 주세요.",
+  "termsOfUse": "이용 약관",
+  "privacyPolicy": "개인정보 처리방침",
+  "reportErrorFallback": "contato@tonetisistemas.com.br로 메일을 보내 주세요",
+  "publicDomain": "퍼블릭 도메인",
+  "sacredArtZoom": "그림 확대",
+  "audioChannelName": "오디오 묵주기도",
+  "remindersChannelName": "기도 알림",
+  "sleepMusicLicense": "잠들 때 음악",
+  "reportSubject": "Rosario Vivo – 오류 신고",
+  "widgetToday": "오늘",
+  "languageTitle": "언어",
+  "languageAuto": "자동 (휴대전화 언어)",
   "languagePt": "Português (Brasil)",
   "languagePtPT": "Português (Portugal)",
   "languageEs": "Español",
@@ -385,10 +385,16 @@
   "languageHr": "Hrvatski",
   "languageSk": "Slovenčina",
   "languageLt": "Lietuvių",
-  "calendarCountryTitle": "Calendar country",
-  "calendarAuto": "Automatic",
-  "calendarBrazil": "Brazil",
-  "calendarRoman": "General Roman Calendar",
-  "calendarCountryName": "{code, select, MX{Mexico}CO{Colombia}AR{Argentina}ES{Spain}PE{Peru}VE{Venezuela}EC{Ecuador}CL{Chile}GT{Guatemala}BO{Bolivia}PY{Paraguay}DO{Dominican Republic}HN{Honduras}CR{Costa Rica}SV{El Salvador}NI{Nicaragua}PA{Panama}UY{Uruguay}PR{Puerto Rico}GQ{Equatorial Guinea}US{United States}PT{Portugal}AO{Angola}MZ{Mozambique}CV{Cape Verde}GW{Guinea-Bissau}ST{São Tomé and Príncipe}TL{Timor-Leste}PH{Philippines}NG{Nigeria}IN{India}UG{Uganda}TZ{Tanzania}KE{Kenya}CA{Canada}GB{United Kingdom}IE{Ireland}AU{Australia}NZ{New Zealand}GH{Ghana}ZM{Zambia}MW{Malawi}ZA{South Africa}FR{France}BE{Belgium}CH{Switzerland}LU{Luxembourg}HT{Haiti}CD{DR Congo}CM{Cameroon}CI{Ivory Coast}MG{Madagascar}BI{Burundi}RW{Rwanda}BF{Burkina Faso}SN{Senegal}TG{Togo}BJ{Benin}GA{Gabon}CG{Congo-Brazzaville} IT{Italy}SM{San Marino}VA{Vatican City}PL{Poland}DE{Germany}AT{Austria}LI{Liechtenstein}ID{Indonesia}VN{Vietnam}KR{South Korea}HU{Hungary}NL{Netherlands}SR{Suriname}HR{Croatia}BA{Bosnia and Herzegovina}SK{Slovakia}LT{Lithuania}other{{code}}}",
-  "@calendarCountryName": {"placeholders": {"code": {"type": "String"}}}
+  "calendarCountryTitle": "전례력 국가",
+  "calendarAuto": "자동",
+  "calendarBrazil": "브라질",
+  "calendarRoman": "로마 보편 전례력",
+  "calendarCountryName": "{code, select, MX{멕시코}CO{콜롬비아}AR{아르헨티나}ES{스페인}PE{페루}VE{베네수엘라}EC{에콰도르}CL{칠레}GT{과테말라}BO{볼리비아}PY{파라과이}DO{도미니카 공화국}HN{온두라스}CR{코스타리카}SV{엘살바도르}NI{니카라과}PA{파나마}UY{우루과이}PR{푸에르토리코}GQ{적도 기니}US{미국}PT{포르투갈}AO{앙골라}MZ{모잠비크}CV{카보베르데}GW{기니비사우}ST{상투메 프린시페}TL{동티모르}PH{필리핀}NG{나이지리아}IN{인도}UG{우간다}TZ{탄자니아}KE{케냐}CA{캐나다}GB{영국}IE{아일랜드}AU{오스트레일리아}NZ{뉴질랜드}GH{가나}ZM{잠비아}MW{말라위}ZA{남아프리카 공화국}FR{프랑스}BE{벨기에}CH{스위스}LU{룩셈부르크}HT{아이티}CD{콩고 민주 공화국}CM{카메룬}CI{코트디부아르}MG{마다가스카르}BI{부룬디}RW{르완다}BF{부르키나파소}SN{세네갈}TG{토고}BJ{베냉}GA{가봉}CG{콩고 공화국}IT{이탈리아}SM{산마리노}VA{바티칸}PL{폴란드}DE{독일}AT{오스트리아}LI{리히텐슈타인}ID{인도네시아}VN{베트남}KR{대한민국}HU{헝가리}NL{네덜란드}SR{수리남}HR{크로아티아}BA{보스니아 헤르체고비나}SK{슬로바키아}LT{리투아니아}other{{code}}}",
+  "@calendarCountryName": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  }
 }

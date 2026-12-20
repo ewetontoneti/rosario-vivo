@@ -1,10 +1,36 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
  "codigo": "KR",
- "epifania": "6ene",
- "ascension_domingo": false,
- "corpus_domingo": false,
+ "_fonte": "docs/pesquisa/ko/calendario-kr.md (매일미사 da CBCK, missa.cbck.or.kr; GCatholic KR)",
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
  "al_domingo": [],
  "quitar": [],
- "propio": []
+ "propio": [
+  {
+   "id": "paul_yun_ji_chung_and_companions_martyrs",
+   "nombre": "복자 윤지충 바오로와 동료 순교자들",
+   "mes": 5,
+   "dia": 29,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "andrew_kim_tae_gon_priest_paul_chong_ha_sang_and_companions_martyrs",
+   "nombre": "성 김대건 안드레아 사제와 성 정하상 바오로와 동료 순교자들",
+   "mes": 9,
+   "dia": 20,
+   "grau": "solenidade",
+   "cor": "red"
+  },
+  {
+   "id": "immaculate_conception_of_the_blessed_virgin_mary",
+   "nombre": "한국 교회의 수호자 원죄 없이 잉태되신 복되신 동정 마리아",
+   "mes": 12,
+   "dia": 8,
+   "grau": "solenidade",
+   "cor": "white",
+   "clave": "1208"
+  }
+ ]
 }

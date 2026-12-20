@@ -1,1 +1,40 @@
-{}
+{
+ "KR.paul_yun_ji_chung_and_companions_martyrs": {
+  "titulo": "복자 윤지충 바오로와 동료 순교자들",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Ap 12,10-12a"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9 (R. cf. 5b)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 12,24-26"
+   }
+  ]
+ },
+ "KR.andrew_kim_tae_gon_priest_paul_chong_ha_sang_and_companions_martyrs": {
+  "titulo": "성 김대건 안드레아 사제와 성 정하상 바오로와 동료 순교자들 대축일",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6 (R. 5)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 8,31b-39"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ }
+}
