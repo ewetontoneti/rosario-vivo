@@ -1,12 +1,12 @@
 {
- "_nota": "Esqueleto do plano 13: textos das imagens da loja em nl (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
- "selo": "Free · No ads · No sign-up",
+ "_nota": "Textos das imagens da loja em holandês (selo, imagens, destaque). Sem prometer voz em holandês: por enquanto o terço falado é em inglês.",
+ "selo": "Gratis · Zonder advertenties · Zonder registratie",
  "imagens": [
   [
    "01-hoje",
-   "Pray in peace",
-   "every day",
-   "Rosary, daily liturgy and novenas.",
+   "Bid in rust",
+   "elke dag",
+   "Rozenkrans, liturgie van de dag en novenen.",
    null,
    [
     14,
@@ -21,12 +21,12 @@
   ],
   [
    "03-pintura",
-   "The rosary with",
-   "sacred art",
-   "Classic paintings for every mystery.",
+   "Rozenkrans",
+   "met heilige kunst",
+   "Klassieke schilderijen bij elk geheim.",
    [
-    "Tap to continue",
-    "Saves your place"
+    "Tik om verder te gaan",
+    "Onthoudt waar je was"
    ],
    [
     18,
@@ -41,12 +41,12 @@
   ],
   [
    "02-terco",
-   "Every rosary",
-   "in one tap",
-   "Today's, the full Rosary and Divine Mercy.",
+   "Elke rozenkrans",
+   "met één tik",
+   "Van vandaag, volledig en Barmhartigheid.",
    [
-    "With voice",
-    "Saves your place"
+    "Grote letters",
+    "Onthoudt waar je was"
    ],
    [
     12,
@@ -61,13 +61,13 @@
   ],
   [
    "04-novenas",
-   "15 novenas",
-   "with reminders",
-   "The app remembers which day you are on.",
+   "15 novenen",
+   "met herinnering",
+   "Onthoudt op welke dag je bent.",
    [
-    "St. Anthony",
-    "St. Jude",
-    "Christmas"
+    "OLV ter Nood",
+    "Sint-Antonius",
+    "Kerstmis"
    ],
    [
     16,
@@ -82,12 +82,12 @@
   ],
   [
    "06-oracoes",
-   "Over 60",
-   "prayers",
-   "The traditional ones, with search.",
+   "Meer dan 50",
+   "gebeden",
+   "Traditionele gebeden, met zoeken.",
    [
-    "Favorites",
-    "Large text"
+    "Favorieten",
+    "Grote letters"
    ],
    [
     14,
@@ -102,12 +102,12 @@
   ],
   [
    "09-mes",
-   "The liturgy",
-   "for the whole month",
-   "The feast and color of every day.",
+   "Liturgie",
+   "voor de hele maand",
+   "Het feest en de kleur van elke dag.",
    [
-    "Works offline",
-    "Your country's calendar"
+    "Zonder internet",
+    "Kalender van NL"
    ],
    [
     18,
@@ -122,12 +122,12 @@
   ],
   [
    "08-plano-de-vida",
-   "Your days",
-   "of prayer",
-   "A quiet calendar, no pressure.",
+   "Dagen",
+   "van gebed",
+   "Een discrete kalender, zonder druk.",
    [
-    "Rosary",
-    "Novena"
+    "Rozenkrans",
+    "Noveen"
    ],
    [
     12,
@@ -142,12 +142,12 @@
   ],
   [
    "07-ofertar",
-   "Free",
-   "for everyone",
-   "Give only if you wish. It unlocks nothing.",
+   "Gratis",
+   "voor iedereen",
+   "Alleen als je wilt geven. Ontgrendelt niets.",
    [
-    "No ads",
-    "No subscription"
+    "Zonder advertenties",
+    "Zonder abonnement"
    ],
    [
     16,
@@ -163,8 +163,8 @@
  ],
  "destaque": [
   "Rosario Vivo",
-  "Holy Rosary with voice, daily",
-  "liturgy and novenas",
-  "Free · No ads · No sign-up"
+  "Rozenkrans, liturgie",
+  "van de dag en novenen",
+  "Gratis · Zonder advertenties · Zonder registratie"
  ]
 }
