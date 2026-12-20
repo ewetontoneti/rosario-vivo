@@ -121,7 +121,7 @@ void main() {
               // hu
               'hu' => FakeBilling.dollarTips,
               // nl
-              'nl' => FakeBilling.dollarTips,
+              'nl' => FakeBilling.euroTips,
               // hr
               'hr' => FakeBilling.dollarTips,
               // sk

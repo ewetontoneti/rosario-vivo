@@ -1,0 +1,344 @@
+{
+ "categorias": [
+  {
+   "id": "essenciais",
+   "titulo": "Essentiële gebeden"
+  },
+  {
+   "id": "nossa_senhora",
+   "titulo": "Onze Lieve Vrouw"
+  },
+  {
+   "id": "ao_longo_do_dia",
+   "titulo": "Door de dag heen"
+  },
+  {
+   "id": "espirito_santo_eucaristia",
+   "titulo": "Heilige Geest en eucharistie"
+  },
+  {
+   "id": "santos_anjos",
+   "titulo": "Heiligen en engelen"
+  },
+  {
+   "id": "ladainhas_louvores",
+   "titulo": "Litanieën en lofprijzingen"
+  },
+  {
+   "id": "arrependimento_confianca",
+   "titulo": "Berouw en vertrouwen"
+  },
+  {
+   "id": "pelos_outros",
+   "titulo": "Voor anderen"
+  }
+ ],
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Kruisteken",
+   "categoria": "essenciais",
+   "texto": "In de naam van de Vader en de Zoon en de Heilige Geest. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Onze Vader",
+   "categoria": "essenciais",
+   "texto": "Onze Vader, die in de hemel zijt, uw naam worde geheiligd, uw rijk kome, uw wil geschiede op aarde zoals in de hemel. Geef ons heden ons dagelijks brood en vergeef ons onze schulden, zoals ook wij vergeven aan onze schuldenaren, en breng ons niet in beproeving, maar verlos ons van het kwade. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Wees gegroet",
+   "categoria": "essenciais",
+   "texto": "Wees gegroet, Maria, vol van genade, de Heer is met u. Gij zijt de gezegende onder de vrouwen en gezegend is Jezus, de vrucht van uw schoot. Heilige Maria, Moeder van God, bid voor ons zondaars, nu en in het uur van onze dood. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Eer aan de Vader",
+   "categoria": "essenciais",
+   "texto": "Eer aan de Vader en de Zoon en de Heilige Geest. Zoals het was in het begin en nu en altijd en in de eeuwen der eeuwen. Amen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Geloofsbelijdenis",
+   "categoria": "essenciais",
+   "texto": "Ik geloof in God, de almachtige Vader, Schepper van hemel en aarde. En in Jezus Christus, zijn enige Zoon, onze Heer, die ontvangen is van de Heilige Geest, geboren uit de maagd Maria, die geleden heeft onder Pontius Pilatus, is gekruisigd, gestorven en begraven, die nedergedaald is ter helle, de derde dag verrezen uit de doden, die opgestegen is ten hemel, zit aan de rechterhand van God, de almachtige Vader, vandaar zal Hij komen oordelen de levenden en de doden. Ik geloof in de Heilige Geest, de heilige katholieke Kerk, de gemeenschap van de heiligen, de vergiffenis van de zonden, de verrijzenis van het lichaam, en het eeuwig leven. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mijn Jezus",
+   "categoria": "essenciais",
+   "texto": "O mijn Jezus, vergeef ons onze zonden, behoed ons voor het vuur van de hel, breng alle zielen naar de hemel, vooral diegenen die uw barmhartigheid het meeste nodig hebben."
+  },
+  {
+   "id": "ato_de_fe",
+   "titulo": "Akte van geloof",
+   "categoria": "essenciais",
+   "texto": "Mijn God, ik geloof vast in u, één God in drie personen: Vader, Zoon en Heilige Geest. Ik geloof dat uw Zoon mens is geworden en voor onze zonden gestorven is, en dat Hij zal komen om te oordelen. Ik geloof alles wat de heilige katholieke Kerk te geloven voorhoudt, omdat u het geopenbaard hebt, u die de waarheid zelf bent en niet kunt liegen. Amen."
+  },
+  {
+   "id": "ato_de_esperanca",
+   "titulo": "Akte van hoop",
+   "categoria": "essenciais",
+   "texto": "Mijn God, ik hoop op u. Door de verdiensten van Jezus Christus verwacht ik van u het eeuwige leven en de genaden die ik daarvoor nodig heb, omdat u het beloofd hebt en u almachtig, goed en getrouw bent. Amen."
+  },
+  {
+   "id": "ato_de_caridade",
+   "titulo": "Akte van liefde",
+   "categoria": "essenciais",
+   "texto": "Mijn God, ik bemin u boven alles, want u bent oneindig goed en beminnenswaardig. Uit liefde tot u bemin ik ook mijn naaste als mijzelf. Amen."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Wees gegroet, Koningin (Salve Regina)",
+   "categoria": "nossa_senhora",
+   "texto": "Wees gegroet, Koningin, Moeder van barmhartigheid; ons leven, onze vreugde en onze hoop, wees gegroet. Tot u roepen wij, ballingen, kinderen van Eva; tot u smeken wij, zuchtend en wenend in dit dal van tranen. Daarom dan, onze voorspreekster, sla op ons uw barmhartige ogen; en toon ons, na deze ballingschap, Jezus, de gezegende vrucht van uw schoot. O goedertieren, o liefdevolle, o zoete Maagd Maria.\nV. Bid voor ons, heilige Moeder van God.\nR. Opdat wij de beloften van Christus waardig worden. Amen."
+  },
+  {
+   "id": "sob_a_vossa_protecao",
+   "titulo": "Onder uw bescherming",
+   "categoria": "nossa_senhora",
+   "texto": "Onder uw bescherming nemen wij onze toevlucht, heilige Moeder van God. Verwerp onze smeekbeden niet in onze noden, maar verlos ons altijd van alle gevaren, o roemrijke en gezegende Maagd. Amen."
+  },
+  {
+   "id": "lembrai_vos",
+   "titulo": "Gedenk, o allermildste Maagd Maria (Memorare)",
+   "categoria": "nossa_senhora",
+   "texto": "Gedenk, o allermildste Maagd Maria, dat het nog nooit gehoord is, dat iemand die tot u zijn toevlucht nam, die om uw hulp kwam smeken en om uw bijstand vroeg, door u in de steek werd gelaten. Gesterkt door dat vertrouwen kom ik tot u, o Maagd der maagden, en kniel hier voor u in mijn armzaligheid en zonde. O Moeder van het Woord, versmaad mijn woorden niet, maar luister genadig en wil mij verhoren. Amen."
+  },
+  {
+   "id": "magnificat",
+   "titulo": "Magnificat (Lofzang van Maria, Lc 1,46-55)",
+   "categoria": "nossa_senhora",
+   "texto": "Hoog verheft nu mijn ziel de Heer, verrukt is mijn geest om God, mijn Verlosser.\nZijn keus viel op zijn eenvoudige dienstmaagd: van nu af prijst ieder geslacht mij zalig.\nWonderbaar is het wat God mij deed, de Machtige, groot is zijn Naam!\nBarmhartig is Hij tot in lengte van dagen voor ieder die Hem erkent.\nZijn arm toont zijn macht: Hij verstrooit de hoogmoedigen.\nMachthebbers stoot Hij van hun troon en verheft de geringen.\nHongerigen verzadigt Hij met zijn gaven, de rijken stuurt Hij met lege handen weg.\nHij ontfermt zich over Israël, zijn dienaar, zoals Hij beloofd had aan onze vaderen, aan Abraham en zijn kroost, voor altijd.\nEer aan de Vader en de Zoon en de Heilige Geest. Zoals het was in het begin en nu en altijd en in de eeuwen der eeuwen. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Opdracht van de rozenkrans",
+   "categoria": "nossa_senhora",
+   "texto": "Goddelijke Jezus, wij dragen u deze rozenkrans op, die wij gaan bidden terwijl wij de geheimen van onze verlossing overwegen. Schenk ons, op voorspraak van de Maagd Maria, Moeder van God en onze Moeder, de deugden die wij nodig hebben om hem goed te bidden, en de genade om de aflaten van deze heilige devotie te verdienen."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Dankgebed",
+   "categoria": "nossa_senhora",
+   "texto": "Wij danken u, machtige Koningin, voor de weldaden die wij elke dag uit uw handen ontvangen. Neem ons, nu en altijd, onder uw machtige bescherming, en om u nog meer te danken groeten wij u met een Zegegroet, Koningin."
+  },
+  {
+   "id": "nossa_senhora_ter_nood",
+   "titulo": "Aan Onze Lieve Vrouw ter Nood (Heiloo)",
+   "categoria": "nossa_senhora",
+   "texto": "Onze Lieve Vrouw ter Nood, Moeder van Jezus en onze Moeder, al eeuwenlang komen pelgrims naar Heiloo om u hun zorgen toe te vertrouwen. Ook ik kom tot u met wat mij bezwaart. U kent de nood van uw kinderen, zoals u in Kana zag dat de wijn op was. Breng mijn vragen bij uw Zoon en leer mij te doen wat Hij mij zegt. Troost wie bedroefd zijn, sterk de zieken, geef moed aan wie geen uitweg meer zien en bewaar onze gezinnen in vrede. Blijf bij ons op de weg van het leven, tot wij met u de Heer mogen zien. Amen.\nOnze Lieve Vrouw ter Nood, bid voor ons."
+  },
+  {
+   "id": "oracao_ao_acordar",
+   "titulo": "Bij het ontwaken",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mijn God, ik dank u voor deze nieuwe dag en voor de rust van de nacht. Al wat ik vandaag doe, zij tot uw eer. Bewaar mij voor de zonde, geef mij geduld met iedereen en leer mij uw aanwezigheid te herkennen in elk ogenblik. Onze Lieve Vrouw, mijn Moeder, ga met mij mee. Amen."
+  },
+  {
+   "id": "oracao_antes_do_trabalho",
+   "titulo": "Voor het werk van de dag",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Heer, zegen het werk en de taken die ik ga beginnen. Geef mij kracht, aandacht en een goede moed, zodat ik alles doe met liefde en eerlijkheid, en mijn inspanning dienstig is aan het welzijn van mijn gezin en mijn medemensen. Amen."
+  },
+  {
+   "id": "oracao_ao_sair_de_casa",
+   "titulo": "Bij het verlaten van het huis",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Heer, behoed mijn heengaan en mijn terugkeer. Ga met mij mee op de weg, bevrijd mij van alle gevaar en laat mij uw vrede brengen aan wie ik ontmoet. Heilige beschermengel, behoed mij. Amen."
+  },
+  {
+   "id": "antes_da_refeicao",
+   "titulo": "Voor de maaltijd",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Zegen ons, Heer, en deze gaven die wij van uw goedheid gaan ontvangen. Door Christus, onze Heer. Amen."
+  },
+  {
+   "id": "depois_da_refeicao",
+   "titulo": "Na de maaltijd",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Wij danken u, almachtige God, voor al uw weldaden, u die leeft en heerst in de eeuwen der eeuwen. Amen."
+  },
+  {
+   "id": "angelus",
+   "titulo": "Angelus (De Engel des Heren)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. De Engel des Heren heeft aan Maria geboodschapt.\nR. En zij heeft ontvangen van de Heilige Geest.\nWees gegroet…\nV. Zie de dienstmaagd des Heren.\nR. Mij geschiede naar uw woord.\nWees gegroet…\nV. En het Woord is vlees geworden.\nR. En het heeft onder ons gewoond.\nWees gegroet…\nV. Bid voor ons, heilige Moeder van God.\nR. Opdat wij de beloften van Christus waardig worden.\nLaat ons bidden. Heer, wij hebben door de boodschap van de engel de menswording van Christus, uw Zoon, leren kennen. Wij bidden u: stort uw genade in onze harten, opdat wij door zijn lijden en kruis gebracht worden tot de heerlijkheid van de verrijzenis. Door Christus, onze Heer. Amen."
+  },
+  {
+   "id": "regina_caeli",
+   "titulo": "Koningin des hemels (Regina Caeli)",
+   "categoria": "ao_longo_do_dia",
+   "texto": "V. Koningin des hemels, verheug u, alleluia.\nR. Want Hij die gij waardig geweest zijt te dragen, alleluia,\nV. is verrezen zoals Hij gezegd heeft, alleluia.\nR. Bid God voor ons, alleluia.\nV. Verheug en verblijd u, Maagd Maria, alleluia.\nR. Want de Heer is waarlijk verrezen, alleluia.\nLaat ons bidden. God, door de verrijzenis van uw Zoon, onze Heer Jezus Christus, hebt u de wereld met vreugde vervuld. Geef dat wij, door zijn Moeder, de Maagd Maria, de vreugden van het eeuwige leven mogen bereiken. Door Christus, onze Heer. Amen."
+  },
+  {
+   "id": "oracao_da_noite",
+   "titulo": "Avondgebed",
+   "categoria": "ao_longo_do_dia",
+   "texto": "Mijn God, nu deze dag ten einde loopt, dank ik u voor alle weldaden die ik van uw goedheid heb ontvangen.\nIk vraag vergeving voor het kwaad dat ik deed en het goede dat ik naliet. Het spijt mij van harte en ik neem mij voor, met uw genade, morgen beter te zijn.\nBehoed mij deze nacht, mij en allen die ik liefheb. Geef rust aan wie moe zijn, verlichting aan de zieken en de eeuwige rust aan wie gestorven zijn.\nIn uw handen, Heer, beveel ik mijn geest. Onze Lieve Vrouw en mijn heilige beschermengel waken over mij. Amen."
+  },
+  {
+   "id": "vinde_espirito_santo",
+   "titulo": "Kom, Heilige Geest",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Kom, Heilige Geest, vervul de harten van uw gelovigen en ontsteek in hen het vuur van uw liefde.\nV. Zend uw Geest en alles wordt herschapen.\nR. En Gij vernieuwt het aanschijn van de aarde.\nLaat ons bidden. God, door het licht van de Heilige Geest hebt u de harten van uw gelovigen onderricht. Geef dat wij in diezelfde Geest het goede erkennen en altijd zijn vertroosting ervaren. Door Christus, onze Heer. Amen."
+  },
+  {
+   "id": "pedido_dos_dons",
+   "titulo": "Om de gaven van de Heilige Geest",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Heilige Geest, die voortkomt uit de Vader en de Zoon, kom in mij wonen. Geef mij wijsheid om het goede te kiezen, inzicht om het Woord van God te begrijpen, raad in twijfel, sterkte in beproevingen, kennis om de dingen te zien zoals God ze ziet, godsvrucht om met liefde te bidden en ontzag voor God om nooit van Hem weg te gaan. Amen."
+  },
+  {
+   "id": "alma_de_cristo",
+   "titulo": "Ziel van Christus",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Ziel van Christus, heilig mij.\nLichaam van Christus, red mij.\nBloed van Christus, drenk mij.\nWater uit de zijde van Christus, was mij.\nLijden van Christus, sterk mij.\nO goede Jezus, verhoor mij.\nVerberg mij in uw wonden.\nLaat niet toe dat ik van u word gescheiden.\nVerdedig mij tegen de boze vijand.\nRoep mij in het uur van mijn dood\nen beveel mij te komen tot u,\nopdat ik met uw heiligen u love\nin alle eeuwen der eeuwen. Amen."
+  },
+  {
+   "id": "oracao_do_anjo_de_fatima",
+   "titulo": "Gebed van de Engel (Fatima)",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Mijn God, ik geloof, ik aanbid, ik hoop en ik bemin u. Ik vraag u vergeving voor wie niet geloven, niet aanbidden, niet hopen en u niet beminnen."
+  },
+  {
+   "id": "antes_da_missa",
+   "titulo": "Voor de Mis",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Heer Jezus, ik ga deelnemen aan de heilige Mis, gedachtenis van uw lijden, sterven en verrijzenis. Open mijn hart om uw Woord te horen, mij te verenigen met uw offer en u met geloof en liefde te ontvangen. Neem de verstrooidheid van mij weg en laat mij uw huis verlaten als iemand die meer op u lijkt. Amen."
+  },
+  {
+   "id": "depois_da_comunhao",
+   "titulo": "Na de communie",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Heer Jezus, ik aanbid u, tegenwoordig in mij, en dank u dat u in mijn hart gekomen bent. Blijf bij mij, sterk mijn geloof en help mij vandaag te leven als uw leerling. Ik vertrouw u mijn leven toe, mijn gezin en al mijn intenties. Amen."
+  },
+  {
+   "id": "diante_do_santissimo",
+   "titulo": "Voor het Heilig Sacrament",
+   "categoria": "espirito_santo_eucaristia",
+   "texto": "Heer Jezus, waarlijk tegenwoordig in de eucharistie, ik aanbid en bemin u. Hier ben ik voor u, met wat ik ben en met wat ik in mijn hart draag. Zie naar mij om, troost mij en leer mij bij u te blijven. Geloofd zijt gij tot in eeuwigheid. Amen."
+  },
+  {
+   "id": "santo_anjo",
+   "titulo": "Engel van God",
+   "categoria": "santos_anjos",
+   "texto": "Engel van God, die mijn bewaarder zijt, aan wie Gods goedheid mij heeft toevertrouwd: verlicht, bewaar, bestuur en geleid mij. Amen."
+  },
+  {
+   "id": "santo_antonio",
+   "titulo": "Aan de heilige Antonius",
+   "categoria": "santos_anjos",
+   "texto": "Roemrijke heilige Antonius, vriend van de armen en de noodlijdenden, u die het Woord van God zo hebt liefgehad, treed voor ons in bij Jezus. Verkrijg ons de genade die wij nodig hebben, als het goed is voor onze ziel, en help ons terug te vinden wat wij verloren hebben, vooral geloof, vrede en liefde. Amen."
+  },
+  {
+   "id": "sao_judas_tadeu",
+   "titulo": "Aan de heilige Judas Thaddeüs",
+   "categoria": "santos_anjos",
+   "texto": "Heilige Judas Thaddeüs, apostel van Jezus, tot u nemen zij hun toevlucht die in grote nood verkeren. Zie naar mij om in dit moeilijke ogenblik en leg mijn verzoek voor aan God. Moge ik de wil van de Vader met vertrouwen aanvaarden en nooit de hoop verliezen. Amen."
+  },
+  {
+   "id": "sao_bento",
+   "titulo": "Aan de heilige Benedictus",
+   "categoria": "santos_anjos",
+   "texto": "Roemrijke heilige Benedictus, vader van de monniken en leermeester van het gebed, u die hebt geleerd niets te verkiezen boven de liefde tot Christus, bescherm ons tegen de listen van de vijand. Bevrijd ons huis van alle kwaad en leer ons gebed en arbeid te verenigen, in vrede en nederigheid. Amen."
+  },
+  {
+   "id": "ao_santo_do_dia",
+   "titulo": "Tot de heilige van de dag",
+   "categoria": "santos_anjos",
+   "texto": "God van goedheid, u geeft ons de heiligen tot voorbeeld en tot vrienden in de hemel. Ik dank u voor de heilige die wij vandaag gedenken. Geef mij, op zijn voorspraak, zijn deugden na te volgen en Jezus trouw te volgen, tot ik kom in uw huis, waar alle heiligen u prijzen in eeuwigheid. Amen."
+  },
+  {
+   "id": "ladainha_nossa_senhora",
+   "titulo": "Litanie van Onze Lieve Vrouw",
+   "categoria": "ladainhas_louvores",
+   "texto": "Heer, ontferm U over ons.\nChristus, ontferm U over ons.\nHeer, ontferm U over ons.\nChristus, hoor ons.\nChristus, verhoor ons.\nGod, hemelse Vader, ontferm U over ons.\nGod, Zoon, Verlosser van de wereld, ontferm U over ons.\nGod, Heilige Geest, ontferm U over ons.\nHeilige Drie-eenheid, één God, ontferm U over ons.\nHeilige Maria, bid voor ons.\nHeilige Moeder van God\nHeilige Maagd der maagden\nMoeder van Christus\nMoeder van de Kerk\nMoeder van barmhartigheid\nMoeder van de goddelijke genade\nMoeder van de hoop\nZuiverste Moeder\nKuise Moeder\nOnbevlekte Moeder\nOngerepte Moeder\nBeminnelijke Moeder\nBewonderenswaardige Moeder\nMoeder van de goede raad\nMoeder van de Schepper\nMoeder van de Verlosser\nVoorzichtigste Maagd\nEerbiedwaardige Maagd\nPrijzenswaardige Maagd\nMachtige Maagd\nGoedertieren Maagd\nGetrouwe Maagd\nSpiegel van gerechtigheid\nZetel van de wijsheid\nOorzaak van onze vreugde\nGeestelijk vat\nVat van eer\nUitnemend vat van toewijding\nMystieke roos\nToren van David\nIvoren toren\nGouden huis\nArk van het verbond\nPoort van de hemel\nMorgenster\nHeil van de zieken\nToevlucht van de zondaars\nTroost van de migranten\nVertroosteres van de bedroefden\nHulp van de christenen\nKoningin van de engelen\nKoningin van de aartsvaders\nKoningin van de profeten\nKoningin van de apostelen\nKoningin van de martelaren\nKoningin van de belijders\nKoningin van de maagden\nKoningin van alle heiligen\nKoningin, zonder erfzonde ontvangen\nKoningin, in de hemel opgenomen\nKoningin van de heilige rozenkrans\nKoningin van het gezin\nKoningin van de vrede\nLam Gods, dat de zonden van de wereld wegneemt, spaar ons, Heer.\nLam Gods, dat de zonden van de wereld wegneemt, verhoor ons, Heer.\nLam Gods, dat de zonden van de wereld wegneemt, ontferm U over ons.\nV. Bid voor ons, heilige Moeder van God.\nR. Opdat wij de beloften van Christus waardig worden.\nLaat ons bidden. Heer onze God, wij bidden u: schenk aan uw dienaren een blijvende gezondheid van ziel en lichaam; en laat ons, op de roemrijke voorspraak van de zalige, altijd maagdelijke Maria, bevrijd worden van de huidige droefheid en de eeuwige vreugde genieten. Door Christus, onze Heer. Amen."
+  },
+  {
+   "id": "te_deum",
+   "titulo": "Te Deum (U, God, loven wij)",
+   "categoria": "ladainhas_louvores",
+   "texto": "U, God, loven wij,\nu, Heer, belijden wij.\nU, eeuwige Vader,\nvereert heel de aarde.\nU zingen de engelen toe,\nde hemelen en al hun machten:\nHeilig, heilig, heilig\nis de Heer, de God van het heelal!\nHemel en aarde verkondigen\nuw onmetelijke heerlijkheid.\nU prijst het roemrijke koor van de apostelen,\nde schare van de profeten\nen het schitterende leger van de martelaren.\nU belijdt over de hele aarde\nde heilige Kerk:\nVader van onmetelijke majesteit,\nuw waarachtige en enige Zoon,\nen de Heilige Geest, de Trooster.\nChristus, Koning der glorie,\ngij zijt de eeuwige Zoon van de Vader.\nGij hebt, om ons te redden, een mens aangenomen\nuit de schoot van de Maagd.\nGij hebt de dood overwonnen\nen voor de gelovigen het hemelrijk geopend.\nGij zit aan de rechterhand van God\nin de heerlijkheid van de Vader.\nWij geloven dat Gij komen zult als rechter.\nWij smeken u daarom: kom uw dienaren te hulp,\nwie Gij hebt vrijgekocht met uw dierbaar bloed.\nLaat ons met uw heiligen\nin de eeuwige heerlijkheid worden opgenomen."
+  },
+  {
+   "id": "ato_de_contricao",
+   "titulo": "Akte van berouw",
+   "categoria": "arrependimento_confianca",
+   "texto": "Mijn Heer en mijn God, het spijt mij dat ik u heb beledigd, want u bent oneindig goed en beminnenswaardig boven alles. Ik neem mij vast voor, met de hulp van uw genade, mijn leven te beteren en u niet meer te beledigen. Ik vertrouw op uw oneindige barmhartigheid en verwacht van u vergeving van mijn zonden. Amen."
+  },
+  {
+   "id": "oracao_de_sao_francisco",
+   "titulo": "Gebed van de heilige Franciscus",
+   "categoria": "arrependimento_confianca",
+   "texto": "Heer, maak mij tot een werktuig van uw vrede.\nWaar haat is, laat mij liefde brengen;\nwaar beledigd wordt, vergeving;\nwaar tweedracht is, eenheid;\nwaar twijfel is, geloof;\nwaar dwaling is, waarheid;\nwaar wanhoop is, hoop;\nwaar droefheid is, vreugde;\nwaar duisternis is, licht.\nO Meester, laat mij er niet zozeer naar streven\nvertroost te worden als wel te vertroosten;\nbegrepen te worden als wel te begrijpen;\nbemind te worden als wel te beminnen.\nWant wie geeft, ontvangt;\nwie vergeeft, wordt vergeven;\nen wie sterft, ontwaakt tot het eeuwige leven."
+  },
+  {
+   "id": "antes_da_confissao",
+   "titulo": "Voor de biecht",
+   "categoria": "arrependimento_confianca",
+   "texto": "Heer, u wilt niet de dood van de zondaar, maar dat hij zich bekeert en leeft. Verlicht mijn geweten, opdat ik mijn zonden erken. Geef mij oprecht berouw, de moed om ze eerlijk te belijden en het vaste voornemen niet meer te zondigen. Ik vertrouw op uw barmhartigheid, die groter is dan al mijn tekortkomingen. Amen."
+  },
+  {
+   "id": "oracao_de_confianca",
+   "titulo": "Gebed van vertrouwen",
+   "categoria": "arrependimento_confianca",
+   "texto": "Heer, ik leg mij in uw handen. U kent mijn zorgen beter dan ik. Als ik uw wegen niet begrijp, geef mij dan de genade te vertrouwen; als de angst mij beklemt, herinner mij eraan dat u een Vader bent die mij nooit verlaat. Uw wil geschiede, vandaag en altijd. Amen."
+  },
+  {
+   "id": "na_aflicao",
+   "titulo": "In het uur van benauwdheid",
+   "categoria": "arrependimento_confianca",
+   "texto": "Heer, ik ben bedroefd en mijn hart is zwaar. Kom mij te hulp, haast u mij te helpen. Maak mijn ziel rustig, geef mij kracht om dit uur door te komen en laat niet toe dat ik mijn geloof verlies. Onze Lieve Vrouw van Zeven Smarten, blijf bij mij. Amen."
+  },
+  {
+   "id": "eterno_descanso",
+   "titulo": "Eeuwige rust",
+   "categoria": "pelos_outros",
+   "texto": "V. Heer, geef hun de eeuwige rust.\nR. En het eeuwig licht verlichte hen.\nV. Dat zij rusten in vrede.\nR. Amen."
+  },
+  {
+   "id": "pelos_falecidos",
+   "titulo": "Voor de overledenen",
+   "categoria": "pelos_outros",
+   "texto": "Heer, God van de levenden, wij bevelen u onze overledenen aan, in het bijzonder hen die ons het dierbaarst waren. Vergeef hun de fouten die zij uit menselijke zwakheid hebben begaan en neem hen op in uw licht. Troost wie om hun heengaan treuren en bewaar in ons de hoop op de verrijzenis, wanneer wij allen bij u verenigd zullen zijn. Door Christus, onze Heer. Amen."
+  },
+  {
+   "id": "pela_familia",
+   "titulo": "Voor het gezin",
+   "categoria": "pelos_outros",
+   "texto": "Heer, zegen ons gezin. Maak van ons huis een plaats van vrede, vergeving en gebed. Bescherm wie dichtbij zijn en wie veraf zijn, heel de wonden tussen ons en geef ons geduld met elkaar. Heilige Familie van Nazaret, Jezus, Maria en Jozef, wees ons voorbeeld en onze steun. Amen."
+  },
+  {
+   "id": "pelos_filhos_e_netos",
+   "titulo": "Voor kinderen en kleinkinderen",
+   "categoria": "pelos_outros",
+   "texto": "Hemelse Vader, ik vertrouw mijn kinderen en kleinkinderen aan u toe. Behoed hen voor alle kwaad, leid hen op de weg van het goede en bewaar in hen het geloof. Waar ik niet kan zijn, wees u er. Onze Lieve Vrouw, bedek hen met uw mantel. Amen."
+  },
+  {
+   "id": "pelos_doentes",
+   "titulo": "Voor de zieken",
+   "categoria": "pelos_outros",
+   "texto": "Heer Jezus, u die over de wereld bent gegaan, goed doend en zieken genezend, zie met goedheid neer op de zieken, vooral op hen die ik u nu aanbeveel. Geef hun verlichting in de pijn, geduld in het lijden en, als het uw wil is, gezondheid van lichaam. Sterk wie voor hen zorgen. Onze Lieve Vrouw, Heil van de zieken, bid voor hen. Amen."
+  },
+  {
+   "id": "pelos_idosos",
+   "titulo": "Voor ouderen en voor wie alleen leven",
+   "categoria": "pelos_outros",
+   "texto": "Heer, u die uw kinderen nooit verlaat, gedenk de ouderen, wie alleen leven en wie zich vergeten voelen. Wees hun gezelschap, geef hun moed en vrede, en wek in ons zorg en dankbaarheid voor wie ons zoveel gegeven heeft. Amen."
+  },
+  {
+   "id": "pelo_papa_e_pela_igreja",
+   "titulo": "Voor de paus en voor de Kerk",
+   "categoria": "pelos_outros",
+   "texto": "Heer, bescherm uw Kerk. Verlicht en sterk de paus, de bisschoppen, de priesters en de diakens, opdat zij herders zijn naar uw hart. Roep vele jongeren tot het priesterschap en het godgewijde leven, en maak ons allen tot trouwe leerlingen en getuigen van uw liefde. Amen."
+  },
+  {
+   "id": "pela_paz",
+   "titulo": "Voor de vrede",
+   "categoria": "pelos_outros",
+   "texto": "Heer, God van de vrede, zie neer op de wereld, gewond door geweld en verdeeldheid. Bekeer de harten, geef bestuurders de wil naar gerechtigheid te streven en troost de slachtoffers van oorlog en conflict. Maak mij, in mijn huis en in mijn straat, tot iemand die vrede sticht. Amen."
+  }
+ ]
+}

@@ -1,10 +1,109 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
+ "_fonte": "docs/pesquisa/nl/calendarios/NL.md (gcatholic.org/calendar/2026..2028/NL-nl; Wikipedia, National calendars of the Roman Rite)",
  "codigo": "NL",
- "epifania": "6ene",
+ "epifania": "domingo",
  "ascension_domingo": false,
- "corpus_domingo": false,
+ "corpus_domingo": true,
  "al_domingo": [],
- "quitar": [],
- "propio": []
+ "quitar": [
+  "louis_grignion_de_montfort_priest",
+  "peter_of_alcantara_priest"
+ ],
+ "propio": [
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Heilige Cyrillus, monnik, en Methodius, bisschop, patroons van Europa",
+   "mes": 2,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "peter_chanel_priest",
+   "nombre": "Heilige Petrus Chanel, priester en martelaar",
+   "mes": 4,
+   "dia": 28,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Heilige Catharina van Siena, maagd en kerklerares, patrones van Europa",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "our_lord_jesus_christ_the_eternal_high_priest",
+   "nombre": "Onze Heer Jezus Christus, eeuwige Hogepriester",
+   "pascua": 53,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "lidwina_of_schiedam_virgin",
+   "nombre": "Heilige Lidwina van Schiedam, maagd",
+   "mes": 6,
+   "dia": 14,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "martyrs_of_gorkum",
+   "nombre": "Heilige Martelaren van Gorcum",
+   "mes": 7,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Heilige Benedictus, abt, patroon van Europa",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Heilige Birgitta van Zweden, kloosterlinge, patrones van Europa",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "titus_brandsma_priest_martyr",
+   "nombre": "Heilige Titus Brandsma, priester en martelaar",
+   "mes": 7,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Heilige Teresia Benedicta van het Kruis (Edith Stein), maagd en martelares, patrones van Europa",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "holy_preachers_of_the_faith_in_our_regions",
+   "nombre": "Heilige Verkondigers van het geloof in onze streken",
+   "mes": 11,
+   "dia": 6,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "willibrord_of_utrecht_bishop",
+   "nombre": "Heilige Willibrord, bisschop, patroon van Nederland",
+   "mes": 11,
+   "dia": 7,
+   "grau": "solenidade",
+   "cor": "white"
+  }
+ ]
 }

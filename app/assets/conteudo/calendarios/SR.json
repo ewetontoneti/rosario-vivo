@@ -1,10 +1,19 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
+ "_fonte": "docs/pesquisa/nl/calendarios/SR.md: o bispado de Paramaribo não publica ordo na internet; regras da Conferência Episcopal das Antilhas (AEC, da qual Paramaribo faz parte) como no calendário de Trinidad e Tobago do gcatholic.org (2026: Epifania no domingo 4/1, Ascensão no domingo 17/5, Corpus na quinta 4/6) e o bem-aventurado Peerke Donders (14/1), sepultado em Paramaribo.",
  "codigo": "SR",
- "epifania": "6ene",
- "ascension_domingo": false,
+ "epifania": "domingo",
+ "ascension_domingo": true,
  "corpus_domingo": false,
  "al_domingo": [],
  "quitar": [],
- "propio": []
+ "propio": [
+  {
+   "id": "peter_donders_priest",
+   "nombre": "Zalige Petrus (Peerke) Donders, priester",
+   "mes": 1,
+   "dia": 14,
+   "grau": "facultativa",
+   "cor": "white"
+  }
+ ]
 }

@@ -1,4 +1,15 @@
 {
- "_nota": "Esqueleto (plano 13): nomes em holandês das festas de BE.json (escritas em francês), só com o app em nl. O agente do holandês preenche 'nomes' (id do próprio de BE.json → nome em holandês), como em CH.de.names.json.",
- "nomes": {}
+ "_fonte": "Nomes em holandês (Flandres) da tabela de gcatholic.org/calendar/2026/BE-nl e 2027/BE-nl; ver docs/pesquisa/nl/calendarios/BE.md.",
+ "nomes": {
+  "amand_of_maastricht_bishop": "Heilige Amandus van Maastricht, bisschop",
+  "paul_miki_and_companions_martyrs": "Heilige Paulus Miki en gezellen, martelaren",
+  "damien_de_veuster_priest": "Heilige Damiaan de Veuster, priester",
+  "edward_poppe_priest": "Zalige Edward Poppe, priester",
+  "juliana_of_mont_cornillon_virgin": "Heilige Juliana van Cornillon, maagd",
+  "mary_mediatrix_of_all_graces": "Maria, Moeder en Middelares van genade",
+  "hubert_of_liege_bishop": "Heilige Hubertus van Luik, bisschop",
+  "john_berchmans_religious": "Heilige Johannes Berchmans, kloosterling",
+  "lambert_of_maastricht_bishop": "Heilige Lambertus van Maastricht, bisschop en martelaar",
+  "our_lady_of_guadalupe": "Onze Lieve Vrouw van Guadalupe"
+ }
 }

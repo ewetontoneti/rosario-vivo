@@ -1,1 +1,0 @@
-Esqueleto do plano 13: pasta do conteúdo em nl (ainda vazia; o app usa o inglês). O agente do idioma põe aqui terco.json, oracoes.json, novenas.json, santos.json e santoral_names.json e troca contentFolder em lib/core/idiomas/idioma_nl.dart.

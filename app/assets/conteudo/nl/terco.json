@@ -1,0 +1,160 @@
+{
+ "oracoes": [
+  {
+   "id": "sinal",
+   "titulo": "Kruisteken",
+   "texto": "In de naam van de Vader en de Zoon en de Heilige Geest. Amen."
+  },
+  {
+   "id": "oferecimento",
+   "titulo": "Opdracht van de rozenkrans",
+   "texto": "Goddelijke Jezus, wij dragen u deze rozenkrans op, die wij gaan bidden terwijl wij de geheimen van onze verlossing overwegen. Schenk ons, op voorspraak van de Maagd Maria, Moeder van God en onze Moeder, de deugden die wij nodig hebben om hem goed te bidden, en de genade om de aflaten van deze heilige devotie te verdienen."
+  },
+  {
+   "id": "creio",
+   "titulo": "Geloofsbelijdenis",
+   "texto": "Ik geloof in God, de almachtige Vader, Schepper van hemel en aarde. En in Jezus Christus, zijn enige Zoon, onze Heer, die ontvangen is van de Heilige Geest, geboren uit de maagd Maria, die geleden heeft onder Pontius Pilatus, is gekruisigd, gestorven en begraven, die nedergedaald is ter helle, de derde dag verrezen uit de doden, die opgestegen is ten hemel, zit aan de rechterhand van God, de almachtige Vader, vandaar zal Hij komen oordelen de levenden en de doden. Ik geloof in de Heilige Geest, de heilige katholieke Kerk, de gemeenschap van de heiligen, de vergiffenis van de zonden, de verrijzenis van het lichaam, en het eeuwig leven. Amen."
+  },
+  {
+   "id": "pai_nosso",
+   "titulo": "Onze Vader",
+   "texto": "Onze Vader, die in de hemel zijt, uw naam worde geheiligd, uw rijk kome, uw wil geschiede op aarde zoals in de hemel. Geef ons heden ons dagelijks brood en vergeef ons onze schulden, zoals ook wij vergeven aan onze schuldenaren, en breng ons niet in beproeving, maar verlos ons van het kwade. Amen."
+  },
+  {
+   "id": "ave_maria",
+   "titulo": "Wees gegroet",
+   "texto": "Wees gegroet, Maria, vol van genade, de Heer is met u. Gij zijt de gezegende onder de vrouwen en gezegend is Jezus, de vrucht van uw schoot. Heilige Maria, Moeder van God, bid voor ons zondaars, nu en in het uur van onze dood. Amen."
+  },
+  {
+   "id": "gloria",
+   "titulo": "Eer aan de Vader",
+   "texto": "Eer aan de Vader en de Zoon en de Heilige Geest. Zoals het was in het begin en nu en altijd en in de eeuwen der eeuwen. Amen."
+  },
+  {
+   "id": "o_meu_jesus",
+   "titulo": "O mijn Jezus",
+   "texto": "O mijn Jezus, vergeef ons onze zonden, behoed ons voor het vuur van de hel, breng alle zielen naar de hemel, vooral diegenen die uw barmhartigheid het meeste nodig hebben."
+  },
+  {
+   "id": "agradecimento",
+   "titulo": "Dankgebed",
+   "texto": "Wij danken u, machtige Koningin, voor de weldaden die wij elke dag uit uw handen ontvangen. Neem ons, nu en altijd, onder uw machtige bescherming, en om u nog meer te danken groeten wij u met een Zegegroet, Koningin."
+  },
+  {
+   "id": "salve_rainha",
+   "titulo": "Wees gegroet, Koningin",
+   "texto": "Wees gegroet, Koningin, Moeder van barmhartigheid; ons leven, onze vreugde en onze hoop, wees gegroet. Tot u roepen wij, ballingen, kinderen van Eva; tot u smeken wij, zuchtend en wenend in dit dal van tranen. Daarom dan, onze voorspreekster, sla op ons uw barmhartige ogen; en toon ons, na deze ballingschap, Jezus, de gezegende vrucht van uw schoot. O goedertieren, o liefdevolle, o zoete Maagd Maria.\nV. Bid voor ons, heilige Moeder van God.\nR. Opdat wij de beloften van Christus waardig worden. Amen."
+  },
+  {
+   "id": "eterno_pai",
+   "titulo": "Eeuwige Vader",
+   "texto": "Eeuwige Vader, ik offer U het Lichaam en Bloed, de Ziel en de Godheid op van uw welbeminde Zoon, onze Heer Jezus Christus, ter verzoening van onze zonden en die van de hele wereld."
+  },
+  {
+   "id": "pela_sua_dolorosa",
+   "titulo": "Door zijn smartelijk lijden",
+   "texto": "Door zijn smartelijk lijden, heb medelijden met ons en met de hele wereld."
+  },
+  {
+   "id": "deus_santo",
+   "titulo": "Heilige God",
+   "texto": "Heilige God, heilige sterke God, heilige onsterfelijke God, heb medelijden met ons en met de hele wereld."
+  }
+ ],
+ "misterios": {
+  "gozosos": [
+   {
+    "titulo": "De aankondiging van de engel Gabriël aan Maria",
+    "referencia": "Lc 1,26-38"
+   },
+   {
+    "titulo": "Maria bezoekt haar nicht Elisabeth",
+    "referencia": "Lc 1,39-56"
+   },
+   {
+    "titulo": "De geboorte van Jezus in Betlehem",
+    "referencia": "Lc 2,1-20"
+   },
+   {
+    "titulo": "Jezus wordt in de tempel aan God opgedragen",
+    "referencia": "Lc 2,22-38"
+   },
+   {
+    "titulo": "Het verlies en de terugvinding van Jezus in de tempel",
+    "referencia": "Lc 2,41-52"
+   }
+  ],
+  "luminosos": [
+   {
+    "titulo": "De doop van Jezus in de Jordaan",
+    "referencia": "Mt 3,13-17"
+   },
+   {
+    "titulo": "De openbaring van Jezus op de bruiloft van Kana",
+    "referencia": "Joh 2,1-12"
+   },
+   {
+    "titulo": "De verkondiging van het Rijk Gods en de oproep tot bekering",
+    "referencia": "Mc 1,14-15"
+   },
+   {
+    "titulo": "De gedaanteverandering van Jezus",
+    "referencia": "Lc 9,28-36"
+   },
+   {
+    "titulo": "De instelling van de eucharistie",
+    "referencia": "Lc 22,14-20"
+   }
+  ],
+  "dolorosos": [
+   {
+    "titulo": "De doodsangst van Jezus in de Hof van Olijven",
+    "referencia": "Lc 22,39-46"
+   },
+   {
+    "titulo": "De geseling van Jezus",
+    "referencia": "Joh 19,1"
+   },
+   {
+    "titulo": "De doornenkroning",
+    "referencia": "Mt 27,27-31"
+   },
+   {
+    "titulo": "Jezus draagt het kruis naar Golgota",
+    "referencia": "Joh 19,16-17"
+   },
+   {
+    "titulo": "De kruisiging en de dood van Jezus",
+    "referencia": "Lc 23,33-46"
+   }
+  ],
+  "gloriosos": [
+   {
+    "titulo": "De verrijzenis van Jezus",
+    "referencia": "Mc 16,1-8"
+   },
+   {
+    "titulo": "De hemelvaart van Jezus",
+    "referencia": "Hand 1,6-11"
+   },
+   {
+    "titulo": "De neerdaling van de Heilige Geest over Maria en de apostelen",
+    "referencia": "Hand 2,1-4"
+   },
+   {
+    "titulo": "De tenhemelopneming van Maria",
+    "referencia": "Apk 12,1"
+   },
+   {
+    "titulo": "De kroning van Maria als Koningin van hemel en aarde",
+    "referencia": "Apk 12,1-6"
+   }
+  ]
+ },
+ "titulos": {
+  "gozosos": "Blijde Geheimen",
+  "luminosos": "Geheimen van het Licht",
+  "dolorosos": "Droevige Geheimen",
+  "gloriosos": "Glorievolle Geheimen"
+ }
+}
