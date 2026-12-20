@@ -1,1 +1,176 @@
-{}
+{
+ "NL.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Heilige Cyrillus, monnik, en Methodius, bisschop, patroons van Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2 (R. Mc 16,15)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "NL.catherine_of_siena_virgin": {
+  "titulo": "Heilige Catharina van Siena, maagd en kerklerares, patrones van Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a (R. 1a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "NL.benedict_of_nursia_abbot": {
+  "titulo": "Heilige Benedictus, abt, patroon van Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4 e 6.9 e 12.14-15 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "NL.bridget_of_sweden_religious": {
+  "titulo": "Heilige Birgitta van Zweden, kloosterlinge, patrones van Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "NL.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Heilige Teresia Benedicta van het Kruis (Edith Stein), maagd en martelares, patrones van Europa",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Est 4,17k.l-m.r-t"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 17(18),2-3.5 e 7a.17 e 20.29 e 50 (R. cf. 20.29)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 4,19-24"
+   }
+  ]
+ },
+ "NL.our_lord_jesus_christ_the_eternal_high_priest": {
+  "titulo": "Onze Heer Jezus Christus, eeuwige Hogepriester",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Hb 10,12-23"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 39(40),7-8a.8b-9.10.17 (R. cf. 8a.9a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 22,14-20"
+   }
+  ]
+ },
+ "NL.lidwina_of_schiedam_virgin": {
+  "titulo": "Heilige Lidwina van Schiedam, maagd (gemeenschappelijke teksten)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2Cor 4,7-15"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9 (R. 2a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "NL.martyrs_of_gorkum": {
+  "titulo": "Heilige Martelaren van Gorcum (gemeenschappelijke teksten)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 123(124),2-3.4-5.7b-8 (R. 7a)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ },
+ "NL.holy_preachers_of_the_faith_in_our_regions": {
+  "titulo": "Heilige Verkondigers van het geloof in onze streken (gemeenschappelijke teksten)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Rm 10,9-18"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 95(96),1-2a.2b-3.7-8a.10 (R. 3)"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 16,15-20"
+   }
+  ]
+ },
+ "NL.willibrord_of_utrecht_bishop": {
+  "titulo": "Heilige Willibrord, bisschop, patroon van Nederland",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Is 52,7-10"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 95(96),1-2a.2b-3.7-8a.10 (R. 3)"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Cor 9,16-19.22-23"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ }
+}
