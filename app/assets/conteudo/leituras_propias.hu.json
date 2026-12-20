@@ -1,1 +1,239 @@
-{}
+{
+ "HU.margaret_of_hungary_virgin": {
+  "titulo": "Árpád-házi Szent Margit szűz",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2Cor 10,17-11,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "HU.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Szent Cirill szerzetes és Szent Metód püspök",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 13,46-49"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 10,1-9"
+   }
+  ]
+ },
+ "HU.catherine_of_siena_virgin": {
+  "titulo": "Sienai Szent Katalin",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "HU.jesus_christ_eternal_high_priest": {
+  "titulo": "A mi Urunk, Jézus Krisztus, az örök Főpap",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Jr 31,31-34 ou Hb 10,11-18"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 109(110),1.2.3.4"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mc 14,22-25"
+   }
+  ]
+ },
+ "HU.benedict_of_nursia_abbot": {
+  "titulo": "Szent Benedek apát",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4 e 6.9 e 12.14-15"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "HU.bridget_of_sweden_religious": {
+  "titulo": "Svéd Szent Brigitta",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "HU.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Szent Terézia Benedikta (Edith Stein)",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Os 2,16b.17b.21-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "HU.stephen_i_of_hungary": {
+  "titulo": "Szent István király",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 4,10-15.18-27"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 65(66),1-2.8.9 e 16.17"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Ef 4,17-24"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 7,24-29"
+   }
+  ]
+ },
+ "HU.martyrs_of_kosice": {
+  "titulo": "Kassai vértanúk",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 10,28-33"
+   }
+  ]
+ },
+ "HU.gerard_sagredo_bishop_martyr": {
+  "titulo": "Szent Gellért püspök és vértanú",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 3,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 10,28-33"
+   }
+  ]
+ },
+ "HU.our_lady_of_hungary": {
+  "titulo": "Magyarok Nagyasszonya",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Eclo 24,23-31"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Jt 13,18-19"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Gl 4,4-7"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 1,26-28"
+   }
+  ]
+ },
+ "HU.emeric_of_hungary": {
+  "titulo": "Szent Imre herceg",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Sb 4,7-15"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 118(119),9.10.11.12.13.14"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 8,28-30"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 12,35-40"
+   }
+  ]
+ },
+ "HU.elizabeth_of_hungary_religious": {
+  "titulo": "Árpád-házi Szent Erzsébet",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 31,10-13.19-20.30-31"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Jo 3,14-18"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 6,27-38"
+   }
+  ]
+ }
+}
