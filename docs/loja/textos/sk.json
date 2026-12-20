@@ -1,12 +1,12 @@
 {
- "_nota": "Esqueleto do plano 13: textos das imagens da loja em sk (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
- "selo": "Free · No ads · No sign-up",
+ "_nota": "Textos das imagens da loja em eslovaco (selo, imagens, destaque).",
+ "selo": "Zadarmo · Bez reklám · Bez registrácie",
  "imagens": [
   [
    "01-hoje",
-   "Pray in peace",
-   "every day",
-   "Rosary, daily liturgy and novenas.",
+   "Modli sa v pokoji",
+   "každý deň",
+   "Ruženec, liturgia dňa a novény.",
    null,
    [
     14,
@@ -21,12 +21,12 @@
   ],
   [
    "03-pintura",
-   "The rosary with",
-   "sacred art",
-   "Classic paintings for every mystery.",
+   "Ruženec",
+   "s posvätným umením",
+   "Klasické obrazy ku každému tajomstvu.",
    [
-    "Tap to continue",
-    "Saves your place"
+    "Ťukni a pokračuj",
+    "Pamätá si miesto"
    ],
    [
     18,
@@ -41,12 +41,12 @@
   ],
   [
    "02-terco",
-   "Every rosary",
-   "in one tap",
-   "Today's, the full Rosary and Divine Mercy.",
+   "Každý ruženec",
+   "jedným ťuknutím",
+   "Dnešný, celý ruženec a Božie milosrdenstvo.",
    [
-    "With voice",
-    "Saves your place"
+    "Veľké písmo",
+    "Pamätá si miesto"
    ],
    [
     12,
@@ -61,13 +61,13 @@
   ],
   [
    "04-novenas",
-   "15 novenas",
-   "with reminders",
-   "The app remembers which day you are on.",
+   "15 novén",
+   "s pripomienkami",
+   "Aplikácia si pamätá, v ktorý deň si.",
    [
-    "St. Anthony",
-    "St. Jude",
-    "Christmas"
+    "Sedembolestná",
+    "Sv. Anton",
+    "Vianoce"
    ],
    [
     16,
@@ -82,12 +82,12 @@
   ],
   [
    "06-oracoes",
-   "Over 60",
-   "prayers",
-   "The traditional ones, with search.",
+   "Viac ako 50",
+   "modlitieb",
+   "Tradičné modlitby, s vyhľadávaním.",
    [
-    "Favorites",
-    "Large text"
+    "Obľúbené",
+    "Veľké písmo"
    ],
    [
     14,
@@ -102,12 +102,12 @@
   ],
   [
    "09-mes",
-   "The liturgy",
-   "for the whole month",
-   "The feast and color of every day.",
+   "Liturgia",
+   "na celý mesiac",
+   "Sviatok a farba každého dňa.",
    [
-    "Works offline",
-    "Your country's calendar"
+    "Funguje offline",
+    "Slovenský kalendár"
    ],
    [
     18,
@@ -122,12 +122,12 @@
   ],
   [
    "08-plano-de-vida",
-   "Your days",
-   "of prayer",
-   "A quiet calendar, no pressure.",
+   "Tvoje dni",
+   "modlitby",
+   "Diskrétny kalendár, bez tlaku.",
    [
-    "Rosary",
-    "Novena"
+    "Ruženec",
+    "Novéna"
    ],
    [
     12,
@@ -142,12 +142,12 @@
   ],
   [
    "07-ofertar",
-   "Free",
-   "for everyone",
-   "Give only if you wish. It unlocks nothing.",
+   "Zadarmo",
+   "pre všetkých",
+   "Daruj, len ak chceš. Nič neodomyká.",
    [
-    "No ads",
-    "No subscription"
+    "Bez reklám",
+    "Bez predplatného"
    ],
    [
     16,
@@ -163,8 +163,8 @@
  ],
  "destaque": [
   "Rosario Vivo",
-  "Holy Rosary with voice, daily",
-  "liturgy and novenas",
-  "Free · No ads · No sign-up"
+  "Ruženec, liturgia dňa",
+  "a novény",
+  "Zadarmo · Bez reklám · Bez registrácie"
  ]
 }

@@ -1,1 +1,129 @@
-{}
+{
+ "SK.catherine_of_siena_virgin": {
+  "titulo": "Santa Catarina de Sena",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "1Jo 1,5-2,2"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 102(103),1-2.3-4.8-9.13-14.17-18a"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 11,25-30"
+   }
+  ]
+ },
+ "SK.jesus_christ_eternal_high_priest": {
+  "titulo": "Nosso Senhor Jesus Cristo, Sumo e Eterno Sacerdote",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gn 22,9-18 ou Hb 10,4-10 ou Jr 31,31-34 ou Hb 10,11-18"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 39(40),7-8a.8b-9.10-11ab.17 ou Sl 109(110),1bcde.2.3"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 26,36-42 ou Mc 14,22-25"
+   }
+  ]
+ },
+ "SK.cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+  "titulo": "Santos Cirilo e Metódio",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Eclo 44,1.4-7.11-15"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 116(117),1.2"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Ef 4,1-7.11-13"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 28,16-20"
+   }
+  ]
+ },
+ "SK.benedict_of_nursia_abbot": {
+  "titulo": "São Bento",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Pr 2,1-9"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 19,27-29"
+   }
+  ]
+ },
+ "SK.bridget_of_sweden_religious": {
+  "titulo": "Santa Brígida",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Gl 2,19-20"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 33(34),2-3.4-5.6-7.8-9.10-11"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 15,1-8"
+   }
+  ]
+ },
+ "SK.teresa_benedicta_of_the_cross_stein_virgin": {
+  "titulo": "Santa Teresa Benedita da Cruz",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "Os 2,16bc.17c-e.21-22"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 44(45),11-12.14-15.16-17"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Mt 25,1-13"
+   }
+  ]
+ },
+ "SK.our_lady_of_sorrows": {
+  "titulo": "Nossa Senhora das Dores, padroeira da Eslováquia",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "At 1,12-14"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Lc 1,46b-47.48-49.50-51.52-53.54-55"
+   },
+   {
+    "tipo": "2a",
+    "ref": "1Pd 4,13-16"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Jo 19,25-27 ou Lc 2,33-35"
+   }
+  ]
+ }
+}

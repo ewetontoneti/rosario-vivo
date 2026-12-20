@@ -1,10 +1,186 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
  "codigo": "SK",
  "epifania": "6ene",
  "ascension_domingo": false,
  "corpus_domingo": false,
  "al_domingo": [],
  "quitar": [],
- "propio": []
+ "propio": [
+  {
+   "id": "adalbert_of_prague_bishop",
+   "nombre": "Svätého Vojtecha, biskupa a mučeníka",
+   "mes": 4,
+   "dia": 23,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "george_of_lydda_martyr",
+   "nombre": "Svätého Juraja, mučeníka",
+   "mes": 4,
+   "dia": 24,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "catherine_of_siena_virgin",
+   "nombre": "Svätej Kataríny Sienskej, panny a učiteľky Cirkvi, patrónky Európy",
+   "mes": 4,
+   "dia": 29,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "florian_martyr",
+   "nombre": "Svätého Floriána, mučeníka",
+   "mes": 5,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "sara_salkahazi_virgin_martyr",
+   "nombre": "Blahoslavenej Sáry Salkaháziovej, panny a mučenice",
+   "mes": 5,
+   "dia": 11,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "john_nepomucene_priest_martyr",
+   "nombre": "Svätého Jána Nepomuckého, kňaza a mučeníka",
+   "mes": 5,
+   "dia": 16,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "jesus_christ_eternal_high_priest",
+   "nombre": "Nášho Pána Ježiša Krista, najvyššieho a večného kňaza",
+   "pascua": 53,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "visitation_of_mary",
+   "nombre": "Návšteva preblahoslavenej Panny Márie",
+   "mes": 7,
+   "dia": 2,
+   "grau": "festa",
+   "cor": "white",
+   "clave": "0531"
+  },
+  {
+   "id": "cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop",
+   "nombre": "Svätých Cyrila, mnícha, a Metoda, biskupa, slovanských vierozvestov, patrónov Európy",
+   "mes": 7,
+   "dia": 5,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "anthony_zaccaria_priest",
+   "nombre": "Svätého Antona Máriu Zaccariu, kňaza",
+   "mes": 7,
+   "dia": 7,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "benedict_of_nursia_abbot",
+   "nombre": "Svätého Benedikta, opáta, patróna Európy",
+   "mes": 7,
+   "dia": 11,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "andrew_zorard_and_benedict_hermits",
+   "nombre": "Svätých Andreja-Svorada a Beňadika, pustovníkov",
+   "mes": 7,
+   "dia": 17,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "bridget_of_sweden_religious",
+   "nombre": "Svätej Brigity, rehoľníčky, patrónky Európy",
+   "mes": 7,
+   "dia": 23,
+   "grau": "festa",
+   "cor": "white"
+  },
+  {
+   "id": "gorazd_and_companions",
+   "nombre": "Svätých Gorazda a spoločníkov",
+   "mes": 7,
+   "dia": 27,
+   "grau": "memoria",
+   "cor": "white"
+  },
+  {
+   "id": "zdenka_schelingova_virgin_martyr",
+   "nombre": "Blahoslavenej Zdenky Cecílie Schelingovej, panny a mučenice",
+   "mes": 7,
+   "dia": 30,
+   "grau": "facultativa",
+   "cor": "red"
+  },
+  {
+   "id": "teresa_benedicta_of_the_cross_stein_virgin",
+   "nombre": "Svätej Terézie Benedikty od Kríža, panny a mučenice, patrónky Európy",
+   "mes": 8,
+   "dia": 9,
+   "grau": "festa",
+   "cor": "red"
+  },
+  {
+   "id": "helena_empress",
+   "nombre": "Svätej Heleny",
+   "mes": 8,
+   "dia": 18,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "kosice_martyrs",
+   "nombre": "Svätých Marka Križina, Melichara Grodzieckeho a Štefana Pongrácza, kňazov a mučeníkov",
+   "mes": 9,
+   "dia": 7,
+   "grau": "memoria",
+   "cor": "red"
+  },
+  {
+   "id": "our_lady_of_sorrows",
+   "nombre": "Sedembolestnej Panny Márie, patrónky Slovenska",
+   "mes": 9,
+   "dia": 15,
+   "grau": "solenidade",
+   "cor": "white"
+  },
+  {
+   "id": "gallus_monk",
+   "nombre": "Svätého Gála, kňaza",
+   "mes": 10,
+   "dia": 16,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "maurus_of_pecs_bishop",
+   "nombre": "Svätého Maura, biskupa",
+   "mes": 10,
+   "dia": 25,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
+   "id": "barbara_martyr",
+   "nombre": "Svätej Barbory, panny a mučenice",
+   "mes": 12,
+   "dia": 4,
+   "grau": "facultativa",
+   "cor": "red"
+  }
+ ]
 }
