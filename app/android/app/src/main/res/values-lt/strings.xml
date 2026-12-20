@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="terco_widget_desc">Mystery of the day</string>
-    <string name="terco_widget_hoje">Today</string>
-    <string name="terco_widget_gozosos">Joyful Mysteries</string>
-    <string name="terco_widget_luminosos">Luminous Mysteries</string>
-    <string name="terco_widget_dolorosos">Sorrowful Mysteries</string>
-    <string name="terco_widget_gloriosos">Glorious Mysteries</string>
+    <string name="terco_widget_desc">Dienos slėpinys</string>
+    <string name="terco_widget_hoje">Šiandien</string>
+    <string name="terco_widget_gozosos">Džiaugsmo slėpiniai</string>
+    <string name="terco_widget_luminosos">Šviesos slėpiniai</string>
+    <string name="terco_widget_dolorosos">Kančios slėpiniai</string>
+    <string name="terco_widget_gloriosos">Garbės slėpiniai</string>
 </resources>

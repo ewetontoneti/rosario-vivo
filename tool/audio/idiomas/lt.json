@@ -1,21 +1,22 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em lt. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Lituano (plano 13). MODELO: eleven_v4_turbo. Conferido na API /v1/models em 20/12/2026: 'lt' NÃO está no eleven_flash_v2_5 nem no eleven_multilingual_v2; está no eleven_v3, no eleven_v4 e no eleven_v4_turbo. O eleven_v4_turbo custa metade do crédito (character_cost_multiplier 0.5, como o flash). A biblioteca da ElevenLabs só tem 3 vozes em lituano (/v1/shared-voices?language=lt), todas verificadas em lt no eleven_v4 e no eleven_v4_turbo (nenhuma no v3). leo = Zilvinas - Lithuanian Male (masculina, nativa, jovem, 'conversational/casual': a única masculina); elena = Elara - Warm & Natural (feminina, meia-idade, narrativa, 'gentle', calma). Alternativa feminina: Rima - Conversational Lithuanian FJ2AKho02ERpPiChMTcY (jovem, informal). Anúncio do mistério: 'Pirmasis džiaugsmo slėpinys: ...' (ordinal no masculino, concordando com 'slėpinys'; o tipo no genitivo, como no app). AINDA NÃO GERADAS: o dono ouve e aprova antes; o app segue com as vozes do inglês (audioPrefix 'en') até lá. Conferir antes se o gerar_voz.py manda voice_settings que o eleven_v4_turbo aceita.",
+ "modelo": "eleven_v4_turbo",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "hc7JKc1Rb4jqyNlwvRDW",
+  "elena": "bR66gpBwfB5HvADHd3Gx"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "{ordinal} {adjetivo} slėpinys: {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "Pirmasis",
+  "Antrasis",
+  "Trečiasis",
+  "Ketvirtasis",
+  "Penktasis"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "džiaugsmo",
+  "luminosos": "šviesos",
+  "dolorosos": "kančios",
+  "gloriosos": "garbės"
  }
 }
