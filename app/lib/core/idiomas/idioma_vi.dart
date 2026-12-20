@@ -14,10 +14,9 @@ const idiomaVi = IdiomaNovo(
   code: 'vi',
   countries: kVietnameseCountries,
   contentFolder: 'vi',
-  // As vozes em vietnamita ainda não foram geradas (o dono não decidiu o
-  // gasto na ElevenLabs): o terço falado segue em inglês até lá. Vozes
-  // escolhidas em `tool/audio/idiomas/vi.json`.
-  audioPrefix: 'en',
+  // Vozes em vietnamita (Huy Le e Ngân Nguyễn, ElevenLabs), geradas em
+  // 20/12/2026 a partir de `tool/audio/idiomas/vi.json`.
+  audioPrefix: 'vi',
   dateLocale: 'vi',
   // "Thứ Năm, 17 tháng 12"; "Tháng 12 năm 2026".
   longDate: 'EEEE, d MMMM',

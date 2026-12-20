@@ -203,10 +203,10 @@ class AppLocalizationsVi extends AppLocalizations {
   String get audioEnabled => 'Đọc kinh bằng giọng nói';
 
   @override
-  String get voiceMale => 'Giọng nam (Jon)';
+  String get voiceMale => 'Giọng nam (Huy)';
 
   @override
-  String get voiceFemale => 'Giọng nữ (Victoria)';
+  String get voiceFemale => 'Giọng nữ (Ngân)';
 
   @override
   String get voicePreview => 'Nghe thử';
@@ -241,7 +241,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Giọng đọc kinh: Jon và Victoria (tiếng Anh), tạo bằng ElevenLabs.';
+      'Giọng đọc kinh: Huy và Ngân, tạo bằng ElevenLabs.';
 
   @override
   String get modeMenu => 'Các chế độ lần hạt';

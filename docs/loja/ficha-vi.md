@@ -5,8 +5,7 @@
 > (com Đức Mẹ La Vang no lugar de Aparecida), calendário litúrgico do Vietnã (Epifania, Ascensão e Corpus Christi no domingo; Santos Mártires do Vietnã como
 > solenidade em 24/11), 4 ofertas (`oferta_5/10/20/50`).
 > Botão das leituras: abre "Lời Chúa hằng ngày" do Vatican News em vietnamita (vaticannews.va/vi/loi-chua-hang-ngay.html).
-> **Vozes:** em vietnamita o terço falado ainda usa as vozes do inglês (Jon e Victoria), até o dono aprovar o gasto das vozes vietnamitas. Por isso o texto
-> abaixo NÃO promete voz em vietnamita ("hiện đọc bằng tiếng Anh"). Quando as vozes vietnamitas entrarem, trocar as frases marcadas com (VOZ).
+> **Vozes:** áudio em vietnamita gerado em 20/12/2026 (Huy Le e Ngân Nguyễn, `tool/audio/idiomas/vi.json`).
 > O app é grátis, sem anúncios, sem conta e sem assinatura. As ofertas não liberam nada.
 > Textos da loja em vietnamita; notas para o dono em português. Contagem de caracteres conferida por script.
 
@@ -34,7 +33,7 @@ Miễn phí, không quảng cáo và không cần tài khoản. Rosario Vivo đ�
 • Bạn tự chọn các phần: lời dâng, Kinh Tin Kính, lời nguyện Fatima, lời tạ ơn và Kinh Lạy Nữ Vương.
 
 🎧 LẦN HẠT VỚI GIỌNG ĐỌC
-• Giọng nam hoặc nữ, tạo bằng máy tính, có chỉnh tốc độ. (VOZ) Hiện giọng đọc là tiếng Anh; giọng tiếng Việt sẽ có trong một bản cập nhật sau.
+• Giọng nam hoặc nữ, tạo bằng máy tính, có chỉnh tốc độ.
 • Vẫn chạy khi tắt màn hình và khi dùng tai nghe.
 • Chế độ lái xe: ứng dụng tự đọc, chữ rất lớn và màn hình luôn sáng.
 • Chế độ ngủ: làm tối màn hình, có thể phát nhạc nhẹ (Satie, Bach hoặc Chopin) và tự dừng khi kết thúc.
@@ -133,7 +132,7 @@ KINH MÂN CÔI MỖI NGÀY
 • Bạn tự chọn các phần: lời dâng, Kinh Tin Kính, lời nguyện Fatima, lời tạ ơn và Kinh Lạy Nữ Vương.
 
 LẦN HẠT VỚI GIỌNG ĐỌC
-• Giọng nam hoặc nữ, tạo bằng máy tính, có chỉnh tốc độ. (VOZ) Hiện giọng đọc là tiếng Anh; giọng tiếng Việt sẽ có trong một bản cập nhật sau.
+• Giọng nam hoặc nữ, tạo bằng máy tính, có chỉnh tốc độ.
 • Vẫn chạy khi tắt màn hình và khi dùng tai nghe.
 • Chế độ lái xe: ứng dụng tự đọc, chữ rất lớn và màn hình luôn sáng.
 • Chế độ ngủ: làm tối màn hình, có thể phát nhạc nhẹ (Satie, Bach hoặc Chopin) và tự dừng khi kết thúc.
@@ -186,5 +185,4 @@ The app has no login. Everything is free; offerings are voluntary consumable don
 ## A fazer na hora de enviar (não feito aqui)
 - Preços das 4 ofertas no Vietnã: sugestão acima; confirmar na Play Console / App Store Connect.
 - Páginas em vietnamita em `docs/loja/site-vi/` (`quyen-rieng-tu.html`, `dieu-khoan.html`): publicar no site antes de enviar; o app já aponta para elas.
-- Vozes em vietnamita: escolhidas (ver `tool/audio/idiomas/vi.json`), NÃO geradas. Quando entrarem, tirar as frases (VOZ) acima.
 - O envio às lojas NÃO faz parte deste plano.

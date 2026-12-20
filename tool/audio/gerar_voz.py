@@ -181,8 +181,9 @@ def falas(idioma: str = "pt") -> dict[str, str]:
     return out
 
 
-def gerar(chave: str, voz_id: str, texto: str) -> bytes:
-    body = json.dumps({"text": texto, "model_id": MODELO,
+def gerar(chave: str, voz_id: str, texto: str,
+          modelo: str = MODELO) -> bytes:
+    body = json.dumps({"text": texto, "model_id": modelo,
                        "voice_settings": AJUSTES}).encode()
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voz_id}"
@@ -248,6 +249,9 @@ def main() -> None:
     refazer = "--refazer" in args
     chave = CHAVE.read_text(encoding="utf-8").strip()
     textos = falas(idioma)
+    # Idiomas novos podem pedir outro modelo no campo "modelo" do json
+    # (o v2 não fala vietnamita, húngaro...). Sem o campo, fica o v2.
+    modelo = (novo or {}).get("modelo", MODELO)
     for voz, voz_id in vozes.items():
         voz = prefixo + voz
         (BRUTO / voz).mkdir(parents=True, exist_ok=True)
@@ -258,7 +262,7 @@ def main() -> None:
             bruto = BRUTO / voz / f"{fid}.mp3"
             if refazer or not bruto.exists():
                 try:
-                    bruto.write_bytes(gerar(chave, voz_id, texto))
+                    bruto.write_bytes(gerar(chave, voz_id, texto, modelo))
                 except urllib.error.HTTPError as e:
                     sys.exit(f"{voz}/{fid}: erro {e.code} {e.read()[:300]!r}")
                 print(f"gerado  {voz}/{fid} ({len(texto)} letras)")

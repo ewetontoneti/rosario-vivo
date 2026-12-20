@@ -6,11 +6,9 @@ import 'package:rosario_vivo/features/audio/audio_prefs.dart';
 import 'package:rosario_vivo/features/audio/clips.dart';
 import 'package:rosario_vivo/features/rosary/rosary_script.dart';
 
-// As vozes em vietnamita ainda não foram geradas: enquanto isso o vietnamita
-// toca o áudio em inglês (audioPrefix 'en' em idioma_vi.dart). Quando as
-// vozes vi chegarem, trocar 'en_' por 'vi_' aqui.
+// Em vietnamita o áudio fica nas pastas vi_leo e vi_elena (audioPrefix 'vi').
 void main() {
-  test('clip_asset_vi_names: em vietnamita usa a pasta do áudio em inglês', () {
+  test('clip_asset_vi_names: em vietnamita a pasta é vi_leo e vi_elena', () {
     expect(
       clipAsset(
         const RosaryStep(
@@ -22,7 +20,7 @@ void main() {
         RosaryVoice.elena,
         AppLanguage.vi,
       ),
-      'assets/audio/en_elena/misterio_gloriosos_2.mp3',
+      'assets/audio/vi_elena/misterio_gloriosos_2.mp3',
     );
     expect(
       clipAsset(
@@ -30,7 +28,7 @@ void main() {
         RosaryVoice.leo,
         AppLanguage.vi,
       ),
-      'assets/audio/en_leo/ave_maria.mp3',
+      'assets/audio/vi_leo/ave_maria.mp3',
     );
   });
 
@@ -55,7 +53,7 @@ void main() {
   test('amostra de voz em vietnamita: arquivo existe', () {
     for (final v in RosaryVoice.values) {
       final pp = voiceSampleAsset(v, AppLanguage.vi);
-      expect(pp, 'assets/audio/en_${v.name}/gloria.mp3');
+      expect(pp, 'assets/audio/vi_${v.name}/gloria.mp3');
       expect(File(pp).existsSync(), isTrue);
     }
   });

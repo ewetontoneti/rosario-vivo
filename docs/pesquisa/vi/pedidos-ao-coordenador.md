@@ -3,6 +3,7 @@
 Mudanças em arquivos comuns que o vietnamita precisaria, mas que não fiz
 (não são arquivos meus).
 
+   **FEITO em 20/12 pelo coordenador no ramo plano-13-vi (gerar_voz.py lê "modelo"); ao juntar os ramos, manter essa versão.**
 1. **Modelo da ElevenLabs por idioma (necessário antes de gerar as vozes).**
    O `eleven_multilingual_v2`, fixo em `tool/audio/gerar_voz.py`
    (`MODELO = "eleven_multilingual_v2"`), **não tem vietnamita**. As duas vozes
