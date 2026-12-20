@@ -113,13 +113,13 @@ void main() {
               // Plano 13: preços de exemplo de cada idioma novo (um por linha,
               // com um comentário entre eles, para não dar conflito).
               // id
-              'id' => FakeBilling.dollarTips,
+              'id' => FakeBilling.rupiahTips,
               // vi
-              'vi' => FakeBilling.dollarTips,
+              'vi' => FakeBilling.dongTips,
               // ko
-              'ko' => FakeBilling.dollarTips,
+              'ko' => FakeBilling.wonTips,
               // hu
-              'hu' => FakeBilling.dollarTips,
+              'hu' => FakeBilling.forintTips,
               // nl
               'nl' => FakeBilling.euroTips,
               // hr

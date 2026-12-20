@@ -33,6 +33,38 @@ class FakeBilling implements BillingPort {
     TipOffer(amount: TipAmount.fifty, price: '49,99 zł'),
   ];
 
+  /// Preços em rúpia, como a loja mostra em indonésio.
+  static const rupiahTips = [
+    TipOffer(amount: TipAmount.five, price: 'Rp 15.000'),
+    TipOffer(amount: TipAmount.ten, price: 'Rp 29.000'),
+    TipOffer(amount: TipAmount.twenty, price: 'Rp 59.000'),
+    TipOffer(amount: TipAmount.fifty, price: 'Rp 149.000'),
+  ];
+
+  /// Preços em dongue, como a loja mostra em vietnamita (sem casas decimais).
+  static const dongTips = [
+    TipOffer(amount: TipAmount.five, price: '25.000 ₫'),
+    TipOffer(amount: TipAmount.ten, price: '49.000 ₫'),
+    TipOffer(amount: TipAmount.twenty, price: '99.000 ₫'),
+    TipOffer(amount: TipAmount.fifty, price: '249.000 ₫'),
+  ];
+
+  /// Preços em won, como a loja mostra em coreano (sem casas decimais).
+  static const wonTips = [
+    TipOffer(amount: TipAmount.five, price: '₩1,200'),
+    TipOffer(amount: TipAmount.ten, price: '₩2,500'),
+    TipOffer(amount: TipAmount.twenty, price: '₩5,500'),
+    TipOffer(amount: TipAmount.fifty, price: '₩13,000'),
+  ];
+
+  /// Preços em forinte, como a loja mostra em húngaro (sem casas decimais).
+  static const forintTips = [
+    TipOffer(amount: TipAmount.five, price: '390 Ft'),
+    TipOffer(amount: TipAmount.ten, price: '790 Ft'),
+    TipOffer(amount: TipAmount.twenty, price: '1590 Ft'),
+    TipOffer(amount: TipAmount.fifty, price: '3990 Ft'),
+  ];
+
   static const defaultTips = [
     TipOffer(amount: TipAmount.five, price: r'R$ 5,00'),
     TipOffer(amount: TipAmount.ten, price: r'R$ 10,00'),
