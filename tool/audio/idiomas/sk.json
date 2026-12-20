@@ -1,21 +1,22 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em sk. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Eslovaco (plano 13). Vozes da biblioteca da ElevenLabs (língua sk), escolhidas pela descrição: calmas, claras, de meia-idade, sotaque eslovaco padrão/central. leo = Dušan - Ideal storyteller (masculina, meia-idade, narrativa, calma, sotaque central); elena = Jolana (feminina, meia-idade, narrativa, 'gentle'). Alternativas: Andrej - Mild & Calm Gbg7vqyL0sYjsoEqVw0j (masc.) e Ivana - Calm 1538 WRDS9wgqjRDxow7GyX3w (fem.). MODELO: eleven_flash_v2_5 (metade do crédito do v2); conferido na API /v1/models em 20/12/2026: 'sk' está no eleven_flash_v2_5, no eleven_multilingual_v2 e no eleven_v3, e as duas vozes são verificadas em sk no eleven_flash_v2_5 (e também no v2). Anúncio do mistério: 'Prvé tajomstvo radostného ruženca: ...' (ordinal no neutro, concordando com 'tajomstvo'; o tipo do terço no genitivo). AINDA NÃO GERADAS: o dono ouve e aprova antes; o app segue com as vozes do inglês (audioPrefix 'en') até lá.",
+ "modelo": "eleven_flash_v2_5",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "5wX6BPiNfXvFj6d0MzVa",
+  "elena": "GsFe19Xn8iGqNR2RxINi"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "{ordinal} tajomstvo {adjetivo}: {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "Prvé",
+  "Druhé",
+  "Tretie",
+  "Štvrté",
+  "Piate"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "radostného ruženca",
+  "luminosos": "ruženca svetla",
+  "dolorosos": "bolestného ruženca",
+  "gloriosos": "slávnostného ruženca"
  }
 }
