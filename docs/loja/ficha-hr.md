@@ -100,7 +100,7 @@ Os ids não mudam. Preços por país na loja (ver nota no fim). Textos:
 | oferta_20 | Veliki dar | Dobrovoljna pomoć da Rosario Vivo ostane besplatan. Ništa ne otključava. | Dobrovoljno. Ništa ne otključava. |
 | oferta_50 | Velikodušni dar | Dobrovoljna pomoć da Rosario Vivo ostane besplatan. Ništa ne otključava. | Dobrovoljno. Ništa ne otključava. |
 
-> Os nomes não têm valor, porque ele muda com a moeda. Preços na Croácia (euro; sugestão, o dono confirma): 0,99 € / 1,99 € / 4,99 € / 9,99 €. Na Bósnia e Herzegovina a loja define a moeda (marco conversível ou euro/dólar, conforme a loja), a partir do preço-base. Só anotado aqui; nada foi enviado.
+> Os nomes não têm valor, porque ele muda com a moeda. Preços na Croácia (euro; sugestão, o dono confirma): 0,99 € / 1,99 € / 3,99 € / 9,99 € (os mesmos das fotos da loja, `FakeBilling.euroTips`). Na Bósnia e Herzegovina a loja define a moeda (marco conversível ou euro/dólar, conforme a loja), a partir do preço-base. Só anotado aqui; nada foi enviado.
 
 ## Imagens (pasta docs/loja/saida-hr/)
 - `icone-512.png` e `destaque-1024x500.png` (faixa "Besplatno · Bez oglasa · Bez registracije").
