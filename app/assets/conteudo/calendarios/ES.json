@@ -217,6 +217,14 @@
    "cor": "white"
   },
   {
+   "id": "peter_of_alcantara_priest",
+   "nombre": "San Pedro de Alcántara, presbítero",
+   "mes": 10,
+   "dia": 19,
+   "grau": "facultativa",
+   "cor": "white"
+  },
+  {
    "id": "angela_de_la_cruz",
    "nombre": "Santa Ángela de la Cruz, virgen",
    "mes": 11,

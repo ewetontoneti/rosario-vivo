@@ -74,6 +74,10 @@ const brazilOnlyIds = {
   'our_lady_of_aparecida', // 12/10
   'anthony_of_saint_anne_galvao_priest', // 25/10
   'roch_gonzalez_alphonsus_rodriguez_and_john_del_castillo_priests', // 19/11
+  // São Pedro de Alcântara (19/10) não é do Calendário Romano Geral (saiu em
+  // 1969); fica no Brasil (copadroeiro) e na Espanha (`ES.json`), conferido
+  // nos calendários de 2026 do gcatholic.org.
+  'peter_of_alcantara_priest', // 19/10
 };
 
 /// O que o Brasil mudou de lugar ou de grau no Calendário Romano Geral e que
