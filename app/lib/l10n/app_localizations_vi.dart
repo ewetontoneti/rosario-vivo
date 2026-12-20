@@ -12,654 +12,653 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appTitle => 'Rosario Vivo';
 
   @override
-  String get tabToday => 'Today';
+  String get tabToday => 'Hôm nay';
 
   @override
-  String get tabRosary => 'Rosary';
+  String get tabRosary => 'Kinh Mân Côi';
 
   @override
-  String get tabPrayers => 'Prayers';
+  String get tabPrayers => 'Kinh nguyện';
 
   @override
-  String get tabMe => 'Me';
+  String get tabMe => 'Tôi';
 
   @override
-  String get tabOffering => 'Give';
+  String get tabOffering => 'Dâng góp';
 
   @override
-  String get displayTitle => 'Text size';
+  String get displayTitle => 'Cỡ chữ';
 
   @override
   String get displaySample =>
-      'Hail Mary, full of grace, the Lord is with thee.';
+      'Kính mừng Maria đầy ơn phúc, Đức Chúa Trời ở cùng Bà.';
 
   @override
-  String get decreaseFont => 'Make text smaller';
+  String get decreaseFont => 'Giảm cỡ chữ';
 
   @override
-  String get increaseFont => 'Make text larger';
+  String get increaseFont => 'Tăng cỡ chữ';
 
   @override
-  String get themeTitle => 'Theme';
+  String get themeTitle => 'Giao diện';
 
   @override
-  String get themeLight => 'Light';
+  String get themeLight => 'Sáng';
 
   @override
-  String get themeDark => 'Dark';
+  String get themeDark => 'Tối';
 
   @override
-  String get themeSepia => 'Sepia';
+  String get themeSepia => 'Màu giấy cũ';
 
   @override
-  String get accentTitle => 'Accent color';
+  String get accentTitle => 'Màu nhấn';
 
   @override
-  String get accentManto => 'Default';
+  String get accentManto => 'Mặc định';
 
   @override
-  String get accentRosa => 'Rose';
+  String get accentRosa => 'Hồng';
 
   @override
-  String get accentVerde => 'Green';
+  String get accentVerde => 'Xanh lá';
 
   @override
-  String get accentDourado => 'Gold';
+  String get accentDourado => 'Vàng đồng';
 
   @override
-  String get rosaryOptionsTitle => 'Rosary settings';
+  String get rosaryOptionsTitle => 'Tùy chỉnh chuỗi Mân Côi';
 
   @override
-  String get optOferecimento => 'Offering';
+  String get optOferecimento => 'Lời dâng';
 
   @override
-  String get optAbertura => 'Creed and opening prayers';
+  String get optAbertura => 'Kinh Tin Kính và các kinh mở đầu';
 
   @override
-  String get optOMeuJesus => 'O my Jesus (after the Glory Be)';
+  String get optOMeuJesus => 'Lạy Chúa Giêsu (sau kinh Sáng danh)';
 
   @override
-  String get optAgradecimento => 'Thanksgiving';
+  String get optAgradecimento => 'Lời tạ ơn';
 
   @override
-  String get optSalveRainha => 'Hail, Holy Queen';
+  String get optSalveRainha => 'Kinh Lạy Nữ Vương';
 
   @override
-  String get optAppliesNext => 'Takes effect from your next rosary';
+  String get optAppliesNext => 'Có hiệu lực từ chuỗi Mân Côi kế tiếp';
 
   @override
-  String get rosaryToday => 'Today\'s rosary';
+  String get rosaryToday => 'Chuỗi Mân Côi hôm nay';
 
   @override
-  String get rosaryPray => 'Pray the rosary';
+  String get rosaryPray => 'Lần hạt';
 
   @override
-  String get rosaryContinue => 'Continue the rosary';
+  String get rosaryContinue => 'Tiếp tục lần hạt';
 
   @override
-  String get rosaryRestart => 'Start over';
+  String get rosaryRestart => 'Bắt đầu lại';
 
   @override
-  String get rosaryOtherTitle => 'Start another rosary?';
+  String get rosaryOtherTitle => 'Bắt đầu chuỗi khác?';
 
   @override
   String get rosaryOtherBody =>
-      'You are in the middle of a rosary. If you start another, you will lose your place.';
+      'Bạn đang lần hạt dở dang. Nếu bắt đầu chuỗi khác, chỗ đã dừng sẽ mất.';
 
   @override
-  String get rosaryOtherConfirm => 'Start another';
+  String get rosaryOtherConfirm => 'Bắt đầu chuỗi khác';
 
   @override
-  String get rosaryRestartTitle => 'Start from the beginning?';
+  String get rosaryRestartTitle => 'Bắt đầu lại từ đầu?';
 
   @override
-  String get rosaryRestartBody =>
-      'The rosary goes back to the Sign of the Cross.';
+  String get rosaryRestartBody => 'Chuỗi Mân Côi sẽ quay về Dấu Thánh Giá.';
 
   @override
-  String get cancel => 'Cancel';
+  String get cancel => 'Hủy';
 
   @override
-  String get rosaryOthers => 'Other rosaries';
+  String get rosaryOthers => 'Các chuỗi khác';
 
   @override
-  String get rosaryFull => 'Full Rosary';
+  String get rosaryFull => 'Mân Côi trọn bộ';
 
   @override
-  String get rosaryMercy => 'Chaplet of Divine Mercy';
+  String get rosaryMercy => 'Chuỗi Lòng Thương Xót';
 
   @override
-  String get tapForNext => 'Tap for the next prayer';
+  String get tapForNext => 'Chạm để sang kinh kế tiếp';
 
   @override
-  String get back => 'Back';
+  String get back => 'Quay lại';
 
   @override
-  String get backOnePrayer => 'Back one prayer';
+  String get backOnePrayer => 'Lùi một kinh';
 
   @override
-  String get close => 'Close';
+  String get close => 'Đóng';
 
   @override
-  String get rosaryDone => 'Rosary complete';
+  String get rosaryDone => 'Đã hoàn tất chuỗi Mân Côi';
 
   @override
-  String get rosaryDoneText => 'May Our Lady intercede for you.';
+  String get rosaryDoneText => 'Xin Đức Mẹ cầu thay nguyện giúp bạn.';
 
   @override
-  String get backHome => 'Back to start';
+  String get backHome => 'Về trang đầu';
 
   @override
-  String get prayAgain => 'Pray again';
+  String get prayAgain => 'Lần hạt lại';
 
   @override
-  String get introLabel => 'Opening prayers';
+  String get introLabel => 'Các kinh mở đầu';
 
   @override
   String mysteryOrdinal(String n, String set) {
-    String _temp0 = intl.Intl.selectLogic(n, {
-      '1': 'First',
-      '2': 'Second',
-      '3': 'Third',
-      '4': 'Fourth',
-      'other': 'Fifth',
+    String _temp0 = intl.Intl.selectLogic(set, {
+      'gozosos': 'Vui',
+      'luminosos': 'Sáng',
+      'dolorosos': 'Thương',
+      'other': 'Mừng',
     });
-    String _temp1 = intl.Intl.selectLogic(set, {
-      'gozosos': 'Joyful',
-      'luminosos': 'Luminous',
-      'dolorosos': 'Sorrowful',
-      'other': 'Glorious',
+    String _temp1 = intl.Intl.selectLogic(n, {
+      '1': 'nhất',
+      '2': 'hai',
+      '3': 'ba',
+      '4': 'tư',
+      'other': 'năm',
     });
-    return '$_temp0 $_temp1 Mystery';
+    return 'Sự $_temp0 thứ $_temp1';
   }
 
   @override
   String aveOrdinal(int n) {
-    return 'Hail Mary $n';
+    return 'Kinh Kính Mừng thứ $n';
   }
 
   @override
   String mercyDecade(int n) {
-    return 'Decade $n';
+    return 'Chục thứ $n';
   }
 
   @override
   String beadOrdinal(int n) {
-    return 'Bead $n';
+    return 'Hạt thứ $n';
   }
 
   @override
-  String get churchMode => 'Church mode';
+  String get churchMode => 'Chế độ nhà thờ';
 
   @override
-  String get audioPlay => 'Pray with voice';
+  String get audioPlay => 'Đọc kinh bằng giọng nói';
 
   @override
-  String get audioPause => 'Pause';
+  String get audioPause => 'Tạm dừng';
 
   @override
-  String get voiceSection => 'Voice';
+  String get voiceSection => 'Giọng đọc';
 
   @override
-  String get audioEnabled => 'Pray with voice';
+  String get audioEnabled => 'Đọc kinh bằng giọng nói';
 
   @override
-  String get voiceMale => 'Male voice (Jon)';
+  String get voiceMale => 'Giọng nam (Huy)';
 
   @override
-  String get voiceFemale => 'Female voice (Victoria)';
+  String get voiceFemale => 'Giọng nữ (Ngân)';
 
   @override
-  String get voicePreview => 'Listen';
+  String get voicePreview => 'Nghe thử';
 
   @override
-  String get speedTitle => 'Prayer speed';
+  String get speedTitle => 'Tốc độ đọc kinh';
 
   @override
-  String get speedHint => 'Left is slower; right is faster.';
+  String get speedHint => 'Bên trái chậm hơn, bên phải nhanh hơn.';
 
   @override
-  String get sleepMusicTitle => 'Music for sleep';
+  String get sleepMusicTitle => 'Nhạc ru ngủ';
 
   @override
   String get sleepMusicHint =>
-      'Plays softly beneath the voice, in sleep mode only.';
+      'Phát nhẹ phía dưới giọng đọc, chỉ ở chế độ ngủ.';
 
   @override
-  String get sleepTrack1 => 'Gymnopédie No. 1 – Satie';
+  String get sleepTrack1 => 'Gymnopédie số 1 — Satie';
 
   @override
-  String get sleepTrack2 => 'Prelude in C major – Bach';
+  String get sleepTrack2 => 'Khúc dạo đầu Đô trưởng — Bach';
 
   @override
-  String get sleepTrack3 => 'Nocturne in E minor (posthumous) – Chopin';
+  String get sleepTrack3 => 'Nocturne Mi thứ (di cảo) — Chopin';
 
   @override
-  String get voicesGenerated => 'The voices are computer-generated.';
+  String get voicesGenerated => 'Các giọng đọc được tạo bằng máy tính.';
 
   @override
-  String get widgetToday => 'Today';
+  String get widgetToday => 'Hôm nay';
 
   @override
   String get creditsVoices =>
-      'Rosary voices: Jon and Victoria, generated with ElevenLabs.';
+      'Giọng đọc kinh: Huy và Ngân, tạo bằng ElevenLabs.';
 
   @override
-  String get modeMenu => 'Rosary modes';
+  String get modeMenu => 'Các chế độ lần hạt';
 
   @override
-  String get modeNormal => 'Normal mode';
+  String get modeNormal => 'Chế độ thường';
 
   @override
-  String get modeCar => 'Car mode';
+  String get modeCar => 'Chế độ lái xe';
 
   @override
-  String get modeSleep => 'Sleep mode';
+  String get modeSleep => 'Chế độ ngủ';
 
   @override
-  String get rankSolemnity => 'Solemnity';
+  String get rankSolemnity => 'Lễ trọng';
 
   @override
-  String get rankFeast => 'Feast';
+  String get rankFeast => 'Lễ kính';
 
   @override
-  String get rankMemorial => 'Memorial';
+  String get rankMemorial => 'Lễ nhớ';
 
   @override
-  String get rankOptional => 'Optional Memorial';
+  String get rankOptional => 'Lễ nhớ tùy ý';
 
   @override
-  String get seasonAdvent => 'Advent';
+  String get seasonAdvent => 'Mùa Vọng';
 
   @override
-  String get seasonChristmas => 'Christmas Time';
+  String get seasonChristmas => 'Mùa Giáng Sinh';
 
   @override
-  String get seasonOrdinary => 'Ordinary Time';
+  String get seasonOrdinary => 'Mùa Thường Niên';
 
   @override
-  String get seasonLent => 'Lent';
+  String get seasonLent => 'Mùa Chay';
 
   @override
-  String get seasonTriduum => 'Paschal Triduum';
+  String get seasonTriduum => 'Tam Nhật Vượt Qua';
 
   @override
-  String get seasonEaster => 'Easter Time';
+  String get seasonEaster => 'Mùa Phục Sinh';
 
   @override
   String seasonWeek(int n) {
-    return 'Week $n';
+    return 'Tuần $n';
   }
 
   @override
   String sundayCycle(String c) {
-    return 'Year $c';
+    return 'Năm $c';
   }
 
   @override
   String weekdayCycle(String n) {
     String _temp0 = intl.Intl.selectLogic(n, {'1': 'I', 'other': 'II'});
-    return 'Year $_temp0';
+    return 'Năm $_temp0';
   }
 
   @override
-  String get readingFirst => 'First Reading';
+  String get readingFirst => 'Bài đọc 1';
 
   @override
-  String get readingPsalm => 'Psalm';
+  String get readingPsalm => 'Thánh vịnh';
 
   @override
-  String get readingSecond => 'Second Reading';
+  String get readingSecond => 'Bài đọc 2';
 
   @override
-  String get readingGospel => 'Gospel';
+  String get readingGospel => 'Tin Mừng';
 
   @override
   String readingShort(String ref) {
-    return 'short form: $ref';
+    return 'bản vắn: $ref';
   }
 
   @override
   String optionalMemorials(String names) {
-    return 'Optional Memorial: $names';
+    return 'Lễ nhớ tùy ý: $names';
   }
 
   @override
   String colorLabel(String color) {
     String _temp0 = intl.Intl.selectLogic(color, {
-      'green': 'green',
-      'red': 'red',
-      'purple': 'purple',
-      'rose': 'rose',
-      'other': 'white',
+      'green': 'xanh',
+      'red': 'đỏ',
+      'purple': 'tím',
+      'rose': 'hồng',
+      'other': 'trắng',
     });
-    return 'Liturgical color: $_temp0';
+    return 'Màu phụng vụ: $_temp0';
   }
 
   @override
-  String get readOnCnbb => 'Read the day\'s readings online';
+  String get readOnCnbb => 'Đọc các bài đọc hôm nay trên mạng';
 
   @override
-  String get linkFailed => 'The website could not be opened.';
+  String get linkFailed => 'Không mở được trang web.';
 
   @override
-  String get nextDays => 'Coming days';
+  String get nextDays => 'Những ngày tới';
 
   @override
-  String get liturgyToday => 'Today\'s liturgy';
+  String get liturgyToday => 'Phụng vụ hôm nay';
 
   @override
   String get creditsCalendar =>
-      'Calendar calculated with romcal (MIT license).';
+      'Lịch được tính dựa trên romcal (giấy phép MIT).';
 
   @override
   String get creditsReadings =>
-      'Reading references checked against malbq/lectionary and LiturgicalCalendarAPI.';
+      'Các tham chiếu bài đọc được đối chiếu với malbq/lectionary và LiturgicalCalendarAPI.';
 
   @override
-  String get searchPrayers => 'Search prayers';
+  String get searchPrayers => 'Tìm kinh';
 
   @override
-  String get noPrayerFound => 'No prayers found.';
+  String get noPrayerFound => 'Không tìm thấy kinh nào.';
 
   @override
-  String get favorites => 'Favorites';
+  String get favorites => 'Yêu thích';
 
   @override
-  String get prayerNotFound => 'Prayer not found.';
+  String get prayerNotFound => 'Không tìm thấy kinh.';
 
   @override
   String addFavorite(String title) {
-    return 'Mark $title as a favorite';
+    return 'Đánh dấu $title là yêu thích';
   }
 
   @override
   String removeFavorite(String title) {
-    return 'Remove $title from favorites';
+    return 'Bỏ $title khỏi mục yêu thích';
   }
 
   @override
-  String get novenas => 'Novenas';
+  String get novenas => 'Cửu nhật';
 
   @override
-  String get novenaStart => 'Start the novena';
+  String get novenaStart => 'Bắt đầu cửu nhật';
 
   @override
   String novenaDayOf(int n) {
-    return 'Day $n of 9';
+    return 'Ngày $n trên 9';
   }
 
   @override
   String novenaPrayedDay(int n) {
-    return 'I prayed day $n';
+    return 'Tôi đã đọc ngày $n';
   }
 
   @override
-  String get novenaPrayedToday => 'Prayed today';
+  String get novenaPrayedToday => 'Đã đọc hôm nay';
 
   @override
-  String get novenaDone => 'Novena complete. God be praised!';
+  String get novenaDone => 'Đã hoàn tất cửu nhật. Tạ ơn Chúa!';
 
   @override
   String novenaStartsOn(String date) {
-    return 'Starts on $date';
+    return 'Bắt đầu vào $date';
   }
 
   @override
   String novenaInProgress(int n) {
-    return 'In progress – day $n of 9';
+    return 'Đang đọc · ngày $n trên 9';
   }
 
   @override
   String novenaRunningNow(int n) {
-    return 'In progress – today is day $n of 9';
+    return 'Đang đọc · hôm nay là ngày $n trên 9';
   }
 
   @override
   String novenaCard(String title, int n) {
-    return '$title – day $n of 9';
+    return '$title · ngày $n trên 9';
   }
 
   @override
-  String get novenaPray => 'Pray';
+  String get novenaPray => 'Đọc kinh';
 
   @override
-  String get novenaSwitchTitle => 'Switch novenas?';
+  String get novenaSwitchTitle => 'Đổi cửu nhật?';
 
   @override
   String novenaSwitchBody(String title) {
-    return 'You are praying the $title. If you switch, it stops at the day you have reached.';
+    return 'Bạn đang đọc $title. Nếu đổi, cửu nhật này sẽ dừng ở ngày hiện tại.';
   }
 
   @override
-  String get novenaSwitch => 'Switch';
+  String get novenaSwitch => 'Đổi';
 
   @override
-  String get novenaOpening => 'To begin';
+  String get novenaOpening => 'Để bắt đầu';
 
   @override
-  String get novenaClosingPrayer => 'Closing prayer';
+  String get novenaClosingPrayer => 'Kinh kết thúc';
 
   @override
-  String get novenaStop => 'Stop this novena';
+  String get novenaStop => 'Dừng cửu nhật này';
 
   @override
-  String get novenaStopTitle => 'Stop the novena?';
+  String get novenaStopTitle => 'Dừng cửu nhật?';
 
   @override
-  String get novenaStopBody =>
-      'Your progress on the days already prayed will be erased.';
+  String get novenaStopBody => 'Tiến độ các ngày đã đọc sẽ bị xóa.';
 
   @override
-  String get novenaStopConfirm => 'Stop';
+  String get novenaStopConfirm => 'Dừng';
 
   @override
-  String get novenaNotFound => 'Novena not found.';
+  String get novenaNotFound => 'Không tìm thấy cửu nhật.';
 
   @override
-  String get saintOfDay => 'Saint of the day';
+  String get saintOfDay => 'Thánh trong ngày';
 
   @override
-  String get readMore => 'Read more';
+  String get readMore => 'Đọc thêm';
 
   @override
-  String get readLess => 'Read less';
+  String get readLess => 'Thu gọn';
 
   @override
-  String get reminders => 'Reminders';
+  String get reminders => 'Nhắc nhở';
 
   @override
-  String get reminderRosary => 'Remind me to pray the rosary every day';
+  String get reminderRosary => 'Nhắc lần hạt mỗi ngày';
 
   @override
   String reminderTime(String time) {
-    return 'Time: $time';
+    return 'Giờ: $time';
   }
 
   @override
-  String get reminderAngelus => 'Angelus at noon';
+  String get reminderAngelus => 'Kinh Truyền Tin lúc giữa trưa';
 
   @override
-  String get reminderAngelusHint => 'In Easter Time, the Regina Caeli.';
+  String get reminderAngelusHint =>
+      'Trong Mùa Phục Sinh là kinh Lạy Nữ Vương Thiên Đàng.';
 
   @override
-  String get reminderNovena => 'Remind me of the novena in progress';
+  String get reminderNovena => 'Nhắc cửu nhật đang đọc';
 
   @override
-  String get reminderNovenaHint => 'Every day, until the novena ends.';
+  String get reminderNovenaHint => 'Mỗi ngày, cho đến khi kết thúc cửu nhật.';
 
   @override
-  String get reminderNovenaStart => 'Tell me when a novena begins';
+  String get reminderNovenaStart => 'Báo khi một cửu nhật bắt đầu';
 
   @override
   String get reminderNovenaStartHint =>
-      'At 9 a.m. on the first day of each novena.';
+      'Lúc 9 giờ sáng ngày đầu tiên của mỗi cửu nhật.';
 
   @override
   String get remindersOffInPhone =>
-      'Rosario Vivo notifications are turned off on your phone, so reminders will not arrive.';
+      'Thông báo của Rosario Vivo đang bị tắt trên điện thoại, nên các lời nhắc sẽ không đến được.';
 
   @override
-  String get remindersAllow => 'Allow notifications';
+  String get remindersAllow => 'Cho phép thông báo';
 
   @override
   String get remindersDenied =>
-      'To receive reminders, allow Rosario Vivo notifications in your phone settings.';
+      'Để nhận lời nhắc, hãy cho phép thông báo của Rosario Vivo trong phần cài đặt điện thoại.';
 
   @override
-  String get reminderRosaryTitle => 'Time for the rosary';
+  String get reminderRosaryTitle => 'Đến giờ lần hạt';
 
   @override
-  String get reminderRosaryBody => 'Shall we pray today\'s rosary?';
+  String get reminderRosaryBody => 'Mình cùng lần hạt hôm nay nhé?';
 
   @override
-  String get reminderAngelusTitle => 'Angelus';
+  String get reminderAngelusTitle => 'Kinh Truyền Tin';
 
   @override
-  String get reminderReginaTitle => 'Regina Caeli';
+  String get reminderReginaTitle => 'Lạy Nữ Vương Thiên Đàng';
 
   @override
-  String get reminderAngelusBody => 'Noon: a moment with Our Lady.';
+  String get reminderAngelusBody => 'Giữa trưa: một phút bên Đức Mẹ.';
 
   @override
-  String get reminderNovenaBody => 'Time to pray today\'s day of your novena.';
+  String get reminderNovenaBody => 'Đến giờ đọc ngày cửu nhật của bạn.';
 
   @override
-  String get reminderNovenaStartTitle => 'A novena begins today';
+  String get reminderNovenaStartTitle => 'Hôm nay bắt đầu một cửu nhật';
 
   @override
-  String get notNow => 'Not now';
+  String get notNow => 'Để sau';
 
   @override
-  String get tipTitle => 'Give an offering';
+  String get tipTitle => 'Dâng góp';
 
   @override
   String get tipIntro =>
-      'Rosario Vivo is free for everyone, with no ads and no sign-up. If it helps you pray, you can help with an offering, as often as you like.';
+      'Rosario Vivo miễn phí, không quảng cáo và không cần đăng ký, dành cho mọi người. Nếu ứng dụng giúp bạn cầu nguyện, bạn có thể giúp bằng một khoản dâng góp, bao nhiêu lần tùy ý.';
 
   @override
   String get storeUnavailable =>
-      'We could not reach the store right now. Check your internet connection and try again.';
+      'Hiện chưa kết nối được với cửa hàng ứng dụng. Hãy kiểm tra mạng và thử lại.';
 
   @override
-  String get offeringPending => 'Payment under review. Thank you!';
+  String get offeringPending => 'Giao dịch đang được xử lý. Xin cảm ơn!';
 
   @override
-  String get offeringInviteTitle => 'Did Rosario Vivo help you today?';
+  String get offeringInviteTitle =>
+      'Rosario Vivo có giúp ích cho bạn hôm nay không?';
 
   @override
   String get offeringInviteBody =>
-      'It is free and ad-free. An offering helps keep it that way.';
+      'Ứng dụng miễn phí và không quảng cáo. Một khoản dâng góp giúp giữ được điều đó.';
 
   @override
-  String get offeringInviteOpen => 'Give an offering';
+  String get offeringInviteOpen => 'Dâng góp';
 
   @override
-  String get offeringLink => '💛 Give an offering';
+  String get offeringLink => '💛 Dâng góp';
 
   @override
   String get offeringInviteChristmas =>
-      'Merry and blessed Christmas! Has Rosario Vivo been with you this year?';
+      'Chúc mừng Giáng Sinh bình an! Rosario Vivo có đồng hành với bạn trong năm qua không?';
 
   @override
   String get offeringInviteEaster =>
-      'Happy Easter! Did Rosario Vivo help you this Holy Week?';
+      'Chúc mừng Phục Sinh! Rosario Vivo có giúp bạn trong Tuần Thánh này không?';
 
   @override
   String get offeringInviteAparecida =>
-      'Our Lady of Aparecida, pray for us! Would you like to help Rosario Vivo?';
+      'Hôm nay mừng lễ Đức Mẹ Lên Trời. Đức Mẹ La Vang, cầu cho chúng con! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteNewYear =>
-      'Happy New Year with Mary! Would you like to help Rosario Vivo?';
+      'Chúc mừng năm mới bên Đức Mẹ! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteNovena =>
-      'Novena complete! Did Rosario Vivo help you through these nine days?';
+      'Đã hoàn tất cửu nhật! Rosario Vivo có giúp bạn trong chín ngày qua không?';
 
   @override
   String get offeringInviteRosaryDay =>
-      'Today is the feast of Our Lady of the Rosary! Would you like to help Rosario Vivo?';
+      'Hôm nay là lễ Đức Mẹ Mân Côi! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteRosaryMonth =>
-      'October, the month of the Rosary! Does Rosario Vivo help you pray?';
+      'Tháng Mười, tháng Mân Côi! Rosario Vivo có giúp bạn cầu nguyện không?';
 
   @override
   String get offeringInviteFatima =>
-      'Our Lady of Fatima asked for the rosary every day. Would you like to help Rosario Vivo?';
+      'Đức Mẹ Fatima đã xin chúng ta lần hạt mỗi ngày. Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteMothersDay =>
-      'Happy Mother\'s Day, with the Mother of God! Would you like to help Rosario Vivo?';
+      'Chúc mừng Ngày của Mẹ, cùng với Mẹ Thiên Chúa! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteMaryMonth =>
-      'May, the month of Mary! Does Rosario Vivo help you pray?';
+      'Tháng Năm, tháng kính Đức Mẹ! Rosario Vivo có giúp bạn cầu nguyện không?';
 
   @override
   String get offeringInviteImmaculate =>
-      'Immaculate Conception, pray for us! Would you like to help Rosario Vivo?';
+      'Đức Mẹ Vô Nhiễm Nguyên Tội, cầu cho chúng con! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInvitePentecost =>
-      'Come, Holy Spirit! Would you like to help Rosario Vivo?';
+      'Lạy Chúa Thánh Thần, xin ngự đến! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteAnniversary =>
-      'We have been praying together for a year! Would you like to help Rosario Vivo?';
+      'Chúng ta đã cầu nguyện cùng nhau được một năm! Bạn có muốn giúp Rosario Vivo không?';
 
   @override
   String get offeringInviteFullRosary =>
-      'Full rosary! What a blessing. Did Rosario Vivo help you today?';
+      'Trọn một chuỗi Mân Côi! Thật là phúc lành. Rosario Vivo có giúp bạn hôm nay không?';
 
   @override
-  String get milestoneDays7 =>
-      'What a blessing: 7 days of praying the rosary! 🙏';
+  String get milestoneDays7 => 'Thật là phúc lành: 7 ngày lần hạt! 🙏';
 
   @override
-  String get milestoneDays30 =>
-      'What a blessing: 30 days of praying the rosary! 🙏';
+  String get milestoneDays30 => 'Thật là phúc lành: 30 ngày lần hạt! 🙏';
 
   @override
-  String get milestoneRosaries100 => 'What a blessing: 100 rosaries prayed! 🙏';
+  String get milestoneRosaries100 =>
+      'Thật là phúc lành: đã lần hạt 100 chuỗi! 🙏';
 
   @override
-  String get shareApp => 'Share Rosario Vivo';
+  String get shareApp => 'Chia sẻ Rosario Vivo';
 
   @override
   String shareText(String url) {
-    return 'I\'m praying the rosary with Rosario Vivo: rosary with voice, daily liturgy and novenas, free and ad-free. Download it: $url';
+    return 'Tôi đang lần hạt Mân Côi với Rosario Vivo: lần hạt có giọng đọc, phụng vụ hằng ngày và cửu nhật, miễn phí và không quảng cáo. Tải về: $url';
   }
 
   @override
-  String get rateApp => 'Rate the app';
+  String get rateApp => 'Đánh giá ứng dụng';
 
   @override
-  String get tipThanks => 'God bless you for your offering!';
+  String get tipThanks => 'Xin Chúa trả công bội hậu cho tấm lòng của bạn!';
 
   @override
-  String get reportError => 'Report a problem';
+  String get reportError => 'Báo lỗi';
 
   @override
-  String get monthCalendarOpen => 'See the whole month';
+  String get monthCalendarOpen => 'Xem cả tháng';
 
   @override
-  String get monthPrevious => 'Previous month';
+  String get monthPrevious => 'Tháng trước';
 
   @override
-  String get monthNext => 'Next month';
+  String get monthNext => 'Tháng sau';
 
   @override
-  String get lifePlanTitle => 'Life Plan';
+  String get lifePlanTitle => 'Kế hoạch đời sống';
 
   @override
   String lifePlanRosaryDays(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'This month: $n days with the rosary',
-      one: 'This month: 1 day with the rosary',
+      other: 'Tháng này: $n ngày lần hạt',
+      one: 'Tháng này: 1 ngày lần hạt',
     );
     return '$_temp0';
   }
@@ -669,60 +668,61 @@ class AppLocalizationsVi extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: '$n days of novena',
-      one: '1 day of novena',
+      other: '$n ngày cửu nhật',
+      one: '1 ngày cửu nhật',
     );
     return '$_temp0';
   }
 
   @override
-  String get lifePlanEmpty => 'When you pray, the days will appear here.';
+  String get lifePlanEmpty => 'Khi bạn cầu nguyện, các ngày sẽ hiện ở đây.';
 
   @override
-  String get lifePlanMarkRosary => 'rosary';
+  String get lifePlanMarkRosary => 'Mân Côi';
 
   @override
-  String get lifePlanMarkNovena => 'novena';
+  String get lifePlanMarkNovena => 'cửu nhật';
 
   @override
-  String get tryAgain => 'Try again';
+  String get tryAgain => 'Thử lại';
 
   @override
   String get contentError =>
-      'This content could not be opened. Try again; if it keeps happening, close and reopen the app.';
+      'Không mở được nội dung này. Hãy thử lại; nếu vẫn lỗi, hãy đóng và mở lại ứng dụng.';
 
   @override
-  String get termsOfUse => 'Terms of use';
+  String get termsOfUse => 'Điều khoản sử dụng';
 
   @override
-  String get privacyPolicy => 'Privacy policy';
+  String get privacyPolicy => 'Chính sách bảo mật';
 
   @override
-  String get reportErrorFallback => 'Write to contato@tonetisistemas.com.br';
+  String get reportErrorFallback =>
+      'Hãy viết thư tới contato@tonetisistemas.com.br';
 
   @override
-  String get publicDomain => 'Public domain';
+  String get publicDomain => 'Phạm vi công cộng';
 
   @override
-  String get sacredArtZoom => 'Enlarge the painting';
+  String get sacredArtZoom => 'Phóng to bức tranh';
 
   @override
-  String get audioChannelName => 'Audio rosary';
+  String get audioChannelName => 'Lần hạt bằng âm thanh';
 
   @override
-  String get remindersChannelName => 'Prayer reminders';
+  String get remindersChannelName => 'Nhắc nhở cầu nguyện';
 
   @override
-  String get sleepMusicLicense => 'Music for sleep';
+  String get sleepMusicLicense => 'Nhạc ru ngủ';
 
   @override
-  String get reportSubject => 'Rosario Vivo – problem';
+  String get reportSubject => 'Rosario Vivo – lỗi';
 
   @override
-  String get languageTitle => 'Language';
+  String get languageTitle => 'Ngôn ngữ';
 
   @override
-  String get languageAuto => 'Automatic (phone language)';
+  String get languageAuto => 'Tự động (ngôn ngữ của điện thoại)';
 
   @override
   String get languagePt => 'Português (Brasil)';
@@ -773,16 +773,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String get languageLt => 'Lietuvių';
 
   @override
-  String get calendarCountryTitle => 'Calendar country';
+  String get calendarCountryTitle => 'Lịch của quốc gia';
 
   @override
-  String get calendarAuto => 'Automatic';
+  String get calendarAuto => 'Tự động';
 
   @override
   String get calendarBrazil => 'Brazil';
 
   @override
-  String get calendarRoman => 'General Roman Calendar';
+  String get calendarRoman => 'Lịch Rôma chung';
 
   @override
   String calendarCountryName(String code) {
@@ -790,7 +790,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'MX': 'Mexico',
       'CO': 'Colombia',
       'AR': 'Argentina',
-      'ES': 'Spain',
+      'ES': 'Tây Ban Nha',
       'PE': 'Peru',
       'VE': 'Venezuela',
       'EC': 'Ecuador',
@@ -798,7 +798,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'GT': 'Guatemala',
       'BO': 'Bolivia',
       'PY': 'Paraguay',
-      'DO': 'Dominican Republic',
+      'DO': 'Cộng hòa Dominica',
       'HN': 'Honduras',
       'CR': 'Costa Rica',
       'SV': 'El Salvador',
@@ -806,38 +806,38 @@ class AppLocalizationsVi extends AppLocalizations {
       'PA': 'Panama',
       'UY': 'Uruguay',
       'PR': 'Puerto Rico',
-      'GQ': 'Equatorial Guinea',
-      'US': 'United States',
-      'PT': 'Portugal',
+      'GQ': 'Guinea Xích Đạo',
+      'US': 'Hoa Kỳ',
+      'PT': 'Bồ Đào Nha',
       'AO': 'Angola',
       'MZ': 'Mozambique',
-      'CV': 'Cape Verde',
+      'CV': 'Cabo Verde',
       'GW': 'Guinea-Bissau',
-      'ST': 'São Tomé and Príncipe',
-      'TL': 'Timor-Leste',
+      'ST': 'São Tomé và Príncipe',
+      'TL': 'Đông Timor',
       'PH': 'Philippines',
       'NG': 'Nigeria',
-      'IN': 'India',
+      'IN': 'Ấn Độ',
       'UG': 'Uganda',
       'TZ': 'Tanzania',
       'KE': 'Kenya',
       'CA': 'Canada',
-      'GB': 'United Kingdom',
+      'GB': 'Vương quốc Anh',
       'IE': 'Ireland',
-      'AU': 'Australia',
+      'AU': 'Úc',
       'NZ': 'New Zealand',
       'GH': 'Ghana',
       'ZM': 'Zambia',
       'MW': 'Malawi',
-      'ZA': 'South Africa',
-      'FR': 'France',
-      'BE': 'Belgium',
-      'CH': 'Switzerland',
+      'ZA': 'Nam Phi',
+      'FR': 'Pháp',
+      'BE': 'Bỉ',
+      'CH': 'Thụy Sĩ',
       'LU': 'Luxembourg',
       'HT': 'Haiti',
-      'CD': 'DR Congo',
+      'CD': 'CHDC Congo',
       'CM': 'Cameroon',
-      'CI': 'Ivory Coast',
+      'CI': 'Bờ Biển Ngà',
       'MG': 'Madagascar',
       'BI': 'Burundi',
       'RW': 'Rwanda',
@@ -847,23 +847,23 @@ class AppLocalizationsVi extends AppLocalizations {
       'BJ': 'Benin',
       'GA': 'Gabon',
       'CG': 'Congo-Brazzaville',
-      'IT': 'Italy',
+      'IT': 'Ý',
       'SM': 'San Marino',
-      'VA': 'Vatican City',
-      'PL': 'Poland',
-      'DE': 'Germany',
-      'AT': 'Austria',
+      'VA': 'Thành Vatican',
+      'PL': 'Ba Lan',
+      'DE': 'Đức',
+      'AT': 'Áo',
       'LI': 'Liechtenstein',
       'ID': 'Indonesia',
-      'VN': 'Vietnam',
-      'KR': 'South Korea',
+      'VN': 'Việt Nam',
+      'KR': 'Hàn Quốc',
       'HU': 'Hungary',
-      'NL': 'Netherlands',
+      'NL': 'Hà Lan',
       'SR': 'Suriname',
       'HR': 'Croatia',
-      'BA': 'Bosnia and Herzegovina',
+      'BA': 'Bosnia và Herzegovina',
       'SK': 'Slovakia',
-      'LT': 'Lithuania',
+      'LT': 'Litva',
       'other': '$code',
     });
     return '$_temp0';

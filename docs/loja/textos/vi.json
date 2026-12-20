@@ -1,12 +1,12 @@
 {
- "_nota": "Esqueleto do plano 13: textos das imagens da loja em vi (cópia do inglês). O agente do idioma traduz 'selo', 'imagens' (foto, linha 1, linha 2 em dourado, subtítulo, etiquetas, cor 1, cor 2) e 'destaque' (nome, linha 1, linha 2, selo).",
- "selo": "Free · No ads · No sign-up",
+ "_nota": "Textos das imagens da loja em vietnamita (selo, imagens, destaque). Sem prometer voz em vietnamita: por enquanto o terço falado é em inglês.",
+ "selo": "Miễn phí · Không quảng cáo · Không cần tài khoản",
  "imagens": [
   [
    "01-hoje",
-   "Pray in peace",
-   "every day",
-   "Rosary, daily liturgy and novenas.",
+   "Cầu nguyện bình an",
+   "mỗi ngày",
+   "Mân Côi, phụng vụ hằng ngày và cửu nhật.",
    null,
    [
     14,
@@ -21,12 +21,12 @@
   ],
   [
    "03-pintura",
-   "The rosary with",
-   "sacred art",
-   "Classic paintings for every mystery.",
+   "Mân Côi với",
+   "tranh thánh",
+   "Tranh cổ điển cho mỗi mầu nhiệm.",
    [
-    "Tap to continue",
-    "Saves your place"
+    "Chạm để tiếp tục",
+    "Nhớ chỗ đang đọc"
    ],
    [
     18,
@@ -41,12 +41,12 @@
   ],
   [
    "02-terco",
-   "Every rosary",
-   "in one tap",
-   "Today's, the full Rosary and Divine Mercy.",
+   "Mọi chuỗi Mân Côi",
+   "chỉ một chạm",
+   "Hôm nay, trọn bộ và Lòng Thương Xót.",
    [
-    "With voice",
-    "Saves your place"
+    "Chữ lớn",
+    "Nhớ chỗ đang đọc"
    ],
    [
     12,
@@ -61,13 +61,13 @@
   ],
   [
    "04-novenas",
-   "15 novenas",
-   "with reminders",
-   "The app remembers which day you are on.",
+   "15 tuần cửu nhật",
+   "có nhắc nhở",
+   "Ứng dụng nhớ bạn đang ở ngày nào.",
    [
-    "St. Anthony",
-    "St. Jude",
-    "Christmas"
+    "Đức Mẹ La Vang",
+    "Thánh Antôn",
+    "Giáng Sinh"
    ],
    [
     16,
@@ -82,12 +82,12 @@
   ],
   [
    "06-oracoes",
-   "Over 60",
-   "prayers",
-   "The traditional ones, with search.",
+   "Hơn 45",
+   "kinh nguyện",
+   "Kinh truyền thống, có tìm kiếm.",
    [
-    "Favorites",
-    "Large text"
+    "Yêu thích",
+    "Chữ lớn"
    ],
    [
     14,
@@ -102,12 +102,12 @@
   ],
   [
    "09-mes",
-   "The liturgy",
-   "for the whole month",
-   "The feast and color of every day.",
+   "Phụng vụ",
+   "trọn cả tháng",
+   "Lễ và màu phụng vụ mỗi ngày.",
    [
-    "Works offline",
-    "Your country's calendar"
+    "Không cần mạng",
+    "Lịch Việt Nam"
    ],
    [
     18,
@@ -122,12 +122,12 @@
   ],
   [
    "08-plano-de-vida",
-   "Your days",
-   "of prayer",
-   "A quiet calendar, no pressure.",
+   "Những ngày",
+   "cầu nguyện của bạn",
+   "Lịch nhẹ nhàng, không áp lực.",
    [
-    "Rosary",
-    "Novena"
+    "Mân Côi",
+    "Cửu nhật"
    ],
    [
     12,
@@ -142,12 +142,12 @@
   ],
   [
    "07-ofertar",
-   "Free",
-   "for everyone",
-   "Give only if you wish. It unlocks nothing.",
+   "Miễn phí",
+   "cho mọi người",
+   "Chỉ dâng góp nếu bạn muốn. Không mở khóa gì.",
    [
-    "No ads",
-    "No subscription"
+    "Không quảng cáo",
+    "Không thuê bao"
    ],
    [
     16,
@@ -163,8 +163,8 @@
  ],
  "destaque": [
   "Rosario Vivo",
-  "Holy Rosary with voice, daily",
-  "liturgy and novenas",
-  "Free · No ads · No sign-up"
+  "Kinh Mân Côi, phụng vụ",
+  "hằng ngày và cửu nhật",
+  "Miễn phí · Không quảng cáo · Không cần tài khoản"
  ]
 }

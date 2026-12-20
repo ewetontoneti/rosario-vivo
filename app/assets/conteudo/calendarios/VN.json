@@ -1,10 +1,18 @@
 {
- "_nota": "Esqueleto (plano 13): regras do Calendário Romano Geral e sem próprio. O agente do idioma preenche as regras (epifania, ascensão, corpus) e o próprio do país, com fonte.",
  "codigo": "VN",
- "epifania": "6ene",
- "ascension_domingo": false,
- "corpus_domingo": false,
+ "epifania": "domingo",
+ "ascension_domingo": true,
+ "corpus_domingo": true,
  "al_domingo": [],
  "quitar": [],
- "propio": []
+ "propio": [
+  {
+   "id": "andrew_dung_lac_priest_and_companions_martyrs",
+   "nombre": "Thánh Anrê Dũng Lạc, linh mục, và các bạn tử đạo Việt Nam",
+   "mes": 11,
+   "dia": 24,
+   "grau": "solenidade",
+   "cor": "red"
+  }
+ ]
 }

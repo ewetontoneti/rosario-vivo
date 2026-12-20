@@ -1,21 +1,22 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em vi. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Vietnamita. Vozes da biblioteca da ElevenLabs (língua vi, sotaque do norte/padrão, o mais usado na leitura das orações), escolhidas por serem calmas, claras e de meia-idade: Huy Le - Calm, Clear and Professional (masculina) e Ngân Nguyễn - Inspirational Narrator (feminina, calma). Alternativas: Xuân Lượng Vr1jwoqy1MDvyAPwDY9C (masc.) e Giang - Northern female Narrator f5q6kePPoQAjCPYG6moa (fem.). Anúncio do mistério igual ao da tela (\"Sự Vui thứ nhất: ...\", chave mysteryOrdinal do ARB). AINDA NÃO GERADAS: o dono ouve e aprova antes; o app segue com as vozes do inglês (audioPrefix 'en') até lá. ATENÇÃO AO MODELO: o eleven_multilingual_v2 (fixo em gerar_voz.py) NÃO tem vietnamita; as duas vozes são verificadas em vietnamita no eleven_flash_v2_5 / eleven_turbo_v2_5 (e eleven_v3). Antes de gerar, gerar_voz.py precisa ler o campo 'modelo' abaixo (pedido ao coordenador em docs/pesquisa/vi/pedidos-ao-coordenador.md).",
+ "modelo": "eleven_flash_v2_5",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "eZ248pfac00g3092s7h8",
+  "elena": "DvG3I1kDzdBY3u4EzYh6"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "Sự {adjetivo} thứ {ordinal}: {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "nhất",
+  "hai",
+  "ba",
+  "tư",
+  "năm"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "Vui",
+  "luminosos": "Sáng",
+  "dolorosos": "Thương",
+  "gloriosos": "Mừng"
  }
 }

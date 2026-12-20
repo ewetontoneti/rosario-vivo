@@ -1,1 +1,23 @@
-{}
+{
+ "VN.andrew_dung_lac_priest_and_companions_martyrs": {
+  "titulo": "Thánh Anrê Dũng Lạc, linh mục, và các bạn tử đạo Việt Nam",
+  "leituras": [
+   {
+    "tipo": "1a",
+    "ref": "2Mc 7,1.20-23.27b-29"
+   },
+   {
+    "tipo": "salmo",
+    "ref": "Sl 125(126),1-2ab.2cd-3.4-5.6"
+   },
+   {
+    "tipo": "2a",
+    "ref": "Rm 8,31b-39"
+   },
+   {
+    "tipo": "evangelho",
+    "ref": "Lc 9,23-26"
+   }
+  ]
+ }
+}
