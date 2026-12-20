@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="terco_widget_desc">Mystery of the day</string>
-    <string name="terco_widget_hoje">Today</string>
-    <string name="terco_widget_gozosos">Joyful Mysteries</string>
-    <string name="terco_widget_luminosos">Luminous Mysteries</string>
-    <string name="terco_widget_dolorosos">Sorrowful Mysteries</string>
-    <string name="terco_widget_gloriosos">Glorious Mysteries</string>
+    <string name="terco_widget_desc">Mầu nhiệm hôm nay</string>
+    <string name="terco_widget_hoje">Hôm nay</string>
+    <string name="terco_widget_gozosos">Năm Sự Vui</string>
+    <string name="terco_widget_luminosos">Năm Sự Sáng</string>
+    <string name="terco_widget_dolorosos">Năm Sự Thương</string>
+    <string name="terco_widget_gloriosos">Năm Sự Mừng</string>
 </resources>
