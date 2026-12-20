@@ -6,18 +6,16 @@ import 'package:rosario_vivo/features/audio/audio_prefs.dart';
 import 'package:rosario_vivo/features/audio/clips.dart';
 import 'package:rosario_vivo/features/rosary/rosary_script.dart';
 
-/// Ainda sem vozes em holandês: o áudio do terço em holandês usa as gravações
-/// em inglês (`audioPrefix: 'en'` em idioma_nl.dart) até as vozes holandesas
-/// serem geradas (tool/audio/idiomas/nl.json).
+/// Em holandês o áudio fica nas pastas nl_leo e nl_elena (`audioPrefix: 'nl'`).
 void main() {
-  test('clip_asset_nl: por enquanto aponta para a pasta en_', () {
+  test('clip_asset_nl: aponta para a pasta nl_', () {
     expect(
       clipAsset(
         const RosaryStep('ave_maria', bead: 4),
         RosaryVoice.leo,
         AppLanguage.nl,
       ),
-      'assets/audio/en_leo/ave_maria.mp3',
+      'assets/audio/nl_leo/ave_maria.mp3',
     );
   });
 

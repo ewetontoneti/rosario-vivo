@@ -197,10 +197,10 @@ class AppLocalizationsNl extends AppLocalizations {
   String get audioEnabled => 'Met stem bidden';
 
   @override
-  String get voiceMale => 'Mannenstem (Jon)';
+  String get voiceMale => 'Mannenstem (Serge)';
 
   @override
-  String get voiceFemale => 'Vrouwenstem (Victoria)';
+  String get voiceFemale => 'Vrouwenstem (Jennifer)';
 
   @override
   String get voicePreview => 'Beluisteren';
@@ -235,7 +235,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get creditsVoices =>
-      'Stemmen van de rozenkrans: Jon en Victoria, gemaakt met ElevenLabs.';
+      'Stemmen van de rozenkrans: Serge en Jennifer, gemaakt met ElevenLabs.';
 
   @override
   String get modeMenu => 'Standen van de rozenkrans';

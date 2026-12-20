@@ -17,10 +17,9 @@ const idiomaNl = IdiomaNovo(
   // de `BE.nl.names.json`.
   calendarAlsoIn: {'BE'},
   contentFolder: 'nl',
-  // As vozes em holandês ainda não foram geradas (o dono não decidiu o gasto
-  // na ElevenLabs): o terço fala em inglês até lá. Vozes escolhidas em
-  // `tool/audio/idiomas/nl.json`.
-  audioPrefix: 'en',
+  // Vozes em holandês (Serge e Jennifer, ElevenLabs), geradas em 20/12/2026
+  // a partir de `tool/audio/idiomas/nl.json`.
+  audioPrefix: 'nl',
   dateLocale: 'nl',
   // "donderdag 17 december", "december 2026": em holandês os dias e os meses
   // são escritos com minúscula e sem ponto depois do dia.

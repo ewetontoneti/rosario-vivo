@@ -6,8 +6,7 @@
 > (Epifania e Corpus Christi no domingo; São Willibrord em 7/11 como solenidade; Lidwina, Mártires de Gorkum, Titus Brandsma), do Suriname (Peerke Donders)
 > e da Bélgica com os nomes em holandês (Flandres), 4 ofertas (`oferta_5/10/20/50`).
 > Botão das leituras: abre "Dagelijks Evangelie" (dagelijksevangelie.org/NL), com as leituras do dia em holandês.
-> **Vozes:** em holandês o terço falado ainda usa as vozes do inglês (Jon e Victoria), até o dono aprovar o gasto das vozes holandesas. Por isso o texto
-> abaixo NÃO promete voz em holandês ("voorlopig in het Engels"). Quando as vozes holandesas entrarem, trocar as frases marcadas com (VOZ).
+> **Vozes:** áudio em holandês gerado em 20/12/2026 (Serge e Jennifer, `tool/audio/idiomas/nl.json`, modelo eleven_flash_v2_5).
 > O app é grátis, sem anúncios, sem conta e sem assinatura. As ofertas não liberam nada.
 > Textos da loja em holandês; notas para o dono em português. Contagem de caracteres conferida por script.
 
@@ -37,7 +36,7 @@ Gratis, zonder advertenties, zonder registratie. Rosario Vivo is gemaakt om in r
 • Jij kiest wat erbij hoort: openingsgebeden, geloofsbelijdenis, Fatimagebed, slotgebed en Wees gegroet, Koningin.
 
 🎧 BIDDEN MET STEM
-• Mannen- of vrouwenstem, met de computer gemaakt, met snelheidsregeling. (VOZ) De stem is voorlopig in het Engels; de Nederlandse stemmen komen in een latere update.
+• Mannen- of vrouwenstem, met de computer gemaakt, met snelheidsregeling.
 • Werkt ook met het scherm uit en met oortjes.
 • Automodus: de app bidt vanzelf, met heel grote letters, en het scherm blijft aan.
 • Slaapmodus: maakt het scherm donker, kan zachte achtergrondmuziek spelen (Satie, Bach of Chopin) en stopt vanzelf aan het eind.
@@ -137,7 +136,7 @@ ELKE DAG DE ROZENKRANS
 • Jij kiest wat erbij hoort: openingsgebeden, geloofsbelijdenis, Fatimagebed, slotgebed en Wees gegroet, Koningin.
 
 BIDDEN MET STEM
-• Mannen- of vrouwenstem, met de computer gemaakt, met snelheidsregeling. (VOZ) De stem is voorlopig in het Engels; de Nederlandse stemmen komen in een latere update.
+• Mannen- of vrouwenstem, met de computer gemaakt, met snelheidsregeling.
 • Werkt ook met het scherm uit en met oortjes.
 • Automodus: de app bidt vanzelf, met heel grote letters, en het scherm blijft aan.
 • Slaapmodus: maakt het scherm donker, kan zachte achtergrondmuziek spelen (Satie, Bach of Chopin) en stopt vanzelf aan het eind.
@@ -190,5 +189,4 @@ The app has no login. Everything is free; offerings are voluntary consumable don
 ## A fazer na hora de enviar (não feito aqui)
 - Preços das 4 ofertas: euro como na Alemanha (NL e BE); confirmar na Play Console / App Store Connect.
 - Páginas em holandês em `docs/loja/site-nl/` (`privacybeleid.html`, `gebruiksvoorwaarden.html`): publicar no site antes de enviar; o app já aponta para elas.
-- Vozes em holandês: escolhidas (ver `tool/audio/idiomas/nl.json`), NÃO geradas. Quando entrarem, tirar as frases (VOZ) acima.
 - O envio às lojas NÃO faz parte deste plano.

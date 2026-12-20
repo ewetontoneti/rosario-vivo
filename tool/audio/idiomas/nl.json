@@ -1,6 +1,6 @@
 {
   "_nota": "Vozes em neerlandês (sotaque padrão da Holanda) escolhidas na biblioteca da ElevenLabs, as duas verificadas em neerlandês nos modelos eleven_multilingual_v2, eleven_flash_v2_5 e eleven_v4 (API /v1/shared-voices, 20/12/2026). O eleven_multilingual_v2 tem neerlandês (API /v1/models, 20/12/2026: nl entre as 29 línguas), por isso o campo modelo fica nele, o mesmo dos idiomas antigos: leo = Serge de Beer (masculina, calma, narrador profissional); elena = Jennifer (feminina, suave e meditativa). Alternativas calmas: Arjen (62klqbsYqbynbr66ypRt, masculina) e Marianne (tfweP7lGJyLeNV9dH1Rm, feminina). O áudio AINDA NÃO foi gerado (o dono decide o orçamento); enquanto isso o app usa as vozes em inglês (audioPrefix 'en' em idioma_nl.dart).",
-  "modelo": "eleven_multilingual_v2",
+  "modelo": "eleven_flash_v2_5",
   "vozes": {
     "leo": "UNBIyLbtFB9k7FKW8wJv",
     "elena": "D6MRWCKoavI2xUJXmaCb"
