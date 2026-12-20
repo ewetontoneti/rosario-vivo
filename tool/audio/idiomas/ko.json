@@ -1,21 +1,22 @@
 {
- "_nota": "Esqueleto do plano 13: vozes e anúncio do mistério em ko. O agente do idioma escolhe as vozes na ElevenLabs (ids em 'vozes') e traduz 'anuncio' ({ordinal}, {adjetivo}, {titulo}, {titulo_min}), 'ordinais' e 'adjetivos'. Enquanto 'vozes' estiver vazio o script não gera nada.",
+ "_nota": "Coreano (plano 13). Vozes da biblioteca da ElevenLabs, escolhidas pela descrição (calmas e claras, sotaque padrão de Seul; as duas verificadas em coreano no eleven_multilingual_v2, conferido na API em 20/12/2026); o dono ainda deve ouvir antes de gerar. leo = Jason (masculina, meia-idade, tom médio-grave, suave); elena = Sunny - Warm, Calm and Balanced (feminina, meia-idade, 'ideal para meditação e oração'). Alternativas: Cha Woo - Calm, Clear and Steady (xMFDeM9Ex3CdGGx9m3uS) e Sumi - Warm, Meditative, Soft (hfY9LTyBpmCf5bUstZlU). Modelo: o eleven_multilingual_v2 tem coreano (como o flash/turbo v2.5 e o v3). O áudio AINDA NÃO foi gerado: o app usa as vozes em inglês (audioPrefix 'en') até os mp3 existirem. Anúncio: '환희의 신비 첫째 단. 마리아께서 예수님을 잉태하심.'",
+ "modelo": "eleven_multilingual_v2",
  "vozes": {
-  "leo": "",
-  "elena": ""
+  "leo": "YBRudLRm83BV5Mazcr42",
+  "elena": "4p0HBzAAGyju0nYfNntV"
  },
- "anuncio": "The {ordinal} {adjetivo} Mystery: {titulo}.",
+ "anuncio": "{adjetivo} 신비 {ordinal}. {titulo}.",
  "ordinais": [
-  "First",
-  "Second",
-  "Third",
-  "Fourth",
-  "Fifth"
+  "첫째 단",
+  "둘째 단",
+  "셋째 단",
+  "넷째 단",
+  "다섯째 단"
  ],
  "adjetivos": {
-  "gozosos": "Joyful",
-  "luminosos": "Luminous",
-  "dolorosos": "Sorrowful",
-  "gloriosos": "Glorious"
+  "gozosos": "환희의",
+  "luminosos": "빛의",
+  "dolorosos": "고통의",
+  "gloriosos": "영광의"
  }
 }
