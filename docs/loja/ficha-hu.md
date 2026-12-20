@@ -100,8 +100,8 @@ Os ids não mudam. Preços por país na loja (ver nota no fim). Textos:
 
 ## Imagens (pasta docs/loja/saida-hu/)
 - `icone-512.png` e `destaque-1024x500.png` (faixa "Ingyenes · Reklám nélkül · Regisztráció nélkül").
-- Telas 1080×1920, nesta ordem: 1 "Imádkozz nyugodtan, *minden nap*", 2 "Rózsafüzér *szent képekkel*", 3 "Minden rózsafüzér *egy koppintással*", 4 "15 novéna *emlékeztetővel*", 5 "Több mint 45 *ima*", 6 "Liturgia *az egész hónapra*", 7 "Az imádság *napjai*", 8 "Ingyenes *mindenkinek*". Geradas pelo fluxo "Telas da loja" (idioma `hu`, calendário da Hungria) e `docs/pesquisa/hu/montar_imagens_hu.py` (mesmos scripts, só troca a fonte do texto; ver relatório). As etiquetas não falam de voz (o terço falado ainda é em inglês).
-- iPhone: `docs/loja/saida-iphone-hu/`.
+- Telas 1080×1920, nesta ordem: 1 "Imádkozz nyugodtan, *minden nap*", 2 "Rózsafüzér *szent képekkel*", 3 "Minden rózsafüzér *egy koppintással*", 4 "15 novéna *emlékeztetővel*", 5 "Több mint 45 *ima*", 6 "Liturgia *az egész hónapra*", 7 "Az imádság *napjai*", 8 "Ingyenes *mindenkinek*". Geradas pelo fluxo "Telas da loja" (idioma `hu`, calendário da Hungria) e `montar_imagens.py FOTO hu` (a fonte já tem ő e ű). As etiquetas não falam de voz (o terço falado ainda é em inglês).
+- iPhone: `docs/loja/saida-iphone-hu/` (`montar_imagens_iphone.py FOTO hu`).
 
 ---
 # APP STORE (hu)
