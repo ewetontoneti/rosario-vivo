@@ -1,7 +1,7 @@
 # Ficha da loja — Rosario Vivo em coreano (1.8.0)
 
 > Adaptação da `ficha-de.md` (Play e App Store) para o coreano, no registro polido (합니다/-세요), como no app.
-> Fatos conferidos no código (ramo plano-13-ko): 48 orações (13 fórmulas tradicionais sem texto coreano estabelecido foram escondidas, ver `docs/pesquisa/ko/oracoes-ko.md`), 15 novenas
+> Fatos conferidos no código (ramo plano-13-ko): 48 orações (12 fórmulas tradicionais sem texto coreano estabelecido foram escondidas, e a oração de Aparecida saiu; ver `docs/pesquisa/ko/oracoes-ko.md`), 15 novenas
 > (com a novena dos Santos Mártires da Coreia no lugar de Aparecida, de 11 a 19 de setembro, e a da Imaculada Conceição como padroeira da Igreja na Coreia),
 > calendário litúrgico da Coreia (KR), 4 ofertas (`oferta_5/10/20/50`).
 > **Vozes: o áudio em coreano AINDA NÃO foi gerado.** O app em coreano toca as vozes em inglês (Jon e Victoria); a ficha diz isso com clareza.
